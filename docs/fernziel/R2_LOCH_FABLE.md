@@ -100,7 +100,9 @@ Setze `ρ*(q) = E[H̄]/(q² E[x])`. Aus L1 und (3.b):
 
 (b) Für jedes feste `C` und `δ ∈ (0, 1]` gilt `E[H̄ − C q^{3−δ} x] ≥ q^{t+2}(1/e − 4C q^{−δ} − o(1))`. Für alle großen `q = 2^h + 1` gibt es also ein R2-Array mit `H̄ ≥ C q^{3−δ} x + q^{t+2}/(2e)`.
 
-*Beweis.* `H̄` und `x` sind Funktionen von `T`; der Erwartungswert von `H̄ − ρ q² x` ist `E[H̄] − ρ q² E[x] > 0`, also ist die Größe für ein `T` positiv. (b) ebenso mit L1 und (3.b). `x ≥ 1` für ungerades `q` (Bespalov). ∎
+(c) Sei `μ_q = π_q (1 − 1/s)^{s+2}` (`→ 1/e`). Mit Wahrscheinlichkeit mindestens `μ_q/(2 − μ_q) − 1/8` gilt zugleich `x ≤ 8 c_q q^{t−1}` und `H̄ ≥ μ_q q^{t+2}/2`. Diese Zahl ist für `q ≥ 9` positiv und strebt gegen `1/(2e − 1) − 1/8 > 1/10`. Es gibt also R2-Arrays mit `x ≤ (32 + o(1)) q^{t−1}` und `H̄ ≥ (1/(2e) − o(1)) q^{t+2}`.
+
+*Beweis.* `H̄` und `x` sind Funktionen von `T`; der Erwartungswert von `H̄ − ρ q² x` ist `E[H̄] − ρ q² E[x] > 0`, also ist die Größe für ein `T` positiv. (b) ebenso mit L1 und (3.b). `x ≥ 1` für ungerades `q` (Bespalov). (c) `x ≥ 0`, also `P(x > 8 E[x]) ≤ 1/8` (Markov). `0 ≤ H̄ ≤ M := q^{t+2}` und `E[H̄] = μ_q M`, also `P(H̄ ≥ μ_q M/2) ≥ (μ_q − μ_q/2)/(1 − μ_q/2) = μ_q/(2 − μ_q)`. Für `q = 9` ist `μ_q = 0,2584` und `μ_q/(2 − μ_q) = 0,148 > 1/8`; `μ_q` wächst mit `q` (§3.7). ∎
 
 Damit ist (L-δ) für jedes `δ > 0` widerlegt, auch mit Zusatzterm `o(q^{t+1})`, auch als Mittelwert über die Punktierungen, und zwar auf der Folge `q = 2^h + 1`. Streicht man aus einem Zeugen entbehrliche Zeilen, so fällt `x` und `H̄` fällt nicht (Löcher entstehen nur, wenn Kugeln wegfallen). Die Zeugen dürfen also zeilenminimal gewählt werden. Über kardinalitätsoptimale Arrays sagt L2 nichts.
 
@@ -287,7 +289,7 @@ Befund:
 
 Kein Beweisversuch einer Lochschranke: Die Zielform ist falsch. Zur Einordnung für einen Folgeauftrag:
 
-**Tot (durch L2, auf `q = 2^h + 1`):** `H̄ ≤ C q^{3−δ} x` für jedes `δ > 0`; dasselbe mit `+ o(q^{t+1})`; jede Schranke `H̄ ≤ q^{t+1} ψ(x/q^{t−1})` mit von `q` unabhängigem `ψ`; nach M1 jeder Exponentengewinn über lineare oder konkave Budgets. Nach Rechnung tot ist auch die `x`-freie Umkehrform „`H̄ + C q² x ≥ c q^{t+2}`“ (mit (3.2) gäbe sie sofort `x ≥ (2c − o(1)) q^{t−1}`): Auf LIN-2D ist `(H̄ + C q² x)/q^{t+2} = h̄/q⁴ + C y/q²` gleich `0,118 + 0,30 C`, `0,071 + 0,19 C`, `0,042 + 0,14 C`, `0,028 + 0,11 C`, `0,019 + 0,09 C` für `q = 9, …, 121` und fällt mit den Formeln aus §5.2 wie `8/(3q) + C/√q`.
+**Tot (durch L2, auf `q = 2^h + 1`):** `H̄ ≤ C q^{3−δ} x` für jedes `δ > 0`; dasselbe mit `+ o(q^{t+1})`; jede Schranke `H̄ ≤ q^{t+1} ψ(x/q^{t−1})` mit von `q` unabhängigem, auf `[0, 33]` beschränktem `ψ` (L2(c)); nach M1 jeder Exponentengewinn über lineare oder konkave Budgets. Nach Rechnung tot ist auch die `x`-freie Umkehrform „`H̄ + C q² x ≥ c q^{t+2}`“ (mit (3.2) gäbe sie sofort `x ≥ (2c − o(1)) q^{t−1}`): Auf LIN-2D ist `(H̄ + C q² x)/q^{t+2} = h̄/q⁴ + C y/q²` gleich `0,118 + 0,30 C`, `0,071 + 0,19 C`, `0,042 + 0,14 C`, `0,028 + 0,11 C`, `0,019 + 0,09 C` für `q = 9, …, 121` und fällt mit den Formeln aus §5.2 wie `8/(3q) + C/√q`.
 
 **Nicht widerlegt, aber an bekannten Arrays leer:** `H̄ ≤ C q² x + C′ x²/q^{t−4}`, allgemeiner `H̄ ≤ C q² x + C′ q^{t+2} (x/q^{t−1})^j`. Mit (P) folgte `Δ = Ω(q^{t−1−1/j})`, für `j = 2` also `δ = 1/2`. Auf Rang-Arrays (`x ≈ 4q^{t−1}`), LIN-2D (`x ≈ q^{t−1/2}`) und den Tabellen-Arrays ist der zweite Term mindestens von der Ordnung der trivialen Schranke `q^{t+2}`. Die Aussage ist global formuliert, hat aber Gehalt nur für `x < q^{t−1}`, wo kein Array bekannt ist. Nach der korrigierten Pflichtprobe ist sie damit weder bestätigt noch ein geprüftes Zwischenziel.
 
@@ -317,7 +319,7 @@ Nicht nachgerechnet: die `H_c` der Tabellen-Arrays `q = 3, 5` (aus R2-LOCH-DATEN
 1. **Konvention (§3.1):** Stimmt die Beschreibung von `A_T` mit RA1 und mit `rank_array` in R2-LOCH-DATEN §7 überein (Symbolvektoren `(1, a)`, `(0, 1)`; `D = q + 4`)? (S1), (S2).
 2. **L0:** Zerlegung von `f_c(v)` nach der Abweichstelle `b`; Fall ohne `E(v)` (beide Unterfälle geben eine Zeile im Abstand 0); unter `E(v)`: Koeffizient `ρ ≠ 0`, Eindeutigkeit von `β` und `γ`, `m_b ∈ {1, q}`. Zeilen mit `β = v_b` kommen unter `E(v)` nicht vor.
 3. **L1:** Unabhängigkeit der `y_b` von `(x_i, p_c, r_c)`; `P(E) = ∏_{i=2}^{q+4}(1 − s^{−i})` (es sind `k + 1 = D − 1` Vektoren); Exponent `s + 2 = |I|`.
-4. **L2:** Schluss vom Erwartungswert auf ein `T`; (3.b) aus RA2; `ρ*(q) → ∞`. Kein Schluss auf kardinalitätsoptimale Arrays.
+4. **L2:** Schluss vom Erwartungswert auf ein `T`; (3.b) aus RA2; `ρ*(q) → ∞`; in (c) die beiden Markov-Schritte. Kein Schluss auf kardinalitätsoptimale Arrays.
 5. **L3/M1:** Faktor `2e`; in M1 die Fallunterscheidung `x₁ ≤ x_T` / `x₁ > x_T` und die Voraussetzung „`Φ(x)/x` nicht wachsend“.
 6. **L4:** Beschreibung der Zellzeilen über `ker Λ`; Fall 3 gibt volle 3D-Permutation. Die Wahrscheinlichkeiten sind nur der Ordnung nach angegeben.
 7. **Q1:** Kern der Abbildung `v ↦ σ(w) + F g_c`; Formel für `g_ξ` (gilt für `q ≥ 5`).
