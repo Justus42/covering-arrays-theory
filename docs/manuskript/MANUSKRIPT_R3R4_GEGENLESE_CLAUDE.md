@@ -28,3 +28,7 @@ Keine mathematische Korrektur nötig. Die Belegart-Kommentare entsprechen der Ta
 ## Urteil
 
 Als interner Prüfentwurf **abgenommen**. Er bestätigt, dass Rang-Konstruktion, Labels, Untergrenze und Klassengrenze als ein Paper zusammenhängen. Nicht einreichungsfertig: offen sind Primärliteratur (Tang–Chen 1984b zuerst), Bush-Einordnung, gepinnter Lean-Neubau und eine menschliche Durchsicht.
+
+## Nachtrag Fassung 2 (06.12.2026)
+
+[Änderungsnachweis](MANUSKRIPT_R3R4_F2_AENDERUNGEN.md). Geprüft: neue Sätze-Übersicht (§2.1) gegen Fassung 1 (Aussagen unverändert), Belegkommentare A′ und C → A (entspricht [`RL_RG_LEAN_ABNAHME_CLAUDE.md`](../fernziel/RL_RG_LEAN_ABNAHME_CLAUDE.md)), Geltungsbereich `t ≥ 2q−2` und Lücke bei `t = q` (`(2−o(1))q^{t−2}` aus `f_q(q)` gegen `(3+O(1/q))q^{t−1}`; nachgerechnet), Turán-Bemerkung (Trefferdichte `(1+γ(q))/q²`; stimmt), CKRS-Zuordnung (Gl. (7) der Autorenfassung; unsere Angabe (8) war falsch und ist korrigiert). Beweistexte laut Nachweis unverändert, B2 im Anhang. Eine Stelle selbst geändert: der interne Vermerk zur Gleichungsnummer aus dem Text der Bemerkung in einen Kommentar verschoben. **Fassung 2 abgenommen.** Offen: T01 (Bush im Original), T02 (reduziert), T03 (Axiom-Gate), T04 (reduziert), T05 (Gemini Turán).
