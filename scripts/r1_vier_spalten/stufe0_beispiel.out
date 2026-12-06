@@ -1,0 +1,7 @@
+Grenze: q=3 k=5 c=6/5 N=162/5 d=27/5 Gewicht=2/15 Zeilen=243 Zellen3=True minTripel=6/5 (B)=True (F)=True (L)=True minReserve=0 Formel=0 gleich=True
+ganzzahlig: q=3 k=5 c=2 N=54 d=27 Gewicht=2/9 Zeilen=243 Zellen3=True minTripel=2 (B)=True (F)=True (L)=True minReserve=8/3 Formel=8/3 gleich=True
+NEG: q=3 k=5 c=7/6 N=63/2 d=9/2 Gewicht=7/54 Zeilen=243 Zellen3=True minTripel=7/6 (B)=True (F)=True (L)=False minReserve=-1/9 Formel=-1/9 gleich=True
+Grenze: q=5 k=7 c=28/25 N=140 d=15 Gewicht=28/15625 Zeilen=3 Zellen3=True minTripel=28/25 (B)=True (F)=True (L)=True minReserve=0 Formel=0 gleich=True
+ganzzahlig: q=5 k=7 c=2 N=250 d=125 Gewicht=2/625 Zeilen=3 Zellen3=True minTripel=2 (B)=True (F)=True (L)=True minReserve=44/5 Formel=44/5 gleich=True
+NEG: q=5 k=7 c=11/10 N=275/2 d=25/2 Gewicht=11/6250 Zeilen=3 Zellen3=True minTripel=11/10 (B)=True (F)=True (L)=False minReserve=-1/5 Formel=-1/5 gleich=True
+GESAMT PASS
