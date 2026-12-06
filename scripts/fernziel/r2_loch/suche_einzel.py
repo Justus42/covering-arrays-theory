@@ -69,6 +69,7 @@ def part_c1():
         m.Maximize(sum(h))
         s = new_solver(0)
         st = s.Solve(m)
+        print('c1 x=%d %s %.1fs' % (x, s.StatusName(st), s.WallTime()), file=sys.stderr, flush=True)
         assert st == cp_model.OPTIMAL, (x, s.StatusName(st))
         H = int(round(s.ObjectiveValue()))
         rows = ["".join(map(str, w)) for w in words if s.Value(r[idx[w]])]
@@ -193,6 +194,7 @@ def part_c2(q):
     best_ratio = None
     for y in range(1, 2 * q + 1):
         name, hv, ub, sigma = solve_c2(q, y, tl, geo)
+        print('c2 q=%d y=%d %s %s' % (q, y, name, hv), file=sys.stderr, flush=True)
         Bq = Fraction(bound_B(q, y * q ** (n - 3)), q ** (n - 3))
         if hv is None:
             out.append(f"{y} | {q+y} | {name} | - | - | - | - | {Bq} | -")
