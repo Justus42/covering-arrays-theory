@@ -14,6 +14,8 @@ def bound_B(q, x):
     pi = r * (q - 1 - r)
     return -q * q * x + comb(q + 1, 2) * (q * x - pi)
 
+C1_TL = 150
+
 def new_solver(tl):
     s = cp_model.CpSolver()
     s.parameters.num_workers = 3
@@ -55,6 +57,7 @@ def part_c1():
         r = [m.NewBoolVar(f"r{i}") for i in range(len(words))]
         h = [m.NewBoolVar(f"h{i}") for i in range(len(words))]
         m.Add(sum(r) == 9 + x)
+        m.Add(h[idx[(0,) * n]] == 1)  # SB: H>=1 => (Symbolpermutation je Spalte) 0000 ist Loch
         for i, j in itertools.combinations(range(n), 2):
             for fix in itertools.product(range(q), repeat=n - 2):
                 m.AddBoolOr([r[idx[w]] for w in words
@@ -66,17 +69,44 @@ def part_c1():
                     ball.add(v[:p] + (a,) + v[p + 1:])
             for u in ball:
                 m.AddBoolOr([h[idx[v]].Not(), r[idx[u]].Not()])
+            m.AddBoolOr([h[idx[v]]] + [r[idx[u]] for u in ball])
+        for p in range(n):  # gueltige Schnitte: Scheibe w_p=a ist CA(;2,3,3) -> >=3 Woerter
+            for a in range(q):
+                m.Add(sum(r[idx[w]] for w in words if w[p] == a) >= 3)
+        cnt = lambda p, a: sum(r[idx[w]] for w in words if w[p] == a)
+        for p in range(n - 1): m.Add(cnt(p, 0) >= cnt(p + 1, 0))  # SB Spaltenpermutation
+        for p in range(n): m.Add(cnt(p, 1) >= cnt(p, 2))          # SB Symboltausch 1<->2
         m.Maximize(sum(h))
-        s = new_solver(0)
+        s = new_solver(C1_TL)
         st = s.Solve(m)
+        if st == cp_model.INFEASIBLE:
+            # kein Array mit H>=1 -> max H = 0 (Existenz eines CA ohne Loch separat pruefen)
+            m2 = cp_model.CpModel()
+            r2 = [m2.NewBoolVar('') for _ in words]
+            m2.Add(sum(r2) == 9 + x)
+            for i, j in itertools.combinations(range(n), 2):
+                for fix in itertools.product(range(q), repeat=n - 2):
+                    m2.AddBoolOr([r2[idx[w]] for w in words
+                                  if tuple(w[k] for k in range(n) if k not in (i, j)) == fix])
+            s2 = new_solver(0); st2 = s2.Solve(m2)
+            assert st2 in (cp_model.OPTIMAL, cp_model.FEASIBLE)
+            rows = ["".join(map(str, w)) for w in words if s2.Value(r2[idx[w]])]
+            ver = c1_verify([tuple(map(int, t_)) for t_ in rows], q, n, x)
+            B = bound_B(q, x)
+            ratio = "-" if x == 0 else "0 = 0.000000"
+            print('c1 x=%d INFEASIBLE(H>=1) %.1fs' % (x, s.WallTime()), file=sys.stderr, flush=True)
+            out.append(f"{x} | {9+x} | 0 (OPTIMAL; H>=1 bewiesen unmoeglich) | {B} | {ratio} | holes={ver} {'OK' if ver == 0 else 'MISMATCH'}")
+            arrays.append((x, rows))
+            continue
         print('c1 x=%d %s %.1fs' % (x, s.StatusName(st), s.WallTime()), file=sys.stderr, flush=True)
-        assert st == cp_model.OPTIMAL, (x, s.StatusName(st))
         H = int(round(s.ObjectiveValue()))
+        ub = int(s.BestObjectiveBound() + 1e-6)
+        sname = s.StatusName(st) if st == cp_model.OPTIMAL else f"{s.StatusName(st)}, UB {ub}, NICHT bewiesen optimal"
         rows = ["".join(map(str, w)) for w in words if s.Value(r[idx[w]])]
         ver = c1_verify([tuple(map(int, t)) for t in rows], q, n, x)
         B = bound_B(q, x)
         ratio = "-" if x == 0 else f"{Fraction(H, q*q*x)} = {float(Fraction(H, q*q*x)):.6f}"
-        out.append(f"{x} | {9+x} | {H} (OPTIMAL) | {B} | {ratio} | holes={ver} {'OK' if ver == H else 'MISMATCH'}")
+        out.append(f"{x} | {9+x} | {H} ({sname}) | {B} | {ratio} | holes={ver} {'OK' if ver == H else 'MISMATCH'}")
         arrays.append((x, rows))
     out.append("")
     out.append("Optimale Arrays (je ein Beispiel, Zeilen sortiert):")
@@ -137,15 +167,32 @@ def solve_c2(q, y, tl, geo):
     F, g, pts, pid, lines, cosets = geo
     n = q + 1
     N = len(pts)
+    z0 = pid[(F.zero,) * 3]
+    # Stufe 0: existiert ueberhaupt ein blockierendes Sigma? (SB: Translation, 0 in Sigma)
+    m0 = cp_model.CpModel()
+    s0 = [m0.NewBoolVar('') for _ in range(N)]
+    m0.Add(sum(s0) == q + y)
+    m0.Add(s0[z0] == 1)
+    for c in cosets: m0.AddBoolOr([s0[i] for i in c])
+    sv0 = new_solver(tl / 2)
+    st0 = sv0.Solve(m0)
+    if st0 == cp_model.INFEASIBLE:
+        return "INFEASIBLE", None, None, None
+    if st0 == cp_model.UNKNOWN:
+        return "UNKNOWN(Stufe 0, Existenz unentschieden)", None, None, None
+    sigma0 = sorted(pts[i] for i in range(N) if sv0.Value(s0[i]))
+    # Stufe A: max h unter h[0]=1 (SB: ein Loch o.B.d.A. in 0, falls h>=1)
     m = cp_model.CpModel()
     s = [m.NewBoolVar(f"s{i}") for i in range(N)]
     h = [m.NewBoolVar(f"h{i}") for i in range(N)]
     m.Add(sum(s) == q + y)
+    m.Add(h[z0] == 1)
     for c in cosets: m.AddBoolOr([s[i] for i in c])
     for z in range(N):
         W = set()
         for ln in lines[z]: W.update(ln)
         for w in W: m.AddBoolOr([h[z].Not(), s[w].Not()])
+        m.AddBoolOr([h[z]] + [s[w] for w in W])
     m.Maximize(sum(h))
     sv = new_solver(tl)
     st = sv.Solve(m)
@@ -155,7 +202,10 @@ def solve_c2(q, y, tl, geo):
         ub = int(sv.BestObjectiveBound() + 1e-6)
         sigma = sorted(pts[i] for i in range(N) if sv.Value(s[i]))
         return name, hv, ub, sigma
-    return name, None, None, None
+    if st == cp_model.INFEASIBLE:
+        return "OPTIMAL (h=0; h>=1 bewiesen unmoeglich)", 0, 0, sigma0
+    # UNKNOWN in Stufe A: blockierendes Sigma existiert, h>=1 weder gefunden noch ausgeschlossen
+    return "FEASIBLE (h>=1 unentschieden; h=0 Sigma aus Stufe 0)", 0, -1, sigma0
 
 def validate_q5(sigma, q, y, hexp):
     n = q + 1
@@ -201,8 +251,8 @@ def part_c2(q):
             res[y] = None
             continue
         ratio = Fraction(hv, q * q * y)
-        stat = name if ub == hv else f"{name} (UB {ub})"
-        out.append(f"{y} | {q+y} | {stat} | {hv} | {ub} | {ratio} | {float(ratio):.6f} | {Bq} | "
+        stat = name if ub in (hv, -1) else f"{name} (UB {ub})"
+        out.append(f"{y} | {q+y} | {stat} | {hv} | {'?' if ub == -1 else ub} | {ratio} | {float(ratio):.6f} | {Bq} | "
                    + " ".join("".join(map(str, p)) if q <= 9 and q != 9 else str(p) for p in sigma))
         res[y] = (hv, sigma, name, ub)
         if best_ratio is None or ratio > best_ratio[0]: best_ratio = (ratio, y)
