@@ -1,0 +1,8 @@
+R1-VIER-SPALTEN Stufe 1, Kontrolle K_2 an der Einblock-Familie
+Selbsttest Feinklassen q=5: 77 Klassen, Abweichungen: 0
+q | M_lb (notwendig, exakt) M_lb/sqrt q L_min | M_ub (Mitglied exakt) M_ub/sqrt q | Mitglied
+151 | 21 1.7090 13 | 21 1.7090 | L=[13, 14, 104, 143, 153] p=0.693342 0.305964 0.000369 0.000018 0.000305 (10 Feinklassen)
+1001 | 51 1.6120 32 | 51 1.6120 | L=[32, 33, 250, 971, 1003] p=0.615101 0.384507 0.000375 0.000000 0.000015 (8 Feinklassen)
+10001 | 151 1.5099 101 | 151 1.5099 | L=[101, 5001, 10003] p=0.999999 0.000000 0.000000 (5 Feinklassen)
+100001 | 476 1.5052 317 | 477 1.5084 | L=[317, 3804, 100002, 100003] p=0.999989 0.000010 0.000000 0.000000 (10 Feinklassen)
+GESAMT FERTIG
