@@ -24,17 +24,10 @@
 
 Je Aussage N1–N5: bekannt / teilweise bekannt / nicht gefunden, mit genauer Fundstelle (Satz-, Lemma- oder Gleichungsnummer, Seite) und Link zum Volltext oder Vermerk „nur Abstract“. Keine Zahlenangaben ohne Fundstelle. Am Ende: die drei Arbeiten, die Claude im Volltext lesen muss, mit Begründung.
 
-## Ablauf (wegen Abbruchgefahr in zwei Anfragen)
+## Ablauf
 
-- **Anfrage 1:** N1, N2, Felder 1 und 2 (Geometrie und Codes).
-- **Anfrage 2:** N3, N4, N5, Felder 3 und 4 (Covering Arrays).
-
-Jede Anfrage steht für sich; Justus startet die zweite nach Eingang der ersten.
-
-## Prompt (für beide Anfragen, Teil einsetzen)
-
-> Recherchiere den Forschungsstand zu folgenden Aussagen über Covering Arrays `CA(N; 3, q+2, q)` mit ungeradem `q` (Stärke 3, `q+2` Spalten, Alphabet der Größe `q`), `Δ = N − q³`: [Aussagen aus der Tabelle einsetzen]. Durchsuche [Literaturfelder einsetzen]. Gib je Aussage an: bekannt, teilweise bekannt oder nicht gefunden, mit Satznummer, Seite und Link zum Volltext. Unterscheide Volltext gelesen von Abstract. Erfinde keine Fundstellen; wenn du unsicher bist, schreibe „unsicher“. Nenne am Ende die drei Arbeiten, die man im Volltext prüfen muss.
+Ein Prompt für Gemini Deep Research (die Teilschritt-Regel gilt nur für den normalen Gemini-Chat); Wortlaut im Chat vom 06.12. an Justus.
 
 ## Abnahme
 
-Claude liest mindestens die drei genannten Arbeiten und Ball–Csajbók 2020 sowie BBFT 2014 im Volltext (PDFs bei Paywall von Justus). Ergebnis: je Aussage eine Zeile in `NEUHEIT_ABNAHME_CLAUDE.md` und eine Formulierung für das Manuskript („nach unserer Kenntnis neu“ nur mit dieser Abnahme).
+Zusätzlich prüft Claude Bush (1952): `k ≤ q + t − 2` bei Index 1, ungeradem `q`, `3 ≤ t ≤ q` ([Gegenlese R1-ELEGANZ](R1_ELEGANZ_GEGENLESE_CLAUDE.md)). Claude liest mindestens die drei genannten Arbeiten und Ball–Csajbók 2020 sowie BBFT 2014 im Volltext (PDFs bei Paywall von Justus). Ergebnis: je Aussage eine Zeile in `NEUHEIT_ABNAHME_CLAUDE.md` und eine Formulierung für das Manuskript („nach unserer Kenntnis neu“ nur mit dieser Abnahme).
