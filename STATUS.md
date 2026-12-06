@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Lean R1: K3 (c) gemergt (oct #68, Abnahme offen), K4 läuft. Übergabe: [`UEBERGABE_OPUS_CHAT_2026-12-06`](docs/UEBERGABE_OPUS_CHAT_2026-12-06.md).
+- Lean R1: K3 vollständig A (oct #66–#68, [Abnahme C](docs/fernziel/K3_STUFE_C_LEAN_ABNAHME_CLAUDE.md)), K4 läuft. Übergabe: [`UEBERGABE_OPUS_CHAT_2026-12-06`](docs/UEBERGABE_OPUS_CHAT_2026-12-06.md).
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools nutzt seit `#155` Zenodo).
 - `main` nur über Pull Requests (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
