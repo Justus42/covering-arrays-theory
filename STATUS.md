@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Lean R1: K3, K4-fin A (oct #66–#69). Axiom-Gate oct #70 angenommen, **mergen**, Wegwerf-Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4-Manuskript F3 angenommen ([Abnahme](docs/fernziel/F3_UND_GATE_ABNAHME_CLAUDE.md)); offen T01 Bush, T03 grüner Lauf auf `main`. Fokus R1: [Übergabe R1](docs/UEBERGABE_R1_2026-12-06.md).
+- Lean R1: K3, K4-fin A (oct #66–#69); Axiom-Gate oct #70 gemergt (`2322e30`); Wegwerf-Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4-Manuskript F3 angenommen ([Abnahme](docs/fernziel/F3_UND_GATE_ABNAHME_CLAUDE.md)); offen T01 Bush, T03 grüner Lauf auf `main`. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); Runde: fünf Aufträge `docs/fernziel/AUFTRAG_R1_*.md`, Start freigeben?
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools nutzt seit `#155` Zenodo).
 - `main` nur über Pull Requests (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
