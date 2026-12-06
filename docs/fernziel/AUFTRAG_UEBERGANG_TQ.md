@@ -6,7 +6,7 @@
 
 ## Frage
 
-Für `t = q`, `k = q + 2` (zuerst auf `q = s + 1`): Gibt es (U) einen Mechanismus, der eine **allgemeine** Untergrenze `Δ ≥ ω(q^{t−2})` liefert, oder (O) einen Bau **außerhalb der vollen Rangklasse** (RG verbietet dort `o(q^{t−1})`) mit `Δ = o(q^{t−1})`? Hilfreich zur Orientierung: `δ_t = Δ(t,t+2,q)/q^t` ist in `t` nicht fallend (Symbolschnitt), also entscheidet die Frage, wie schnell `δ_t` zwischen `t = q` (`≥ 2/q²`) und `t = 2q − 2` (`≥ 1/(2q)`) wächst.
+Für `t = q`, `k = q + 2` (zuerst auf `q = s + 1`): Gibt es (U) einen Mechanismus, der eine **allgemeine** Untergrenze `Δ ≥ ω(q^{t−2})` liefert, oder (O) einen Bau **außerhalb der vollen Rangklasse** (RG verbietet dort `o(q^{t−1})`) mit `Δ = o(q^{t−1})`? Hilfreich zur Orientierung: `δ_t = Δ(t,t+2,q)/q^t` ist in `t` nicht fallend (Symbolschnitt), also entscheidet die Frage, wie schnell `δ_t` zwischen `t = q` (B2: `δ_q ≥ 2(q−1)/(q³+q²+2) ≈ 2/q²`) und `t = 2q − 2` (`δ ≥ (q−1)/(2q²−q+1) ≈ 1/(2q)`) wächst.
 
 ## Gates (aus der Strategie, verbindlich)
 
