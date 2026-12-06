@@ -1,0 +1,39 @@
+% INTERNAL DRAFT F0 (Geruest) -- 7 December 2026 -- not for submission or circulation.
+% Concept: docs/manuskript/R1_KONZEPT.md. Evidence A = Lean, B = proof with independent reading, C = unreviewed.
+\documentclass[10pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[a4paper,textwidth=14cm,textheight=22cm,centering]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\newcommand{\todo}[1]{\par\smallskip\noindent\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}\par\smallskip}
+\title{A quantitative version of Bush's bound for covering arrays of strength three}
+\author{Author name (decision pending)}
+\begin{document}
+\begin{abstract}
+By a theorem of Bush (1952), for odd $q$ there is no orthogonal array of
+index one with strength three and $q+2$ columns. Covering arrays relax
+``exactly once'' to ``at least once''. We show that every covering array
+$\mathrm{CA}(N;3,q+2,q)$ with odd $q\ge101$ satisfies
+$N-q^3>q^{3/2}/3$; previously only a constant excess was known. The proof
+rests on a parity lemma for symbol cuts and an averaging argument; its
+finite form is formalized in Lean~4. We show that the method cannot give
+more than order $q^{3/2}$, extend the bound to strength $t$ with
+$k\ge q+t-1$ columns, and give improved bounds for small $q$. The best
+known constructions have excess of order $q^2$.
+\end{abstract}
+\maketitle
+\section{Introduction}
+\todo{F1 (ChatGPT): Bush, MDS conjecture, covering arrays, previous bounds, results A--D, upper bounds, gap, Lean, AI use.}
+\section{Excess calculus}
+\todo{F1}
+\section{Parity and coupling}
+\todo{F1: Lemma P; remark $d=0$ recovers Bush for $t=3$. Currently inside the next section.}
+\input{R1_K4_BEWEIS}
+\input{R1_METHODENGRENZE}
+\section{Small orders}
+\todo{F1: Theorem D, triple lemma in arbitrary planes, comparison with BBFT/Ball--Csajbok, table $q=7,\dots,101$.}
+\section{Upper bounds and open problems}
+\todo{F1}
+\section{Limitations, formalization and use of AI}
+\todo{F1}
+\end{document}
