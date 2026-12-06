@@ -1,0 +1,20 @@
+R1-VIER-SPALTEN Stufe 1, Positivkontrolle
+Array CA_165_3_7_5.txt sha256=353aa38170ce9be6b38d69c9e1a2c966394be37c7404dc1a767e5dd656e307ae
+  N=165 k=7 q=5 d=40 Ueberdeckung t=3: True verschiedene Zeilen: 165
+  (B): True (g in {0,1});  (F) fuer alle 5775 Paare (r,J): True
+  (L) fuer alle 4620 Tripel (r,j,sigma): Verletzungen=0 kleinste Reserve T-RHS=8/5
+  (U_1) fuer alle 5775 Paare (r,J): Verletzungen=0 groesstes m/w=1
+  K_1 am Array: ERFUELLT
+  Mischung (A + A')/2: Traeger=329 Masse=165 alle Tripelzellen >= 1: True
+  Mischung (U_1): Pruefungen=11515 Verletzungen=758 groesstes m/w=unendlich (w=0, m>0)
+  -> Mischung verletzt (F) fuer jedes g >= 0: K_1 und K_2 VERLETZT, beide Klassen sind nicht konvex
+Array CA_470_3_9_7.txt sha256=323a360956574bbf1c9f2dd3c7ae39f6b31a5469255a6fb51342b3f80469ec39
+  N=470 k=9 q=7 d=127 Ueberdeckung t=3: True verschiedene Zeilen: 470
+  (B): True (g in {0,1});  (F) fuer alle 39480 Paare (r,J): True
+  (L) fuer alle 25380 Tripel (r,j,sigma): Verletzungen=0 kleinste Reserve T-RHS=16/7
+  (U_1) fuer alle 39480 Paare (r,J): Verletzungen=0 groesstes m/w=1
+  K_1 am Array: ERFUELLT
+  Mischung (A + A')/2: Traeger=940 Masse=470 alle Tripelzellen >= 1: True
+  Mischung (U_1): Pruefungen=78960 Verletzungen=3220 groesstes m/w=unendlich (w=0, m>0)
+  -> Mischung verletzt (F) fuer jedes g >= 0: K_1 und K_2 VERLETZT, beide Klassen sind nicht konvex
+GESAMT PASS
