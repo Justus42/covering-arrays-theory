@@ -1,0 +1,95 @@
+KONTROLLE S1 q=9: 17 (Soll 17) OK
+KONTROLLE S1 q=13: 23 (Soll 23) OK
+KONTROLLE S1 q=25: 41 (Soll 41) OK
+KONTROLLE S3 q=7: 5 (Soll K1-fin 5) OK
+KONTROLLE S3 q=9: 8 (Soll K1-fin 8) OK
+KONTROLLE S3 q=11: 11 (Soll K1-fin 11) OK
+KONTROLLE S3 q=13: 14 (Soll K1-fin 14) OK
+KONTROLLE S3 q=15: 18 (Soll K1-fin 18) OK
+KONTROLLE S3 q=17: 21 (Soll K1-fin 21) OK
+KONTROLLE S3 q=19: 25 (Soll K1-fin 25) OK
+KONTROLLE S3 q=21: 29 (Soll K1-fin 29) OK
+KONTROLLE S3 q=23: 33 (Soll K1-fin 33) OK
+KONTROLLE S3 q=25: 37 (Soll K1-fin 37) OK
+KONTROLLE S3 q=31: 49 (Soll K1-fin 49) OK
+KONTROLLE S3 q=33: 54 (Soll K1-fin 54) OK
+KONTROLLE S3 q=49: 91 (Soll K1-fin 91) OK
+KONTROLLE S3 q=101: 229 (Soll K1-fin 229) OK
+q=  7 S0=11 S1=11 S2=None S3=5 S4=2 S5=4 max=11 (S1) CAN>=354 Delta_oben=127 S6=4 S5_kein_b_cert=True(80)
+q=  9 S0=11 S1=17 S2=None S3=8 S4=3 S5=6 max=17 (S1) CAN>=746 Delta_oben=216 S6=7 S5_kein_b_cert=True(82)
+q= 11 S0=12 S1=17 S2=None S3=11 S4=4 S5=9 max=17 (S1) CAN>=1348 Delta_oben=539 S6=None S5_kein_b_cert=True(80)
+q= 13 S0=12 S1=23 S2=None S3=14 S4=5 S5=12 max=23 (S1) CAN>=2220 Delta_oben=897 S6=12 S5_kein_b_cert=True(82)
+q= 15 S0=12 S1=23 S2=None S3=18 S4=6 S5=15 max=23 (S1) CAN>=3398 Delta_oben=712 S6=None S5_kein_b_cert=True(92)
+q= 17 S0=12 S1=29 S2=None S3=21 S4=8 S5=19 max=29 (S1) CAN>=4942 Delta_oben=1865 S6=None S5_kein_b_cert=True(85)
+q= 19 S0=12 S1=29 S2=None S3=25 S4=9 S5=23 max=29 (S1) CAN>=6888 Delta_oben=2888 S6=None S5_kein_b_cert=True(86)
+q= 21 S0=12 S1=35 S2=42 S3=29 S4=11 S5=27 max=42 (S2) CAN>=9303 Delta_oben=2856 S6=27 S5_kein_b_cert=True(105)
+q= 23 S0=12 S1=35 S2=None S3=33 S4=12 S5=32 max=35 (S1) CAN>=12202 Delta_oben=3417 S6=None S5_kein_b_cert=True(86)
+q= 25 S0=12 S1=41 S2=None S3=37 S4=14 S5=37 max=41 (S1) CAN>=15666 Delta_oben=3000 S6=None S5_kein_b_cert=True(85)
+q= 27 S0=None S1=41 S2=None S3=41 S4=16 S5=42 max=42 (S5) CAN>=19725 Delta_oben=None S6=None S5_kein_b_cert=True(87)
+q= 29 S0=None S1=47 S2=None S3=45 S4=18 S5=47 max=47 (S1/S5) CAN>=24436 Delta_oben=None S6=None S5_kein_b_cert=True(92)
+q= 31 S0=None S1=47 S2=None S3=49 S4=20 S5=53 max=53 (S5) CAN>=29844 Delta_oben=None S6=53 S5_kein_b_cert=True(87)
+q= 33 S0=None S1=53 S2=66 S3=54 S4=22 S5=58 max=66 (S2) CAN>=36003 Delta_oben=None S6=None S5_kein_b_cert=True(109)
+q= 35 S0=None S1=53 S2=None S3=58 S4=24 S5=64 max=64 (S5) CAN>=42939 Delta_oben=None S6=None S5_kein_b_cert=True(103)
+q= 37 S0=None S1=59 S2=None S3=63 S4=26 S5=70 max=70 (S5) CAN>=50723 Delta_oben=None S6=None S5_kein_b_cert=True(124)
+q= 39 S0=None S1=59 S2=None S3=67 S4=29 S5=77 max=77 (S5) CAN>=59396 Delta_oben=None S6=None S5_kein_b_cert=True(92)
+q= 41 S0=None S1=65 S2=None S3=72 S4=31 S5=83 max=83 (S5) CAN>=69004 Delta_oben=None S6=None S5_kein_b_cert=True(108)
+q= 43 S0=None S1=65 S2=None S3=76 S4=33 S5=90 max=90 (S5) CAN>=79597 Delta_oben=None S6=None S5_kein_b_cert=True(98)
+q= 45 S0=None S1=71 S2=None S3=81 S4=36 S5=97 max=97 (S5) CAN>=91222 Delta_oben=None S6=None S5_kein_b_cert=True(95)
+q= 47 S0=None S1=71 S2=None S3=86 S4=38 S5=104 max=104 (S5) CAN>=103927 Delta_oben=None S6=None S5_kein_b_cert=True(98)
+q= 49 S0=None S1=77 S2=None S3=91 S4=41 S5=111 max=111 (S5) CAN>=117760 Delta_oben=None S6=None S5_kein_b_cert=True(106)
+q= 51 S0=None S1=77 S2=None S3=96 S4=43 S5=119 max=119 (S5) CAN>=132770 Delta_oben=None S6=119 S5_kein_b_cert=True(93)
+q= 53 S0=None S1=83 S2=None S3=101 S4=46 S5=126 max=126 (S5) CAN>=149003 Delta_oben=None S6=None S5_kein_b_cert=True(107)
+q= 55 S0=None S1=83 S2=None S3=105 S4=49 S5=134 max=134 (S5) CAN>=166509 Delta_oben=None S6=None S5_kein_b_cert=True(99)
+q= 57 S0=None S1=89 S2=114 S3=110 S4=52 S5=142 max=142 (S5) CAN>=185335 Delta_oben=None S6=None S5_kein_b_cert=True(98)
+q= 59 S0=None S1=89 S2=None S3=116 S4=54 S5=150 max=150 (S5) CAN>=205529 Delta_oben=None S6=None S5_kein_b_cert=True(100)
+q= 61 S0=None S1=95 S2=None S3=121 S4=57 S5=158 max=158 (S5) CAN>=227139 Delta_oben=None S6=None S5_kein_b_cert=True(106)
+q= 63 S0=None S1=95 S2=None S3=126 S4=60 S5=166 max=166 (S5) CAN>=250213 Delta_oben=None S6=None S5_kein_b_cert=True(129)
+q= 65 S0=None S1=101 S2=None S3=131 S4=63 S5=175 max=175 (S5) CAN>=274800 Delta_oben=None S6=None S5_kein_b_cert=True(101)
+q= 67 S0=None S1=101 S2=None S3=136 S4=66 S5=183 max=183 (S5) CAN>=300946 Delta_oben=None S6=None S5_kein_b_cert=True(297)
+q= 69 S0=None S1=107 S2=138 S3=141 S4=69 S5=192 max=192 (S5) CAN>=328701 Delta_oben=None S6=None S5_kein_b_cert=True(129)
+q= 71 S0=None S1=107 S2=None S3=147 S4=72 S5=201 max=201 (S5) CAN>=358112 Delta_oben=None S6=201 S5_kein_b_cert=True(126)
+q= 73 S0=None S1=113 S2=None S3=152 S4=76 S5=210 max=210 (S5) CAN>=389227 Delta_oben=None S6=None S5_kein_b_cert=True(131)
+q= 75 S0=None S1=113 S2=None S3=157 S4=79 S5=220 max=220 (S5) CAN>=422095 Delta_oben=None S6=None S5_kein_b_cert=True(100)
+q= 77 S0=None S1=119 S2=154 S3=163 S4=82 S5=229 max=229 (S5) CAN>=456762 Delta_oben=None S6=None S5_kein_b_cert=True(108)
+q= 79 S0=None S1=119 S2=None S3=168 S4=85 S5=238 max=238 (S5) CAN>=493277 Delta_oben=None S6=None S5_kein_b_cert=True(146)
+q= 81 S0=None S1=125 S2=None S3=173 S4=89 S5=248 max=248 (S5) CAN>=531689 Delta_oben=None S6=None S5_kein_b_cert=True(113)
+q= 83 S0=None S1=125 S2=None S3=179 S4=92 S5=258 max=258 (S5) CAN>=572045 Delta_oben=None S6=None S5_kein_b_cert=True(107)
+q= 85 S0=None S1=131 S2=None S3=184 S4=95 S5=268 max=268 (S5) CAN>=614393 Delta_oben=None S6=None S5_kein_b_cert=True(103)
+q= 87 S0=None S1=131 S2=None S3=190 S4=99 S5=278 max=278 (S5) CAN>=658781 Delta_oben=None S6=None S5_kein_b_cert=True(105)
+q= 89 S0=None S1=137 S2=None S3=195 S4=102 S5=288 max=288 (S5) CAN>=705257 Delta_oben=None S6=None S5_kein_b_cert=True(109)
+q= 91 S0=None S1=137 S2=None S3=201 S4=106 S5=298 max=298 (S5) CAN>=753869 Delta_oben=None S6=None S5_kein_b_cert=True(116)
+q= 93 S0=None S1=143 S2=186 S3=207 S4=109 S5=308 max=308 (S5) CAN>=804665 Delta_oben=None S6=None S5_kein_b_cert=True(153)
+q= 95 S0=None S1=143 S2=None S3=212 S4=113 S5=319 max=319 (S5) CAN>=857694 Delta_oben=None S6=None S5_kein_b_cert=True(113)
+q= 97 S0=None S1=149 S2=None S3=218 S4=116 S5=329 max=329 (S5) CAN>=913002 Delta_oben=None S6=None S5_kein_b_cert=True(224)
+q= 99 S0=None S1=149 S2=None S3=224 S4=120 S5=340 max=340 (S5) CAN>=970639 Delta_oben=None S6=None S5_kein_b_cert=True(132)
+q=101 S0=None S1=155 S2=None S3=229 S4=124 S5=351 max=351 (S5) CAN>=1030652 Delta_oben=None S6=351 S5_kein_b_cert=True(126)
+KONTROLLE S5 q=101: 351 >= 339 OK
+KONTROLLE S4 q=7: 2 <= U=8 OK
+KONTROLLE S5 q=7: 4 <= U=8 OK
+KONTROLLE oben q=7: max 11 <= Delta_oben 127 OK
+KONTROLLE S4 q=9: 3 <= U=13 OK
+KONTROLLE S5 q=9: 6 <= U=13 OK
+KONTROLLE oben q=9: max 17 <= Delta_oben 216 OK
+KONTROLLE oben q=11: max 17 <= Delta_oben 539 OK
+KONTROLLE S4 q=13: 5 <= U=25 OK
+KONTROLLE S5 q=13: 12 <= U=25 OK
+KONTROLLE oben q=13: max 23 <= Delta_oben 897 OK
+KONTROLLE oben q=15: max 23 <= Delta_oben 712 OK
+KONTROLLE oben q=17: max 29 <= Delta_oben 1865 OK
+KONTROLLE oben q=19: max 29 <= Delta_oben 2888 OK
+KONTROLLE S4 q=21: 11 <= U=57 OK
+KONTROLLE S5 q=21: 27 <= U=57 OK
+KONTROLLE oben q=21: max 42 <= Delta_oben 2856 OK
+KONTROLLE oben q=23: max 35 <= Delta_oben 3417 OK
+KONTROLLE oben q=25: max 41 <= Delta_oben 3000 OK
+KONTROLLE S4 q=31: 20 <= U=106 OK
+KONTROLLE S5 q=31: 53 <= U=106 OK
+KONTROLLE S4 q=51: 43 <= U=231 OK
+KONTROLLE S5 q=51: 119 <= U=231 OK
+KONTROLLE S4 q=71: 72 <= U=387 OK
+KONTROLLE S5 q=71: 201 <= U=387 OK
+KONTROLLE S4 q=101: 124 <= U=659 OK
+KONTROLLE S5 q=101: 351 <= U=659 OK
+S1S5 7:11:4 9:17:6 11:17:9 13:23:12 15:23:15 17:29:19 19:29:23 21:35:27 23:35:32 25:41:37 27:41:42 29:47:47 31:47:53 33:53:58 35:53:64 37:59:70 39:59:77 41:65:83 43:65:90 45:71:97 47:71:104 49:77:111 51:77:119 53:83:126 55:83:134 57:89:142 59:89:150 61:95:158 63:95:166 65:101:175 67:101:183 69:107:192 71:107:201 73:113:210 75:113:220 77:119:229 79:119:238 81:125:248 83:125:258 85:131:268 87:131:278 89:137:288 91:137:298 93:143:308 95:143:319 97:149:329 99:149:340 101:155:351
+geschrieben: /home/user/covering-arrays-theory/data/r1_untergrenzen.csv
+ALLE KONTROLLEN BESTANDEN
