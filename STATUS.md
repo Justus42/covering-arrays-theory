@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-06. Höchstens 4.000 Zeichen: wer etwas einträgt, streicht Erledigtes. Ansätze mit Status und Grund: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-06. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md). Regeln: [`RULES.md`](RULES.md), Ablauf: [`AGENTS.md`](AGENTS.md), Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -28,9 +28,9 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Lean R1: K3, K4-fin A (oct #66–#69); Axiom-Gate oct #70 gemergt (`2322e30`); Wegwerf-Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4-Manuskript F3 angenommen ([Abnahme](docs/fernziel/F3_UND_GATE_ABNAHME_CLAUDE.md)); offen T01 Bush, T03 grüner Lauf auf `main`. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); Runde: fünf Aufträge `docs/fernziel/AUFTRAG_R1_*.md`, starten?
-- Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools nutzt seit `#155` Zenodo).
-- `main` nur über Pull Requests (seit 01.12. auch Codex)?
+- Lean R1: K3, K4-fin A (oct #66–#69); Axiom-Gate oct #70 gemergt (`2322e30`); Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F3 angenommen; offen T01 Bush, T03 grüner Lauf auf `main`. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); Runde: [Tabelle](docs/fernziel/R1_TABELLE.md) fertig (`q ≥ 9` über ca-tools; melden: `q = 9…25`, nur `21` oder keine?); Punkte 2–5 los?
+- Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
+- `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
 ## Verweise
