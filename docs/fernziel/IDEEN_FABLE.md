@@ -349,7 +349,7 @@ Beantragte Belegart: RL, RG, ZP als Herleitung C, nach Gegenlese B. Die Rechnung
 
 ## 6. Rechnungen und Reproduktion
 
-Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich (Nachlauf von `rang_grenze.py` durch Fable beim Commit noch nicht beendet). Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads).
+Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich. Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads).
 
 | Lauf-ID | Zielzelle | Befehl (aus dem Repo-Wurzelverzeichnis) | Laufzeit | Ausgabe | SHA-256 der Ausgabe |
 |---|---|---|---:|---|---|
