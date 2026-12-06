@@ -1,0 +1,208 @@
+# command: python3 scripts/fernziel/uebergang/kern_fourier.py   (from repo root; deterministic, seeds fixed)
+# host python 3.13.18
+=== TASK 1: characters of K, collision counts m(y) ===
+character of K = psi in Ghat^(q+1) mod diagonal; trivial on D_ij iff psi_i(g)psi_j(-g)=1 for all g in G (checked literally).
+q=3 G=Z_3: |chars|=27 (= q^q = 27) [exhaustive enumeration of all q^q characters]; min m(y)=1; every character trivial on >=1 D_ij: YES
+   histogram m(y): count   m=1: 12, m=2: 6, m=3: 8, m=6: 1
+q=4 G=Z_4: |chars|=256 (= q^q = 256) [exhaustive enumeration of all q^q characters]; min m(y)=1; every character trivial on >=1 D_ij: YES
+   histogram m(y): count   m=1: 60, m=2: 90, m=3: 60, m=4: 30, m=6: 15, m=10: 1
+q=4 G=Z2xZ2(F4): |chars|=256 (= q^q = 256) [exhaustive enumeration of all q^q characters]; min m(y)=1; every character trivial on >=1 D_ij: YES
+   histogram m(y): count   m=1: 60, m=2: 90, m=3: 60, m=4: 30, m=6: 15, m=10: 1
+q=5 G=Z_5: |chars|=3125 (= q^q = 3125) [exhaustive enumeration of all q^q characters]; min m(y)=1; every character trivial on >=1 D_ij: YES
+   histogram m(y): count   m=1: 360, m=2: 1080, m=3: 660, m=4: 720, m=6: 220, m=7: 60, m=10: 24, m=15: 1
+q=7 G=Z_7: |chars|=823543 (= q^q = 823543) [exact count over multiplicity patterns (psi_i=psi_j <=> trivial on D_ij), divided by |G|]; min m(y)=1; every character trivial on >=1 D_ij: YES
+   histogram m(y): count   m=1: 20160, m=2: 151200, m=3: 191520, m=4: 214200, m=5: 100800, m=6: 58800, m=7: 58800, m=8: 6300, m=9: 8400, m=10: 6720, m=11: 5040, m=12: 210, m=13: 336, m=15: 840, m=16: 168, m=21: 48, m=28: 1
+
+=== TASK 2: colorings, line statistics ===
+Definitions: Emin=(q-1)q^q/2 ; Umin=(q-1)q^(q-1); J=C(q+1,2); bound=max(ceil(U/J), max U_ij, M_f).
+LIN1 c=(0,1,..,q-1,0); LIN2 c=(0,1,..,q-2,0,1); for Z2xZ2 the group is F4 (additive), c in F4 codes 0,1,w=2,w^2=3: LIN1=(0,1,w,w2,0), LIN2=(0,1,w,0,1),
+   f = sum_{i=1..q+1} c_i*a_i (field/ring product), a_{q+1}=-sum; colors = element codes.
+QUAD (q odd prime): f = sum_{i=1..q+1} a_i^2 + LIN1(a) mod q (a_{q+1} included).
+MIX: f = LIN1(a) if a_1 < floor(q/2) else sum c'_i a_i with c'=(1,0,2,..,q-1,0) (collision pair {2,q+1} instead of {1,q+1}); F4: c'=(1,0,w,w2,0).
+RAND: random.Random(seed).randrange(q) per kernel index (index = sum a_t q^t, t=0..q-1); seeds 1..5 (q=7: 1..2).
+
+--- q=3 G=Z_3 |K|=27 J=6 lines/dir=9 Emin=27 Umin=18 ---
+col    G                   E         U  E/Emin  U/Umin     U/J  minUij  maxUij     M_f  bound ceilUJ | E>=Emin | U>=2E/q | lines bij/const/other
+LIN1   Z_3                27        18  1.0000  1.0000   3.000       0      18      18     18      3 | yes     | yes     | 45/9/0
+LIN2   Z_3                54        36  2.0000  2.0000   6.000       0      18      18     18      6 | yes     | yes     | 36/18/0
+QUAD   Z_3                54        54  2.0000  3.0000   9.000       9       9       9      9      9 | yes     | yes     | 0/0/54
+MIX    Z_3                36        30  1.3333  1.6667   5.000       0      12      12     12      5 | yes     | yes     | 30/6/18
+RAND1  Z_3                48        46  1.7778  2.5556   7.667       7       8      10     10      8 | yes     | yes     | 10/2/42
+RAND2  Z_3                50        45  1.8519  2.5000   7.500       6       9      11     11      8 | yes     | yes     | 14/5/35
+RAND3  Z_3                65        55  2.4074  3.0556   9.167       7      13      13     13     10 | yes     | yes     | 9/10/35
+RAND4  Z_3                55        50  2.0370  2.7778   8.333       6      10      11     11      9 | yes     | yes     | 9/5/40
+RAND5  Z_3                56        50  2.0741  2.7778   8.333       6      11      11     11      9 | yes     | yes     | 10/6/38
+--- q=4 G=Z_4 |K|=256 J=10 lines/dir=64 Emin=384 Umin=192 ---
+col    G                   E         U  E/Emin  U/Umin     U/J  minUij  maxUij     M_f  bound ceilUJ | E>=Emin | U>=2E/q | lines bij/const/other
+LIN1   Z_4               768       576  2.0000  3.0000  57.600       0     192     192    192     58 | yes     | yes     | 384/64/192
+LIN2   Z_4              1024       640  2.6667  3.3333  64.000       0     192     192    192     64 | yes     | yes     | 384/128/128
+MIX    Z_4               768       640  2.0000  3.3333  64.000       0     128     128    128     64 | yes     | yes     | 240/32/368
+RAND1  Z_4               920       792  2.3958  4.1250  79.200      71      84      93     93     80 | yes     | yes     | 55/4/581
+RAND2  Z_4               996       826  2.5938  4.3021  82.600      74      91      94     94     83 | yes     | yes     | 57/11/572
+RAND3  Z_4               983       823  2.5599  4.2865  82.300      73      92     103    103     83 | yes     | yes     | 51/11/578
+RAND4  Z_4               958       802  2.4948  4.1771  80.200      73      85      94     94     81 | yes     | yes     | 59/11/570
+RAND5  Z_4              1009       836  2.6276  4.3542  83.600      74      91      98     98     84 | yes     | yes     | 56/14/570
+--- q=4 G=Z2xZ2(F4) |K|=256 J=10 lines/dir=64 Emin=384 Umin=192 ---
+col    G                   E         U  E/Emin  U/Umin     U/J  minUij  maxUij     M_f  bound ceilUJ | E>=Emin | U>=2E/q | lines bij/const/other
+LIN1   Z2xZ2(F4)         384       192  1.0000  1.0000  19.200       0     192     192    192     20 | yes     | yes     | 576/64/0
+LIN2   Z2xZ2(F4)         768       384  2.0000  2.0000  38.400       0     192     192    192     39 | yes     | yes     | 512/128/0
+MIX    Z2xZ2(F4)         512       384  1.3333  2.0000  38.400       0      96      96     96     39 | yes     | yes     | 384/32/224
+RAND1  Z2xZ2(F4)         925       795  2.4089  4.1406  79.500      71      85      92     92     80 | yes     | yes     | 60/4/576
+RAND2  Z2xZ2(F4)         977       824  2.5443  4.2917  82.400      74      91      96     96     83 | yes     | yes     | 50/7/583
+RAND3  Z2xZ2(F4)         993       829  2.5859  4.3177  82.900      73      95     104    104     83 | yes     | yes     | 57/11/572
+RAND4  Z2xZ2(F4)         974       810  2.5365  4.2188  81.000      73      87      94     94     81 | yes     | yes     | 60/12/568
+RAND5  Z2xZ2(F4)         966       816  2.5156  4.2500  81.600      74      91      96     96     82 | yes     | yes     | 56/10/574
+--- q=5 G=Z_5 |K|=3125 J=15 lines/dir=625 Emin=6250 Umin=2500 ---
+col    G                   E         U  E/Emin  U/Umin     U/J  minUij  maxUij     M_f  bound ceilUJ | E>=Emin | U>=2E/q | lines bij/const/other
+LIN1   Z_5              6250      2500  1.0000  1.0000 166.667       0    2500    2500   2500    167 | yes     | yes     | 8750/625/0
+LIN2   Z_5             12500      5000  2.0000  2.0000 333.333       0    2500    2500   2500    334 | yes     | yes     | 8125/1250/0
+QUAD   Z_5             18750     18750  3.0000  7.5000 1250.000    1250    1250    1250   1250   1250 | yes     | yes     | 0/0/9375
+MIX    Z_5              8125      5500  1.3000  2.2000 366.667       0    1500    1500   1500    367 | yes     | yes     | 6125/375/2875
+RAND1  Z_5             18926     15461  3.0282  6.1844 1030.733    1004    1073    1091   1091   1031 | yes     | yes     | 343/16/9016
+RAND2  Z_5             18934     15466  3.0294  6.1864 1031.067     989    1060    1086   1086   1032 | yes     | yes     | 350/10/9015
+RAND3  Z_5             18657     15288  2.9851  6.1152 1019.200     977    1047    1093   1093   1020 | yes     | yes     | 356/13/9006
+RAND4  Z_5             18831     15422  3.0130  6.1688 1028.133    1000    1050    1088   1088   1029 | yes     | yes     | 375/14/8986
+RAND5  Z_5             18689     15355  2.9902  6.1420 1023.667     991    1046    1084   1084   1024 | yes     | yes     | 371/14/8990
+--- q=7 G=Z_7 |K|=823543 J=28 lines/dir=117649 Emin=2470629 Umin=705894 ---
+col    G                   E         U  E/Emin  U/Umin     U/J  minUij  maxUij     M_f  bound ceilUJ | E>=Emin | U>=2E/q | lines bij/const/other
+LIN1   Z_7           2470629    705894  1.0000  1.0000 25210.500       0  705894  705894 705894  25211 | yes     | yes     | 3176523/117649/0
+LIN2   Z_7           4941258   1411788  2.0000  2.0000 50421.000       0  705894  705894 705894  50421 | yes     | yes     | 3058874/235298/0
+QUAD   Z_7           9882516   9882516  4.0000 14.0000 352947.000  352947  352947  352947 352947 352947 | yes     | yes     | 0/0/3294172
+MIX    Z_7           3176523   1915998  1.2857  2.7143 68428.500       0  403368  403368 403368  68429 | yes     | yes     | 2437015/67228/789929
+RAND1  Z_7           9882419   7838038  4.0000 11.1037 279929.929  279633  280249  281265 281265 279930 | yes     | yes     | 20040/31/3274101
+RAND2  Z_7           9877436   7835276  3.9979 11.0998 279831.286  279232  280350  281336 281336 279832 | yes     | yes     | 20098/29/3274045
+
+ALL inequalities (E>=Emin, U>=2E/q, U>=Umin) held in task 2: True
+
+=== TASK 3: Fourier identity (exact arithmetic in Z[x]/(x^q-1), equality tested in Z[zeta_q] i.e. modulo constant vectors) ===
+hat g_k(y) = sum_a g_k(a) conj(chi_y(a)), chi_y(a)=w^{sum_{i<=q} y_i a_i} (representative psi_{q+1}=0), g_k=w^{k f}; m(y)=#{i<j: psi_i=psi_j}.
+--- q=3 LIN1 : E=27 Emin=27 (E-Emin=0) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 729.000000 vs 729.000000)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 729.000000 vs 729.000000)
+  sum_k RHS = 1458.000000 ; 2|K|E = 1458 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 1458.0000 (Parseval predicts (q-1)|K|^2 = 1458)
+    m(y)=1 : #y=   12  mass=       1458.0000  fraction=1.000000
+    m(y)=2 : #y=    6  mass=         -0.0000  fraction=-0.000000
+    m(y)=3 : #y=    8  mass=         -0.0000  fraction=-0.000000
+    m(y)=6 : #y=    1  mass=         -0.0000  fraction=-0.000000
+  sum_y (m(y)-1) mass(y) = -0.0000 ; predicted 2|K|(E-Emin) = 0
+  equality E==Emin: True ; all mass on m=1: True (fraction 1.000000)
+--- q=3 QUAD : E=54 Emin=27 (E-Emin=27) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 1458.000000 vs 1458.000000)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 1458.000000 vs 1458.000000)
+  sum_k RHS = 2916.000000 ; 2|K|E = 2916 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 1458.0000 (Parseval predicts (q-1)|K|^2 = 1458)
+    m(y)=1 : #y=   12  mass=        648.0000  fraction=0.444444
+    m(y)=2 : #y=    6  mass=        324.0000  fraction=0.222222
+    m(y)=3 : #y=    8  mass=        432.0000  fraction=0.296296
+    m(y)=6 : #y=    1  mass=         54.0000  fraction=0.037037
+  sum_y (m(y)-1) mass(y) = 1458.0000 ; predicted 2|K|(E-Emin) = 1458
+  equality E==Emin: False ; all mass on m=1: False (fraction 0.444444)
+--- q=3 RAND1 : E=48 Emin=27 (E-Emin=21) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 1296.000000 vs 1296.000000)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 729.000000 vs 729) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 1296.000000 vs 1296.000000)
+  sum_k RHS = 2592.000000 ; 2|K|E = 2592 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 1458.0000 (Parseval predicts (q-1)|K|^2 = 1458)
+    m(y)=1 : #y=   12  mass=        630.0000  fraction=0.432099
+    m(y)=2 : #y=    6  mass=        648.0000  fraction=0.444444
+    m(y)=3 : #y=    8  mass=        138.0000  fraction=0.094650
+    m(y)=6 : #y=    1  mass=         42.0000  fraction=0.028807
+  sum_y (m(y)-1) mass(y) = 1134.0000 ; predicted 2|K|(E-Emin) = 1134
+  equality E==Emin: False ; all mass on m=1: False (fraction 0.432099)
+--- q=5 LIN1 : E=6250 Emin=6250 (E-Emin=0) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 9765624.999994 vs 9765625.000000)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 9765624.999994 vs 9765625.000000)
+  k=3: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 9765624.999994 vs 9765625.000000)
+  k=4: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 9765624.999994 vs 9765625.000000)
+  sum_k RHS = 39062500.000000 ; 2|K|E = 39062500 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 39062500.0000 (Parseval predicts (q-1)|K|^2 = 39062500)
+    m(y)=1 : #y=  360  mass=   39062500.0000  fraction=1.000000
+    m(y)=2 : #y= 1080  mass=         -0.0000  fraction=-0.000000
+    m(y)=3 : #y=  660  mass=         -0.0000  fraction=-0.000000
+    m(y)=4 : #y=  720  mass=         -0.0000  fraction=-0.000000
+    m(y)=6 : #y=  220  mass=         -0.0000  fraction=-0.000000
+    m(y)=7 : #y=   60  mass=         -0.0000  fraction=-0.000000
+    m(y)=10 : #y=   24  mass=         -0.0000  fraction=-0.000000
+    m(y)=15 : #y=    1  mass=         -0.0000  fraction=-0.000000
+  sum_y (m(y)-1) mass(y) = -0.0000 ; predicted 2|K|(E-Emin) = 0
+  equality E==Emin: True ; all mass on m=1: True (fraction 1.000000)
+--- q=5 QUAD : E=18750 Emin=6250 (E-Emin=12500) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29296874.999994 vs 29296875.000000)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29296874.999994 vs 29296875.000000)
+  k=3: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29296874.999994 vs 29296875.000000)
+  k=4: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29296874.999994 vs 29296875.000000)
+  sum_k RHS = 117187500.000000 ; 2|K|E = 117187500 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 39062500.0000 (Parseval predicts (q-1)|K|^2 = 39062500)
+    m(y)=1 : #y=  360  mass=    4500000.0000  fraction=0.115200
+    m(y)=2 : #y= 1080  mass=   13500000.0000  fraction=0.345600
+    m(y)=3 : #y=  660  mass=    8250000.0000  fraction=0.211200
+    m(y)=4 : #y=  720  mass=    9000000.0000  fraction=0.230400
+    m(y)=6 : #y=  220  mass=    2750000.0000  fraction=0.070400
+    m(y)=7 : #y=   60  mass=     750000.0000  fraction=0.019200
+    m(y)=10 : #y=   24  mass=     300000.0000  fraction=0.007680
+    m(y)=15 : #y=    1  mass=      12500.0000  fraction=0.000320
+  sum_y (m(y)-1) mass(y) = 78125000.0000 ; predicted 2|K|(E-Emin) = 78125000
+  equality E==Emin: False ; all mass on m=1: False (fraction 0.115200)
+--- q=5 RAND1 : E=18926 Emin=6250 (E-Emin=12676) ---
+  k=1: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29720014.503504 vs 29720014.503509)
+  k=2: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29423735.496485 vs 29423735.496491)
+  k=3: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29423735.496485 vs 29423735.496491)
+  k=4: sum_y|g^|^2 == |K|^2 : OK (real 9765624.999998 vs 9765625) ; sum_y m|g^|^2 == (|K|/q) sum_L|S_L|^2 : OK (real 29720014.503504 vs 29720014.503509)
+  sum_k RHS = 118287500.000000 ; 2|K|E = 118287500 ; match: True
+  total spectral mass sum_k sum_y |g^_k|^2 = 39062500.0000 (Parseval predicts (q-1)|K|^2 = 39062500)
+    m(y)=1 : #y=  360  mass=    4531400.0000  fraction=0.116004
+    m(y)=2 : #y= 1080  mass=   13201950.0000  fraction=0.337970
+    m(y)=3 : #y=  660  mass=    8346600.0000  fraction=0.213673
+    m(y)=4 : #y=  720  mass=    8877150.0000  fraction=0.227255
+    m(y)=6 : #y=  220  mass=    3043550.0000  fraction=0.077915
+    m(y)=7 : #y=   60  mass=     728300.0000  fraction=0.018644
+    m(y)=10 : #y=   24  mass=     311770.0000  fraction=0.007981
+    m(y)=15 : #y=    1  mass=      21780.0000  fraction=0.000558
+  sum_y (m(y)-1) mass(y) = 79225000.0000 ; predicted 2|K|(E-Emin) = 79225000
+  equality E==Emin: False ; all mass on m=1: False (fraction 0.116004)
+
+Fourier identities all exact-OK: True
+
+=== SUMMARY TABLE (task 2) ===
+col    G            q   E/Emin   U/Umin      U/J   maxUij    M_f  bound ineq
+LIN1   Z_3          3   1.0000   1.0000    3.000       18     18     18 ok
+LIN2   Z_3          3   2.0000   2.0000    6.000       18     18     18 ok
+QUAD   Z_3          3   2.0000   3.0000    9.000        9      9      9 ok
+MIX    Z_3          3   1.3333   1.6667    5.000       12     12     12 ok
+RAND1  Z_3          3   1.7778   2.5556    7.667        8     10     10 ok
+RAND2  Z_3          3   1.8519   2.5000    7.500        9     11     11 ok
+RAND3  Z_3          3   2.4074   3.0556    9.167       13     13     13 ok
+RAND4  Z_3          3   2.0370   2.7778    8.333       10     11     11 ok
+RAND5  Z_3          3   2.0741   2.7778    8.333       11     11     11 ok
+LIN1   Z_4          4   2.0000   3.0000   57.600      192    192    192 ok
+LIN2   Z_4          4   2.6667   3.3333   64.000      192    192    192 ok
+MIX    Z_4          4   2.0000   3.3333   64.000      128    128    128 ok
+RAND1  Z_4          4   2.3958   4.1250   79.200       84     93     93 ok
+RAND2  Z_4          4   2.5938   4.3021   82.600       91     94     94 ok
+RAND3  Z_4          4   2.5599   4.2865   82.300       92    103    103 ok
+RAND4  Z_4          4   2.4948   4.1771   80.200       85     94     94 ok
+RAND5  Z_4          4   2.6276   4.3542   83.600       91     98     98 ok
+LIN1   Z2xZ2(F4)    4   1.0000   1.0000   19.200      192    192    192 ok
+LIN2   Z2xZ2(F4)    4   2.0000   2.0000   38.400      192    192    192 ok
+MIX    Z2xZ2(F4)    4   1.3333   2.0000   38.400       96     96     96 ok
+RAND1  Z2xZ2(F4)    4   2.4089   4.1406   79.500       85     92     92 ok
+RAND2  Z2xZ2(F4)    4   2.5443   4.2917   82.400       91     96     96 ok
+RAND3  Z2xZ2(F4)    4   2.5859   4.3177   82.900       95    104    104 ok
+RAND4  Z2xZ2(F4)    4   2.5365   4.2188   81.000       87     94     94 ok
+RAND5  Z2xZ2(F4)    4   2.5156   4.2500   81.600       91     96     96 ok
+LIN1   Z_5          5   1.0000   1.0000  166.667     2500   2500   2500 ok
+LIN2   Z_5          5   2.0000   2.0000  333.333     2500   2500   2500 ok
+QUAD   Z_5          5   3.0000   7.5000 1250.000     1250   1250   1250 ok
+MIX    Z_5          5   1.3000   2.2000  366.667     1500   1500   1500 ok
+RAND1  Z_5          5   3.0282   6.1844 1030.733     1073   1091   1091 ok
+RAND2  Z_5          5   3.0294   6.1864 1031.067     1060   1086   1086 ok
+RAND3  Z_5          5   2.9851   6.1152 1019.200     1047   1093   1093 ok
+RAND4  Z_5          5   3.0130   6.1688 1028.133     1050   1088   1088 ok
+RAND5  Z_5          5   2.9902   6.1420 1023.667     1046   1084   1084 ok
+LIN1   Z_7          7   1.0000   1.0000 25210.500   705894 705894 705894 ok
+LIN2   Z_7          7   2.0000   2.0000 50421.000   705894 705894 705894 ok
+QUAD   Z_7          7   4.0000  14.0000 352947.000   352947 352947 352947 ok
+MIX    Z_7          7   1.2857   2.7143 68428.500   403368 403368 403368 ok
+RAND1  Z_7          7   4.0000  11.1037 279929.929   280249 281265 281265 ok
+RAND2  Z_7          7   3.9979  11.0998 279831.286   280350 281336 281336 ok
+All task-2 inequalities held: True ; all task-3 identities held: True
