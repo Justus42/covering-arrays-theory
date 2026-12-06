@@ -1,0 +1,684 @@
+% INTERNAL DRAFT -- 6 December 2026 -- not for submission or circulation.
+% Assignment: covering-arrays-theory/docs/fernziel/AUFTRAG_MANUSKRIPT_R3R4.md
+% All mathematical statements below are transcribed or editorially restated from the assigned sources.
+% Evidence A = machine-checked according to repository acceptance; B = proof with independent reading;
+% C = unreviewed claim; D = assessment. These comments are internal, not bibliographic citations.
+% CA sources read on main; head observed after reads: c70f2ca9d17bf92ae29a4d5242e3fc362e30b616.
+% Lean sources read on main; head observed after reads: 0dbfcffc6e67725e718de2c6fcb1619d1a71c102.
+% The heads were not used to pin all earlier fetches; see accompanying notes.
+\documentclass[10pt]{amsart}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage[a4paper,textwidth=14cm,textheight=22cm,centering]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xcolor}
+\newcommand{\todo}[1]{\par\smallskip\noindent\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}\par\smallskip}
+\newcommand{\CAN}{\operatorname{CAN}}
+\newcommand{\CA}{\operatorname{CA}}
+\newcommand{\PG}{\operatorname{PG}}
+\newcommand{\rk}{\operatorname{rank}}
+\newcommand{\F}{\mathbb F}
+\newcommand{\E}{\mathbb E}
+\newcommand{\Prob}{\mathbb P}
+\newcommand{\ind}{\mathbf 1}
+\newcommand{\dd}{\Delta}
+\newtheorem{mainthm}{Theorem}
+\renewcommand{\themainthm}{\Alph{mainthm}}
+\newtheorem*{labelthm}{Theorem A$'$}
+\newtheorem{lemma}{Lemma}[section]
+\newtheorem{corollary}{Corollary}[section]
+\newtheorem*{b2thm}{Theorem (B2)}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+\title[Covering arrays with a fixed column excess]{Projective rank constructions and excess bounds for covering arrays with a fixed column excess}
+\author{[AUTHOR]}
+\date{6 December 2026 --- internal draft; not for submission}
+\keywords{covering arrays, finite fields, projective line, symbol cuts, formal verification}
+\begin{document}
+\begin{abstract}
+For a covering array of strength $t$ with $k$ columns over an alphabet of size $q$, write $\Delta(t,k,q)=\CAN(t,k,q)-q^t$ for the excess over the elementary projection bound.
+Let $s$ be a prime power, $q=s+1$, and $k=t+r$ with $r\geq1$. A family of linear maps from $\F_s^2$ to $\F_s^{t+2r-1}$ defines a covering array by selecting exactly those projective symbol words whose image vectors are linearly dependent. Averaging over the maps gives an explicit finite product bound on its size, and a surjective labelling extends the construction to alphabets of size at least $s+1$.
+For $r\geq2$, $q\geq2$ and $t\geq2q-2$, a symbol-cut and projection-counting argument gives $(2q^2-q+1)\Delta(t,t+r,q)\geq q^t(q-1)$.
+Together these estimates give $\Delta(t,t+r,q)=\Theta_r(q^{t-1})$ for fixed $r\geq2$ along $q=s+1$, uniformly in $t\geq2q-2$; a bounded gap from $q-1$ to a prime power gives the same order with constants depending on the gap bound. We also give a lower bound for the excess of every array in the rank class and discuss the case $t=q-1$, $k=q+2$.
+The universal projective covering property and the two finite estimates underlying the order result have Lean formalizations. This document is an internal synthesis for review.
+% Beleg A: RangAllgemein.lean ra1, ra2; RangBruecke.lean isCoveringArray_rankLoss, exists_coveringArray; R3OrderChain.lean lowerBound, upperBound, upperBoundExplicit.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA3/RA4; IDEEN_FABLE.md RL/RG; respective Gegenlese files; FERNZIEL.md R2/R3.
+\end{abstract}
+\maketitle
+
+\section{Introduction}
+A covering array is a finite collection of words with the property that every prescribed tuple on any given set of $t$ coordinates occurs in at least one word. It is the simultaneous requirement on all choices of the coordinates, rather than a single surjective projection, that makes the minimization of the number of rows difficult. The number of rows cannot be less than $q^t$, since a single projection must realize $q^t$ different tuples. Our subject is the excess beyond this bound, in the regime in which the number of columns is only a fixed amount larger than the strength.
+% Beleg B: FERNZIEL.md, question and R3/R4; definitions also Challenge.lean.
+
+The Bush bound is a natural point of reference for arrays attaining the elementary projection bound. Over a finite field, the familiar Reed--Solomon/Bush construction uses polynomial evaluations, with the projective line supplying evaluation positions. In the range of strengths in which that construction applies, the width $q+1$ is a useful benchmark for the alphabet of size $q$. The discussion in \cite{CKRS,BaiAffine} describes this starting point and constructions extending it. Here the dimension and the alphabet are arranged differently: projective points are the symbols in each coordinate, not the positions of the coordinates. In particular, the field has size $s$ while the projective alphabet has size $s+1$; the number of positions need not be bounded by that alphabet size.
+% Beleg B (context): FERNZIEL.md R3; NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.1 and 6.2.
+\todo{T01. Supply an exact statement, parameter range, and primary bibliographic reference for the Bush bound before external circulation. The permitted literature reports refer to the Bush starting point but do not supply a complete primary citation with all hypotheses.}
+
+We use the notation
+\begin{equation}\label{eq:excess-intro}
+  \Delta(t,k,q)=\CAN(t,k,q)-q^t,
+  \qquad k=t+r.
+\end{equation}
+There are two distinct issues. One is to construct arrays at small excess; the other is to derive constraints that apply to every covering array independently of its construction. These issues can be treated separately. The upper bound below comes from a dimension deficit in a linear map and a count of independent vectors over a finite field. The lower bound comes from counting repeated projections and the uncovered points of a symbol slice. In particular it uses no field structure on the alphabet.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA1--RA3; R3_DIAGONALE.md D1/D2 and B2 prose chain.
+
+For clarity, the principal finite bounds are recorded here. Put
+\begin{equation}\label{eq:p-intro}
+ p(s,t,r)=1-\prod_{h=r}^{t+2r-1}(1-s^{-h}).
+\end{equation}
+The rank construction yields
+\begin{equation}\label{eq:upper-intro}
+ \CAN(t,t+r,q)\leq \left\lfloor q^{t+r}p(s,t,r)\right\rfloor
+ \quad (s\leq q-1\text{ a prime power}).
+\end{equation}
+The case $q=s+1$ has a direct projective formulation. In the remaining cases the same product arises by giving projective symbols more than one label. The lower estimate is
+\begin{equation}\label{eq:lower-intro}
+ \Delta(t,t+r,q)\geq q^t\frac{q-1}{2q^2-q+1}
+ \quad(q\geq2,\ r\geq2,\ t\geq 2q-2).
+\end{equation}
+For a fixed $r\geq2$ and $q=s+1$, the coefficient of $q^{t-1}$ in the lower estimate tends to $1/2$, and the explicit upper estimate obtained from \eqref{eq:upper-intro} is $(r+1+O_r(1/q))q^{t-1}$. These are estimates for the minimum number of rows, not just for a typical choice of matrices. Their constants do not depend on $t$.
+% Beleg A: RangBruecke.lean exists_coveringArray; R3OrderChain.lean lowerBound, upperBoundExplicit.
+% Beleg B: IDEEN_FABLE.md RL; R3_RANG_ALLGEMEIN.md RA3; R3_RANG_GEGENLESE_CLAUDE.md Zusatz.
+
+The paper also distinguishes the size of a particular constructed array from the minimum over all arrays. Every rank array in our class contains entire coordinate lines arising from rank loss after one coordinate is deleted. Those lines force an excess of at least $(q-1)q^{t-2}$ when $t\geq2$. This gives a limitation on the class even in parameter ranges where the unrestricted minimum is not determined to that order. A relevant example is the odd-alphabet family $t=q-1$, $k=q+2$. Here the available general lower bound is of order $q^{t-2}$, whereas the rank construction on suitable alphabet sequences gives an upper bound of order $q^{t-1}$.
+% Beleg B: IDEEN_FABLE.md RG and RL-R2; IDEEN_FABLE_GEGENLESE_CLAUDE.md; FERNZIEL.md R2-K.
+
+Sections 2 and 3 set out the conventions and the rank construction. Section 4 develops the lower bound, including the combinatorial inequality on which it rests. Section 5 describes the obstruction intrinsic to the rank class, and Section 6 specializes the upper bounds to the family with three free positions. Section 7 compares the mechanisms with the literature examined in the internal review, Section 8 specifies the scope of the formal verification, and Section 9 records the open questions. No priority claim is made.
+
+\section{Preliminaries}
+Let $Q$ be a set of $q\geq2$ symbols. A $\CA(N;t,k,q)$, where $0\leq t\leq k$, is a sequence of $N$ words of $Q^k$ such that for every $F\subseteq\{1,\ldots,k\}$ of size $t$ and every assignment $a\in Q^F$ there is a row agreeing with $a$ on $F$. Repeated rows are allowed, and $N$ counts row indices. We denote the least possible $N$ by $\CAN(t,k,q)$. For $t=0$ the condition is that at least one row exists. Thus $\CAN(0,k,q)=1$.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA1; b2-symbolschnitt-t-t2-q.md Glied 0; Challenge.lean IsCoveringArray.
+
+The condition for a fixed $F$ can be viewed geometrically: each coordinate face obtained by fixing the $t$ coordinates in $F$ and leaving the other $k-t$ coordinates free must meet the array. For $k=t+2$ these are two-dimensional coordinate faces. In the set formulation, a covering array is simply a subset of $Q^k$ meeting all such faces. Deleting all but one copy of each row does not destroy any of the projection witnesses, so taking the minimum over sets or over sequences gives the same number. In the lower-bound argument it will nevertheless be useful to count indices; the distinction will be made explicitly.
+% Beleg B: R3_DIAGONALE.md D1; b2-symbolschnitt-t-t2-q.md Glieder 0/3.
+
+% Beleg B: b2-symbolschnitt-t-t2-q.md Glied 1 (projection excess).
+\begin{lemma}[Projection excess]\label{lem:projection}
+Let $A$ be a $\CA(N;t,k,q)$ and $F$ a fixed set of $t$ columns. If $m_{F,a}$ denotes the number of row indices realizing $a\in Q^F$, then
+\begin{equation}\label{eq:projection}
+  m_{F,a}\geq1,\qquad \sum_{a\in Q^F}(m_{F,a}-1)=N-q^t\geq0.
+\end{equation}
+In any ordering of the rows, exactly $N-q^t$ indices are not the earliest occurrence of their $F$-tuple.
+\end{lemma}
+\begin{proof}
+The defining property makes every multiplicity positive. The multiplicities sum to $N$, and there are exactly $q^t$ possible assignments. In the chosen order, precisely one index realizes the earliest occurrence of each assignment, and the remaining indices are counted by the sum in \eqref{eq:projection}.
+\end{proof}
+
+For the rank construction, let $s\geq2$ be a prime power and $K=\F_s$. The projective line $\PG(1,s)$ consists of the one-dimensional subspaces of $K^2$. There are $(s^2-1)/(s-1)=s+1$ such subspaces. For each point $b$ choose a nonzero representative $u_b$. These may, for example, be chosen as $(1,a)$ for $a\in K$ together with $(0,1)$ for the remaining point. Every nonzero vector of $K^2$ is a nonzero scalar multiple of exactly one of these representatives.
+% Beleg A: RangBruecke.lean card_lines, exists_smul_rep_eq; B: R3_RANG_ALLGEMEIN.md RA1.
+
+For $t\geq0$ and $r\geq1$ let
+\begin{equation}\label{eq:params}
+   n=t+r,\qquad D=t+2r-1=n+r-1.
+\end{equation}
+Thus $D\geq n$ and, after quotienting a $t$-dimensional subspace of $K^D$, the remaining dimension is $2r-1$. The product in \eqref{eq:p-intro} has $n$ factors. We use $s$ only for a field size, except where an explicitly different notation is introduced for the B2 argument. In particular no field of order $q=s+1$ is needed.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA1/RA2.
+
+\section{The rank construction}
+For each $i\in\{1,\ldots,n\}$ choose a linear map $T_i:K^2\to K^D$. Write $T=(T_1,\ldots,T_n)$ and set
+\begin{equation}\label{eq:rank-array}
+ A_T=\{b\in\PG(1,s)^n:
+      \rk_K(T_1u_{b_1},\ldots,T_nu_{b_n})<n\}.
+\end{equation}
+Rescaling any representative by a nonzero scalar leaves the rank unchanged. The set therefore depends on the projective points and the maps, not on the choice of representatives. Each word in the set is counted once.
+% Beleg A: RangAllgemein.lean linearIndependent_rep_iff; B: R3_RANG_ALLGEMEIN.md RA1.
+
+% Beleg A: RangAllgemein.lean ra1, ra2; RangBruecke.lean isCoveringArray_rankLoss, exists_coveringArray; R3OrderChain.lean upperBound. Prose: R3_RANG_ALLGEMEIN.md RA1/RA2; R3_RANG_GEGENLESE_CLAUDE.md.
+\begin{mainthm}[Rank construction]\label{thm:rank}
+Let $s$ be a prime power, $q=s+1$, $t\geq0$, $r\geq1$, and let $n,D$ be given by \eqref{eq:params}. For every choice of linear maps $T_i:K^2\to K^D$, the set $A_T$ in \eqref{eq:rank-array} is a covering array of strength $t$ on $n$ columns. There exists a choice of these maps for which
+\begin{equation}\label{eq:rank-bound}
+ |A_T|\leq \left\lfloor q^n p(s,t,r)\right\rfloor.
+\end{equation}
+In particular the right-hand side is an upper bound on $\CAN(t,t+r,q)$.
+\end{mainthm}
+
+\begin{proof}[Proof of the covering property]
+Fix a set $F$ of $t$ coordinates and a prescribed projective symbol $b_i$ at each $i\in F$. Let $I$ be the complement, so that $|I|=r$, and define
+\[
+ W=\operatorname{span}_K\{T_i u_{b_i}:i\in F\}\subseteq K^D.
+\]
+We consider the dimension of $W$.
+
+If $\dim W<t$, adjoining any $r$ free vectors can give rank at most $\dim W+r<t+r=n$. In this case every completion of the prescribed tuple is in $A_T$.
+
+Suppose $\dim W=t$. The quotient $V=K^D/W$ has dimension $2r-1$. For $i\in I$ let $\overline T_i:K^2\to V$ be the composition of $T_i$ with the quotient map. If some $\overline T_i$ has a nonzero kernel, choose $0\ne x\in\ker\overline T_i$ and take $b_i$ to be the projective point $Kx$. Its representative has image in $W$, so the other $r-1$ free coordinates can increase the rank by at most $r-1$. The resulting rank is less than $n$, regardless of the choice of those remaining symbols.
+
+It remains to consider the case where every $\overline T_i$ is injective. Consider the linear map
+\[
+ L:\bigoplus_{i\in I}K^2\longrightarrow V,
+ \qquad (x_i)_{i\in I}\longmapsto\sum_{i\in I}\overline T_i(x_i).
+\]
+The domain has dimension $2r$, while the codomain has dimension $2r-1$. Choose a nonzero element $(x_i)$ of its kernel. If $x_i\ne0$, take the projective symbol $b_i=Kx_i$ and write $x_i=\lambda_i u_{b_i}$ with $\lambda_i\ne0$. If $x_i=0$, take any projective symbol and set $\lambda_i=0$. These choices give
+\begin{equation}\label{eq:relation-quot}
+ \sum_{i\in I}\lambda_i\overline T_i(u_{b_i})=0,
+ \qquad (\lambda_i)_{i\in I}\ne0.
+\end{equation}
+The sum of the corresponding vectors in $K^D$ lies in $W$. Expressing it in the span of the prescribed image vectors gives a linear relation on all $n$ image vectors. At least one of the free coefficients is nonzero, so the relation is nontrivial. Thus this completion also has rank less than $n$.
+
+In every case the face determined by the prescribed symbols meets $A_T$. The argument imposes no restrictions on the maps beyond linearity, and the fixed coordinate set and its assignment were arbitrary. Hence $A_T$ has strength $t$.
+\end{proof}
+
+\begin{proof}[Proof of the size bound]
+Choose the maps $T_i$ independently and uniformly from the finite space of linear maps $\operatorname{Hom}_K(K^2,K^D)$. Fix a word $b\in\PG(1,s)^n$. For each $i$, the evaluation at $u_{b_i}$ is a surjective linear map
+\[
+ \operatorname{Hom}_K(K^2,K^D)\longrightarrow K^D,
+ \qquad T_i\longmapsto T_i(u_{b_i}).
+\]
+Indeed a nonzero vector can be extended to a basis of $K^2$, and its image can be assigned arbitrarily. Each fibre has $s^D$ elements, since the image of the other basis vector is free. Consequently the $n$ vectors $T_i(u_{b_i})$ are independent uniform random vectors in $K^D$; the uniform distribution includes zero.
+
+If $j$ vectors have already been chosen and are linearly independent, their span contains $s^j$ elements. The conditional probability that the next vector increases the rank is therefore $1-s^{j-D}$. Multiplying these conditional probabilities, and using $D-n+1=r$, gives
+\begin{align}
+ \Prob\bigl(\rk(T_i u_{b_i})_{i=1}^n=n\bigr)
+ &=\prod_{j=0}^{n-1}(1-s^{j-D})\notag\\
+ &=\prod_{h=r}^{t+2r-1}(1-s^{-h}).\label{eq:prob-independent}
+\end{align}
+For every fixed word the probability of membership of $A_T$ is therefore $p(s,t,r)$. By linearity of expectation,
+\begin{equation}\label{eq:mean}
+ \E_T |A_T|=\sum_{b\in\PG(1,s)^n}\Prob(b\in A_T)
+          =q^n p(s,t,r).
+\end{equation}
+Some choice of $T$ in the finite sample space has size at most this mean. Because $|A_T|$ is an integer, \eqref{eq:rank-bound} follows. All choices of $T$ produce covering arrays by the covering property already established.
+\end{proof}
+
+The probabilistic argument concerns independence of the image vectors for a \emph{fixed word}, not independence of the membership events for different words. The latter events can share maps, and no independence assumption about them is required in \eqref{eq:mean}. The conclusion gives existence separately for each parameter triple $(s,t,r)$. It does not specify an efficient procedure to find maps attaining the estimate. The case $t=0$ is included: the sole face prescribed by the empty assignment contains at least one word of $A_T$. The argument for $r=1$ also applies without modification.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA1/RA2, remarks on quantifiers and boundary cases.
+
+\subsection{Surjective labellings}
+The projective alphabet restriction can be relaxed without changing the rank-loss test. Given an alphabet $Q$ of size $q\geq s+1$, choose a surjection
+\[
+ \pi:Q\longrightarrow\PG(1,s).
+\]
+We use the same letter $\pi$ for the map on words obtained by applying it coordinatewise. Define the labelled rank array by
+\begin{equation}\label{eq:label-array}
+ A_T^\pi=\{a\in Q^n:\pi(a)\in A_T\}.
+\end{equation}
+In particular, the entire preimage of a projective word in $A_T$ is included; this is not a procedure that chooses just one label for each occurrence of a point. When $q=s+1$, a bijective labelling simply identifies the two alphabets.
+% Beleg B: IDEEN_FABLE.md section 3.1 RL; IDEEN_FABLE_GEGENLESE_CLAUDE.md.
+
+% Beleg B: IDEEN_FABLE.md RL, IDEEN_FABLE_GEGENLESE_CLAUDE.md. Size component A in RangAllgemein.lean ra2_general/ra2; labelled covering bridge not separately formalized in listed files.
+\begin{labelthm}\label{thm:label}
+Let $q\geq3$, $t\geq0$, $r\geq1$ be integers, and let $s\leq q-1$ be a prime power. For every surjection $\pi$ as above and every $T$, the array $A_T^\pi$ has strength $t$. There exists $T$ such that
+\begin{equation}\label{eq:label-bound}
+ |A_T^\pi|\leq\lfloor q^{t+r}p(s,t,r)\rfloor.
+\end{equation}
+In particular $\CAN(t,t+r,q)$ is at most the right-hand side.
+\end{labelthm}
+\begin{proof}
+Fix an assignment $a_i\in Q$ at the positions $i\in F$, with $|F|=t$. Theorem~\ref{thm:rank} provides a projective word $b\in A_T$ satisfying $b_i=\pi(a_i)$ for all $i\in F$. For each position $i\notin F$, choose any element of the nonempty fibre $\pi^{-1}(b_i)$. Keeping the prescribed labels on $F$, this gives a completion $a$ with $\pi(a)=b$, hence $a\in A_T^\pi$.
+
+For the size estimate, fix a word $a\in Q^n$ and choose the maps independently and uniformly as in the proof of Theorem~\ref{thm:rank}. Each $u_{\pi(a_i)}$ is nonzero, so the same evaluation argument applies to the family of image vectors. It is immaterial whether labels at two different positions map to the same point, because the maps at those positions are independently chosen. Thus
+\[
+ \Prob(a\in A_T^\pi)=p(s,t,r),\qquad
+ \E_T|A_T^\pi|=q^n p(s,t,r).
+\]
+A choice of size no larger than the mean exists, and integrality gives \eqref{eq:label-bound}.
+\end{proof}
+
+\subsection{An explicit bound}
+% Beleg A (finite inequality): R3OrderChain.lean upperBoundExplicit, explicit_of_rank; B (asymptotics): R3_RANG_ALLGEMEIN.md RA3/RA3a; R3_RANG_GEGENLESE_CLAUDE.md.
+\begin{corollary}\label{cor:explicit}
+Under the hypotheses of Theorem~\ref{thm:rank},
+\begin{equation}\label{eq:explicit}
+ 0\leq\Delta(t,t+r,s+1)
+ \leq q^t\left[\left(1+\frac1s\right)^r\frac{s}{s-1}-1\right].
+\end{equation}
+For every fixed $r\geq1$, as $q=s+1\to\infty$,
+\begin{equation}\label{eq:upper-asym}
+ \Delta(t,t+r,q)\leq (r+1+O_r(q^{-1}))q^{t-1},
+\end{equation}
+uniformly for all integers $t\geq0$.
+\end{corollary}
+\begin{proof}
+The product inequality $1-\prod_h(1-a_h)\leq\sum_h a_h$ for $0\leq a_h\leq1$, applied to the factors in \eqref{eq:p-intro}, gives
+\begin{align}
+ p(s,t,r)&\leq\sum_{h=r}^D s^{-h}
+ =s^{-r}\frac{1-s^{-n}}{1-s^{-1}}
+ \leq s^{-r}\frac{s}{s-1}.\label{eq:geom}
+\end{align}
+Theorem~\ref{thm:rank} and Lemma~\ref{lem:projection} give
+\[
+ 0\leq\Delta(t,t+r,q)\leq q^n p(s,t,r)-q^t.
+\]
+Inserting \eqref{eq:geom} and using $q/s=1+1/s$ yields \eqref{eq:explicit}. The finite factor $1-s^{-n}$ can also be retained, giving the intermediate bound
+\[
+ \Delta(t,t+r,q)\leq q^t\left[\left(1+\frac1s\right)^r
+                    \frac{s}{s-1}(1-s^{-n})-1\right].
+\]
+For fixed $r$, the binomial expansion and the expansion of $s/(s-1)$ yield
+\[
+ \left(1+\frac1s\right)^r\frac{s}{s-1}
+ =1+\frac{r+1}{s}+O_r(s^{-2}).
+\]
+Since $1/s=1/q+O(q^{-2})$, this is $1+(r+1)/q+O_r(q^{-2})$. The expression being expanded does not depend on $t$; therefore the resulting bound is uniform in $t$.
+\end{proof}
+
+The explicit estimate is an inequality for the minimum excess, not an assertion that the minimum equals the expression in brackets. Also the subscript $r$ in the error term is essential: the expansion in \eqref{eq:upper-asym} is for fixed $r$ and does not give a constant uniform over unbounded $r$.
+% Beleg B: R3_RANG_ALLGEMEIN.md RA3 and R3_RANG_GEGENLESE_CLAUDE.md.
+
+\section{Lower bound}
+The lower bound rests on a finite inequality for arrays with two free coordinates. We reproduce the projection and incidence argument, so that the derivation of the asymptotic order does not depend on a black-box numerical bound. Throughout this section no algebraic structure on $Q$ is assumed.
+
+\subsection{The B2 inequality}
+To avoid overloading the rank notation, in this subsection put
+\[
+ u=t+1,\qquad \sigma=q-1,\qquad J=\binom u2,
+ \qquad \mathcal D=q^t\sigma(u-q).
+\]
+For any integer $z\geq0$, write
+\[
+ \rho(z)=z\bmod\sigma,\qquad P(z)=\rho(z)(\sigma-\rho(z)),
+ \qquad G(z)=(qJ-u\sigma)z-JP(z).
+\]
+% Beleg A: Solution.lean b2_bound, lhsB2_strictMonoOn (via B2Chain); Challenge.lean lhsB2, dB2; prose b2-symbolschnitt-t-t2-q.md Glieder 0--11. Renaming n,s,r,D to u,sigma,rho,mathcal D.
+\begin{b2thm}\label{thm:b2}
+Let $t\geq q\geq2$, and let $A$ be any $\CA(N;t,t+2,q)$. Then $x=N-q^t\geq0$ and, with $y=\lfloor x/q\rfloor$,
+\begin{equation}\label{eq:b2}
+ q\bigl[tx+(qJ-u\sigma)y-J\rho(y)(\sigma-\rho(y))\bigr]
+ \geq \mathcal D.
+\end{equation}
+The expression $tx+G(\lfloor x/q\rfloor)$ is strictly increasing on the nonnegative integers $x$.
+\end{b2thm}
+
+\subsubsection*{Monotonicity and the hole estimate}
+For the following intermediate calculation let $u-1\geq q$. At a step $z\mapsto z+1$, with $v=\rho(z)$, one has
+\[
+ P(z+1)-P(z)=(v+1)(\sigma-v-1)-v(\sigma-v)
+               =\sigma-2v-1\leq \sigma-1.
+\]
+This remains true when the residue wraps from $\sigma-1$ to zero, since the product at $v+1=\sigma$ is zero. It includes $\sigma=1$. Consequently
+\begin{equation}\label{eq:Gmono}
+ G(z+1)-G(z)\geq qJ-u\sigma-J(\sigma-1)
+             =2J-u\sigma=u(u-q)\geq u.
+\end{equation}
+The floor $\lfloor x/q\rfloor$ is unchanged or increases by one at a step in $x$, so $tx+G(\lfloor x/q\rfloor)$ grows by at least $t>0$. This proves the claimed monotonicity.
+% Beleg A: Solution.lean lhsB2_strictMonoOn; b2-symbolschnitt-t-t2-q.md Glied 2.
+
+We now establish the auxiliary estimate needed in the symbol slice. Consider, temporarily, an arbitrary $\CA(M;u-2,u,q)$, where $u-1\geq q$. Let $U\subseteq Q^u$ be its set of distinct words and define $e=M-q^{u-2}$. The Hamming distance between two words is the number of coordinates in which they differ. Let $H$ count the words of $Q^u$ at Hamming distance greater than one from every word of $U$. In other words, $H$ is the number of holes outside the union of closed radius-one Hamming balls about the rows.
+% Beleg A via B2Chain as used by Solution.lean; prose b2-symbolschnitt-t-t2-q.md Glieder 0,3--8.
+
+% Beleg A via B2Chain and Solution.lean b2_bound; prose b2-symbolschnitt-t-t2-q.md Glied 8 (equation (2)).
+\begin{lemma}[Hole estimate]\label{lem:holes}
+For the above array, including the possibility of repeated rows,
+\begin{equation}\label{eq:holes}
+ H\leq q^u-(1+u\sigma)M+J[qe-P(e)].
+\end{equation}
+\end{lemma}
+\begin{proof}
+We initially assume that the rows are all distinct, so $|U|=M$.
+An axis-parallel line in $Q^u$ is given by varying one coordinate and holding all the others fixed. Let $c_g$ be the number of rows on a line $g$. Call a line occupied if $c_g>0$, and put
+\[
+ L=\sum_{g:\,c_g>0}(c_g-1),\qquad
+ d(w)=|\{g:w\in g,\ c_g>0\}|.
+\]
+Here $L\geq0$. The number of occupied lines is $uM-L$: each row lies on precisely one line of each of the $u$ directions, so $\sum_{g:c_g>0}c_g=uM$. Counting the incidences between points of the cube and occupied lines gives $\sum_{w\in Q^u}d(w)=q(uM-L)$. At a row word $w\in U$, one has $d(w)=u$. It follows that
+\begin{equation}\label{eq:incidence}
+ \sum_{w\notin U}d(w)=q(uM-L)-uM.
+\end{equation}
+
+A point is contained in the union of radius-one balls if and only if it is on some occupied line. For every integer $d\geq0$, $\ind_{d>0}\geq d-\binom d2$. Applying this pointwise to the points outside $U$ yields
+\begin{align}
+ H&=q^u-M-\sum_{w\notin U}\ind_{d(w)>0}\notag\\
+ &\leq q^u-(1+u\sigma)M+qL+\sum_{w\notin U}\binom{d(w)}2.
+ \label{eq:linecount}
+\end{align}
+In particular, the coefficient of $L$ in this upper estimate is positive.
+
+We evaluate the sum of crossings by grouping pairs of line directions. A coordinate two-face $F$ is specified by its pair of free coordinates, called its orientation, and by the values of the other $u-2$ coordinates. Let $m_F$ be the number of rows in $F$, and let $a_F,b_F$ be the numbers of distinct values occurring in its two free coordinates, respectively. By the covering property $m_F\geq1$.
+
+Through each point there is at most one line of each direction. Thus each pair of distinct occupied lines through a point outside $U$ specifies one orientation and one face of that orientation. Within a fixed face, the lines of the two free directions through a point remain entirely inside that face. The occupied lines in the two directions are indexed by the values occurring in the opposite coordinates. They meet at exactly $a_F b_F$ distinct points, of which $m_F$ are row words. It is at this step that the assumption of distinct rows is used: it makes the number of row words equal to the number of row indices. We obtain the exact count
+\begin{equation}\label{eq:crossing}
+ \sum_{w\notin U}\binom{d(w)}2=\sum_F(a_Fb_F-m_F),
+\end{equation}
+where the sum ranges over every orientation and every face. The summands count crossings of occupied lines, not pairs of rows.
+
+In a face with $m_F$ rows the excesses of the line occupancies, counted in its two free directions, sum to $(m_F-a_F)+(m_F-b_F)$. A fixed occupied line is counted in exactly $u-1$ two-faces, corresponding to the choice of a second free coordinate. Summing this identity gives
+\begin{equation}\label{eq:lineexcess}
+ \sum_F(2m_F-a_F-b_F)=(u-1)L\geq qL,
+\end{equation}
+where $u-1\geq q$ and $L\geq0$ are used for the inequality. Substituting \eqref{eq:crossing} and \eqref{eq:lineexcess} into \eqref{eq:linecount} gives
+\begin{equation}\label{eq:facebound}
+ H\leq q^u-(1+u\sigma)M+
+       \sum_F\bigl[(a_F-1)(b_F-1)+m_F-1\bigr].
+\end{equation}
+The point and line counts leading to this estimate have not been asserted for arrays with repeated rows.
+
+To bound the face sum, fix one orientation and set $z_F=m_F-1\geq0$ for its faces. Those faces partition the words, and in particular the $M$ rows, so
+\[
+ \sum_{F\ \mathrm{of\ this\ orientation}}z_F=e.
+\]
+Because $a_F,b_F\leq\min(m_F,q)$,
+\[
+ (a_F-1)(b_F-1)\leq\min(z_F,\sigma)^2.
+\]
+We claim that the sum of these truncated squares in the fixed orientation is at most $\sigma e-P(e)$. For this, split every $z_F$ into full parts of size $\sigma$ and, if necessary, one positive remainder. The sum of the parts is $e$, and the sum of their squares is at least the sum of the truncated squares: for $z_F\geq\sigma$ one of the full parts alone already gives $\sigma^2$, and for $z_F<\sigma$ its square is unchanged.
+
+If two positive parts $v_1\leq v_2$ are both strictly smaller than $\sigma$, replace them by $v_1-1,v_2+1$ and omit a zero part if it arises. The sum is unchanged, and the sum of squares increases by $2(v_2-v_1)+2>0$. Since every part is at most $\sigma$, their sum of squares is bounded by $\sigma e$, so this operation terminates. The final parts are all full except possibly one. Hence, with $\rho(e)=e\bmod\sigma$, the final sum of squares is
+\[
+ \left\lfloor\frac{e}{\sigma}\right\rfloor\sigma^2+\rho(e)^2
+ =\sigma e-\rho(e)(\sigma-\rho(e))=\sigma e-P(e).
+\]
+This also covers $e=0$ and $\sigma=1$. The sum in \eqref{eq:facebound} over this orientation is consequently at most $(\sigma+1)e-P(e)=qe-P(e)$. There are $J$ orientations. This proves \eqref{eq:holes} for distinct rows.
+
+For arbitrary row multiplicities, delete repeated copies and denote the resulting number of rows by $M'$. The reduced array still covers, so $e'=M'-q^{u-2}\geq0$, and $e'\leq e$. Its holes are unchanged. The right-hand side of \eqref{eq:holes}, written as a function of $e$, is
+\[
+ q^u-(1+u\sigma)q^{u-2}+G(e)-e.
+\]
+By \eqref{eq:Gmono} this expression increases by at least $u-1>0$ when $e$ increases by one. Thus the estimate at $e'$ implies the estimate at $e$. This transfers the final hole estimate, not the intermediate incidence identity for repeated rows.
+\end{proof}
+
+\subsubsection*{The symbol cut and the projection budget}
+\begin{proof}[Completion of the proof of B2]
+Return to the array $A$ of length $t+2$. Lemma~\ref{lem:projection} gives $x=N-q^t\geq0$. Fix any column $c$ and choose a least frequent symbol $\alpha$ in this column. The rows containing $\alpha$ there, with column $c$ deleted, form a covering array of strength $t-1=u-2$ on the $u=t+1$ remaining columns. Indeed, any prescribed tuple on $t-1$ remaining columns, together with $\alpha$ on $c$, is witnessed by a row of the original array. Let $M$ be the size of this slice. Its covering property and the choice of $\alpha$ give
+\begin{equation}\label{eq:sliceM}
+ q^{t-1}\leq M\leq\lfloor N/q\rfloor,
+ \qquad M=q^{t-1}+e,\qquad 0\leq e\leq y=\lfloor x/q\rfloor.
+\end{equation}
+Let $H$ be the hole count for the slice as in Lemma~\ref{lem:holes}.
+
+We count the rows outside the slice that can be charged to repeated tuples in projections of the original array. Let $R$ be the set of its remaining $u$ columns. For each $j\in R$, use the projection on
+\[
+  F_j=R\setminus\{j\},\qquad |F_j|=t.
+\]
+Order the original array with the slice rows before every other row, preserving some fixed order inside each group. Process the indices outside the slice in that order. Write $w\in Q^R$ for the remaining word of the current row.
+
+If $w$ is at distance at most one from a slice word, there is a position $j$ such that their projections on $F_j$ coincide. Choose one such $j$, using any fixed ordering to make the choice unique. Charge the current row index to the projection $F_j$. A slice witness occurs earlier in the ordering, so the index is not the earliest occurrence of its projected tuple.
+
+If instead $w$ is a hole of the slice, leave the earliest outside-slice occurrence of this entire word uncharged. At every later occurrence of the same hole word charge the current index to the projection $F_{j_0}$ for one fixed $j_0\in R$. The earlier occurrence of $w$ witnesses the same tuple in that projection. This is again a non-earliest occurrence of the tuple. There are at most $H$ uncharged indices, since there is at most one uncharged index for each hole word.
+
+Each outside-slice index has received at most one charge. For a fixed $j\in R$, Lemma~\ref{lem:projection} applied to the original array shows that there are exactly $x$ indices that are not the earliest occurrence of their $F_j$-tuple. No other indices were charged to $F_j$. We conclude that
+\begin{equation}\label{eq:charge}
+ N-M-H\leq ux.
+\end{equation}
+The budget counts row indices, so it remains valid when row words repeat. The minimal-frequency choice of $\alpha$ was needed in \eqref{eq:sliceM}, but not in this charging argument.
+
+Since $u-1=t\geq q$, we may apply the hole estimate \eqref{eq:holes} to the slice. Replacing $H$ in \eqref{eq:charge} by its upper bound decreases the left-hand side and gives
+\[
+ N+u\sigma M-q^u-J[qe-P(e)]\leq ux.
+\]
+Substituting $N=q^t+x$ and $M=q^{t-1}+e$ and collecting the variable terms on the right, we get
+\begin{equation}\label{eq:before-b2}
+ q^t+u\sigma q^{t-1}-q^u
+       \leq (u-1)x+(qJ-u\sigma)e-JP(e).
+\end{equation}
+The left-hand side is $q^{t-1}(q+u\sigma-q^2)=q^{t-1}\sigma(u-q)=\mathcal D/q$, while the right-hand side is $tx+G(e)$. By \eqref{eq:Gmono} and \eqref{eq:sliceM}, $G(e)\leq G(y)$. Thus $tx+G(y)\geq \mathcal D/q$, which is precisely \eqref{eq:b2}. The monotonicity was established above.
+\end{proof}
+% Beleg A: Solution.lean b2_bound; b2-symbolschnitt-t-t2-q.md Glieder 9--11 (and Glied 3 for duplicates).
+
+\subsection{A uniform bound on the diagonal and beyond}
+% Beleg A: R3OrderChain.lean lowerBound, lower_base, lower_all, cov_comp, cov_slice; R3_DIAGONALE.md D1/D2 (prose).
+\begin{mainthm}\label{thm:lower}
+Let $q\geq2$, $r\geq2$ and $t\geq2q-2$ be integers. Then
+\begin{equation}\label{eq:lower}
+ (2q^2-q+1)\Delta(t,t+r,q)\geq q^t(q-1).
+\end{equation}
+More generally, the inequality holds with $N-q^t$ in place of $\Delta(t,t+r,q)$ for every $\CA(N;t,t+r,q)$, even when rows repeat.
+\end{mainthm}
+\begin{proof}
+We derive the bound in three steps.
+
+\emph{The base strength.} For a diagonal array $\CA(N;t,t+2,q)$ at $t\geq q$, write $x=N-q^t$ and use the B2 notation. Since $qJ-u\sigma>0$ for $u\geq q+1$, the floor $y$ in \eqref{eq:b2} may be replaced by $x/q$ for an upper bound on the left-hand side. Also the remainder term is nonpositive and can be dropped. We get
+\[
+ q^t\sigma(u-q)\leq (qt+qJ-u\sigma)x=(qJ+u-q)x,
+\]
+where $qt-u(q-1)=u-q$. Equivalently,
+\begin{equation}\label{eq:linear-b2}
+ \frac{x}{q^t}\geq f_q(t):=\frac{(q-1)(u-q)}{q\binom u2+u-q}.
+\end{equation}
+In particular take $t_0=2q-2$, which satisfies $t_0\geq q$ for every $q\geq2$. With $u=2q-1$, we have $\binom u2=(2q-1)(q-1)$ and $u-q=q-1$. The denominator in \eqref{eq:linear-b2} becomes $(q-1)(2q^2-q+1)$. We obtain
+\begin{equation}\label{eq:base}
+ \Delta(t_0,t_0+2,q)\geq q^{t_0}\frac{q-1}{2q^2-q+1}.
+\end{equation}
+The exact linear estimate $f_q(t)$ is maximized at $t=2q-2$ and $t=2q-1$ among integers $t\geq q$. Indeed, setting $D_0=2q^2-q+1$, the polynomial identity
+\[
+ q\binom u2+u-q-(u-q)D_0
+  =\frac q2\bigl(u-(2q-1)\bigr)(u-2q)
+\]
+has nonnegative right-hand side for integral $u$; equality occurs exactly at the two indicated values of $u$. Thus the choice $t_0=2q-2$ realizes the maximal linear bound. This observation concerns the unrounded linear estimate, not the optimization of the exact B2 inequality.
+% Beleg B: R3_DIAGONALE.md D2 (maximizers); A: R3OrderChain.lean lower_base (base inequality).
+
+\emph{Continuation by symbol cuts.} Let $N_t=\CAN(t,t+2,q)$ and $d_t=N_t-q^t$. Fix a column in an optimal array and split its row indices by the $q$ possible symbols in that column. Deleting the fixed column from each slice yields $q$ covering arrays of strength $t-1$ and length $t+1$. The row counts of these slices sum to $N_t$, so for every $t\geq1$
+\begin{equation}\label{eq:monotone}
+ N_t\geq qN_{t-1},\qquad d_t\geq qd_{t-1},\qquad
+ \frac{d_t}{q^t}\geq\frac{d_{t-1}}{q^{t-1}}.
+\end{equation}
+Applying this inequality repeatedly from $t_0$ to $t\geq t_0$ and using \eqref{eq:base} gives
+\[
+ d_t\geq q^{t-t_0}d_{t_0}\geq q^t\frac{q-1}{2q^2-q+1}.
+\]
+
+\emph{Additional columns.} Any covering array of strength $t$ on $t+r$ columns with $r\geq2$ remains a covering array of strength $t$ when restricted to any $t+2$ columns. Therefore $N\geq N_t$ for such an array, and in particular $\Delta(t,t+r,q)\geq d_t$. Combining this with the last estimate proves \eqref{eq:lower} and the assertion for every array.
+\end{proof}
+
+\subsection{The order of the excess}
+% Beleg A: R3OrderChain.lean lowerBound and upperBoundExplicit (finite bounds); B: R3_RANG_GEGENLESE_CLAUDE.md Zusatz, IDEEN_FABLE_GEGENLESE_CLAUDE.md Allgemein (R3/R4); R3_RANG_ALLGEMEIN.md RA3a.
+\begin{corollary}[Order for fixed column excess]\label{cor:order}
+Fix $r\geq2$. Along the sequence of alphabets $q=s+1$ with $s$ a prime power, as $q\to\infty$,
+\begin{equation}\label{eq:order}
+ \Delta(t,t+r,q)=\Theta_r(q^{t-1})
+ \qquad\text{uniformly for integers }t\geq2q-2.
+\end{equation}
+More generally, if $s\leq q-1$ is a prime power and the gap $g=q-1-s$ is bounded by a fixed $G_0$, the same estimate holds with constants permitted to depend on $r$ and $G_0$.
+\end{corollary}
+\begin{proof}
+Theorem~\ref{thm:lower} and Corollary~\ref{cor:explicit} show, for $q=s+1$, that
+\[
+ q^t\frac{q-1}{2q^2-q+1}
+ \leq\Delta(t,t+r,q)\leq(r+1+O_r(q^{-1}))q^{t-1}.
+\]
+After division by $q^{t-1}$ the lower coefficient $q(q-1)/(2q^2-q+1)$ tends to $1/2$. Both coefficients are independent of $t$. This proves \eqref{eq:order} with the stated uniformity.
+
+For the bounded-gap extension, the labelled bound \eqref{eq:label-bound} and the same geometric sum \eqref{eq:geom} give the corresponding estimate with $q/s$ in place of $1+1/s$:
+\[
+ \Delta(t,t+r,q)\leq q^t\left[\left(1+\frac{g+1}{s}\right)^r\frac{s}{s-1}-1\right].
+\]
+With $r$ and a bound on $g$ fixed, the binomial and geometric estimates used in Corollary~\ref{cor:explicit} give a bracket of order $O_{r,G_0}(1/q)$. The unrestricted lower bound is unchanged. This is the bounded-gap conclusion.
+\end{proof}
+The uniformity here concerns $q\to\infty$ and all $t$ in the indicated range, not a simultaneous limit with unrestricted growing $r$ or growing gap. The range $t\geq2q-2$ is part of the conclusion; in particular this argument does not assert the same order at $t=q$ or $t=q-1$.
+% Beleg B: R3_RANG_GEGENLESE_CLAUDE.md Zusatz; FERNZIEL.md R3/R4; IDEEN_FABLE_GEGENLESE_CLAUDE.md.
+
+% Beleg B: R3_DIAGONALE.md D1; K3D_KOPPLUNG.md K3D-3; FERNZIEL.md R3 (accepted). Mention only, no K3D proof.
+\begin{remark}[Diagonal limit]\label{rem:gamma}
+For fixed $q$, the monotonicity in \eqref{eq:monotone} gives a nondecreasing normalized diagonal excess. The words of coordinate sum zero in $\mathbb Z/q\mathbb Z$ form a covering array of strength $t$ on $t+2$ columns with $q^{t+1}$ rows: after fixing $t$ coordinates, one remaining coordinate can be chosen freely and the other is determined. Hence $0\leq d_t/q^t\leq q-1$, and the finite limit
+\[
+ \gamma(q)=\lim_{t\to\infty}\frac{\Delta(t,t+2,q)}{q^t}
+\]
+exists. A separate three-dimensional coupling argument recorded in the source gives
+\[
+ \liminf_{q\to\infty}q\gamma(q)\geq\frac{121}{120},
+ \qquad\text{or equivalently}\qquad
+ \gamma(q)\geq\frac{121/120-o(1)}q.
+\]
+We mention this estimate for the limit only; its proof and the other diagonal constructions are not included here. It must not be interpreted as a bound with this coefficient at a specified finite strength such as $t=q$.
+\end{remark}
+
+\section{Limits of the rank class}
+For a general covering array the only requirement is that each prescribed tuple has a witness. In contrast, the rank construction includes every word satisfying its dependence test. This distinction enforces additional rows. We prove the resulting limitation for the complete rank-loss sets, including the labelled sets of \eqref{eq:label-array}.
+
+% Beleg B: IDEEN_FABLE.md section 3.2 RG(a)--(c), IDEEN_FABLE_GEGENLESE_CLAUDE.md (RG accepted). Only (a),(b) needed for the asserted class bound.
+\begin{mainthm}[Rank-class limitation]\label{thm:class}
+Let $s$ be a prime power, $q\geq s+1$, $t\geq2$, and $r\geq1$. Let $T$ and $\pi$ be as in Theorem A$'$, and put $A=A_T^\pi$. Then
+\begin{equation}\label{eq:class}
+ |A|-q^t\geq(q-1)q^{t-2}.
+\end{equation}
+In particular this holds for $A_T$ when $q=s+1$.
+\end{mainthm}
+\begin{proof}
+For a fixed column $j\in\{1,\ldots,n\}$, let $B_j$ consist of the words on the other $n-1$ columns for which the associated $n-1$ image vectors are linearly dependent:
+\[
+ B_j=\{b\in Q^{[n]\setminus\{j\}}:
+          \rk_K(T_i u_{\pi(b_i)})_{i\ne j}<n-1\}.
+\]
+The parameters of this shortened rank-loss set are
+\[
+ t'=t-2,\qquad r'=r+1,\qquad
+ n'=t'+r'=n-1,
+ \qquad t'+2r'-1=t+2r-1=D.
+\]
+In particular the ambient dimension has not changed. The maps indexed by $i\ne j$ and the same surjective labelling therefore fall under the covering property of Theorem A$'$. It follows that $B_j$ is a covering array of strength $t-2$, whence
+\begin{equation}\label{eq:Bj}
+ |B_j|\geq\CAN(t-2,n-1,q)\geq q^{t-2}.
+\end{equation}
+This remains true for $t=2$, when the assertion is that $B_j$ is nonempty.
+
+For every $b\in B_j$, adjoining the vector at column $j$ leaves a dependent family: a dependence among the other vectors can be extended by a zero coefficient at $j$. Thus all $q$ words obtained from $b$ by choosing an arbitrary symbol at position $j$ belong to $A$. They form an entire coordinate line $\ell_b$ in direction $j$. The lines for distinct $b\in B_j$ are disjoint.
+
+Choose any $t$-set $F$ of columns not containing $j$; such a set exists because $r\geq1$. Partition the words of $A$ into the $q^t$ cells indexed by their assignments on $F$. All cells are nonempty because $A$ covers. Each line $\ell_b$ lies in one of these cells since its sole free coordinate is not in $F$. If a cell contains $m\geq1$ of the disjoint lines, it contains at least $qm$ words, and its contribution to the excess is at least
+\[
+ qm-1\geq(q-1)m.
+\]
+Cells with no such lines contribute a nonnegative amount. Summing over the cells gives
+\[
+ |A|-q^t\geq(q-1)|B_j|\geq(q-1)q^{t-2}.
+\]
+In fact the inequality holds with $\max_j|B_j|$ in place of $q^{t-2}$, since $j$ was arbitrary.
+\end{proof}
+
+The left side of \eqref{eq:class} is the excess of the chosen array, not necessarily $\Delta(t,t+r,q)$. The proof uses the entire rank-loss set, and the conclusion is not asserted for arbitrary subsets that happen to cover. It is also not a general lower bound on $\CAN$: an array obtained by another construction need not contain the coordinate lines counted here.
+% Beleg B: IDEEN_FABLE.md RG(b), IDEEN_FABLE_GEGENLESE_CLAUDE.md; clarification of FERNZIEL.md shorthand.
+
+When $q=s+1$ and $r$ is fixed, the class bound and the existence estimate from Section 3 together put the minimum excess \emph{within the rank class} between $(1-1/q)q^{t-1}$ and $(r+1+O_r(1/q))q^{t-1}$ for $t\geq2$. With a bounded label gap, the upper coefficient is instead bounded in terms of $r$ and the gap bound. In particular a construction with excess $o(q^{t-1})$ in that range cannot be the full rank-loss construction considered here. This conclusion about the class is logically separate from the unrestricted lower bound in Theorem~\ref{thm:lower}.
+% Beleg B: IDEEN_FABLE.md RG (conclusion for the class); RA3 and RL; IDEEN_FABLE_GEGENLESE_CLAUDE.md. No assertion about a pruned subset or the unrestricted minimum.
+
+\section{Application to \texorpdfstring{$k=q+2$, $t=q-1$}{k=q+2, t=q-1}}
+Consider now an odd alphabet size $q\geq3$ and put $t=q-1$, $r=3$, $n=q+2$. This gives three free coordinates rather than the two of the diagonal B2 argument. The rank construction applies with $D=t+5=q+4$.
+
+% Beleg B: R3_RANG_ALLGEMEIN.md RA4; R3_RANG_GEGENLESE_CLAUDE.md; IDEEN_FABLE.md RL-R2 and its Gegenlese (corrected gap expansion). FERNZIEL.md R2.
+\begin{corollary}[Two alphabet sequences]\label{cor:R2}
+For $q=2^h+1$ with $h\geq1$,
+\begin{equation}\label{eq:R2power}
+ \Delta(q-1,q+2,q)\leq(4+O(q^{-1}))q^{q-2}.
+\end{equation}
+For $q=p+2$, where $p$ is an odd prime,
+\begin{equation}\label{eq:R2prime}
+ \Delta(q-1,q+2,q)\leq(7+o(1))q^{q-2}
+ \qquad(p\to\infty).
+\end{equation}
+\end{corollary}
+\begin{proof}
+For $q=2^h+1$ take $s=2^h$ and apply \eqref{eq:upper-asym} with $r=3$ and $t=q-1$. The error estimate is uniform in $t$, so this substitution is legitimate.
+
+For the other sequence, more generally let $s$ be the largest prime power not exceeding $q-1$, put $g=q-1-s$, and let $y=(g+1)/s$. Then $q=s(1+y)$. Applying Theorem A$'$ and the union bound \eqref{eq:geom} at $r=3$ gives the finite inequality
+\begin{equation}\label{eq:gap-R2}
+ \Delta(q-1,q+2,q)\leq q^t\left[(1+y)^3\frac{s}{s-1}-1\right].
+\end{equation}
+The linear part of the expansion of the bracket is $3y+1/(s-1)=(3g+4)/s+O(s^{-2})$. More explicitly, $(1+y)^3=1+3y+3y^2+y^3$ and $s/(s-1)=1+1/(s-1)$. The other terms contribute a relative error $O((g+1)/s)$ to $(3g+4)/s$ when $y\leq1$, as in the source estimate for the largest prime power. Since $q/s=1+y$, the resulting bound is
+\begin{equation}\label{eq:gap-relative}
+ \Delta(q-1,q+2,q)\leq
+ (1+O((g+1)/q))(3g+4)q^{t-1}.
+\end{equation}
+In particular, when $g=o(\sqrt q)$ this implies an upper bound of the form $(3g+4+o(1))q^{t-1}$. The additive error is not asserted to be $o(1)$ for arbitrary $g=o(q)$.
+
+For $q=p+2$ with $p$ an odd prime, $p$ itself is an admissible prime power below $q-1$, so $g\leq1$. Thus $3g+4\leq7$, and \eqref{eq:gap-relative} proves \eqref{eq:R2prime} because $t-1=q-2$.
+\end{proof}
+
+For comparison, the general lower estimate recorded for odd $q$ in the internal project (R2-K) is
+\begin{equation}\label{eq:R2lower}
+ \Delta(q-1,q+2,q)\geq (1-o(1))q^{t-2}
+                      =(1-o(1))q^{q-3}.
+\end{equation}
+% Beleg B: FERNZIEL.md R2-K; stated only, proof excluded by AUFTRAG_MANUSKRIPT_R3R4.md.
+We do not reproduce the proof of this estimate here. The powers in \eqref{eq:R2lower} and \eqref{eq:R2power} differ by one. The rank-class lower bound in Theorem~\ref{thm:class} does not fill the gap, since it is not an estimate for every covering array. It explains instead why the same rank construction cannot achieve an excess smaller than order $q^{t-1}$ in this regime.
+
+\section{Related work}
+The literature discussion below is restricted to the two internal comparison reports. The reports consulted the stated passages in the primary texts when available, rather than checking every proof in every paper. We distinguish similarities of method from the precise finite bound \eqref{eq:rank-bound}. In particular, we do not make a claim about chronological priority or about an exhaustive search of all publications.
+% Source: NEUHEIT_ABNAHME_CLAUDE.md; NEUHEIT_VOLLTEXT_CHATGPT.md sections 0,7--10.
+
+\subsection{Projective alphabets and covering perfect hash families}
+Chateauneuf, Colbourn and Kreher \cite{CCK} use the projective line and the sharply three-transitive action of $\operatorname{PGL}(2,Q)$ in their construction for strength three. The projective line can therefore already serve as an alphabet in a covering-array construction. In the passages reviewed (Theorem 2.1 of the authors' preprint), the mechanism is orbit development from representatives of equality patterns, with fusion of symbols as needed. It is distinct from selecting a word when a family of vectors, one chosen from each projective coordinate block, is dependent.
+
+Sarkar and Colbourn \cite{SC} also use a projective group on an alphabet of size one more than a prime power. Their Theorem 8, examined in the arXiv text, improves the asymptotic constant for a logarithmic dependence on the number of columns. It uses orbit probabilities and the local lemma, with the short orbits treated separately. The regime of fixed strength and growing column number is different from the fixed column excess considered here.
+
+Linear independence is also central to covering perfect hash families and to constructions from linear feedback shift register sequences. In the reviewed article of Raaphorst, Moura and Stevens \cite{RMS}, independent column sets in one of two blocks ensure strength-three coverage. Bai's Singer-cycle construction \cite{BaiSinger}, examined in version 2, constructs two-row covering perfect hash families with independent chosen column sets in at least one of the rows, followed by expansion over the field. In both comparisons, linear independence ensures surjectivity of field evaluations. Here, in contrast, it is dependence of the complete family of image vectors that selects a row for the covering array. The reviewed texts do not give the finite product bound in Theorem~\ref{thm:rank} for the projective-coordinate construction.
+% Source: NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.2,3,4,6.1; NEUHEIT_ABNAHME_CLAUDE.md.
+
+\subsection{Quotient arguments and hypercube problems}
+The work of Ellis, Ivan and Leader on daisies and hypercubes \cite{EIL,EILSmall} is closely related in its use of finite-dimensional vector spaces. In the passages examined, sets are selected according to independence of vectors, a quotient by the span of a fixed core is used, and the count of independent vectors produces factors of the form $1-Q^{-j}$. Their hypercube applications concern binary subsets or layers. The shared ingredients are therefore substantive: dimension, quotients, finite-field directions and the product count. The distinction is that our selected words have one symbol from each of $n$ projective blocks; they are not unrestricted subsets of a vector set.
+
+Alon \cite{Alon} connects erasure list-decodable codes with Tur\'an-type hypercube questions. The passages identified in the literature comparison use binary vector spaces, independence and probabilistic column matrices, making the projection viewpoint relevant to the present problem. The comparison does not identify a statement for the projective alphabet $q=s+1$ with target dimension $t+2r-1$ and the corresponding covering-array estimate. These differences concern the mathematical objects and parameter ranges, not simply differences of notation.
+
+For $q=3$, Li and Hao \cite{LiHao} study vertex Tur\'an densities in ternary cubes. The internal review of their full text found that the density for excluding the entire two-dimensional coordinate face is not determined there. This is relevant to the diagonal limit of Remark~\ref{rem:gamma}, but it is not a source for the quantitative limit estimate used in that remark. In the rank-metric direction, Bonini, Borello and Byrne \cite{BBB} relate saturating systems to sum-rank covering codes. Their notion of coverage is a metric-radius or representation condition; it does not coincide with surjectivity on prescribed coordinate sets in a covering array.
+% Source: NEUHEIT_VOLLTEXT_CHATGPT.md sections 2 and 7.1; NEUHEIT_ABNAHME_CLAUDE.md A5 (Li--Hao full text).
+
+\subsection{Constructions beyond the polynomial-evaluation benchmark}
+Colbourn, K\'eri, Rivas Soriano and Schlage-Puchta \cite{CKRS} use polynomial evaluations and added rows in the vicinity of the Reed--Solomon/Bush construction. The comparison report examined Lemma 3.3, where the width is tied to the field order $Q$ through $Q+2$; the resulting recursion is not the rank-loss test of Section 3. Bai \cite{BaiAffine} studies affine-plane polychromatic colourings with projective evaluation positions. In the relevant range the bounds have the form $Q^t+(Q-c)Q^{t-1}$, with $c$ the number of colours available in the construction. Again $Q$ is the field order of the polynomial evaluation alphabet. Here the projective points are the symbols, the ambient dimension is $t+2r-1$, and the product in \eqref{eq:p-intro} is independent of any colouring parameter.
+
+Our internal comparison reports did not locate Theorem~\ref{thm:rank}, with its complete finite parameter range and product estimate, in the examined passages. This observation is limited to the recorded sources and access conditions. It does not settle the literature status of the various corollaries, the labelled extension, the rank-class limitation, or the full lower-bound package independently.
+% Source: NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.1,6.2,8--9; NEUHEIT_ABNAHME_CLAUDE.md.
+
+\subsection{Access limits of the literature comparison}
+The original text of Tang and Woo \cite{TW} (1983), the second 1984 paper of Tang and Chen \cite{TClinear} on linear codes, and the original paper of Akers \cite{Akers} on linear sums in exhaustive testing were not available to the project in full text. Their contents are not used in any proof. The internal comparison identifies Akers, rather than Tang and Chen, as the author of the 1987 linear-sums paper. Bai's separate two-block manuscript \cite{BaiTwo} and version 1 of the Singer manuscript were not obtained as primary full texts in the reported comparison.
+\todo{T02. Obtain and inspect the unread primary texts, especially Tang--Chen (1984b) for the rank/linear-code comparison; check Tang--Woo, Akers, Bai's two-block manuscript and Singer v1, and complete the citation-chain/database comparison before any priority or submission assessment.}
+% Source: NEUHEIT_ABNAHME_CLAUDE.md, correction and open items; NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.2--1.3,5.1--5.2,7.2,10. The later correction supersedes the older mistaken attribution.
+
+\section{Formal verification}
+The Lean files are in the \texttt{Can464} directory of the target \texttt{can-464} in the repository \texttt{Justus42/open-conjecture-targets}. The formal statements are phrased in terms of arrays and their row counts, without introducing a function for the minimum $\CAN$. This suffices for upper bounds by existence and for lower bounds by universal quantification. The following description is based on the source files and the repository's recorded acceptance reports.
+
+\subsection{Rank-loss covering and averaging}
+\texttt{RangAllgemein.lean} contains the theorem \texttt{linearIndependent\_rep\_iff}, showing invariance under nonzero scaling of the representatives, and \texttt{ra1}, which is stated over an arbitrary field in representative form. The latter fixes $t$ nonzero vectors and completes the remaining positions by nonzero vectors with dependent images. It uses a single kernel argument on the space $K^F\times(K^2)^I$ of dimension $t+2r$ mapping into dimension $t+2r-1$. This differs in presentation from the quotient case distinction in our prose proof, but expresses the same dimension deficit. The file also has a negative control for the enlarged target dimension at $t=0,r=1$.
+
+The averaging statements \texttt{card\_linearIndependent\_eval}, \texttt{ra2\_general} and \texttt{ra2} count the maps with independent evaluation vectors and then double-count incidences between words and maps. If $N$ denotes the cardinality of a selected rank-loss set, the bound is stated without rational division:
+\begin{equation}\label{eq:formal-upper}
+ N s^{Dn}+q^n\prod_{j=0}^{n-1}(s^D-s^j)\leq q^n s^{Dn}.
+\end{equation}
+Here $j<n\leq D$, so the natural-number subtractions do not truncate. Division by the positive number $s^{Dn}$ is the bound in Theorem~\ref{thm:rank} before taking the floor. The counting theorem is more general than a projective alphabet: it permits any finite symbol type with a family of nonzero representatives. The universal labelled covering property, however, requires the surjectivity argument of Theorem A$'$; it is not a separate theorem of the supplied formal bridge.
+% Beleg A: RangAllgemein.lean ra1, ra2_general, ra2; R3_RANG_LEAN_ABNAHME_CLAUDE.md. B for labelled covering: IDEEN_FABLE.md RL.
+
+\texttt{RangBruecke.lean} supplies the projective cardinality theorem \texttt{card\_lines} and nonzero scalar-representative lemmas. Its covering property is \texttt{isCoveringArray\_rankLoss}. The theorem \texttt{exists\_coveringArray} combines that property with the average size estimate. Its predicate is defined on a set of words. The positive and negative controls for this predicate check the full set and the empty set, respectively, in their stated domains.
+% Beleg A: RangBruecke.lean; R3_RANG_LEAN_ABNAHME_CLAUDE.md Nachtrag.
+
+\subsection{B2 and the order estimates}
+\begin{sloppypar}
+The original target statements of \texttt{Challenge.lean} use row-indexed arrays $\mathrm{Fin}\,N\to\mathrm{Fin}\,k\to\mathrm{Fin}\,q$. Its declaration of \texttt{b2\_bound} is intentionally left with a \texttt{sorry}; it is not a formal justification for the lower bound. The corresponding theorem in \texttt{Solution.lean}, in the namespace \texttt{Can464.Solution}, derives the statement from \texttt{B2.b2\_bound\_of\_glieder} in the imported \texttt{B2Chain.lean}. The solution also proves monotonicity of the integer expression and checks equality of the statement types with those of the challenge. The dependency relevant here is on the solution theorem, not the unfinished declaration in the challenge.
+
+The file \texttt{R3OrderChallenge.lean} gives proposition-valued declarations \texttt{LowerBound}, \texttt{UpperBound} and \texttt{UpperBoundExplicit}. Their proofs are in \texttt{R3OrderChain.lean} under the namespace \texttt{Can464.R3Order}. Specifically:
+\begin{itemize}
+\item \texttt{lowerBound} (L1) uses \texttt{cov\_comp} for column deletion, \texttt{cov\_slice} for the symbol cut, \texttt{lower\_base} for the linear B2 estimate at $t=2q-2$, and \texttt{lower\_all} for induction. The bound is stated in the integers and applies to arrays with repeated rows.
+\item \texttt{upperBound} (L2) transfers \texttt{RangBruecke.exists\_coveringArray} to the row-indexed predicate by enumerating the finite set of words and relabelling the projective points bijectively with $\mathrm{Fin}\,q$. It states \eqref{eq:formal-upper}.
+\item \texttt{upperBoundExplicit} (L3) takes the same existence bound and derives the rational inequality of Corollary~\ref{cor:explicit}; \texttt{one\_sub\_sum\_le\_prod} is the product inequality and \texttt{explicit\_of\_rank} performs the explicit estimate.
+\end{itemize}
+The equivalence of the row-indexed predicates is definitional. In particular the upper and lower bounds apply to the same notion of a covering array after this transfer.
+% Beleg A: Challenge.lean; Solution.lean b2_bound; R3OrderChallenge.lean; R3OrderChain.lean isCoveringArray_iff, lowerBound, upperBound, upperBoundExplicit; R3_ORDNUNG_LEAN_ABNAHME_CLAUDE.md.
+
+\end{sloppypar}
+\subsection{Axioms and scope}
+According to the repository acceptance of PRs 62 and 63, the representative and projective-bridge proofs were checked with the standard axioms (reported CI runs 22--24). The acceptance of PR 64 reports a successful CI run 25 and an inspection of the printed axiom lists of L1, L2 and L3. These lists contain only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; in particular \texttt{sorryAx} is not present for these three theorems. The acceptance report also notes that the workflow printed the lists but did not make their contents an automatic failure criterion. The manuscript preparation has not rerun Lean or independently fetched and inspected these CI logs.
+\todo{T03. For the final reviewed version, pin the exact repository commits and rerun the formal build and axiom checks, including the rank and bridge declarations; retain the resulting logs. The present axiom report is taken from the recorded acceptance, not a local execution.}
+% Beleg A as recorded: R3_RANG_LEAN_ABNAHME_CLAUDE.md; R3_ORDNUNG_LEAN_ABNAHME_CLAUDE.md. CI evidence is reported, not reproduced in this draft.
+
+The finite inequalities L1--L3 are the formalized ingredients of the order statement. The real-variable asymptotic notation, the bounded-gap extension of the order, Theorem A$'$, and Theorem~\ref{thm:class} are presented as prose results with independent readings, not as separate checked formal statements. The R2 lower estimate and the three-dimensional coupling estimate are quoted at their recorded prose evidence level. This distinction is maintained even where a prose argument uses a lemma whose formal analogue is available.
+% Beleg B: R3_RANG_GEGENLESE_CLAUDE.md, IDEEN_FABLE_GEGENLESE_CLAUDE.md, FERNZIEL.md; formal scope as above.
+
+\section{Open problems}
+The bounds leave several questions. We record only the issues already identified in the underlying project sources.
+
+\emph{Constants in the order regime.} The upper and lower estimates determine the exponent of $q$ for fixed $r$ and bounded label gap once $t\geq2q-2$, but do not determine the leading coefficient. In the diagonal limit the coupling estimate in Remark~\ref{rem:gamma} improves the lower coefficient to $121/120$ asymptotically, while the rank upper coefficient for $r=2$, $q=s+1$, is $3+o(1)$. The two limit statements use the indicated alphabet and strength regimes; the coupling estimate does not by itself give the coefficient for all finite $t\geq2q-2$.
+
+\emph{Other alphabets and shorter strengths.} For alphabets without a bounded gap from $q-1$ to a prime power, the labelled finite product still applies, but the stated order corollary gives no bound of order $q^{t-1}$ with a gap-independent constant. The regime $t=q$ on the diagonal and the odd-alphabet regime $t=q-1$, $k=q+2$ are also unresolved at the exponent level by the estimates in this paper.
+
+\emph{Beyond the rank class.} The full rank-loss arrays cannot have excess $o(q^{t-1})$ for $t\geq2$. In the three-free-coordinate regime this class obstruction is stronger than the unrestricted lower estimate, and leaves open whether a different construction could attain a smaller order. The exact best coefficient achievable by the rank class itself is also not determined by the class estimate.
+% Beleg D (open questions as recorded): FERNZIEL.md R2/R3/R4 and section 3; IDEEN_FABLE.md RG, conclusions; R3_RANG_ALLGEMEIN.md RA3/RA4; K3D_KOPPLUNG.md K3D-3.
+
+\section*{Statement on AI use}
+The results, prose arguments and Lean formalizations in this internal draft were developed with AI systems in a project using distinct development and checking sessions. The formalizations were checked in the repository as described in Section 8, and the prose results identified there were subjected to separate AI-based readings. These activities are not a substitute for independent human mathematical peer review; no such review is represented as having taken place. This manuscript is an internal synthesis for review by Claude, with the author attribution deliberately left as a placeholder. It is not a submission or an external communication.
+% Source: AUFTRAG_MANUSKRIPT_R3R4.md; separate acceptance reports cited in comments throughout. No assertion about a human referee.
+
+\begin{thebibliography}{99}
+% Bibliography restricted to entries in NEUHEIT_ABNAHME_CLAUDE.md and NEUHEIT_VOLLTEXT_CHATGPT.md.
+% Access annotations are internal editorial annotations, not claims of complete literature review.
+\bibitem{Akers} Akers, \emph{The use of linear sums in exhaustive testing}, Computers \& Mathematics with Applications (1987); conference version FTCS-15 (1985), 148--153. [Original full text not read; corrected attribution in the acceptance report.]
+\bibitem{Alon} N. Alon, \emph{Erasure list-decodable codes and Tur\'an hypercube problems}, arXiv:2403.16319 (2024). [Full text, relevant passages.]
+\bibitem{BaiAffine} X. Bai, \emph{Covering arrays from line-polychromatic colourings of affine planes}, preprint (30 October 2026), DOI \href{https://doi.org/10.5281/zenodo.23787051}{10.5281/zenodo.23787051}. [Full text via PDF mirror.]
+\bibitem{BaiSinger} X. Bai, \emph{Two-row covering perfect hash families from Singer cycles, and upper bounds for their length}, version 2 (8 November 2026), DOI \href{https://doi.org/10.5281/zenodo.24054350}{10.5281/zenodo.24054350}. [Version 2 full text; version 1 not separately read, DOI 10.5281/zenodo.23787053.]
+\bibitem{BaiTwo} X. Bai, \emph{Two-block covering arrays from elliptic curves and curves of genus two}, preprint (2026). [Primary full text not obtained; title from the Singer paper's bibliography.]
+\bibitem{BBB} M. Bonini, M. Borello and E. Byrne, \emph{The geometry of covering codes in the sum--rank metric}, Designs, Codes and Cryptography \textbf{93} (2025), 2993--3009. DOI \href{https://doi.org/10.1007/s10623-025-01628-6}{10.1007/s10623-025-01628-6}. [HTML full text; exact pages of the cited statements not verified.]
+\bibitem{CCK} M. Chateauneuf, C. J. Colbourn and D. L. Kreher, \emph{Covering arrays of strength three}, Designs, Codes and Cryptography \textbf{16} (1999), 235--242. [Authors' preprint full text.]
+\bibitem{CKRS} C. J. Colbourn, G. K\'eri, P. Rivas Soriano and J.-C. Schlage-Puchta, \emph{Covering and radius-covering arrays: constructions and classification}, Discrete Applied Mathematics \textbf{158} (2010), 1158--1180. [Relevant full-text passages.]
+\bibitem{EIL} D. Ellis, M.-R. Ivan and I. Leader, \emph{Tur\'an densities for daisies and hypercubes}, arXiv:2401.16289 (2024), DOI \href{https://doi.org/10.1112/blms.13171}{10.1112/blms.13171}. [Full text, arXiv and relevant journal passages.]
+\bibitem{EILSmall} D. Ellis, M.-R. Ivan and I. Leader, \emph{Tur\'an densities for small hypercubes}, arXiv:2411.09445 (2024); SIAM Journal on Discrete Mathematics \textbf{39} (2025). [ArXiv full text.]
+\bibitem{LiHao} X.-C. Li and R.-X. Hao, \emph{The vertex Tur\'an density in 3-ary n-cubes} (2022). [Full text read in the later acceptance report; complete journal metadata to be confirmed from that source before external use.]
+\bibitem{RMS} S. Raaphorst, L. Moura and B. Stevens, \emph{A construction for strength-3 covering arrays from linear feedback shift register sequences}, Designs, Codes and Cryptography \textbf{73} (2014), 949--968. DOI \href{https://doi.org/10.1007/s10623-013-9835-2}{10.1007/s10623-013-9835-2}. [HTML full text; exact printed theorem page not verified.]
+\bibitem{SC} K. Sarkar and C. J. Colbourn, \emph{Upper bounds on the size of covering arrays}, SIAM Journal on Discrete Mathematics \textbf{31} (2017), 1277--1293, arXiv:1603.07809. [Full text, arXiv.]
+\bibitem{TClinear} D. T. Tang and C. L. Chen, \emph{Logic test pattern generation using linear codes}, IEEE Transactions on Computers \textbf{C-33} (1984), 845--850. [Original full text not read.]
+\bibitem{TW} D. T. Tang and L. S. Woo, \emph{Exhaustive test pattern generation with constant weight vectors}, IEEE Transactions on Computers \textbf{32} (1983), 1145--1150. DOI \href{https://doi.org/10.1109/TC.1983.1676175}{10.1109/TC.1983.1676175}. [Abstract and metadata only.]
+\end{thebibliography}
+\todo{T04. Complete and normalize bibliographic metadata from the permitted reports or subsequently approved primary sources, particularly Li--Hao, Akers, the two-block manuscript and the exact printed theorem page in Raaphorst--Moura--Stevens. Keep access qualifications until the corresponding texts have been checked.}
+\end{document}
