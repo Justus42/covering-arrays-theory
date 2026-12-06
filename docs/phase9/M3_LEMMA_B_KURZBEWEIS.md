@@ -20,7 +20,7 @@ Sei `A ⊆ F₃³` mit Schichten `X, Y, Z ⊆ F₃²` (`z = 0, 1, 2`), keine Sch
 
 ## Typ S für 15 und 16 Punkte (Idee Dot, Gegenlese Claude 06.12.: trägt, B)
 
-Sei `X` die kleinste Schicht, `A`, `B` die Komplemente der beiden anderen (nicht leer, da keine Schicht voll). Aus Schritt 3 oben: `−(A+B) ⊆ X`. Bei `N = |A| ≤ 16` (Trägergröße) ist `|X| ≤ 5` und `|A| + |B| − 1 = 17 − N + |X| > |X| ≥ |A+B|`.
+Sei `X` die kleinste Schicht, `A`, `B` die Komplemente der beiden anderen (nicht leer, da keine Schicht voll). Aus Schritt 3 oben: `−(A+B) ⊆ X`. Bei Trägergröße `N ≤ 16` ist `|X| ≤ 5` und `|A| + |B| − 1 = 17 − N + |X| > |X| ≥ |A+B|`.
 
 1. Nach Kneser (`|A+B| ≥ |A+H| + |B+H| − |H|`, `H` Stabilisator von `A+B`) ist `H` nicht trivial; `H = F₃²` scheidet aus (`|A+B| = 9 > |X|`). Also `|H| = 3`, `A+B` Vereinigung von Nebenklassen mit `|A+B| ≤ 5`: genau eine affine Gerade `L`. Dann liegen `A` und `B` je in einer Nebenklasse von `H`.
 2. **15 Punkte:** `|Y|, |Z| ≥ 6`, `|X| ≥ |L| = 3` erzwingen `(3, 6, 6)`: `X = −L`, `Y`, `Z` je zwei volle Parallelen zur Richtung `H`. Anzahl: 4 Richtungen · 3 Wahl der Linienschicht · 3 · 3 Nebenklassen = **108**.
