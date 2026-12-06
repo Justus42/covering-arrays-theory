@@ -27,3 +27,5 @@ Alle Werte stimmen exakt mit §3/§4 überein. Rang-Instanzen und Reduktionen ni
 - Die `x`-freie Form `H̄ ≤ (1/2 − ε)q^{t+1}` ist ohne Regime falsch (Rang-Instanzen `q = 5`); sie ist nur als Kleinregime-Form sinnvoll und dann tautologisch.
 - Alle Tabellen-Arrays liegen bei `x/q^{t−1} ≥ 2/3`, also außerhalb des Kleinregimes; über dieses sagen die Daten nichts.
 - Auffällig `q = 7`: zwei Punktierungen mit etwa sechsmal weniger Löchern (Struktur des Coset-Lifts).
+
+**Nachtrag 06.12.:** Die Einschätzung „Daten sprechen nicht dagegen“ war voreilig: An `q ≤ 7` lässt sich ein Wachstum in `q` nicht prüfen. Die Lochschranke ist falsch (Rang-Arrays, Quotient `≈ q/(4e)`; [`R2_LOCH_FABLE_GEGENLESE_CLAUDE.md`](R2_LOCH_FABLE_GEGENLESE_CLAUDE.md)).
