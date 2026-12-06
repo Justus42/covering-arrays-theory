@@ -1,0 +1,125 @@
+% Internal draft, 2026-12-06. Evidence C; no novelty or acceptance claim.
+% Fragment for amsart, following R1_K4_BEWEIS.tex.
+\section{The limit of the profile relaxation}
+\label{sec:r1-method-limit}
+Keep $k=q+2$, $N=q^3+d$ and $A$ as above. For an integer $d\ge0$,
+let $\mathcal M(q,d)$ consist of probability distributions on integer
+row profiles $(e_i,\delta_{ij},m_J)$, indexed by columns, pairs and
+triples. On every profile of positive weight require
+\[
+ \begin{gathered}
+ 0\le e_i,\delta_{ij},m_J\le d,\qquad H+S/2\ge A,\\
+ \delta_{ij}\le\min(e_i,e_j),\qquad m_J\le\min_{ij\subset J}\delta_{ij}.
+ \end{gathered}
+\]
+Use $S,H,R$ as above. For $b>0$ put
+\[
+ P_b=\sum_{i<j}\min(\delta_{ij},b),\qquad h_b=\#\{ij:\delta_{ij}>b\}.
+\]
+The mean budgets are
+\[
+\begin{aligned}
+ \mathbb E S&\le kd(q^2+d)/N,&
+ \mathbb E R&\le2\binom k3 d/N,\\
+ \mathbb E P_b&\le(q+b)\binom k2 d/N,&
+ \mathbb E h_b&\le(1+q/b)\binom k2 d/N.
+\end{aligned}
+\]
+Only these conditions are imposed; a profile need not arise from a
+word in an actual array. Write $d_{\mathcal M}(q)$ for the least
+nonnegative integer $d$ for which this relaxation is feasible.
+
+\medskip\noindent\textbf{Theorem (profile method limit).}
+For odd $q\ge101$, $d_{\mathcal M}(q)>q^{3/2}/3$. For odd
+$q\ge1000001$,
+\[
+ d_{\mathcal M}(q)\le q\lceil4\sqrt q\rceil=(4+o(1))q^{3/2}.
+\]
+Thus the exponent is exact for this model, with a gap between the
+constants $1/3$ and $4$.
+
+\begin{proof}
+Every covering array gives a feasible distribution by choosing a row
+index uniformly and taking its excess profile: the local bounds follow
+from marginalization, the coupling from parity, and the budgets from
+cellwise counting in the preceding proof. In particular
+$d_{\mathcal M}(q)\le\Delta(3,q+2,q)$. Conversely, the truncation,
+weighted triangle bound and opposite-edge injection in that proof use
+only local dominance. Its affine averaging and numerical contradiction
+use only the displayed budgets at $b=2q/3$ and the coupling inequality.
+They therefore give the same strict lower bound for $d_{\mathcal M}(q)$
+(the case $d=0$ is excluded by $A>0$).
+% Lean inputs in preceding proof: K3Fin.weightedTriangle, smallBound;
+% K4.rowLargeBound, row_core, row_score, k4FinBound.
+% The relaxation and its upper witness are prose, not Lean declarations.
+
+For the upper bound put $t=\sqrt q$, $m=\lceil4t\rceil$, $d=qm$.
+Use words with one symbol repeated $L$ times and distinct other symbols,
+where $L$ takes the values
+\[
+ L_0=\lfloor3t/4\rfloor,\qquad L_1=2\lfloor t\rfloor,\qquad
+ L_2=12\lfloor t\rfloor.
+\]
+For $t\ge1000$ these satisfy $3\le L_0<L_1<L_2\le k$ and $k-L_i\le q-1$.
+Conditional on $L$, choose the repeated symbol, its positions and the
+injection of the remaining symbols uniformly. Seek mixing probabilities
+with factorial moments (write $(x)_j=x(x-1)\cdots(x-j+1)$)
+\[
+ \mathbb E(L)_2=(k)_2\frac{q+m}{q^2+m},\qquad
+ \mathbb E(L)_3=(k)_3\frac{1+m}{q^2+m}.
+\]
+To see that they exist and are positive, normalize the two coordinates
+by $t^2,t^3$. Write $(a_i,c_i)=((L_i)_2/t^2,(L_i)_3/t^3)$ and $(U,V)$
+for the normalized right-hand sides. For $t\ge1000$, the following
+rational bounds hold (finite decimals denote exact rationals):
+\[
+\begin{array}{c|cc}
+ i&a_i&c_i\\ \hline
+ 0&[.5,.6]&[0,.5]\\
+ 1&[3,4]&[0,8]\\
+ 2&[140,144]&[1700,1728]
+\end{array}
+\qquad .99<U<1.01,\quad 3.98<V<4.02.
+\]
+Indeed each $(L_i-j)/t$ for $j=0,1,2$ lies between, respectively,
+$.74,1.99,11.98$ and $.75,2,12$. For the moment bounds use
+\[
+ U=\frac{(1+2/q)(1+1/q)(1+m/q)}{1+m/q^2},\quad
+ V=\frac{(1+2/q)(1+1/q)(1+m)/t}{1+m/q^2}.
+\]
+Here $4t\le m<4t+1\le5t$; the two leading factors and the denominator
+are between $1$ and $1.001$, and $1+m/q\le1.005$,
+$4\le(1+m)/t\le4.002$. The displayed boxes follow by multiplication.
+The slopes from vertex $0$ to vertices $1,2$ are respectively less
+than $4$ and greater than $11$, while the slope from vertex $0$ to
+$(U,V)$ is strictly between $4$ and $11$. As $a_0<U<a_1<a_2$, the
+point lies strictly inside the triangle. Its barycentric coordinates
+are the required positive probabilities, rational by the unnormalized
+system.
+
+Multiply the word probabilities by $N$. The constant pair cells have
+mass $q+m$ and the constant triple cells mass $1+m$, by the two
+moments and symmetry. The one-column cells have mass $q^2+m$;
+marginalization and symbol symmetry give mass $q$ to unequal pair
+cells and mass $1$ to every nonconstant triple cell (first two equal
+symbols, then three distinct). Thus the weighted word projections
+have excesses $e_i=m$, $\delta_{ij}=m\mathbf1_{r_i=r_j}$ and
+$m_J=m\mathbf1_{r|_J\text{ constant}}$ on a word $r$.
+They satisfy local dominance and all mean budgets by the same cellwise
+counting as before, now with nonnegative word weights; the excesses
+are still integers. Finally $S=km$ and $H=m\binom L3$. On every type,
+\[
+ H\ge \frac{4t}{6}(.74t)^3
+   =\frac{50653}{187500}q^2>q^2/4>A.
+\]
+This supplies the coupling inequality independently of any counting
+of other rows. The induced profile distribution is feasible.
+\end{proof}
+
+\noindent\emph{Scope.} The witness is not a covering array: even its first
+type has at least $q\binom{k}{L_0}\ge q\binom{k}{3}>N$ positive word
+weights. The model allows fractional weights and does not require common
+realization of comparison rows across triples (in particular on four or more
+columns). It excludes an $\omega(q^{3/2})$ lower bound from these
+model conditions alone, not from all possible methods. It gives no
+upper bound of this order for actual covering arrays.
