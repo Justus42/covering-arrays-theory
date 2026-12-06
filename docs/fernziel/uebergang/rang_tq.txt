@@ -1,0 +1,257 @@
+python3 scripts/fernziel/uebergang/rang_tq.py > docs/fernziel/uebergang/rang_tq.txt
+
+Kern: gcc -O2 -std=c99 -o $SCRATCH/rang_tq_core scripts/fernziel/uebergang/rang_tq_core.c  (Quelle SHA-256 b11b531231d3786d1ee98850a66c90da5804e0ba6d1c3de724b89271086e9a0a)
+Feld: s prim -> mod s; s=4: GF(4) mit x^2+x+1; s=8: GF(8) mit x^3+x+1. u_a=(1,a) (a<s), u_s=(0,1); T_i u = P_i + a R_i bzw. R_i.
+Wortindex: Spalte 0 hoechstwertig (aufsteigender Index = lexikographisch).
+
+====================================================================================================
+AUFGABE 2a: volle Aufzaehlung von Q^n, q in {3,4,5,6} (s=2,3,4,5), n=q+2, Seeds 1..5
+====================================================================================================
+Spalten: q seed | N d d/q^(q-1) | unbedeckte 2-Flaechen | C(aussen) C(Flaechen) gleich | Ttot open L open/L (open/L)/(q/2) | K3D-1 open<=120(n-2)L | Lemma geprueft/Verletzungen | volle Linien | Linien ausserhalb mit >=2 A-Punkten | Zeit
+q=3 seed=1 | N=211 d=184 d/q^(q-1)=20.444444 | unbedeckt=0 | C=320 Cface=320 gleich | Ttot=160 open=0 L=5200 open/L=0.000000 (open/L)/(q/2)=0.000000 | K3D-1 ok | Lemma 160/0 | volle Linien=325 | >=2-Linien=0
+q=3 seed=2 | N=103 d=76 d/q^(q-1)=8.444444 | unbedeckt=0 | C=432 Cface=432 gleich | Ttot=376 open=576 L=1848 open/L=0.311688 (open/L)/(q/2)=0.207792 | K3D-1 ok | Lemma 700/0 | volle Linien=109 | >=2-Linien=0
+q=3 seed=3 | N=87 d=60 d/q^(q-1)=6.666667 | unbedeckt=0 | C=360 Cface=360 gleich | Ttot=384 open=576 L=1440 open/L=0.400000 (open/L)/(q/2)=0.266667 | K3D-1 ok | Lemma 780/0 | volle Linien=81 | >=2-Linien=0
+q=3 seed=4 | N=83 d=56 d/q^(q-1)=6.222222 | unbedeckt=0 | C=376 Cface=376 gleich | Ttot=380 open=576 L=1304 open/L=0.441718 (open/L)/(q/2)=0.294479 | K3D-1 ok | Lemma 800/0 | volle Linien=75 | >=2-Linien=0
+q=3 seed=5 | N=163 d=136 d/q^(q-1)=15.111111 | unbedeckt=0 | C=800 Cface=800 gleich | Ttot=400 open=0 L=3280 open/L=0.000000 (open/L)/(q/2)=0.000000 | K3D-1 ok | Lemma 400/0 | volle Linien=205 | >=2-Linien=0
+
+q=4 seed=1 | N=535 d=279 d/q^(q-1)=4.359375 | unbedeckt=0 | C=4323 Cface=4323 gleich | Ttot=6486 open=14088 L=12417 open/L=1.134574 (open/L)/(q/2)=0.567287 | K3D-1 ok | Lemma 21366/0 | volle Linien=262 | >=2-Linien=0
+q=4 seed=2 | N=706 d=450 d/q^(q-1)=7.031250 | unbedeckt=0 | C=5649 Cface=5649 gleich | Ttot=6960 open=16260 L=21351 open/L=0.761557 (open/L)/(q/2)=0.380778 | K3D-1 ok | Lemma 20340/0 | volle Linien=479 | >=2-Linien=0
+q=4 seed=3 | N=613 d=357 d/q^(q-1)=5.578125 | unbedeckt=0 | C=5313 Cface=5313 gleich | Ttot=6774 open=15222 L=16107 open/L=0.945055 (open/L)/(q/2)=0.472527 | K3D-1 ok | Lemma 20898/0 | volle Linien=355 | >=2-Linien=0
+q=4 seed=4 | N=556 d=300 d/q^(q-1)=4.687500 | unbedeckt=0 | C=5109 Cface=5109 gleich | Ttot=6708 open=14640 L=12891 open/L=1.135676 (open/L)/(q/2)=0.567838 | K3D-1 ok | Lemma 21240/0 | volle Linien=275 | >=2-Linien=0
+q=4 seed=5 | N=754 d=498 d/q^(q-1)=7.781250 | unbedeckt=0 | C=5793 Cface=5793 gleich | Ttot=6960 open=16665 L=24087 open/L=0.691867 (open/L)/(q/2)=0.345933 | K3D-1 ok | Lemma 20052/0 | volle Linien=551 | >=2-Linien=0
+
+q=5 seed=1 | N=7337 d=4212 d/q^(q-1)=6.739200 | unbedeckt=0 | C=114860 Cface=114860 gleich | Ttot=133096 open=398692 L=327400 open/L=1.217752 (open/L)/(q/2)=0.487101 | K3D-1 ok | Lemma 495516/0 | volle Linien=3617 | >=2-Linien=0
+q=5 seed=2 | N=5941 d=2816 d/q^(q-1)=4.505600 | unbedeckt=0 | C=84080 Cface=84080 gleich | Ttot=122148 open=335488 L=211600 open/L=1.585482 (open/L)/(q/2)=0.634193 | K3D-1 ok | Lemma 505288/0 | volle Linien=2210 | >=2-Linien=0
+q=5 seed=3 | N=6229 d=3104 d/q^(q-1)=4.966400 | unbedeckt=0 | C=87904 Cface=87904 gleich | Ttot=123772 open=346976 L=238016 open/L=1.457784 (open/L)/(q/2)=0.583114 | K3D-1 ok | Lemma 503272/0 | volle Linien=2532 | >=2-Linien=0
+q=5 seed=4 | N=6333 d=3208 d/q^(q-1)=5.132800 | unbedeckt=0 | C=90272 Cface=90272 gleich | Ttot=124464 open=351760 L=246568 open/L=1.426625 (open/L)/(q/2)=0.570650 | K3D-1 ok | Lemma 502544/0 | volle Linien=2643 | >=2-Linien=0
+q=5 seed=5 | N=5833 d=2708 d/q^(q-1)=4.332800 | unbedeckt=0 | C=80980 Cface=80980 gleich | Ttot=121164 open=328664 L=203360 open/L=1.616168 (open/L)/(q/2)=0.646467 | K3D-1 ok | Lemma 506044/0 | volle Linien=2108 | >=2-Linien=0
+
+q=6 seed=1 | N=81946 d=35290 d/q^(q-1)=4.538323 | unbedeckt=0 | C=1735805 Cface=1735805 gleich | Ttot=2537320 open=8468970 L=4192915 open/L=2.019829 (open/L)/(q/2)=0.673276 | K3D-1 ok | Lemma 12781360/0 | volle Linien=24684 | >=2-Linien=0
+q=6 seed=2 | N=82506 d=35850 d/q^(q-1)=4.610340 | unbedeckt=0 | C=1779975 Cface=1779975 gleich | Ttot=2549040 open=8535435 L=4242825 open/L=2.011734 (open/L)/(q/2)=0.670578 | K3D-1 ok | Lemma 12776880/0 | volle Linien=25040 | >=2-Linien=0
+q=6 seed=3 | N=81896 d=35240 d/q^(q-1)=4.531893 | unbedeckt=0 | C=1748265 Cface=1748265 gleich | Ttot=2538800 open=8468190 L=4172055 open/L=2.029741 (open/L)/(q/2)=0.676580 | K3D-1 ok | Lemma 12781760/0 | volle Linien=24568 | >=2-Linien=0
+q=6 seed=4 | N=80856 d=34200 d/q^(q-1)=4.398148 | unbedeckt=0 | C=1679410 Cface=1679410 gleich | Ttot=2521320 open=8358795 L=4066190 open/L=2.055682 (open/L)/(q/2)=0.685227 | K3D-1 ok | Lemma 12790080/0 | volle Linien=23764 | >=2-Linien=0
+q=6 seed=5 | N=80221 d=33565 d/q^(q-1)=4.316487 | unbedeckt=0 | C=1656255 Cface=1656255 gleich | Ttot=2511520 open=8277600 L=3982665 open/L=2.078407 (open/L)/(q/2)=0.692802 | K3D-1 ok | Lemma 12795160/0 | volle Linien=23244 | >=2-Linien=0
+
+m_F-Histogramme (Wert:Anzahl, nur Werte mit Anzahl>0):
+  q=3 seed=1: 5:80 9:190
+  q=3 seed=2: 1:82 3:66 5:87 9:35
+  q=3 seed=3: 1:96 3:92 5:60 9:22
+  q=3 seed=4: 1:114 3:68 5:70 9:18
+  q=3 seed=5: 3:32 5:152 9:86
+  q=4 seed=1: 1:2812 4:766 7:227 16:35
+  q=4 seed=2: 1:2411 4:971 7:337 16:121
+  q=4 seed=3: 1:2632 4:811 7:337 16:60
+  q=4 seed=4: 1:2741 4:800 7:265 16:34
+  q=4 seed=5: 1:2347 4:943 7:401 16:149
+  q=5 seed=1: 1:50177 5:11359 9:3445 25:644
+  q=5 seed=2: 1:54191 5:9044 9:2150 25:240
+  q=5 seed=3: 1:53443 5:9508 9:2314 25:360
+  q=5 seed=4: 1:53195 5:9554 9:2492 25:384
+  q=5 seed=5: 1:54508 5:8877 9:2025 25:215
+  q=6 seed=1: 1:1148373 6:130956 11:24521 36:2518
+  q=6 seed=2: 1:1146231 6:132324 11:25251 36:2562
+  q=6 seed=3: 1:1148513 6:130696 11:24693 36:2466
+  q=6 seed=4: 1:1151818 6:129165 11:23068 36:2317
+  q=6 seed=5: 1:1154347 6:127018 11:22815 36:2188
+
+D-Histogramme der Aussenpunkte, aufsummiert ueber die Seeds, gegen V*Binomial(n,1/s) (V = Summe der Aussenpunkte):
+  q=3 (V=568):
+    k:                0           1           2           3           4           5
+    beob.:           16          84         136          96         124         112
+    erw.:          17.8        88.8       177.5       177.5        88.8        17.8
+    beob/erw:    0.9014    0.9465    0.7662    0.5408    1.3972    6.3099
+    D-Histogramme je Seed: 0,0,0,0,0,32 | 8,24,24,32,52,0 | 0,24,72,24,36,0 | 8,36,40,40,36,0 | 0,0,0,0,0,80
+    je Seed: beobachtetes max D / Dmax_struct (= max #Spalten b, deren Ebenen T_b(K^2) in einer gemeinsamen Hyperebene liegen; deterministisch D(w) <= Dmax_struct): 5/5 | 4/4 | 4/4 | 4/4 | 5/5
+  q=4 (V=17316):
+    k:                0           1           2           3           4           5           6
+    beob.:         1554        4467        5694        4371        1230           0           0
+    erw.:        1520.2      4560.6      5700.7      3800.5      1425.2       285.0        23.8
+    beob/erw:    1.0222    0.9795    0.9988    1.1501    0.8630    0.0000    0.0000
+    D-Histogramme je Seed: 330,1044,1119,1068,0,0,0 | 279,750,1185,864,312,0,0 | 315,966,1101,798,303,0,0 | 342,954,1311,600,333,0,0 | 288,753,978,1041,282,0,0
+    je Seed: beobachtetes max D / Dmax_struct (= max #Spalten b, deren Ebenen T_b(K^2) in einer gemeinsamen Hyperebene liegen; deterministisch D(w) <= Dmax_struct): 3/3 | 4/4 | 4/4 | 4/4 | 4/4
+  q=5 (V=358952):
+    k:                0           1           2           3           4           5           6           7
+    beob.:        47916      112284      111348       62132       23092        2180           0           0
+    erw.:       47914.3    111800.1    111800.1     62111.1     20703.7      4140.7       460.1        21.9
+    beob/erw:    1.0000    1.0043    0.9960    1.0003    1.1154    0.5265    0.0000    0.0000
+    D-Histogramme je Seed: 9068,20956,20844,11408,6332,2180,0,0 | 9804,22932,23120,12336,3992,0,0,0 | 9640,22668,22120,13008,4460,0,0,0 | 9628,22608,22040,12288,5228,0,0,0 | 9776,23120,23224,13092,3080,0,0,0
+    je Seed: beobachtetes max D / Dmax_struct (= max #Spalten b, deren Ebenen T_b(K^2) in einer gemeinsamen Hyperebene liegen; deterministisch D(w) <= Dmax_struct): 5/5 | 4/4 | 4/4 | 4/4 | 4/4
+  q=6 (V=7990655):
+    k:                0           1           2           3           4           5           6           7           8
+    beob.:      1346370     2693285     2357750     1177600      361835       53815           0           0           0
+    erw.:     1340609.4   2681218.9   2346066.5   1173033.3    366572.9     73314.6      9164.3       654.6        20.5
+    beob/erw:    1.0043    1.0045    1.0050    1.0039    0.9871    0.7340    0.0000    0.0000    0.0000
+    D-Histogramme je Seed: 268890,537995,470695,234270,73975,11845,0,0,0 | 268105,537960,469090,238835,59205,23915,0,0,0 | 269370,537785,470555,238190,63765,18055,0,0,0 | 269570,539065,473395,231455,85275,0,0,0,0 | 270435,540480,474015,234850,79615,0,0,0,0
+    je Seed: beobachtetes max D / Dmax_struct (= max #Spalten b, deren Ebenen T_b(K^2) in einer gemeinsamen Hyperebene liegen; deterministisch D(w) <= Dmax_struct): 5/5 | 5/5 | 5/5 | 4/4 | 4/4
+
+AUFGABE 2b: Symbolschnitte (Spalte c, Symbol alpha; S_alpha in Q^(n-1); e=|S|-q^(n-3); H=#Woerter mit Abstand>=2 zu S;
+  realisierte Loecher h = #{w in A: w_c != alpha, Einschraenkung ist Loch}; nichtisoliert ni = #{w in A: w_c != alpha, Abstand <= 1};
+  B2-Ladeschranke ni <= (n-1) d; theta = Summe ni / (N n (q-1)); 'T_c u_alpha=0' = Schnitte mit Nullbild (dann S = ganz Q^(n-1)).
+  q=3 seed=1: mean e=61.333333 min e=56 mean H=0.000000 mean(H/e) [e>0: 15/15]=0.000000 mean(H/e)/q^3=0.000000 Summe h=0 theta=1.000000 ni<=(n-1)d ok (max ni/((n-1)d)=0.198370) Nullbild-Schnitte=1
+  q=3 seed=2: mean e=25.333333 min e=14 mean H=4.266667 mean(H/e) [e>0: 15/15]=0.229206 mean(H/e)/q^3=0.008489 Summe h=24 theta=0.976699 ni<=(n-1)d ok (max ni/((n-1)d)=0.263158) Nullbild-Schnitte=0
+  q=3 seed=3: mean e=20.000000 min e=12 mean H=1.600000 mean(H/e) [e>0: 15/15]=0.111111 mean(H/e)/q^3=0.004115 Summe h=24 theta=0.972414 ni<=(n-1)d ok (max ni/((n-1)d)=0.258333) Nullbild-Schnitte=0
+  q=3 seed=4: mean e=18.666667 min e=10 mean H=5.066667 mean(H/e) [e>0: 15/15]=0.355556 mean(H/e)/q^3=0.013169 Summe h=36 theta=0.956627 ni<=(n-1)d ok (max ni/((n-1)d)=0.276786) Nullbild-Schnitte=0
+  q=3 seed=5: mean e=45.333333 min e=32 mean H=0.000000 mean(H/e) [e>0: 15/15]=0.000000 mean(H/e)/q^3=0.000000 Summe h=0 theta=1.000000 ni<=(n-1)d ok (max ni/((n-1)d)=0.224265) Nullbild-Schnitte=1
+  q=4 seed=1: mean e=69.750000 min e=45 mean H=126.000000 mean(H/e) [e>0: 24/24]=1.964115 mean(H/e)/q^3=0.030689 Summe h=1044 theta=0.891589 ni<=(n-1)d ok (max ni/((n-1)d)=0.270968) Nullbild-Schnitte=0
+  q=4 seed=2: mean e=112.500000 min e=51 mean H=101.000000 mean(H/e) [e>0: 24/24]=1.183311 mean(H/e)/q^3=0.018489 Summe h=750 theta=0.940982 ni<=(n-1)d ok (max ni/((n-1)d)=0.246667) Nullbild-Schnitte=0
+  q=4 seed=3: mean e=89.250000 min e=51 mean H=119.000000 mean(H/e) [e>0: 24/24]=1.495578 mean(H/e)/q^3=0.023368 Summe h=966 theta=0.912452 ni<=(n-1)d ok (max ni/((n-1)d)=0.253782) Nullbild-Schnitte=0
+  q=4 seed=4: mean e=75.000000 min e=45 mean H=125.250000 mean(H/e) [e>0: 24/24]=1.853466 mean(H/e)/q^3=0.028960 Summe h=954 theta=0.904676 ni<=(n-1)d ok (max ni/((n-1)d)=0.268000) Nullbild-Schnitte=0
+  q=4 seed=5: mean e=124.500000 min e=54 mean H=103.375000 mean(H/e) [e>0: 24/24]=1.096465 mean(H/e)/q^3=0.017132 Summe h=753 theta=0.944518 ni<=(n-1)d ok (max ni/((n-1)d)=0.242169) Nullbild-Schnitte=0
+  q=5 seed=1: mean e=842.400000 min e=560 mean H=2412.342857 mean(H/e) [e>0: 35/35]=3.172080 mean(H/e)/q^3=0.025377 Summe h=20956 theta=0.897993 ni<=(n-1)d ok (max ni/((n-1)d)=0.218898) Nullbild-Schnitte=0
+  q=5 seed=2: mean e=563.200000 min e=444 mean H=2616.000000 mean(H/e) [e>0: 35/35]=4.742862 mean(H/e)/q^3=0.037943 Summe h=22932 theta=0.862144 ni<=(n-1)d ok (max ni/((n-1)d)=0.248816) Nullbild-Schnitte=0
+  q=5 seed=3: mean e=620.800000 min e=452 mean H=2575.657143 mean(H/e) [e>0: 35/35]=4.385499 mean(H/e)/q^3=0.035084 Summe h=22668 theta=0.870032 ni<=(n-1)d ok (max ni/((n-1)d)=0.239905) Nullbild-Schnitte=0
+  q=5 seed=4: mean e=641.600000 min e=444 mean H=2571.542857 mean(H/e) [e>0: 35/35]=4.293222 mean(H/e)/q^3=0.034346 Summe h=22608 theta=0.872505 ni<=(n-1)d ok (max ni/((n-1)d)=0.237323) Nullbild-Schnitte=0
+  q=5 seed=5: mean e=541.600000 min e=452 mean H=2615.771429 mean(H/e) [e>0: 35/35]=5.000016 mean(H/e)/q^3=0.040000 Summe h=23120 theta=0.858441 ni<=(n-1)d ok (max ni/((n-1)d)=0.251108) Nullbild-Schnitte=0
+  q=6 seed=1: mean e=5881.666667 min e=5040 mean H=56023.229167 mean(H/e) [e>0: 48/48]=9.636361 mean(H/e)/q^3=0.044613 Summe h=537995 theta=0.835869 ni<=(n-1)d ok (max ni/((n-1)d)=0.233878) Nullbild-Schnitte=0
+  q=6 seed=2: mean e=5975.000000 min e=5030 mean H=55891.666667 mean(H/e) [e>0: 48/48]=9.500952 mean(H/e)/q^3=0.043986 Summe h=537960 theta=0.836994 ni<=(n-1)d ok (max ni/((n-1)d)=0.232098) Nullbild-Schnitte=0
+  q=6 seed=3: mean e=5873.333333 min e=4930 mean H=56098.854167 mean(H/e) [e>0: 48/48]=9.702771 mean(H/e)/q^3=0.044920 Summe h=537785 theta=0.835833 ni<=(n-1)d ok (max ni/((n-1)d)=0.234150) Nullbild-Schnitte=0
+  q=6 seed=4: mean e=5700.000000 min e=5005 mean H=56158.854167 mean(H/e) [e>0: 48/48]=9.913343 mean(H/e)/q^3=0.045895 Summe h=539065 theta=0.833326 ni<=(n-1)d ok (max ni/((n-1)d)=0.236571) Nullbild-Schnitte=0
+  q=6 seed=5: mean e=5594.166667 min e=4910 mean H=56332.500000 mean(H/e) [e>0: 48/48]=10.130739 mean(H/e)/q^3=0.046902 Summe h=540480 theta=0.831565 ni<=(n-1)d ok (max ni/((n-1)d)=0.239003) Nullbild-Schnitte=0
+
+AUFGABE 2c: Stichprobenmittel (Seeds 1..5) gegen exakte Erwartungswerte (Aufgabe 1); Schnitte: m=n-1=q+1 Spalten.
+  Spalten: Groesse: Mittel / Erwartung = Verhaeltnis
+  q=3 (s=2, n=5, 5 Seeds): N: 129.40 / 100.43 = 1.2884; d: 102.40 / 73.43 = 1.3945; V: 113.60 / 142.57 = 0.7968; Ttot: 340.00 / 356.42 = 0.9539; C: 457.60 / 356.42 = 1.2839; open: 345.60 / 534.63 = 0.6464; L: 2614.40 / 1846.57 = 1.4158
+        Schnitte (75): H: 2.19 / 3.02 = 0.7247; e: 34.13 / 23.72 = 1.4388; mean H / mean e = 0.064063 vs rho*(m=n-1)=E[H]/E[e] = 0.127187; (mean H/mean e)/q^3 = 0.002373 vs 1/(3e)=0.122626; open/L aus Mitteln = 0.132191 vs E[open]/E[L] = 0.289524
+  q=4 (s=3, n=6, 5 Seeds): N: 632.80 / 653.80 = 0.9679; d: 376.80 / 397.80 = 0.9472; V: 3463.20 / 3442.20 = 1.0061; Ttot: 6777.60 / 6884.40 = 0.9845; C: 5237.40 / 5737.00 = 0.9129; open: 15375.00 / 15298.67 = 1.0050; L: 17370.60 / 18130.90 = 0.9581
+        Schnitte (120): H: 114.93 / 113.38 = 1.0137; e: 94.20 / 99.06 = 0.9510; mean H / mean e = 1.220011 vs rho*(m=n-1)=E[H]/E[e] = 1.144559; (mean H/mean e)/q^3 = 0.019063 vs 1/(3e)=0.122626; open/L aus Mitteln = 0.885116 vs E[open]/E[L] = 0.843790
+  q=5 (s=4, n=7, 5 Seeds): N: 6334.60 / 6401.98 = 0.9895; d: 3209.60 / 3276.98 = 0.9794; V: 71790.40 / 71723.02 = 1.0009; Ttot: 124928.80 / 125515.29 = 0.9953; C: 91619.20 / 94136.47 = 0.9733; open: 352316.00 / 353011.76 = 0.9980; L: 245388.80 / 249945.91 = 0.9818
+        Schnitte (175): H: 2558.26 / 2553.07 = 1.0020; e: 641.92 / 655.18 = 0.9798; mean H / mean e = 3.985330 vs rho*(m=n-1)=E[H]/E[e] = 3.896770; (mean H/mean e)/q^3 = 0.031883 vs 1/(3e)=0.122626; open/L aus Mitteln = 1.435746 vs E[open]/E[L] = 1.412353
+  q=6 (s=5, n=8, 5 Seeds): N: 81485.00 / 83281.88 = 0.9784; d: 34829.00 / 36625.88 = 0.9509; V: 1598131.00 / 1596334.12 = 1.0011; Ttot: 2531600.00 / 2554134.59 = 0.9912; C: 1719942.00 / 1787894.21 = 0.9620; open: 8421798.00 / 8581892.21 = 0.9813; L: 4131330.00 / 4365254.32 = 0.9464
+        Schnitte (240): H: 56101.02 / 55795.95 = 1.0055; e: 5804.83 / 6104.18 = 0.9510; mean H / mean e = 9.664536 vs rho*(m=n-1)=E[H]/E[e] = 9.140617; (mean H/mean e)/q^3 = 0.044743 vs 1/(3e)=0.122626; open/L aus Mitteln = 2.038520 vs E[open]/E[L] = 1.965955
+
+====================================================================================================
+AUFGABE 2e (Zusatz): mehr Seeds fuer den Erwartungswert-Vergleich (q=3: Seeds 1..2000, q=4: 1..1000, q=5: 1..200).
+  Je Groesse: Mittel +- Standardfehler | exakte Erwartung | z = (Mittel-E)/SE.  H, e: Mittel ueber alle n*q Schnitte je Seed.
+  Ausserdem: Anteil Seeds mit allen Pruefungen bestanden; Verteilung von Dmax_struct.
+====================================================================================================
+q=3 (s=2, n=5): 2000 Seeds; alle Pruefungen bestanden in 2000/2000 Seeds; Dmax_struct-Verteilung {3: 739, 4: 1138, 5: 123}
+       N:         99.424 +-      0.727 | E =        100.433 | Verh. 0.9900 | z = -1.39
+       C:        357.542 +-      3.042 | E =        356.418 | Verh. 1.0032 | z = +0.37
+    open:        536.421 +-      3.296 | E =        534.626 | Verh. 1.0034 | z = +0.54
+       L:       1815.178 +-     20.438 | E =       1846.571 | Verh. 0.9830 | z = -1.54
+    Ttot:        358.183 +-      0.984 | E =        356.418 | Verh. 1.0050 | z = +1.79
+       H:          3.022 +-      0.041 | E =          3.017 | Verh. 1.0014 | z = +0.10
+       e:         24.141 +-      0.242 | E =         23.723 | Verh. 1.0176 | z = +1.72
+   mean(open)/mean(L) = 0.29552 vs E[open]/E[L] = 0.28952
+q=4 (s=3, n=6): 1000 Seeds; alle Pruefungen bestanden in 1000/1000 Seeds; Dmax_struct-Verteilung {3: 111, 4: 787, 5: 98, 6: 4}
+       N:        651.040 +-      5.275 | E =        653.798 | Verh. 0.9958 | z = -0.52
+       C:       5773.035 +-     73.168 | E =       5737.003 | Verh. 1.0063 | z = +0.49
+    open:      15236.472 +-     54.076 | E =      15298.674 | Verh. 0.9959 | z = -1.15
+       L:      17929.365 +-    257.544 | E =      18130.905 | Verh. 0.9889 | z = -0.78
+    Ttot:       6891.792 +-     18.820 | E =       6884.403 | Verh. 1.0011 | z = +0.39
+       H:        113.868 +-      0.551 | E =        113.375 | Verh. 1.0043 | z = +0.89
+       e:         98.760 +-      1.319 | E =         99.056 | Verh. 0.9970 | z = -0.22
+   mean(open)/mean(L) = 0.84981 vs E[open]/E[L] = 0.84379
+q=5 (s=4, n=7): 200 Seeds; alle Pruefungen bestanden in 200/200 Seeds; Dmax_struct-Verteilung {4: 129, 5: 70, 6: 1}
+       N:       6430.120 +-     87.096 | E =       6401.975 | Verh. 1.0044 | z = +0.32
+       C:      93790.080 +-   1242.337 | E =      94136.470 | Verh. 0.9963 | z = -0.28
+    open:     352594.680 +-   1950.236 | E =     353011.763 | Verh. 0.9988 | z = -0.21
+       L:     253247.520 +-   8374.470 | E =     249945.913 | Verh. 1.0132 | z = +0.39
+    Ttot:     125393.560 +-    398.691 | E =     125515.294 | Verh. 0.9990 | z = -0.31
+       H:       2548.165 +-     13.510 | E =       2553.070 | Verh. 0.9981 | z = -0.36
+       e:        661.024 +-     17.419 | E =        655.176 | Verh. 1.0089 | z = +0.34
+   mean(open)/mean(L) = 1.39229 vs E[open]/E[L] = 1.41235
+
+====================================================================================================
+AUFGABE 2d: Monte Carlo q=8 (s=7, n=10) und q=9 (s=8, n=11), T-Seeds 1..2, je 10^6 gleichverteilte Woerter
+  (mit Zuruecklegen; C-PRNG splitmix64, Startzustand wseed = 1000+seed; Symbol per Rueckweisung).
+  D(w) fuer w nicht in A: fuer jede Richtung b alle q-1 anderen Symbole geprueft: T_b u in span(x_j, j!=b) ueber Koordinaten
+  bzgl. der Basis (x_1..x_n, e_f) [ehrlicher Abhaengigkeitstest, nicht das Lemma]; zusaetzlich fuer ALLE Stichproben-Aussenpunkte
+  direkter Rangtest der n Vektoren je Linienpunkt (direct_check) -- Abweichungen werden gezaehlt.
+  Lemma: Anzahl A-Punkte auf Linie b == [y_b in X] (X = span(x_1..x_n)); Verletzungen gezaehlt.
+q=8 seed=1: samples=1000000 inA=23787 out=976213
+   P(w in A) = 0.023787 +- 0.000152  (exakt 1-pi_n = 0.023739)
+   N  = 2.55411e+07 +- 1.64e+05   E[N] = 2.54892e+07   ratio 1.0020
+   d  = 8.76388e+06 +- 1.64e+05   E[d] = 8.71201e+06   d/q^(q-1) = 4.1789 (exakt E: 4.1542)
+   C  = 9.55761e+08 +- 1.72e+06   E[C] = 9.62681e+08   ratio 0.9928
+   open = 6.57527e+09 +- 1.04e+07   E[open] = 6.60124e+09   ratio 0.9961
+   L  = 2.19924e+09 +- 5.91e+07   E[L] = 2.17364e+09   ratio 1.0118
+   open/L = 2.98980 +- 0.08105 (Delta-Methode)   E[open]/E[L] = 3.03695   (open/L)/(q/2) = 0.7474
+   D-Hist beob.: 209441,348334,260853,116339,34022,6448,776,0,0,0,0
+   D-Hist erw.:  208966.5,348277.5,261208.1,116092.5,33860.3,6772.1,940.6,89.6,5.6,0.2,0.0
+   max D beobachtet 6, Dmax_struct 6
+   Lemma: geprueft 9762130 (Punkt,Richtung)-Paare, Verletzungen 0; Linien mit >=2 A-Punkten 0; direkter Rangtest: 976213 Punkte, Abweichungen 0
+q=8 seed=2: samples=1000000 inA=23569 out=976431
+   P(w in A) = 0.023569 +- 0.000152  (exakt 1-pi_n = 0.023739)
+   N  = 2.5307e+07 +- 1.63e+05   E[N] = 2.54892e+07   ratio 0.9929
+   d  = 8.52981e+06 +- 1.63e+05   E[d] = 8.71201e+06   d/q^(q-1) = 4.0673 (exakt E: 4.1542)
+   C  = 9.6119e+08 +- 1.74e+06   E[C] = 9.62681e+08   ratio 0.9985
+   open = 6.59571e+09 +- 1.04e+07   E[open] = 6.60124e+09   ratio 0.9992
+   L  = 2.10954e+09 +- 5.88e+07   E[L] = 2.17364e+09   ratio 0.9705
+   open/L = 3.12661 +- 0.08794 (Delta-Methode)   E[open]/E[L] = 3.03695   (open/L)/(q/2) = 0.7817
+   D-Hist beob.: 208919,348938,260744,116353,33615,6849,1013,0,0,0,0
+   D-Hist erw.:  209013.2,348355.3,261266.5,116118.4,33867.9,6773.6,940.8,89.6,5.6,0.2,0.0
+   max D beobachtet 6, Dmax_struct 6
+   Lemma: geprueft 9764310 (Punkt,Richtung)-Paare, Verletzungen 0; Linien mit >=2 A-Punkten 0; direkter Rangtest: 976431 Punkte, Abweichungen 0
+q=9 seed=1: samples=1000000 inA=17798 out=982202
+   P(w in A) = 0.017798 +- 0.000132  (exakt 1-pi_n = 0.017822)
+   N  = 5.5852e+08 +- 4.15e+06   E[N] = 5.59264e+08   ratio 0.9987
+   d  = 1.711e+08 +- 4.15e+06   E[d] = 1.71844e+08   d/q^(q-1) = 3.9747 (exakt E: 3.9920)
+   C  = 2.64295e+10 +- 4.99e+07   E[C] = 2.64875e+10   ratio 0.9978
+   open = 2.07939e+11 +- 3.47e+08   E[open] = 2.08589e+11   ratio 0.9969
+   L  = 5.82648e+10 +- 2.06e+09   E[L] = 5.85753e+10   ratio 0.9947
+   open/L = 3.56887 +- 0.12682 (Delta-Methode)   E[open]/E[L] = 3.56104   (open/L)/(q/2) = 0.7931
+   D-Hist beob.: 227169,355498,253261,108170,30730,6274,963,137,0,0,0,0
+   D-Hist erw.:  226094.2,355290.9,253779.2,108762.5,31075.0,6215.0,887.9,90.6,6.5,0.3,0.0,0.0
+   max D beobachtet 7, Dmax_struct 7
+   Lemma: geprueft 10804222 (Punkt,Richtung)-Paare, Verletzungen 0; Linien mit >=2 A-Punkten 0; direkter Rangtest: 982202 Punkte, Abweichungen 0
+q=9 seed=2: samples=1000000 inA=17717 out=982283
+   P(w in A) = 0.017717 +- 0.000132  (exakt 1-pi_n = 0.017822)
+   N  = 5.55978e+08 +- 4.14e+06   E[N] = 5.59264e+08   ratio 0.9941
+   d  = 1.68558e+08 +- 4.14e+06   E[d] = 1.71844e+08   d/q^(q-1) = 3.9157 (exakt E: 3.9920)
+   C  = 2.63837e+10 +- 4.91e+07   E[C] = 2.64875e+10   ratio 0.9961
+   open = 2.08145e+11 +- 3.45e+08   E[open] = 2.08589e+11   ratio 0.9979
+   L  = 5.70524e+10 +- 2.05e+09   E[L] = 5.85753e+10   ratio 0.9740
+   open/L = 3.64831 +- 0.13207 (Delta-Methode)   E[open]/E[L] = 3.56104   (open/L)/(q/2) = 0.8107
+   D-Hist beob.: 225952,355862,253552,108793,31061,6298,765,0,0,0,0,0
+   D-Hist erw.:  226112.8,355320.2,253800.1,108771.5,31077.6,6215.5,887.9,90.6,6.5,0.3,0.0,0.0
+   max D beobachtet 6, Dmax_struct 6
+   Lemma: geprueft 10805113 (Punkt,Richtung)-Paare, Verletzungen 0; Linien mit >=2 A-Punkten 0; direkter Rangtest: 982283 Punkte, Abweichungen 0
+
+====================================================================================================
+AUFGABE 3: echte Arrays A_T (seed 1) durch die Repo-Verifizierer (t = q = n-2); Negativkontrolle
+====================================================================================================
+q=3: Datei $SCRATCH/rang_q3_s1.txt  N=211 k=5 t=3 v=3  SHA-256 bee5d8bde11ab7dcc75c251fb8787ba518f7f72581143601fbdbf76ba2c8ba4a
+   $ ./verifiers/ca_verify $SCRATCH/rang_q3_s1.txt 3 3
+     exit=0  letzte Zeile: checked 10 column sets in 0.00 s (avx2, one-hot lanes)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q3_s1.txt 3 3 -n 211 -k 5
+     exit=0  letzte Zeile: VERIFIED: CA(N=211; t=3, k=5, v=3) - all 10 column sets cover all 27 tuples (270 total interactions)
+   Negativkontrolle: minimale 2-Flaeche (freie Spalten 0,1, Rest (0, 1, 0)) hat m_F=5; entfernt 5 Zeile(n) [(0, 2, 0, 1, 0), (1, 2, 0, 1, 0), (2, 0, 0, 1, 0), (2, 1, 0, 1, 0), (2, 2, 0, 1, 0)] -> $SCRATCH/rang_q3_s1_neg.txt (N=206, SHA-256 a9f48e86a995d51c65e0b8ecb5fab2dececb8c2e692f0e9a2c37b317b4a48284)
+   (Hinweis: keine 2-Flaeche mit m_F=1 vorhanden; daher alle 5 Zeilen der minimalen Flaeche entfernt.)
+   $ ./verifiers/ca_verify $SCRATCH/rang_q3_s1_neg.txt 3 3
+     exit=1  letzte Zeile: checked 10 column sets in 0.00 s (avx2, one-hot lanes)  -> abgelehnt (erwartet)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q3_s1_neg.txt 3 3 -n 206 -k 5
+     exit=1  letzte Zeile:   gap: cols=(2, 3, 4) tuple=(0, 1, 0)  -> abgelehnt (erwartet)
+q=4: Datei $SCRATCH/rang_q4_s1.txt  N=535 k=6 t=4 v=4  SHA-256 12570e5c9ebc2323b42602dc712b7e9468858b22f9c02a0a3789613332ac43fe
+   $ ./verifiers/ca_verify $SCRATCH/rang_q4_s1.txt 4 4
+     exit=0  letzte Zeile: checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q4_s1.txt 4 4 -n 535 -k 6
+     exit=0  letzte Zeile: VERIFIED: CA(N=535; t=4, k=6, v=4) - all 15 column sets cover all 256 tuples (3840 total interactions)
+   Negativkontrolle: minimale 2-Flaeche (freie Spalten 0,1, Rest (0, 0, 0, 0)) hat m_F=1; entfernt 1 Zeile(n) [(1, 3, 0, 0, 0, 0)] -> $SCRATCH/rang_q4_s1_neg.txt (N=534, SHA-256 32371898a4df120227f59f2c05a89abaa1add8bc6f28121feffc9e90a2dda048)
+   $ ./verifiers/ca_verify $SCRATCH/rang_q4_s1_neg.txt 4 4
+     exit=1  letzte Zeile: checked 15 column sets in 0.00 s (avx2, one-hot lanes)  -> abgelehnt (erwartet)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q4_s1_neg.txt 4 4 -n 534 -k 6
+     exit=1  letzte Zeile:   gap: cols=(2, 3, 4, 5) tuple=(0, 0, 0, 0)  -> abgelehnt (erwartet)
+q=5: Datei $SCRATCH/rang_q5_s1.txt  N=7337 k=7 t=5 v=5  SHA-256 6f7d4a4d5af288723f6dd9a787b2b50315874b44b99b99e1c320049c8866fd3f
+   $ ./verifiers/ca_verify $SCRATCH/rang_q5_s1.txt 5 5
+     exit=0  letzte Zeile: checked 21 column sets in 0.00 s (avx2, one-hot lanes)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q5_s1.txt 5 5 -n 7337 -k 7
+     exit=0  letzte Zeile: VERIFIED: CA(N=7337; t=5, k=7, v=5) - all 21 column sets cover all 3125 tuples (65625 total interactions)
+   Negativkontrolle: minimale 2-Flaeche (freie Spalten 0,1, Rest (0, 0, 0, 0, 0)) hat m_F=1; entfernt 1 Zeile(n) [(2, 0, 0, 0, 0, 0, 0)] -> $SCRATCH/rang_q5_s1_neg.txt (N=7336, SHA-256 b12d77c4f14b9388fc7df19202434c44059a7e81388606d6f5ad4f80f5d87468)
+   $ ./verifiers/ca_verify $SCRATCH/rang_q5_s1_neg.txt 5 5
+     exit=1  letzte Zeile: checked 21 column sets in 0.00 s (avx2, one-hot lanes)  -> abgelehnt (erwartet)
+   $ python3 verifiers/verify_independent.py $SCRATCH/rang_q5_s1_neg.txt 5 5 -n 7336 -k 7
+     exit=1  letzte Zeile:   gap: cols=(2, 3, 4, 5, 6) tuple=(0, 0, 0, 0, 0)  -> abgelehnt (erwartet)
+
+====================================================================================================
+AUFGABE 4: Tabellen-Array results/phase7/CA_4250_5_7_5.txt (CA(4250;5,7,5), t=q=5, n=7)
+====================================================================================================
+SHA-256 0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec; Zeilen gelesen 4250, Duplikate 0, verschieden N=4250
+N=4250 B=3125 d=1125 d/q^(q-1)=1.800000 unbedeckte 2-Flaechen=0 C=59250 Cface=59250 gleich Ttot=119000 open=246750 L=58875 open/L=4.191083 (open/L)/(q/2)=1.676433 K3D-1 ok volle Linien=0 Linien ausserhalb mit >=2 A-Punkten=0
+m_F-Histogramm: 1:47750 2:12375 3:5250 4:250
+D-Histogramm (Aussenpunkte, k=0..n): 0,40625,23500,7750,1875,125,0,0
+Schnitte: mean e=225.000000 min e=0 mean H=1160.714286 mean(H/e) [e>0: 34/35]=5.173203 mean(H/e)/q^3=0.041386 Summe h=40625 theta=0.658613 ni<=(n-1)d ok (max ni/((n-1)d)=0.537037)
+Schnitte einzeln (c,alpha: |S|, e, H, h, ni):
+  0,0: 850,225,1275,1275,2125; 0,1: 850,225,1275,1275,2125; 0,2: 850,225,1275,1275,2125; 0,3: 850,225,1275,1275,2125; 0,4: 850,225,1275,1275,2125; 1,0: 850,225,1250,1250,2150; 1,1: 850,225,1250,1250,2150; 1,2: 850,225,1250,1250,2150; 1,3: 850,225,1250,1250,2150; 1,4: 850,225,1250,1250,2150; 2,0: 850,225,1200,1200,2200; 2,1: 850,225,1200,1200,2200; 2,2: 850,225,1200,1200,2200; 2,3: 850,225,1200,1200,2200; 2,4: 850,225,1200,1200,2200; 3,0: 850,225,1200,1200,2200; 3,1: 850,225,1200,1200,2200; 3,2: 850,225,1200,1200,2200; 3,3: 850,225,1200,1200,2200; 3,4: 850,225,1200,1200,2200; 4,0: 850,225,1325,1325,2075; 4,1: 850,225,1325,1325,2075; 4,2: 850,225,1325,1325,2075; 4,3: 850,225,1325,1325,2075; 4,4: 850,225,1325,1325,2075; 5,0: 1000,375,1875,1875,1375; 5,1: 875,250,1000,1000,2375; 5,2: 750,125,500,500,3000; 5,3: 625,0,0,0,3625; 5,4: 1000,375,1500,1500,1750; 6,0: 875,250,1000,1000,2375; 6,1: 875,250,1000,1000,2375; 6,2: 875,250,1000,1000,2375; 6,3: 875,250,1000,1000,2375; 6,4: 750,125,500,500,3000
+
+GESAMT (Aufgabe 2, Aufzaehlung+MC): alle Pruefungen (Ueberdeckung, C beidseitig, L>=0, K3D-1, Lemma, ni<=(n-1)d, direkter Rangtest) BESTANDEN
