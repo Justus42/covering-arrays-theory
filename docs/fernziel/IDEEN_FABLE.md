@@ -9,7 +9,7 @@
 Zwölf Ideen: sechs für R1, fünf für R2, eine für beide; sechs je Richtung. Nach dem Zeugenfilter: sieben verworfen, zwei offen (keine Probe möglich), eine verworfen für die Ordnung und offen für die Konstante, zwei überlebt. Ausgearbeitet sind die beiden Überlebenden, beide in R2.
 
 1. **R2 oben (RL, §3.1).** Der Rang-Bau mit wiederholten Labels gibt für **jedes** `q` und jede Primzahlpotenz `s ≤ q − 1` ein `CA(⌊q^{q+2} p(s)⌋; q − 1, q + 2, q)`. Mit `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter: `Δ(q−1, q+2, q) ≤ (3g + 4 + o(1)) q^{t−1}` für `g = o(q)`. Auf der Tafel steht für allgemeines `q` bisher der Exponent `t`. Gebaut und dual verifiziert für `q = 4, 5, 6, 7`. Kein Tabellenwert unterboten.
-2. **R2, Grenze der Rang-Klasse (RG, §3.2).** Jedes Array dieser Bauart, mit beliebigem `T`, `s` und beliebigen Labels, hat `Δ ≥ (q − 1) q^{t−2}`. Die Ordnung `q^{t−1}` ist für die Klasse exakt; `Δ = o(q^{t−1})` braucht einen anderen Bau. Idee 12 (Konstante 4 durch strukturierte `T`) ist damit bis auf die Konstante erledigt.
+2. **R2, Grenze der Rang-Klasse (RG, §3.2).** Jedes Array dieser Bauart, mit beliebigem `T`, `s` und beliebigen Labels, hat `Δ ≥ (q − 1) q^{t−2}`. Die Ordnung `q^{t−1}` ist für die Klasse exakt; `Δ = o(q^{t−1})` braucht einen anderen Bau. Idee 12 (Konstante 4 durch strukturierte `T`) ist damit bis auf die Konstante erledigt; die Rechnung spricht für 4 (lokale Suche endet bei `q = 3, 4` genau auf der Zylindersumme `S_min`).
 3. **R2 unten (ZP, §3.4).** `q^t (q³ − V) ≤ (V + k q³) x + 2q E₂` mit dem Kreuzgehalt `E₂` der Zellen, also `Δ (1 + ω) ≥ (1 − o(1)) q^{t−1}`. Das ist ein bedingter Satz: Er gibt `Δ ≥ c q^{t−1}` für Arrays mit beschränktem `ω`. Unbedingt gibt er nichts über R2-K hinaus, weil die Rang-Arrays `ω ≈ (q − 1)/4` haben. Die Tafel ändert sich dadurch nicht.
 4. **R1.** Keine der sechs R1-Ideen überlebt. Das LP über die Abstandsverteilung bleibt linear in `q` (`d_min = 46` bei `q = 41`); der Rang-Bau ohne OA-Kern hat `N = 2q³ − q²`; der ganzzahlige Bau des fraktionalen Zeugen scheitert an E5.
 
@@ -30,7 +30,7 @@ Abbruch im Sinn des Auftrags: Für R1 ist das Ergebnis „Tabelle plus Empfehlun
 | 9 | LINIENKONSISTENZ | R2 | unten | Kopplung benachbarter Wörter | verworfen | führt auf die Bedingung von ZP zurück, keine neue Ungleichung | – |
 | 10 | RANG-LABEL | R2 | oben | Rang-Bau für alle `q` | **überlebt** (Satz RL) | gebaut `q = 4, 5, 6, 7`, 22 Arrays dual verifiziert; Formel `q ≤ 200` | `rang_label.py`, [`rang_label_formel.txt`](ideen/rang_label_formel.txt), [`rang_label_bau.txt`](ideen/rang_label_bau.txt) |
 | 11 | RANG-PG | R2 | oben | Symbole = Punkte von `PG(2, s)` | verworfen (dominiert) | Ordnung `q^{t−1/2}`; auf `q = 7, 13, 21, 31, 57, 73, 91` überall schlechter als RL | `rang_label.py` (Teil `formel`) |
-| 12 | KONSTANTE 4 | R2 | oben | strukturierte `T` | verworfen für die Ordnung (Satz RG), offen für die Konstante | `x ≥ (q − 1) q^{t−2}` für jedes `T`; Suche `q = 3, 4, 5, 6` | `rang_grenze.py`, [`rang_grenze.txt`](ideen/rang_grenze.txt) |
+| 12 | KONSTANTE 4 | R2 | oben | strukturierte `T` | verworfen für die Ordnung (Satz RG), offen für die Konstante | `x ≥ (q − 1) q^{t−2}` für jedes `T`; Suche `q = 3, 4, 5, 6`: bestes `x/((q−1)q^{t−2})` = 4,00; 4,00; 6,12; 6,18 | `rang_grenze.py`, [`rang_grenze.txt`](ideen/rang_grenze.txt); `zylindersumme.py`, [`zylindersumme.txt`](ideen/zylindersumme.txt) |
 
 ## 2. Die Ideen einzeln (Phase 1) und ihr Filter (Phase 2)
 
@@ -139,7 +139,7 @@ Bei `q = 3` ist `d_min = 3` (Atom ohne Parität: 3; Parität ohne Atom: 1). Die 
 - **Neuer Input.** Wahl von `T`.
 - **Bester Fall.** `Δ = o(q^{t−1})` auf `q = 2^h + 1`.
 - **Aufwand.** Mittel.
-- **Probe und Urteil: verworfen für die Ordnung, offen für die Konstante.** Satz RG (§3.2): Jedes `T` hat `x ≥ (q − 1) q^{t−2}`. Offen bleibt die Konstante zwischen 1 und 4; für `T` mit kleinen Überlappungen zwischen 3 und 4. Rechnung in §3.3: Lauf noch nicht abgeschlossen.
+- **Probe und Urteil: verworfen für die Ordnung, offen für die Konstante.** Satz RG (§3.2): Jedes `T` hat `x ≥ (q − 1) q^{t−2}`. Offen bleibt die Konstante zwischen 1 und 4; für `T` mit kleinen Überlappungen zwischen 3 und 4. Rechnung in §3.3: Die lokale Suche über `T` endet bei `q = 3` und `q = 4` in allen vier Läufen bei `|A_T| = 17` bzw. `112`. Das ist genau die Zylindersumme `S_min` (§3.2), in Einheiten `(q−1) q^{t−2}` der Wert 4,00. Bei `q = 5` endet sie bei 1237 (`S_min = 1265`, Tabelle 825), bei `q = 6` bei 14446 (nicht konvergiert). Die Rechnung spricht für die Konstante 4 in der Klasse; darunter kommt man nur über Überlappungen von Zylindern (2 % bei `q = 5`).
 
 **Nicht als Idee gezählt.** Fusion von einer Primzahlpotenz `Q = q + c` aus gibt in R1 `Δ ≈ 3c q²`; das ist bekannt (Tabelle `q = 23`: `25³ − 13`). Die Gegenfrage „ist in R1 `q²` die wahre Ordnung?“ hat in diesem Auftrag keinen neuen Ansatz bekommen; der einzige Hebel in der Richtung bleibt R1-F (`d · P ≥ (3/2 − o(1)) q²`).
 
@@ -195,9 +195,15 @@ Nicht behauptet: ein Tabellenwert. Bei `q = 7` (`s = 5`) ist `B − q^t` etwa da
 
 **Folgerung für R2 und R3.** Jedes Array der Rang-Klasse (beliebiges `s`, beliebige `T`, beliebige Labels) hat in R2 (`t = q − 1`, `r = 3`) und in R3 (`t = q`, `r = 2`) den Überschuss `x ≥ (q − 1) q^{t−2} = (1 − 1/q) q^{t−1}`. Mit RL-R2 ist die Ordnung des besten Rang-Arrays für beschränktes `g` genau `q^{t−1}`; die Konstante liegt zwischen `1 − o(1)` und `3g + 4 + o(1)`. `Δ = o(q^{t−1})` verlangt einen Bau außerhalb dieser Klasse. Das ist das R2-Gegenstück zur R1-Konstruktionsgrenze U5.
 
-**Zur Konstante (D, mit Rechnung in §3.3).** Für gleichverteiltes `T` ist `E|B_j| = q^{n−1} p(s, t−2, r+1) = (1 + o(1)) q^{t−2}` und `E|Ω_{jj′}| = O(q^{t−2})`, also gibt (c) `x ≥ (3 − o(1)) q^{t−1}` für typische `T`, gegen `E[x] = (4 + o(1)) q^{t−1}`. Das passt zur Zellzerlegung in R2-LOCH §4.2: drei Viertel des Überschusses liegen in vollen Geraden (das ist der durch (c) erzwungene Teil), ein Viertel in vollen 3D-Permutationszellen (zweidimensionaler Kern, nicht erzwungen). Ein strukturiertes `T` könnte also höchstens von 4 auf 3 kommen, solange die Überlappungen `Ω` klein bleiben; mit großen `Ω` sichert (b) nur die Konstante 1.
+**Zur Konstante (D, mit Rechnung in §3.3).** Für gleichverteiltes `T` ist `E|B_j| = q^{n−1} p(s, t−2, r+1) = (1 + o(1)) q^{t−2}` und `E|Ω_{jj′}| = O(q^{t−2})`, also gibt (c) `x ≥ (3 − o(1)) q^{t−1}` für typische `T`, gegen `E[x] = (4 + o(1)) q^{t−1}`. Das passt zur Zellzerlegung in R2-LOCH §4.2: drei Viertel des Überschusses liegen in vollen Geraden (das ist der durch (c) erzwungene Teil), ein Viertel in vollen 3D-Permutationszellen (zweidimensionaler Kern, nicht erzwungen). Mit großen `Ω` sichert (b) nur die Konstante 1.
 
 **Lesart als Code (D).** Sei `Φ : (K²)^n → K^D`, `(x_i) ↦ Σ T_i x_i`, und `C = ker Φ` (`dim_K C ≥ 2n − D = t + 1`). Dann ist `b ∈ A_T` genau dann, wenn es ein `c ∈ C ∖ {0}` gibt mit `c_i ∈ K u_{b_i}` für alle `i`. Ein Codewort mit Nullstellenmenge `Z` trägt den Zylinder mit `q^{|Z|}` Wörtern bei. `B_j` sind die Wörter der Codewörter mit `c_j = 0`; der Teilcode hat Dimension `≥ t − 1`, daher (a). In R2 ist `(s^{t+1} − 1)/(s − 1) ≈ s^t (1 + 1/s)` die Zahl der projektiven Codewörter, aber `q^t ≈ e · s^t`: Der größte Teil von `A_T` besteht aus Zylindern von Codewörtern mit Nullstellen. Diese Lesart liegt auch der R1-Probe RANG-MDS (Idee 5) zugrunde.
+
+**Zylindersumme (C für die Ungleichungen, D für die Deutung).** Sei `S(C) = Σ_{[c]} q^{z(c)}` die Summe der Zylindergrößen über die projektiven Codewörter (`z(c)` = Zahl der Nullstellen). Dann `|A_T| ≤ S(C)`, mit Gleichheit genau dann, wenn kein Wort zu zwei verschiedenen projektiven Codewörtern passt. Wegen `q^z = (1 + s)^z = Σ_{J ⊆ Z(c)} s^{|J|}` ist `S(C) = Σ_{J ⊆ [n]} s^{|J|} |P(C_J)|` mit `C_J = {c ∈ C : c_J = 0}`, und `dim C_J ≥ t + 1 − 2|J|` gibt
+
+`S(C) ≥ S_min(s, t) := Σ_{j=0}^{⌊t/2⌋} C(n, j) s^j (s^{t+1−2j} − 1)/(s − 1)`.
+
+Für `r = 3`, `t = q − 1` ist `S_min = q^t (1 + (4 + o(1))/q)` (numerisch, [`zylindersumme.txt`](ideen/zylindersumme.txt), `q` bis 129; nicht bewiesen). Ein Array der Klasse liegt also nur dann um `ε q^{t−1}` unter `S_min − q^t`, wenn die Überzählung `S(C) − |A_T|` mindestens `ε q^{t−1}` beträgt. Von den vier Einheiten sind drei die Geraden aus (c) (Codewörter mit einer Nullstelle auf den freien Stellen), die vierte sind zusätzliche Codewörter in den Räumen `C_τ` (die Permutationszellen). Für `t = 3`, `n = q + 2` ist `S_min = 2q³ − q²`, der Wert aus Idee 5; ein `F_{s²}`-linearer MDS-Code hat `S(C) = S_min`. Ob Überlappungen einen positiven Anteil ausmachen können, ist offen (Rechnung in §3.3: bestes gefundenes `|A_T|` gleich `S_min` bei `q = 3, 4`, 2 % darunter bei `q = 5`).
 
 ### 3.3 Rechnungen zu RL und RG
 
@@ -229,7 +235,25 @@ Im Bereich `q ≤ 200` ist `g = 0` für 60 Werte, `g = 1` für 51 Werte, das Max
 
 `B` ist eine Schranke für das beste `T`, nicht für jedes; einzelne Seeds liegen darüber. Bei `q = 7` ist `N − q^t = 270291` gegen den Tabellenwert 45619: kein Tabellenanspruch. Die Probe belegt, was der Filter für Obergrenzen verlangt: Der Bau überdeckt für `q ≠ s + 1`, und seine Größe folgt der Formel.
 
-**RG, Rechnung** (Lauf `IDEEN-RANG-GRENZE`): Lauf noch nicht abgeschlossen; Zahlen folgen im nächsten Commit dieses Branches.
+**RG, Rechnung** (Lauf `IDEEN-RANG-GRENZE`, [`rang_grenze.txt`](ideen/rang_grenze.txt)). R2-Zellen `q = 3, 4, 5, 6` (`s = 2, 3, 4, 5`), ohne Labels. Stichprobe über gleichverteilte `T` und lokale Suche (einen Eintrag oder eine Spalte eines `T_i` ersetzen; annehmen, wenn `|A_T|` nicht wächst; vier Läufe je Zelle mit festem Zugbudget). Auf allen 21 767 geprüften `T` gelten (a) und (b), auf den 6 216 voll geprüften auch die Überdeckung; (c) gilt in der Form `x ≥ G3 − 3·O` in jeder Stichprobe (`G3 = (q−1) min_I Σ_{j ∈ I} |B_j|`, `O = max_{j<j′} |Ω_{jj′}|`). Unabhängig davon hat Fable (a), (b) und (c) mit einem eigenen kurzen Skript für `s = 2` nachgerechnet, auch mit Labels (`q = 4, 5`) und für `t ≠ q − 1`; ohne Verstoß (nicht im Repo, kein Beleg).
+
+| | `q = 3` | `q = 4` | `q = 5` | `q = 6` |
+|---|---:|---:|---:|---:|
+| `q^t` | 9 | 64 | 625 | 7776 |
+| RG (b): `q^t + (q−1) q^{t−2}` | 11 | 76 | 725 | 8856 |
+| `E\|A_T\|` | 54,4 | 224,1 | 1620,7 | 16768,1 |
+| Stichprobe: Minimum (Anzahl `T`) | 17 (2000) | 121 (2000) | 1253 (2000) | 14961 (200) |
+| lokale Suche: bestes `\|A_T\|` | 17 | 112 | 1237 | 14446 |
+| dessen `x / ((q−1) q^{t−2})` | 4,00 | 4,00 | 6,12 | 6,18 |
+| Zylindersumme `S_min` ([`zylindersumme.txt`](ideen/zylindersumme.txt)) | 17 | 112 | 1265 | 14346 |
+| Vergleichswert im Repo | 11 (`CAN`) | 64 (OA) | 825 (Tabelle) | – |
+
+Die vier besten Arrays sind mit `ca_verify` bestätigt (Exit 0). Lesart:
+
+- (b) ist bei diesen `q` nicht scharf: Die besten Rang-Arrays liegen beim Vier- bis Sechsfachen von `(q−1) q^{t−2}` und weit über den Vergleichswerten. Die Rang-Klasse ist bei kleinem `q` nicht konkurrenzfähig.
+- Bei `q = 3` und `q = 4` enden alle vier Suchläufe bei `S_min` (17 bzw. 112), in Einheiten `(q−1) q^{t−2}` genau 4. Bei `q = 5` liegt das beste Array 2 % unter `S_min` (1237 gegen 1265): Zylinder verschiedener Codewörter überlappen. Bei `q = 6` ist die Suche nicht konvergiert (beste Züge kurz vor Ende des Budgets).
+- Im besten Array bei `q = 5` verteilt sich der Überschuss 612 im Tripel der letzten drei Spalten auf 77 volle Geraden (308), 24 Permutationszellen (96) und 15 sonstige Zellen (208).
+- `S_min/q^t − 1 = (4 + o(1))/q`: `x_S/q^{t−1}` = 5,54; 4,75; 4,36; 4,18; 4,09 für `q = 9, 17, 33, 65, 129`. Ab `q ≈ 14` stimmt das auf drei Stellen mit dem Erwartungswert für zufällige `T` überein.
 
 ### 3.4 Unten, R2: Zellprofil (ZP)
 
@@ -309,7 +333,7 @@ Lesart:
 Beantragte Belegart: RL, RG, ZP als Herleitung C, nach Gegenlese B. Die Rechnungen als „Rechnung exakt“ (Formeltabellen, Zellprofil), „dual verifiziert, POS/NEG“ (gebaute Arrays; kein Tabellenanspruch, nichts unter `results/`), „exaktes LP“ (LP-ATOM) und „Stichprobe/Suche mit festem Budget“ (`rang_grenze`, `q = 9, 17` im Zellprofil). Die Urteile zu den Ideen 2, 3, 4, 6, 7, 9 sind Argumente (D), keine Sätze.
 
 1. **RL (§3.1).** Überdeckung: RA1 wird für das Punktwort `π(a)` benutzt, das Urbild der Fortsetzung ist nicht leer. Größe: Unabhängigkeit und Gleichverteilung der `T_i u_{π(a_i)}` für ein festes Wort (RA2), auch wenn zwei Stellen denselben Punkt tragen. RL-R2: `q = s(1 + y)`, Entwicklung der Klammer, Fehlerterm `O((g+1)/s)`; Vergleichsschwelle `3g + 4 < √q` gegen LIN-2D ist nur asymptotisch gemeint (endliche Werte in `rang_label_formel.txt`).
-2. **RG (§3.2).** (a) `D′ = D` für `(t − 2, r + 1)`. (b) Geraden zu verschiedenen `b` disjunkt; `F ∌ j`; `qm − 1 ≥ (q − 1)m`. (c) `U_j ∩ U_{j′} = Ω_{jj′}`; die Zahl der von `U` getroffenen Zellen ist höchstens die Zahl der Geraden. Der Absatz „Zur Konstante“ ist D: `E|Ω_{jj′}| = O(q^{t−2})` ist nur der Ordnung nach begründet.
+2. **RG (§3.2).** (a) `D′ = D` für `(t − 2, r + 1)`. (b) Geraden zu verschiedenen `b` disjunkt; `F ∌ j`; `qm − 1 ≥ (q − 1)m`. (c) `U_j ∩ U_{j′} = Ω_{jj′}`; die Zahl der von `U` getroffenen Zellen ist höchstens die Zahl der Geraden. Der Absatz „Zur Konstante“ ist D: `E|Ω_{jj′}| = O(q^{t−2})` ist nur der Ordnung nach begründet. Zylindersumme: `S(C) = Σ_J s^{|J|} |P(C_J)|`, `dim C_J ≥ t + 1 − 2|J|`, `|A_T| ≤ S(C)`; die Asymptotik `S_min = q^t(1 + (4+o(1))/q)` ist nur numerisch belegt (`zylindersumme.txt`).
 3. **ZP (§3.4).** (7.2) aus R2-K gilt für die Menge `U`; `Σ_F (m_F − 1) = J e′`; `e′ ≥ 0`; Zuordnung Fläche ↔ Zelle und `Σ_c X_c = E₂`; die Kette (3.1), (3.5)–(3.7) unverändert. (ZP′): `e′ = x − r_c`. Folgerung 1: `e₂ ≤ 3z²`.
 4. **Rechnungen (§6).** Hashes der Ausgaben; zwei Läufe bytegleich; bei `zellprofil` der Abgleich mit R2-LOCH (`N`, Array-Hash, `H_c`); bei `rang_label_bau` und `rang_mds_r1` die Exit-Codes beider Verifier und der Negativkontrollen; bei `lp_atom` die Gültigkeit von C1–C4 an echten Arrays (Abschnitt 5 der Ausgabe) und die Art des Unzulässigkeitsbelegs.
 5. **Urteile.** Idee 2: Reicht „paritätsblind“ als Grund, oder gibt es eine Entropiefassung, die (4.1) bzw. (3.5) aufnimmt? Idee 7: Trifft E5 den Zeugen in der gebauten Form (ganzer Paarüberschuss auf `(a, a)`)? Idee 9: Die Rückführung auf ZP ist nur skizziert. Ideen 3 und 4 sind als „offen“ geführt, weil keine prüfbare Ungleichung vorliegt, nicht weil eine Probe bestanden wäre.
@@ -318,14 +342,14 @@ Beantragte Belegart: RL, RG, ZP als Herleitung C, nach Gegenlese B. Die Rechnung
 
 - **Gegenlese (Claude/Opus, danach ChatGPT):** RL, RG, ZP nach der Prüfliste. Bei Abnahme Tafelvorschlag für R2 (nicht von mir eingetragen): Zeile „Obergrenze, alle `q`: `Δ ≤ (3g + 4 + o(1)) q^{t−1}`, `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter (RL)“; Zeile „Konstruktionsgrenze: jeder Rang-Bau, auch mit Labels, hat `Δ ≥ (q − 1) q^{t−2}` (RG)“; in der Lückenzeile „`t` (allgemein)“ durch „`t − 0,475` (allgemein), `t − 1` bei beschränktem `g`“ ersetzen. ZP gehört höchstens als Zusatz zur Zeile „Methodengrenze, Parität“.
 - **Lean:** RL ist ein kurzer Zusatz zu den formalisierten RA1/RA2 (Surjektion der Symbole, Urbild eines CA ist ein CA, Erwartungswert unverändert). RG (b) ist elementar und ebenfalls formalisierbar. ZP erst nach einer Formalisierung von R2-K.
-- **ChatGPT (Theorie):** (i) Konstante der Rang-Klasse: Gibt es `T` ohne zweidimensionale Kerne `ker Λ` (keine vollen Permutationszellen) und mit kleinen `Ω`, also `Δ ≤ (3 + o(1)) q^{t−1}`? Umgekehrt: (c) ohne die Annahme kleiner `Ω` auf die Konstante 3 bringen. (ii) R2 unten: eine Ungleichung, die `ω` nach oben an `x` koppelt. Nach ZP genügt `ω = o(q^{t−1}/x)` nicht auszuschließen, man braucht die Aussage „großes `ω` kostet Überschuss“; an den gerechneten Arrays liegt `(1 + ω) x / q^{t−1}` zwischen 4,2 (Lift `q = 5`) und 20.
+- **ChatGPT (Theorie):** (i) Konstante der Rang-Klasse: Nach der Zylindersumme (§3.2) ist 4 die Konstante, solange Zylinder verschiedener Codewörter kaum überlappen. Kann der Anteil der Überlappungen positiv sein (bei `q = 5` sind es 2 %)? Wenn nein, ist RG auf `(4 − o(1)) q^{t−1}` zu schärfen und die Rang-Klasse in R2 bis auf `o(1)` bestimmt. (ii) R2 unten: eine Ungleichung, die `ω` nach oben an `x` koppelt. Nach ZP genügt `ω = o(q^{t−1}/x)` nicht auszuschließen, man braucht die Aussage „großes `ω` kostet Überschuss“; an den gerechneten Arrays liegt `(1 + ω) x / q^{t−1}` zwischen 4,2 (Lift `q = 5`) und 20.
 - **Fable (Rechnung):** `ω` und `E₂` an den Tabellen-Arrays `q = 9` (Lift, `N ≈ 9^8`) und an den LIN-2D-Lifts über den Quotienten, um die Familie für (ii) zu verbreitern; exakte Suche bei `q = 3` nach dem Maximum von `E₂` bei festem `x` (Gegenstück zu R2-LOCH §6).
 - **Antigravity (Suche):** nur falls (i) einen Kandidaten liefert: lokale Suche über `T` bei `q = 5, 6` mit größerem Budget als hier; ohne Vorhersage unter dem Tabellenwert kein Suchauftrag (`RULES.md` §4).
 - **R1:** In diesem Auftrag ist für R1 nichts übrig geblieben. Der einzige nicht verworfene Punkt ist der Austauschweg (Idee 3), und der hat keinen Zeugen. Ein neuer R1-Auftrag lohnt erst mit einem konkreten Bau ohne OA-Kern oder mit einer Ungleichung für `P` in R1-F.
 
 ## 6. Rechnungen und Reproduktion
 
-Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich. Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads).
+Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich (Nachlauf von `rang_grenze.py` durch Fable beim Commit noch nicht beendet). Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads).
 
 | Lauf-ID | Zielzelle | Befehl (aus dem Repo-Wurzelverzeichnis) | Laufzeit | Ausgabe | SHA-256 der Ausgabe |
 |---|---|---|---:|---|---|
@@ -334,13 +358,14 @@ Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.
 | `IDEEN-RANG-LABEL` | `CA(N; q−1, q+2, q)`, Formel `q ≤ 200` | `python3 scripts/fernziel/ideen/rang_label.py --part formel --out docs/fernziel/ideen/rang_label_formel.txt` | 21 s | `rang_label_formel.txt` | `de10359995f3dbb4f684bb6880055698543d187eff9aba4fa5658e9baf9ac043` |
 | | dieselbe Zelle, gebaut `q = 4, 5, 6, 7` | `python3 scripts/fernziel/ideen/rang_label.py --part bau --out docs/fernziel/ideen/rang_label_bau.txt` | 65 s | `rang_label_bau.txt` | `330838db252ee58cd51d258d65db4fbdf8563cf9440561073f7a545cbf14f6ad` |
 | `IDEEN-ZELLPROFIL` | `CA(q^t+x; q−1, q+2, q)`, `q = 3, 5, 7` exakt, `q = 9, 17` Stichprobe | `python3 scripts/fernziel/ideen/zellprofil.py --out docs/fernziel/ideen/zellprofil.txt --build-dir <tmp>/build --threads 2` | 44 s | `zellprofil.txt` | `298519ff962cd5617c057089ba2a847f571ca84d6f1eabe3dd4c657370c71ce7` |
-| `IDEEN-RANG-GRENZE` | `CA(N; q−1, q+2, q)`, `q = 3, 4, 5, 6` | `python3 scripts/fernziel/ideen/rang_grenze.py --out docs/fernziel/ideen/rang_grenze.txt` | läuft | `rang_grenze.txt` | folgt |
+| `IDEEN-RANG-GRENZE` | `CA(N; q−1, q+2, q)`, `q = 3, 4, 5, 6`, Rang-Klasse | `python3 scripts/fernziel/ideen/rang_grenze.py --out docs/fernziel/ideen/rang_grenze.txt --scratch <tmp>` | 10 min | `rang_grenze.txt` | `1b208fd8e5adc412af335e72a9ea0b9a42c8e340f48cd47d47e6fc70a953de5a` |
+| | Formel `S_min`, `q = 3, …, 129` | `python3 scripts/fernziel/ideen/zylindersumme.py` | < 1 s | `zylindersumme.txt` | `39ace7cac0e2bc95a17c26a436fdfb7885c15511423d86d80e0e03c8c3336ef8` |
 
 Pflichtfelder nach `AGENTS.md` §2, soweit nicht in der Tabelle:
 
 - **Modus/Algorithmus.** `IDEEN-LP-ATOM`: Zulässigkeits-LP in rationaler Arithmetik, Float-Simplex nur als Wegweiser, jede Entscheidung durch exakten Punkt bzw. Farkas-Zertifikat belegt; `q ≤ 9` lückenloser Scan in `d`, sonst Bisektion (Monotonie zwischen den Proben angenommen, `d_min` und `d_min − 1` exakt belegt). `IDEEN-RANG-MDS`, `IDEEN-RANG-LABEL` (Teil `bau`): vollständige Aufzählung des Arrays, danach `./verifiers/ca_verify` und `verifiers/verify_independent.py`, je eine Negativkontrolle je Zelle. `IDEEN-RANG-LABEL` (Teil `formel`): exakte Auswertung von `B(q, s, q−1, 3)`. `IDEEN-ZELLPROFIL`: vollständige Zell- und Lochzählung (Rang `q = 3, 5`, Lifts `q = 5, 7`), Zellstichprobe (`q = 9`: 20 000, `q = 17`: 4 000 Zellen). `IDEEN-RANG-GRENZE`: Stichprobe über `T` und lokale Suche mit festem Zugbudget.
 - **Parameter und Seeds.** `lp_atom`: gieriger Kontrollbau mit Seed 20261206. `rang_mds_r1`: Zufallscodes Seeds 1–3. `rang_label`: Seeds 1–3 (`q ≤ 6`), 1 (`q = 7`). `zellprofil`: Rang-Arrays Seeds 2026120501–03, Stichprobe `T`-Seed 2026120601, Zell-Seed 2026120602. `rang_grenze`: in der Ausgabe.
-- **Durchsatz.** Kein Suchlauf mit Zügen außer der lokalen Suche in `IDEEN-RANG-GRENZE` (Angabe folgt). `rang_label` baut das größte Array (759 335 Zeilen, `q = 7`, `s = 4`) samt beiden Verifiern in unter einer Minute.
+- **Durchsatz.** Kein Suchlauf mit Zügen außer der lokalen Suche in `IDEEN-RANG-GRENZE` (Budgets je Lauf 20 000 Züge bei `q = 3, 4`, 10 000 bei `q = 5`, 1 000 bei `q = 6`, je vier Läufe, dazu 6 200 Stichproben; zusammen 204 000 Züge in 10 min, im Mittel rund 340 Züge/s). `rang_label` baut das größte Array (759 335 Zeilen, `q = 7`, `s = 4`) samt beiden Verifiern in unter einer Minute.
 - **Bestwert.** Kein Kandidat mit `unc == 0` unter einem Tabellenwert; nichts unter `results/`. Kleinstes gebautes R2-Array je Zelle in §3.3.
 - **Belegart.** `IDEEN-LP-ATOM`: exaktes LP, Negativbefund. `IDEEN-RANG-MDS`: Rechnung exakt, 10 Arrays dual verifiziert (POS/NEG), Negativbefund. `IDEEN-RANG-LABEL`: Rechnung exakt; 22 Arrays dual verifiziert (POS/NEG), Positivkontrolle der Bauart, kein Tabellenanspruch. `IDEEN-ZELLPROFIL`: Rechnung exakt plus Stichprobe. `IDEEN-RANG-GRENZE`: Stichprobe und heuristische Suche mit festem Budget; die Schranke RG selbst ist Herleitung C.
 
