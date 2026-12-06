@@ -352,7 +352,7 @@ Beantragte Belegart: RL, RG, ZP als Herleitung C, nach Gegenlese B. Die Rechnung
 
 ## 6. Rechnungen und Reproduktion
 
-Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich. Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads).
+Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.18 (nur Standardbibliothek; `zellprofil.py` zusätzlich numpy), gcc 13.3.0. C-Helfer werden von den Skripten selbst übersetzt. Ausgaben ohne Zeit- und Pfadangaben, exakte Ganzzahlen und Brüche, Seeds fest und in den Ausgaben genannt. Keine Handkorrektur in einer Ausgabedatei. Jeder Lauf wurde vom Subagenten zweimal und danach von Fable ein weiteres Mal ausgeführt; alle Läufe bytegleich. Laufzeiten aus dem Nachlauf (einzeln, bis zu 2 Threads). Nachtrag: `rang_grenze` ist nach der Ergänzung des zweiten Verifiers von Fable zweimal neu gerechnet (parallel, bytegleich); die Ausgabe unterscheidet sich von der vorigen (`1b208fd8…de5a`) nur in den vier Verifier-Zusätzen.
 
 | Lauf-ID | Zielzelle | Befehl (aus dem Repo-Wurzelverzeichnis) | Laufzeit | Ausgabe | SHA-256 der Ausgabe |
 |---|---|---|---:|---|---|
@@ -361,10 +361,8 @@ Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.
 | `IDEEN-RANG-LABEL` | `CA(N; q−1, q+2, q)`, Formel `q ≤ 200` | `python3 scripts/fernziel/ideen/rang_label.py --part formel --out docs/fernziel/ideen/rang_label_formel.txt` | 21 s | `rang_label_formel.txt` | `de10359995f3dbb4f684bb6880055698543d187eff9aba4fa5658e9baf9ac043` |
 | | dieselbe Zelle, gebaut `q = 4, 5, 6, 7` | `python3 scripts/fernziel/ideen/rang_label.py --part bau --out docs/fernziel/ideen/rang_label_bau.txt` | 65 s | `rang_label_bau.txt` | `330838db252ee58cd51d258d65db4fbdf8563cf9440561073f7a545cbf14f6ad` |
 | `IDEEN-ZELLPROFIL` | `CA(q^t+x; q−1, q+2, q)`, `q = 3, 5, 7` exakt, `q = 9, 17` Stichprobe | `python3 scripts/fernziel/ideen/zellprofil.py --out docs/fernziel/ideen/zellprofil.txt --build-dir <tmp>/build --threads 2` | 44 s | `zellprofil.txt` | `298519ff962cd5617c057089ba2a847f571ca84d6f1eabe3dd4c657370c71ce7` |
-| `IDEEN-RANG-GRENZE` | `CA(N; q−1, q+2, q)`, `q = 3, 4, 5, 6`, Rang-Klasse | `python3 scripts/fernziel/ideen/rang_grenze.py --out docs/fernziel/ideen/rang_grenze.txt --scratch <tmp>` | 10 min | `rang_grenze.txt` | `1b208fd8e5adc412af335e72a9ea0b9a42c8e340f48cd47d47e6fc70a953de5a` |
+| `IDEEN-RANG-GRENZE` | `CA(N; q−1, q+2, q)`, `q = 3, 4, 5, 6`, Rang-Klasse | `python3 scripts/fernziel/ideen/rang_grenze.py --out docs/fernziel/ideen/rang_grenze.txt --scratch <tmp>` | 10 min | `rang_grenze.txt` | `9025d3cd31a45a6449add35838bb3bbf1131c56dc3bd0c226f5a686197c1bb2b` |
 | | Formel `S_min`, `q = 3, …, 129` | `python3 scripts/fernziel/ideen/zylindersumme.py` | < 1 s | `zylindersumme.txt` | `39ace7cac0e2bc95a17c26a436fdfb7885c15511423d86d80e0e03c8c3336ef8` |
-
-Vermerk (Zwischenstand): `rang_grenze.py` ruft seit diesem Commit auch `verify_independent.py` auf; Ausgabe und Hash oben stammen noch vom Lauf davor, der Kontrolllauf läuft.
 
 Pflichtfelder nach `AGENTS.md` §2, soweit nicht in der Tabelle:
 
