@@ -455,3 +455,26 @@ Array CA_470_3_9_7.txt sha256=323a360956574bbf1c9f2dd3c7ae39f6b31a5469255a6fb513
 GESAMT PASS
 ```
 
+
+## HANDOVER
+
+```
+HANDOVER
+branch: ccr-e37ab9ed-x3kl4g
+commit: 8bb2f60 (Stufe 1), 2213a42 (Stufe 0)
+target: fraktionaler Zeuge CA(q^3+qM; 3, q+2, q) gegen K_1, K_2; Positivkontrolle CA(165;3,7,5), CA(470;3,9,7)
+live_record: keiner (kein Array erzeugt)
+run_log:
+  R1-VIER-FAMILIE | kein Mitglied erfuellt (U_1), jedes M; (C*-1)c in [0,37; 0,92] | C, Zertifikat exakt
+  R1-VIER-K2 | Schwelle M = 21/51/151 exakt, 476-477; c = 1,5-1,7 | exakt
+  R1-VIER-POSKONTROLLE | beide Arrays erfuellen (F), (L), (U_1); Mischung verletzt K_1, K_2 | exakt, dual verifiziert
+gate_status: sha256sum -c verifiers/SHA256SUMS 3/3; test_verifiers 23/23; git diff origin/main -- geschuetzte Pfade leer; STATUS 3991 Zeichen
+files: 10 neu (scripts/r1_vier_spalten: einblock.py, einblock_lp.py, stufe1_{zeuge,familie,k2,positivkontrolle}.{py,out}) / 4 geaendert (docs/fernziel/R1_VIER_SPALTEN_FABLE.md, docs/RUN_LOG.md, docs/ANSAETZE.md, STATUS.md) / geschuetzte Pfade: leer
+deviations: Fusion q=7 nicht gerechnet; scipy/HiGHS zur Kandidatensuche in (L), Ergebnisse exakt nachgerechnet; (B)+(F)+(L) nur obere Schranke im Klassenmodell, fuer q=151, 1001 keine; Arrays aus ca-tools nicht ins Repo kopiert; STATUS: "Axiom-Gate oct #70 gemergt" und "Punkte 2-5 los?" gestrichen; origin/main in den Zweig gemergt (Konflikt ANSAETZE R1-RUNDE); Budget: Erstlauf 174 s / Repro 174 s / gesamt 348 s
+unverified: Lemma 1, Lemma 2 (nur q=5 aufgezaehlt), O1-O4, Beweisschritte (a)-(d) von Satz 3: Belegart C; Satz 3 ausserhalb der 249 gerechneten q: nicht gezeigt; Grenzwert C* -> e: C; "(C*-1)c ohne Wachstum in q": vier q gerechnet, sonst C
+repro: cd scripts/r1_vier_spalten && python3 stufe1_familie.py | sha256sum -> c465efce849054d20ae63621fe4b296ac8c4a2b36bd9f7726db802f59ebe1f9d
+decision_question:
+  A: VIER-SPALTEN schliessen. Formel: (U_1) M <= w(F_J(r) ohne U_r). Vorhersage: Zeuge bleibt Grenze fuer Mittelungsmethoden. Tabellenwert: C* = 2,63 (q=100001), (C*-1)c <= 0,92.
+  B: konvexe Fassung (C) beauftragen. Formel: Stufe-2-Lift, Messgroesse C*. Vorhersage: Familie liegt ab c = 0,65/eps drin. Tabellenwert: C_ub = 1,0159 bei c = 40.
+  C: Satz 3 fuer alle q >= 9 beweisen lassen (gamma = 1). Vorhersage: gilt. Tabellenwert: 249 von 249 q.
+```
