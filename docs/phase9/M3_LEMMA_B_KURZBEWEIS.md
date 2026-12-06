@@ -18,6 +18,12 @@ Sei `A ⊆ F₃³` mit Schichten `X, Y, Z ⊆ F₃²` (`z = 0, 1, 2`), keine Sch
 
 [`scripts/pruefer/m3_lemma_b_zaehlung.py`](../../scripts/pruefer/m3_lemma_b_zaehlung.py): alle `511²` Paare `(X, Y)`, dazu das kleinste zulässige `Z = {−x−y : x ∉ X, y ∉ Y}` und alle nicht vollen Obermengen. Ergebnis nach `|A|`: `15: 108`, `16: 1296`, `17: 21951`, `18: 92574`; kein Träger mit `|A| ≤ 14`. Damit ist Lemma B ohne Schichtlemma und ohne SAT bestätigt, und die Anzahlen 108 / 1.296 aus Dots Aufzählung stimmen.
 
-## Nicht geprüft (C)
+## Typ S für 15 und 16 Punkte (Idee Dot, Gegenlese Claude 06.12.: trägt, B)
 
-Dots Strukturaussage zu Typ S über Kneser: Bei 15 Punkten bestehen die Schichten aus einer, zwei und zwei parallelen affinen Geraden; jeder 16er entsteht aus einem 15er durch einen Zusatzpunkt; ab 17 Punkten gilt der 15er-Kern nicht mehr durchgehend. Laut Dot vereinfacht das Lemma B, schließt aber keinen der sieben offenen Teilfälle bei `M = 42`. **Gegenlese Fable (06.12.)** kann sich darauf beschränken.
+Sei `X` die kleinste Schicht, `A`, `B` die Komplemente der beiden anderen (nicht leer, da keine Schicht voll). Aus Schritt 3 oben: `−(A+B) ⊆ X`. Bei `N = |A| ≤ 16` (Trägergröße) ist `|X| ≤ 5` und `|A| + |B| − 1 = 17 − N + |X| > |X| ≥ |A+B|`.
+
+1. Nach Kneser (`|A+B| ≥ |A+H| + |B+H| − |H|`, `H` Stabilisator von `A+B`) ist `H` nicht trivial; `H = F₃²` scheidet aus (`|A+B| = 9 > |X|`). Also `|H| = 3`, `A+B` Vereinigung von Nebenklassen mit `|A+B| ≤ 5`: genau eine affine Gerade `L`. Dann liegen `A` und `B` je in einer Nebenklasse von `H`.
+2. **15 Punkte:** `|Y|, |Z| ≥ 6`, `|X| ≥ |L| = 3` erzwingen `(3, 6, 6)`: `X = −L`, `Y`, `Z` je zwei volle Parallelen zur Richtung `H`. Anzahl: 4 Richtungen · 3 Wahl der Linienschicht · 3 · 3 Nebenklassen = **108**.
+3. **16 Punkte:** Profile `(4, 6, 6)` oder `(3, 6, 7)` (bis auf Vertauschung); `X` enthält die volle Gerade `−L` und keine zweite (zwei Geraden haben ≥ 5 Punkte). Ein 15er-Kern muss seine Einzelgerade in der einzigen Schicht mit < 6 Punkten haben, also `−L`; seine Doppelgeraden sind die Komplemente der eindeutigen Nebenklasse von `H`, die `A` bzw. `B` enthält. Also genau ein Kern; umgekehrt ist jeder Kern plus einer der 12 fehlenden Punkte ein Träger (keine Schicht wird voll): **108 · 12 = 1296**.
+
+Beide Anzahlen stimmen mit der unabhängigen Zählung oben überein. Die sieben offenen Teilfälle bei `M = 42` berührt das nicht. Die Gegenlese durch Fable für diesen Punkt entfällt.
