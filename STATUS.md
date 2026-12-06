@@ -28,10 +28,9 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- K3 in Lean? [Machbarkeit](docs/fernziel/K3_LEAN_MACHBARKEIT.md) (06.12.): 5–9 Runden, erst Stufe A (Kopplung 4.1); Ablageort und Zeilengrenze (Protokoll §10) klären.
+- Lean R1: K3 (c) gemergt (oct #68, Abnahme offen), K4 läuft. Übergabe: [`UEBERGABE_OPUS_CHAT_2026-12-06`](docs/UEBERGABE_OPUS_CHAT_2026-12-06.md).
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools nutzt seit `#155` Zenodo).
 - `main` nur über Pull Requests (seit 01.12. auch Codex)?
-- UEBERGANG-TQ: Gegenlese der Methodengrenzen (§5 Prüfliste) oder Theorie-Platz direkt an Lean R2-K?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 
 ## Verweise
