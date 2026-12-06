@@ -1,0 +1,168 @@
+% Internal draft, 2026-12-06. Evidence C (editorial proof and corollary).
+% Existing K4-fin: A; K4 limit: B. No novelty or acceptance claim.
+% Lean names refer to Can464 in open-conjecture-targets.
+% Fragment for amsart with amsmath, amssymb; no external bibliography needed.
+\section{A parity bound for the excess at strength three}
+\label{sec:r1-k4}
+Write $\Delta(t,k,q)=\operatorname{CAN}(t,k,q)-q^t$, where rows of a
+covering array are indexed and repetitions are allowed.
+
+\medskip\noindent\textbf{Theorem (K4-fin and K4).}
+For odd $q\ge101$, every $\operatorname{CA}(N;3,q+2,q)$ satisfies
+$9(N-q^3)^2>q^3$. Moreover, along odd integers,
+\[
+ \liminf_{q\to\infty}\frac{\Delta(3,q+2,q)}{q^{3/2}}
+ \ge \frac{1}{(2000/729)^{1/4}+\sqrt{5/3}}.
+\]
+
+\begin{proof}
+Put $k=q+2$, $d=N-q^3\ge0$, and let $n_J(u)$ count rows with
+restriction $u$ on $J$. The excesses on one, two and three columns are
+$e_i=n_i-q^2$, $\delta_{ij}=n_{ij}-q$ and $m_J=n_J-1$, respectively.
+Each projection has total excess $d$; summing over a coordinate gives
+its marginal excess. Thus $0\le m_J\le\delta_{ij}\le e_i$ for
+$i,j\in J$, evaluated on the same row. On a row $r$, put
+$S=\sum_i e_i$, $H=\sum_{|J|=3}m_J$, and $R=\#\{J:m_J>0\}$.
+If $a(r,s)$ counts agreements, then $H=\sum_{s\ne r}\binom{a(r,s)}3$.
+% Lean: K3Fin.excessD_nonneg, triple_nonneg, pair_nonneg, triple_le_pair;
+% K3Fin.pair_le_col, triple_le_col (K4Row.lean);
+% K3Coupling.rowTripleIdentity.
+
+\emph{Parity and coupling.} Fix a column $j$ and a symbol $\sigma\ne r_j$.
+On the $v=q^2+q+1$ points $\{\infty\}\cup(([k]\setminus\{j\})\times V)$,
+where $V$ is the alphabet, take the blocks of the rows with $s_j=\sigma$
+and the $q+1$ blocks $\{\infty\}\cup(\{i\}\times V)$ for $i\ne j$.
+All blocks have size $q+1$ and cover every pair. Let $\rho(x)$ and
+$\lambda(x,y)$ be point and pair degrees. For
+$X=\{\infty\}\cup\{(i,r_i):i\ne j\}$, put
+$D=\sum_{x\in X}(\rho(x)-q-1)=\sum_{i\ne j}\delta_{ji}(\sigma,r_i)$.
+Write $h_B=|B\cap X|$, $o=\#\{B:h_B\text{ odd}\}$ and
+$T=\sum_B\binom{h_B}3$.
+For $p\notin X$, the sum $\sum_{B\ni p}h_B=\sum_{x\in X}\lambda(p,x)$
+is odd if all these pair degrees are one. Hence
+\[
+ 1\le\#\{B\ni p:h_B\text{ odd}\}+\sum_{x\in X}(\lambda(p,x)-1).
+\]
+Since $\sum_{y\ne x}(\lambda(x,y)-1)=q(\rho(x)-q-1)$ and an odd block
+contains at most $q$ outer points, summation yields $q^2-1\le qo+qD$.
+Also $\mathbf1_{h\text{ odd}}\le4\binom h3+2h-h^2$ for every integer
+$h\ge0$. Summing this and using
+$\sum_B h_B=|X|(q+1)+D$ and
+$\sum_B h_B(h_B-1)\ge |X|(|X|-1)$ gives $o\le4T+D$.
+Consequently $4T\ge q-1/q-2D$.
+% Lean: K3Coupling.outer_point, outer_le, odd_indicator_le, odd_le, parityLemma.
+The added blocks meet $X$ twice, so $T=\sum_{s:s_j=\sigma}\binom{a(r,s)}3$.
+Sum over $\sigma\ne r_j$, using $\sum_\sigma D\le S$ (over these symbols
+only). This gives, on every row,
+\begin{equation}\label{eq:r1-k4-coupling}
+ H+S/2\ge A:=\frac{(q-1)(q^2-1)}{4q}.
+\end{equation}
+% Lean: K3Coupling.cut_bound, couplingBound; K4.coupling_row.
+In particular $d>0$, since otherwise all excesses vanish.
+
+\emph{Truncation and budgets.} Set $b=2q/3$, $w_{ij}=\min(\delta_{ij},b)$,
+$P=\sum_{i<j}w_{ij}$ and $h=\#\{ij:\delta_{ij}>b\}$. Split $H$ into
+$H_s=\sum_J\min(m_J,b)$ and $H_l=\sum_J(m_J-b)_+$.
+For $w_{ii}=0$ and $M_{ij}=\sqrt{w_{ij}}$, Cauchy--Schwarz twice gives
+$\sum_{ijl}M_{ij}M_{jl}M_{li}\le(\sum_{ij}M_{ij}^2)^{3/2}=(2P)^{3/2}$:
+first bound $\sum_{il}M_{li}(M^2)_{il}$, then use
+$(M^2)_{il}^2\le(\sum_j M_{ij}^2)(\sum_j M_{jl}^2)$.
+The ordered sum counts each triangle six times.
+H\"older on the $R$ positive triplets, with
+$\min(m_J,b)\le(w_{ij}w_{jl}w_{il})^{1/3}$, yields
+\begin{equation}\label{eq:r1-k4-small}
+ H_s\le (2/9)^{1/3}P R^{1/3}.
+\end{equation}
+% Lean: K3Fin.splitIdentity, trace_cube_sq_le, weightedTriangle, smallBound.
+Every positive large term is supported on a triangle in the graph of
+$\delta_{ij}>b$. Its contribution satisfies
+$3(m_J-b)_+\le\sum_{i\in J}e_i$. For a fixed $i$, the triangles through
+$i$ inject into the $h$ edges by taking the opposite edge. Thus
+\begin{equation}\label{eq:r1-k4-large}
+ 3H_l\le Sh.
+\end{equation}
+% Lean: K3Fin.rowLargeBound_row; K4.rowLargeBound (statement RowLargeBound).
+Over the $N$ row indices, the mean budgets are
+\[
+\begin{array}{ll}
+ \overline S\le S_0=kd(q^2+d)/N,&
+ \overline R\le R_0=2\binom k3d/N,\\
+ \overline P\le P_0=(q+b)\binom k2d/N,&
+ \overline h\le h_0=(1+q/b)\binom k2d/N.
+\end{array}
+\]
+Indeed a single-symbol cell contributes $(q^2+e)e\le(q^2+d)e$;
+a repeated triple contributes $m+1\le2m$; a pair cell contributes
+$(q+\delta)\min(\delta,b)\le(q+b)\delta$ or
+$(q+\delta)\mathbf1_{\delta>b}\le(1+q/b)\delta$. Sum cellwise.
+% Lean: K3Fin.budgets.
+
+\emph{Affine averaging.} Define the positive constants
+\[
+ a^4=\frac{2P_0^3R_0}{9A^3},\qquad
+ g^2=\frac{S_0(h_0+3/2)}{3A},
+\]
+and the nonnegative row scores
+$u=\frac a4(3P/P_0+R/R_0)$ and
+$v=\frac g2(S/S_0+(h+3/2)/(h_0+3/2))$.
+By AM--GM, \eqref{eq:r1-k4-small} gives $H_s/A\le u^{4/3}$,
+and \eqref{eq:r1-k4-large} gives $(H_l+S/2)/A\le v^2$.
+By \eqref{eq:r1-k4-coupling}, $1\le u^{4/3}+v^2$, so $u+v\ge1$
+(otherwise both powers are at most their bases). Averaging the affine
+scores, not their powers, proves
+\begin{equation}\label{eq:r1-k4-affine}
+ 1\le a+g.
+\end{equation}
+% Lean: K4.row_core, row_score, average with rational upper bounds on a,g.
+
+Suppose $q\ge101$ and $9d^2\le q^3$. Then $d/q^2\le1/30$.
+Using $N\ge q^3$, $(1+2/q)(1+1/q)\le10506/10201$ and $q\ge101$ in the budgets gives
+\[
+\begin{array}{ll}
+ A\ge A_0q^2,& A_0=255000/1030301,\\
+ S_0\le s_0d,& s_0=3193/3030,\\
+ R_0\le r_0d,& r_0=3502/10201,\\
+ P_0\le p_0d,& p_0=8755/10201,\\
+ h_0\le t_0d/q,& t_0=26265/20402.
+\end{array}
+\]
+Consequently
+\[
+\begin{aligned}
+ a^4&\le\frac{2p_0^3r_0}{729A_0^3}
+ =\frac{193249862677}{4920750000000}<(9/20)^4,\\
+ g^2&\le\frac{s_0}{A_0}\left(\frac1{60}+\frac{t_0}{27}\right)
+ =\frac{377262529}{1377000000}<(53/100)^2.
+\end{aligned}
+\]
+This contradicts \eqref{eq:r1-k4-affine}, since $9/20+53/100=49/50<1$.
+% Lean: K4.d_le_q2, aQ_ge, budgetS_le101, budgetR_le101, budgetB_le101,
+% budgetC_le101, a_bound, g_bound, k4FinBound (statement K4FinBound).
+
+For the limit it suffices to consider subsequences with
+$x=d/q^{3/2}$ bounded. As $q\to\infty$, the ratios
+$A/q^2,S_0/d,R_0/d,P_0/d,qh_0/d$ tend to
+$1/4,1,1/3,5/6,5/4$, respectively, uniformly for bounded $x$.
+Thus $a^4=(2000/729)x^4+o(1)$ and $g^2=(5/3)x^2+o(1)$.
+Equation \eqref{eq:r1-k4-affine} implies
+$1\le ((2000/729)^{1/4}+\sqrt{5/3})x+o(1)$, proving the limit claim
+on taking minimum-size arrays.
+% Limit step: prose only; no K4 limit Lean declaration claimed.
+\end{proof}
+
+\medskip\noindent\textbf{Corollary.}
+For $t\ge3$, odd $q\ge101$ and $k\ge q+t-1$,
+\[
+ \Delta(t,k,q)>\frac13q^{t-3/2}.
+\]
+\begin{proof}
+Delete columns until $k=q+t-1$, retaining all row indices. Fix any
+$t-3$ columns. Each of their $q^{t-3}$ symbol assignments defines a
+fiber which, on the remaining $q+2$ columns, is a strength-three
+covering array: every triple in those columns extends the fixed
+assignment to a prescribed $t$-tuple. If its size is $N_z$, K4-fin
+implies $N_z-q^3>q^{3/2}/3$. Sum over the disjoint fibers, using
+$\sum_z N_z=N$. This includes $t=3$ (one fiber) and arbitrary row
+multiplicities. No prior index-one nonexistence bound is needed.
+% Lean: K4FinBound applies to each fiber; the fiber lift is prose (C).
+\end{proof}
