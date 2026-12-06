@@ -1,5 +1,6 @@
-% INTERNAL DRAFT F3 -- 6 December 2026 -- not for submission or circulation.
-% Revision assignment: docs/fernziel/AUFTRAG_MANUSKRIPT_R3R4_F3.md; F2 base blob 9e37491e0a212add1dfd1ddf2e72711ab1e75b20.
+% INTERNAL DRAFT F4 -- 7 December 2026 -- not for submission or circulation.
+% Revision assignment: docs/fernziel/AUFTRAG_MANUSKRIPT_R3R4_F4.md; F3 base blob 2f5b56c75fa207c5e83d99d6952a9466d2c4696e.
+% F4 sources: RAHMUNG_GEGENLESE_CHATGPT_2026-12-07.md part 2; NEUHEIT_ABNAHME_CLAUDE.md (Turan, full-text and Bush addenda); F3_UND_GATE_ABNAHME_CLAUDE.md.
 % Assignment: covering-arrays-theory/docs/fernziel/AUFTRAG_MANUSKRIPT_R3R4.md
 % All mathematical statements below are transcribed or editorially restated from the assigned sources.
 % Evidence A = machine-checked according to repository acceptance; B = proof with independent reading;
@@ -31,17 +32,20 @@
 \newtheorem*{b2thm}{Theorem (B2)}
 \theoremstyle{remark}
 \newtheorem{remark}{Remark}[section]
-\title[Covering arrays with a fixed column excess]{Projective rank constructions and excess bounds for covering arrays with a fixed column excess}
+\title[Vertex Tur\'an bounds for $q$-ary cubes]{Vertex Tur\'an bounds for $q$-ary cubes and projective covering arrays}
 \author{[AUTHOR]}
-\date{6 December 2026 --- internal draft; not for submission}
-\keywords{covering arrays, finite fields, projective line, symbol cuts, formal verification}
+\date{7 December 2026 --- internal draft; not for submission}
+\keywords{vertex Tur\'an density, coordinate faces, covering arrays, projective line, symbol cuts, formal verification}
 \begin{document}
 \begin{abstract}
-For a covering array of strength $t$ with $k$ columns over an alphabet of size $q$, write $\Delta(t,k,q)=\CAN(t,k,q)-q^t$ for the excess over the elementary projection bound.
-Let $s$ be a prime power, $q=s+1$, and $k=t+r$ with $r\geq1$. A family of linear maps from $\F_s^2$ to $\F_s^{t+2r-1}$ defines a covering array by selecting exactly those projective symbol words whose image vectors are linearly dependent. Averaging over the maps gives an explicit finite product bound on its size, and a surjective labelling extends the construction to alphabets of size at least $s+1$.
-For $r\geq2$, $q\geq2$ and $t\geq2q-2$, a symbol-cut and projection-counting argument gives $(2q^2-q+1)\Delta(t,t+r,q)\geq q^t(q-1)$.
-Together these estimates give $\Delta(t,t+r,q)=\Theta_r(q^{t-1})$ for fixed $r\geq2$ along $q=s+1$, uniformly in $t\geq2q-2$; a bounded gap from $q-1$ to a prime power gives the same order with constants depending on the gap bound. We also give a lower bound for the excess of every array in the rank class and discuss the case $t=q-1$, $k=q+2$.
-The order assertion is restricted to $t\geq2q-2$: on the diagonal at $t=q$, the B2 lower bound and the rank upper bound have orders $q^{t-2}$ and $q^{t-1}$ respectively (on the stated alphabet sequence), leaving the exponent open. The projective covering and size bounds, the labelled covering and size bounds, the rank-class lower bound and the finite inequalities underlying the order result have Lean formalizations; the asymptotic statements are prose consequences. This document is an internal synthesis for review.
+We study sets of vertices meeting every full coordinate two-face of a $q$-ary cube, or, equivalently, their complements avoiding all such faces. Write $\pi(q)$ for the limiting maximum avoidance density. In covering-array notation let $\Delta(t,k,q)=\CAN(t,k,q)-q^t$ and $\gamma(q)=\lim_{t\to\infty}\Delta(t,t+2,q)/q^t$. We obtain
+\[
+ \gamma(q)=\Theta(q^{-1}),\qquad
+ \pi(q)=1-q^{-2}-\Theta(q^{-3})
+\]
+as $q=s+1\to\infty$ with $s$ a prime power, and more generally along sequences with a bounded nonnegative gap $q-1-s$ to a prime power $s$.
+The upper bound uses a projective rank-loss construction and averaging; the lower bound uses symbol cuts and projection counting. For general fixed $r\geq2$, the same estimates yield $\Delta(t,t+r,q)=\Theta_r(q^{t-1})$ along $q=s+1$, uniformly for $t\geq2q-2$, with constants also depending on the gap bound in the labelled extension. We give an explicit finite product upper bound for $r\geq1$ and a lower bound within the rank class. At $t=q$ on the diagonal, the excess exponent remains open. We also discuss the family $t=q-1$, $k=q+2$. The projective and labelled covering and size bounds, the rank-class lower bound and the finite inequalities underlying the order result have Lean formalizations; the limit and order assertions are prose consequences. This is an internal synthesis for review.
+% Beleg B (limit and Turan reformulation): F3 diagonal limit and Corollary on fixed column excess; AUFTRAG_MANUSKRIPT_R3R4_F4.md tasks 1--2; RAHMUNG_GEGENLESE_CHATGPT_2026-12-07.md part 2.
 % Beleg A: RangAllgemein.lean ra1, ra2; RangBruecke.lean isCoveringArray_rankLoss, exists_coveringArray; R3OrderChain.lean lowerBound, upperBound, upperBoundExplicit.
 % Beleg A: RankLabelChain.lean labelCover, labelSize, classBound; RL_RG_LEAN_ABNAHME_CLAUDE.md.
 % Beleg B: R3_RANG_ALLGEMEIN.md RA3/RA4; IDEEN_FABLE.md RL-R2; STRATEGIE_ABNAHME_CLAUDE.md (transition t=q); FERNZIEL.md R2/R3.
@@ -49,20 +53,27 @@ The order assertion is restricted to $t\geq2q-2$: on the diagonal at $t=q$, the 
 \maketitle
 
 \section{Introduction}
-A covering array is a finite collection of words with the property that every prescribed tuple on any given set of $t$ coordinates occurs in at least one word. It is the simultaneous requirement on all choices of the coordinates, rather than a single surjective projection, that makes the minimization of the number of rows difficult. The number of rows cannot be less than $q^t$, since a single projection must realize $q^t$ different tuples. Our subject is the excess beyond this bound, in the regime in which the number of columns is only a fixed amount larger than the strength.
-% Beleg B: FERNZIEL.md, question and R3/R4; definitions also Challenge.lean.
+Given a $q$-element alphabet $Q$, a full coordinate two-face of $Q^n$ is obtained by fixing $n-2$ coordinates and letting the other two range over $Q$. We ask how few vertices can meet all such faces, or equivalently how many vertices can avoid containing any full face. This is the vertex Tur\'an problem for full coordinate faces, not a problem about arbitrary four-cycles. The binary case is classical: the limiting maximum avoidance density is $2/3$ (Kostochka and Johnson--Entringer; see \cite{Kostochka,JE,EIL,Castoldi}). Nonbinary problems have also been studied: Wang, Zhang and Feng \cite{WZF} consider hitting coordinate subcubes for odd alphabets, and Li and Hao \cite{LiHao} study vertex Tur\'an densities in ternary cubes. The relation to their results is discussed in Section 4.
+% Literature (recorded B): NEUHEIT_ABNAHME_CLAUDE.md, Turan-Lesart and Nachtrag Volltexte; binary attribution as in F3.
 
-The Bush bound is a natural point of reference for arrays attaining the elementary projection bound. Over a finite field, the familiar Reed--Solomon/Bush construction uses polynomial evaluations, with the projective line supplying evaluation positions. In the range of strengths in which that construction applies, the width $q+1$ is a useful benchmark for the alphabet of size $q$. The discussion in \cite{CKRS,BaiAffine} describes this starting point and constructions extending it. Here the dimension and the alphabet are arranged differently: projective points are the symbols in each coordinate, not the positions of the coordinates. In particular, the field has size $s$ while the projective alphabet has size $s+1$; the number of positions need not be bounded by that alphabet size.
-% Beleg B (context): FERNZIEL.md R3; NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.1 and 6.2.
-The original bibliographic reference is Bush \cite{Bush}. For the prime-power benchmark, the polynomial construction with width $q+1$ and $2\leq t\leq q$ is explicitly described by CKRS \cite[Lemma 3.3, proof]{CKRS}. This is a construction statement, not an assertion that $q+1$ is a universal maximum width. The stronger restriction relevant to $t\geq q$ is the index-one nonexistence bound; its exact statement in Bush's original notation has not been verified in this revision.
-% Source: CKRS author preprint, Lemma 3.3, p. 7; Bush 1952, DOI metadata only.
-\todo{T01. Bush (1952): the DOI landing page and the current Project Euclid PDF endpoint again returned only an HTML iframe; the legacy download endpoint was inaccessible. Obtain the original PDF and verify the theorem, parity and boundary cases, and printed pages before external circulation.}
-
-We use the notation
+A hitting set for all coordinate two-faces is exactly a covering array of strength $t=n-2$ on $n$ columns. In general a covering array realizes every prescribed tuple on every set of $t$ coordinates; the minimum number of rows is denoted by $\CAN(t,k,q)$ for $k$ columns. We write
 \begin{equation}\label{eq:excess-intro}
-  \Delta(t,k,q)=\CAN(t,k,q)-q^t,
-  \qquad k=t+r.
+  \Delta(t,k,q)=\CAN(t,k,q)-q^t,\qquad k=t+r.
 \end{equation}
+The term $q^t$ is the elementary projection lower bound. Let $\gamma(q)$ be the limit of $\Delta(t,t+2,q)/q^t$ as $t\to\infty$, and let $\pi(q)$ denote the limiting maximum avoidance density. Corollary~\ref{cor:turan} shows that the limits exist and that
+\[
+ \pi(q)=1-\frac{1+\gamma(q)}{q^2}
+       =1-q^{-2}-\Theta(q^{-3})
+\]
+as $q=s+1\to\infty$ with $s$ a prime power, or along sequences with $0\leq q-1-s\leq G_0$ for a fixed $G_0$. The order of the correction term is not asserted for unrestricted alphabet sizes. The underlying finite estimates are uniform for $t\geq2q-2$, and the more general fixed-$r$ result uses the same range.
+% Beleg B: FERNZIEL.md, question and R3/R4; definitions also Challenge.lean.
+% Beleg B (reformulation only): F3 diagonal limit and fixed-r order; F4 assignment and framing review part 2.
+
+The classical bounds of Bush concern arrays attaining $q^t$ rows (orthogonal arrays of index one). In Bush's notation $s$ denotes the alphabet size and $f(s^t,s,t)$ the maximum number of positions. For $s\leq t$ his bound is $f(s^t,s,t)\leq t+1$ \cite[p.~427]{Bush}. For $2\leq t\leq s$ and even $s$ the bound is $k\leq s+t-1$; for odd $s$ and $3\leq t\leq s$ it is $k\leq s+t-2$ \cite[pp.~430--431]{Bush}. In particular the first bound rules out index one on our diagonal when $t\geq q$.
+For prime powers $s>t$ Bush constructs an array with parameters $(s^t,s+1,s,t)$ by evaluating polynomials, adding a position given by the leading coefficient; for $t=3$ and $s$ a power of two he gives one further position \cite[pp.~431--432]{Bush}. See also \cite[Lemma 3.3, proof]{CKRS}. Here, by contrast, projective points are the symbols in each coordinate, not the positions of the coordinates: our field size is $s$ and our projective alphabet size is $s+1$.
+% Beleg B (context): FERNZIEL.md R3; NEUHEIT_VOLLTEXT_CHATGPT.md sections 1.1 and 6.2.
+% Source: Bush 1952, pp. 427, 430--432, as recorded by Claude's full-text review (NEUHEIT_ABNAHME_CLAUDE.md, Bush addendum) and specified in F4 task 3; CKRS author preprint, Lemma 3.3, p. 7. Original Bush PDF not independently reread in F4.
+
 There are two distinct issues. One is to construct arrays at small excess; the other is to derive constraints that apply to every covering array independently of its construction. These issues can be treated separately. The upper bound below comes from a dimension deficit in a linear map and a count of independent vectors over a finite field. The lower bound comes from counting repeated projections and the uncovered points of a symbol slice. In particular it uses no field structure on the alphabet.
 % Beleg B: R3_RANG_ALLGEMEIN.md RA1--RA3; R3_DIAGONALE.md D1/D2 and B2 prose chain.
 
@@ -87,7 +98,7 @@ For a fixed $r\geq2$ and $q=s+1$, the coefficient of $q^{t-1}$ in the lower esti
 The paper also distinguishes the size of a particular constructed array from the minimum over all arrays. Every rank array in our class contains entire coordinate lines arising from rank loss after one coordinate is deleted. Those lines force an excess of at least $(q-1)q^{t-2}$ when $t\geq2$. This gives a limitation on the class even in parameter ranges where the unrestricted minimum is not determined to that order. A relevant example is the odd-alphabet family $t=q-1$, $k=q+2$. Here the available general lower bound is of order $q^{t-2}$, whereas the rank construction on suitable alphabet sequences gives an upper bound of order $q^{t-1}$.
 % Beleg A: RankLabelChain.lean classBound. B: IDEEN_FABLE.md RL-R2; IDEEN_FABLE_GEGENLESE_CLAUDE.md; FERNZIEL.md R2-K.
 
-Section 2 sets out the conventions and the principal theorems; Section 3 proves the rank and labelled constructions. Section 4 derives the lower bound from B2, whose full proof is in Appendix~\ref{app:b2}. Section 5 describes the obstruction intrinsic to the rank class, and Section 6 specializes the upper bounds to the family with three free positions. Section 7 compares the mechanisms with the literature examined in the internal review, Section 8 specifies the scope of the formal verification, and Section 9 records the open questions. No priority claim is made.
+Section 2 sets out the conventions and the principal theorems; Section 3 proves the rank and labelled constructions. Section 4 derives the lower bound and the vertex Tur\'an corollary from the finite estimates, with the full proof of B2 in Appendix~\ref{app:b2}. Section 5 describes the obstruction intrinsic to the rank class, and Section 6 specializes the upper bounds to the family with three free positions. Section 7 compares the mechanisms with the literature examined in the internal review, Section 8 specifies the scope of the formal verification, and Section 9 records the open questions. No priority claim is made.
 
 \section{Preliminaries}
 Let $Q$ be a set of $q\geq2$ symbols. A $\CA(N;t,k,q)$, where $0\leq t\leq k$, is a sequence of $N$ words of $Q^k$ such that for every $F\subseteq\{1,\ldots,k\}$ of size $t$ and every assignment $a\in Q^F$ there is a row agreeing with $a$ on $F$. Repeated rows are allowed, and $N$ counts row indices. We denote the least possible $N$ by $\CAN(t,k,q)$. For $t=0$ the condition is that at least one row exists. Thus $\CAN(0,k,q)=1$.
@@ -131,7 +142,7 @@ The projective alphabet restriction can be relaxed without changing the rank-los
 \[
  \pi:Q\longrightarrow\PG(1,s).
 \]
-We use the same letter $\pi$ for the map on words obtained by applying it coordinatewise. Define the labelled rank array by
+We use the same letter $\pi$ for the map on words obtained by applying it coordinatewise; this labelling map is distinct from the limiting density $\pi(q)$. Define the labelled rank array by
 \begin{equation}\label{eq:label-array}
  A_T^\pi=\{a\in Q^n:\pi(a)\in A_T\}.
 \end{equation}
@@ -357,14 +368,31 @@ With $r$ and a bound on $g$ fixed, the binomial and geometric estimates used in 
 The uniformity here concerns $q\to\infty$ and all $t$ in the indicated range, not a simultaneous limit with unrestricted growing $r$ or growing gap. The range $t\geq2q-2$ is part of the conclusion; in particular this argument does not assert the same order at $t=q$ or $t=q-1$.
 % Beleg B: R3_RANG_GEGENLESE_CLAUDE.md Zusatz; FERNZIEL.md R3/R4; IDEEN_FABLE_GEGENLESE_CLAUDE.md.
 
-% Beleg B: R3_DIAGONALE.md D1; K3D_KOPPLUNG.md K3D-3; FERNZIEL.md R3 (accepted). Mention only, no K3D proof.
+% Beleg B: R3_DIAGONALE.md D1; FERNZIEL.md R3 (accepted).
 % Equation number (7) refers to the CKRS authors' preprint; NEUHEIT_ABNAHME_CLAUDE.md A5 corrected from (8).
-\begin{remark}[Diagonal limit]\label{rem:gamma}
-For fixed $q$, the standard derivation inequality of CKRS \cite[Section 3, derivation inequality (7) in the authors' preprint, p. 5]{CKRS}, written here as \eqref{eq:monotone}, gives a nondecreasing normalized diagonal excess. The words of coordinate sum zero in $\mathbb Z/q\mathbb Z$ form a covering array of strength $t$ on $t+2$ columns with $q^{t+1}$ rows: after fixing $t$ coordinates, one remaining coordinate can be chosen freely and the other is determined. Hence $0\leq d_t/q^t\leq q-1$, and the finite limit
-\[
- \gamma(q)=\lim_{t\to\infty}\frac{\Delta(t,t+2,q)}{q^t}
-\]
-exists. This elementary limit argument uses the classical derivation inequality together with the elementary null-sum construction from D1; it is not a priority claim for the limit. A separate three-dimensional coupling argument recorded in the source gives
+\begin{corollary}[Vertex Tur\'an density of full coordinate faces]\label{cor:turan}
+For each integer $q\geq2$ the normalized diagonal excess has a finite limit $\gamma(q)$, and the limiting maximum density $\pi(q)$ of a vertex set in $Q^n$ containing no full coordinate two-face exists. They satisfy
+\begin{equation}\label{eq:turan-density}
+ \gamma(q)=\lim_{t\to\infty}\frac{\Delta(t,t+2,q)}{q^t},\qquad
+ \pi(q)=1-\frac{1+\gamma(q)}{q^2}.
+\end{equation}
+As $q=s+1\to\infty$ with $s$ a prime power,
+\begin{equation}\label{eq:turan-order}
+ \gamma(q)=\Theta(q^{-1}),\qquad
+ \pi(q)=1-q^{-2}-\Theta(q^{-3}).
+\end{equation}
+The same orders hold along any sequence $q\to\infty$ with a prime power $s\leq q-1$ and $q-1-s\leq G_0$ for a fixed $G_0$, with constants allowed to depend on $G_0$.
+\end{corollary}
+% Beleg B: F3 diagonal limit and Corollary~\ref{cor:order} at r=2; F4 task 1 and framing review part 2. Finite ingredients A, not a separately formalized limit statement.
+\begin{proof}
+For fixed $q$, the standard derivation inequality of CKRS \cite[Section 3, derivation inequality (7) in the authors' preprint, p. 5]{CKRS}, written here as \eqref{eq:monotone}, gives a nondecreasing normalized diagonal excess. The words of coordinate sum zero in $\mathbb Z/q\mathbb Z$ form a covering array of strength $t$ on $t+2$ columns with $q^{t+1}$ rows: after fixing $t$ coordinates, one remaining coordinate can be chosen freely and the other is determined. Hence $0\leq d_t/q^t\leq q-1$, and the finite limit exists. This elementary limit argument uses the classical derivation inequality together with the elementary null-sum construction from D1; it is not a priority claim for the limit.
+
+With $n=t+2$, the minimum hitting density is $\CAN(t,t+2,q)/q^{t+2}=(1+d_t/q^t)/q^2$. The complement of a hitting set avoids all full two-faces, and conversely. Taking $t\to\infty$ gives \eqref{eq:turan-density}. By Corollary~\ref{cor:order} with $r=2$, the normalized excess is bounded above and below by positive multiples of $1/q$, uniformly for $t\geq2q-2$ on the stated alphabet sequences. Passing to the limit at fixed $q$ gives the order for $\gamma(q)$, and substitution in \eqref{eq:turan-density} gives the order for $\pi(q)$, including the bounded-gap extension.
+\end{proof}
+
+% Beleg B: K3D_KOPPLUNG.md K3D-3; FERNZIEL.md R3 (accepted). Mention only, no K3D proof.
+\begin{remark}[Diagonal estimates and context]\label{rem:gamma}
+A separate three-dimensional coupling argument recorded in the source gives
 \[
  \liminf_{q\to\infty}q\gamma(q)\geq\frac{121}{120},
  \qquad\text{or equivalently}\qquad
@@ -372,7 +400,7 @@ exists. This elementary limit argument uses the classical derivation inequality 
 \]
 We mention this estimate for the limit only; its proof and the other diagonal constructions are not included here. It must not be interpreted as a bound with this coefficient at a specified finite strength such as $t=q$.
 
-The classical binary value is $\gamma(2)=1/3$ (Kostochka and Johnson--Entringer; see \cite{Kostochka,JE,EIL,Castoldi}). For the latter equality, Castoldi et al.\ explicitly record the exact binary covering-array number in Remark 2; the older original proofs were not reread in F3. The classical weight construction of Tang and Chen \cite[Theorems 1--2, p. 213]{TCweight}, whose original text was examined in the prior literature review, gives only the upper estimate
+The classical binary value is $\gamma(2)=1/3$ (Kostochka and Johnson--Entringer; see \cite{Kostochka,JE,EIL,Castoldi}). For this equality, Castoldi et al.\ explicitly record the exact binary covering-array number in Remark 2; the older original proofs were not reread in F3. The classical weight construction of Tang and Chen \cite[Theorems 1--2, p. 213]{TCweight}, whose original text was examined in the prior literature review, gives only the upper estimate
 \[
  \gamma(q)\leq \frac{(q-1)^2}{2q-1}\sim q/2.
 \]
@@ -380,15 +408,15 @@ Here ``only'' describes the estimate from that construction, not a limitation of
 % Literature (recorded B): NEUHEIT_ABNAHME_CLAUDE.md, Turan-Lesart and Nachtrag Volltexte; NEUHEIT_VOLLTEXT_CHATGPT.md section 5 (TCweight); GEMINI_TURAN_2026-12-06.pdf conclusion. Binary attribution via the recorded review and Castoldi et al. Remark 2. No additional proof is introduced.
 \end{remark}
 % Beleg B: R3_DIAGONALE.md D1 and section 2; NEUHEIT_ABNAHME_CLAUDE.md A5 (Li--Hao).
-\begin{remark}[Vertex Tur\'an interpretation]
-A set of $N$ words in $[q]^n$ meets every full coordinate two-face if and only if it is a covering array $\CA(N;n-2,n,q)$ with distinct rows. Its complement therefore contains no full coordinate two-face. In the complementary avoidance formulation the limiting maximum vertex density is $1-(1+\gamma(q))/q^2$; the minimum hitting density is $(1+\gamma(q))/q^2$. The forbidden configuration is the entire $q\times q$ coordinate face, not merely a four-cycle. For $q=3$, the internal full-text comparison of Li--Hao \cite{LiHao} records that the density of this full forbidden face is not determined in their paper. For odd $q$, Wang, Zhang and Feng \cite{WZF} define $f(n,m)$ as the minimum number of vertices meeting all $(n-m)$-dimensional coordinate subcubes of a $q$-ary $n$-cube; setting $m=n-2$ identifies their quantity with $\CAN(n-2,n,q)$. Their full text was examined by the project's reviewer (not retrieved again in this revision). Their Lemma 3 gives $f(n,m)\geq q^m$, which here is just $q^t$, and their Theorem 2 gives the upper estimate
+\begin{remark}[Nonbinary vertex Tur\'an literature]
+For $q=3$, the internal full-text comparison of Li--Hao \cite{LiHao} records that the density of this full forbidden face is not determined in their paper. For odd $q$, Wang, Zhang and Feng \cite{WZF} define $f(n,m)$ as the minimum number of vertices meeting all $(n-m)$-dimensional coordinate subcubes of a $q$-ary $n$-cube; setting $m=n-2$ identifies their quantity with $\CAN(n-2,n,q)$. Their full text was examined by the project's reviewer (not retrieved again in this revision). Their Lemma 3 gives $f(n,m)\geq q^m$, which here is just $q^t$, and their Theorem 2 gives the upper estimate
 \[
  f(n,m)\leq\binom{n-1}{m-1}q^m-\binom{n-2}{m-1}q^{m-1}.
 \]
 For $m=n-2$ this grows quadratically in $n$ relative to $q^t$ for fixed $q$, and is eventually worse than the elementary uniform estimate from Remark~\ref{rem:gamma}. Thus the network formulation is directly relevant, but those estimates do not establish the quantitative diagonal bounds considered here.
 % Literature (recorded full-text review): NEUHEIT_ABNAHME_CLAUDE.md, Nachtrag Volltexte, Wang--Zhang--Feng, Lemma 3 and Theorem 2. The odd-alphabet restriction is retained.
 
-The subsequent comparison of Tur\'an, covering-array and coding literature reports that the statements $\gamma(q)\leq(3+o(1))/q$ along $q=s+1$, $\gamma(q)=\Omega(1/q)$ as $q\to\infty$, and the separate uniform bound $\gamma(q)<3$ were \emph{not found in the sources examined}. The last bound is a comparison target from the project, not an additional theorem of this manuscript. This observation is restricted to the documented passages and access conditions; it is not a priority or completeness claim. Li--Hao was read in full by the project reviewer, and Wang--Zhang--Feng was read in full after the initial search. The remaining access limits are described in Section 7.
+The subsequent comparison of Tur\'an, covering-array and coding literature reports that the statements $\gamma(q)\leq(3+o(1))/q$ along $q=s+1$, $\gamma(q)=\Omega(1/q)$ as $q\to\infty$, the order $\gamma(q)=\Theta(q^{-1})$ on the stated alphabet sequences, and the separate uniform bound $\gamma(q)<3$ were \emph{not found in the sources examined}. The last bound is a comparison target from the project, not an additional theorem of this manuscript. This observation is restricted to the documented passages and access conditions; it is not a priority or completeness claim. Li--Hao was read in full by the project reviewer, and Wang--Zhang--Feng was read in full after the initial search. The remaining access limits are described in Section 7.
 % Beleg D (literature comparison only): GEMINI_TURAN_2026-12-06.pdf, T1--T3 comparison and conclusion; NEUHEIT_ABNAHME_CLAUDE.md, Turan-Lesart and Nachtrag Volltexte. No claim is made from the unverified numerical examples in the Gemini report.
 \end{remark}
 
@@ -551,10 +579,12 @@ The equivalence of the row-indexed predicates is definitional. In particular the
 
 \subsection{Axioms and scope}
 According to the repository acceptance of PRs 62 and 63, the representative and projective-bridge proofs were checked with the standard axioms (reported CI runs 22--24). The acceptance of PR 64 reports a successful CI run 25 and an inspection of the printed axiom lists of L1, L2 and L3. These lists contain only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; in particular \texttt{sorryAx} is not present for these three theorems. The acceptance reports for PRs 64 and 65 also note that the workflow printed the lists but did not make their contents an automatic failure criterion. The manuscript preparation has not rerun Lean or independently fetched and inspected these CI logs.
-\todo{T03. The reference commits are now specified above. Perform the clean pinned Lean build and axiom checks, including the rank, bridge, order and label/class declarations; enforce a failing CI axiom gate for every disallowed axiom and retain the resulting logs. The present axiom report is taken from the recorded acceptance, not a local execution.}
+The later acceptance of the axiom gate (PR 70) records an automatic failure criterion allowing only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}; the gate also rejects missing or unreadable axiom-list output. Its coverage is limited to declarations actually printed by the checks files. This is a report of the acceptance, not a new inspection or execution of the workflow.
+% Source: F3_UND_GATE_ABNAHME_CLAUDE.md, LEAN-AXIOM-GATE; main run after merges not supplied in F4.
+\todo{T03. Insert the ID of a green axiom-gated run on \texttt{open-conjecture-targets} \texttt{main} after the merges of PRs 70 and 71: [RUN ID TO BE SUPPLIED BY JUSTUS]. Record its head commit and retain the build/axiom logs; verify that the checks print the relevant rank, bridge, order and label/class declarations. The earlier reference commits above are historical pins, not evidence of this run.}
 % Beleg A as recorded: R3_RANG_LEAN_ABNAHME_CLAUDE.md; R3_ORDNUNG_LEAN_ABNAHME_CLAUDE.md; RL_RG_LEAN_ABNAHME_CLAUDE.md. CI evidence is reported, not reproduced in this draft.
 
-The finite inequalities L1--L3 are the formalized ingredients of the order statement. The finite assertions in Theorem A$'$ and Theorem~\ref{thm:class} now likewise have formal counterparts (RL1, RL2, RG). The real-variable asymptotic notation, the bounded-gap extension of the order, and the asymptotic evaluations of the labelled bound remain prose consequences with independent readings, not separate checked formal statements. The R2 lower estimate and the three-dimensional coupling estimate are quoted at their recorded prose evidence level. This distinction is maintained even where a prose argument uses a lemma whose formal analogue is available.
+The finite inequalities L1--L3 are the formalized ingredients of the order statement. The finite assertions in Theorem A$'$ and Theorem~\ref{thm:class} now likewise have formal counterparts (RL1, RL2, RG). The real-variable asymptotic notation, the bounded-gap extension of the order and the asymptotic evaluations of the labelled bound remain prose consequences with independent readings, not separate checked formal statements. Corollary~\ref{cor:turan} is likewise a prose consequence of the finite bounds and the elementary limit argument. The R2 lower estimate and the three-dimensional coupling estimate are quoted at their recorded prose evidence level. This distinction is maintained even where a prose argument uses a lemma whose formal analogue is available.
 % Beleg B: R3_RANG_GEGENLESE_CLAUDE.md, IDEEN_FABLE_GEGENLESE_CLAUDE.md, FERNZIEL.md; formal scope as above.
 
 \section{Open problems}
@@ -727,7 +757,7 @@ The left-hand side is $q^{t-1}(q+u\sigma-q^2)=q^{t-1}\sigma(u-q)=\mathcal D/q$, 
 \bibitem{BaiSinger} X. Bai, \emph{Two-row covering perfect hash families from Singer cycles, and upper bounds for their length}, version 2 (8 November 2026), DOI \href{https://doi.org/10.5281/zenodo.24054350}{10.5281/zenodo.24054350}. [Version 2 full text; version 1 not separately read, DOI 10.5281/zenodo.23787053.]
 \bibitem{BaiTwo} X. Bai, \emph{Two-block covering arrays from elliptic curves and curves of genus two}, preprint (2026), DOI \href{https://doi.org/10.5281/zenodo.24055371}{10.5281/zenodo.24055371}. [Primary full text not obtained; DOI from the acceptance report and metadata mirror, not a direct Zenodo verification.]
 \bibitem{BBB} M. Bonini, M. Borello and E. Byrne, \emph{The geometry of covering codes in the sum--rank metric}, Designs, Codes and Cryptography \textbf{93} (2025), 2993--3009. DOI \href{https://doi.org/10.1007/s10623-025-01628-6}{10.1007/s10623-025-01628-6}. [HTML full text; exact pages of the cited statements not verified.]
-\bibitem{Bush} K. A. Bush, \emph{Orthogonal arrays of index unity}, Annals of Mathematical Statistics \textbf{23} (1952), 426--434. DOI \href{https://doi.org/10.1214/aoms/1177729387}{10.1214/aoms/1177729387}. [Bibliographic metadata verified; original text inaccessible in this revision.]
+\bibitem{Bush} K. A. Bush, \emph{Orthogonal arrays of index unity}, Annals of Mathematical Statistics \textbf{23} (1952), 426--434. DOI \href{https://doi.org/10.1214/aoms/1177729387}{10.1214/aoms/1177729387}. [Original full text read by the project reviewer; pp. 427, 430--432 as recorded in the F4 assignment and Bush addendum; not independently reread in F4.]
 \bibitem{Castoldi} A. G. Castoldi, A. N. Martinh\~ao, E. L. Monte Carmelo, P. H. Perondi and O. J. N. T. N. dos Santos, \emph{A classification of invariant sets of constant-weight tuples and applications to covering schemes}, Cryptography and Communications \textbf{18} (2026), 1429--1446. DOI \href{https://doi.org/10.1007/s12095-026-00890-2}{10.1007/s12095-026-00890-2}. [Publisher HTML full text, Section 2.2, Theorem 1, Corollary 2 and Remark 2 checked in F3.]
 \bibitem{CCK} M. A. Chateauneuf, C. J. Colbourn and D. L. Kreher, \emph{Covering arrays of strength three}, Designs, Codes and Cryptography \textbf{16} (1999), 235--242. DOI \href{https://doi.org/10.1023/A:1008379710317}{10.1023/A:1008379710317}. [Authors' preprint full text.]
 \bibitem{CKRS} C. J. Colbourn, G. K\'eri, P. Rivas Soriano and J.-C. Schlage-Puchta, \emph{Covering and radius-covering arrays: constructions and classification}, Discrete Applied Mathematics \textbf{158} (2010), 1158--1180. DOI \href{https://doi.org/10.1016/j.dam.2010.03.008}{10.1016/j.dam.2010.03.008}. [Relevant full-text passages; authors' preprint Section 3, p. 5, checked in F2.]
