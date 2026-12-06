@@ -14,7 +14,7 @@
 2. **(3.2) ist scharf (Folgerung L3).** Die B2-Lochschranke `H_c ≤ (q³/2)(1 + O(1/q)) x` wird von echten R2-Punktierungen bis auf den Faktor `2e + o(1)` erreicht, in allen `k` Punktierungen zugleich. Die Antwort auf Stufe 1 ist damit schärfer als die dort gestellte Alternative: Nicht nur eine einzelne Punktierung, auch die Kopplung über alle `k` Punktierungen erlaubt keine Lochschranke, die in `x` linear ist.
 3. **Methodengrenze (Satz M1).** Jede für alle R2-Arrays gültige Schranke `H̄ ≤ Φ_q(x)` mit `Φ_q(x)/x` nicht wachsend (linear, konkav) liefert in der Kette (3.6)/(3.7) höchstens `Δ ≥ (2e + o(1)) q^{t−2}`. R2-K (Konstante 1) liegt also bis auf den Faktor `2e ≈ 5,44` an der Grenze der Methode. Über den Exponenten `t − 2` kommt man nur mit einer Aussage, die in `x` überlinear ist oder `x` gar nicht als einzige Größe benutzt.
 4. **Warum die Daten täuschten.** `max H_i/(q² x) ≤ 8/25` bei `q = 3, 5, 7` ist ein Effekt kleiner `q`: Bei den Rang-Arrays ist der Erwartungswert des Quotienten `0,10` (`q = 5`), `0,41` (`q = 9`), `1,12` (`q = 17`), `2,57` (`q = 33`), `5,50` (`q = 65`) und wächst wie `q/(4e)`. Die Schwelle 1 wird erst bei `q = 17` erreicht.
-5. **Zweite Probe (Lifts, §5).** Für Coset-Lifts `L_t(R)` (Tabellen-Arrays `q = 5, 7`, LIN-2D auf Quadraten) ist die Lochzahl im Quotientenraum exakt berechenbar (Lemma Q1). §REPLACE_LIN2D_SHORT§
+5. **Zweite Probe (Lifts, §5).** Für Coset-Lifts `L_t(R)` (Repo-Listen `q = 5, 7`, darunter das Tabellen-Array `q = 7`; LIN-2D auf Quadraten) ist die Lochzahl im Quotientenraum exakt berechenbar (Lemma Q1). Sie stimmt bei `q = 5, 7` (alle Punktierungen) und bei LIN-2D `q = 9` (zwei Punktierungen, 55,8 Mio. Zeilen) mit der direkten Zählung überein. Auf LIN-2D (`q = 9, 25, 49, 81, 121`) fällt der Mittelwert `H̄/(q² x)` von `0,40` auf `0,21`; die gemittelte Form ist dort erfüllt. Die Punktierungen an den zwei Zusatzspalten haben aber Lochanteil gegen `1/3` und `H_c/(q² x) = 16/27, 32/25, 96/49, 640/243, 400/121`. Die Form mit `max_c` statt Mittel (so in R2-LOCH-DATEN beobachtet, `≤ 8/25`) ist also schon an expliziten Arrays falsch, ab `q = 9`.
 6. **Was bleibt (D, §7).** Nicht widerlegt ist nur, was auf allen bekannten Arrays leer ist (etwa `H̄ ≤ C q² x + C′ x²/q^{t−4}`, das `Δ = Ω(q^{t−3/2})` gäbe). Ein Beweis muss Arrays mit `x = ε q^{t−1}` von den Rang-Arrays mit `x ≈ 4 q^{t−1}` trennen, die schon volle 3D-Permutationszellen in jedem Spaltentripel tragen (§4).
 
 Kein neuer Exponent, keine neue Untergrenze. R2-K und RA4 bleiben unverändert B.
@@ -227,7 +227,57 @@ R2-K benutzt nur `[o_w ungerade] ≤ o_w`. In einer vollen Permutationszelle mit
 
 Für die Auswertungsspalte `ξ₀` ist die Klasse von `(c, d, e, a, b)` durch `(P₀, a, b)` mit `P₀ = (c − e ξ₀², d − e ξ₀)` gegeben. Über eine zweite Auswertungsspalte `ξ₁` erreicht man von ihr aus genau die Punkte `(c′, d′, 0, a, b)` mit `(c′, d′)` auf der Geraden durch `P₀` in Richtung `(ξ₀ + ξ₁, 1)`. Das sind `q − 1` der `q + 1` Richtungen. Hat `(a, b)` nur einen Vertreter, so ist die Klasse höchstens dann ein Loch, wenn `P₀` auf einer der beiden fehlenden Geraden durch ihn liegt. Für Listen mit `m = (1 + o(1)) q²` erwartet man daher in den Auswertungsspalten einen Lochanteil der Ordnung `1/q`, nicht `1/e` (D; Zahlen in §5.2).
 
-§REPLACE_SEC5_DATA§
+Für die Zusatzspalte `a` (ebenso `b`) ist die Lage anders: Die Klasse von `(c, d, e, a, b)` mit `e ≠ 0` wird nur über eine Auswertungsspalte `ξ` erreicht, und zwar genau dann, wenn einer der `q` Punkte `(c − e ξ², d − e ξ)` einer Parabel zu einem Vertreter `(·, ·, a′, b)` gehört. Bei festem `b` gibt es etwa `q` solche Punkte unter `q²`. Dort ist ein Lochanteil konstanter Ordnung möglich (D; Zahlen in §5.2).
+
+### 5.2 Rechnung ([`lift_loecher.txt`](r2_loch/lift_loecher.txt))
+
+Skript `lift_loecher.py` mit `quot_mark.c`, `v2_brute.c` (Subagent Opus nach Vorgabe); es benutzt `read_reps`, `m_rows`, `lift` aus `scripts/phase7_lift.py`, `GeneralGF` und `build` aus `scripts/pruefer/lineare_listen_2d.py` unverändert.
+
+**Prüfung von Q1.** `g_ξ = −(ξ², ξ, 1, 0, 0)` durch Interpolation bestätigt für `q = 5, 7, 8, 9, 11, 25, 49, 81, 121`. Direkte Zählung (Lift ausgeschrieben, Kugeln markiert) gegen `q^{t−2} h_c`:
+
+| Array | `N` | Punktierungen | direkt = Quotient |
+|---|---:|---|---|
+| `L_4(R)`, `data/phase7/R_q5_m34.txt` | 850 | alle 7 | ja: `H = (1275, 1200, 1325, 1250, 1200, 0, 350)` |
+| `L_6(R)`, `data/phase7/R_q7_m68.txt` | 163 268 | alle 9 | ja: `H = (405769, 400967, 396165, 408170, 412972, 398566, 403368, 67228, 86436)` |
+| `L_8(R)`, LIN-2D `q = 9`, `m = 105` | 55 801 305 | Spalte 0 und Spalte `a` | ja: `357 128 352 = 9⁶ · 672` und `612 220 032 = 9⁶ · 1152` |
+
+Bei `q = 5, 7` wurde zusätzlich die Stärke `t` vollständig nachgezählt (0 fehlende Tupel). Der Lift für `q = 7` hat als kanonischer Text den SHA-256 `3b6030f0…f1c12e`, laut Ausgabe gleich dem des Tabellen-Arrays `CA(163268; 6, 9, 7)`; seine `H_c` sind die aus R2-LOCH-DATEN. Das Tabellen-Array für `q = 7` ist also dieser Lift. Das Tabellen-Array für `q = 5` (`N = 825`, R2-LOCH-DATEN) ist ein anderes Array als `L_4(R)` mit `m = 34`.
+
+**LIN-2D, `q = s²` ungerade.** `m = q² + qs − s`, `y = m − q² = s(q − 1)`, `x = y q^{t−2}`; `h_c = H_c/q^{t−2}`, `ρ_c = H_c/(q² x) = h_c/(q² y)`. Listen `q = 9, 25` aus dem Repo (SHA-256 gegen `SHA256SUMS`), `q = 49, 81, 121` mit `build` erzeugt; für alle ist `M(R)` ein `CA(m; 2, q+2, q)` (0 fehlende Paare).
+
+| `q` | `m` | `h` Auswertungsspalte (typisch) | `h` Spalten `a`, `b` | Mittel `h/q⁴` | Mittel `ρ` | `max_c ρ_c` | `H_c/B` (min–max) |
+|---:|---:|---:|---:|---:|---:|---:|---|
+| 9 | 105 | 672 | 1 152 | 0,1181 | 0,398 | 16/27 = 0,593 | 0,085–0,148 |
+| 25 | 745 | 22 080 | 96 000 | 0,0707 | 0,368 | 32/25 = 1,28 | 0,025–0,107 |
+| 49 | 2 737 | 189 504 | 1 580 544 | 0,0424 | 0,303 | 96/49 = 1,96 | 0,0098–0,082 |
+| 81 | 7 281 | 910 080 | 12 441 600 | 0,0276 | 0,252 | 640/243 = 2,63 | 0,0048–0,066 |
+| 121 | 15 961 | 3 141 600 | 63 888 000 | 0,0193 | 0,214 | 400/121 = 3,31 | 0,0027–0,055 |
+
+`B` ist die rechte Seite von (3.2). Je `q` nehmen die Auswertungsspalten drei Werte an: den typischen, bei `s − 2` Spalten einen um `q − 1` kleineren, bei einer Spalte einen größeren (`848, 23712, 196128, 928640, 3183600`). An allen fünf `q` gilt exakt (angepasst, nicht bewiesen):
+
+`h_typ = 2 s (s − 1)(q − 1)(q − 2)`,  `h_a = h_b = s³ (s − 1)(q − 1)²/3`,  `ρ_a = (s − 1)²(s + 1)/(3 s²)`.
+
+Befund:
+
+- Auswertungsspalten: Lochanteil `≈ 2/q`, wie in §5.1 erwartet; `H_c/B` fällt mit `q`.
+- Zusatzspalten: Lochanteil `(s−1)(q−1)²/(3s⁵) → 1/3` und `ρ_a ≈ √q/3`. Die Schranke `max_c H_c ≤ C q² x` ist damit an expliziten Arrays falsch; `ρ_a > 8/25` ab `q = 9`, `ρ_a > 1` ab `q = 25`. Als Zeuge gegen `max_c H_c ≤ C q^{3−δ} x` reicht LIN-2D für `δ > 1/2` (soweit die Formel für `ρ_a` über `q = 121` hinaus gilt).
+- Mittel über die `k` Punktierungen: `ρ̄` fällt (mit den Formeln wie `(8/3)/√q`). Gegen die gemittelte Form (L-δ) ist LIN-2D kein Zeuge; dafür stehen die Rang-Arrays.
+- Auch hier bleibt `H_c/B ≤ 0,15`: (3.2) wird von Lifts nicht annähernd erreicht, von Rang-Arrays bis auf `2e`.
+
+**Weitere Lifts (gleiche Methode).**
+
+| Liste | `q` | `m` | `h` Auswertungsspalten | `h_a` / `h_b` | Mittel `ρ` | `max ρ` |
+|---|---:|---:|---|---|---:|---:|
+| `phase7/R_q5_m34` | 5 | 34 | 48–53 | 0 / 14 | 0,168 | 0,236 |
+| `phase7/R_q7_m68` | 7 | 68 | 165–172 | 28 / 36 | 0,148 | 0,185 |
+| `phase7/R_q8_m91` | 8 | 91 | 255 | 24 / 16 | 0,120 | 0,148 |
+| `phase7/R_q9_m116` | 9 | 116 | 389–415 | 91 / 27 | 0,119 | 0,146 |
+| `phase7/R_q11_m175` | 11 | 175 | 798–822 | 225 / 0 | 0,107 | 0,126 |
+| `phase8_baer_v2/R_q9_v9_r1_m111` | 9 | 111 | 532–584 | 864 / 864 | 0,249 | 0,356 |
+| `phase8_baer_v2/R_q25_v25_r2_m795` | 25 | 795 | 19 333–19 649 | 80 000 / 80 000 | 0,225 | 0,753 |
+| `phase8_baer_v2/R_q49_v49_r3_m2905` | 49 | 2 905 | 172 861–173 871 | 1 382 976 / 1 382 976 | 0,182 | 1,143 |
+
+`q = 8` ist gerade und steht nur als Vergleich. Bei den Suchlisten (`phase7`) sind die Zusatzspalten fast lochfrei, bei den Kegel-Bauarten (Baer, LIN-2D) tragen sie die meisten Löcher. Der Lochanteil einer Punktierung hängt also stark von der Bauart und von der Spalte ab; eine Zahl `H_c/(q² x)`, die für alle Arrays beschränkt wäre, gibt es weder im Maximum (LIN-2D) noch im Mittel (Rang-Arrays).
 
 ## 6. Einzel-Arrays bei kleinem `q` (Rechnung)
 
@@ -237,7 +287,7 @@ Für die Auswertungsspalte `ξ₀` ist die Klasse von `(c, d, e, a, b)` durch `(
 
 Kein Beweisversuch einer Lochschranke: Die Zielform ist falsch. Zur Einordnung für einen Folgeauftrag:
 
-**Tot (durch L2, auf `q = 2^h + 1`):** `H̄ ≤ C q^{3−δ} x` für jedes `δ > 0`; dasselbe mit `+ o(q^{t+1})`; jede Schranke `H̄ ≤ q^{t+1} ψ(x/q^{t−1})` mit von `q` unabhängigem `ψ`; nach M1 jeder Exponentengewinn über lineare oder konkave Budgets. Tot ist auch die Umkehrform „`H̄ + C q² x ≥ c q^{t+2}`“ §REPLACE_K2§
+**Tot (durch L2, auf `q = 2^h + 1`):** `H̄ ≤ C q^{3−δ} x` für jedes `δ > 0`; dasselbe mit `+ o(q^{t+1})`; jede Schranke `H̄ ≤ q^{t+1} ψ(x/q^{t−1})` mit von `q` unabhängigem `ψ`; nach M1 jeder Exponentengewinn über lineare oder konkave Budgets. Nach Rechnung tot ist auch die `x`-freie Umkehrform „`H̄ + C q² x ≥ c q^{t+2}`“ (mit (3.2) gäbe sie sofort `x ≥ (2c − o(1)) q^{t−1}`): Auf LIN-2D ist `(H̄ + C q² x)/q^{t+2} = h̄/q⁴ + C y/q²` gleich `0,118 + 0,30 C`, `0,071 + 0,19 C`, `0,042 + 0,14 C`, `0,028 + 0,11 C`, `0,019 + 0,09 C` für `q = 9, …, 121` und fällt mit den Formeln aus §5.2 wie `8/(3q) + C/√q`.
 
 **Nicht widerlegt, aber an bekannten Arrays leer:** `H̄ ≤ C q² x + C′ x²/q^{t−4}`, allgemeiner `H̄ ≤ C q² x + C′ q^{t+2} (x/q^{t−1})^j`. Mit (P) folgte `Δ = Ω(q^{t−1−1/j})`, für `j = 2` also `δ = 1/2`. Auf Rang-Arrays (`x ≈ 4q^{t−1}`), LIN-2D (`x ≈ q^{t−1/2}`) und den Tabellen-Arrays ist der zweite Term mindestens von der Ordnung der trivialen Schranke `q^{t+2}`. Die Aussage ist global formuliert, hat aber Gehalt nur für `x < q^{t−1}`, wo kein Array bekannt ist. Nach der korrigierten Pflichtprobe ist sie damit weder bestätigt noch ein geprüftes Zwischenziel.
 
@@ -245,7 +295,22 @@ Kein Beweisversuch einer Lochschranke: Die Zielform ist falsch. Zur Einordnung f
 
 ## 8. Rechnungen und Reproduktion
 
-§REPLACE_SEC8§
+Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne (1 Thread je Kern), 15 GB RAM. Python 3.13.18, numpy 2.5.3, gcc 13.3.0. Alle Skripte in [`scripts/fernziel/r2_loch/`](../../scripts/fernziel/r2_loch/), Ausgaben in [`r2_loch/`](r2_loch/). Exakte Ganzzahlen; Seeds fest und in den Ausgaben genannt; keine Zeitangaben in den Ausgabedateien. Die C-Helfer werden von den Python-Skripten selbst übersetzt.
+
+| Lauf-ID | Befehl (aus dem Repo-Wurzelverzeichnis) | Laufzeit | Ausgabe | SHA-256 der Ausgabe |
+|---|---|---:|---|---|
+| `R2-LOCH-RANG` | `python3 scripts/fernziel/r2_loch/rang_exakt.py` | 4,1 s | `rang_exakt.txt` | `cb859693a79474f3a6418e27518c79133cf85aa57a3cc0c574406fc72f370bfb` |
+| | `python3 scripts/fernziel/r2_loch/rang_zellen.py` | 0,3 s | `rang_zellen.txt` | `ebf2c9de2bd4ef58068bab0ae6cceadf45392b30f9a47709b358339dcc8e3188` |
+| | `python3 scripts/fernziel/r2_loch/rang_mc.py` | 4,6 s | `rang_mc.txt` | `ee2723a135de397f695d02da1f1c2069ca9aff7c741b831752c56614e9ec0b9d` |
+| | `python3 scripts/fernziel/r2_loch/rang_erwartung.py` | 1,0 s | `rang_erwartung.txt` | `e16ab48ad89fb31336039d71e2cc56910d843af410719dc076250eea6cf2dbae` |
+| `R2-LOCH-LIFT` | `python3 scripts/fernziel/r2_loch/lift_loecher.py --out docs/fernziel/r2_loch/lift_loecher.txt --lin2d-dir <tmp>/lin2d --build-dir <tmp>/build --v2` | 6 min 26 s | `lift_loecher.txt` | `de174c2f1a299cb395765cdca1074ebbc0326f23eac94aa73cca9927a5b7b41d` |
+§ROW_C§
+
+Die `rang_*`-Ausgaben sind in zwei Läufen bytegleich. Zielzellen: `CA(q^t + x; q−1, q+2, q)`, bei den Rang-Arrays `q = 3, 5` (vollständig aufgezählt, `N` zwischen 47 und 2 030) und `q = 9, 17` (nur Stichprobe über Rangtests, kein Array ausgeschrieben); bei den Lifts `q = 5, 7, 9` ausgeschrieben, sonst Quotientenrechnung in `F_q⁵`. Durchsatz: `rang_exakt` rund `1,2 · 10⁶` geprüfte `(c, v)` je Sekunde; `v2_brute` `5,6 · 10⁷` Zeilen mit je `q²`-Kugel in 37 s bzw. 55 s je Punktierung. Kein Suchlauf mit Zügen, kein Tabellenanspruch, nichts unter `results/`.
+
+Gates: `sha256sum -c verifiers/SHA256SUMS` 3/3 OK, `git diff main -- verifiers/` leer, `python3 verifiers/test_verifiers.py` 23/23 (Verifier nach `README.md` übersetzt, Binärdatei per `.gitignore` nicht im Repo). Geschützte Pfade ohne Diff.
+
+Nicht nachgerechnet: die `H_c` der Tabellen-Arrays `q = 3, 5` (aus R2-LOCH-DATEN übernommen). Die Stichproben bei `q = 9, 17` beziehen sich auf je ein `T`; die Aussage für `q ≥ 17` ruht auf L1/L2.
 
 ## 9. Prüfliste für Claude
 
