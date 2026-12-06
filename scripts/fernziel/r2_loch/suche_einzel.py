@@ -249,6 +249,8 @@ def part_c2(q):
         if hv is None:
             out.append(f"{y} | {q+y} | {name} | - | - | - | - | {Bq} | -")
             res[y] = None
+            infe = globals().setdefault('_INF', set())
+            if name == 'INFEASIBLE': infe.add((q, y))
             continue
         ratio = Fraction(hv, q * q * y)
         stat = name if ub in (hv, -1) else f"{name} (UB {ub})"
@@ -262,7 +264,7 @@ def part_c2(q):
         y0 = feas[0]
         below = [y for y in range(1, y0) if res[y] is None]
         out.append(f"Kleinstes y mit gefundenem blockierendem Sigma: y={y0}; "
-                   f"Status unterhalb (y<{y0}) alle INFEASIBLE-bewiesen: {len(below) == y0 - 1}")
+                   f"Status unterhalb (y<{y0}) alle INFEASIBLE-bewiesen: {all((q, yy) in globals().get('_INF', set()) for yy in below)}")
         out.append(f"Groesstes Verhaeltnis h/(q^2 y): {best_ratio[0]} = {float(best_ratio[0]):.6f} bei y={best_ratio[1]}")
     else:
         out.append("Kein blockierendes Sigma gefunden.")

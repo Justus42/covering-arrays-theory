@@ -283,7 +283,24 @@ Befund:
 
 ## 6. Einzel-Arrays bei kleinem `q` (Rechnung)
 
-§REPLACE_SEC6_DATA§
+Stufe 1 fragt auch bei kleinem `q`, wie groß `H` für ein einzelnes `CA(q^{n−2} + x; n−2, n, q)`, `n = q + 1`, werden kann, ohne Herkunft aus `n + 1` Spalten. Skript `suche_einzel.py` (Subagent Sonnet nach Vorgabe; CP-SAT aus `ortools 9.15`, 3 Threads, Seed 1), Ausgabe [`suche_einzel.txt`](r2_loch/suche_einzel.txt). Der Lauf ist ein **Teilergebnis**: Zeitlimits, nicht alle Fälle entschieden.
+
+**`q = 3`, `n = 4`:** Mengen aus genau `9 + x` verschiedenen Wörtern, die ein `CA(9 + x; 2, 4, 3)` sind; maximiert wird `H`. `B(x)` ist die rechte Seite von B2-H.
+
+| `x` | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| größtes gefundenes `H` | 0 | 0 | 6 | 9 | 14 | 15 | 18 | 16 | 16 | 15 |
+| Status CP-SAT | opt. | opt. | `≤ 15` | `≤ 15` | `≤ 15` | opt. | opt. | opt. | opt. | opt. |
+| `B(x)` | 0 | 3 | 18 | 21 | 36 | 39 | 54 | 57 | 72 | 75 |
+| `H/(q² x)` | – | 0 | 1/3 | 1/3 | 7/18 | 1/3 | 1/3 | 16/63 | 2/9 | 5/27 |
+
+„opt.“ heißt: vom Solver als Optimum gemeldet, mit Symmetriebrechung (ein Loch in `0000`, Ordnung von Spalten und Symbolen) und Zusatzschnitten; ein Programm, nicht unabhängig bestätigt. Bei `x = 2, 3, 4` ist nur die untere Schranke belegt. Die zehn Zeugen-Arrays stehen in der Ausgabe. Ich habe sie mit einem eigenen kurzen Programm nachgezählt (Stärke 2, Lochzahl aus der Definition): alle zehn stimmen. Hinzufügen oder Streichen eines Wortes führt bei keinem Zeugen über einen als optimal gemeldeten Nachbarwert. Mit Zeilenvielfachheit ist das Maximum monoton in `x` (also `18` für `x ≥ 6`, soweit gerechnet).
+
+Befund: Schon bei `q = 3` erreichen einzelne `CA(M; 2, 4, 3)` `H/(q² x) = 1/3 > 8/25` (bei `x = 4` mindestens `7/18`). B2-H wird nicht erreicht (`H/B ≤ 14/36`). Ob diese Arrays Punktierungen eines `CA(·; 2, 5, 3)` sind, wurde nicht geprüft.
+
+**`q = 5`, `n = 6`, Quotientenmodell:** `U(Σ)` = Urbild einer Menge `Σ ⊂ F_5³`, `|Σ| = 5 + y`, unter der Syndromabbildung mit den `n` Spalten auf einem Kegelschnitt; `M = (5 + y) · 125`, `x = 125 y`, `H = 125 h`. Je Instanz 60 s. Kein Optimum bewiesen (obere Solver-Schranken 52–55), `y = 1, 2` unentschieden. Gefunden: `h = 18, 32, 28, 26, 25, 24, 23, 22` für `y = 3, …, 10`, größtes `h/(q² y) = 8/25` bei `y = 4`. Für `y = 3, 6, 10` wurde `U(Σ)` ausgeschrieben und direkt geprüft (`CA(M; 4, 6, 5)`, Lochzahl `= 125 h`). Belegart: zeitbegrenzte Suche, nur untere Schranken für das Maximum; kein Befund über das Maximum selbst. `q = 7, 9` nicht gelaufen.
+
+Für die Frage des Auftrags tragen diese Läufe wenig: Die Antwort auf Stufe 1 steht in L3 (Rang-Arrays, alle `q = s + 1`).
 
 ## 7. Stufe 3: Was nach dem Gegenzeugen bleibt (D)
 
@@ -306,9 +323,9 @@ Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne (1 Thread je Kern), 15 G
 | | `python3 scripts/fernziel/r2_loch/rang_mc.py` | 4,6 s | `rang_mc.txt` | `ee2723a135de397f695d02da1f1c2069ca9aff7c741b831752c56614e9ec0b9d` |
 | | `python3 scripts/fernziel/r2_loch/rang_erwartung.py` | 1,0 s | `rang_erwartung.txt` | `e16ab48ad89fb31336039d71e2cc56910d843af410719dc076250eea6cf2dbae` |
 | `R2-LOCH-LIFT` | `python3 scripts/fernziel/r2_loch/lift_loecher.py --out docs/fernziel/r2_loch/lift_loecher.txt --lin2d-dir <tmp>/lin2d --build-dir <tmp>/build --v2` | 6 min 26 s | `lift_loecher.txt` | `de174c2f1a299cb395765cdca1074ebbc0326f23eac94aa73cca9927a5b7b41d` |
-§ROW_C§
+| `R2-LOCH-SUCHE` | `python3 scripts/fernziel/r2_loch/suche_einzel.py --part c1 --out <tmp>/c1.txt`; `… --part c2:5 --out <tmp>/c2_5.txt`; `… --assemble docs/fernziel/r2_loch/suche_einzel.txt <tmp>/c1.txt <tmp>/c2_5.txt` (braucht `pip install ortools`) | ≈ 10 min + 8 min (parallel) | `suche_einzel.txt` | `665200f1b461349490589b634d60c4684ce834dd1ef8611aa3fb702f2f9b44d2` |
 
-Die `rang_*`-Ausgaben sind in zwei Läufen bytegleich. Zielzellen: `CA(q^t + x; q−1, q+2, q)`, bei den Rang-Arrays `q = 3, 5` (vollständig aufgezählt, `N` zwischen 47 und 2 030) und `q = 9, 17` (nur Stichprobe über Rangtests, kein Array ausgeschrieben); bei den Lifts `q = 5, 7, 9` ausgeschrieben, sonst Quotientenrechnung in `F_q⁵`. Durchsatz: `rang_exakt` rund `1,2 · 10⁶` geprüfte `(c, v)` je Sekunde; `v2_brute` `5,6 · 10⁷` Zeilen mit je `q²`-Kugel in 37 s bzw. 55 s je Punktierung. Kein Suchlauf mit Zügen, kein Tabellenanspruch, nichts unter `results/`.
+Die `rang_*`-Ausgaben sind in zwei Läufen bytegleich. `suche_einzel.txt` ist nicht bitgenau reproduzierbar (CP-SAT mit mehreren Threads und Zeitlimit; die beiden Teile liefen gleichzeitig auf 4 Kernen). In dieser Datei wurde eine Zeile von Hand berichtigt: Die Zusammenfassung meldete für `y = 1, 2` fälschlich „unlösbar bewiesen“, richtig ist „unentschieden“; das Skript wurde an dieser Stelle geändert und danach nicht neu gestartet. Zielzellen: `CA(q^t + x; q−1, q+2, q)`, bei den Rang-Arrays `q = 3, 5` (vollständig aufgezählt, `N` zwischen 47 und 2 030) und `q = 9, 17` (nur Stichprobe über Rangtests, kein Array ausgeschrieben); bei den Lifts `q = 5, 7, 9` ausgeschrieben, sonst Quotientenrechnung in `F_q⁵`. Durchsatz: `rang_exakt` rund `1,2 · 10⁶` geprüfte `(c, v)` je Sekunde; `v2_brute` `5,6 · 10⁷` Zeilen mit je `q²`-Kugel in 37 s bzw. 55 s je Punktierung. Kein Suchlauf mit Zügen, kein Tabellenanspruch, nichts unter `results/`.
 
 Gates: `sha256sum -c verifiers/SHA256SUMS` 3/3 OK, `git diff main -- verifiers/` leer, `python3 verifiers/test_verifiers.py` 23/23 (Verifier nach `README.md` übersetzt, Binärdatei per `.gitignore` nicht im Repo). Geschützte Pfade ohne Diff.
 
@@ -323,7 +340,7 @@ Nicht nachgerechnet: die `H_c` der Tabellen-Arrays `q = 3, 5` (aus R2-LOCH-DATEN
 5. **L3/M1:** Faktor `2e`; in M1 die Fallunterscheidung `x₁ ≤ x_T` / `x₁ > x_T` und die Voraussetzung „`Φ(x)/x` nicht wachsend“.
 6. **L4:** Beschreibung der Zellzeilen über `ker Λ`; Fall 3 gibt volle 3D-Permutation. Die Wahrscheinlichkeiten sind nur der Ordnung nach angegeben.
 7. **Q1:** Kern der Abbildung `v ↦ σ(w) + F g_c`; Formel für `g_ξ` (gilt für `q ≥ 5`).
-8. **Rechnungen (§8):** Hashes der Rang-Arrays gegen R2-LOCH-DATEN; null Abweichungen Kriterium gegen Definition; Mittelwerte gegen L1; Q1 gegen direkte Zählung bei `q = 5, 7`; LIN-2D-Tabelle.
+8. **Rechnungen (§8):** Hashes der Rang-Arrays gegen R2-LOCH-DATEN; null Abweichungen Kriterium gegen Definition; Mittelwerte gegen L1; Q1 gegen direkte Zählung bei `q = 5, 7` und LIN-2D `q = 9`; LIN-2D-Tabelle und die angepassten Formeln (nicht bewiesen); §6 ist nur ein Teilergebnis (Optimalität von einem Solver gemeldet).
 9. **Einordnung:** Abbruch A betrifft die Zielform, nicht die Zielschranke `Δ = Ω(q^{t−1})`. §7 ist D.
 
 **Tafelvorschlag (nicht eingetragen):** R2, Zeile „Methodengrenze, Parität“: Satz „an den echten Arrays `q = 3, 5, 7` gilt `max H_i/(q²x) ≤ 8/25`“ ergänzen um: „Globale Lochschranke `H̄ ≤ C q^{3−δ} x` für jedes `δ > 0` falsch: Rang-Arrays auf `q = 2^h + 1` haben `E[H_c] = (1/e − o(1)) q^{t+2}` bei `E[x] ≤ (4 + o(1)) q^{t−1}`; (3.2) scharf bis auf `2e`; lineare und konkave Lochbudgets geben höchstens `(2e + o(1)) q^{t−2}` (R2-LOCH, C).“
