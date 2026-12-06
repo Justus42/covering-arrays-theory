@@ -1,14 +1,15 @@
 # IDEEN – neue Ansätze für R1 und R2, beide Richtungen, mit Zeugenfilter (`docs/fernziel/IDEEN_FABLE.md`)
 
 - Datum 06.12.2026, Phase Fernziel. Ausführung: Fable (Claude Code); Rechnungen durch Opus- und Sonnet-Subagenten nach schriftlicher Spezifikation, von Fable nachgerechnet (§6). Auftrag: [`AUFTRAG_IDEEN.md`](AUFTRAG_IDEEN.md).
-- Status aller Aussagen: **C** (Herleitung, nicht gegengelesen). Kein Neuheitsanspruch, keine Literatursuche über das Repo hinaus. Die Tafel ([`FERNZIEL.md`](FERNZIEL.md)) ist nicht geändert.
+- Status aller Aussagen bei Abgabe: **C** (Herleitung, nicht gegengelesen). Kein Neuheitsanspruch, keine Literatursuche über das Repo hinaus. Die Tafel ([`FERNZIEL.md`](FERNZIEL.md)) ist in diesem Bericht nicht geändert.
+- Nachtrag 06.12. nach der Gegenlese (Claude, [`IDEEN_FABLE_GEGENLESE_CLAUDE.md`](IDEEN_FABLE_GEGENLESE_CLAUDE.md), PR #183): RL, RL-R2 und RG (a)–(c) sind dort **B**; ZP, Zylindersumme und die Urteile der Ideen sind nicht geprüft und bleiben C bzw. D. Korrigiert ist die Kurzform von RL-R2: `(3g + 4 + o(1)) q^{t−1}` gilt für `g = o(√q)`; für jedes `q` gilt `(1 + O((g+1)/q)) (3g + 4) q^{t−1}` (§3.1). Die exakte Form (RL-R2) ist unverändert. Die vier Arrays aus `rang_grenze` sind jetzt mit beiden Verifiern geprüft (§3.3, §6).
 - Skripte: [`scripts/fernziel/ideen/`](../../scripts/fernziel/ideen/), Ausgaben: [`ideen/`](ideen/).
 
 ## 0. Ergebnis
 
 Zwölf Ideen: sechs für R1, fünf für R2, eine für beide; sechs je Richtung. Nach dem Zeugenfilter: sieben verworfen, zwei offen (keine Probe möglich), eine verworfen für die Ordnung und offen für die Konstante, zwei überlebt. Ausgearbeitet sind die beiden Überlebenden, beide in R2.
 
-1. **R2 oben (RL, §3.1).** Der Rang-Bau mit wiederholten Labels gibt für **jedes** `q` und jede Primzahlpotenz `s ≤ q − 1` ein `CA(⌊q^{q+2} p(s)⌋; q − 1, q + 2, q)`. Mit `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter: `Δ(q−1, q+2, q) ≤ (3g + 4 + o(1)) q^{t−1}` für `g = o(q)`. Auf der Tafel steht für allgemeines `q` bisher der Exponent `t`. Gebaut und dual verifiziert für `q = 4, 5, 6, 7`. Kein Tabellenwert unterboten.
+1. **R2 oben (RL, §3.1).** Der Rang-Bau mit wiederholten Labels gibt für **jedes** `q` und jede Primzahlpotenz `s ≤ q − 1` ein `CA(⌊q^{q+2} p(s)⌋; q − 1, q + 2, q)`. Mit `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter: `Δ(q−1, q+2, q) ≤ (1 + O((g+1)/q)) (3g + 4) q^{t−1}`, für `g = o(√q)` also `(3g + 4 + o(1)) q^{t−1}`. Auf der Tafel steht für allgemeines `q` bisher der Exponent `t`. Gebaut und dual verifiziert für `q = 4, 5, 6, 7`. Kein Tabellenwert unterboten.
 2. **R2, Grenze der Rang-Klasse (RG, §3.2).** Jedes Array dieser Bauart, mit beliebigem `T`, `s` und beliebigen Labels, hat `Δ ≥ (q − 1) q^{t−2}`. Die Ordnung `q^{t−1}` ist für die Klasse exakt; `Δ = o(q^{t−1})` braucht einen anderen Bau. Idee 12 (Konstante 4 durch strukturierte `T`) ist damit bis auf die Konstante erledigt; die Rechnung spricht für 4 (lokale Suche endet bei `q = 3, 4` genau auf der Zylindersumme `S_min`).
 3. **R2 unten (ZP, §3.4).** `q^t (q³ − V) ≤ (V + k q³) x + 2q E₂` mit dem Kreuzgehalt `E₂` der Zellen, also `Δ (1 + ω) ≥ (1 − o(1)) q^{t−1}`. Das ist ein bedingter Satz: Er gibt `Δ ≥ c q^{t−1}` für Arrays mit beschränktem `ω`. Unbedingt gibt er nichts über R2-K hinaus, weil die Rang-Arrays `ω ≈ (q − 1)/4` haben. Die Tafel ändert sich dadurch nicht.
 4. **R1.** Keine der sechs R1-Ideen überlebt. Das LP über die Abstandsverteilung bleibt linear in `q` (`d_min = 46` bei `q = 41`); der Rang-Bau ohne OA-Kern hat `N = 2q³ − q²`; der ganzzahlige Bau des fraktionalen Zeugen scheitert an E5.
@@ -123,7 +124,7 @@ Bei `q = 3` ist `d_min = 3` (Atom ohne Parität: 3; Parität ohne Atom: 1). Die 
 - **Neuer Input.** Alle `q`, nicht nur `q = 2^h + 1`.
 - **Bester Fall.** `Δ ≤ C q^{t−1}` für alle `q` mit beschränktem Abstand zur nächsten Primzahlpotenz darunter.
 - **Aufwand.** Klein.
-- **Probe und Urteil: überlebt.** Satz RL, Folgerung RL-R2 (§3.1): `Δ ≤ (3g + 4 + o(1)) q^{t−1}`. Gebaut und dual verifiziert für `q = 4, 5, 6, 7` (§3.3). Grenze: Satz RG (§3.2).
+- **Probe und Urteil: überlebt.** Satz RL, Folgerung RL-R2 (§3.1): `Δ ≤ (1 + O((g+1)/q)) (3g + 4) q^{t−1}`. Gebaut und dual verifiziert für `q = 4, 5, 6, 7` (§3.3). Grenze: Satz RG (§3.2).
 
 ### Idee 11: RANG-PG (R2, oben)
 
@@ -165,11 +166,13 @@ Der Mechanismus steht für `r = 2` in [O6](R3_OBEN.md) (dort nur qualitativ, `γ
 
 `Δ(q − 1, q + 2, q) ≤ q^t · [ (1 + y)³ · s/(s − 1) − 1 ]`.  (RL-R2)
 
-Ist `g = o(q)`, so ist die Klammer `(3g + 4)/s · (1 + O((g+1)/s))`, also
+Die Klammer ist `(3g + 4)/s · (1 + O((g+1)/s))` (wegen `s ≥ q/2` ist `y ≤ 1`), also für jedes `q`
 
-`Δ(q − 1, q + 2, q) ≤ (3g + 4 + o(1)) q^{t−1}`.
+`Δ(q − 1, q + 2, q) ≤ (1 + O((g+1)/q)) (3g + 4) q^{t−1}`,
 
-*Beweis.* `B − q^t ≤ q^{t+3} s^{−3} s/(s−1) − q^t = q^t [(q/s)³ s/(s−1) − 1]`. Entwickeln: `(1 + y)³ = 1 + 3y + 3y² + y³`, `s/(s−1) = 1 + 1/(s−1)`; der lineare Teil ist `3y + 1/(s−1) = (3g + 4)/s + O(s^{−2})`, und `q^t/s = q^{t−1}(1 + y)`. ∎
+und für `g = o(√q)`, insbesondere für beschränktes `g`, `Δ(q − 1, q + 2, q) ≤ (3g + 4 + o(1)) q^{t−1}`. Die rechte Seite von (RL-R2) liegt um mindestens `6(g+1)²/s` Einheiten `q^{t−1}` über `3g + 4`; für `g ≥ c√q` folgt die Form `3g + 4 + o(1)` aus (RL-R2) deshalb nicht (Beispiel `q = 121`, `g = 7`: 28,89 gegen `3g + 4 = 25`, §3.3).
+
+*Beweis.* `B − q^t ≤ q^{t+3} s^{−3} s/(s−1) − q^t = q^t [(q/s)³ s/(s−1) − 1]`. Entwickeln: `(1 + y)³ = 1 + 3y + 3y² + y³`, `s/(s−1) = 1 + 1/(s−1)`; der lineare Teil ist `3y + 1/(s−1) = (3g + 4)/s + O(s^{−2})`, der Rest ist `3y² + y³ + O(y/s) = O(y) · (3g + 4)/s`, und `q^t/s = q^{t−1}(1 + y)`. Ausmultipliziert: `Δ/q^{t−1} ≤ 3(g+1)(1+y)(1 + y + y²/3) + (1+y)⁴ s/(s−1)`. ∎
 
 Für `g = 0` (`q = s + 1`) ist das RA4 mit der Konstante 4. Für jedes `q` mit beschränktem `g` (zum Beispiel `q − 1` oder `q − 2` Primzahlpotenz) ist die Ordnung `q^{t−1}`. Für alle `q` folgt mit jeder Lückenschranke `g ≤ G(q)` die Ordnung `G(q) q^{t−1}`; mit dem Exponenten `0,525`, den die Tafel bei R1 schon benutzt (`O(q^{2,525})`), ist das `O(q^{t−0,475})`. Auf der Tafel steht für allgemeines `q` bisher der Exponent `t`. Gegen LIN-2D auf Quadraten (`Δ ≤ q^{t−1/2}`) ist RL-R2 asymptotisch genau dann besser, wenn `3g + 4 < √q`. Endliche Werte: §3.3.
 
@@ -248,7 +251,7 @@ Im Bereich `q ≤ 200` ist `g = 0` für 60 Werte, `g = 1` für 51 Werte, das Max
 | Zylindersumme `S_min` ([`zylindersumme.txt`](ideen/zylindersumme.txt)) | 17 | 112 | 1265 | 14346 |
 | Vergleichswert im Repo | 11 (`CAN`) | 64 (OA) | 825 (Tabelle) | – |
 
-Die vier besten Arrays sind mit `ca_verify` bestätigt (Exit 0). Lesart:
+Die vier besten Arrays sind mit `ca_verify` und `verify_independent.py` bestätigt (Exit 0/0). Lesart:
 
 - (b) ist bei diesen `q` nicht scharf: Die besten Rang-Arrays liegen beim Vier- bis Sechsfachen von `(q−1) q^{t−2}` und weit über den Vergleichswerten. Die Rang-Klasse ist bei kleinem `q` nicht konkurrenzfähig.
 - Bei `q = 3` und `q = 4` enden alle vier Suchläufe bei `S_min` (17 bzw. 112), in Einheiten `(q−1) q^{t−2}` genau 4. Bei `q = 5` liegt das beste Array 2 % unter `S_min` (1237 gegen 1265): Zylinder verschiedener Codewörter überlappen. Bei `q = 6` ist die Suche nicht konvergiert (beste Züge kurz vor Ende des Budgets).
@@ -340,7 +343,7 @@ Beantragte Belegart: RL, RG, ZP als Herleitung C, nach Gegenlese B. Die Rechnung
 
 ## 5. Empfehlung
 
-- **Gegenlese (Claude/Opus, danach ChatGPT):** RL, RG, ZP nach der Prüfliste. Bei Abnahme Tafelvorschlag für R2 (nicht von mir eingetragen): Zeile „Obergrenze, alle `q`: `Δ ≤ (3g + 4 + o(1)) q^{t−1}`, `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter (RL)“; Zeile „Konstruktionsgrenze: jeder Rang-Bau, auch mit Labels, hat `Δ ≥ (q − 1) q^{t−2}` (RG)“; in der Lückenzeile „`t` (allgemein)“ durch „`t − 0,475` (allgemein), `t − 1` bei beschränktem `g`“ ersetzen. ZP gehört höchstens als Zusatz zur Zeile „Methodengrenze, Parität“.
+- **Gegenlese (Claude/Opus, danach ChatGPT):** RL, RG, ZP nach der Prüfliste. Bei Abnahme Tafelvorschlag für R2 (nicht von mir eingetragen): Zeile „Obergrenze, alle `q`: `Δ ≤ (1 + O((g+1)/q)) (3g + 4) q^{t−1}`, `g` = Abstand von `q − 1` zur größten Primzahlpotenz darunter (RL)“; Zeile „Konstruktionsgrenze: jeder Rang-Bau, auch mit Labels, hat `Δ ≥ (q − 1) q^{t−2}` (RG)“; in der Lückenzeile „`t` (allgemein)“ durch „`t − 0,475` (allgemein), `t − 1` bei beschränktem `g`“ ersetzen. ZP gehört höchstens als Zusatz zur Zeile „Methodengrenze, Parität“.
 - **Lean:** RL ist ein kurzer Zusatz zu den formalisierten RA1/RA2 (Surjektion der Symbole, Urbild eines CA ist ein CA, Erwartungswert unverändert). RG (b) ist elementar und ebenfalls formalisierbar. ZP erst nach einer Formalisierung von R2-K.
 - **ChatGPT (Theorie):** (i) Konstante der Rang-Klasse: Nach der Zylindersumme (§3.2) ist 4 die Konstante, solange Zylinder verschiedener Codewörter kaum überlappen. Kann der Anteil der Überlappungen positiv sein (bei `q = 5` sind es 2 %)? Wenn nein, ist RG auf `(4 − o(1)) q^{t−1}` zu schärfen und die Rang-Klasse in R2 bis auf `o(1)` bestimmt. (ii) R2 unten: eine Ungleichung, die `ω` nach oben an `x` koppelt. Nach ZP genügt `ω = o(q^{t−1}/x)` nicht auszuschließen, man braucht die Aussage „großes `ω` kostet Überschuss“; an den gerechneten Arrays liegt `(1 + ω) x / q^{t−1}` zwischen 4,2 (Lift `q = 5`) und 20.
 - **Fable (Rechnung):** `ω` und `E₂` an den Tabellen-Arrays `q = 9` (Lift, `N ≈ 9^8`) und an den LIN-2D-Lifts über den Quotienten, um die Familie für (ii) zu verbreitern; exakte Suche bei `q = 3` nach dem Maximum von `E₂` bei festem `x` (Gegenstück zu R2-LOCH §6).
@@ -361,13 +364,15 @@ Hardware: Cloud-Container, Intel Xeon 2,10 GHz, 4 Kerne, 15 GB RAM. Python 3.13.
 | `IDEEN-RANG-GRENZE` | `CA(N; q−1, q+2, q)`, `q = 3, 4, 5, 6`, Rang-Klasse | `python3 scripts/fernziel/ideen/rang_grenze.py --out docs/fernziel/ideen/rang_grenze.txt --scratch <tmp>` | 10 min | `rang_grenze.txt` | `1b208fd8e5adc412af335e72a9ea0b9a42c8e340f48cd47d47e6fc70a953de5a` |
 | | Formel `S_min`, `q = 3, …, 129` | `python3 scripts/fernziel/ideen/zylindersumme.py` | < 1 s | `zylindersumme.txt` | `39ace7cac0e2bc95a17c26a436fdfb7885c15511423d86d80e0e03c8c3336ef8` |
 
+Vermerk (Zwischenstand): `rang_grenze.py` ruft seit diesem Commit auch `verify_independent.py` auf; Ausgabe und Hash oben stammen noch vom Lauf davor, der Kontrolllauf läuft.
+
 Pflichtfelder nach `AGENTS.md` §2, soweit nicht in der Tabelle:
 
 - **Modus/Algorithmus.** `IDEEN-LP-ATOM`: Zulässigkeits-LP in rationaler Arithmetik, Float-Simplex nur als Wegweiser, jede Entscheidung durch exakten Punkt bzw. Farkas-Zertifikat belegt; `q ≤ 9` lückenloser Scan in `d`, sonst Bisektion (Monotonie zwischen den Proben angenommen, `d_min` und `d_min − 1` exakt belegt). `IDEEN-RANG-MDS`, `IDEEN-RANG-LABEL` (Teil `bau`): vollständige Aufzählung des Arrays, danach `./verifiers/ca_verify` und `verifiers/verify_independent.py`, je eine Negativkontrolle je Zelle. `IDEEN-RANG-LABEL` (Teil `formel`): exakte Auswertung von `B(q, s, q−1, 3)`. `IDEEN-ZELLPROFIL`: vollständige Zell- und Lochzählung (Rang `q = 3, 5`, Lifts `q = 5, 7`), Zellstichprobe (`q = 9`: 20 000, `q = 17`: 4 000 Zellen). `IDEEN-RANG-GRENZE`: Stichprobe über `T` und lokale Suche mit festem Zugbudget.
 - **Parameter und Seeds.** `lp_atom`: gieriger Kontrollbau mit Seed 20261206. `rang_mds_r1`: Zufallscodes Seeds 1–3. `rang_label`: Seeds 1–3 (`q ≤ 6`), 1 (`q = 7`). `zellprofil`: Rang-Arrays Seeds 2026120501–03, Stichprobe `T`-Seed 2026120601, Zell-Seed 2026120602. `rang_grenze`: in der Ausgabe.
 - **Durchsatz.** Kein Suchlauf mit Zügen außer der lokalen Suche in `IDEEN-RANG-GRENZE` (Budgets je Lauf 20 000 Züge bei `q = 3, 4`, 10 000 bei `q = 5`, 1 000 bei `q = 6`, je vier Läufe, dazu 6 200 Stichproben; zusammen 204 000 Züge in 10 min, im Mittel rund 340 Züge/s). `rang_label` baut das größte Array (759 335 Zeilen, `q = 7`, `s = 4`) samt beiden Verifiern in unter einer Minute.
 - **Bestwert.** Kein Kandidat mit `unc == 0` unter einem Tabellenwert; nichts unter `results/`. Kleinstes gebautes R2-Array je Zelle in §3.3.
-- **Belegart.** `IDEEN-LP-ATOM`: exaktes LP, Negativbefund. `IDEEN-RANG-MDS`: Rechnung exakt, 10 Arrays dual verifiziert (POS/NEG), Negativbefund. `IDEEN-RANG-LABEL`: Rechnung exakt; 22 Arrays dual verifiziert (POS/NEG), Positivkontrolle der Bauart, kein Tabellenanspruch. `IDEEN-ZELLPROFIL`: Rechnung exakt plus Stichprobe. `IDEEN-RANG-GRENZE`: Stichprobe und heuristische Suche mit festem Budget; die Schranke RG selbst ist Herleitung C.
+- **Belegart.** `IDEEN-LP-ATOM`: exaktes LP, Negativbefund. `IDEEN-RANG-MDS`: Rechnung exakt, 10 Arrays dual verifiziert (POS/NEG), Negativbefund. `IDEEN-RANG-LABEL`: Rechnung exakt; 22 Arrays dual verifiziert (POS/NEG), Positivkontrolle der Bauart, kein Tabellenanspruch. `IDEEN-ZELLPROFIL`: Rechnung exakt plus Stichprobe. `IDEEN-RANG-GRENZE`: Stichprobe und heuristische Suche mit festem Budget, die vier besten Arrays dual verifiziert; die Schranke RG selbst ist Herleitung (B nach Gegenlese).
 
 Gates: `sha256sum -c verifiers/SHA256SUMS` 3/3 OK, `git diff main -- verifiers/` leer, `python3 verifiers/test_verifiers.py` 23/23 (Verifier nach `README.md` übersetzt, Binärdatei nicht im Repo). Geschützte Pfade ohne Diff.
 

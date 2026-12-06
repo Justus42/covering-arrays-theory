@@ -325,8 +325,11 @@ def run_cell(cell, exe, scratch, out):
     h = hashlib.sha256(data).hexdigest()
     cp = subprocess.run(["./verifiers/ca_verify", path, str(t), str(q), "2"], cwd=ROOT,
                         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    ci = subprocess.run([sys.executable, "-I", "verifiers/verify_independent.py", path, str(t), str(q)], cwd=ROOT,
+                        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     out.append(f"Array-Datei (rang_grenze_q{q}.txt, {nw} Zeilen, lexikographisch): sha256 {h};"
-               f" ./verifiers/ca_verify FILE {t} {q} 2 -> Exit {cp.returncode}")
+               f" ./verifiers/ca_verify FILE {t} {q} 2 -> Exit {cp.returncode};"
+               f" verifiers/verify_independent.py FILE {t} {q} -> Exit {ci.returncode}")
     out.append("")
     out.append("### Referenzwerte im Repo")
     refs = REFS[(t, n, q)]
