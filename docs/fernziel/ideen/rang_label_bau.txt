@@ -1,0 +1,67 @@
+# rang_label_bau: konkrete Arrays A = {a in Q^n : T_i u_{pi(a_i)} linear abhaengig in K^D}, Zelle R2
+# t = q-1, r = 3, n = q+2, D = q+4; pi(j) = Punkt Nr. (j mod (s+1)); Punkt a<s = (1,a), Punkt s = (0,1)
+# F_s: s in {2,3,5} Restklassen mod s; F_4 = F_2[z]/(z^2+z+1), Element a = a0 + 2*a1 <-> a0 + a1*z
+# T aus random.Random(seed): fuer i = 0..n-1, fuer Zeile d = 0..D-1, fuer Spalte c = 0..1: T_i[d][c] = rng.randrange(s)
+# Punktvektor T_i u_(1,a) = Spalte0 + a*Spalte1 (in F_s), T_i u_(0,1) = Spalte1
+# Seeds: q <= 6: 1,2,3; (7,4),(7,5): 1.  Zeilen lexikographisch, Symbole 0..q-1.
+# E = q^n * p(s) (3 Stellen, abgeschnitten), p(s) = 1 - prod_{h=3}^{q+4}(1 - s^-h); B = floor(E); x = N - q^t
+# Verifier: ./verifiers/ca_verify FILE t q 2 ; verifiers/verify_independent.py FILE t q  (Exit 0 = verifiziert)
+# Negativkontrolle (erster Seed je Zelle): alle Zeilen entfernt, die in den ersten t Spalten mit Zeile 1 uebereinstimmen
+# Spalten: q|s|g|seed|N|q^t|x|E|A| dezimal|B|N<=B?|sha256(Array)|ca_verify exit|verify_independent exit|Negativkontrolle exits (ca_verify,indep)
+
+4|2|1|1|1000|64|936|929.310|929|nein|53f29c23a791290845c63814c9b7b7ee9c2b385359316a19893d2254e1656014|0|0|1,1
+4|2|1|2|2216|64|2152|929.310|929|nein|96a245ede240b7d6b83e44e3258bd82f72bfd299870b149f2f2582c87ea9efe5|0|0|-
+4|2|1|3|576|64|512|929.310|929|ja|8f98f165adcf2937a6f84aad4893f3a83e5edd57c6adb10d16c66346185a9a4b|0|0|-
+4|3|0|1|166|64|102|224.113|224|ja|1ddf60f409db931d7ed76d060b50581186e0eedb01f8585bc07583a663aa2872|0|0|1,1
+4|3|0|2|139|64|75|224.113|224|ja|145416461252d853d92a27cad6e97d3fdd7684d2597a5625ae036fc68800a3e7|0|0|-
+4|3|0|3|277|64|213|224.113|224|nein|73f7ce478f868913ad410c040753226860307e172fe5eab9283f7f80caeca337|0|0|-
+5|2|2|1|11029|625|10404|17843.152|17843|ja|bd1f2740386d6dcb2a99f320ef9c92e9009b1b09bb1719f990dadb5e471ed06c|0|0|1,1
+5|2|2|2|13761|625|13136|17843.152|17843|ja|3a9d2c514f1b272cdad083141f9c7b0e6b2b374c0c708d1edc5599a0f7d1d7a2|0|0|-
+5|2|2|3|12830|625|12205|17843.152|17843|ja|0ee4ba068f509558bcdcc5cfb631bdb908bc02d866b8b16e2f4dc8111f508d09|0|0|-
+5|3|1|1|2943|625|2318|4278.377|4278|ja|3977c3411127ae7b74721f4d5d550487bdf010ab034ff1e527a9bfa404876eb3|0|0|1,1
+5|3|1|2|5267|625|4642|4278.377|4278|nein|e8ef84bffe95aef0ba18ca0cbd88c73060e3be84eef0b5c1fb58e8fe2136897d|0|0|-
+5|3|1|3|5422|625|4797|4278.377|4278|nein|b219c8582d7f9e2fb7164e0976ad4727f2093f060834662486c218fa5d7205d4|0|0|-
+5|4|0|1|1565|625|940|1620.731|1620|ja|1289d73385651eeeed7b5f52b059115fdb8914929c73dae813777a474e48b88c|0|0|1,1
+5|4|0|2|1265|625|640|1620.731|1620|ja|746c38e4ff1a313587dedf90b71cd43e15fdf210fecf05ba1432bc0c4872c2cc|0|0|-
+5|4|0|3|1393|625|768|1620.731|1620|ja|2cd6fd6db2dbdd8bbad60d02b983feb09de24818241f7ce3840c934514b75048|0|0|-
+6|4|1|1|37678|7776|29902|34845.821|34845|nein|ec8ba520c321a301c68c9d4cc6463c417ef16039e40d0061544c089c9705660c|0|0|1,1
+6|4|1|2|35463|7776|27687|34845.821|34845|nein|535ece2fdd5b68d3bbe05ce877c5acee629928258db4db8fe92e4eaf761c44ee|0|0|-
+6|4|1|3|30778|7776|23002|34845.821|34845|ja|c5949d6c80046a5f5d4d0c3c0f2301745e622a8ceb03bed3592d4bac9024b1f7|0|0|-
+6|5|0|1|15581|7776|7805|16768.132|16768|ja|d3a441a0a1435a9e621bc4401ad724be5ded49c9be76242f26b21143b6bd33d9|0|0|1,1
+6|5|0|2|18036|7776|10260|16768.132|16768|nein|b5ee895f6689ae5257d43b07ab1114c0f2a8e224d41f3797eac2a0c1081e71f4|0|0|-
+6|5|0|3|15831|7776|8055|16768.132|16768|ja|0556a43517b28a5f89ddaa661ea5221610a3ef533dd93788664bc9a5800a1a59|0|0|-
+7|4|2|1|759335|117649|641686|837197.562|837197|ja|e79a4d55a41530def807e844b808d8175a437c425c6373f22cc47297953c1d9d|0|0|1,1
+7|5|1|1|387940|117649|270291|402863.522|402863|ja|1bc6c15d7ea5c03c870e8f24b097e1183ce4e17aa53bb03a4036b4f163018c17|0|0|1,1
+
+# neg q=4 s=2: rows 1000 -> 996; ca_verify: NOT A COVERING ARRAY: 1 of 20 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=996; t=3, k=6, v=4) - missing 1/1280 interactions across 1/20 column sets
+# ver q=4 s=2 seed=1: ca_verify: VERIFIED: CA(N=1000; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=1000; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# ver q=4 s=2 seed=2: ca_verify: VERIFIED: CA(N=2216; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=2216; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# ver q=4 s=2 seed=3: ca_verify: VERIFIED: CA(N=576; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=576; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# neg q=4 s=3: rows 166 -> 165; ca_verify: NOT A COVERING ARRAY: 9 of 20 column sets have gaps (9 missing tuples total) | indep: FAILED (COVERAGE): CA(N=165; t=3, k=6, v=4) - missing 9/1280 interactions across 9/20 column sets
+# ver q=4 s=3 seed=1: ca_verify: VERIFIED: CA(N=166; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=166; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# ver q=4 s=3 seed=2: ca_verify: VERIFIED: CA(N=139; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=139; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# ver q=4 s=3 seed=3: ca_verify: VERIFIED: CA(N=277; t=3, k=6, v=4) - all 20 column sets fully cover all 64 tuples | indep: VERIFIED: CA(N=277; t=3, k=6, v=4) - all 20 column sets cover all 64 tuples (1280 total interactions)
+# neg q=5 s=2: rows 11029 -> 11027; ca_verify: NOT A COVERING ARRAY: 1 of 35 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=11027; t=4, k=7, v=5) - missing 1/21875 interactions across 1/35 column sets
+# ver q=5 s=2 seed=1: ca_verify: VERIFIED: CA(N=11029; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=11029; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=2 seed=2: ca_verify: VERIFIED: CA(N=13761; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=13761; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=2 seed=3: ca_verify: VERIFIED: CA(N=12830; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=12830; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# neg q=5 s=3: rows 2943 -> 2939; ca_verify: NOT A COVERING ARRAY: 1 of 35 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=2939; t=4, k=7, v=5) - missing 1/21875 interactions across 1/35 column sets
+# ver q=5 s=3 seed=1: ca_verify: VERIFIED: CA(N=2943; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=2943; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=3 seed=2: ca_verify: VERIFIED: CA(N=5267; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=5267; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=3 seed=3: ca_verify: VERIFIED: CA(N=5422; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=5422; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# neg q=5 s=4: rows 1565 -> 1564; ca_verify: NOT A COVERING ARRAY: 29 of 35 column sets have gaps (29 missing tuples total) | indep: FAILED (COVERAGE): CA(N=1564; t=4, k=7, v=5) - missing 29/21875 interactions across 29/35 column sets
+# ver q=5 s=4 seed=1: ca_verify: VERIFIED: CA(N=1565; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=1565; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=4 seed=2: ca_verify: VERIFIED: CA(N=1265; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=1265; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# ver q=5 s=4 seed=3: ca_verify: VERIFIED: CA(N=1393; t=4, k=7, v=5) - all 35 column sets fully cover all 625 tuples | indep: VERIFIED: CA(N=1393; t=4, k=7, v=5) - all 35 column sets cover all 625 tuples (21875 total interactions)
+# neg q=6 s=4: rows 37678 -> 37677; ca_verify: NOT A COVERING ARRAY: 1 of 56 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=37677; t=5, k=8, v=6) - missing 1/435456 interactions across 1/56 column sets
+# ver q=6 s=4 seed=1: ca_verify: VERIFIED: CA(N=37678; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=37678; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# ver q=6 s=4 seed=2: ca_verify: VERIFIED: CA(N=35463; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=35463; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# ver q=6 s=4 seed=3: ca_verify: VERIFIED: CA(N=30778; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=30778; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# neg q=6 s=5: rows 15581 -> 15580; ca_verify: NOT A COVERING ARRAY: 29 of 56 column sets have gaps (29 missing tuples total) | indep: FAILED (COVERAGE): CA(N=15580; t=5, k=8, v=6) - missing 29/435456 interactions across 29/56 column sets
+# ver q=6 s=5 seed=1: ca_verify: VERIFIED: CA(N=15581; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=15581; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# ver q=6 s=5 seed=2: ca_verify: VERIFIED: CA(N=18036; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=18036; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# ver q=6 s=5 seed=3: ca_verify: VERIFIED: CA(N=15831; t=5, k=8, v=6) - all 56 column sets fully cover all 7776 tuples | indep: VERIFIED: CA(N=15831; t=5, k=8, v=6) - all 56 column sets cover all 7776 tuples (435456 total interactions)
+# neg q=7 s=4: rows 759335 -> 759333; ca_verify: NOT A COVERING ARRAY: 1 of 84 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=759333; t=6, k=9, v=7) - missing 1/9882516 interactions across 1/84 column sets
+# ver q=7 s=4 seed=1: ca_verify: VERIFIED: CA(N=759335; t=6, k=9, v=7) - all 84 column sets fully cover all 117649 tuples | indep: VERIFIED: CA(N=759335; t=6, k=9, v=7) - all 84 column sets cover all 117649 tuples (9882516 total interactions)
+# neg q=7 s=5: rows 387940 -> 387939; ca_verify: NOT A COVERING ARRAY: 1 of 84 column sets have gaps (1 missing tuples total) | indep: FAILED (COVERAGE): CA(N=387939; t=6, k=9, v=7) - missing 1/9882516 interactions across 1/84 column sets
+# ver q=7 s=5 seed=1: ca_verify: VERIFIED: CA(N=387940; t=6, k=9, v=7) - all 84 column sets fully cover all 117649 tuples | indep: VERIFIED: CA(N=387940; t=6, k=9, v=7) - all 84 column sets cover all 117649 tuples (9882516 total interactions)

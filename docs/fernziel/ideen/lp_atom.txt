@@ -1,0 +1,95 @@
+# lp_atom: LP-Schranke fuer Zelle R1 (q ungerade, k=q+2, t=3, N=q^3+d)
+# Erzeugt von scripts/fernziel/ideen/lp_atom.py (--qmax 41); deterministisch.
+#
+# Variablen a_0..a_k (Distanzverteilung/N). C1: sum a_i = N. C2: Delsarte j=1..k.
+# C3: Projektionen j=1,2,3 mit Lo_j(d) <= sum z^2 <= d^2. C4: gemittelte Paritaet
+#     P3 - C(k,3) >= A_q - (P1 - k q^2)/2, A_q=(q-1)(q^2-1)/(4q).
+# Atom an: a_0 >= 1; aus: a_0 >= 0.
+# Methode: Float-Simplex (reines Python) nur als Wegweiser. Jede Entscheidung exakt
+#   belegt: zulaessig = exakter rationaler Punkt, exakt gegen C1-C4 geprueft;
+#   unzulaessig = exaktes Farkas-Zertifikat (y>=0, z frei), exakt geprueft.
+#   Fallback: exakter Phase-1-Simplex (Fraction, Bland), Ergebnis ebenso geprueft.
+# Suche: q<=9 lueckenloser Scan d=0..max(erstes zulaessiges d,...)  bis 2*d_min+10;
+#   q>=11 exponentielle Suche + Bisektion (Monotonie zwischen den Proben ANGENOMMEN),
+#   d_min zulaessig und d_min-1 unzulaessig jeweils exakt belegt. Kappe d <= 6 q^2.
+#   Fuer staerkere Varianten startet die Suche bei max(d_min der schwaecheren Varianten)
+#   (Teilmengenbeziehung der Nebenbedingungen; Unzulaessigkeit darunter folgt).
+
+## Scan q <= 9 (zulaessige / unzulaessige d im gescannten Bereich)
+q=3 -atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=3 +atom,-par: d_min=3; gescannt 0-16; zulaessig: 3-16; unzulaessig: 0-2
+q=3 -atom,+par: d_min=1; gescannt 0-12; zulaessig: 1-12; unzulaessig: 0
+q=3 +atom,+par: d_min=3; gescannt 0-16; zulaessig: 3-16; unzulaessig: 0-2
+q=5 -atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=5 +atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=5 -atom,+par: d_min=3; gescannt 0-16; zulaessig: 3-16; unzulaessig: 0-2
+q=5 +atom,+par: d_min=3; gescannt 0-16; zulaessig: 3-16; unzulaessig: 0-2
+q=7 -atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=7 +atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=7 -atom,+par: d_min=5; gescannt 0-20; zulaessig: 5-20; unzulaessig: 0-4
+q=7 +atom,+par: d_min=5; gescannt 0-20; zulaessig: 5-20; unzulaessig: 0-4
+q=9 -atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=9 +atom,-par: d_min=0; gescannt 0-10; zulaessig: 0-10; unzulaessig: -
+q=9 -atom,+par: d_min=8; gescannt 0-26; zulaessig: 8-26; unzulaessig: 0-7
+q=9 +atom,+par: d_min=8; gescannt 0-26; zulaessig: 8-26; unzulaessig: 0-7
+
+## Tabelle d_min (kleinstes d mit zulaessigem LP)
+# c1 = floor(q^(7/5)(9/4)^(1/5)) [exakt: max m mit 4m^5 <= 9q^7], c2 = floor(q^(3/2)),
+# c3 = 4*floor(q^(3/2)), c4 = q^2. Quotienten fuer Variante +atom,+par (exakt gerundet).
+   q |   -at,-par   +at,-par   -at,+par   +at,+par |     c1     c2     c3     c4 |     dmin/q   dmin/q^2
+   3 |          0          3          1          3 |      5      5     20      9 |   1.000000   0.333333
+   5 |          0          0          3          3 |     11     11     44     25 |   0.600000   0.120000
+   7 |          0          0          5          5 |     17     18     72     49 |   0.714286   0.102041
+   9 |          0          0          8          8 |     25     27    108     81 |   0.888889   0.098765
+  11 |          0          0         10         10 |     33     36    144    121 |   0.909091   0.082645
+  13 |          0          0         12         12 |     42     46    184    169 |   0.923077   0.071006
+  15 |          0          0         15         15 |     52     58    232    225 |   1.000000   0.066667
+  17 |          0          0         17         17 |     62     70    280    289 |   1.000000   0.058824
+  19 |          0          0         20         20 |     72     82    328    361 |   1.052632   0.055402
+  21 |          0          0         22         22 |     83     96    384    441 |   1.047619   0.049887
+  23 |          0          0         24         24 |     94    110    440    529 |   1.043478   0.045369
+  25 |          0          0         27         27 |    106    125    500    625 |   1.080000   0.043200
+  27 |          0          0         29         29 |    118    140    560    729 |   1.074074   0.039781
+  29 |          0          0         32         32 |    131    156    624    841 |   1.103448   0.038050
+  31 |          0          0         34         34 |    143    172    688    961 |   1.096774   0.035380
+  33 |          0          0         37         37 |    157    189    756   1089 |   1.121212   0.033976
+  35 |          0          0         39         39 |    170    207    828   1225 |   1.114286   0.031837
+  37 |          0          0         42         42 |    184    225    900   1369 |   1.135135   0.030679
+  39 |          0          0         44         44 |    198    243    972   1521 |   1.128205   0.028928
+  41 |          0          0         46         46 |    212    262   1048   1681 |   1.121951   0.027365
+
+## Aufgabe 4: hypothetische MDS-Verteilung bei d=0 (a_0=1, a_q=C(q+2,2)(q-1),
+##   a_{q+2}=q(q-1)^2/2, sonst 0); Pruefung C1, C3 (d=0) und min_j sum a_i K_j(i)
+q=3: C1 ja, C3 ja, min_j Delsarte = -54 (bei j=5), C2 nein, C1-C3 gesamt unzulaessig
+q=5: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=7: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=9: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=11: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=13: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=15: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=17: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=19: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=21: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=23: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=25: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=27: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=29: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=31: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=33: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=35: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=37: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=39: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+q=41: C1 ja, C3 ja, min_j Delsarte = 0 (bei j=1,2,3), C2 ja, C1-C3 gesamt zulaessig
+
+## Aufgabe 5: echte CA(N;3,q+2,q) - Pruefung von C1-C4 und Modellkonsistenz
+# ident = N*P_j stimmt mit direkter Projektionssumme sum_J sum_u m_J(u)^2 ueberein (j=1,2,3)
+# LP = exakte Verteilung erfuellt das ganzzahlige LP-Modell (+atom,+par) bei diesem d
+q=3 Fusion U2a (Q=4, Duplikate entfernt): N=55 d=28 | Ueberdeckung ja | C1 ja C2 ja (min 148/55) C3 ja ident ja C4 ja | C4-Schlupf = 6638/165 ~ 40.230303 | LP ja
+q=7 Fusion U2a (Q=8, Duplikate entfernt): N=511 d=168 | Ueberdeckung ja | C1 ja C2 ja (min 0) C3 ja ident ja C4 ja | C4-Schlupf = 105057/511 ~ 205.590998 | LP ja
+q=3 Greedy (xorshift64 Seed 20261206, q^3//2 Zufallszeilen): N=44 d=17 | Ueberdeckung ja | C1 ja C2 ja (min 7/2) C3 ja ident ja C4 ja | C4-Schlupf = 3049/132 ~ 23.098485 | LP ja
+q=5 Greedy (xorshift64 Seed 20261206, q^3//2 Zufallszeilen): N=274 d=149 | Ueberdeckung ja | C1 ja C2 ja (min 10644/137) C3 ja ident ja C4 ja | C4-Schlupf = 241499/1370 ~ 176.276642 | LP ja
+q=7 Greedy (xorshift64 Seed 20261206, q^3//2 Zufallszeilen): N=902 d=559 | Ueberdeckung ja | C1 ja C2 ja (min 394344/451) C3 ja ident ja C4 ja | C4-Schlupf = 4651425/6314 ~ 736.684352 | LP ja
+q=9 Greedy (xorshift64 Seed 20261206, q^3//2 Zufallszeilen): N=2223 d=1494 | Ueberdeckung ja | C1 ja C2 ja (min 1243110/247) C3 ja ident ja C4 ja | C4-Schlupf = 6228650/2223 ~ 2801.911831 | LP ja
+
+## Belegstatistik (Anzahl LP-Entscheidungen nach Belegweg)
+float-geleiteter exakter Punkt: 279; float-geleitetes exaktes Farkas: 168; exakter Simplex zulaessig: 39; exakter Simplex unzulaessig: 0
