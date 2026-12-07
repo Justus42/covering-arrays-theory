@@ -1,0 +1,60 @@
+Fusion q=27 aus Q=29: N=24387 (Q^3=24389), gestrichene Spalte 0, Symbole [0, 1] fusioniert; Delta=4704
+Fusion q=29 aus Q=31: N=29789 (Q^3=29791), gestrichene Spalte 0, Symbole [0, 1] fusioniert; Delta=5400
+
+q | N | k | Delta | Quelle | Bauart | Delta/q^2 | Delta/q^1.5 | d(q) | Delta/d
+7 | 470 | 9 | 127 | ca-tools ca_frame t3-v7-k9-3 | Tabu-Zeilenstreichung | 2.592 | 6.857 | 14 | 9.1
+9 | 945 | 11 | 216 | ca-tools ca_frame t3-v9-k11-6 | Coset-Lift Baer (LIN-2D) | 2.667 | 8.000 | 17 | 12.7
+11 | 1870 | 13 | 539 | ca-tools ca_frame t3-v11-k13-4 | Coset-Lift Primzahl (Phase 8) | 4.455 | 14.774 | 17 | 31.7
+13 | 3094 | 15 | 897 | ca-tools ca_frame t3-v13-k15-4 | Coset-Lift Primzahl (Phase 8) | 5.308 | 19.137 | 23 | 39.0
+15 | 4087 | 18 | 712 | ca-tools ca_frame t3-v15-k18-1 | Fusion Q=q+1 + postop | 3.164 | 12.256 | 23 | 31.0
+17 | 6778 | 19 | 1865 | ca-tools ca_frame t3-v17-k19-1 | Fusion Q=q+2 + postop | 6.453 | 26.608 | 29 | 64.3
+19 | 9747 | 21 | 2888 | ca-tools ca_frame t3-v19-k21-4 | Coset-Lift Primzahl (Phase 8) | 8.000 | 34.871 | 29 | 99.6
+21 | 12117 | 23 | 2856 | ca-tools ca_frame t3-v21-k23-1 | Fusion Q=q+2 + postop | 6.476 | 29.678 | 42 | 68.0
+23 | 15584 | 26 | 3417 | ca-tools ca_frame t3-v23-k26-2 | Symbol-Erasure (Zutat) | 6.459 | 30.978 | 35 | 97.6
+25 | 18625 | 27 | 3000 | ca-tools ca_frame t3-v25-k27-1 | Coset-Lift Baer (LIN-2D) | 4.800 | 24.000 | 41 | 73.2
+27 | 24387 | 29 | 4704 | diese Auswertung | Fusion Q=29 (ausgezaehlt, C) | 6.453 | 33.529 | 42 | 112.0
+29 | 29789 | 31 | 5400 | diese Auswertung | Fusion Q=31 (ausgezaehlt, C) | 6.421 | 34.578 | 47 | 114.9
+31 | 32767 | 33 | 2976 | eigen R1_OBEN | Fusion Q=32 (Hyperoval) | 3.097 | 17.242 | 53 | 56.2
+
+Eigene Bauten (Delta):
+  q=7: 252 [ansatzA CA_595_3_9_7 (results)]; 168 [Fusion Q=8 (R1_OBEN)]
+  q=9: 216 [LIN-2D Baer m=105 (ca-tools #91-Nachfolger)]; 288 [Phase 8 m=113]
+  q=11: 539 [Phase 8 m=170]
+  q=13: 897 [Phase 8 m=238]
+  q=17: 2091 [Phase 8 m=412 (Liste data/phase8)]
+  q=19: 2888 [Phase 8 m=513]
+  q=23: 4991 [Phase 8 m=746]
+  q=25: 3000 [LIN-2D Baer m=745]
+  q=29: 10121 [Phase 8 m=1190 (Liste, k=q+2)]
+  q=31: 2976 [Fusion Q=32 Hyperoval (R1_OBEN)]; 12245 [Phase 8 m=1356]
+
+Anpassung log Delta = log C + alpha log q (kleinste Quadrate):
+  Tabelle q=7..25        n=10 alpha=2.733 (+-0.215)  C=0.651  RSS=0.585 | fest 3/2: C=18.16 RSS=2.996 | fest 2: C=4.71 RSS=1.437 | fest 3: RSS=0.698
+    Punkte: [7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+  alle q=7..31           n=13 alpha=2.465 (+-0.207)  C=1.271  RSS=1.239 | fest 3/2: C=19.92 RSS=3.678 | fest 2: C=4.78 RSS=1.805 | fest 3: RSS=1.990
+    Punkte: [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+  ohne Fusion/Erasure    n= 6 alpha=2.709 (+-0.287)  C=0.707  RSS=0.367 | fest 3/2: C=15.33 RSS=1.997 | fest 2: C=4.29 RSS=0.928 | fest 3: RSS=0.462
+    Punkte: [7, 9, 11, 13, 19, 25]
+  nur Fusion/Erasure     n= 7 alpha=2.127 (+-0.575)  C=3.530  RSS=0.740 | fest 3/2: C=24.93 RSS=0.917 | fest 2: C=5.25 RSS=0.748 | fest 3: RSS=1.082
+    Punkte: [15, 17, 21, 23, 27, 29, 31]
+  Untergrenzen d(q)      n=13 alpha=0.903 (+-0.057)  C=2.221  RSS=0.095 | fest 3/2: C=0.40 RSS=1.029 | fest 2: C=0.10 RSS=3.248 | fest 3: RSS=11.619
+    Punkte: [7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+
+Familien:
+  Fusion Q=q+1 (q=2^h-1), Tabelle/postop: alpha=2.121 (+-0.084)  q=7: D/q^2=2.592, D/q^2.5=0.980, D/q^3=0.370, q=15: D/q^2=3.164, D/q^2.5=0.817, D/q^3=0.211, q=31: D/q^2=3.097, D/q^2.5=0.556, D/q^3=0.100
+  Fusion Q=q+1 ohne postop (Q^3-1-q^3): alpha=1.931 (+-0.013)  q=7: D/q^2=3.429, D/q^2.5=1.296, D/q^3=0.490, q=15: D/q^2=3.200, D/q^2.5=0.826, D/q^3=0.213, q=31: D/q^2=3.097, D/q^2.5=0.556, D/q^3=0.100
+  Fusion Q=q+2 (+postop bei 17,21; Erasure 23): alpha=1.992 (+-0.007)  q=17: D/q^2=6.453, D/q^2.5=1.565, D/q^3=0.380, q=21: D/q^2=6.476, D/q^2.5=1.413, D/q^3=0.308, q=23: D/q^2=6.459, D/q^2.5=1.347, D/q^3=0.281, q=27: D/q^2=6.453, D/q^2.5=1.242, D/q^3=0.239, q=29: D/q^2=6.421, D/q^2.5=1.192, D/q^3=0.221
+  Coset-Lift Baer (q Quadrat): alpha=2.575  q=9: D/q^2=2.667, D/q^2.5=0.889, D/q^3=0.296, q=25: D/q^2=4.800, D/q^2.5=0.960, D/q^3=0.192
+  Coset-Lift Primzahl (Phase 8): alpha=3.011 (+-0.020)  q=11: D/q^2=4.455, D/q^2.5=1.343, D/q^3=0.405, q=13: D/q^2=5.308, D/q^2.5=1.472, D/q^3=0.408, q=17: D/q^2=7.235, D/q^2.5=1.755, D/q^3=0.426, q=19: D/q^2=8.000, D/q^2.5=1.835, D/q^3=0.421, q=23: D/q^2=9.435, D/q^2.5=1.967, D/q^3=0.410, q=29: D/q^2=12.034, D/q^2.5=2.235, D/q^3=0.415, q=31: D/q^2=12.742, D/q^2.5=2.289, D/q^3=0.411
+
+Postop-Gewinn gegen reine Fusion (Q^3 - Tabelle) / (Q^3 - q^3):
+  q=7 Q=8: Fusion 511, Tabelle 470, Gewinn 41 = 0.244 von Delta_Fusion 168
+  q=15 Q=16: Fusion 4095, Tabelle 4087, Gewinn 8 = 0.011 von Delta_Fusion 720
+  q=17 Q=19: Fusion 6857, Tabelle 6778, Gewinn 79 = 0.041 von Delta_Fusion 1944
+  q=21 Q=23: Fusion 12165, Tabelle 12117, Gewinn 48 = 0.017 von Delta_Fusion 2904
+  q=23 Q=25: Fusion 15623, Tabelle 15584, Gewinn 39 = 0.011 von Delta_Fusion 3456
+
+Minimum Delta/q^2 ueber q: (2.5918367346938775, 7)
+Minimum Delta/q^1.5 ueber q: (6.857355438881694, 7)
+geschrieben: /home/user/covering-arrays-theory/data/r1_oben_empirie_stufe1.csv
+Hinweis d(7): d=14 nach Manuskript-Bemerkung (Hall+BBFT, 1985305); CSV 11

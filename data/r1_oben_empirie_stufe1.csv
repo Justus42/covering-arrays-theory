@@ -1,0 +1,14 @@
+q,N,k,Delta,quelle,bauart,Delta_q2,Delta_q15,d_unten,Delta_d,eigene_bauten
+7,470,9,127,ca-tools ca_frame t3-v7-k9-3,Tabu-Zeilenstreichung,2.5918,6.8574,14,9.07,252 ansatzA CA_595_3_9_7 (results); 168 Fusion Q=8 (R1_OBEN)
+9,945,11,216,ca-tools ca_frame t3-v9-k11-6,Coset-Lift Baer (LIN-2D),2.6667,8.0000,17,12.71,216 LIN-2D Baer m=105 (ca-tools #91-Nachfolger); 288 Phase 8 m=113
+11,1870,13,539,ca-tools ca_frame t3-v11-k13-4,Coset-Lift Primzahl (Phase 8),4.4545,14.7741,17,31.71,539 Phase 8 m=170
+13,3094,15,897,ca-tools ca_frame t3-v13-k15-4,Coset-Lift Primzahl (Phase 8),5.3077,19.1372,23,39.00,897 Phase 8 m=238
+15,4087,18,712,ca-tools ca_frame t3-v15-k18-1,Fusion Q=q+1 + postop,3.1644,12.2558,23,30.96,
+17,6778,19,1865,ca-tools ca_frame t3-v17-k19-1,Fusion Q=q+2 + postop,6.4533,26.6076,29,64.31,2091 Phase 8 m=412 (Liste data/phase8)
+19,9747,21,2888,ca-tools ca_frame t3-v19-k21-4,Coset-Lift Primzahl (Phase 8),8.0000,34.8712,29,99.59,2888 Phase 8 m=513
+21,12117,23,2856,ca-tools ca_frame t3-v21-k23-1,Fusion Q=q+2 + postop,6.4762,29.6776,42,68.00,
+23,15584,26,3417,ca-tools ca_frame t3-v23-k26-2,Symbol-Erasure (Zutat),6.4594,30.9780,35,97.63,4991 Phase 8 m=746
+25,18625,27,3000,ca-tools ca_frame t3-v25-k27-1,Coset-Lift Baer (LIN-2D),4.8000,24.0000,41,73.17,3000 LIN-2D Baer m=745
+27,24387,29,4704,diese Auswertung,"Fusion Q=29 (ausgezaehlt, C)",6.4527,33.5291,42,112.00,
+29,29789,31,5400,diese Auswertung,"Fusion Q=31 (ausgezaehlt, C)",6.4209,34.5778,47,114.89,"10121 Phase 8 m=1190 (Liste, k=q+2)"
+31,32767,33,2976,eigen R1_OBEN,Fusion Q=32 (Hyperoval),3.0968,17.2421,53,56.15,2976 Fusion Q=32 Hyperoval (R1_OBEN); 12245 Phase 8 m=1356
