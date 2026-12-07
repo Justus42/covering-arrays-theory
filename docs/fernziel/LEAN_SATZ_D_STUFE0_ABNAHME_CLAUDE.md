@@ -22,3 +22,18 @@
 ## Nachtrag 07.12., Original gelesen (Claude)
 
 Füredi 1989 im Verlags-PDF gelesen (von Justus beschafft, nicht im Repo). **Thm. 2.1:** „Suppose that V is a set of n²+n+1 elements and E is a family of (n+1)-element subsets covering all pairs of V, such that |E| = n²+n+2. Then E contains a finite projective plane of order n.“ Keine Einschränkung an `n`. Der Beweis beginnt mit dem nicht-minimalen Fall (dann ist `E ∖ {E}` schon eine Ebene); damit ist auch der Fall doppelter Blöcke abgedeckt, `Function.Injective B` in `FurediOutstanding` ist also unnötig, aber unschädlich (macht die Annahme schwächer). Werkzeuge: de Bruijn–Erdős (1.1), Vanstones Einbettung (1.3, im Scan unleserlich, laut Text „more than n² members“), Doppelzählung, Dualität. Bestätigt: Stufe 2 bräuchte Vanstone. Manuskript angepasst: Zitat `Theorem 2.1`, Limitationen „Füredi gelesen“.
+
+## Stufe 1 (07.12., oct PR #72, Commits `3638d3e`, `4df792e`): angenommen
+
+- Aussagen `DSmallChallenge.lean` (SHA-256 `bd4730ad…669b`, nachgerechnet) gegen das Manuskript gelesen: `SatzD` (`FurediOutstanding q → Odd q → 3 ≤ q → CA → q³ + dBound q ≤ N`), `SatzDNoPlane` (Mathlib-`ProjectivePlane`, `2 ≤ q`), `SatzDFree` (`q³ + q ≤ N`), `TriplesLemma` (exakte Paarüberdeckung, `3 ≤ q`, ungerade). Wiederholte Zeilen erlaubt. Passt.
+- Build-Log Lauf 36 (aus dem Job-Log rekonstruiert, Blob-Host gesperrt wie bei K4-REST): `sorry` nur in `Challenge.lean` (bestehend, erlaubt); `#print axioms` für `triplesLemma`, `satzD`, `satzDNoPlane`, `satzDFree` und alle Kontrollen nur `propext, Classical.choice, Quot.sound`.
+- Bindungen als `example : SatzD := satzD` usw. in `DSmallChecks.lean`; Kontrollen (Nicht-Leerheit bei `q = 2`, `CAN(3,5,3) ≥ 33`, ℕ = ℚ bei `q = 3, 5, 7, 25`, Gegenprobe PG(2,3)) vorhanden.
+- Belegart Satz D: **A unter der Annahme `FurediOutstanding`** (Füredi Thm. 2.1 im Original gelesen, siehe Nachtrag oben).
+
+## Fund Dot (07.12.): Gardiner 2026 und Sane 1991
+
+Geprüft im Repo `renidrag/covering` (MIT, Rob Gardiner, „with AI assistance“), Commit `5f6e50d6`, Datei `coverings/q2-plus-q-plus-2-q-plus-2-3/proof.md` §1, erstmals am 25.10.2026 (`77b7a4c`):
+
+1. **Lemma 2 ist dort schon bewiesen,** in jeder abstrakten projektiven Ebene ungerader Ordnung, sogar etwas schärfer: `q² − 1 ≤ (4q−2)T(A)` (Tangenten/ungerade Sekanten tragen `q + 1 − i` Außenpunkte, nicht `q`), Decke gleich `⌈q/4⌉`. Unser Lemma (im Repo ab 06.12.) ist jünger. Gardiner wendet es auf Überdeckungsdesigns `C(q²+q+2, q+2, 3)` an, nicht auf Covering Arrays. **Folge:** Lemma 2 im Manuskript Gardiner zuschreiben; Satz D = Gardiners Lemma + CKRS-Zählung (mit Füredi); eigener Beitrag bleibt Lemma 1 (Parität mit Mehrfachbelegung, Kopplung der Schnitte) und alles darauf.
+2. **Füredis Satz ist bei Gardiner in Lean bewiesen** (`lean/CoveringDesigns/ProjectiveLinkBounds/Deletion.lean`, `theorem furedi_sane_deletion`, elementarer Beweis nach Sane, JCMCC 9 (1991) 209–219, Thm. 3.1; indizierte Blöcke, Duplikate erlaubt). Toolchain 4.34.1 (bei uns 4.35.0). Damit wird Lean-Stufe 2 klein: Datei mit Quellenangabe übernehmen (MIT erlaubt das mit Copyright-Vermerk), an `FurediOutstanding` anbinden. Nicht geprüft: Gardiners Build und Axiome; das zeigt unser Gate beim Übernehmen.
+3. **Schärfere Parität für Lemma 1:** Gardiners Außenpunktzählung überträgt sich auf unsere Schnitte (geprüft, Skizze): `(q+1−h)·1_ungerade(h) ≤ (4q−2)C(h,3) + q(2h − h²)` für alle `h ≥ 0`, also `q² − 1 ≤ (4q−2)T + 2qD` statt `4qT + 2qD`. Dot meldet daraus `9Δ² > q³` ab `q ≥ 61` (exakt gerechnet). Von mir nicht nachgerechnet; Lean bleibt bei 81.
