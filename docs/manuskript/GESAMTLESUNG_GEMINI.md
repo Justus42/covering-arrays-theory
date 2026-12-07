@@ -175,3 +175,79 @@ Nachgeprüft: `q = 81`: `H + S/2 = 144 + 1494 = 1638`, `A = 131200/81` (stimmt).
 | 6 baryzentrische Begründung knapp | angenommen | Halbsatz `(λ₁+λ₂)(a₁−a₀) < U − a₀ < a₁ − a₀` |
 | 7 Nichtleerheit von `𝓜` | angenommen | Satz an die Definition: jedes CA liefert eine zulässige Verteilung |
 | 8 Notation `k`, `t`, `m` | angenommen | „restrict to `q+t−1` columns“; `t = √q` → `τ`, `m` → `μ` in §6 |
+
+## Schritt 4 (Abschnitte 7–8), Antwort Gemini
+
+### Gesamtbefund zu den Abschnitten 7–8
+
+Ich habe **keine FATALEN** Fehler gefunden. Der mathematische Kern von Lemma 2, Theorem D, der Bemerkung zu $q = 7$, der Fusionskonstruktion (9) sowie der Reed–Solomon-Kern-Schranken U5 und U5' ist inhaltlich korrekt. Es liegen jedoch **drei BEHEBBARE** Mängel vor (ungeprüfte Originalvoraussetzungen von Füredis Satz [3] für alle $q \ge 3$, die unbewiesene Behauptung zur Baer-Konstruktion aus [11] sowie die zu stark komprimierte Beweisskizze von U5/U5') und **vier REDAKTIONELLE** Einwände.
+
+**Antwort auf die beiden Leitfragen:**
+
+1. **Lässt Satz D eine beliebige (nicht desarguessche) projektive Ebene zu?** Ja. Weder Lemma 2 noch Theorem D nutzen Koordinaten, Körperstruktur oder den Satz von Desargues; verwendet werden ausschließlich die Inzidenzaxiome einer projektiven Ebene ungerader Ordnung $q \ge 3$ (Punkt-/Geradenzahlen, eindeutige Verbindungsgerade, Geradenpartition durch Außenpunkte). Dass die über Füredis Satz gewonnene Ebene nicht desarguessch sein muss und die BBFT-Schranke [7] daher im Allgemeinen (etwa für $q = 9$) nicht eingesetzt werden darf, wird auf S. 8 korrekt abgegrenzt.
+
+
+2. **Ist die Bemerkung zu $q = 7$ korrekt begründet?** Strukturell und rechnerisch ja: Da jede projektive Ebene der Ordnung $7$ nach Hall [4, 5] isomorph zu $PG(2,7)$ ist, gilt für die im Beweis von Theorem D konstruierte Ebene tatsächlich die desarguessche Geometrie. Mit $o \ge 12$ liefert $o \le 4T(X)$ sofort $T(X) \ge 3$, und die Rechnung $d \ge \min\{14, \lceil 294 \cdot 3 / 53 \rceil\} = \min\{14, 17\} = 14$, also $CAN(3,9,7) \ge 357$, ist exakt. Zwei kleine Einschränkungen: (i) Den exakten Wortlaut von [7, Theorem 6] habe ich nicht im Original geprüft; ich habe jedoch unabhängig über Segres Satz nachgerechnet, dass jede $9$-elementige Punktmenge in $PG(2,7)$ tatsächlich $T(X) \ge 3$ erfüllt (das Ergebnis $\Delta_7 \ge 14$ stimmt also sicher). (ii) Die benutzte Ungleichung $o \le 4T(X)$ steht bisher nur im Beweis, nicht in der Aussage von Lemma 2.
+
+
+
+---
+
+### Protokoll der Nachrechnung
+
+**Vollständig und exakt nachgerechnet:**
+
+* **Abschnitt 7 (Lemma 2):** Außenpunktzahl $q^2-1$, Paritätszählung $qo \ge q^2-1 \implies o \ge q$, Inzidenz- und Paaridentitäten, $a_1 = \sum_{i \ge 3} i(i-2)a_i$, Ungleichung $i(i-2) + \mathbf{1}_{i\text{ odd}} \le 4\binom{i}{3}$ für alle $i \ge 3$ (Differenz $\frac{i(i-2)(2i-5)}{3} - \mathbf{1}_{i\text{ odd}} \ge 0$, Gleichheit bei $i=3$), Herleitung von $o \le 4T(X)$ und $T(X) \ge \lceil q/4 \rceil$ in beliebigen projektiven Ebenen ungerader Ordnung $q \ge 3$.
+* **Abschnitt 7 (Theorem D):** Existenz eines Symbolschnitts mit $q^2$ oder $q^2+1$ Zeilen bei $d < 2q$; Paarzählung im Fall $q^2+q+1$ Blöcke; Erhalt aller $q+1$ Spaltenblöcke $C_i$ (eindeutige Deckung von $\{\infty, (i,a)\}$); $OA(q^2;2,q+1,q)$-Eigenschaft von $E$; Bijektion zwischen kollinearen Tripeln in $X_r$ und von $E$ überdeckten Tripelzellen (gültig für alle $Q+d$ Zeilen außerhalb $E$, einschließlich einer eventuellen Überschusszeile mit $r_j = \sigma$); $B > L$ für $q \ge 3$; $BQ \le (Q+d)(B-L)$; Herleitung $\left\lceil \frac{3q^2}{2(q+1)} \right\rceil = \frac{3q-1}{2}$ für ungerade $q \ge 3$. Zusätzlich direkte Verifikation ohne Füredi für $q = 3$, dass jedes $CA(10;2,4,3)$ ein $OA(9;2,4,3)$ enthält.
+* **Abschnitt 7 (Remark $q = 7$):** $Q = 294$, $B = 56$, $\lceil 882/53 \rceil = 17$, $\min\{14,17\} = 14$, $7^3 + 14 = 357$; unabhängiger Nachweis von $T(X) \ge 3$ für jede $9$-Menge in $PG(2,7)$ über Segres Satz.
+* **Abschnitt 7 (Tabelle 1):** Alle $15$ Einträge der Spalte S1 exakt nachgerechnet (alle stimmen); Bruck–Ryser-Bedingung für ungerade $q$ und alle $15$ Zeilen der Spalte S2 geprüft (nur $q = 21$ ausgeschlossen, $2q = 42$); Anzahl ungerader Ordnungen von $7$ bis $101$ ($= 48$); Spalte S5 exakt nachgerechnet für $q = 7$ ($d = 3$ ausgeschlossen bei $b = 5$ mit $a + g \approx 0{,}898 < 1$, $d = 4$ nicht ausschließbar, also S5 $= 4$).
+* **Abschnitt 8 (Fusionskonstruktion):** Interpolationseigenschaft über $\mathbb{F}_{2^h}$ in allen vier Spaltenkonstellationen (insbesondere $x^2 - y^2 = (x-y)^2 \neq 0$ in Charakteristik $2$), Spaltenzahl $Q+1 = q+2$, Symbolzahl $Q-1 = q$, Überschuss $3q^2+3q$ sowie elementarer Nachweis von $3q^2+3q-1$ (Löschbarkeit beider konstanter Zeilen $P \equiv 0, 1$, da $(*,*,*)$ $8$-fach überdeckt wird). Numerische Prüfung von $q^{5/2} - q^{3/2}$ bei $q = 9$ ($216$) und $q = 25$ ($3000$).
+* **Abschnitt 8 (U5 und U5'):** Exakte Berechnung von Grad $\frac{q^3-q}{2}$ und sämtlichen Eigenwerten des Cayley-Graphen ($\frac{q^3-q}{2}, \frac{q(q-1)}{2}, 0, -q$) über duale Konik-Sekanten; Spektralschranke $2E \ge \frac{q^3(q-1)^2}{2}$; Faserschranke $2e(F) \le r(r+1) \le q h(F)$ und $d \ge \frac{q(q-1)^2}{q+1}$ (U5). Für U5': Faserbudgets $m_v \le r$ und $\sum (c_v - 1)_+ \le b = n - q^2 + r$, Summen $\sum r_\sigma = \sum b_\sigma = d$, $r+b \le 2d/q$, $2E_\sigma \ge (1/2-o(1))q^4$, Polynomgrad $L \sim 6^{1/3}q^{2/3} < q$, Projektivnullstellenschranke $Lq + q + 1$, $\sum_v M_v \le (3/2+o(1))q^2 L$, $2E_\sigma \le b \sum_v M_v \le (3+o(1))dqL$ und Endkonstante $6^{-4/3}$.
+
+**Nicht nachgerechnet / nicht geprüft:**
+
+* Originaltexte von Füredi [3], Hall [4, 5], CKRS [2] (inkl. `ca-tools`-Tabelle) und BBFT [7, Theorem 6].
+* Spalte S5 in Tabelle 1 für die übrigen $14$ Ordnungen $9 \le q \le 101$ (nur für $q = 7$ exakt und bei $q = 81, 101$ auf Plausibilität gegenüber Theorem A und $c_* q^{3/2}$ geprüft).
+
+
+
+---
+
+### Einwände im Detail
+
+1. **Abschnitt 7, Beweis von Theorem D, S. 7 – Schwere: BEHEBBAR (unklar / ungeprüfte externe Voraussetzung).**
+Der Fall einer $(q^2+1)$-zeiligen Faser ohne doppelte Blöcke stützt sich zentral auf Füredis Satz [3], der laut Abschnitt 9 (S. 10) nicht im Original geprüft, sondern nur sekundär aus CKRS [2] übernommen wurde. Für die Aussage von Theorem D ("For every odd integer $q \ge 3$") muss am Original [3] verifiziert werden, ob die Schranke $q^2+q+2$ tatsächlich für **alle** $q \ge 3$ ohne Mindestordnung $q_0$ gilt (nicht geprüft).
+2. **Abschnitt 8 (S. 9) sowie Abschnitt 1 (S. 2) – Schwere: BEHEBBAR (unklar / unbewiesene Behauptung).**
+Die Obergrenze $\Delta_q \le q^{5/2} - q^{3/2}$ für Quadratprimzahlpotenzen $q = s^2$ wird lediglich mit einem Verweis auf "(LIN-2D in [11])" behauptet, ohne Konstruktion, Beweis oder publizierte Quelle. In einer Fachzeitschrift muss die Konstruktion entweder kurz im Text angegeben und bewiesen oder aus dem Ergebniskanon gestrichen werden.
+3. **Abschnitt 8, Remark (A restriction on full Reed-Solomon cores), S. 9 – Schwere: BEHEBBAR (unklar / lückenhafte Beweisskizze).**
+Die Ergebnisse U5 und U5' tragen inhaltlich, aber die 12-zeilige Skizze komprimiert zu viele nicht-triviale Schritte, um als vollständiger Beweis durchzugehen:
+* Bei U5 fehlen die Herleitung der Cayley-Eigenwerte über die duale Konik (insbesondere warum $\lambda_{\min} = -q$), die genutzte Spektralungleichung für $E$ sowie die Begründung von $2E \le qH$ (nämlich $2e(F) \le r(r+1) \le q h(F)$ pro Faser).
+* Bei U5' fehlen die Begründung, warum $d = O(q^{7/3})$ ohne Einschränkung angenommen werden darf, die Herleitung von $2E_\sigma \ge (1/2 - o(1))q^4$ aus der Spektralungleichung mit $n = q^2 + O(q^{4/3})$ sowie das Argument, dass die führende homogene Form wegen $d_F \le L = o(q) < q$ nicht identisch auf $\mathbb{F}_q^2$ verschwindet (was die Nullstellenschranke $Lq + q + 1$ erst absichert).
+* Zudem sind die Symbole $r, b, n, H, J, L$ massiv mit Bedeutungen aus den Abschnitten 2–7 überladen. Entweder sollte dieser Teil als eigene Proposition sauber ausgearbeitet oder (falls er nur als Randbemerkung dienen soll) klarer und notationssauber begründet werden.
+
+
+4. **Abschnitt 7, Lemma 2 und Remark (Order seven), S. 7–8 – Schwere: REDAKTIONELL (unklar).**
+Der Remark zu $q = 7$ nutzt die Ungleichung $o \le 4T(X)$, die nur im Beweis, nicht aber in der Aussage von Lemma 2 formuliert ist. Sie sollte direkt in die Aussage von Lemma 2 aufgenommen werden. (Optional ließe sich $T(X) \ge 3$ für $PG(2,7)$ auch ohne [7, Theorem 6] in wenigen Zeilen direkt aus Segres Satz über $7$- und $8$-Bögen herleiten.)
+5. **Abschnitt 7, Tabelle 1 und Begleittext, S. 8 – Schwere: REDAKTIONELL (Geschmack/Darstellung).**
+Die Spaltenbezeichnungen `S1`, `S2`, `S5` sind interne Projektkürzel, und der Satz "The additional S3 and S4 inequalities in the full repository table are weaker at the displayed orders" verweist auf im Manuskript überhaupt nicht definierte Schranken. Die Spalten sollten mathematisch beschriftet werden (z. B. "Thm. D", "Bruck–Ryser", "Ineq. (7)") und der Verweis auf `S3`/`S4` gestrichen werden.
+6. **Abschnitt 8, Fusionskonstruktion, S. 9 – Schwere: REDAKTIONELL (unklar/knapp).**
+Bei "uses $x - y \neq 0$ or $x^2 - y^2 \neq 0$" sollte explizit vermerkt werden, dass $x^2 - y^2 = (x-y)^2 \neq 0$ genau die Charakteristik $2$ ausnutzt. Zudem lässt sich die Verbesserung von $3q^2+3q$ auf $3q^2+3q-1$ hier in einem Satz direkt zeigen (beide Zeilen $P \equiv 0$ und $P \equiv 1$ können gelöscht werden, weil $(*,*,*)$ nach der Fusion $8$-fach überdeckt ist), ohne allein auf [2, Lemma 3.1] zu verweisen.
+7. **Abschnitt 8, Schlussabsatz, S. 9 – Schwere: REDAKTIONELL (Geschmack).**
+Der Verweis "three further construction attempts recorded in [11] failed at the obstructions above" bezieht sich auf nicht dargestellte Fehlversuche in einem GitHub-Repository und sollte in einem Zeitschriftenmanuskript entfallen.
+
+
+
+Ich warte auf dein OK für Schritt 5.
+### Gegenlese Claude (Schritt 4)
+
+Kein FATAL. Nachgeprüft: Fusionsverbesserung direkt: nach dem Verschmelzen von `0, 1` sind die Zeilen `P ≡ 0` und `P ≡ 1` überall `∗` und decken nur Zellen `(∗,∗,∗)`; diese haben je `2³ = 8` Urbilder (Index eins), also bleiben nach dem Streichen beider 6. Damit `3q² + 3q − 1` ohne CKRS Lemma 3.1. Geminis Segre-Argument für `T ≥ 3` bei `q = 7` nicht nachgeprüft; BBFT Thm. 6 bleibt die Quelle.
+
+| Nr. | Urteil | Umsetzung |
+|---|---|---|
+| 1 Füredi für alle `q` | erledigt durch PR #230 (Thm. 2.1 ohne Einschränkung an `n`, Original gelesen); Gemini las den Stand davor | – |
+| 2 `q^{5/2} − q^{3/2}` nur per Verweis | angenommen | Entscheidung am Ende: Bau kurz mit Beweis angeben oder als „recorded construction, not proved here“ herabstufen |
+| 3 U5/U5′-Skizze zu knapp, Notation überladen | angenommen | Entscheidung am Ende (zusammen mit „U5 aufnehmen?“): als Proposition ausarbeiten oder auf eine Bemerkung ohne Beweisanspruch kürzen |
+| 4 `o ≤ 4T(X)` in die Aussage von Lemma 2 | angenommen | Lemma-Aussage ergänzen |
+| 5 Spalten S1/S2/S5, Verweis S3/S4 | angenommen | Spalten „Thm. D“, „Bruck–Ryser“, „Ineq. (7)“; S3/S4-Satz streichen |
+| 6 Fusion: Charakteristik 2, direkte `−1` | angenommen | Halbsatz `x² − y² = (x−y)²`; direkte Begründung oben, CKRS als „as in“ |
+| 7 „three further construction attempts“ | angenommen | Satz streichen |
