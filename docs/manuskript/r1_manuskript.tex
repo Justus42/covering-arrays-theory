@@ -8,6 +8,7 @@
 \newcommand{\todo}[1]{\par\smallskip\noindent\textcolor{red}{\textbf{[TODO:} #1\textbf{]}}\par\smallskip}
 \newtheorem{lemma}{Lemma}
 \newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
 \theoremstyle{remark}
 \newtheorem*{remark}{Remark}
 \newcommand{\CAN}{\operatorname{CAN}}
@@ -30,7 +31,8 @@ an affine averaging inequality; its main conclusions are formalized
 in Lean~4. For $t\ge3$, odd $q\ge81$ and $k\ge q+t-1$, we obtain
 $\CAN(t,k,q)-q^t>q^{t-3/2}/3$. We give a matching exponent for a
 specified relaxation of the excess profiles (not for actual arrays),
-and improved finite lower bounds. Standard symbol fusion yields an
+and, as an application of Gardiner's geometric lemma and the
+counting argument of Colbourn et al., improved finite lower bounds. Standard symbol fusion yields an
 upper bound of order $q^2$ along $q=2^h-1$, leaving an exponent gap.
 \end{abstract}
 \maketitle
@@ -74,22 +76,31 @@ $\Delta_q\ge2q$ when no projective plane of order $q$ exists.
 For the different parameter $k=q+3$, the literature comparison
 records a bound $3q$ from Stevens, Moura and Mendelsohn (1998) and
 array derivation \cite{SMM}. This does not give that bound at $q+2$.
-Our documented literature comparison \cite{Review} did not locate
-a previously published lower bound growing with $q$ at $k=q+2$
-that holds for all odd orders. The search was not exhaustive at
-full-text level; we make no unconditional priority claim.
+Our documented, non-exhaustive priority search \cite{DataRepo} did not
+locate a previously published lower bound growing with $q$ at $k=q+2$
+that holds for all odd orders.
 
 % Beleg A: oct PRs 66, 67, 69, 71; B: method witness and Theorem D.
-Our principal results are as follows. Theorem~A (Section~\ref{sec:r1-k4})
+Our principal results are Lemma~\ref{lem:parity} (parity and coupling)
+and the following three statements. The symbol cut and its pair cover
+are those of the CKRS argument \cite{CKRS}, and the outer-point parity
+count for $q+2$ points of a projective plane appears in
+Gardiner \cite{Gardiner}. Our contribution in Lemma~\ref{lem:parity}
+is that the parity count survives in a cut with excess, which need not
+be a projective plane, and that the cuts couple into the row
+inequality $H+S/2\ge A$. Theorem~A (Section~\ref{sec:r1-k4})
 gives a superlinear lower bound valid for all sufficiently large odd
 integers, without a prime-power restriction. Corollary~B
 (Section~\ref{sec:higher}) extends it to higher strength using the
 classical operation of fixing columns. Theorem~C
 (Section~\ref{sec:r1-method-limit}) identifies the exponent $3/2$ as
 optimal for the precise profile relaxation used by the proof.
-Theorem~D (Section~\ref{sec:small}) improves the small-order bound
-by refining the geometry in the CKRS argument. We also give finite
-numerical bounds obtained from the exact averaging inequality.
+The asymptotic constant in Theorem~A is not claimed to be optimal.
+As an application, Theorem~D (Section~\ref{sec:small}) combines
+Gardiner's geometric lemma \cite{Gardiner} with the counting
+argument of CKRS and F\"uredi's theorem to improve the small-order
+bound. We also give finite numerical bounds obtained from the exact
+averaging inequality.
 
 % Beleg B: U2a, LIN-2D, U5 and U5' (R1_OBEN and Q2 reviews).
 On the construction side, symbol fusion gives $\Delta_q=O(q^2)$
@@ -144,10 +155,10 @@ If $a(r,s)$ counts agreements between rows $r,s$, then
  H(r)=\sum_{s\ne r}\binom{a(r,s)}3.
 \]
 Indeed $m_J$ counts the other row indices agreeing on $J$.
-For a real $b>0$, set
+For a real $\beta>0$, set
 \[
- P_b=\sum_{i<j}\min(\delta_{ij},b),\qquad
- h_b=\#\{ij:\delta_{ij}>b\}.
+ P_\beta=\sum_{i<j}\min(\delta_{ij},\beta),\qquad
+ h_\beta=\#\{ij:\delta_{ij}>\beta\}.
 \]
 Use a bar for the mean over the $N$ row indices. The following
 budgets hold:
@@ -155,15 +166,15 @@ budgets hold:
 \begin{aligned}
  \overline S&\le S_0=kd(q^2+d)/N,&
  \overline R&\le R_0=2\binom k3d/N,\\
- \overline P_b&\le P_0=(q+b)\binom k2d/N,&
- \overline h_b&\le h_0=(1+q/b)\binom k2d/N.
+ \overline P_\beta&\le P_0=(q+\beta)\binom k2d/N,&
+ \overline h_\beta&\le h_0=(1+q/\beta)\binom k2d/N.
 \end{aligned}
 \end{equation}
 % Beleg A: K3Fin.budgets.
 To see this, sum cellwise: a single-symbol cell contributes
 $(q^2+e)e\le(q^2+d)e$; a repeated triple contributes $m+1\le2m$;
-a pair cell contributes $(q+\delta)\min(\delta,b)\le(q+b)\delta$
-or $(q+\delta)\mathbf1_{\delta>b}\le(1+q/b)\delta$.
+a pair cell contributes $(q+\delta)\min(\delta,\beta)\le(q+\beta)\delta$
+or $(q+\delta)\mathbf1_{\delta>\beta}\le(1+q/\beta)\delta$.
 Divide the totals by $N$. The estimates do not require distinct rows.
 
 \section{Parity and coupling}
@@ -179,40 +190,69 @@ On every row of the array,
 \begin{proof}
 Fix a column $j$ and a symbol $\sigma\ne r_j$.
 On the $v=q^2+q+1$ points $\{\infty\}\cup(([k]\setminus\{j\})\times V)$,
-take the blocks of the rows with $s_j=\sigma$ and the $q+1$ blocks
+take the indexed family consisting of one block $B_s$ per row index
+$s$ with $s_j=\sigma$ and the $q+1$ added blocks
 $\{\infty\}\cup(\{i\}\times V)$ for $i\ne j$.
-All blocks have size $q+1$ and cover every pair, with multiplicity.
+All blocks have size $q+1$ and cover every pair; coincident blocks
+are counted separately throughout.
 Let $\rho(x)$ and $\lambda(x,y)$ be point and pair degrees. For
 $X=\{\infty\}\cup\{(i,r_i):i\ne j\}$, put
 \[
- D=\sum_{x\in X}(\rho(x)-q-1)
+ D_\sigma=\sum_{x\in X}(\rho(x)-q-1)
    =\sum_{i\ne j}\delta_{ji}(\sigma,r_i).
 \]
 Write $h_B=|B\cap X|$, $o=\#\{B:h_B\text{ odd}\}$ and
-$T=\sum_B\binom{h_B}3$.
+$T_\sigma=\sum_B\binom{h_B}3$.
 For $p\notin X$, the sum $\sum_{B\ni p}h_B=\sum_{x\in X}\lambda(p,x)$
 is odd if all these pair degrees are one, since $|X|=q+2$ is odd.
 Consequently
 \[
  1\le\#\{B\ni p:h_B\text{ odd}\}+\sum_{x\in X}(\lambda(p,x)-1).
 \]
-Since $\sum_{y\ne x}(\lambda(x,y)-1)=q(\rho(x)-q-1)$ and an odd block
-contains at most $q$ outer points, summation yields $q^2-1\le qo+qD$.
+An odd block has $h_B\ge1$ and hence $|B\setminus X|\le q$.
+In summing the inequality over $p\notin X$, the pair-excess sum
+can be extended to all $y\ne x$ for each $x\in X$, since
+$\lambda(x,y)\ge1$. Using
+$\sum_{y\ne x}(\lambda(x,y)-1)=q(\rho(x)-q-1)$ therefore gives
+$q^2-1\le qo+qD_\sigma$.
 Also $\mathbf1_{h\text{ odd}}\le4\binom h3+2h-h^2$ for every integer
 $h\ge0$. Summing this and using
 \[
- \sum_B h_B=|X|(q+1)+D,\qquad
+ \sum_B h_B=|X|(q+1)+D_\sigma,\qquad
  \sum_B h_B(h_B-1)\ge |X|(|X|-1)
 \]
-gives $o\le4T+D$. Consequently $4T\ge q-1/q-2D$.
+gives $o\le4T_\sigma+D_\sigma$. Consequently
+$4T_\sigma\ge q-1/q-2D_\sigma$.
 This is the parity inequality for one symbol cut.
 
-The added blocks meet $X$ twice, so
-$T=\sum_{s:s_j=\sigma}\binom{a(r,s)}3$.
-Sum over $\sigma\ne r_j$, using $\sum_{\sigma\ne r_j}D\le S$
-by marginalization. The sum of the corresponding $T$ is at most
-$H$, which proves \eqref{eq:r1-k4-coupling}.
+The added blocks meet $X$ twice. Since $\sigma\ne r_j$, each row
+index $s$ with $s_j=\sigma$ differs from $r$ and has no agreement
+in column $j$, so $|B_s\cap X|=a(r,s)$. Thus
+$T_\sigma=\sum_{s:s_j=\sigma}\binom{a(r,s)}3$.
+Sum over $\sigma\ne r_j$, using $\sum_{\sigma\ne r_j}D_\sigma\le S$
+by marginalization. Also $\sum_{\sigma\ne r_j}T_\sigma\le H$,
+which proves \eqref{eq:r1-k4-coupling}.
 \end{proof}
+
+% Cut refinement using Gardiner's outer-point count; prose, not formalized.
+\begin{remark}
+Gardiner's outer-point count \cite{Gardiner} assigns $q+1-h_B$
+outer points to each odd block rather than the upper bound $q$.
+It gives the sharper cut inequality
+\[
+ q^2-1\le(4q-2)T_\sigma+2qD_\sigma.
+\]
+Indeed, for integer $0\le h\le q+1$,
+\[
+ (q+1-h)\mathbf1_{h\text{ odd}}
+ \le (4q-2)\binom h3+q(2h-h^2).
+\]
+This is an equality for $h=0,1,2,3$; for $h\ge4$ the
+right-hand side is
+$h(h-2)((4q-2)(h-1)/6-q)\ge q$.
+Summing and using $\sum_B(2h_B-h_B^2)\le D_\sigma$
+in the outer-point inequality proves the claim.
+\end{remark}
 
 % Beleg B: Bush recovery (same coupling, d=0); Bush pp. 430--431.
 \begin{remark}
@@ -229,16 +269,17 @@ it applies even when the symbol cut is far from an orthogonal array.
 % Beleg A: K4FinBound (PR 69), K4FinBound81 and K4LimitBound (PR 71).
 \noindent\textbf{Theorem A.}
 For every odd $q\ge81$, every $\CA(N;3,q+2,q)$ satisfies
-$9(N-q^3)^2>q^3$. Moreover, along odd integers,
+$9(N-q^3)^2>q^3$, or equivalently $N-q^3>q^{3/2}/3$,
+since $N\ge q^3$. Moreover, along odd integers,
 \begin{equation}\label{eq:limit}
  \liminf_{q\to\infty}\frac{\Delta_q}{q^{3/2}}
  \ge c_*:=\frac{1}{(2000/729)^{1/4}+\sqrt{5/3}}.
 \end{equation}
 \begin{proof}
 Use the notation of Sections~\ref{sec:excess} and~\ref{sec:parity};
-we know $d>0$. For $b>0$ put $w_{ij}=\min(\delta_{ij},b)$,
-$P=P_b$ and $h=h_b$. Split $H$ into
-$H_s=\sum_J\min(m_J,b)$ and $H_l=\sum_J(m_J-b)_+$.
+we know $d>0$. For $\beta>0$ put $w_{ij}=\min(\delta_{ij},\beta)$,
+$P=P_\beta$ and $h=h_\beta$. Split $H$ into
+$H_s=\sum_J\min(m_J,\beta)$ and $H_l=\sum_J(m_J-\beta)_+$.
 
 \emph{Truncation.} For $w_{ii}=0$ and $M_{ij}=\sqrt{w_{ij}}$,
 Cauchy--Schwarz twice gives
@@ -249,15 +290,17 @@ Cauchy--Schwarz twice gives
 first bound $\sum_{il}M_{li}(M^2)_{il}$, then use
 $(M^2)_{il}^2\le(\sum_j M_{ij}^2)(\sum_j M_{jl}^2)$.
 The ordered sum counts each triangle six times.
-H\"older on the $R$ positive triplets, with
-$\min(m_J,b)\le(w_{ij}w_{jl}w_{il})^{1/3}$, yields
+If $R=0$, then $H_s=0$ and the following bound is trivial.
+Otherwise H\"older on the $R$ positive triplets, with exponents
+$3/2$ and $3$ and
+$\min(m_J,\beta)\le(w_{ij}w_{jl}w_{il})^{1/3}$, yields
 \begin{equation}\label{eq:r1-k4-small}
  H_s\le (2/9)^{1/3}P R^{1/3}.
 \end{equation}
 % Beleg A: K3Fin.splitIdentity, trace_cube_sq_le, weightedTriangle, smallBound.
 Every positive large term is supported on a triangle in the graph of
-$\delta_{ij}>b$. Its contribution satisfies
-$3(m_J-b)_+\le\sum_{i\in J}e_i$. For a fixed $i$, the triangles through
+$\delta_{ij}>\beta$. Its contribution satisfies
+$3(m_J-\beta)_+\le\sum_{i\in J}e_i$. For a fixed $i$, the triangles through
 $i$ inject into the $h$ edges by taking the opposite edge. Thus
 \begin{equation}\label{eq:r1-k4-large}
  3H_l\le Sh.
@@ -284,7 +327,7 @@ scores, not their powers, and using \eqref{eq:budgets}, proves
 \end{equation}
 % Beleg A: K4.row_core, row_score, average with rational upper bounds on a,g.
 
-\emph{Finite bound.} Now take $b=2q/3$. Suppose $q\ge81$ and
+\emph{Finite bound.} Now take $\beta=2q/3$. Suppose $q\ge81$ and
 $9d^2\le q^3$. Then $d/q^2\le1/27$. Using $N\ge q^3$ and
 $(1+2/q)(1+1/q)\le6806/6561$ in the budgets gives
 \[
@@ -293,7 +336,7 @@ $(1+2/q)(1+1/q)\le6806/6561$ in the budgets gives
  S_0\le s_0d,& s_0=2324/2187,\\
  R_0\le r_0d,& r_0=6806/19683,\\
  P_0\le p_0d,& p_0=17015/19683,\\
- h_0\le t_0d/q,& t_0=17015/13122.
+ h_0\le \eta_0d/q,& \eta_0=17015/13122.
 \end{array}
 \]
 Consequently
@@ -301,7 +344,7 @@ Consequently
 \begin{aligned}
  a^4&\le\frac{2p_0^3r_0}{729A_0^3}
  =\frac{1945791161}{47775744000}<(9/20)^4,\\
- g^2&\le\frac{s_0}{A_0}\left(\frac1{54}+\frac{t_0}{27}\right)
+ g^2&\le\frac{s_0}{A_0}\left(\frac1{54}+\frac{\eta_0}{27}\right)
  =\frac{1712207}{5977800}<(54/100)^2.
 \end{aligned}
 \]
@@ -314,6 +357,9 @@ $x=d/q^{3/2}$ bounded. As $q\to\infty$, the ratios
 $A/q^2,S_0/d,R_0/d,P_0/d,qh_0/d$ tend to
 $1/4,1,1/3,5/6,5/4$, respectively, uniformly for bounded $x$.
 Thus $a^4=(2000/729)x^4+o(1)$ and $g^2=(5/3)x^2+o(1)$.
+Subadditivity of the fourth and square roots on the nonnegative
+reals gives $|u^{1/p}-v^{1/p}|\le |u-v|^{1/p}$ for $p=4,2$
+and $u,v\ge0$, so the errors remain $o(1)$ on taking roots.
 Equation \eqref{eq:r1-k4-affine} implies
 $1\le ((2000/729)^{1/4}+\sqrt{5/3})x+o(1)$, proving the limit claim
 on taking minimum-size arrays.
@@ -325,9 +371,9 @@ on taking minimum-size arrays.
 The earlier finite version for $q\ge101$ uses $d/q^2\le1/30$,
 $a<9/20$ and $g<53/100$. The threshold $81$ is a refinement
 of the same proof, not a change of method. The inequality
-\eqref{eq:r1-k4-affine} itself allows arbitrary $b>0$;
+\eqref{eq:r1-k4-affine} itself allows arbitrary $\beta>0$;
 Section~\ref{sec:small} uses the exact budgets rather than the
-uniform estimates at $b=2q/3$.
+uniform estimates at $\beta=2q/3$.
 \end{remark}
 
 The formalized limit statement is expressed without roots: for every
@@ -351,7 +397,7 @@ For $t\ge3$, odd $q\ge81$ and $k\ge q+t-1$,
  \Delta(t,k,q)>\frac13q^{t-3/2}.
 \]
 \begin{proof}
-Delete columns until $k=q+t-1$, retaining all row indices. Fix any
+Restrict to $q+t-1$ columns, retaining all row indices. Fix any
 $t-3$ columns. Each of their $q^{t-3}$ symbol assignments defines a
 fiber which, on the remaining $q+2$ columns, is a strength-three
 covering array: every triple in those columns extends the fixed
@@ -378,19 +424,20 @@ triples. On every profile of positive weight require
  \delta_{ij}\le\min(e_i,e_j),\qquad m_J\le\min_{ij\subset J}\delta_{ij}.
  \end{gathered}
 \]
-Use $S,H,R,P_b,h_b$ as above. The mean budgets are
+Use $S,H,R,P_\beta,h_\beta$ as above. The mean budgets are
 \[
 \begin{aligned}
  \mathbb E S&\le kd(q^2+d)/N,&
  \mathbb E R&\le2\binom k3 d/N,\\
- \mathbb E P_b&\le(q+b)\binom k2 d/N,&
- \mathbb E h_b&\le(1+q/b)\binom k2 d/N
+ \mathbb E P_\beta&\le(q+\beta)\binom k2 d/N,&
+ \mathbb E h_\beta&\le(1+q/\beta)\binom k2 d/N
 \end{aligned}
 \]
-for every $b>0$. Only these conditions are imposed; a profile need
+for every $\beta>0$. Only these conditions are imposed; a profile need
 not arise from a word in an actual array. Write $d_{\mathcal M}(q)$
 for the least nonnegative integer $d$ for which this relaxation is
-feasible.
+feasible. Such a $d$ exists: as shown below, every covering array
+yields a feasible distribution, so $d_{\mathcal M}(q)\le\Delta_q<\infty$.
 
 \medskip\noindent\textbf{Theorem C (profile method limit).}
 For every odd $q\ge3$,
@@ -409,85 +456,470 @@ cellwise counting in Section~\ref{sec:excess}. In particular
 $d_{\mathcal M}(q)\le\Delta_q$. Conversely, the truncation,
 weighted triangle bound and opposite-edge injection in the proof of
 Theorem~A use only local dominance. Its affine averaging and numerical
-contradiction use only the displayed budgets at $b=2q/3$ and the coupling
+contradiction use only the displayed budgets at $\beta=2q/3$ and the coupling
 inequality. They therefore give the same strict lower bound for
 $d_{\mathcal M}(q)$ (the case $d=0$ is excluded by $A>0$).
 % Beleg A for inputs: K3Fin.weightedTriangle, smallBound;
 % K4.rowLargeBound, row_core, row_score; K4Rest.k4FinBound81.
 % Beleg B for transfer and witness; not Lean declarations.
 
-For the upper bound put $t=\sqrt q$, $m=\lceil4t\rceil$, $d=qm$.
-Use words with one symbol repeated $L$ times and distinct other symbols,
-where $L$ takes the values
-\[
- L_0=\lfloor3t/4\rfloor,\qquad L_1=2\lfloor t\rfloor,\qquad
- L_2=12\lfloor t\rfloor.
-\]
-For $t\ge1000$ these satisfy $3\le L_0<L_1<L_2\le k$ and $k-L_i\le q-1$.
-For odd $q\le10^6+1$ the existence of positive mixing probabilities
-below and the coupling inequality on every type were checked in exact
-rational arithmetic by two independent programs, with a third
-independent check in the review \cite{DataRepo}. The lengths above
-work for $q\ge131$ and $q=119$; for the remaining $63$ odd $q\le129$
-we take $L_0$ least with $m\binom{L_0}3+km/2\ge A$, $L_1=L_0+1$ and the
-least admissible $L_2$ (listed with the weights in \cite{DataRepo}).
-The cell masses, local dominance and budgets below use only
-$3\le L_i\le k$. The interval estimates that follow concern $t\ge1000$.
-Conditional on $L$, choose the repeated symbol, its positions and the
-injection of the remaining symbols uniformly. Seek mixing probabilities
-with factorial moments (write $(x)_j=x(x-1)\cdots(x-j+1)$)
-\[
- \mathbb E(L)_2=(k)_2\frac{q+m}{q^2+m},\qquad
- \mathbb E(L)_3=(k)_3\frac{1+m}{q^2+m}.
-\]
-To see that they exist and are positive, normalize the two coordinates
-by $t^2,t^3$. Write $(a_i,c_i)=((L_i)_2/t^2,(L_i)_3/t^3)$ and $(U,V)$
-for the normalized right-hand sides. For $t\ge1000$, the following
-rational bounds hold (finite decimals denote exact rationals):
-\[
-\begin{array}{c|cc}
- i&a_i&c_i\\ \hline
- 0&[.5,.6]&[0,.5]\\
- 1&[3,4]&[0,8]\\
- 2&[140,144]&[1700,1728]
-\end{array}
-\qquad .99<U<1.01,\quad 3.98<V<4.02.
-\]
-Indeed each $(L_i-j)/t$ for $j=0,1,2$ lies between, respectively,
-$.74,1.99,11.98$ and $.75,2,12$. For the moment bounds use
-\[
- U=\frac{(1+2/q)(1+1/q)(1+m/q)}{1+m/q^2},\quad
- V=\frac{(1+2/q)(1+1/q)(1+m)/t}{1+m/q^2}.
-\]
-Here $4t\le m<4t+1\le5t$; the two leading factors and the denominator
-are between $1$ and $1.001$, and $1+m/q\le1.005$,
-$4\le(1+m)/t\le4.002$. The displayed boxes follow by multiplication.
-The slopes from vertex $0$ to vertices $1,2$ are respectively less
-than $4$ and greater than $11$, while the slope from vertex $0$ to
-$(U,V)$ is strictly between $4$ and $11$. As $a_0<U<a_1<a_2$, the
-point lies strictly inside the triangle. Its barycentric coordinates
-are the required positive probabilities, rational by the unnormalized
-system.
+% Beleg B: analytical construction of the relaxation witness.
+% Finite range: exact integer/rational computation.
+% Not a Lean-formalized result.
+\medskip
+\noindent\emph{Upper bound.}
+Put $\tau=\sqrt q$, $\mu=\lceil4\tau\rceil$ and $d=q\mu$.
+We construct a distribution on words having one symbol repeated
+$L$ times, with all remaining symbols distinct from one another
+and from the repeated symbol.
 
-Multiply the word probabilities by $N$. The constant pair cells have
-mass $q+m$ and the constant triple cells mass $1+m$, by the two
-moments and symmetry. The one-column cells have mass $q^2+m$;
-marginalization and symbol symmetry give mass $q$ to unequal pair
-cells and mass $1$ to every nonconstant triple cell (first two equal
-symbols, then three distinct). Thus the weighted word projections
-have excesses $e_i=m$, $\delta_{ij}=m\mathbf1_{r_i=r_j}$ and
-$m_J=m\mathbf1_{r|_J\text{ constant}}$ on a word $r$.
-They satisfy local dominance and all mean budgets by the same cellwise
-counting as before, now with nonnegative word weights; the excesses
-are still integers. Finally $S=km$ and $H=m\binom L3$. For $t\ge1000$,
-on every type,
+We use three lengths satisfying
 \[
- H\ge \frac{4t}{6}(.74t)^3
-   =\frac{50653}{187500}q^2>q^2/4>A.
+ 3\le L_0<L_1<L_2\le k.
 \]
-For smaller $q$ the coupling is part of the exact check; its least
-reserve is $66339/65600$ at $q=81$. This supplies the coupling
-inequality independently of any counting of other rows. The induced profile distribution is feasible.
+In particular, $k-L_i\le q-1$, so that words of each type exist.
+The standard lengths are
+\begin{equation}\label{eq:C-standard-lengths}
+ L_0=\lfloor3\tau/4\rfloor,\qquad
+ L_1=2\lfloor\tau\rfloor,\qquad
+ L_2=12\lfloor\tau\rfloor.
+\end{equation}
+
+Conditional on $L$, choose the repeated symbol, its positions,
+and the injection of the remaining symbols uniformly.
+Writing $(x)_j=x(x-1)\cdots(x-j+1)$, we seek positive mixing
+probabilities $w_0,w_1,w_2$ with sum one and factorial moments
+\begin{equation}\label{eq:C-moments}
+ \begin{aligned}
+  \mathbb E(L)_2
+    &=(k)_2\frac{q+\mu}{q^2+\mu},\\
+  \mathbb E(L)_3
+    &=(k)_3\frac{1+\mu}{q^2+\mu}.
+ \end{aligned}
+\end{equation}
+In addition, we require the coupling inequality
+\begin{equation}\label{eq:C-type-coupling}
+ \mu\binom{L_i}{3}+\frac{k\mu}{2}\ge A
+ \qquad(i=0,1,2).
+\end{equation}
+
+We first establish the existence of such lengths and
+probabilities, analytically for $\tau\ge100$ and by exact
+computation for the remaining finite range.
+
+\smallskip
+\noindent\emph{Length conditions for $\tau\ge100$.}
+The floor inequalities give
+\[
+ \begin{aligned}
+  3\tau/4-1&\le L_0\le3\tau/4,\\
+  2\tau-2&\le L_1\le2\tau,\\
+  12\tau-12&\le L_2\le12\tau.
+ \end{aligned}
+\]
+Since $\tau\ge100$, we have
+\[
+ \begin{gathered}
+  3\tau/4-1\ge74,\\
+  3\tau/4<2\tau-2,\qquad
+  2\tau<12\tau-12,\\
+  12\tau\le\tau^2=q<k.
+ \end{gathered}
+\]
+Consequently the standard lengths satisfy all length
+conditions.
+
+\smallskip
+\noindent\emph{Positive mixing probabilities for $\tau\ge100$.}
+Normalize the two factorial moments by $\tau^2$ and $\tau^3$,
+respectively. Define
+\[
+ a_i=\frac{(L_i)_2}{\tau^2},\qquad
+ c_i=\frac{(L_i)_3}{\tau^3}.
+\]
+Let $(U,V)$ be the normalized right-hand sides of
+\eqref{eq:C-moments}. We show that $(U,V)$ is strictly
+inside the triangle with vertices $(a_i,c_i)$.
+
+All finite decimals in the following estimates denote exact
+rational numbers. For $j=0,1,2$, the floor inequalities imply
+\[
+ \begin{aligned}
+ \frac{L_0-j}{\tau}
+   &\ge\frac34-\frac{1+j}{\tau}
+    \ge\frac34-\frac3{100}=.72,
+ &\frac{L_0-j}{\tau}&\le .75,\\
+ \frac{L_1-j}{\tau}
+   &\ge2-\frac{2+j}{\tau}
+    \ge2-\frac4{100}=1.96,
+ &\frac{L_1-j}{\tau}&\le2,\\
+ \frac{L_2-j}{\tau}
+   &\ge12-\frac{12+j}{\tau}
+    \ge12-\frac{14}{100}=11.86,
+ &\frac{L_2-j}{\tau}&\le12.
+ \end{aligned}
+\]
+All these factors are positive. Multiplying two or three
+factors therefore gives the following bounds:
+\[
+ \begin{aligned}
+  .51&\le .72^2=.5184
+      \le a_0\le .75^2=.5625\le .57,\\
+  .37&\le .72^3=.373248
+      \le c_0\le .75^3=.421875\le .43,\\
+  3.84&\le1.96^2=3.8416
+      \le a_1\le4,\\
+  7.5&\le1.96^3=7.529536
+      \le c_1\le8,\\
+  140&\le11.86^2=140.6596
+      \le a_2\le144,\\
+  1660&\le11.86^3=1668.222856
+      \le c_2\le1728.
+ \end{aligned}
+\]
+In summary,
+\begin{equation}\label{eq:C-vertex-boxes}
+ \begin{array}{c|cc}
+  i&a_i&c_i\\ \hline
+  0&[.51,.57]&[.37,.43]\\
+  1&[3.84,4]&[7.5,8]\\
+  2&[140,144]&[1660,1728]
+ \end{array}
+\end{equation}
+
+For the target point, substituting $k=q+2$ and $q=\tau^2$
+in \eqref{eq:C-moments} gives
+\[
+ \begin{aligned}
+  U&=\frac{(1+2/q)(1+1/q)(1+\mu/q)}
+            {1+\mu/q^2},\\
+  V&=\frac{(1+2/q)(1+1/q)(1+\mu)/\tau}
+            {1+\mu/q^2}.
+ \end{aligned}
+\]
+Since $4\tau\le\mu<4\tau+1$ and $\tau\ge100$, we have
+\[
+ \begin{aligned}
+  1&\le1+\frac2q\le1.0002,\\
+  1&\le1+\frac1q\le1.0001,\\
+  0&<\frac{\mu}{q}
+     <\frac4{\tau}+\frac1{\tau^2}
+     \le .0401,\\
+  0&<\frac{\mu}{q^2}
+     <\frac4{\tau^3}+\frac1{\tau^4}
+     \le .00000401,\\
+  4&\le\frac{1+\mu}{\tau}
+     <4+\frac2{\tau}\le4.02.
+ \end{aligned}
+\]
+As $q>1$ and $\mu>0$, the ratio
+$(1+\mu/q)/(1+\mu/q^2)$ is greater than one.
+Thus $U>1$. The upper bound follows from
+\[
+ U<1.0002\cdot1.0001\cdot1.0401
+   =1.040412050802<1.05.
+\]
+For the other coordinate,
+\[
+ V\ge\frac4{1.00000401}
+     =\frac{400000000}{100000401}>3.99,
+\]
+where the last comparison is equivalent to
+\[
+ 40000000000>399\cdot100000401
+             =39900159999.
+\]
+Likewise,
+\[
+ V<1.0002\cdot1.0001\cdot4.02
+   =4.0212060804<4.03.
+\]
+We have proved the target bounds
+\begin{equation}\label{eq:C-target-box}
+ 1<U<1.05,\qquad 3.99<V<4.03.
+\end{equation}
+
+In particular,
+\[
+ a_0<U<a_1<a_2.
+\]
+The three relevant slopes are
+\[
+ s_{01}=\frac{c_1-c_0}{a_1-a_0},\qquad
+ s_{02}=\frac{c_2-c_0}{a_2-a_0},\qquad
+ s_{0*}=\frac{V-c_0}{U-a_0}.
+\]
+The denominators are positive, and the vertex and target
+bounds give
+\[
+ \begin{aligned}
+  s_{01}
+   &\le\frac{8-.37}{3.84-.57}
+     =\frac73<4,\\
+  s_{02}
+   &\ge\frac{1660-.43}{144-.51}
+     =\frac{55319}{4783}>11,\\
+  s_{0*}
+   &>\frac{3.99-.43}{1.05-.51}
+     =\frac{178}{27}>4,\\
+  s_{0*}
+   &<\frac{4.03-.37}{1-.57}
+     =\frac{366}{43}<11.
+ \end{aligned}
+\]
+Consequently,
+\[
+ s_{01}<4<s_{0*}<11<s_{02}.
+\]
+The vertices are noncollinear. For a first coordinate
+strictly between $a_0$ and $a_1$, the two boundary segments
+of their triangle are the segments from vertex $0$ to
+vertices $1$ and $2$. The strict slope inequalities
+therefore place $(U,V)$ strictly inside the triangle.
+
+Its barycentric coordinates are positive and sum to one.
+They give the required mixing probabilities satisfying
+\eqref{eq:C-moments}. These probabilities are rational:
+after undoing the normalization, the defining nonsingular
+linear system has rational coefficients and rational
+right-hand sides.
+
+\smallskip
+\noindent\emph{Coupling for $\tau\ge100$.}
+For each of the three standard lengths and every $j=0,1,2$,
+\[
+ L_i-j\ge L_0-2\ge\frac34\tau-3>0.
+\]
+It follows from $\mu\ge4\tau$ that
+\[
+ \begin{aligned}
+  \mu\binom{L_i}{3}
+   &\ge\frac{4\tau}{6}
+          \left(\frac34\tau-3\right)^3\\
+   &=\frac9{32}\tau^4
+          \left(1-\frac4{\tau}\right)^3.
+ \end{aligned}
+\]
+For $0\le x\le1$,
+\[
+ (1-x)^3=1-3x+x^2(3-x)\ge1-3x.
+\]
+Applying this with $x=4/\tau$ yields
+\[
+ \mu\binom{L_i}{3}
+ \ge\frac9{32}\tau^4-\frac{27}{8}\tau^3.
+\]
+The second term in the coupling inequality satisfies
+\[
+ \frac{k\mu}{2}
+ \ge\frac{q\cdot4\tau}{2}=2\tau^3.
+\]
+Adding the two estimates gives
+\[
+ \begin{aligned}
+  \mu\binom{L_i}{3}+\frac{k\mu}{2}
+   &\ge\frac9{32}\tau^4-\frac{11}{8}\tau^3\\
+   &=\left(\frac9{32}-\frac{11}{8\tau}\right)q^2\\
+   &\ge\left(\frac9{32}-\frac{11}{800}\right)q^2\\
+   &=\frac{107}{400}q^2
+    >\frac14q^2>A.
+ \end{aligned}
+\]
+Here the final strict inequality follows from
+$A=(q-1)(q^2-1)/(4q)$ and $q>1$.
+This proves \eqref{eq:C-type-coupling} for every standard
+length when $\tau\ge100$.
+
+\smallskip
+\noindent\emph{The finite range.}
+For odd $3\le q<10^4$, the length conditions, positivity
+of the mixing probabilities and
+\eqref{eq:C-type-coupling} are verified by exact computation.
+
+The standard lengths \eqref{eq:C-standard-lengths} are
+used for $q=119$ and for all odd $q\ge131$ in this range.
+For the remaining $63$ odd values of $q$, we take the
+lexicographically least triple of integers
+\[
+ 3\le L_0<L_1<L_2\le k
+\]
+for which the system \eqref{eq:C-moments}, together with
+$\sum_i w_i=1$, has strictly positive weights and for
+which \eqref{eq:C-type-coupling} holds on every type.
+In all $63$ cases the resulting lengths satisfy
+$L_1=L_0+1$. The complete list is given in
+Appendix~\ref{app:C-exceptional-lengths}.
+
+The repository data file
+\path{data/r1_satz_c_zeugen.csv} \cite{DataRepo}
+contains the lengths and exact rational weights for every
+odd $q$ from $3$ to $10001$.
+The finite verification uses two separately implemented
+exact-arithmetic computations, with an additional independent
+integer-arithmetic check for this revision.
+
+For clarity, the positivity test can be performed entirely
+with integers. Set $D=q^2+\mu$ and form the three points
+\[
+ B_i=\bigl(D(L_i)_2,D(L_i)_3\bigr)
+\]
+and the target point
+\[
+ B_*=\bigl((k)_2(q+\mu),(k)_3(1+\mu)\bigr).
+\]
+For points $X,Y,Z$ in the plane write
+\[
+ [X,Y,Z]=\det(Y-X,Z-X).
+\]
+The denominator $[B_0,B_1,B_2]$ must be nonzero.
+The three weights are positive precisely when
+\[
+ [B_*,B_1,B_2],\qquad
+ [B_0,B_*,B_2],\qquad
+ [B_0,B_1,B_*]
+\]
+all have the same strict sign as the denominator.
+The coupling inequality is checked after clearing its
+positive denominators, in the equivalent form
+\[
+ 4q\mu\bigl((L_i)_3+3k\bigr)
+ \ge6(q-1)(q^2-1).
+\]
+The rounding operations are also exact: $\mu$ is the
+least positive integer with $\mu^2\ge16q$,
+$\lfloor\tau\rfloor$ is the largest integer $s$ with
+$s^2\le q$, and $\lfloor3\tau/4\rfloor$ is the largest
+integer $\ell$ with $16\ell^2\le9q$.
+
+\smallskip
+\noindent\emph{The induced excess profiles.}
+The remainder of the construction applies to both ranges,
+since it uses only the length conditions,
+\eqref{eq:C-moments} and \eqref{eq:C-type-coupling}.
+
+Multiply the word probabilities by
+\[
+ N=q^3+d=q(q^2+\mu)
+\]
+to obtain nonnegative word masses of total mass $N$.
+By symbol symmetry each one-column cell has mass
+\[
+ \frac Nq=q^2+\mu.
+\]
+For any two prescribed columns, the probability of equal
+symbols is $\mathbb E(L)_2/(k)_2$. By symmetry and
+\eqref{eq:C-moments}, each constant pair cell has mass
+\[
+ \frac Nq\frac{\mathbb E(L)_2}{(k)_2}=q+\mu.
+\]
+Similarly each constant triple cell has mass
+\[
+ \frac Nq\frac{\mathbb E(L)_3}{(k)_3}=1+\mu.
+\]
+
+For a fixed first symbol, the $q-1$ unequal pair cells
+have equal masses. Marginalization gives their common mass as
+\[
+ \frac{q^2+\mu-(q+\mu)}{q-1}=q.
+\]
+For a fixed equal pair, the $q-1$ triple cells whose
+third symbol differs from that pair have common mass
+\[
+ \frac{q+\mu-(1+\mu)}{q-1}=1.
+\]
+Column symmetry gives the same conclusion for each
+pattern with exactly two equal symbols.
+Finally, for a fixed unequal pair, the two triple cells
+in which the third symbol agrees with one of the first
+two symbols each have mass one. The remaining $q-2$
+cells have equal masses, so their common mass is
+\[
+ \frac{q-2}{q-2}=1.
+\]
+This is well-defined because $q\ge3$.
+
+Thus on a word $r$ the induced excess profile is
+\[
+ \begin{aligned}
+  e_i&=\mu,\\
+  \delta_{ij}&=\mu\mathbf1_{r_i=r_j},\\
+  m_J&=\mu\mathbf1_{r|_J\text{ constant}}.
+ \end{aligned}
+\]
+All entries are integers in $[0,d]$, since
+$d=q\mu\ge\mu$. Moreover, a constant triple has every
+pair constant, so local dominance holds.
+
+On a word of type $L$, the profile statistics are
+\[
+ \begin{aligned}
+  S&=k\mu,&
+  H&=\mu\binom L3,&
+  R&=\binom L3,\\
+  P_\beta&=\min(\mu,\beta)\binom L2,&
+  h_\beta&=\mathbf1_{\mu>\beta}\binom L2.
+ \end{aligned}
+\]
+The coupling inequality $H+S/2\ge A$ follows immediately
+from \eqref{eq:C-type-coupling}.
+
+We verify the mean budgets directly. Since
+$d/N=\mu/(q^2+\mu)$ and $d\ge\mu$,
+\[
+ \mathbb E S=k\mu
+ \le k\mu\frac{q^2+d}{q^2+\mu}
+ =\frac{kd(q^2+d)}N.
+\]
+The third factorial moment gives
+\[
+ \begin{aligned}
+  \mathbb E R
+   &=\binom k3\frac{1+\mu}{q^2+\mu}\\
+   &\le2\binom k3\frac{\mu}{q^2+\mu}
+    =2\binom k3\frac dN,
+ \end{aligned}
+\]
+because $\mu\ge1$.
+
+For every $\beta>0$, the second factorial moment gives
+\[
+ \mathbb E P_\beta
+ =\min(\mu,\beta)\binom k2
+       \frac{q+\mu}{q^2+\mu}.
+\]
+We have
+\[
+ \min(\mu,\beta)(q+\mu)\le\mu(q+\beta):
+\]
+if $\beta\le\mu$, this reduces to $\beta q\le\mu q$;
+if $\beta\ge\mu$, it follows from $q+\mu\le q+\beta$.
+Hence
+\[
+ \mathbb E P_\beta
+ \le(q+\beta)\binom k2\frac dN.
+\]
+
+If $\beta\ge\mu$, then $\mathbb E h_\beta=0$.
+If $0<\beta<\mu$, then
+\[
+ \begin{aligned}
+  \mathbb E h_\beta
+   &=\binom k2\frac{q+\mu}{q^2+\mu}\\
+   &\le\binom k2
+      \frac{\mu(1+q/\beta)}{q^2+\mu}\\
+   &=\left(1+\frac q\beta\right)\binom k2\frac dN,
+ \end{aligned}
+\]
+where the inequality follows from $\mu/\beta>1$.
+
+All local conditions and mean budgets of $\mathcal M(q,d)$
+are therefore satisfied. The induced profile distribution
+is feasible, proving
+\[
+ d_{\mathcal M}(q)\le q\lceil4\sqrt q\rceil
+                  =(4+o(1))q^{3/2}
+\]
+for every odd $q\ge3$.
 \end{proof}
 
 \noindent\emph{Scope.} The witness is not a covering array: even its first
@@ -496,25 +928,42 @@ type has $q\binom{k}{L_0}(q-1)_{k-L_0}>N$ words of positive weight
 realization of comparison rows across triples (in particular on four or more
 columns). It excludes an $\omega(q^{3/2})$ lower bound from these
 model conditions alone, not from all possible methods. It gives no
-upper bound of this order for actual covering arrays. Three further relaxations were examined \cite{DataRepo}. A convex lift
-that forces common comparison rows across triples (a symmetric pair
-measure with all local four-column cover constraints and the lifted
-parity inequality) admits fractional points with $d=O(q)$ when used on
-its own. Averaging the coupling over a Delsarte linear program on the
-distance distribution gives exactly order $q$, and conditioning the
-distance distribution on the row profiles gives exactly order $q^{3/2}$.
-On the other hand, the one-block witness violates two necessary
-conditions that use joint realization of comparison rows together with
-integral profiles: for a column $j$ in which $r$ has a singleton symbol,
-the comparison rows agreeing with $r$ only in $j$ would have to be
-copies of a constant word; and the cut-wise form
+upper bound of this order for actual covering arrays. Three further relaxations are the subject of preliminary investigations
+reported in \cite{DataRepo}, not proved here. These suggest fractional
+points with $d=O(q)$ for a symmetric pair measure with local four-column
+cover constraints and lifted parity alone, order $q$ for averaged
+coupling in a Delsarte distance-distribution program, and order
+$q^{3/2}$ when the distance distribution is conditioned on row profiles.
+
+The one-block witness fails a purity condition for integral
+realizations of its cell masses. To see the condition, let $r$ be
+a row with a singleton symbol $a=r_j$. In the fiber $s_j=a$,
+of size $q^2+\mu$, each of the $q+1$ other columns agrees with $r$
+on exactly $q$ rows, and any two of these agreement sets intersect
+only in $r$ (the relevant triple is nonconstant and has mass one).
+Thus exactly $\mu$ rows agree with $r$ only in column $j$.
+If such a row $s$ has $s_i\ne a$ for some $i\ne j$, the subfiber
+$s'_j=a,\ s'_i=s_i$ has size $q$. Each of the $q$ remaining
+columns $\ell$ requires a row of this subfiber with $s'_\ell=r_\ell$.
+These rows must be distinct, since otherwise two agreements with
+$r$ outside $j$ would contradict the preceding triple count.
+They exhaust the subfiber, leaving no room for $s$.
+Hence every row agreeing with $r$ only in $j$ must be constant
+with symbol $a$. For sufficiently large $q$ the witness has
+singleton positions but no constant words in its support, so
+this necessary condition fails.
+
+A different strengthening is the cut-wise form
 \[
  \sum_{s:\,s_j\ne r_j}\binom{a(r,s)}3+\frac{S(r)}2\ \ge\ A
  \qquad(\text{every column } j)
 \]
 of the coupling, which holds for every covering array before the bound by
-$H$, can fail for profile-level witnesses. Whether such conditions raise
-the exponent above $3/2$ remains open.
+$H$. In a preliminary investigation \cite{DataRepo} (not proved
+here) the weighted one-block distribution satisfies this cut-wise
+inequality for large $q$; the condition rules out other profile-level
+witnesses.
+Whether these conditions raise the exponent above $3/2$ remains open.
 % Beleg C (core steps checked by Claude): docs/fernziel/openrouter/ASTRA_R1_{A,C,D}_2026-12-07.md;
 % R1_ASTRA_A_GEGENLESE_CLAUDE.md, R1_ASTRA_CD_GEGENLESE_CLAUDE.md.
 
@@ -522,13 +971,16 @@ the exponent above $3/2$ remains open.
 \label{sec:small}
 % Beleg B: R1_CKRS_UNGERADE_SEKANTEN.md, §§2--5; novelty review.
 The finite estimates in this section complement Theorem~A and need
-not use a field. We first record the geometric refinement of the
-CKRS argument.
+not use a field. We first record the geometric bound due to Gardiner \cite{Gardiner}.
 
-\begin{lemma}[Collinear triples]\label{lem:triples}
+\begin{lemma}[Gardiner \cite{Gardiner}]\label{lem:triples}
 Let $X$ be a set of $q+2$ points in any projective plane of odd
-order $q\ge3$. Then the number $T(X)$ of collinear triples in $X$
-is at least $\lceil q/4\rceil$.
+order $q\ge3$. Write $o$ for the number of odd secants and $T(X)$
+for the number of collinear triples in $X$. Then $o\le4T(X)$ and
+\[
+ q^2-1\le(4q-2)T(X).
+\]
+In particular $T(X)\ge\lceil q/4\rceil$.
 \end{lemma}
 \begin{proof}
 For each $i$, let $a_i$ count lines meeting $X$ in $i$ points, and let
@@ -547,9 +999,17 @@ Subtracting gives $a_1=\sum_{i\ge3}i(i-2)a_i$. For every $i\ge3$,
  i(i-2)+\mathbf1_{i\text{ odd}}\le4\binom i3.
 \]
 Hence $o\le4\sum_i\binom i3a_i=4T(X)$; each collinear triple
-is counted exactly once because its line is unique. This gives
-$T(X)\ge\lceil q/4\rceil$.
+is counted exactly once because its line is unique.
+For Gardiner's sharper estimate, count the $q+1-i$ outer points
+of each odd secant with $i$ points in $X$. The weighted inequality
+in the remark after Lemma~\ref{lem:parity}, with $D_\sigma=0$
+(the pair degrees in a plane are one), gives
+$q^2-1\le(4q-2)T(X)$. Since $(q^2-1)/(4q-2)>q/4$ for $q\ge3$,
+the stated integer bound follows.
 \end{proof}
+
+We record the consequence of Gardiner's lemma and the counting in
+the proof of \cite[Theorem~8.1]{CKRS}, using F\"uredi's theorem.
 
 \medskip\noindent\textbf{Theorem D.}
 For every odd integer $q\ge3$, with $L=\lceil q/4\rceil$,
@@ -566,7 +1026,8 @@ has $q^2$ or $q^2+1$ rows. On the $q^2+q+1$ points used in the proof
 of Lemma~\ref{lem:parity}, its row blocks and the $q+1$ added column
 blocks cover every pair. If there are exactly $q^2+q+1$ blocks,
 pair counting gives a projective plane. If there is one more block,
-F\"uredi's theorem \cite[Theorem~2.1]{Furedi}, as used in
+F\"uredi's theorem \cite[Theorem~2.1]{Furedi}
+(an elementary proof is due to Sane \cite{Sane}), as used in
 \cite[proof of Theorem~8.1]{CKRS}, ensures a subfamily forming a projective
 plane of order $q$ (with a repeated block this is immediate: removing one
 copy leaves $q^2+q+1$ blocks covering every pair). Every added block must be retained, as it is the
@@ -619,13 +1080,14 @@ $\Delta_7\ge14$, i.e.\ $\CAN(3,9,7)\ge357$.
 \subsection*{Numerical bounds}
 % Beleg B: S1 and S2; S5 uses A/B inputs; exact computation, dual implementation.
 Table~\ref{tab:bounds} reports the excess rather than the total number
-of rows. Its columns S1 and S2 are the bound \eqref{eq:D} and the
+of rows. Its columns \emph{Thm.~D} and \emph{Bruck--Ryser} give the bound \eqref{eq:D} and the
 $2q$ bound for orders excluded by the Bruck--Ryser criterion,
 respectively. The latter criterion rules out a plane when
 $q\equiv1\pmod4$ is not a sum of two integer squares.
-S5 is obtained from \eqref{eq:r1-k4-affine} for arbitrary $b>0$,
+The column \emph{Ineq.~\eqref{eq:r1-k4-affine}} is obtained
+from the affine inequality for arbitrary $\beta>0$,
 with the exact budgets \eqref{eq:budgets}: an integer $d>0$ is excluded
-if rational $b,\alpha,\gamma>0$ are found with
+if rational $\beta,\alpha,\gamma>0$ are found with
 \[
  a^4<\alpha^4,\qquad g^2<\gamma^2,\qquad \alpha+\gamma<1.
 \]
@@ -633,16 +1095,15 @@ The repository records exact rational witnesses and a second
 implementation, as well as interval certificates for optimality
 within this one-parameter chain. The maximum shown is the maximum
 of these available lower bounds, not a claim of exact $\CAN$ values.
-The additional S3 and S4 inequalities in the full repository table
-are weaker at the displayed orders. No claim is made that the entire
-numerical table has been checked by Lean.
+No claim is made that the entire numerical table has been checked
+by Lean.
 
 \begin{table}[htbp]
 \centering
-\caption{Lower bounds on $\Delta_q$; a dash denotes an inapplicable S2 bound. $^{*}$By the remark on order seven.}
+\caption{Lower bounds on $\Delta_q$; a dash denotes an inapplicable Bruck--Ryser bound. $^{*}$By the remark on order seven.}
 \label{tab:bounds}
 \begin{tabular}{r|rrrr|r}
-$q$ & S1 & S2 & S5 & Maximum & CKRS\\\hline
+$q$ & Thm.~D & Bruck--Ryser & Ineq.~\eqref{eq:r1-k4-affine} & Maximum & CKRS\\\hline
 7   &11&--&4&14$^{*}$&11\\
 9   &17&--&6&17&11\\
 11  &17&--&9&17&12\\
@@ -661,6 +1122,12 @@ $q$ & S1 & S2 & S5 & Maximum & CKRS\\\hline
 \end{tabular}
 \end{table}
 
+The exact chain, together with the geometric bounds for small orders,
+gives $9\Delta_q^2>q^3$ for every odd $q\ge65$ (and for odd
+$3\le q\le21$ and $q=33$): see the \texttt{max} column of
+\path{data/r1_untergrenzen.csv} for $7\le q\le101$, the CKRS bounds
+for $q=3,5$, and Theorem~A for the remaining orders.
+
 The full dataset covers all 48 odd orders from 7 to 101. For
 $q=7,9,\ldots,25$ the CKRS comparison is also the R15 entry in the
 \texttt{ca-tools} table at commit
@@ -678,61 +1145,754 @@ and $q=Q-1$. Over $\mathbb F_Q$ take the $Q^3$ polynomials
 $P(x)=c+bx+ax^2$, with columns $P(x)$ for every $x\in\mathbb F_Q$
 and the two coefficient columns $a,b$. Any three columns determine
 $a,b,c$: for three evaluations this is interpolation; for two
-evaluations and a coefficient it uses $x-y\ne0$ or $x^2-y^2\ne0$;
+evaluations and a coefficient it uses $x-y\ne0$ or
+$x^2-y^2=(x-y)^2\ne0$ in characteristic two;
 for one evaluation and both coefficients it is immediate. The array
 has index one and strength three. Delete the $b$ column and merge
 symbols $0,1$ into one symbol in each remaining column, leaving all
 other symbols distinct. Every target triple has a preimage, so
-coverage is preserved. The constant polynomials $0,1$ now give
-identical rows, and one copy may be deleted. Thus
+coverage is preserved. Write $*$ for the fused symbol. The two
+constant polynomials $P\equiv0$ and $P\equiv1$ give rows consisting
+entirely of $*$ and hence cover only triple cells $(*,*,*)$.
+Each such cell has $2^3=8$ preimages in the index-one array,
+so deleting both rows leaves it covered. Thus, as in
+\cite[Lemma~3.1]{CKRS},
 \begin{equation}\label{eq:fusion}
- \Delta_q\le(q+1)^3-1-q^3=3q^2+3q,
+ \Delta_q\le(q+1)^3-2-q^3=3q^2+3q-1,
  \qquad q=2^h-1.
 \end{equation}
-One further row can be removed by the second case of the fusion lemma
-\cite[Lemma~3.1]{CKRS}, giving $3q^2+3q-1$. This is the standard
-hyperoval fusion construction, not a novelty claim. It applies whether or not $q$ is a prime power.
+This is the standard hyperoval fusion construction, not a novelty
+claim. It applies whether or not $q$ is a prime power.
 
-% Beleg B: LIN-2D construction in R1_OBEN.md §2.3; see repo proof.
-For square prime powers $q=s^2$, the Baer-type linear construction
-(LIN-2D in \cite{DataRepo}) gives
-$\Delta_q\le q^{5/2}-q^{3/2}$. These bounds apply on their respective
-sequences, not to all odd integers. For example, the recorded upper
-excesses at $q=7,9,15,25$ are $127,216,712,3000$, respectively, in
-the table used for Section~\ref{sec:small}; these are construction
+% Beleg B: LIN-2D, R1_OBEN.md, Section 2.3,
+% and docs/extern/LIN2D_BEWEIS_codex.md.
+% No novelty claim for the construction or the underlying lift.
+
+For square prime powers, the project construction LIN-2D
+gives the following upper bound. We use the coset lift
+recorded in \cite{DataRepo}, also recorded as a
+\texttt{builds\_on} dependency in ca-tools.
+We make no priority claim for this construction.
+
+\begin{proposition}[Square prime powers]
+\label{prop:lin2d}
+Let $s$ be a prime power and $q=s^2$. Then
+\[
+  \Delta_q\le q^{5/2}-q^{3/2}.
+\]
+\end{proposition}
+
+\begin{proof}
+Put $\mathbb K=\mathbb F_s$ and $\mathbb F=\mathbb F_q$,
+with $\mathbb K\subset\mathbb F$.
+
+\emph{The coset lift.}
+For a set $\mathcal T\subseteq\mathbb F^4$ of representatives
+$(\gamma,\eta,\xi,\zeta)$, form the rows
+\[
+  \bigl((z+\gamma x+\eta x^2)_{x\in\mathbb F},
+        \xi,\zeta\bigr),
+  \qquad z\in\mathbb F,
+\]
+for every representative in $\mathcal T$.
+There are $q$ evaluation columns and two additional columns.
+The following three conditions suffice for strength three:
+\begin{enumerate}
+\item Every pair $(\gamma,\eta)\in\mathbb F^2$
+      occurs in $\mathcal T$.
+\item For every $\alpha\in\mathbb F$, both projections
+      \[
+        (\gamma+\alpha\eta,\xi),\qquad
+        (\gamma+\alpha\eta,\zeta)
+      \]
+      take all values in $\mathbb F^2$ on $\mathcal T$.
+\item The projection $(\xi,\zeta)$ takes all values
+      in $\mathbb F^2$ on $\mathcal T$.
+\end{enumerate}
+
+Indeed, for three distinct evaluation columns, interpolation
+determines a polynomial of degree at most two with any three
+prescribed values. Condition~(1) supplies its two nonconstant
+coefficients, and the lift supplies its constant coefficient.
+
+For two distinct evaluation columns $x_1,x_2$ with prescribed
+values $y_1,y_2$, the required coefficients satisfy
+\[
+  \gamma+(x_1+x_2)\eta
+    =\frac{y_2-y_1}{x_2-x_1}.
+\]
+Condition~(2) therefore supplies a representative with
+the required value in whichever additional column is chosen.
+Taking
+\[
+  z=y_1-\gamma x_1-\eta x_1^2
+\]
+gives the prescribed values in both evaluation columns.
+
+For one evaluation column and both additional columns,
+condition~(3) supplies the prescribed pair of additional
+symbols, and the constant coefficient $z$ can be chosen
+to give the required evaluation.
+These are all possible types of three-column projections.
+
+Consequently, a set $\mathcal T$ satisfying (1)--(3)
+produces a strength-three covering array with
+$q|\mathcal T|$ rows and $q+2$ columns.
+
+\emph{The representative set.}
+Choose $\omega\in\mathbb F\setminus\mathbb K$ and define
+\[
+  \begin{split}
+  \mathcal U=\{(&u_0+u_1\omega,\ v,\
+                 v+u_0\omega,\ v+u_1\omega):\\
+               &u_0,u_1,v\in\mathbb K\}.
+  \end{split}
+\]
+Set
+\[
+  \mathcal T=\{\lambda u:
+      \lambda\in\mathbb F^\times,\ u\in\mathcal U\}
+      \cup\{0\}.
+\]
+Since $(1,\omega)$ is a basis of $\mathbb F$ over
+$\mathbb K$, the first two coordinates determine the
+three parameters. Thus $\mathcal U$ is a
+three-dimensional $\mathbb K$-subspace of $\mathbb F^4$.
+
+Suppose that an $\mathbb F$-linear map
+$\Phi:\mathbb F^4\to\mathbb F^2$ is injective on
+$\mathcal U$. Then $\Phi(\mathcal U)$ has dimension
+three over $\mathbb K$.
+For any nonzero $w\in\mathbb F^2$, the line $\mathbb Fw$
+has dimension two over $\mathbb K$.
+As $\mathbb F^2$ has dimension four over $\mathbb K$,
+\[
+  \dim_{\mathbb K}
+    \bigl(\Phi(\mathcal U)\cap\mathbb Fw\bigr)
+    \ge 3+2-4=1.
+\]
+There are consequently $u\in\mathcal U$ and
+$\lambda\in\mathbb F^\times$ with
+$\Phi(u)=\lambda w$.
+Hence $\Phi(\lambda^{-1}u)=w$, with
+$\lambda^{-1}u\in\mathcal T$.
+The zero vector is also attained, so
+$\Phi(\mathcal T)=\mathbb F^2$.
+
+We apply this observation to the four types of projection
+needed in (1)--(3):
+\[
+  \begin{gathered}
+    (\gamma,\eta),\qquad
+    (\gamma+\alpha\eta,\xi),\\
+    (\gamma+\alpha\eta,\zeta),\qquad
+    (\xi,\zeta),
+    \qquad \alpha\in\mathbb F.
+  \end{gathered}
+\]
+Each has trivial kernel on $\mathcal U$.
+For the first, $\eta=0$ gives $v=0$, and
+$\gamma=0$ gives $u_0=u_1=0$.
+For the second, $\xi=0$ gives $v=u_0=0$;
+then $\gamma+\alpha\eta=0$ gives $u_1=0$.
+For the third, $\zeta=0$ gives $v=u_1=0$,
+and the remaining equation gives $u_0=0$.
+Finally, $\xi=\zeta=0$ gives $v=u_0=u_1=0$.
+All these implications use only the independence
+of $1,\omega$ over $\mathbb K$.
+Thus conditions (1)--(3) hold.
+
+\emph{Cardinality.}
+The vectors
+\[
+  (1,0,\omega,0),\qquad
+  (\omega,0,0,\omega),\qquad
+  (0,1,1,1)
+\]
+form a $\mathbb K$-basis of $\mathcal U$ and are
+also linearly independent over $\mathbb F$:
+the second coordinate of a vanishing linear
+combination determines the third coefficient,
+and the third and fourth coordinates then
+determine the first and second coefficients.
+
+If two nonzero vectors of $\mathcal U$ are
+proportional over $\mathbb F$, their coordinates
+in this basis are proportional by the same scalar.
+Since these coordinates lie in $\mathbb K$,
+comparison in any nonzero coordinate shows that
+the scalar belongs to $\mathbb K^\times$.
+
+Distinct one-dimensional $\mathbb K$-subspaces
+of $\mathcal U$ therefore generate distinct
+one-dimensional $\mathbb F$-subspaces.
+There are
+\[
+  \frac{s^3-1}{s-1}=s^2+s+1=q+s+1
+\]
+such subspaces. Each contributes $q-1$ nonzero
+vectors to $\mathcal T$, and all contain the
+same zero vector. Hence
+\[
+  |\mathcal T|
+    =1+(q-1)(q+s+1)
+    =q^2+qs-s.
+\]
+The coset lift consequently has
+\[
+  q|\mathcal T|
+    =q^3+q^2s-qs
+    =q^3+q^{5/2}-q^{3/2}
+\]
+rows, proving the proposition.
+\end{proof}
+
+The fusion bound and Proposition~\ref{prop:lin2d}
+apply on their respective sequences, not to all
+odd integers. For example, the recorded upper
+excesses at $q=7,9,15,25$ are $127,216,712,3000$,
+respectively, in the table used for
+Section~\ref{sec:small}; these are construction
 values, not asserted optima.
 
-% Beleg B: U5/U5a, R1_OBEN_GEGENLESE_CLAUDE.md;
-% U5': R1_OBEN_Q2_GEGENLESE_CLAUDE.md, 2026-12-07.
-\begin{remark}[A restriction on full Reed--Solomon cores]
-For odd prime powers $q$, suppose an array retains all $q^3$
-quadratic-or-lower Reed--Solomon words on $q+1$ columns (evaluation
-on the projective line, with the leading coefficient at infinity).
-The extra column and the $d$ correction rows may be arbitrary.
-The class bounds U5 and U5' give, respectively,
+For all odd prime powers, two recent preprints give
+$\Delta_q\le q(q^2-1)/2$ by adding a column to a Bush orthogonal
+array: an IRSI research note \cite[Corollary~2]{IRSI} and
+Bai \cite[Corollary~5.3]{Bai}, whose line-polychromatic colourings
+of affine planes also treat higher strength. Both bounds are of order
+$q^3$ and are weaker than the two special sequences above.
+
+% Beleg B: U5/U5a, R1_OBEN.md, Sections 4.1--4.2,
+% and R1_OBEN_GEGENLESE_CLAUDE.md.
+% U5': R1_OBEN_Q2_CHATGPT.md and
+% R1_OBEN_Q2_GEGENLESE_CLAUDE.md, 2026-12-07.
+% These are restrictions on a construction class,
+% not lower bounds for unrestricted covering arrays.
+
+\begin{proposition}[Full Reed--Solomon cores]
+\label{prop:rs-core}
+Let $q$ be an odd prime power. Suppose that a
+$\CA(q^3+d;3,q+2,q)$ contains, on a fixed set of
+$q+1$ columns, all $q^3$ words
 \[
- d\ge \frac{q(q-1)^2}{q+1},\qquad
- d\ge(6^{-4/3}-o(1))q^{7/3}.
+  \bigl((p_0+p_1x+p_2x^2)_{x\in\mathbb F_q},p_2\bigr),
+  \qquad p_0,p_1,p_2\in\mathbb F_q.
 \]
-For U5, the graph on the $q^3$ coefficient vectors joining words
-agreeing in two old columns has degree $(q^3-q)/2$ and least
-eigenvalue $-q$ (characters count conic secants). The spectral bound
-on monochromatic edges is $E\ge q^3(q-1)^2/4$. Counting missing
-triple cells $H$ along the $J=\binom{q+1}{2}$ fiber directions gives
-$2E\le qH\le qJd$. For U5', if a color has $r$ correction rows and $n$ core rows,
-its missing and repeated fiber counts per direction are at most $r$
-and $b=n-q^2+r$, respectively. Both budgets sum to $d$ over colors;
-choose a color with $r+b\le2d/q$.
-In the regime $d=O(q^{7/3})$ its induced edge count satisfies
-$2E_\sigma\ge(1/2-o(1))q^4$. A polynomial vanishing on the class
-of degree $L\sim6^{1/3}q^{2/3}$ bounds the largest line intersections
-$M_v$ by $L$ except in at most $Lq+q+1$ directions where the leading
-form vanishes. There $M_v\le q$, so
-$\sum_v M_v\le(3/2+o(1))q^2L$. Now
-$2E_\sigma\le b\sum_v M_v\le(3+o(1))dqL$, giving U5'.
-Thus even an $O(q^2)$ construction must abandon the full core.
-Neither bound is asserted for unrestricted arrays.
-\end{remark}
+The remaining column and the $d$ rows outside a chosen
+copy of this core may be arbitrary. Then
+\begin{equation}
+\label{eq:rs-core-finite}
+  d\ge \frac{q(q-1)^2}{q+1}.
+\end{equation}
+Moreover, as $q\to\infty$ through odd prime powers,
+uniformly over such arrays,
+\begin{equation}
+\label{eq:rs-core-asymptotic}
+  d\ge (6^{-4/3}-o(1))q^{7/3}.
+\end{equation}
+\end{proposition}
+
+\begin{proof}
+Write $\mathbb F=\mathbb F_q$ and let
+$\mathcal X=\mathbb F^3$ be the coefficient space.
+For each core word choose one row index realizing it.
+The symbol in the additional column defines a function
+$f:\mathcal X\to\mathbb F$.
+We call its values colors and the remaining $d$ row
+indices correction rows. No restriction is imposed
+on the correction rows.
+
+\emph{The agreement graph.}
+The old columns correspond to the points
+\[
+  \mathcal C=
+    \{[1:x:x^2]:x\in\mathbb F\}
+    \cup\{[0:0:1]\}
+    \subseteq\operatorname{PG}(2,q).
+\]
+No three of these points are collinear, by the
+Vandermonde determinant for three finite points
+and the determinant $x-y\ne0$ for two finite points
+and the point at infinity.
+
+For every pair of distinct old columns $i,j$,
+let $\mathcal D_{ij}$ be the one-dimensional
+subspace of $\mathcal X$ annihilated by both
+evaluation functionals.
+These subspaces are pairwise distinct:
+a nonzero vector common to two of them would be
+annihilated by at least three distinct evaluation
+functionals, which are linearly independent.
+
+Write
+\[
+  \mathcal D=\{\mathcal D_{ij}:i<j\},
+  \qquad
+  \jmath=|\mathcal D|=\binom{q+1}{2}.
+\]
+Two distinct core words agree in exactly two old
+columns if and only if their difference belongs
+to a nonzero part of one of these subspaces.
+Thus the agreement graph is the Cayley graph
+on the additive group of $\mathcal X$ with
+connection set
+\[
+  \bigcup_{\mathfrak d\in\mathcal D}
+       (\mathfrak d\setminus\{0\}).
+\]
+It is regular of degree
+\[
+  \kappa=(q-1)\jmath=\frac{q^3-q}{2}.
+\]
+
+\emph{The spectrum.}
+Fix a nontrivial additive character
+$\chi:\mathbb F\to\mathbb C^\times$.
+For $\theta\in\mathcal X$ put
+\[
+  \chi_\theta(u)=\chi(\theta\cdot u).
+\]
+These $q^3$ characters form an orthogonal basis:
+for distinct $\theta,\theta'$ the linear map
+$u\mapsto(\theta-\theta')\cdot u$ is surjective,
+and the sum of a nontrivial additive character
+over $\mathbb F$ is zero.
+
+Each character is an eigenvector of the adjacency
+matrix $\mathsf A$.
+For any one-dimensional subspace
+$\mathfrak d\in\mathcal D$, its contribution
+to the eigenvalue is
+\[
+  \sum_{w\in\mathfrak d\setminus\{0\}}
+      \chi(\theta\cdot w)
+   =
+   \begin{cases}
+     q-1,&\theta\perp\mathfrak d,\\
+     -1,&\text{otherwise}.
+   \end{cases}
+\]
+Indeed, in the second case the map from
+$\mathfrak d$ to $\mathbb F$ given by the scalar
+product with $\theta$ is bijective.
+
+Consequently the eigenvalue corresponding to
+$\chi_\theta$ is
+\[
+  \lambda_\theta=q\nu_\theta-\jmath,
+  \qquad
+  \nu_\theta=
+    \#\{\mathfrak d\in\mathcal D:
+                    \theta\perp\mathfrak d\}.
+\]
+For $\theta=0$ this is $\kappa$.
+For $\theta\ne0$, the number $\nu_\theta$ is
+the number of secants of $\mathcal C$ through
+the projective point $[\theta]$: the annihilator
+of $\mathcal D_{ij}$ is precisely the span
+of the two corresponding conic points.
+
+A point on $\mathcal C$ lies on $q$ secants.
+For a point outside $\mathcal C$, let $\tau_\theta$
+be the number of tangents through that point.
+Counting the conic points along lines through
+$[\theta]$ gives
+\[
+  2\nu_\theta+\tau_\theta=q+1.
+\]
+To bound $\tau_\theta$, write
+$[\theta]=[\theta_0:\theta_1:\theta_2]$.
+The tangent at the finite conic point
+$[1:x:x^2]$ has equation
+\[
+  \theta_2-2x\theta_1+x^2\theta_0=0,
+\]
+and the tangent at infinity has equation
+$\theta_0=0$.
+The finite tangent formula follows by substituting
+$[1:y:y^2]$ into the line equation, which gives
+$(y-x)^2=0$.
+The tangent at infinity contains no finite conic
+point. Every line meeting the conic has either
+two distinct conic points or a double intersection,
+as follows by restricting its equation to the
+quadratic parametrization of $\mathcal C$.
+
+Since the characteristic is odd, if $\theta_0\ne0$
+there are at most two finite tangents and no tangent
+at infinity.
+If $\theta_0=0$ and $[\theta]\notin\mathcal C$,
+then $\theta_1\ne0$; there is one finite tangent
+and the tangent at infinity.
+In either case $\tau_\theta\le2$.
+It follows that
+\[
+  \nu_\theta\ge\frac{q-1}{2},
+  \qquad
+  \lambda_\theta
+    \ge q\frac{q-1}{2}-\jmath=-q.
+\]
+Equality is attained at $[0:1:0]$, which lies on
+the tangents at zero and infinity.
+Thus the least eigenvalue is exactly $-q$.
+
+\emph{A spectral edge bound.}
+For any subset $\mathcal Y\subseteq\mathcal X$,
+write $n=|\mathcal Y|$ and let
+$\mathcal E(\mathcal Y)$ be its number of induced
+unordered graph edges.
+Decompose its indicator vector as
+\[
+  \mathbf 1_{\mathcal Y}
+     =\frac{n}{q^3}\mathbf 1+z_{\mathcal Y},
+  \qquad
+  z_{\mathcal Y}\perp\mathbf 1.
+\]
+Since
+\[
+  \|z_{\mathcal Y}\|^2=n-\frac{n^2}{q^3},
+  \qquad
+  \mathsf A\mathbf 1=\kappa\mathbf 1,
+\]
+the least-eigenvalue bound gives
+\begin{equation}
+\label{eq:rs-spectral}
+  2\mathcal E(\mathcal Y)
+    \ge\frac{\kappa+q}{q^3}n^2-qn.
+\end{equation}
+
+For $\sigma\in\mathbb F$, let
+$\mathcal X_\sigma=f^{-1}(\sigma)$ and put
+$n_\sigma=|\mathcal X_\sigma|$.
+Write
+\[
+  \mathcal E_{\rm tot}
+    =\sum_{\sigma\in\mathbb F}
+            \mathcal E(\mathcal X_\sigma)
+\]
+for the number of monochromatic unordered edges.
+Summing \eqref{eq:rs-spectral} over the colors
+and using Cauchy--Schwarz,
+\[
+  \sum_\sigma n_\sigma^2
+    \ge \frac{(\sum_\sigma n_\sigma)^2}{q}
+    =q^5.
+\]
+Consequently,
+\[
+  \begin{aligned}
+  2\mathcal E_{\rm tot}
+    &\ge\frac{\kappa+q}{q^3}q^5-q^4\\
+    &=\frac{q^3(q-1)^2}{2}.
+  \end{aligned}
+\]
+
+\emph{From edges to missing triples.}
+Fix a pair of old columns.
+The coefficient vectors giving any prescribed
+pair of old symbols form an affine line
+$\mathfrak f$ parallel to the corresponding
+direction $\mathcal D_{ij}$.
+There are $q^2$ such lines, each containing
+exactly $q$ coefficient vectors.
+
+Write
+\[
+  \mu_\sigma(\mathfrak f)
+      =|\mathfrak f\cap\mathcal X_\sigma|
+\]
+for the color multiplicities, and let
+\[
+  h_{\mathfrak f}
+     =\#\{\sigma:\mu_\sigma(\mathfrak f)=0\}
+\]
+be the number of missing colors on the line.
+Since the multiplicities sum to $q$,
+\[
+  h_{\mathfrak f}
+      =\sum_\sigma
+            (\mu_\sigma(\mathfrak f)-1)_+,
+  \qquad (x)_+=\max\{x,0\}.
+\]
+In particular, $0\le h_{\mathfrak f}\le q-1$,
+and every positive multiplicity is at most
+$h_{\mathfrak f}+1$.
+If $\mathcal E_{\mathfrak f}$ denotes the number
+of monochromatic unordered pairs on this line,
+then
+\[
+  \begin{aligned}
+  2\mathcal E_{\mathfrak f}
+    &=\sum_\sigma
+        \mu_\sigma(\mathfrak f)
+        (\mu_\sigma(\mathfrak f)-1)\\
+    &\le (h_{\mathfrak f}+1)h_{\mathfrak f}\\
+    &\le qh_{\mathfrak f}.
+  \end{aligned}
+\]
+Here zero multiplicities contribute zero.
+
+Every monochromatic edge belongs to exactly one
+of the lines in exactly one of the $\jmath$
+directions.
+Writing
+\[
+  \mathfrak h=\sum_{\mathfrak f}h_{\mathfrak f},
+\]
+where the sum runs over the lines in all these
+directions, we obtain
+\[
+  2\mathcal E_{\rm tot}\le q\mathfrak h.
+\]
+
+Each missing color on such a line is a missing
+triple in the projection onto the corresponding
+two old columns and the additional column.
+A correction row can supply at most one missing
+triple for each old column pair, hence at most
+$\jmath$ missing triples in total.
+Therefore
+\[
+  \mathfrak h\le\jmath d.
+\]
+Combining the inequalities proves
+\[
+  d\ge \frac{\mathfrak h}{\jmath}
+    \ge\frac{2\mathcal E_{\rm tot}}{q\jmath}
+    \ge\frac{q(q-1)^2}{q+1},
+\]
+which is \eqref{eq:rs-core-finite}.
+
+\emph{Colorwise correction budgets.}
+We now prove the stronger asymptotic bound.
+Let $\rho_\sigma$ be the number of correction rows
+whose additional symbol is $\sigma$, and define
+\[
+  \pi_\sigma=n_\sigma-q^2+\rho_\sigma.
+\]
+For a direction $\mathfrak d\in\mathcal D$,
+write $a_\sigma(\mathfrak d)$ for the number of
+its $q^2$ parallel affine lines that meet
+$\mathcal X_\sigma$.
+
+Every line not meeting $\mathcal X_\sigma$
+requires a correction row of color $\sigma$
+in the corresponding three-column projection.
+Such a row can cover at most one missing pair
+of old symbols in that projection. Hence
+\[
+  q^2-a_\sigma(\mathfrak d)\le\rho_\sigma.
+\]
+The total number of points beyond the first
+point on each occupied line is consequently
+\[
+  \begin{aligned}
+  \sum_{\mathfrak f\parallel\mathfrak d}
+        (\mu_\sigma(\mathfrak f)-1)_+
+    &=n_\sigma-a_\sigma(\mathfrak d)\\
+    &\le n_\sigma-q^2+\rho_\sigma
+      =\pi_\sigma.
+  \end{aligned}
+\]
+In particular, $\pi_\sigma\ge0$.
+Over all colors,
+\[
+  \sum_\sigma\rho_\sigma=d,
+  \qquad
+  \sum_\sigma\pi_\sigma
+    =q^3-q\cdot q^2+d=d.
+\]
+There is therefore a color $\sigma$ with
+\begin{equation}
+\label{eq:rs-color-budget}
+  \rho_\sigma+\pi_\sigma\le\frac{2d}{q}.
+\end{equation}
+
+\emph{Reduction to bounded excess ratios.}
+It suffices to establish the desired lower
+limit along every sequence of such arrays
+for which $d/q^{7/3}$ is bounded.
+Indeed, a sequence violating the claimed lower
+limit would have a subsequence on which this
+ratio is bounded above by a constant strictly
+smaller than $6^{-4/3}$.
+
+We may thus assume $d=O(q^{7/3})$ along the
+sequence under consideration.
+Choose a color as in \eqref{eq:rs-color-budget}.
+For its class size,
+\[
+  n_\sigma
+    =q^2+\pi_\sigma-\rho_\sigma
+    =q^2+O(q^{4/3})
+    =(1+o(1))q^2.
+\]
+Applying \eqref{eq:rs-spectral} to this class
+gives
+\begin{equation}
+\label{eq:rs-color-edges}
+  \begin{aligned}
+  2\mathcal E(\mathcal X_\sigma)
+    &\ge\frac{\kappa+q}{q^3}n_\sigma^2
+               -qn_\sigma\\
+    &=(1/2-o(1))q^4,
+  \end{aligned}
+\end{equation}
+where we used
+$(\kappa+q)/q^3=(1+q^{-2})/2$ and
+$qn_\sigma=O(q^3)$.
+
+For each direction $\mathfrak d\in\mathcal D$,
+let
+\[
+  M_{\mathfrak d}
+    =\max_{\mathfrak f\parallel\mathfrak d}
+          |\mathfrak f\cap\mathcal X_\sigma|
+\]
+be its maximum line occupancy.
+An occupied line with multiplicity $\mu$
+contributes $\mu(\mu-1)$ ordered pairs,
+which is at most
+$M_{\mathfrak d}(\mu-1)$.
+The colorwise budget in that direction thus gives
+\begin{equation}
+\label{eq:rs-edge-occupancy}
+  2\mathcal E(\mathcal X_\sigma)
+      \le \pi_\sigma
+              \sum_{\mathfrak d\in\mathcal D}
+                    M_{\mathfrak d}.
+\end{equation}
+
+\emph{A polynomial bound on line occupancies.}
+Let $\ell_q$ be the least nonnegative integer
+such that
+\[
+  \binom{\ell_q+3}{3}>n_\sigma.
+\]
+The vector space of polynomials in three variables
+of total degree at most $\ell_q$ has dimension
+$\binom{\ell_q+3}{3}$.
+Vanishing on the $n_\sigma$ points of
+$\mathcal X_\sigma$ imposes at most $n_\sigma$
+homogeneous linear conditions on its coefficients.
+There is therefore a nonzero polynomial
+$G\in\mathbb F[X_0,X_1,X_2]$ of degree at most
+$\ell_q$ that vanishes on $\mathcal X_\sigma$.
+
+By minimality of $\ell_q$,
+\[
+  \binom{\ell_q+2}{3}
+    \le n_\sigma
+    <\binom{\ell_q+3}{3}
+\]
+for all sufficiently large $q$.
+Together with $n_\sigma=(1+o(1))q^2$, this yields
+\[
+  \ell_q=(6^{1/3}+o(1))q^{2/3},
+\]
+and in particular $\ell_q<q$ for all sufficiently
+large $q$.
+
+Let $m=\deg G$ and let $G_m$ be its nonzero
+highest-degree homogeneous part.
+For a nonzero vector $w$ in a direction
+$\mathfrak d$, the coefficient of $T^m$ in
+\[
+  G(u+Tw)
+\]
+is $G_m(w)$, independently of the point $u$.
+If $G_m(w)\ne0$, the restriction of $G$ to
+any affine line parallel to $\mathfrak d$
+is a nonzero univariate polynomial of degree
+$m$. It has at most $m$ roots.
+Thus
+\[
+  M_{\mathfrak d}\le m\le\ell_q
+  \qquad\text{if }G_m(w)\ne0.
+\]
+For the remaining directions we use the trivial
+bound $M_{\mathfrak d}\le q$.
+
+We bound the number of exceptional directions
+in the entire projective plane.
+In the affine chart $X_2=1$, the polynomial
+\[
+  g(X_0,X_1)=G_m(X_0,X_1,1)
+\]
+is nonzero: homogeneity implies that distinct
+monomials of $G_m$ give distinct monomials
+after dehomogenization.
+It has total degree at most $m\le\ell_q<q$.
+
+For completeness, write $g$ as a polynomial
+of degree $j$ in $X_1$. Its nonzero leading
+coefficient is a polynomial in $X_0$ of degree
+at most $m-j$.
+For at most $m-j$ values of $X_0$ this leading
+coefficient vanishes, and for every other value
+there are at most $j$ roots in $X_1$.
+The number of zeros of $g$ in $\mathbb F^2$
+is thus at most
+\[
+  (m-j)q+jq=mq\le\ell_q q.
+\]
+Since the line at infinity has $q+1$ points,
+the number of projective directions on which
+$G_m$ vanishes is at most
+\[
+  \ell_q q+q+1.
+\]
+The exceptional directions in $\mathcal D$
+form a subset of these projective points.
+
+We conclude that
+\begin{equation}
+\label{eq:rs-sum-occupancy}
+  \begin{aligned}
+  \sum_{\mathfrak d\in\mathcal D}M_{\mathfrak d}
+    &\le \jmath\ell_q
+           +q(\ell_q q+q+1)\\
+    &\le(3/2+o(1))q^2\ell_q,
+  \end{aligned}
+\end{equation}
+using $\jmath=q(q+1)/2$ and $\ell_q\to\infty$.
+
+\emph{Asymptotic conclusion.}
+Combining \eqref{eq:rs-edge-occupancy},
+\eqref{eq:rs-sum-occupancy}, and
+$\pi_\sigma\le2d/q$ from
+\eqref{eq:rs-color-budget}, we find
+\[
+  \begin{aligned}
+  2\mathcal E(\mathcal X_\sigma)
+     &\le\frac{2d}{q}(3/2+o(1))q^2\ell_q\\
+     &=(3+o(1))dq\ell_q.
+  \end{aligned}
+\]
+Comparison with \eqref{eq:rs-color-edges}
+now gives
+\[
+  (1/2-o(1))q^4
+      \le(3+o(1))dq\ell_q.
+\]
+Since $\ell_q=(6^{1/3}+o(1))q^{2/3}$,
+\[
+  d\ge
+    \left(\frac{1}{6\cdot6^{1/3}}-o(1)\right)
+       q^{7/3}
+    =(6^{-4/3}-o(1))q^{7/3}.
+\]
+This holds along every sequence with bounded
+excess ratio, and the preceding subsequence
+argument proves \eqref{eq:rs-core-asymptotic}
+without that restriction.
+\end{proof}
+
+Thus an $O(q^2)$ construction along an unbounded
+sequence of odd prime powers cannot retain a
+full Reed--Solomon core. Neither bound in
+Proposition~\ref{prop:rs-core} is asserted
+for unrestricted covering arrays.
 
 The main open problems are the lower and upper exponents (even along
 the fusion sequence), the constants, and whether stronger information
@@ -740,67 +1900,134 @@ from Desarguesian geometry can be exploited when such geometry is
 available. For strength four the non-linear MDS question is relevant
 to the corresponding index-one obstruction; the present results do
 not settle it. A uniform quadratic upper bound for all odd orders
-is still open in our investigation; three further construction
-attempts recorded in \cite{DataRepo} failed at the obstructions above.
+is still open in our investigation; we do not classify optimal arrays.
 
-\section{Limitations, formalization and use of AI}
+\section{Formalization}
 \label{sec:limitations}
-\emph{Mathematical scope.} Theorem~A is stated for odd $q\ge81$;
-Theorem~D and the numerical table cover smaller odd orders. The
-asymptotic lower-bound constant is not claimed optimal. The exponent
-gap between $3/2$ and $2$ persists along the fusion sequence, and
-the upper exponent $2$ is not established for all odd orders.
-Theorem~C concerns only the stated profile relaxation. U5 and U5'
-apply only with the full RS core. No classification of optimal
-covering arrays or resolution of the general MDS conjecture is claimed.
-
-\emph{Formal verification.} The Lean repository \cite{LeanRepo}
-contains the parity and coupling inequalities (PR~66), truncation
-and budgets (PR~67), large-term bound and finite theorem for
-$q\ge101$ (PR~69), and the threshold $81$, higher-strength corollary
-and root-free limit formulation (PR~71). The latter three statements
+The Lean repository \cite{LeanRepo}, at the commit specified in
+Data availability, contains the parity and coupling inequalities,
+truncation and budgets, large-term bound and finite theorem for
+$q\ge101$, and the threshold $81$, higher-strength corollary
+and root-free limit formulation. The latter three statements
 are \texttt{K4FinBound81}, \texttt{K4Corollary} and
-\texttt{K4LimitBound}, under \texttt{Can464.K4Rest}. PR~71 reports
-successful build and axiom checks (run 47714264538, no \texttt{sorry},
-only the standard axioms \texttt{propext}, \texttt{Classical.choice}
-and \texttt{Quot.sound}). The proof of the relaxation witness, the
-geometric refinement, the upper constructions and core obstructions
-are prose results, not claimed Lean theorems. The finite table and the finite range $q\le10^6+1$ of
-Theorem~C use exact arithmetic and independent code as documented, rather than a
-formal verification of the full CSV. The manuscript's prose and its
-alignment with the formal statements require independent review.
+\texttt{K4LimitBound}, under \texttt{Can464.K4Rest}. The recorded
+build and axiom checks were successful, with no \texttt{sorry}
+and only the standard axioms \texttt{propext}, \texttt{Classical.choice}
+and \texttt{Quot.sound}.\footnote{Lean repository PRs 66, 67, 69 and 71;
+CI run 47714264538 for PR 71; Theorem~D: PRs 72 and 73, runs 36 and 38.}
+Theorem~D, its supplement for orders without a projective plane and
+the triple bound of Lemma~\ref{lem:triples} are formalized without
+hypotheses (\texttt{SatzDUnconditional}, \texttt{SatzDNoPlaneUnconditional},
+\texttt{triplesLemma} under \texttt{Can464.DSmall}); F\"uredi's theorem
+enters through Gardiner's Lean formalization of Sane's proof
+\cite{Gardiner}, included with attribution under its MIT licence.
+The relaxation witness, the sharper cut inequality, the upper
+constructions and the core obstructions are prose results, not
+claimed Lean theorems.
+The finite computations in Section~\ref{sec:small} and
+Theorem~C use exact arithmetic and independent code as documented,
+rather than formal verification of the full CSV.
 
-\emph{Literature and review.} The literature comparison is documented
-in \cite{Review}. Bush, CKRS and F\"uredi \cite{Furedi} were read in full in the
-project; F\"uredi's proof relies on Vanstone's embedding theorem and
-the de~Bruijn--Erd\H{o}s inequality, which we cite through it. Theorem~6 of BBFT and its Desarguesian setting were
-checked against the arXiv version. Other works have in part been consulted only via
-abstracts, excerpts or secondary sources. The original Tang--Woo
-(1983), Tang--Chen (1984b) and Akers (1987) were not obtained; Bai (2026, Zenodo 23787051) states optimality only within his
-colouring model (Prop.~4.1, Prop.~5.4), not a general lower bound;
-his text was read in the project except for some later sections. The Csajb\'ok and Ball--Csajb\'ok references,
-SMM and Fan are included as context on the basis of the documented
-comparison, without claiming a fresh full-text reading. We do not
-claim exhaustive priority verification. There has been no independent
-human mathematical peer review.
+\section*{Declaration of generative AI use}
+This research and manuscript used extensive generative-AI assistance (Claude, ChatGPT and Gemini).
+Their roles included proof discovery, exposition, cross-checking,
+literature comparison and computational work.
+The author takes responsibility for the content of the manuscript.
+The manuscript has not yet undergone independent human mathematical
+peer review.
 
-\emph{AI use.} This manuscript and the research derivations were
-produced with extensive generative-AI assistance (Claude, ChatGPT
-and Gemini), including proof discovery, exposition, cross-checking,
-literature comparison and computational work. Lean~4 and Mathlib
-provide machine checking for the specified formal results. AI
-cross-reading is not human peer review; the author takes
-responsibility for deciding what to submit.
-
-\emph{Data and code availability.} The project repository
-\cite{DataRepo} contains the proof notes, review records, scripts in
+\section*{Data availability}
+The project repository \cite{DataRepo}, at commit
+\href{https://github.com/Justus42/covering-arrays-theory/tree/37b67ee815354bd6dfcbd903f58fd0c8f02797fb}{\texttt{37b67ee}},
+contains the proof notes, review records, scripts in
 \path{scripts/r1_tabelle/} and \path{scripts/r1_satz_c/}, and
 machine-readable certificates in \path{data/r1_untergrenzen.csv}
-and \path{data/r1_satz_c_zeugen.csv}. The independent formalization
-repository \cite{LeanRepo} contains the Lean sources and build
-reports. The intended manuscript archive is Zenodo; an archival DOI
-will be added upon deposit.
-% TODO: Zenodo deposit DOI and stable commit links before release.
+and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
+\cite{LeanRepo}, at commit
+\href{https://github.com/Justus42/open-conjecture-targets/tree/4538cc3c69e6e196268e7fcec87c71fe06c958cc}{\texttt{4538cc3}},
+contains the Lean sources and build reports.
+The manuscript and associated materials are intended for archival
+deposit on Zenodo.
+% TODO: Zenodo deposit DOI; pin final data snapshot after assembling packages.
+
+\appendix
+\section{Exceptional length triples for Theorem C}
+\label{app:C-exceptional-lengths}
+
+% Beleg: exact computation, independently cross-checked.
+% Source: R1_SATZ_C_SCHWELLE.md, Section 3,
+% commit 37b67ee815354bd6dfcbd903f58fd0c8f02797fb.
+
+Table~\ref{tab:C-exceptional-lengths} lists all $63$
+exceptions to the standard length choice
+\eqref{eq:C-standard-lengths} in the finite verification
+range of Theorem~C. They are precisely the odd integers
+$3\le q\le129$ other than $119$.
+
+For each listed $q$, the displayed triple is the
+lexicographically least triple of integers satisfying
+\[
+ 3\le L_0<L_1<L_2\le q+2,
+\]
+strict positivity of the mixing probabilities in
+\eqref{eq:C-moments}, and the coupling inequality
+\eqref{eq:C-type-coupling} on all three types.
+In every case $L_1=L_0+1$.
+
+The mixing probabilities are uniquely determined by the
+three linear equations
+\[
+ \begin{aligned}
+  \sum_{i=0}^2w_i&=1,\\
+  \sum_{i=0}^2w_i(L_i)_2
+    &=(q+2)_2\frac{q+\mu}{q^2+\mu},\\
+  \sum_{i=0}^2w_i(L_i)_3
+    &=(q+2)_3\frac{1+\mu}{q^2+\mu},
+ \end{aligned}
+\]
+where $\mu=\lceil4\sqrt q\rceil$.
+The exact rational weights are also recorded in
+\path{data/r1_satz_c_zeugen.csv} \cite{DataRepo}.
+All listed triples have been checked using exact integer
+arithmetic.
+
+\begin{table}[htbp]
+ \centering
+ \small
+ \setlength{\tabcolsep}{3pt}
+ \caption{Exceptional length triples for Theorem~C.
+          Read each block from top to bottom.}
+ \label{tab:C-exceptional-lengths}
+ \begin{tabular}{rrrrr|rrrrr|rrrrr}
+ \hline
+ $q$&$\mu$&$L_0$&$L_1$&$L_2$&
+ $q$&$\mu$&$L_0$&$L_1$&$L_2$&
+ $q$&$\mu$&$L_0$&$L_1$&$L_2$\\
+ \hline
+  3& 7&3&4& 5 &45&27&3&4&21 & 87&38&5&6&34\\
+  5& 9&3&4& 7 &47&28&3&4&22 & 89&38&5&6&34\\
+  7&11&3&4& 8 &49&28&3&4&22 & 91&39&5&6&34\\
+  9&12&3&4& 9 &51&29&3&4&23 & 93&39&5&6&35\\
+ 11&14&3&4&10 &53&30&3&4&23 & 95&39&5&6&35\\
+ 13&15&3&4&11 &55&30&3&4&24 & 97&40&5&6&35\\
+ 15&16&3&4&12 &57&31&3&4&24 & 99&40&6&7&38\\
+ 17&17&3&4&13 &59&31&3&4&25 &101&41&6&7&38\\
+ 19&18&3&4&13 &61&32&3&4&25 &103&41&6&7&38\\
+ 21&19&3&4&14 &63&32&3&4&26 &105&41&6&7&39\\
+ 23&20&3&4&15 &65&33&3&4&26 &107&42&6&7&39\\
+ 25&20&3&4&15 &67&33&3&4&26 &109&42&6&7&39\\
+ 27&21&3&4&16 &69&34&3&4&27 &111&43&6&7&40\\
+ 29&22&3&4&17 &71&34&3&4&27 &113&43&6&7&40\\
+ 31&23&3&4&17 &73&35&3&4&28 &115&43&6&7&40\\
+ 33&23&3&4&18 &75&35&4&5&29 &117&44&6&7&41\\
+ 35&24&3&4&18 &77&36&4&5&30 &121&44&7&8&44\\
+ 37&25&3&4&19 &79&36&4&5&30 &123&45&7&8&45\\
+ 39&25&3&4&19 &81&36&4&5&30 &125&45&7&8&45\\
+ 41&26&3&4&20 &83&37&4&5&31 &127&46&7&8&45\\
+ 43&27&3&4&21 &85&37&5&6&33 &129&46&7&8&45\\
+ \hline
+ \end{tabular}
+\end{table}
 
 \begin{thebibliography}{99}
 \bibitem{Bush} K. A. Bush, Orthogonal arrays of index unity,
@@ -811,6 +2038,20 @@ and classification, \emph{Discrete Appl. Math.} \textbf{158} (2010),
 1158--1180.
 \bibitem{Furedi} Z. F\"uredi, A projective plane is an outstanding
 2-cover, \emph{Discrete Math.} \textbf{74} (1989), 321--324.
+\bibitem{Gardiner} R. Gardiner, Lower bounds for $C(q^2+q+2,q+2,3)$,
+odd $q\ge3$, GitHub repository \texttt{renidrag/covering},
+\href{https://github.com/renidrag/covering/tree/5f6e50d699824ff72233d38e6250fb71915a5be6}{commit \texttt{5f6e50d}}
+(25 October 2026); archived as
+\href{https://doi.org/10.5281/zenodo.23652462}{doi:10.5281/zenodo.23652462}.
+\bibitem{Bai} X. Bai, Covering arrays from line-polychromatic colourings
+of affine planes, preprint (30 October 2026),
+\href{https://doi.org/10.5281/zenodo.23787051}{doi:10.5281/zenodo.23787051}.
+\bibitem{IRSI} Institute for Recursive Self Improvement (IRSI),
+Strength-3 covering arrays one column past the arc bound, research note
+(15 October 2026), \url{https://irsi.ai/notes/ca-strength3-note/};
+written by AI research agents, not peer reviewed.
+\bibitem{Sane} S. S. Sane, On affine and projective failed designs,
+\emph{J. Combin. Math. Combin. Comput.} \textbf{9} (1991), 209--219.
 % Literature entries below are intentionally provisional where the review
 % gives only author/year or arXiv identifier; verify metadata before deposit.
 \bibitem{Hall57} M. Hall, Jr., Uniqueness of the projective plane with 57
@@ -833,10 +2074,6 @@ conjecture over $\mathbb F_q$ in odd characteristic,
 \bibitem{DataRepo} Covering arrays theory, project repository,
 \url{https://github.com/Justus42/covering-arrays-theory}.
 \bibitem{LeanRepo} Open conjecture targets, \texttt{can-464},
-\url{https://github.com/Justus42/open-conjecture-targets};
-\href{https://github.com/Justus42/open-conjecture-targets/pull/69}{PR 69},
-\href{https://github.com/Justus42/open-conjecture-targets/pull/71}{PR 71}.
-\bibitem{Review} Literature comparison and review, 6--7 December 2026,
-\href{https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/NEUHEIT_ABNAHME_CLAUDE.md}{project record}.
+\url{https://github.com/Justus42/open-conjecture-targets}.
 \end{thebibliography}
 \end{document}
