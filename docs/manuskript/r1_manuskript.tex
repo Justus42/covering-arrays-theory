@@ -566,9 +566,10 @@ has $q^2$ or $q^2+1$ rows. On the $q^2+q+1$ points used in the proof
 of Lemma~\ref{lem:parity}, its row blocks and the $q+1$ added column
 blocks cover every pair. If there are exactly $q^2+q+1$ blocks,
 pair counting gives a projective plane. If there is one more block,
-remove a duplicate if present; otherwise F\"uredi's theorem
-\cite{Furedi}, as used in \cite[proof of Theorem~8.1]{CKRS}, ensures a subfamily forming a projective
-plane of order $q$. Every added block must be retained, as it is the
+F\"uredi's theorem \cite[Theorem~2.1]{Furedi}, as used in
+\cite[proof of Theorem~8.1]{CKRS}, ensures a subfamily forming a projective
+plane of order $q$ (with a repeated block this is immediate: removing one
+copy leaves $q^2+q+1$ blocks covering every pair). Every added block must be retained, as it is the
 unique block covering each of its pairs with $\infty$.
 The other $q^2$ lines therefore correspond to a set $E$ of row
 indices of the cut; their restriction to the remaining $q+1$ columns
@@ -770,9 +771,9 @@ formal verification of the full CSV. The manuscript's prose and its
 alignment with the formal statements require independent review.
 
 \emph{Literature and review.} The literature comparison is documented
-in \cite{Review}. Bush and CKRS were read in full in the project; F\"uredi's theorem is used
-as stated and applied in CKRS, without a separate reading of
-\cite{Furedi}. Theorem~6 of BBFT and its Desarguesian setting were
+in \cite{Review}. Bush, CKRS and F\"uredi \cite{Furedi} were read in full in the
+project; F\"uredi's proof relies on Vanstone's embedding theorem and
+the de~Bruijn--Erd\H{o}s inequality, which we cite through it. Theorem~6 of BBFT and its Desarguesian setting were
 checked against the arXiv version. Other works have in part been consulted only via
 abstracts, excerpts or secondary sources. The original Tang--Woo
 (1983), Tang--Chen (1984b) and Akers (1987) were not obtained; Bai (2026, Zenodo 23787051) states optimality only within his

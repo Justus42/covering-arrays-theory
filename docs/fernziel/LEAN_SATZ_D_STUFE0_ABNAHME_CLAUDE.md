@@ -18,3 +18,7 @@
 **Folge für Stufe 2:** Wer Füredi in Lean beweist, muss Vanstones Einbettung mitbeweisen. Das ist eine eigene größere Arbeit. Empfehlung: Stufe 2 parken. Die Einreichung braucht sie nicht (Manuskript: Füredi zitiert, Satz D Belegart B, mit Stufe 1 „A unter Füredis Satz“).
 
 **Offen:** Originaltext Füredi 1989 (Discrete Math. 74, 321–324). Wenn Justus ihn beschafft (Verlag, Elsevier-Archiv), lese ich Thm. 2.1 wörtlich gegen; damit fällt im Manuskript auch der Hinweis „Füredi nicht selbst gelesen“.
+
+## Nachtrag 07.12., Original gelesen (Claude)
+
+Füredi 1989 im Verlags-PDF gelesen (von Justus beschafft, nicht im Repo). **Thm. 2.1:** „Suppose that V is a set of n²+n+1 elements and E is a family of (n+1)-element subsets covering all pairs of V, such that |E| = n²+n+2. Then E contains a finite projective plane of order n.“ Keine Einschränkung an `n`. Der Beweis beginnt mit dem nicht-minimalen Fall (dann ist `E ∖ {E}` schon eine Ebene); damit ist auch der Fall doppelter Blöcke abgedeckt, `Function.Injective B` in `FurediOutstanding` ist also unnötig, aber unschädlich (macht die Annahme schwächer). Werkzeuge: de Bruijn–Erdős (1.1), Vanstones Einbettung (1.3, im Scan unleserlich, laut Text „more than n² members“), Doppelzählung, Dualität. Bestätigt: Stufe 2 bräuchte Vanstone. Manuskript angepasst: Zitat `Theorem 2.1`, Limitationen „Füredi gelesen“.
