@@ -251,3 +251,118 @@ Kein FATAL. Nachgeprüft: Fusionsverbesserung direkt: nach dem Verschmelzen von 
 | 5 Spalten S1/S2/S5, Verweis S3/S4 | angenommen | Spalten „Thm. D“, „Bruck–Ryser“, „Ineq. (7)“; S3/S4-Satz streichen |
 | 6 Fusion: Charakteristik 2, direkte `−1` | angenommen | Halbsatz `x² − y² = (x−y)²`; direkte Begründung oben, CKRS als „as in“ |
 | 7 „three further construction attempts“ | angenommen | Satz streichen |
+
+## Schritt 5 (Gesamturteil), Antwort Gemini
+
+### (a) Empfehlung: **Große Revision**
+
+**Begründung:**
+Der mathematische Kern des Manuskripts – Lemma 1, Theorem A und Corollary B – trägt vollständig; ich habe in den Abschnitten 2–8 **keine FATALEN** Fehler gefunden. Das Hauptresultat liefert eine nichttriviale, elementar bewiesene und für alle ungeraden $q \ge 81$ gültige superlineare Verschärfung der Bush-Schranke ohne Primzahlpotenz- oder Linearitätsannahme. Eine Annahme oder bloße kleine Revision scheidet jedoch wegen mehrerer **BEHEBBARER** Mängel in den Abschnitten 6–9 aus:
+
+* Der Beweis von Theorem C lagert rund $500{.}000$ endliche Fälle ($q \le 10^6+1$) an ein externes, nicht archiviertes GitHub-Repository aus und enthält eine falsche bzw. unvollständige Spezifikation für $q \le 129$.
+* Der Beweis von Theorem D beruft sich für alle ungeraden $q \ge 3$ zentral auf Füredis Satz [3], von dem Abschnitt 9 ausdrücklich einräumt, dass er nicht im Original geprüft wurde.
+* Mehrere Behauptungen (drei weitere Relaxierungen in Abschnitt 6, die Obergrenze $q^{5/2}-q^{3/2}$ in Abschnitt 8) stehen ohne Beweis und ohne publizierte Quelle im Text; die Skizze zu U5/U5' in Abschnitt 8 lässt tragende Beweisschritte aus.
+* Abschnitt 9 und das Literaturverzeichnis entsprechen in Ton, Prüfstand der zitierten Literatur und Archivierbarkeit nicht den Anforderungen einer Fachzeitschrift.
+
+
+
+---
+
+### (b) Neuheit und Relevanz aus Sicht des Fachs
+
+**Neuheit:**
+
+* **Inhaltlich stark, vorbehaltlich einer belastbaren Prioritätsprüfung:** Der Sprung von einer konstanten unteren Schranke ($\Delta_q \ge 12$, CKRS 2010) auf $\Delta_q = \Omega(q^{3/2})$ für alle ungeraden $q$ ist ein substanzieller Fortschritt. Die Beweismethode – ein rein kombinatorisches Paritäts- und Kopplungsargument in Symbolschnitten ohne Rückgriff auf projektive Ebenen oder Körperstruktur, kombiniert mit gewichteter Dreiecks-Trunkierung und affiner Mittelung – ist eigenständig und konzeptionell sauber. Dass Theorem C zugleich die exakte Barriere der verwendeten Profilrelaxierung beweist, hebt die Arbeit deutlich über reine Ungleichungsmanipulation hinaus.
+
+
+* **Offene Prioritätsfragen (alle nicht geprüft):** Da der Autor selbst keine erschöpfende Volltext-Prioritätsprüfung beansprucht, bleiben vor einer endgültigen Neuheitsbewertung folgende Fragen offen:
+
+
+* Gibt es in der Literatur seit 2010 zu Covering Arrays, Transversal Covers, Near-Orthogonal Arrays oder nichtlinearen MDS-Codes (etwa über Delsarte-LP- oder Rao-artige Schranken) bereits lineare oder superlineare untere Schranken für $CAN(3, q+2, q) - q^3$ bei allgemeinen ungeraden $q$? (*nicht geprüft*)
+* Ist die Aussage von Lemma 2 ($T(X) \ge \lceil q/4 \rceil$ bzw. $o \le 4T(X)$ für $(q+2)$-Mengen in beliebigen projektiven Ebenen ungerader Ordnung) in der Literatur zu Bögen, Blocking Sets oder ungeraden Sekanten (im Umfeld von [7]–[9] oder älteren Arbeiten) bereits bekannt? (*nicht geprüft*)
+* Ist die in Abschnitt 8 nur über das Begleit-Repository angeführte Schranke $\Delta_q \le q^{5/2} - q^{3/2}$ für $q = s^2$ (Baer-artige lineare Konstruktion) in der Covering-Array-Literatur bereits publiziert oder sogar unterboten? (*nicht geprüft*)
+
+
+
+**Relevanz:**
+
+* **Theoretische Relevanz (hoch):** Die quantitative Charakterisierung des Übergangs von orthogonalen Arrays ($OA(q^t; t, k, q)$) zu Covering Arrays direkt jenseits der Bush-Schranke ist ein Kernproblem der Design- und Codierungstheorie, zumal allgemeine untere Schranken für $CAN(t,k,q)$ oberhalb elementarer Zählargumente notorisch schwer zu gewinnen sind. Die klare Formulierung des Exponenten-Gaps ($3/2$ vs. $2$ entlang $q = 2^h - 1$) zusammen mit der Methodenbarriere (Theorem C) und der Kern-Obstruktion (U5/U5') liefert eine präzise Vorlage für weiterführende Forschung.
+
+
+* **Praktische / tabellarische Relevanz (begrenzt):** Für die numerische Konstruktion kleiner Covering Arrays verbessert Theorem D (inkl. $\Delta_7 \ge 14$) zwar die CKRS-Einträge ab $q = 7$ deutlich, bleibt aber weit unter den bekannten oberen Konstruktionswerten (z. B. $14$ vs. $127$ bei $q=7$ oder $41$ vs. $3000$ bei $q=25$). Theorem A greift erst ab $q \ge 81$, und der relative Überschuss $\Delta_q / q^3 = \Omega(q^{-3/2})$ ist asymptotisch klein. Für Zeitschriften wie *Designs, Codes and Cryptography* oder *J. Combin. Des.* zählt jedoch primär der theoretische Durchbruch.
+
+
+
+---
+
+### (c) Die zehn wichtigsten Änderungen, nach Gewicht
+
+1. **Originalprüfung von Füredis Satz [3] für alle ungeraden $q \ge 3$ (Abschn. 7, S. 7; Abschn. 9, S. 10) – Schwere: BEHEBBAR (unklar).**
+Im Originaltext von [3] verifizieren, ob das Resultat tatsächlich ohne Mindestordnung für alle $q \ge 3$ und exakt für $q^2+q+2$ Blöcke der Größe $q+1$ gilt (*nicht geprüft*). Falls [3] eine Schranke $q \ge q_0$ erfordert, müssen die kleinen Ordnungen (wie $q = 3, 5, \dots$) im Manuskript gesondert und direkt bewiesen werden.
+2. **Analytischen Bereich in Theorem C deutlich absenken und $q \le 129$-Vorschrift korrigieren (Abschn. 6, S. 5–6) – Schwere: BEHEBBAR (falsch / unklar).**
+In der Vorschrift für $q \le 129$ muss $L_0 \ge 3$ ausdrücklich gefordert werden (ohne dies ergibt sich für alle $q \le 67$ fälschlich $L_0 = 0$) und "admissible $L_2$" definiert werden. Zudem muss die willkürlich hohe Schwelle $t = 1000$ im analytischen Beweis so weit gesenkt werden, dass die verbleibenden endlich vielen kleinen Ordnungen vollständig im Manuskript oder einem begutachtbaren Anhang dokumentiert sind.
+3. **Unbewiesene Behauptungen mit bloßem Verweis auf GitHub [11] bereinigen (Abschn. 1, S. 2; Abschn. 6, S. 6; Abschn. 8, S. 9) – Schwere: BEHEBBAR (unklar).**
+Die Obergrenze $\Delta_q \le q^{5/2} - q^{3/2}$ ("LIN-2D in [11]") sowie die exakten Größenordnungsbehauptungen zu drei nicht definierten weiteren Relaxierungen im Absatz "Scope" müssen entweder im Manuskript präzise formuliert und bewiesen (oder durch publizierte Literatur belegt) oder gestrichen werden.
+4. **Beweis der Reed–Solomon-Kern-Schranken U5 und U5' ausarbeiten oder abtrennen (Abschn. 8, S. 9) – Schwere: BEHEBBAR (unklar).**
+Die 12-zeilige Skizze zu U5/U5' lässt wesentliche Beweisschritte aus (Cayley-Eigenwerte über die duale Konik, $2E \le qH$, Spektralschranke für $2E_\sigma$, Nichtverschwinden der führenden homogenen Form wegen $L < q$). Entweder als eigene, vollständig bewiesene und notationssaubere Proposition ausführen oder aus dem Haupttext herausnehmen.
+5. **Abschnitt 9 und Literaturapparat auf Zeitschriftenstandard bringen (Abschn. 9, S. 9–11; Literaturverzeichnis, S. 10–11) – Schwere: BEHEBBAR (unklar).**
+Alle zitierten Werke (insbesondere [3], [6], [7]–[10]) im Volltext prüfen und die Prioritätsprüfung abschließen; das nicht zugängliche interne "project record" [13] aus dem Literaturverzeichnis streichen; im Fließtext genannte, aber nicht referenzierte Arbeiten (Tang–Woo, Tang–Chen, Akers, Bai) entweder ordentlich zitieren oder streichen; GitHub-Verweise [11], [12] über feste Release-Tags / Commit-Hashes / Zenodo-DOIs archivieren.
+6. **Absatz "Scope" zu den beiden notwendigen Bedingungen präzisieren (Abschn. 6, S. 6–7) – Schwere: BEHEBBAR (unklar).**
+Sauber trennen zwischen Eigenschaften der gewichteten Wortverteilung des Einblock-Zeugen und Eigenschaften einer hypothetischen integralen Realisierung seiner Zellmassen; insbesondere die Aussage zur schnittweisen Kopplung korrigieren (sie wird vom Einblock-Zeugen als gewichteter Verteilung für großes $q$ gerade nicht verletzt).
+7. **Beweis von Lemma 1 präzisieren (Abschn. 3, S. 3) – Schwere: REDAKTIONELL (unklar).**
+Blöcke explizit als indizierte Familie (Multimenge) führen, um wiederholte Zeilen sauber abzudecken; die beiden impliziten Schritte in der Herleitung von $q^2 - 1 \le qo + qD$ ($\vert{}B \setminus X\vert{} \le q$ für ungerade Blöcke; $\lambda(x,y) \ge 1$ für $x,y \in X$) ausschreiben; $\sigma$-Abhängigkeit von $D, T$ und die Identität $\vert{}B_s \cap X\vert{} = a(r,s)$ für $s_j = \sigma \neq r_j$ explizit angeben.
+8. **Ungleichung $o \le 4T(X)$ in die Aussage von Lemma 2 aufnehmen (Abschn. 7, S. 7–8) – Schwere: REDAKTIONELL (unklar).**
+Der Remark zu $q = 7$ nutzt $o \le 4T(X)$ direkt; diese Ungleichung gehört in die Formulierung von Lemma 2, nicht nur in dessen Beweis.
+9. **Tabelle 1, Beweisdetails und Projektjargon glätten (Abschn. 4, S. 3–4; Abschn. 6, S. 6; Abschn. 7, S. 8; Abschn. 8, S. 9) – Schwere: REDAKTIONELL (unklar / Geschmack).**
+Interne Kürzel `S1`, `S2`, `S5` durch mathematische Spaltentitel ersetzen und Verweis auf undefinierte `S3`/`S4` sowie auf "three further construction attempts" streichen; "reserve" in Theorem C als Verhältnis $(H+S/2)/A$ kennzeichnen; fehlende Kurzschritte (Hölder-Exponenten und konvergente Teilfolge in Theorem A; $\lambda_1+\lambda_2 < 1$ in Theorem C; Charakteristik $2$ und direkte Begründung von $3q^2+3q-1$ in Abschnitt 8) ergänzen.
+10. **Symbolüberladungen im gesamten Manuskript auflösen (Abschn. 2, 4, 5, 6, 8) – Schwere: REDAKTIONELL (Geschmack).**
+Doppel- und Mehrfachbelegungen von $a, b, t, m, r, H, J, L, k$ systematisch bereinigen (besonders störend: $b$ als Symbol und Schwelle in Abschn. 2; $t$ als Stärke in Abschn. 5 und $\sqrt{q}$ in Abschn. 6; $r, b, H, J, L$ in Abschn. 8).
+
+
+
+---
+
+### (d) Was ein menschlicher Gutachter wahrscheinlich zuerst angreifen würde
+
+1. **Das Eingeständnis ungelesener Schlüsselquellen in Abschnitt 9 (S. 10):** Wenn ein Gutachter liest, dass Füredi [3] ohne eigene Lektüre im Beweis von Theorem D verwendet wird, mehrere weitere Referenzen nur sekundär bekannt sind und keine erschöpfende Prioritätsprüfung erfolgt ist, wird er das Manuskript reflexartig als verfrüht eingereichten Arbeitsentwurf einstufen – bei strengen Zeitschriften ein klassischer Grund für eine sofortige Ablehnung ("desk reject" oder "reject and resubmit").
+2. **Externe, nicht im Text prüfbare Computer- und Repository-Berufungen (S. 5–6, 8–10):** Ein Gutachter prüft das PDF, nicht ein veränderliches GitHub-Repository. Dass Theorem C ab $q \le 10^6+1$ auf externe Skripte abgewälzt wird, obwohl der analytische Beweis leicht viel weiter hinunterreicht, und dass Tabelle 1 (Spalte S5), "LIN-2D" und drei weitere Relaxierungen allein über [11] gestützt werden, provoziert sofortige Gegenwehr.
+3. **Prioritäts- und Literaturverankerung (S. 1, 10–11):** Ein Fachgutachter aus der Covering-Array- oder endliche-Geometrie-Gemeinde wird sofort prüfen, ob die lineare Verschärfung (Lemma 2 / Theorem D) oder Teile der Argumentation in der Literatur zu ungeraden Sekanten, partiellen Ebenen oder Transversal Covers bereits implizit enthalten sind (*nicht geprüft*), und er wird das unpublizierte "project record" [13] im Literaturverzeichnis als unzulässig beanstanden.
+4. **Überkomprimierte Beweisprosa (insbesondere U5/U5' auf S. 9 und Lemma 1 auf S. 3):** Gutachter reagieren besonders misstrauisch, wenn ein als KI-gestützt deklariertes Manuskript Beweisschritte stark verkürzt. Gerade bei U5/U5' wird ein menschlicher Gutachter bezweifeln, ob der Autor alle ausgelassenen algebraisch-spektralen Details tatsächlich beherrscht, solange sie nicht ausgeschrieben sind.
+
+
+
+---
+
+### (e) Passt der Abschnitt "Limitations, formalization and use of AI"?
+
+**Kurzantwort: In seiner aktuellen Form nein (BEHEBBAR, unklar / Geschmack).**
+
+Die inhaltliche Redlichkeit des Abschnitts ist an sich positiv: Die saubere Abgrenzung der mathematischen Reichweite (Theorem C nur für $\mathcal{M}(q,d)$, U5/U5' nur für volle RS-Kerne), die ehrliche Trennung zwischen Lean-4-formalisierten Sätzen und Prosa-Beweisen sowie die offene Deklaration des KI-Einsatzes sind genau die Transparenz, die moderne Fachzeitschriften einfordern.
+
+Als **nummerierter Abschnitt 9 eines Zeitschriftenmanuskripts** verfehlt der Text jedoch die Gattung und schadet der Einreichung aus vier Gründen:
+
+1. **Preprint-/README-Charakter statt Zeitschriftenformat (REDAKTIONELL, Geschmack):** Sätze wie *"There has been no independent human mathematical peer review"* und *"The intended manuscript archive is Zenodo; an archival DOI will be added upon deposit"* gehören nicht in eine Einreichung bei DCC oder JCD; ebenso wenig gehören interne GitHub-Details wie `PR 66/67/69/71`, `Can464.K4Rest` oder CI-Run-Nummern (`run 47714264538`) in den Haupttext eines Fachartikels.
+2. **Falsche Platzierung der einzelnen Bausteine (REDAKTIONELL, Geschmack):**
+* *Mathematical scope* wiederholt lediglich, was in der Einleitung und am Ende von Abschnitt 8 stehen sollte, und kann gestrichen oder dort integriert werden.
+* *Formal verification* gehört als knapper, sachlicher Absatz in die Einleitung oder als Anhang/Verifikationsnotiz mit Bezug auf eine archivierte Code-Version (Tag/DOI).
+* *AI use* und *Data and code availability* gehören in die standardisierten, nicht nummerierten Pflichtabschnitte am Ende des Manuskripts (*Statements and Declarations* / *Declaration of Generative AI Use* / *Data Availability*).
+
+
+3. **Unterabsatz "Literature and review" ist nicht publikationsreif (BEHEBBAR, unklar):** Eine Zeitschrift erwartet, dass der Autor jede in einem Beweis benutzte Quelle selbst geprüft hat. Zu dokumentieren, welche zitierten Artikel man *nicht* vollständig gelesen hat und welche nicht einmal im Literaturverzeichnis stehenden Artikel man nicht beschaffen konnte, ist keine zulässige "Limitation", sondern eine noch zu schließende Lücke vor der Einreichung.
+4. **Fehlende Archivierbarkeit (BEHEBBAR, unklar):** Verweise auf lebende GitHub-Repositories ohne festen Commit-Hash oder archivierten DOI sichern die Reproduzierbarkeit der Lean-Beweise und der CSV-Zertifikate langfristig nicht ab.
+### Gegenlese Claude (Schritt 5)
+
+Urteil „große Revision“ ist für den Stand von PR #228 fair; kein FATAL in der ganzen Lesung. Änderung (c)1 (Füredi) ist durch PR #230 erledigt. (c)2–4 und 6 sind die BEHEBBAR-Punkte aus Schritt 3–4; (c)7–10 redaktionell, angenommen. Gemini bewertet als Zeitschriftenmanuskript; die Entscheidung vom 06.12. war Zenodo. Die Kritik an §9 (e) wiegt für Zenodo weniger, kostet aber wenig zu beheben und hält den Zeitschriftenweg offen. Prioritätsfragen (b) sind berechtigt; Lemma 2 (`o ≤ 4T` in beliebigen Ebenen) könnte als Folklore bekannt sein.
+
+## Entscheidungsliste (Stand 07.12., Vorlage an Justus)
+
+| Nr. | Frage | Empfehlung Claude |
+|---|---|---|
+| E1 | Satz C analytisch ab `t ≥ 100`, 63 Tripel im Anhang | ja (ChatGPT-Auftrag, Gegenlese Claude) |
+| E2 | Obergrenze `q^{5/2} − q^{3/2}` (LIN-2D) | herabstufen: Werte als Tabellenwerte von ca-tools zitieren, allgemeine Formel als „recorded construction, not proved here“ |
+| E3 | U5/U5′ | aus dem Manuskript streichen, im Repo lassen; ein Satz bei den offenen Problemen |
+| E4 | §9 in Zeitschriftenform (Declarations, Data availability, Lean-Absatz kurz) | ja; Ehrlichkeit bleibt in je einem Satz |
+| E5 | Veröffentlichungsweg | zeitschriftenfähig schreiben, erst Zenodo, Zeitschrift danach entscheiden |
+| E6 | gezielte Prioritätsprüfung (Lemma 2; Untergrenzen seit 2010) | ja, ein Gemini-Deep-Research-Lauf |
+| E7 | Lean Satz D Stufe 2 (Füredi + Vanstone) | parken |
+| E8 | Titel | aktueller Titel bleibt |
