@@ -37,3 +37,11 @@ Datei `versuche/lean-satz-d-bauplan.md`:
 
 - Stufe 1 allein ist eine gültige Lieferung. Kommt Stufe 2 nicht durch: Stufe 1 als PR, Stelle des Steckenbleibens genau berichten. Kein Herabsetzen der Aussage ohne Rückfrage.
 - Bericht `versuche/lean-satz-d-bericht.md`, Zeile in `STATUS.md` des Lean-Repos, Schlussbericht mit `HANDOVER`-Block (`RULES.md` §5).
+
+## Nachtrag 07.12.: Stufe 2 über Gardiner/Sane (Entscheidung Justus E7)
+
+Stufe 1 ist abgenommen ([Abnahme](LEAN_SATZ_D_STUFE0_ABNAHME_CLAUDE.md)). Stufe 2 nicht selbst beweisen, sondern übernehmen: `renidrag/covering` (MIT, Copyright 2026 Rob Gardiner), Commit `5f6e50d699824ff72233d38e6250fb71915a5be6`, `lean/CoveringDesigns/ProjectiveLinkBounds/Deletion.lean`, `theorem furedi_sane_deletion` (Füredi Thm. 2.1, Beweis nach Sane, JCMCC 9 (1991), Thm. 3.1).
+
+1. Nur die nötigen Deklarationen in neue Dateien `DSmallFurediSane*.lean` kopieren, Kopf mit Quelle (Repo, Commit, Pfad), MIT-Vermerk und Copyright Gardiner. Nichts aus Gardiners Repo importieren (Protokoll §10: nur Mathlib). Anpassung auf unsere Toolchain (4.35.0) erlaubt, jede inhaltliche Änderung im Bericht nennen.
+2. `theorem furediOutstanding (q : ℕ) (hq : 2 ≤ q) : FurediOutstanding q` aus `furedi_sane_deletion`; danach `SatzD`, `SatzDNoPlane` ohne Annahme als neue Aussagen (`SatzDUnconditional`, `SatzDNoPlaneUnconditional`), Bindung und `#print axioms` in den Checks. Bestehende Aussagen nicht ändern.
+3. Gate grün, volles Build-Log mit SHA-256 (RULES §7). Bericht mit Zeilenzahl der übernommenen Dateien (Grenze je Datei 10 000).
