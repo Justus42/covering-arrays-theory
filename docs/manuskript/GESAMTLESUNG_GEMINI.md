@@ -366,3 +366,102 @@ Urteil „große Revision“ ist für den Stand von PR #228 fair; kein FATAL in 
 | E6 | gezielte Prioritätsprüfung (Lemma 2; Untergrenzen seit 2010) | ja, ein Gemini-Deep-Research-Lauf |
 | E7 | Lean Satz D Stufe 2 (Füredi + Vanstone) | parken |
 | E8 | Titel | aktueller Titel bleibt |
+
+## Zweite Lesung (Fassung F2, PR #236), Antwort Gemini
+
+**Ja, substanziell besser.** Neue Empfehlung: **Kleine Revision** (zuvor: Große Revision).
+
+Alle vier tragenden Baustellen der Erstfassung wurden inhaltlich gelöst:
+
+* **Lemma 2 / Theorem D / Füredi [3]:** Priorität für das Außenpunkt-Paritätsargument sauber Gardiner [4] zugeschrieben, schärfere Schnittungleichung im Remark nach Lemma 1 ergänzt, $o \le 4T(X)$ in die Aussage von Lemma 2 aufgenommen und Theorem D (samt Füredi/Sane) laut Abschnitt 9 ohne unbewiesene Hypothesen in Lean 4 formalisiert.
+
+
+* **Theorem C:** Analytische Schwelle von $q \ge 10^6$ auf $q \ge 10^4$ ($\tau \ge 100$) abgesenkt, Spezifikation für die 63 Ausnahmefälle ($3 \le L_0 < L_1 < L_2 \le k$) korrigiert und vollständig in Appendix A dokumentiert, Beweis der Reinheitsbedingung (*purity condition*) nachgetragen und Aussage zur schnittweisen Kopplung korrigiert.
+
+
+* **Abschnitt 8:** Die Baer-artige Konstruktion für Quadratprimzahlpotenzen ($\Delta_q \le q^{5/2}-q^{3/2}$) und beide Reed–Solomon-Kern-Schranken ($d \ge \frac{q(q-1)^2}{q+1}$ und $d \ge (6^{-4/3}-o(1))q^{7/3}$) liegen nun als eigenständige, vollständige und tragfähige Beweise (Proposition 1 und Proposition 2) vor.
+
+
+* **Struktur und Apparat:** Projektkürzel (`S1`–`S5`) in Tabelle 1 und das unpublizierte "project record" aus dem Literaturverzeichnis entfernt, Eingeständnis ungelesener Schlüsselquellen bereinigt, KI-Deklaration und Datenverfügbarkeit mit festen Commit-Hashes sauber abgetrennt.
+
+
+
+Ich habe in den neu hinzugekommenen Beweisen **keine FATALEN** Fehler gefunden. Für die Annahme verbleiben **drei BEHEBBARE** und **sechs REDAKTIONELLE** Einwände.
+
+---
+
+### Protokoll der Nachrechnung (neue bzw. geänderte Teile)
+
+**Vollständig und exakt nachgerechnet:**
+
+* **Abschnitt 3 (Remark nach Lemma 1, S. 3–4):** Punktweise Identität für $h = 0,1,2,3$, exakte Faktorisierung $h(h-2)((4q-2)(h-1)/6 - q)$ für $h \ge 4$, Abschätzung $\ge 8(q-1) \ge q$ für $q \ge 3$ und Summation über $B$ zu $q^2 - 1 \le (4q-2)T_\sigma + 2q D_\sigma$.
+* **Abschnitt 4 (Limit bound, S. 5):** Subadditivität $\vert{}u^{1/p} - v^{1/p}\vert{} \le \vert{}u-v\vert{}^{1/p}$ für $u,v \ge 0$ und $p \in \{2,4\}$.
+* **Abschnitt 6 (Theorem C, $\tau \ge 100$, S. 6–9):** Längenbedingungen, alle Faktor- und Intervallboxen (dabei einen Ziffernfehler bei $11.86^3$ gefunden, s. u.), Schranken für $U$ und $V$ (dabei zwei Ziffernfehler in der Zwischenrechnung zu $V > 3.99$ gefunden, s. u.), alle vier Steigungsschranken ($7/3 < 4$, $55319/4783 > 11$, $178/27 > 4$, $366/43 < 11$), Kopplungsrechnung $\frac{9}{32}\tau^4 - \frac{11}{8}\tau^3 \ge \frac{107}{400}q^2 > q^2/4 > A$, ganzzahliger Determinanten-Positivitätstest und ganzzahlige Kopplungs- und Rundungsbedingungen.
+* **Abschnitt 6 (Appendix A, Stichproben, S. 22):** Exakte Nachrechnung von $q = 3, 5, 81$ (inkl. exakter Gewichte $(35/136, 35/68, 31/136)$ und Minimalität von $L_2 = 7$ bei $q = 5$) sowie der Sonderrolle von $q = 119$ ($12\lfloor \sqrt{119} \rfloor = 120 \le 121 = k$, während $12\lfloor \sqrt{121} \rfloor = 132 > 123$).
+* **Abschnitt 6 (Scope – Reinheitsbedingung, S. 12):** Vollständige Prüfung des Zähl- und Unterfaserarguments für Singleton-Spalten ($1 + (q+1)(q-1) = q^2$, verbleibende $\mu$ Zeilen, Widerspruch in der Unterfaser $s'_j = a, s'_i = s_i$).
+* **Abschnitt 7 (Lemma 2 und Zusatz zu $9\Delta_q^2 > q^3$, S. 12, 14):** Ungleichung $(q^2-1)/(4q-2) > q/4$ für $q \ge 3$; Stichproben für $9\Delta_q^2 > q^3$ bei $q = 3, 5, 7, 21, 23, 25, 33$ (inkl. Bruck–Ryser für $q = 33 \equiv 1 \pmod 4$, $\Delta_{33} \ge 66$).
+* **Abschnitt 8 (Proposition 1, S. 14–16):** Alle drei Überdeckungsbedingungen des Coset-Lifts (auch in Charakteristik $2$), $\mathbb{K}$-Dimensionsargument $\dim_{\mathbb{K}}(\Phi(\mathcal{U}) \cap \mathbb{F}w) \ge 1$, Trivialität aller vier Kerne auf $\mathcal{U}$, $\mathbb{F}$-lineare Unabhängigkeit der Basis $(1,0,\omega,0), (\omega,0,0,\omega), (0,1,1,1)$ und Kardinalität $q\vert{}\mathcal{T}\vert{} = q^3 + q^{5/2} - q^{3/2}$.
+* **Abschnitt 8 (Proposition 2, S. 16–21):** Grad $\kappa = (q^3-q)/2$, Charakter-Eigenwerte $\lambda_\theta = q\nu_\theta - j$, duale Konik-Sekanten und Tangentengleichungen in ungerader Charakteristik ($\tau_\theta \le 2$, $\lambda_{\min} = -q$, Gleichheit bei $[0:1:0]$), Spektralschranke (17) und $2\mathcal{E}_{\mathrm{tot}} \ge q^3(q-1)^2/2$, Faserschranke $2\mathcal{E}_{\mathfrak{f}} \le (h_{\mathfrak{f}}+1)h_{\mathfrak{f}} \le q h_{\mathfrak{f}}$ zu (15), farbweise Budgets $\rho_\sigma, \pi_\sigma$ zu (18), Teilfolgenreduktion, $2\mathcal{E}(\mathcal{X}_\sigma) \ge (1/2-o(1))q^4$ (19), (20), Polynomgrad $l_q = (6^{1/3}+o(1))q^{2/3}$, Dehomogenisierung und Nullstellenzählung $(m-j)q + jq = mq \le l_q q$ in $\mathbb{F}^2$ zu (21) sowie Endkonstante $6^{-4/3}$.
+
+**Nicht nachgerechnet / nicht geprüft:**
+
+* Die computergestützte Verifikation der rund $5000$ ungeraden Fälle $3 \le q < 10^4$ in Theorem C (einschließlich der übrigen 60 Einträge in Tabelle 2) und der nicht in Tabelle 1 abgedruckten Ordnungen in `data/r1_untergrenzen.csv` (insbesondere $65 \le q \le 79$ ohne $71$).
+* Die Originaltexte von Gardiner [4], Bai [5], IRSI [6] und Sane [7] sowie der Lean-4-Quellcode in [16].
+
+
+
+---
+
+### Verbleibende Einwände
+
+1. **Abschnitt 6, Beweis von Theorem C, S. 7 und S. 8 – Schwere: BEHEBBAR (falsch; Ziffernfehler in Zwischenrechnungen).**
+Die Zielungleichungen sind richtig, aber drei numerische Zwischengleichungen enthalten falsche Ziffernanzahlen (falls dies nicht nur Artefakte der PDF-Erzeugung sind, im LaTeX-Quelltext korrigieren):
+* S. 7: $11.86^3 = 1668.222856$ (im Text steht `1668.22856` – eine Ziffer `2` fehlt).
+* S. 8: $\frac{4}{1.00000401} = \frac{400000000}{100000401}$ (8 Nullen im Zähler; im Text stehen nur 7: `40000000`).
+* S. 8: Die äquivalente Kreuzmultiplikation zu $> 3.99$ lautet $40000000000 > 399 \cdot 100000401 = 39900159999$ (10 Nullen links; im Text stehen 11: `400000000000`).
+*(Hinweis zur Sicherheit: Auf S. 5 im Nenner von $a^4$ bitte ebenfalls im PDF prüfen, dass dort `47775744000` mit drei Siebenen steht.)*
+
+
+2. **Abschnitt 6, Absatz "Scope", S. 11 – Schwere: BEHEBBAR (falsch / inkonsistent).**
+In der Klammer steht noch `(checked for all odd q \le 10^6 + 1; beyond, q\binom{k}{3} > N suffices)`. Das widerspricht S. 9, wonach der endliche Verifikationsbereich und die CSV-Datei jetzt nur bis $q = 10001$ reichen. Überdies ist die Behauptung unnötig schwach: Elementare Rechnung zeigt $q\binom{q+2}{3} > q^3 + q\lceil 4\sqrt{q}\rceil = N$ bereits für **alle** ungeraden $q \ge 11$ (bei $q=11$: $3146 > 1485$), sodass für $q \ge 11$ gar keine Computerprüfung nötig ist und nur $q \in \{3,5,7,9\}$ direkt über $q\binom{k}{L_0}(q-1)_{k-L_0} > N$ abzuhaken sind.
+3. **Abschnitt 6 (Scope, S. 11–12) und Abschnitt 7 (S. 14) – Schwere: BEHEBBAR (unklar).**
+* Die drei weiteren Relaxierungen auf S. 11 und die Aussage zur schnittweisen Kopplung für den Einblock-Zeugen auf S. 12 bleiben unbelegte Verweise auf ein GitHub-Repository ("not proved here"). Für eine Zeitschrifteneinreichung sollten diese Sätze entweder gestrichen oder ohne konkrete Größenordnungsbehauptungen auf eine knappe Bemerkung zu offenen Verschärfungen reduziert werden.
+* Die neue Aussage unter Tabelle 1 (S. 14), dass $9\Delta_q^2 > q^3$ bereits für alle ungeraden $q \ge 65$ (sowie $3 \le q \le 21$ und $q = 33$) gilt, stützt sich für $q \in \{65, 67, 69, 73, 75, 77, 79\}$ auf nicht im Manuskript abgedruckte Zeilen der externen CSV-Datei. Da es nur wenige Ordnungen betrifft, sollten entweder die Zeilen für $q = 33$ und $65 \le q \le 79$ in Tabelle 1 aufgenommen oder der Satz klar als ergänzender Verweis auf das Datenset formuliert werden.
+
+
+4. **Abschnitt 1 (S. 2) und Schlussabschnitte (S. 21) – Schwere: REDAKTIONELL (falsch / Geschmack).**
+* S. 2 verweist noch auf *"Section 9 specifies the scope of the formalization and the extensive use of AI in this work"*; die KI-Nutzung steht jedoch nicht mehr in Section 9, sondern im separaten Abschnitt *Declaration of Generative AI Use*.
+* Auf S. 21 gehören Preprint-Formulierungen wie *"The manuscript has not yet undergone independent human mathematical peer review"* und *"intended for archival deposit on Zenodo"* vor einer Zeitschrifteneinreichung entfernt; statt bloßer GitHub-Commits sollte das Zenodo-Archiv vor der finalen Fassung mit festem DOI vorliegen.
+
+
+5. **Abschnitt 8, Proposition 2, S. 16–20 – Schwere: REDAKTIONELL (unklar / Notation).**
+* Dreifache Symbolüberladung von $j$: Spaltenindex ($i, j$ auf S. 16), Anzahl der Richtungen ($j = \vert{}\mathcal{D}\vert{} = \binom{q+1}{2}$ ab S. 17) und Polynomgrad in $X_1$ (S. 20). Zudem kollidieren $A$ (Adjazenzmatrix auf S. 17 vs. Kopplungskonstante in Abschn. 3–6) und $m = \deg G$ (S. 20 vs. $m_J$ in Abschn. 2–6).
+* Auf S. 17 sollte kurz vermerkt werden, dass der Cayley-Graph ungerichtet ist (da $\mathfrak{d} \setminus \{0\}$ symmetrisch ist) und $A$ auf $\mathbb{C}^{\mathcal{X}}$ wirkt; auf S. 20, dass wegen $n_\sigma > 0$ notwendig $m = \deg G \ge 1$ gilt.
+
+
+6. **Abschnitt 3 (Remark, S. 4), Abschnitt 7 (S. 14) und Abschnitt 8 (S. 14) – Schwere: REDAKTIONELL (unklar / Geschmack).**
+* S. 4 (Remark nach Lemma 1): Bei $h \ge 4$ kurz die triviale linke Abschätzung $(q+1-h)\mathbf{1}_{h\text{ odd}} \le q - 3 < q \le \text{RHS}$ ergänzen, damit der Schluss unmittelbar dasteht.
+* S. 14 (unter Tabelle 1): Fehlende schließende Klammer `)` nach `remaining orders.` korrigieren.
+* S. 14 (vor Proposition 1): Die interne Tool-Formulierung *"also recorded as a `builds_on` dependency in `ca-tools`"* streichen oder in normale Fachprosa übersetzen.
+
+
+
+
+
+---
+
+### Kurzfazit
+
+Das Manuskript hat den Sprung vom Arbeitsentwurf zu einer **einreichungsfähigen Zeitschriftenarbeit** geschafft. Nach Korrektur der Ziffernfehler in Theorem C, der Bereinigung des $10^6+1$-Relikts in *Scope*, der Straffung der unbelegten GitHub-Voruntersuchungen sowie der wenigen verbleibenden Notations- und Querverweis-Kleinigkeiten sehe ich aus Gutachtersicht keinen Grund mehr gegen eine Veröffentlichung in *Designs, Codes and Cryptography* oder *J. Combin. Des.* (vorbehaltlich einer abschließenden Prioritätsprüfung durch Fachgutachter aus dem Umfeld von Gardiner [4] und Colbourn et al. [2]).
+### Gegenlese Claude (zweite Lesung)
+
+Urteil „kleine Revision“, kein FATAL. Umgesetzt in PR „F2b“:
+
+| Nr. | Urteil | Umsetzung |
+|---|---|---|
+| 1 Ziffernfehler | **nicht im Quelltext:** `1668.222856`, `400000000/100000401`, `40000000000`, `47775744000` stehen im `.tex` richtig; Lesefehler aus dem PDF | – |
+| 2 Scope `10⁶+1`-Rest | angenommen | Wortzahl jetzt: `q = 3`: `60 > 48`; ungerade `q ≥ 5`: `3 ≤ L₀ ≤ k−3` und `q·C(k,3) > N` (gerechnet bis 200001, darüber offensichtlich) |
+| 3 GitHub-Voruntersuchungen; Satz „ab 65“ | angenommen | drei Relaxationen und Kopplungsaussage gestrichen, ein Satz „not analysed here“; Tabelle 1 um `q = 33, 65, 67, 69, 73, 75, 77, 79` ergänzt (Werte aus `data/r1_untergrenzen.csv`) |
+| 4 Verweis §9 / Preprint-Sätze | Verweis korrigiert; „no peer review“ und Zenodo-Satz **bleiben** für die Zenodo-Fassung (Entscheidung E4/E5: Limitationen offen) | vor einer Zeitschrift streichen |
+| 5 Notation Prop. 2 | angenommen | `ȷ → 𝔍`, Adjazenz `𝖬`, `deg G = ℓ ≥ 1`, Gradindex `t`; Graph ungerichtet, `𝖬` auf `ℂ^𝒳` |
+| 6 Remark, Klammer, `builds_on` | Remark und `builds_on` angenommen; Klammer ist im Quelltext geschlossen | – |

@@ -113,7 +113,7 @@ constructions retaining a complete Reed--Solomon core.
 The main lower bound, its higher-strength corollary and a root-free
 version of the asymptotic bound are formalized in Lean~4 with Mathlib
 \cite{LeanRepo}. Section~\ref{sec:limitations} specifies the scope
-of the formalization and the extensive use of AI in this work.
+of the formalization; the use of AI is declared at the end.
 
 \section{Excess calculus}
 \label{sec:excess}
@@ -247,7 +247,8 @@ Indeed, for integer $0\le h\le q+1$,
  (q+1-h)\mathbf1_{h\text{ odd}}
  \le (4q-2)\binom h3+q(2h-h^2).
 \]
-This is an equality for $h=0,1,2,3$; for $h\ge4$ the
+This is an equality for $h=0,1,2,3$; for $h\ge4$ the left-hand side
+is at most $q-3$ and the
 right-hand side is
 $h(h-2)((4q-2)(h-1)/6-q)\ge q$.
 Summing and using $\sum_B(2h_B-h_B^2)\le D_\sigma$
@@ -924,16 +925,14 @@ for every odd $q\ge3$.
 
 \noindent\emph{Scope.} The witness is not a covering array: even its first
 type has $q\binom{k}{L_0}(q-1)_{k-L_0}>N$ words of positive weight
-(checked for all odd $q\le10^6+1$; beyond, $q\binom k3>N$ suffices). The model allows fractional weights and does not require common
+(for $q=3$ this is $60>48$; for odd $q\ge5$ one has $3\le L_0\le k-3$
+and $q\binom k3>N$). The model allows fractional weights and does not require common
 realization of comparison rows across triples (in particular on four or more
 columns). It excludes an $\omega(q^{3/2})$ lower bound from these
 model conditions alone, not from all possible methods. It gives no
-upper bound of this order for actual covering arrays. Three further relaxations are the subject of preliminary investigations
-reported in \cite{DataRepo}, not proved here. These suggest fractional
-points with $d=O(q)$ for a symmetric pair measure with local four-column
-cover constraints and lifted parity alone, order $q$ for averaged
-coupling in a Delsarte distance-distribution program, and order
-$q^{3/2}$ when the distance distribution is conditioned on row profiles.
+upper bound of this order for actual covering arrays. Stronger relaxations, for instance with
+joint realization of comparison rows or distance-distribution
+constraints, are not analysed here.
 
 The one-block witness fails a purity condition for integral
 realizations of its cell masses. To see the condition, let $r$ be
@@ -959,10 +958,7 @@ A different strengthening is the cut-wise form
  \qquad(\text{every column } j)
 \]
 of the coupling, which holds for every covering array before the bound by
-$H$. In a preliminary investigation \cite{DataRepo} (not proved
-here) the weighted one-block distribution satisfies this cut-wise
-inequality for large $q$; the condition rules out other profile-level
-witnesses.
+$H$.
 Whether these conditions raise the exponent above $3/2$ remains open.
 % Beleg C (core steps checked by Claude): docs/fernziel/openrouter/ASTRA_R1_{A,C,D}_2026-12-07.md;
 % R1_ASTRA_A_GEGENLESE_CLAUDE.md, R1_ASTRA_CD_GEGENLESE_CLAUDE.md.
@@ -1115,8 +1111,16 @@ $q$ & Thm.~D & Bruck--Ryser & Ineq.~\eqref{eq:r1-k4-affine} & Maximum & CKRS\\\h
 23  &35&--&32&35&12\\
 25  &41&--&37&41&12\\\hline
 31  &47&--&53&53&12\\
+33  &53&66&58&66&12\\
 51  &77&--&119&119&12\\
+65  &101&--&175&175&12\\
+67  &101&--&183&183&12\\
+69  &107&138&192&192&12\\
 71  &107&--&201&201&12\\
+73  &113&--&210&210&12\\
+75  &113&--&220&220&12\\
+77  &119&154&229&229&12\\
+79  &119&--&238&238&12\\
 81  &125&--&248&248&12\\
 101 &155&--&351&351&12
 \end{tabular}
@@ -1124,9 +1128,10 @@ $q$ & Thm.~D & Bruck--Ryser & Ineq.~\eqref{eq:r1-k4-affine} & Maximum & CKRS\\\h
 
 The exact chain, together with the geometric bounds for small orders,
 gives $9\Delta_q^2>q^3$ for every odd $q\ge65$ (and for odd
-$3\le q\le21$ and $q=33$): see the \texttt{max} column of
-\path{data/r1_untergrenzen.csv} for $7\le q\le101$, the CKRS bounds
-for $q=3,5$, and Theorem~A for the remaining orders.
+$3\le q\le21$ and $q=33$): see Table~\ref{tab:bounds}, which lists all
+orders $q=33$ and $65\le q\le81$, the CKRS bounds for $q=3,5$, and
+Theorem~A for $q\ge81$. The full dataset is in
+\path{data/r1_untergrenzen.csv}.
 
 The full dataset covers all 48 odd orders from 7 to 101. For
 $q=7,9,\ldots,25$ the CKRS comparison is also the R15 entry in the
@@ -1169,9 +1174,8 @@ claim. It applies whether or not $q$ is a prime power.
 % No novelty claim for the construction or the underlying lift.
 
 For square prime powers, the project construction LIN-2D
-gives the following upper bound. We use the coset lift
-recorded in \cite{DataRepo}, also recorded as a
-\texttt{builds\_on} dependency in ca-tools.
+gives the following upper bound. It uses a coset lift of
+quadratic polynomials, recorded in \cite{DataRepo}.
 We make no priority claim for this construction.
 
 \begin{proposition}[Square prime powers]
@@ -1428,7 +1432,7 @@ Write
 \[
   \mathcal D=\{\mathcal D_{ij}:i<j\},
   \qquad
-  \jmath=|\mathcal D|=\binom{q+1}{2}.
+  \mathfrak J=|\mathcal D|=\binom{q+1}{2}.
 \]
 Two distinct core words agree in exactly two old
 columns if and only if their difference belongs
@@ -1442,7 +1446,7 @@ connection set
 \]
 It is regular of degree
 \[
-  \kappa=(q-1)\jmath=\frac{q^3-q}{2}.
+  \kappa=(q-1)\mathfrak J=\frac{q^3-q}{2}.
 \]
 
 \emph{The spectrum.}
@@ -1458,8 +1462,9 @@ $u\mapsto(\theta-\theta')\cdot u$ is surjective,
 and the sum of a nontrivial additive character
 over $\mathbb F$ is zero.
 
-Each character is an eigenvector of the adjacency
-matrix $\mathsf A$.
+The graph is undirected, since each $\mathfrak d\setminus\{0\}$ is
+symmetric. Each character is an eigenvector of its adjacency
+matrix $\mathsf M$, acting on $\mathbb C^{\mathcal X}$.
 For any one-dimensional subspace
 $\mathfrak d\in\mathcal D$, its contribution
 to the eigenvalue is
@@ -1479,7 +1484,7 @@ product with $\theta$ is bijective.
 Consequently the eigenvalue corresponding to
 $\chi_\theta$ is
 \[
-  \lambda_\theta=q\nu_\theta-\jmath,
+  \lambda_\theta=q\nu_\theta-\mathfrak J,
   \qquad
   \nu_\theta=
     \#\{\mathfrak d\in\mathcal D:
@@ -1530,7 +1535,7 @@ It follows that
   \nu_\theta\ge\frac{q-1}{2},
   \qquad
   \lambda_\theta
-    \ge q\frac{q-1}{2}-\jmath=-q.
+    \ge q\frac{q-1}{2}-\mathfrak J=-q.
 \]
 Equality is attained at $[0:1:0]$, which lies on
 the tangents at zero and infinity.
@@ -1552,7 +1557,7 @@ Since
 \[
   \|z_{\mathcal Y}\|^2=n-\frac{n^2}{q^3},
   \qquad
-  \mathsf A\mathbf 1=\kappa\mathbf 1,
+  \mathsf M\mathbf 1=\kappa\mathbf 1,
 \]
 the least-eigenvalue bound gives
 \begin{equation}
@@ -1633,7 +1638,7 @@ then
 Here zero multiplicities contribute zero.
 
 Every monochromatic edge belongs to exactly one
-of the lines in exactly one of the $\jmath$
+of the lines in exactly one of the $\mathfrak J$
 directions.
 Writing
 \[
@@ -1650,15 +1655,15 @@ triple in the projection onto the corresponding
 two old columns and the additional column.
 A correction row can supply at most one missing
 triple for each old column pair, hence at most
-$\jmath$ missing triples in total.
+$\mathfrak J$ missing triples in total.
 Therefore
 \[
-  \mathfrak h\le\jmath d.
+  \mathfrak h\le\mathfrak J d.
 \]
 Combining the inequalities proves
 \[
-  d\ge \frac{\mathfrak h}{\jmath}
-    \ge\frac{2\mathcal E_{\rm tot}}{q\jmath}
+  d\ge \frac{\mathfrak h}{\mathfrak J}
+    \ge\frac{2\mathcal E_{\rm tot}}{q\mathfrak J}
     \ge\frac{q(q-1)^2}{q+1},
 \]
 which is \eqref{eq:rs-core-finite}.
@@ -1793,22 +1798,23 @@ Together with $n_\sigma=(1+o(1))q^2$, this yields
 and in particular $\ell_q<q$ for all sufficiently
 large $q$.
 
-Let $m=\deg G$ and let $G_m$ be its nonzero
+Let $\ell=\deg G$; since $G$ vanishes on the nonempty set
+$\mathcal X_\sigma$, $\ell\ge1$. Let $G_\ell$ be its nonzero
 highest-degree homogeneous part.
 For a nonzero vector $w$ in a direction
-$\mathfrak d$, the coefficient of $T^m$ in
+$\mathfrak d$, the coefficient of $T^\ell$ in
 \[
   G(u+Tw)
 \]
-is $G_m(w)$, independently of the point $u$.
-If $G_m(w)\ne0$, the restriction of $G$ to
+is $G_\ell(w)$, independently of the point $u$.
+If $G_\ell(w)\ne0$, the restriction of $G$ to
 any affine line parallel to $\mathfrak d$
 is a nonzero univariate polynomial of degree
-$m$. It has at most $m$ roots.
+$\ell$. It has at most $\ell$ roots.
 Thus
 \[
-  M_{\mathfrak d}\le m\le\ell_q
-  \qquad\text{if }G_m(w)\ne0.
+  M_{\mathfrak d}\le \ell\le\ell_q
+  \qquad\text{if }G_\ell(w)\ne0.
 \]
 For the remaining directions we use the trivial
 bound $M_{\mathfrak d}\le q$.
@@ -1817,28 +1823,28 @@ We bound the number of exceptional directions
 in the entire projective plane.
 In the affine chart $X_2=1$, the polynomial
 \[
-  g(X_0,X_1)=G_m(X_0,X_1,1)
+  g(X_0,X_1)=G_\ell(X_0,X_1,1)
 \]
 is nonzero: homogeneity implies that distinct
-monomials of $G_m$ give distinct monomials
+monomials of $G_\ell$ give distinct monomials
 after dehomogenization.
-It has total degree at most $m\le\ell_q<q$.
+It has total degree at most $\ell\le\ell_q<q$.
 
 For completeness, write $g$ as a polynomial
-of degree $j$ in $X_1$. Its nonzero leading
+of degree $t$ in $X_1$. Its nonzero leading
 coefficient is a polynomial in $X_0$ of degree
-at most $m-j$.
-For at most $m-j$ values of $X_0$ this leading
+at most $\ell-t$.
+For at most $\ell-t$ values of $X_0$ this leading
 coefficient vanishes, and for every other value
-there are at most $j$ roots in $X_1$.
+there are at most $t$ roots in $X_1$.
 The number of zeros of $g$ in $\mathbb F^2$
 is thus at most
 \[
-  (m-j)q+jq=mq\le\ell_q q.
+  (\ell-t)q+tq=\ell q\le\ell_q q.
 \]
 Since the line at infinity has $q+1$ points,
 the number of projective directions on which
-$G_m$ vanishes is at most
+$G_\ell$ vanishes is at most
 \[
   \ell_q q+q+1.
 \]
@@ -1850,12 +1856,12 @@ We conclude that
 \label{eq:rs-sum-occupancy}
   \begin{aligned}
   \sum_{\mathfrak d\in\mathcal D}M_{\mathfrak d}
-    &\le \jmath\ell_q
+    &\le \mathfrak J\ell_q
            +q(\ell_q q+q+1)\\
     &\le(3/2+o(1))q^2\ell_q,
   \end{aligned}
 \end{equation}
-using $\jmath=q(q+1)/2$ and $\ell_q\to\infty$.
+using $\mathfrak J=q(q+1)/2$ and $\ell_q\to\infty$.
 
 \emph{Asymptotic conclusion.}
 Combining \eqref{eq:rs-edge-occupancy},
