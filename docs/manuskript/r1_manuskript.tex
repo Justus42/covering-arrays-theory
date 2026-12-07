@@ -591,6 +591,16 @@ and the related results of Csajb\'ok \cite{Csajbok} and
 Ball--Csajb\'ok \cite{BallCsajbok}, use the field geometry. In
 particular the BBFT bound $o\ge3(q+1)/2$ for $q\ge7$ cannot simply
 be inserted for an arbitrary plane in the proof above.
+
+\begin{remark}[Order seven]
+Every projective plane of order $7$ is Desarguesian \cite{Hall57,Hall57c}.
+For $q=7$ the plane in the proof of Theorem~D is therefore
+$\mathrm{PG}(2,7)$, and \cite[Theorem~6]{BBFT} gives $o\ge3(q+1)/2=12$
+odd secants, hence $T(X)\ge3$ by $o\le4T(X)$. The proof of Theorem~D with
+$L=3$ yields $d\ge\min\{14,\lceil294\cdot3/53\rceil\}=14$, so
+$\Delta_7\ge14$, i.e.\ $\CAN(3,9,7)\ge357$.
+\end{remark}
+% Beleg B: Hall 1953 (uniqueness, order 7, metadata checked); BBFT Thm. 6 (arXiv version checked); arithmetic by Claude.
 % Literature: BBFT full text checked in project; Csajbok and Ball--Csajbok
 % cited from novelty review, not independently read here.
 
@@ -617,11 +627,11 @@ numerical table has been checked by Lean.
 
 \begin{table}[htbp]
 \centering
-\caption{Lower bounds on $\Delta_q$; a dash denotes an inapplicable S2 bound.}
+\caption{Lower bounds on $\Delta_q$; a dash denotes an inapplicable S2 bound. $^{*}$By the remark on order seven.}
 \label{tab:bounds}
 \begin{tabular}{r|rrrr|r}
 $q$ & S1 & S2 & S5 & Maximum & CKRS\\\hline
-7   &11&--&4&11&11\\
+7   &11&--&4&14$^{*}$&11\\
 9   &17&--&6&17&11\\
 11  &17&--&9&17&12\\
 13  &23&--&12&23&12\\
@@ -754,9 +764,9 @@ as stated and applied in CKRS, without a separate reading of
 \cite{Furedi}. Theorem~6 of BBFT and its Desarguesian setting were
 checked against the arXiv version. Other works have in part been consulted only via
 abstracts, excerpts or secondary sources. The original Tang--Woo
-(1983), Tang--Chen (1984b) and Akers (1987) were not obtained; the
-introduction and outlook of Bai (2026, Zenodo 23787051) require further
-checking for lower bounds. The Csajb\'ok and Ball--Csajb\'ok references,
+(1983), Tang--Chen (1984b) and Akers (1987) were not obtained; Bai (2026, Zenodo 23787051) states optimality only within his
+colouring model (Prop.~4.1, Prop.~5.4), not a general lower bound;
+his text was read in the project except for some later sections. The Csajb\'ok and Ball--Csajb\'ok references,
 SMM and Fan are included as context on the basis of the documented
 comparison, without claiming a fresh full-text reading. We do not
 claim exhaustive priority verification. There has been no independent
@@ -790,6 +800,10 @@ and classification, \emph{Discrete Appl. Math.} \textbf{158} (2010),
 2-cover, \emph{Discrete Math.} \textbf{74} (1989), 321--324.
 % Literature entries below are intentionally provisional where the review
 % gives only author/year or arXiv identifier; verify metadata before deposit.
+\bibitem{Hall57} M. Hall, Jr., Uniqueness of the projective plane with 57
+points, \emph{Proc. Amer. Math. Soc.} \textbf{4} (1953), 912--916.
+\bibitem{Hall57c} M. Hall, Jr., Correction to ``Uniqueness of the projective
+plane with 57 points'', \emph{Proc. Amer. Math. Soc.} \textbf{5} (1954), 994--997.
 \bibitem{SMM} B. Stevens, L. Moura and E. Mendelsohn, Lower bounds for
 transversal covers, \emph{Des. Codes Cryptogr.} \textbf{15} (1998), 279--299.
 % Metadata from the literature comparison; full text not read.
