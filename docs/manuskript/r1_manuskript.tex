@@ -485,16 +485,27 @@ weights. The model allows fractional weights and does not require common
 realization of comparison rows across triples (in particular on four or more
 columns). It excludes an $\omega(q^{3/2})$ lower bound from these
 model conditions alone, not from all possible methods. It gives no
-upper bound of this order for actual covering arrays. A natural convex lift that
-forces common comparison rows across triples (a symmetric pair measure
-with all local four-column cover constraints and the lifted parity
-inequality) still admits fractional points with $d=O(q)$ when used on
-its own \cite{DataRepo}; any gain beyond $3/2$ would therefore have to
-come from integrality of row profiles rather than from convex
-four-column consistency. Whether such constraints raise the exponent
-remains open.
-% Beleg C/B: Astra 07.12. (docs/fernziel/openrouter/ASTRA_R1_A_2026-12-07.md),
-% core steps checked by Claude; see R1_ASTRA_A_GEGENLESE_CLAUDE.md.
+upper bound of this order for actual covering arrays. Three further relaxations were examined \cite{DataRepo}. A convex lift
+that forces common comparison rows across triples (a symmetric pair
+measure with all local four-column cover constraints and the lifted
+parity inequality) admits fractional points with $d=O(q)$ when used on
+its own. Averaging the coupling over a Delsarte linear program on the
+distance distribution gives exactly order $q$, and conditioning the
+distance distribution on the row profiles gives exactly order $q^{3/2}$.
+On the other hand, the one-block witness violates two necessary
+conditions that use joint realization of comparison rows together with
+integral profiles: for a column $j$ in which $r$ has a singleton symbol,
+the comparison rows agreeing with $r$ only in $j$ would have to be
+copies of a constant word; and the cut-wise form
+\[
+ \sum_{s:\,s_j\ne r_j}\binom{a(r,s)}3+\frac{S(r)}2\ \ge\ A
+ \qquad(\text{every column } j)
+\]
+of the coupling, which holds for every covering array before the bound by
+$H$, can fail for profile-level witnesses. Whether such conditions raise
+the exponent above $3/2$ remains open.
+% Beleg C (core steps checked by Claude): docs/fernziel/openrouter/ASTRA_R1_{A,C,D}_2026-12-07.md;
+% R1_ASTRA_A_GEGENLESE_CLAUDE.md, R1_ASTRA_CD_GEGENLESE_CLAUDE.md.
 
 \section{Small orders}
 \label{sec:small}
