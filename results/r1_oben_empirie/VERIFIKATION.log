@@ -1,0 +1,56 @@
+# R1-OBEN-EMPIRIE verification log
+repo_commit 84417e45beeb911648fc28d97828c8916c4b6d58
+fusion.py sha256 e83f46cad697f934fc58756872a4c1bae5abd263711223c086e99920e34f795e
+verifiers/ca_verify.c: OK
+verifiers/verify_independent.py: OK
+verifiers/test_verifiers.py: OK
+host 4 threads,  Intel(R) Xeon(R) Processor @ 2.30GHz
+q=7 Q=8 k=9 N=511 Delta=168
+== CA_511_3_9_7.txt  sha256 8dfd7379b024f5b2904119dea842801b7b82199258cd7d5b9d95b2f7ec155578
+start 2026-12-07T05:25:08Z ./verifiers/ca_verify CA_511_3_9_7.txt 3 7
+VERIFIED: CA(N=511; t=3, k=9, v=7) - all 84 column sets fully cover all 343 tuples
+exit 0 .004807906 s
+start 2026-12-07T05:25:08Z python3 verifiers/verify_independent.py CA_511_3_9_7.txt 3 7 -n 511 -k 9
+VERIFIED: CA(N=511; t=3, k=9, v=7) - all 84 column sets cover all 343 tuples (28812 total interactions) [elapsed: 0.0066s]
+exit 0 .036971209 s
+q=15 Q=16 k=17 N=4095 Delta=720
+== CA_4095_3_17_15.txt  sha256 007bf69a32fd8d116d3a22da0db16e02a846e98af5a67975ccd107637d047b5f
+start 2026-12-07T05:25:09Z ./verifiers/ca_verify CA_4095_3_17_15.txt 3 15
+VERIFIED: CA(N=4095; t=3, k=17, v=15) - all 680 column sets fully cover all 3375 tuples
+exit 0 .009350732 s
+start 2026-12-07T05:25:09Z python3 verifiers/verify_independent.py CA_4095_3_17_15.txt 3 15 -n 4095 -k 17
+VERIFIED: CA(N=4095; t=3, k=17, v=15) - all 680 column sets cover all 3375 tuples (2295000 total interactions) [elapsed: 0.1782s]
+exit 0 .209160640 s
+q=27 Q=29 k=29 N=24387 Delta=4704
+== CA_24387_3_29_27.txt  sha256 587bb18ab03815002119e9a9ceead9de25369092046b02bfec8d779bf7b54e74
+start 2026-12-07T05:25:09Z ./verifiers/ca_verify CA_24387_3_29_27.txt 3 27
+VERIFIED: CA(N=24387; t=3, k=29, v=27) - all 3654 column sets fully cover all 19683 tuples
+exit 0 .040803559 s
+start 2026-12-07T05:25:09Z python3 verifiers/verify_independent.py CA_24387_3_29_27.txt 3 27 -n 24387 -k 29
+VERIFIED: CA(N=24387; t=3, k=29, v=27) - all 3654 column sets cover all 19683 tuples (71921682 total interactions) [elapsed: 15.6062s]
+exit 0 15.637988988 s
+-- negative control: last row removed (N=24386)
+ca_verify exit 1
+verify_independent exit 1
+q=29 Q=31 k=31 N=29789 Delta=5400
+== CA_29789_3_31_29.txt  sha256 63a3a320b3297512bfb598fcae0b0286971835fa3662b19772336d41fbe0ade8
+start 2026-12-07T05:25:44Z ./verifiers/ca_verify CA_29789_3_31_29.txt 3 29
+VERIFIED: CA(N=29789; t=3, k=31, v=29) - all 4495 column sets fully cover all 24389 tuples
+exit 0 .061310105 s
+start 2026-12-07T05:25:44Z python3 verifiers/verify_independent.py CA_29789_3_31_29.txt 3 29 -n 29789 -k 31
+VERIFIED: CA(N=29789; t=3, k=31, v=29) - all 4495 column sets cover all 24389 tuples (109628555 total interactions) [elapsed: 25.6537s]
+exit 0 25.691692949 s
+-- negative control: last row removed (N=29788)
+ca_verify exit 1
+verify_independent exit 1
+q=31 Q=32 k=33 N=32767 Delta=2976
+== CA_32767_3_33_31.txt  sha256 7f0869e97d00d564ce5d7afc6b3db504c5abc892da03ffb8a03c53d4316db7a3
+start 2026-12-07T05:26:38Z ./verifiers/ca_verify CA_32767_3_33_31.txt 3 31
+VERIFIED: CA(N=32767; t=3, k=33, v=31) - all 5456 column sets fully cover all 29791 tuples
+exit 0 .080682019 s
+start 2026-12-07T05:26:38Z python3 verifiers/verify_independent.py CA_32767_3_33_31.txt 3 31 -n 32767 -k 33
+VERIFIED: CA(N=32767; t=3, k=33, v=31) - all 5456 column sets cover all 29791 tuples (162539696 total interactions) [elapsed: 38.2881s]
+exit 0 38.322487400 s
+-- negative control: last row removed (N=32766)
+ca_verify exit 1
+verify_independent exit 1

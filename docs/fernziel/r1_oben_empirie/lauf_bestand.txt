@@ -1,0 +1,40 @@
+q | N | k_quelle | Delta | familie | belegart | quelle | d_unten | Delta_q2 | Delta_q15 | d_unten_q15
+3 | 33 | 6 | 6 | NRB (Chateauneuf-Kreher) | A (Tabelle) | ca-tools ca_frame.csv t3-v3-k6-1 | 6 | 0.667 | 1.155 | 1.155 | MR:  
+5 | 165 | 8 | 40 | Suche | A (Tabelle) | ca-tools ca_frame.csv t3-v5-k8-1 | 10 | 1.600 | 3.578 | 0.894 | MR: 45 0.360
+7 | 470 | 9 | 127 | Suche | A (Tabelle) | ca-tools ca_frame.csv t3-v7-k9-3 | 11 | 2.592 | 6.857 | 0.594 | MR: 133 0.388
+9 | 945 | 11 | 216 | LIN-2D | A (Tabelle) | ca-tools ca_frame.csv t3-v9-k11-6 | 17 | 2.667 | 8.000 | 0.630 | MR: 243 0.333
+11 | 1870 | 13 | 539 | Coset-Lift M(R) | A (Tabelle) | ca-tools ca_frame.csv t3-v11-k13-4 | 17 | 4.455 | 14.774 | 0.466 | MR: 539 0.405
+13 | 3094 | 15 | 897 | Coset-Lift M(R) | A (Tabelle) | ca-tools ca_frame.csv t3-v13-k15-4 | 23 | 5.308 | 19.137 | 0.491 | MR: 897 0.408
+15 | 4087 | 18 | 712 | Fusion | A (Tabelle) | ca-tools ca_frame.csv t3-v15-k18-1 | 23 | 3.164 | 12.256 | 0.396 | MR:  
+17 | 6778 | 19 | 1865 | Fusion | A (Tabelle) | ca-tools ca_frame.csv t3-v17-k19-1 | 29 | 6.453 | 26.608 | 0.414 | MR: 2091 0.426
+19 | 9747 | 21 | 2888 | Coset-Lift M(R) | A (Tabelle) | ca-tools ca_frame.csv t3-v19-k21-4 | 29 | 8.000 | 34.871 | 0.350 | MR: 2888 0.421
+21 | 12117 | 23 | 2856 | Fusion | A (Tabelle) | ca-tools ca_frame.csv t3-v21-k23-1 | 42 | 6.476 | 29.678 | 0.436 | MR:  
+23 | 15584 | 26 | 3417 | Fusion | A (Tabelle) | ca-tools ca_frame.csv t3-v23-k26-2 | 35 | 6.459 | 30.978 | 0.317 | MR: 4991 0.410
+25 | 18625 | 27 | 3000 | LIN-2D | A (Tabelle) | ca-tools ca_frame.csv t3-v25-k27-1 | 41 | 4.800 | 24.000 | 0.328 | MR: 4150 0.266
+27 | 24387 | 29 | 4704 | Fusion | A (beide Verifier, dieser Lauf) | scripts/r1_oben_empirie/fusion.py 27 29, sha256 587bb18ab0381500 | 42 | 6.453 | 33.529 | 0.299 | MR:  
+29 | 29789 | 31 | 5400 | Fusion | A (beide Verifier, dieser Lauf) | scripts/r1_oben_empirie/fusion.py 29 31, sha256 63a3a320b3297512 | 47 | 6.421 | 34.578 | 0.301 | MR: 10121 0.415
+31 | 32767 | 33 | 2976 | Fusion | A (beide Verifier, dieser Lauf) | scripts/r1_oben_empirie/fusion.py 31 32, sha256 7f0869e97d00d564 | 53 | 3.097 | 17.242 | 0.307 | MR: 12245 0.411
+
+fit: Delta ~ C q^e (least squares in log-log)
+alle q = 7..31: n=13 e=2.465 +- 0.207 C=1.271 q=[7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+alle q = 3..31: n=15 e=2.816 +- 0.146 C=0.4473 q=[3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+ohne Fusion, q = 7..31: n=6 e=2.709 +- 0.287 C=0.7074 q=[7, 9, 11, 13, 19, 25]
+nur Fusion, q = 15..31: n=7 e=2.127 +- 0.575 C=3.53 q=[15, 17, 21, 23, 27, 29, 31]
+Fusion-Teilfolge q = 2^h - 1 (7, 15, 31): n=3 e=2.121 +- 0.084 C=2.122 q=[7, 15, 31]
+nur Tabelle, q = 7..25: n=10 e=2.733 +- 0.215 C=0.6513 q=[7, 9, 11, 13, 15, 17, 19, 21, 23, 25]
+Untergrenze d(q), q = 7..31: n=13 e=0.987 +- 0.056 C=1.719 q=[7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31]
+eigene M(R) ohne LIN-2D, q = 11..31: n=8 e=2.905 +- 0.168 C=0.5205 q=[11, 13, 17, 19, 23, 25, 29, 31]
+
+fusion check: Delta / (Q^3 - q^3), Q = source alphabet
+  q=7 Q=8 Q^3-q^3=169 best=127 ratio=0.751
+  q=15 Q=16 Q^3-q^3=721 best=712 ratio=0.988
+  q=17 Q=19 Q^3-q^3=1946 best=1865 ratio=0.958
+  q=21 Q=23 Q^3-q^3=2906 best=2856 ratio=0.983
+  q=23 Q=25 Q^3-q^3=3458 best=3417 ratio=0.988
+  q=27 Q=29 Q^3-q^3=4706 best=4704 ratio=1.000
+  q=29 Q=31 Q^3-q^3=5402 best=5400 ratio=1.000
+  q=31 Q=32 Q^3-q^3=2977 best=2976 ratio=1.000
+local exponents along q = 2^h - 1:
+  7->15: 2.262
+  15->31: 1.970
+wrote ./data/r1_oben_empirie.csv

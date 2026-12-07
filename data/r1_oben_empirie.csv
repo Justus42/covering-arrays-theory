@@ -1,0 +1,16 @@
+q,N,k_quelle,Delta,familie,belegart,quelle,d_unten,Delta_q2,Delta_q15,d_unten_q15,Delta_MR_eigen,Delta_MR_q3,bauart
+3,33,6,6,NRB (Chateauneuf-Kreher),A (Tabelle),ca-tools ca_frame.csv t3-v3-k6-1,6,0.667,1.155,1.155,,,Chateauneuf-Kreher NRB
+5,165,8,40,Suche,A (Tabelle),ca-tools ca_frame.csv t3-v5-k8-1,10,1.600,3.578,0.894,45,0.360,"Column extension of CA(165; 3, 7, 5): the parent array held fixed, an eighth column found by focused tabu sear"
+7,470,9,127,Suche,A (Tabelle),ca-tools ca_frame.csv t3-v7-k9-3,11,2.592,6.857,0.594,133,0.388,"Row-deletion post-optimization by tabu search from Aaron Dwyer's CA_Database table array CA(472; 3, 9, 7) (CA_"
+9,945,11,216,LIN-2D,A (Tabelle),ca-tools ca_frame.csv t3-v9-k11-6,17,2.667,8.000,0.630,243,0.333,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(9) with a deterministic F_3-linear "
+11,1870,13,539,Coset-Lift M(R),A (Tabelle),ca-tools ca_frame.csv t3-v11-k13-4,17,4.455,14.774,0.466,539,0.405,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(11) deterministic lift from fixed R"
+13,3094,15,897,Coset-Lift M(R),A (Tabelle),ca-tools ca_frame.csv t3-v13-k15-4,23,5.308,19.137,0.491,897,0.408,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(13) deterministic lift from fixed R"
+15,4087,18,712,Fusion,A (Tabelle),ca-tools ca_frame.csv t3-v15-k18-1,23,3.164,12.256,0.396,,,orthogonal array fuse postop NCK
+17,6778,19,1865,Fusion,A (Tabelle),ca-tools ca_frame.csv t3-v17-k19-1,29,6.453,26.608,0.414,2091,0.426,orthogonal array fuse fuse postop NCK
+19,9747,21,2888,Coset-Lift M(R),A (Tabelle),ca-tools ca_frame.csv t3-v19-k21-4,29,8.000,34.871,0.350,2888,0.421,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(19) deterministic lift from fixed R"
+21,12117,23,2856,Fusion,A (Tabelle),ca-tools ca_frame.csv t3-v21-k23-1,42,6.476,29.678,0.436,,,orthogonal array fuse fuse postop NCK
+23,15584,26,3417,Fusion,A (Tabelle),ca-tools ca_frame.csv t3-v23-k26-2,35,6.459,30.978,0.317,4991,0.410,nonuniform symbol erasure and tuple reassignment on an ingredient
+25,18625,27,3000,LIN-2D,A (Tabelle),ca-tools ca_frame.csv t3-v25-k27-1,41,4.800,24.000,0.328,4150,0.266,"Coset-lift refinement of CKRS Lemma 3.3 over Bush OA(q^t; t, q+1, q) in GF(25) with a deterministic F_5-linear"
+27,24387,29,4704,Fusion,"A (beide Verifier, dieser Lauf)","scripts/r1_oben_empirie/fusion.py 27 29, sha256 587bb18ab0381500",42,6.453,33.529,0.299,,,"symbol fusion of OA(29^3; 3, 30, 29), this run"
+29,29789,31,5400,Fusion,"A (beide Verifier, dieser Lauf)","scripts/r1_oben_empirie/fusion.py 29 31, sha256 63a3a320b3297512",47,6.421,34.578,0.301,10121,0.415,"symbol fusion of OA(31^3; 3, 32, 31), this run"
+31,32767,33,2976,Fusion,"A (beide Verifier, dieser Lauf)","scripts/r1_oben_empirie/fusion.py 31 32, sha256 7f0869e97d00d564",53,3.097,17.242,0.307,12245,0.411,"symbol fusion of OA(32^3; 3, 34, 32), this run"
