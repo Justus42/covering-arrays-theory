@@ -1,4 +1,4 @@
-% INTERNAL DRAFT F1 (reviewed, editorial fixes by Claude) -- 7 December 2026.
+% INTERNAL DRAFT F1 (reviewed, editorial fixes by Claude) -- 7 December 2026; Theorem C threshold q>=3 (R1-SATZ-C-SCHWELLE).
 % Beleg A = Lean; B = independently read prose; numerical tables separately checked.
 \documentclass[10pt]{amsart}
 \usepackage{amsmath,amssymb,mathtools}
@@ -393,11 +393,11 @@ for the least nonnegative integer $d$ for which this relaxation is
 feasible.
 
 \medskip\noindent\textbf{Theorem C (profile method limit).}
-For odd $q\ge81$, $d_{\mathcal M}(q)>q^{3/2}/3$. For odd
-$q\ge1000001$,
+For every odd $q\ge3$,
 \[
- d_{\mathcal M}(q)\le q\lceil4\sqrt q\rceil=(4+o(1))q^{3/2}.
+ d_{\mathcal M}(q)\le q\lceil4\sqrt q\rceil=(4+o(1))q^{3/2},
 \]
+and for odd $q\ge81$ also $d_{\mathcal M}(q)>q^{3/2}/3$.
 Thus the exponent is exact for this model, with a gap between the
 constants $1/3$ and $4$.
 
@@ -424,6 +424,15 @@ where $L$ takes the values
  L_2=12\lfloor t\rfloor.
 \]
 For $t\ge1000$ these satisfy $3\le L_0<L_1<L_2\le k$ and $k-L_i\le q-1$.
+For odd $q\le10^6+1$ the existence of positive mixing probabilities
+below and the coupling inequality on every type were checked in exact
+rational arithmetic by two independent programs, with a third
+independent check in the review \cite{DataRepo}. The lengths above
+work for $q\ge131$ and $q=119$; for the remaining $63$ odd $q\le129$
+we take $L_0$ least with $m\binom{L_0}3+km/2\ge A$, $L_1=L_0+1$ and the
+least admissible $L_2$ (listed with the weights in \cite{DataRepo}).
+The cell masses, local dominance and budgets below use only
+$3\le L_i\le k$. The interval estimates that follow concern $t\ge1000$.
 Conditional on $L$, choose the repeated symbol, its positions and the
 injection of the remaining symbols uniformly. Seek mixing probabilities
 with factorial moments (write $(x)_j=x(x-1)\cdots(x-j+1)$)
@@ -470,18 +479,20 @@ have excesses $e_i=m$, $\delta_{ij}=m\mathbf1_{r_i=r_j}$ and
 $m_J=m\mathbf1_{r|_J\text{ constant}}$ on a word $r$.
 They satisfy local dominance and all mean budgets by the same cellwise
 counting as before, now with nonnegative word weights; the excesses
-are still integers. Finally $S=km$ and $H=m\binom L3$. On every type,
+are still integers. Finally $S=km$ and $H=m\binom L3$. For $t\ge1000$,
+on every type,
 \[
  H\ge \frac{4t}{6}(.74t)^3
    =\frac{50653}{187500}q^2>q^2/4>A.
 \]
-This supplies the coupling inequality independently of any counting
-of other rows. The induced profile distribution is feasible.
+For smaller $q$ the coupling is part of the exact check; its least
+reserve is $66339/65600$ at $q=81$. This supplies the coupling
+inequality independently of any counting of other rows. The induced profile distribution is feasible.
 \end{proof}
 
 \noindent\emph{Scope.} The witness is not a covering array: even its first
-type has at least $q\binom{k}{L_0}\ge q\binom{k}{3}>N$ positive word
-weights. The model allows fractional weights and does not require common
+type has $q\binom{k}{L_0}(q-1)_{k-L_0}>N$ words of positive weight
+(checked for all odd $q\le10^6+1$; beyond, $q\binom k3>N$ suffices). The model allows fractional weights and does not require common
 realization of comparison rows across triples (in particular on four or more
 columns). It excludes an $\omega(q^{3/2})$ lower bound from these
 model conditions alone, not from all possible methods. It gives no
@@ -753,8 +764,8 @@ successful build and axiom checks (run 47714264538, no \texttt{sorry},
 only the standard axioms \texttt{propext}, \texttt{Classical.choice}
 and \texttt{Quot.sound}). The proof of the relaxation witness, the
 geometric refinement, the upper constructions and core obstructions
-are prose results, not claimed Lean theorems. The finite table uses
-exact arithmetic and independent code as documented, rather than a
+are prose results, not claimed Lean theorems. The finite table and the finite range $q\le10^6+1$ of
+Theorem~C use exact arithmetic and independent code as documented, rather than a
 formal verification of the full CSV. The manuscript's prose and its
 alignment with the formal statements require independent review.
 
@@ -782,8 +793,9 @@ responsibility for deciding what to submit.
 
 \emph{Data and code availability.} The project repository
 \cite{DataRepo} contains the proof notes, review records, scripts in
-\path{scripts/r1_tabelle/} and machine-readable certificates in
-\path{data/r1_untergrenzen.csv}. The independent formalization
+\path{scripts/r1_tabelle/} and \path{scripts/r1_satz_c/}, and
+machine-readable certificates in \path{data/r1_untergrenzen.csv}
+and \path{data/r1_satz_c_zeugen.csv}. The independent formalization
 repository \cite{LeanRepo} contains the Lean sources and build
 reports. The intended manuscript archive is Zenodo; an archival DOI
 will be added upon deposit.
