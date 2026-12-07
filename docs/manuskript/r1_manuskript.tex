@@ -1917,23 +1917,24 @@ is still open in our investigation; we do not classify optimal arrays.
 
 \section{Formalization}
 \label{sec:limitations}
-The Lean repository \cite{LeanRepo}, at the commit specified in
-Data availability, contains the parity and coupling inequalities,
-truncation and budgets, large-term bound and finite theorem for
-$q\ge101$, and the threshold $81$, higher-strength corollary
-and root-free limit formulation. The latter three statements
-are \texttt{K4FinBound81}, \texttt{K4Corollary} and
-\texttt{K4LimitBound}, under \texttt{Can464.K4Rest}. The recorded
-build and axiom checks were successful, with no \texttt{sorry}
-and only the standard axioms \texttt{propext}, \texttt{Classical.choice}
-and \texttt{Quot.sound}.\footnote{Lean repository PRs 66, 67, 69 and 71;
-CI run 47714264538 for PR 71; Theorem~D: PRs 72 and 73, runs 36 and 38.}
-Theorem~D, its supplement for orders without a projective plane and
-the triple bound of Lemma~\ref{lem:triples} are formalized without
-hypotheses (\texttt{SatzDUnconditional}, \texttt{SatzDNoPlaneUnconditional},
-\texttt{triplesLemma} under \texttt{Can464.DSmall}); F\"uredi's theorem
+The Lean formalization \cite{LeanRepo}, project \path{bush-excess/}
+at the commit given under Data availability, contains, with these names:
+Lemma~\ref{lem:parity} (\texttt{parity\_lemma}, \texttt{coupling\_bound});
+Theorem~A (\texttt{theoremA\_finite}, and the root-free limit form
+\texttt{theoremA\_limit}); Corollary~B (\texttt{corollaryB}); the bound
+$T(X)\ge\lceil q/4\rceil$ of Lemma~\ref{lem:triples} (\texttt{triples\_lemma});
+Theorem~D and its supplement for orders without a projective plane
+(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). The two intermediate
+inequalities $o\le4T(X)$ and $q^2-1\le(4q-2)T(X)$ of Lemma~\ref{lem:triples}
+are not formalized separately. All statements are proved without
+additional hypotheses, using only the standard axioms \texttt{propext},
+\texttt{Classical.choice} and \texttt{Quot.sound}; F\"uredi's theorem
 enters through Gardiner's Lean formalization of Sane's proof
 \cite{Gardiner}, included with attribution under its MIT licence.
+The statements were compared line by line with this paper by a
+separate reviewer session.\footnote{Development history in
+\url{https://github.com/Justus42/open-conjecture-targets}, project
+\texttt{can-464}; review record \texttt{pruefvermerke/palomar-r1-pruefer.md}.}
 The relaxation witness, the sharper cut inequality, the upper
 constructions and the core obstructions are prose results, not
 claimed Lean theorems.
@@ -1955,10 +1956,10 @@ Because no human expert has checked the work, it was built with the
 following safeguards, all documented in the repositories
 \cite{DataRepo,LeanRepo}.
 \begin{enumerate}
-\item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B, Lemma~\ref{lem:triples}
- and Theorem~D are machine-checked in Lean~4 with Mathlib, using only
+\item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B, the bound of
+ Lemma~\ref{lem:triples} and Theorem~D are machine-checked in Lean~4 with Mathlib, using only
  the standard axioms; the formal statements were compared line by line
- with the statements in this paper.
+ with the statements in this paper by a separate reviewer session.
 \item Every finite computation (Table~\ref{tab:bounds}, the finite range
  of Theorem~C) was carried out in exact arithmetic by at least two
  independently written programs with identical output.
@@ -1982,8 +1983,8 @@ contains the proof notes, review records, scripts in
 machine-readable certificates in \path{data/r1_untergrenzen.csv}
 and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
 \cite{LeanRepo}, at commit
-\href{https://github.com/Justus42/open-conjecture-targets/tree/4538cc3c69e6e196268e7fcec87c71fe06c958cc}{\texttt{4538cc3}},
-contains the Lean sources and build reports.
+\href{https://github.com/Justus42/combinatorics-lean/tree/92bb182a51f05623ede19e8aa1e3afeb5aa9bd66/bush-excess}{\texttt{92bb182}},
+contains the Lean sources, build checks and Palomar metadata.
 The manuscript and associated materials are intended for archival
 deposit on Zenodo.
 % TODO: Zenodo deposit DOI; pin final data snapshot after assembling packages.
@@ -2111,7 +2112,7 @@ conjecture over $\mathbb F_q$ in odd characteristic,
 \href{https://arxiv.org/abs/2610.03740}{arXiv:2610.03740} (2026).
 \bibitem{DataRepo} Covering arrays theory, project repository,
 \url{https://github.com/Justus42/covering-arrays-theory}.
-\bibitem{LeanRepo} Open conjecture targets, \texttt{can-464},
-\url{https://github.com/Justus42/open-conjecture-targets}.
+\bibitem{LeanRepo} J. Jeserigk, Combinatorics in Lean, project \texttt{bush-excess},
+\url{https://github.com/Justus42/combinatorics-lean}.
 \end{thebibliography}
 \end{document}
