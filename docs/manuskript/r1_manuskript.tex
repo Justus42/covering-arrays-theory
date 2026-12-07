@@ -16,6 +16,9 @@
 \newcommand{\OA}{\operatorname{OA}}
 \title[Strength-three covering arrays beyond Bush]{A quantitative strengthening of Bush's bound for strength-three covering arrays}
 \author{Justus Jeserigk}
+\thanks{This work was carried out almost entirely by AI systems under the
+author's direction. The author is not a mathematician; see the
+declaration on AI use and verification at the end.}
 \address{ORCID: \href{https://orcid.org/0000-0002-4796-075X}{0000-0002-4796-075X}}
 \begin{document}
 \begin{abstract}
@@ -34,6 +37,10 @@ specified relaxation of the excess profiles (not for actual arrays),
 and, as an application of Gardiner's geometric lemma and the
 counting argument of Colbourn et al., improved finite lower bounds. Standard symbol fusion yields an
 upper bound of order $q^2$ along $q=2^h-1$, leaving an exponent gap.
+The work was produced by AI systems under the author's direction and
+checked by formal verification, independent computation and
+cross-review between systems; it has not been reviewed by a human
+expert.
 \end{abstract}
 \maketitle
 
@@ -1934,13 +1941,38 @@ The finite computations in Section~\ref{sec:small} and
 Theorem~C use exact arithmetic and independent code as documented,
 rather than formal verification of the full CSV.
 
-\section*{Declaration of generative AI use}
-This research and manuscript used extensive generative-AI assistance (Claude, ChatGPT and Gemini).
-Their roles included proof discovery, exposition, cross-checking,
-literature comparison and computational work.
-The author takes responsibility for the content of the manuscript.
-The manuscript has not yet undergone independent human mathematical
-peer review.
+\section*{Declaration of AI use and verification}
+The mathematical content of this paper (problem analysis, proofs,
+computations, the Lean formalization and the text) was produced by
+AI systems: Claude (Anthropic, including Claude Code for the Lean
+work), ChatGPT (OpenAI) and Gemini (Google). The author is not a
+mathematician and has not checked the proofs himself. He chose the
+problem, directed and coordinated the systems, decided which results
+to pursue and to publish, and takes responsibility for the
+publication.
+
+Because no human expert has checked the work, it was built with the
+following safeguards, all documented in the repositories
+\cite{DataRepo,LeanRepo}.
+\begin{enumerate}
+\item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B, Lemma~\ref{lem:triples}
+ and Theorem~D are machine-checked in Lean~4 with Mathlib, using only
+ the standard axioms; the formal statements were compared line by line
+ with the statements in this paper.
+\item Every finite computation (Table~\ref{tab:bounds}, the finite range
+ of Theorem~C) was carried out in exact arithmetic by at least two
+ independently written programs with identical output.
+\item Every prose proof was written by one system and read against by
+ another. The complete manuscript was read twice by a further system
+ acting as referee; no fatal objection remained.
+\item The literature and priority comparison was carried out by two
+ systems and checked against the original sources where these were
+ accessible. It located the prior work of Gardiner \cite{Gardiner}
+ used in Section~\ref{sec:small}.
+\end{enumerate}
+These measures reduce, but do not replace, review by an expert. The
+paper has not been peer reviewed. We offer it as a modest contribution
+and would be grateful for corrections.
 
 \section*{Data availability}
 The project repository \cite{DataRepo}, at commit
