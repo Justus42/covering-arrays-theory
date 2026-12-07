@@ -1923,11 +1923,15 @@ at the commit given under Data availability, contains, with these names:
 Lemma~\ref{lem:parity} (\texttt{parity\_lemma}, \texttt{coupling\_bound});
 Theorem~A (\texttt{theoremA\_finite}, and the root-free limit form
 \texttt{theoremA\_limit}); Corollary~B (\texttt{corollaryB});
-Lemma~\ref{lem:triples} in Gardiner's sharp form $q^2-1\le(4q-2)T(X)$
+Lemma~\ref{lem:triples} in Gardiner's strengthened form $q^2-1\le(4q-2)T(X)$
 (\texttt{triples\_parity\_bound}) and the bound $T(X)\ge\lceil q/4\rceil$
 (\texttt{triples\_lemma});
 Theorem~D and its supplement for orders without a projective plane
-(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). The inequality $o\le4T(X)$ of
+(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). Of these, the six statements of
+Lemma~\ref{lem:parity}, Theorem~A, Corollary~B and Theorem~D form the
+claim set compared for registration; the other three are formalized but
+not part of it, since Lemma~\ref{lem:triples} is due to Gardiner and the
+supplement follows from the argument of CKRS. The inequality $o\le4T(X)$ of
 Lemma~\ref{lem:triples}, used only in the remark on order seven, is not
 formalized. All statements are proved without
 additional hypotheses, using only the standard axioms \texttt{propext},
@@ -1987,7 +1991,7 @@ contains the proof notes, review records, scripts in
 machine-readable certificates in \path{data/r1_untergrenzen.csv}
 and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
 \cite{LeanRepo}, at commit
-\href{https://github.com/Justus42/combinatorics-lean/tree/85daee89d6887dd0a846002d13f83ae313b24484/bush-excess}{\texttt{85daee8}},
+\href{https://github.com/Justus42/combinatorics-lean/tree/3e8d85649d5f13d3ca94e57fca8abf6a0fdf27e8/bush-excess}{\texttt{3e8d856}},
 contains the Lean sources, build checks and Palomar metadata.
 The manuscript and associated materials are intended for archival
 deposit on Zenodo.
