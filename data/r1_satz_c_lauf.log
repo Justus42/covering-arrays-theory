@@ -1,0 +1,44 @@
+# R1-SATZ-C-SCHWELLE, massgeblicher Lauf
+# start 2026-12-07T06:45:18Z; Model name: Intel(R) Xeon(R) Processor @ 2.30GHz; nproc=4; Python 3.13.18
+# skripte: scripts/r1_satz_c/kontrolle.py=e7843d80fe4e93b6 scripts/r1_satz_c/zeuge_a.py=1588f1a79b609029 scripts/r1_satz_c/zeuge_b.py=375a2d4898be33ca scripts/r1_satz_c/lauf.sh=6ca48cc40c85172b 
+$ scripts/r1_satz_c/lauf.sh $OUT 3 1000001
+a1 zeuge_a.py 3 1000001 31.893859384 s
+a2 zeuge_a.py 3 1000001 29.415553168 s
+b1 zeuge_b.py 3 1000001 4.065423551 s
+b2 zeuge_b.py 3 1000001 4.878121370 s
+b47a62787bdd6760ddebd0ac73242c91be2b4f3c71c7569e5ff50383aae13d0a  a1.csv
+b47a62787bdd6760ddebd0ac73242c91be2b4f3c71c7569e5ff50383aae13d0a  a2.csv
+b47a62787bdd6760ddebd0ac73242c91be2b4f3c71c7569e5ff50383aae13d0a  b1.csv
+b47a62787bdd6760ddebd0ac73242c91be2b4f3c71c7569e5ff50383aae13d0a  b2.csv
+BYTEGLEICH 4/4
+$ python3 scripts/r1_satz_c/kontrolle.py $OUT/a1.csv
+(1) Stichproben (Momente, Gewichte, Kopplung, Budgets; 13 b-Werte je q)
+  q=3        frei     L=[3, 4, 5]        Kopplungsreserve(Typ0)=   18.375  OK []
+  q=5        frei     L=[3, 4, 7]        Kopplungsreserve(Typ0)=    8.438  OK []
+  q=7        frei     L=[3, 4, 8]        Kopplungsreserve(Typ0)=    5.882  OK []
+  q=9        frei     L=[3, 4, 9]        Kopplungsreserve(Typ0)=    4.388  OK []
+  q=11       frei     L=[3, 4, 10]       Kopplungsreserve(Typ0)=    3.850  OK []
+  q=17       frei     L=[3, 4, 13]       Kopplungsreserve(Typ0)=    2.634  OK []
+  q=25       frei     L=[3, 4, 15]       Kopplungsreserve(Typ0)=    1.936  OK []
+  q=49       frei     L=[3, 4, 22]       Kopplungsreserve(Typ0)=    1.262  OK []
+  q=81       frei     L=[4, 5, 30]       Kopplungsreserve(Typ0)=    1.011  OK []
+  q=119      standard L=[8, 20, 120]     Kopplungsreserve(Typ0)=    1.460  OK []
+  q=121      frei     L=[7, 8, 44]       Kopplungsreserve(Typ0)=    1.170  OK []
+  q=129      frei     L=[7, 8, 45]       Kopplungsreserve(Typ0)=    1.120  OK []
+  q=131      standard L=[8, 22, 132]     Kopplungsreserve(Typ0)=    1.324  OK []
+  q=1001     standard L=[23, 62, 372]    Kopplungsreserve(Typ0)=    1.153  OK []
+  q=10001    standard L=[75, 200, 1200]  Kopplungsreserve(Typ0)=    1.163  OK []
+  q=99999    standard L=[237, 632, 3792] Kopplungsreserve(Typ0)=    1.134  OK []
+  q=123457   standard L=[263, 702, 4212] Kopplungsreserve(Typ0)=    1.129  OK []
+  q=500001   standard L=[530, 1414, 8484] Kopplungsreserve(Typ0)=    1.128  OK []
+  q=999999   standard L=[749, 1998, 11988] Kopplungsreserve(Typ0)=    1.124  OK []
+  q=1000001  standard L=[750, 2000, 12000] Kopplungsreserve(Typ0)=    1.129  OK []
+(2) vollstaendige Aufzaehlung der Woerter
+  q=3: 93 Woerter, Zellmassen = Formel, Profile, Budgets, Kopplung: OK []
+  q=5: 8405 Woerter, Zellmassen = Formel, Profile, Budgets, Kopplung: OK []
+(3) Negativkontrolle: 10/10 gestoerte Faelle abgelehnt; Gegenprobe q=131 angenommen: True
+GESAMT: BESTANDEN
+exit=0 laufzeit 6.980383921 s
+# Auszug q<=10001 -> data/r1_satz_c_zeugen.csv: 5001 Zeilen inkl. Kopf, Praefix der Vollausgabe: ja
+# Zaehlung modus: standard=499937 frei=63 
+# ende 2026-12-07T06:45:58Z
