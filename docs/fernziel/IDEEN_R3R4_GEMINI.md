@@ -1,0 +1,26 @@
+# IDEEN R3/R4 – Quelle Gemini (`docs/fernziel/IDEEN_R3R4_GEMINI.md`)
+
+- **Stand:** 07.12.2026. Gesammelt von Claude (Prüfer/Orchestrator R3/R4) nach [`UEBERGABE_R3R4_2026-12-07.md`](../UEBERGABE_R3R4_2026-12-07.md) §3. Nur Sammlung; Bewertung, Zeugenfilter und Plan stehen in [`IDEEN_R3R4_BEWERTUNG_CLAUDE.md`](IDEEN_R3R4_BEWERTUNG_CLAUDE.md).
+- **Quelle:** „CA R3/R4: Strategische Einordnung und mathematische Forschungsansätze“ (07.12.2026), unverändert abgelegt: [`ideen/QUELLE_GEMINI_R3R4_2026-12-07.md`](ideen/QUELLE_GEMINI_R3R4_2026-12-07.md). Die Datei nennt keinen Verfasser; Zuordnung zu Gemini nach Justus' Angabe und den Bezügen in der ChatGPT-Strategiedatei.
+- **Belegart aller Einträge:** laut Quelle „ungeprüft“; hier C bzw. D, soweit die Bewertung nichts anderes sagt. Keine Statusänderung.
+
+## 1. Ideen
+
+| ID | Ziel | Mechanismus | kleinster Prüffall | Abbruchregel (laut Quelle) |
+|---|---|---|---|---|
+| **G1** DUALCODE-IDENTITÄT | gemeinsame Grundlage für G2 und G6–G8 | `C^⊥ = ker Φ ⊂ (K²)^n`; mit `N_d` = Zahl der Wörter mit Kerndimension `d`: `|A_T| + s·N_2 + (s+s²)·N_3 + … = Σ_{[v]} q^{n−wt(v)} = (W_{C^⊥}(q,1) − q^n)/(s−1) = (W_C(q,1) − s^{r−1}q^n)/(s^{r−1}(s−1))` (MacWilliams für Blockgewichte). Zerlegt die Mittelungskonstante 3 (`r = 2`) in `+2/s` (projektiver Faktor) und `+1/s` (Nenner `s − 1`) | Identität an kleinen Instanzen exakt | – |
+| **G2** KLASSENSCHÄRFE (A1.1) | innerhalb der Rang-Klasse unter `3/q` kommen oder zeigen, dass `3/q` scharf ist | zwei Hebel: (1) `W_{C^⊥}(q,1)` unter die Zufallserwartung drücken (Quelle: voraussichtlich aussichtslos, das Gewichtsmaximum liegt bei `w/n = 1 − 1/s`); (2) Mehrfachüberdeckung `s·N_2` auf führende Ordnung heben. Beispiel `n = 5`, `t = 3`, `D = 6`, `T_i(x,y) = (x p_i, y p_i)`, fünf Punkte in allgemeiner Lage in `PG(2,s)`: `|A_T| = q³ + 2q² − 2q` statt `q³ + 3q² − 3q`; Gewinn geht für `t → ∞` verloren | Beispiel nachrechnen; MacWilliams-/Delsarte-LP für `W_C`, `W_{C^⊥}`; Block-Kopplungen `n = 7, 9, 11` | LP nagelt `W` an die Zufallserwartung und gekoppelte Modelle laufen gegen `3/q`: `3/q` als Klassengrenze vermuten |
+| **G3** FLÄCHEN-LP (A1.2) | Untergrenze `q·γ(q)` über `121/120` heben oder Methodengrenze der lokalen Relaxation zeigen | D9/D10 in F4 und nach Lean; Schnitthäufigkeiten einer Treffermenge auf 3- und 4-dimensionalen Unterwürfeln als endliches LP (Flag-Algebra-Relaxation) für `q = 3, 4, 5` exakt lösen | `Q³`-LP für `q = 3`; Skalierung gegen `1/q`, `3/(2q)`, `2/q` | sättigt `Q³` nahe `121/120`: als Methodengrenze festhalten |
+| **G4** POLYCHROM (A2.1) | `γ(q) = O(1/q)` für alle `q` | Färbung `c : Q^{t+2} → [M]`, jede 2-Fläche trägt alle `M` Farben; dann `CAN ≤ q^{t+2}/M`. Summenfasern geben `M = ⌊(q+1)²/4⌋`. Gesucht: nichtlineare oder rekursive Färbung (Quasigruppen, MOLS) mit `M = q² − O(q)` | SAT/ILP bei `q = 3, 4`, `t = 3, 4`: gibt es `M > ⌊(q+1)²/4⌋`? | bleibt `M` bei `q = 3` bei 4 oder 5, oder erzwingt eine Doppelzählung `M ≤ c q²`, `c < 1`: Zerlegung in disjunkte CAs ist zu stark |
+| **G5** Q7-STRUKTUR (A2.2) | Mechanismus für Alphabete ohne nahe Primzahlpotenz finden | empirische Struktursuche bei `q = 7` (kleinstes `q` mit `q − 1` keine Primzahlpotenz, `g = 1`): zweistufige Überdeckung (Gerüst + lokale Faser-Balancierung) | `q = 7`, `t ∈ {3, 4}`: liegen optimierte Arrays deutlich unter der Label-Schranke? | gedeckelter Konzeptsprint ohne neuen Mechanismus: abbrechen, als offenes Hauptproblem ins Manuskript |
+| **G6** RS-EXPLIZIT (B1.1) | expliziter, deterministischer Hauptsatz für `n ≤ s² + 1` | `K² ≅ F_{s²}`, `C^⊥` als erweiterter Reed–Solomon-Code über `F_{s²}`; geschlossene Formel für den Gewichtszähler. Indiz der Quelle: `n = 5`, `r = 2`: `s³ + 6s² + 6s + 1` gegen `s³ + 6s² + 16s + …` (Zufall) | `W_MDS(q,1)` exakt für `r = 2, 3`, `s ∈ {3,4,5,7,8,9}`, alle `n ≤ s² + 1` | überschreitet `W_MDS` den Mittelwert merklich: zu G7 |
+| **G7** ASYMPTOTISCH-EXPLIZIT (B1.2) | explizite Familie für `n → ∞` bei festem `q` | AG-Codes (Garcia–Stichtenoth) oder Wozencraft-/konkatenierte Codes mit `W_{C^⊥}(q,1) ≤ (1 + O(1/q)) q^t`; `k`-weise Unabhängigkeit der `T_i` genügt nicht | beweisbare Schranke für eine Familie | unverhältnismäßiger Beweis- oder Lean-Aufwand: bei G6 abschließen |
+| **G8** GENERATOR (B2) | ausgabelinearer Generator und Testorakel für hochstufiges Combinatorial Interaction Testing | `A_T = ⋃ Z([v])`; Wort ausgeben, wenn `[v]` der lexikographisch kleinste Kernvektor ist; Zeit `Õ(|A_T|)`, Speicher `poly(n)`; Orakel in `O(t³)` je `t`-Tupel | Prototyp `r = 2`, `s = 4, 5, 7`, `t = 3…6`, zwei Verifier | – |
+
+## 2. Von der Quelle als Sackgassen geführt (dort ohne Beleg im Repo; nicht geprüft)
+
+Labeling von unten (Fehler `∝ g/q`); Fusion oder Trunkierung von oben (`(1 + h/q)^t` bzw. `n·q^{t−1}`); Produktalphabete und Ringe `Z/m` (Überschuss `Ω(1/√q)`); höhere projektive Räume `PG(d−1, s)`, `d ≥ 3` (Überschuss `3/√q`); naives Ausdünnen von `π^{−1}(A_T)` auf doppelten Fasern.
+
+## 3. Reihenfolge der Quelle
+
+1. G1 gegenlesen. 2. G6 mit kleinem Prototyp (G8). 3. D9/D10 einziehen, `Q³`-LP (G3) und MacWilliams-LP (G2). 4. Kurz-Sprint G4/G5 nur bei freiem Zeitbudget, danach F4 einfrieren. Übergang `t = q` (A3) ausdrücklich erst nach der Einreichung.

@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Lean R1: K3, K4-fin A (oct #66–#69); Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F3 angenommen; offen T01 Bush, T03 grüner Lauf auf `main`. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); Runde: [Tabelle](docs/fernziel/R1_TABELLE.md) fertig (`q ≥ 9` über ca-tools; melden: `q = 9…25`, nur `21` oder keine?); Vier-Spalten fertig (ANSAETZE `R1-RUNDE`), Gegenlese?
+- Lean R1: K3, K4-fin A (oct #66–#69); Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 angenommen, ruht (T02–T04); Forschung zuerst: [Ideen](docs/fernziel/IDEEN_R3R4_BEWERTUNG_CLAUDE.md) §4, 5 Fragen. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); Runde: [Tabelle](docs/fernziel/R1_TABELLE.md) fertig (`q ≥ 9` über ca-tools; melden: `q = 9…25`, nur `21` oder keine?); Vier-Spalten fertig (ANSAETZE `R1-RUNDE`), Gegenlese?
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
