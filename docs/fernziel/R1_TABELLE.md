@@ -109,7 +109,9 @@ Maschinenlesbar mit Zeugen: [`data/r1_untergrenzen.csv`](../../data/r1_untergren
 | Zweitimplementierung S1, S5 (alle 48 `q`) | identisch | Zeile `S1S5` beider Läufe byte-gleich (`diff` leer) | bestanden |
 | Wiederholung Hauptlauf | byte-gleich | CSV und Protokoll byte-gleich | bestanden |
 
-Nebenbefund (Information, C-Bezug): S5 stimmt an allen acht `q` aus §4.3 genau mit dem dortigen `L` überein (4, 7, 12, 27, 53, 119, 201, 351). Das `L` dort ist das Minimum über drei Alternativen auf einem `b`-Gitter. Mit freiem `b` bringen die Alternativen 2 und 3 an diesen `q` also nichts über Alternative 1 hinaus.
+Nebenbefund (Information, C-Bezug; Korrektur 07.12. durch Claude): S5 stimmt an sieben der acht `q` aus §4.3 mit dem dortigen `L` überein (4, 12, 27, 53, 119, 201, 351). Bei `q = 9` ist S5 = 6, das `L` dort 7; die Ursache ist nicht geklärt. Das `L` dort ist das Minimum über drei Alternativen auf einem `b`-Gitter. An den sieben übereinstimmenden `q` bringen die Alternativen 2 und 3 mit freiem `b` nichts über Alternative 1 hinaus.
+
+Nachtrag 07.12.: Für `q = 7` gilt nach der Bemerkung „Order seven“ im Manuskript (PR #221; Hall, BBFT Satz 6) `Δ₇ ≥ 14`. Die Spalten S1–S5 und `data/r1_untergrenzen.csv` bleiben bei 11, weil sie nur S1–S5 auswerten.
 
 ## Lauf (Pflichtfelder `AGENTS.md` §2)
 
