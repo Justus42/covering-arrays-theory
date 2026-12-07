@@ -1921,12 +1921,14 @@ The Lean formalization \cite{LeanRepo}, project \path{bush-excess/}
 at the commit given under Data availability, contains, with these names:
 Lemma~\ref{lem:parity} (\texttt{parity\_lemma}, \texttt{coupling\_bound});
 Theorem~A (\texttt{theoremA\_finite}, and the root-free limit form
-\texttt{theoremA\_limit}); Corollary~B (\texttt{corollaryB}); the bound
-$T(X)\ge\lceil q/4\rceil$ of Lemma~\ref{lem:triples} (\texttt{triples\_lemma});
+\texttt{theoremA\_limit}); Corollary~B (\texttt{corollaryB});
+Lemma~\ref{lem:triples} in Gardiner's sharp form $q^2-1\le(4q-2)T(X)$
+(\texttt{triples\_parity\_bound}) and the bound $T(X)\ge\lceil q/4\rceil$
+(\texttt{triples\_lemma});
 Theorem~D and its supplement for orders without a projective plane
-(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). The two intermediate
-inequalities $o\le4T(X)$ and $q^2-1\le(4q-2)T(X)$ of Lemma~\ref{lem:triples}
-are not formalized separately. All statements are proved without
+(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). The inequality $o\le4T(X)$ of
+Lemma~\ref{lem:triples}, used only in the remark on order seven, is not
+formalized. All statements are proved without
 additional hypotheses, using only the standard axioms \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound}; F\"uredi's theorem
 enters through Gardiner's Lean formalization of Sane's proof
@@ -1956,8 +1958,9 @@ Because no human expert has checked the work, it was built with the
 following safeguards, all documented in the repositories
 \cite{DataRepo,LeanRepo}.
 \begin{enumerate}
-\item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B, the bound of
- Lemma~\ref{lem:triples} and Theorem~D are machine-checked in Lean~4 with Mathlib, using only
+\item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B,
+ Lemma~\ref{lem:triples} (except the inequality $o\le4T(X)$) and Theorem~D
+ are machine-checked in Lean~4 with Mathlib, using only
  the standard axioms; the formal statements were compared line by line
  with the statements in this paper by a separate reviewer session.
 \item Every finite computation (Table~\ref{tab:bounds}, the finite range
@@ -1983,7 +1986,7 @@ contains the proof notes, review records, scripts in
 machine-readable certificates in \path{data/r1_untergrenzen.csv}
 and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
 \cite{LeanRepo}, at commit
-\href{https://github.com/Justus42/combinatorics-lean/tree/92bb182a51f05623ede19e8aa1e3afeb5aa9bd66/bush-excess}{\texttt{92bb182}},
+\href{https://github.com/Justus42/combinatorics-lean/tree/85daee89d6887dd0a846002d13f83ae313b24484/bush-excess}{\texttt{85daee8}},
 contains the Lean sources, build checks and Palomar metadata.
 The manuscript and associated materials are intended for archival
 deposit on Zenodo.
