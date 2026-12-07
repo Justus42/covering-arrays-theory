@@ -1,6 +1,6 @@
 # R1-OBEN-EMPIRIE, Stufe 1: Bestandsaufnahme `Δ(3, q+2, q)`, ungerades `q ≤ 31` (`docs/fernziel/R1_OBEN_EMPIRIE.md`)
 
-**Stand:** 07.12.2026, Claude Code (Cloud). Auftrag [`AUFTRAG_R1_OBEN_EMPIRIE.md`](AUFTRAG_R1_OBEN_EMPIRIE.md), Abnahme Claude (Opus). Nur Stufe 1; **angehalten vor Stufe 2** (Stufentor). Keine Meldung nach außen. Belegart der Einordnung: C (Rechnung) bzw. D (Einschätzung), wie markiert.
+**Stand:** 07.12.2026, Claude Code (Cloud). Auftrag [`AUFTRAG_R1_OBEN_EMPIRIE.md`](AUFTRAG_R1_OBEN_EMPIRIE.md), Abnahme Claude (Opus). Nur Stufe 1; Stufe 2 nach Entscheidung von Justus (07.12.) **nicht gestartet**, Ansatz geparkt (Abschnitt Abschluss). Keine Meldung nach außen. Belegart der Einordnung: C (Rechnung) bzw. D (Einschätzung), wie markiert.
 
 ## Ergebnis
 
@@ -114,3 +114,14 @@ python3 scripts/r1_oben_empirie/bestand.py --table ca-tools/table --write
 | `scripts/r1_oben_empirie/build_verify.sh` | `dc38fdd15e7097a6509053e5da1478502ee42551b6cd0b9d57aa75d556c78363` |
 | `data/r1_oben_empirie.csv` | `902054aab836af8aa3fdab2e87c2f94af77a5fd1eedc27365a7b162284d0e342` |
 | [`r1_oben_empirie/lauf_bestand.txt`](r1_oben_empirie/lauf_bestand.txt) | `db0d2f1180021adfb8fbe8255ce21498524f86a96235902a354eb06be2deec4a` |
+
+## Abschluss (07.12.2026)
+
+- **Entscheidung Justus: Option C.** Stufe 2 wird nicht gestartet; `R1-OBEN-EMPIRIE` ist im Register geparkt. Grund laut Entscheidung: keine belastbare Vorhersage unter der Tabelle; der Löser scheiterte am 04.12. an der Positivkontrolle.
+- **Präzisierung zum Grund (aus [`R1_BAUPLAN_TEST`](R1_BAUPLAN_TEST.md) §3):** `ca3sa.c` bestand die kleinen Kontrollen (`CA(33; 3, 6, 3)`, `OA(64; 3, 6, 4)`), erreichte aber die Tabellenwerte nicht: `(3, 7, 5)` bestes 205 gegen 165, `(3, 9, 7)` bestes 689 gegen 470 aus Zufallsstart, ab dem Tabellen-Array 470 → 469 nicht (5 Lücken). Als Positivkontrolle für Stufe 2 („Tabellenwert reproduzieren“) gilt das als nicht bestanden.
+- **gzip-Ablage** unter `results/r1_oben_empirie/` statt Klartext (`RULES.md` §3): von Justus akzeptiert (07.12.).
+- Stufe-1-Stand gemergt mit PR `#223` (Merge `6d9f8e8`, Inhalt `ec8a341`).
+- **Wiederaufnahme nur mit:** einer Bauidee, deren Vorhersage rechnerisch unter der Tabelle liegt (Vorab-Prüfregel `RULES.md` §4), und einem Löser, der `CA(470; 3, 9, 7)` reproduziert.
+- Verbrauch Auftrag gesamt: rund 4 min Rechnung (Stufe 1), keine Subagenten, keine Fremdmodell-Anfragen.
+
+**Schluss:** Der beste bekannte `Δ(3, q+2, q)` liegt für alle ungeraden `q` von 7 bis 31 bei mindestens `2,59 q²`, getragen von Bauarten mit Exponent ≥ 2; die Frage `q^{3/2}` gegen `q²` ist empirisch bei `q ≤ 31` nicht entscheidbar. Ansatz geparkt.
