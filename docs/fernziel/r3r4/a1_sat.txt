@@ -35,3 +35,4 @@
 ## q4k4_vpl_kissat
 4 4 12 A vpl kissat | offen | 1800.0 s | -
 ## q5k4_vpl_kissat
+5 4 19 A vpl kissat | offen | 1800.0 s | -

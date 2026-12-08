@@ -64,7 +64,7 @@ Die drei offenen Instanzen wurden ein zweites Mal gerechnet, mit `vpl` (§A1.2, 
 |---|---|
 | `q = 4`, `k = 5`, `M = 10` | offen |
 | `q = 4`, `k = 4`, `M = 12` | offen |
-| `q = 5`, `k = 4`, `M = 19` | ERGEBNIS_Q5K4 |
+| `q = 5`, `k = 4`, `M = 19` | offen |
 
 Keine weiteren Versuche (Budget je Instanz).
 
