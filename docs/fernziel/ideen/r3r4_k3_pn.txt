@@ -1,0 +1,11 @@
+p_n(3) direkt, Budget 2000000 Konflikte je Instanz
+n=3 M=6: lösbar (geprüft) (0.0 s)
+n=3 M=7: lösbar (geprüft) (0.0 s)
+n=3 M=8: lösbar (geprüft) (0.0 s)
+n=3 M=9: lösbar (geprüft) (0.1 s)
+n=4 M=6: lösbar (geprüft) (0.0 s)
+n=4 M=7: lösbar (geprüft) (0.2 s)
+n=4 M=8: lösbar (geprüft) (2.2 s)
+n=4 M=9: lösbar (geprüft) (0.7 s)
+n=5 M=6: offen (Budget) (62.1 s)
+n=6 M=6: offen (Budget) (63.7 s)
