@@ -1,0 +1,12 @@
+q=4 n=6 kmax=11 (R1: 11) breakT=0 sym=1 reps=96
+k=1: Blaetter 0, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/1
+k=2: Blaetter 816, rho<1: 0, rho=1: 12, unter Schwelle 75, min 48/48
+k=3: Blaetter 11424, rho<1: 0, rho=1: 8, unter Schwelle 782, min 72/72
+k=4: Blaetter 135072, rho<1: 0, rho=1: 0, unter Schwelle 1512, min 120/96
+k=5: Blaetter 1036856, rho<1: 0, rho=1: 0, unter Schwelle 659, min 144/120
+k=6: Blaetter 5439792, rho<1: 0, rho=1: 0, unter Schwelle 160, min 204/144
+k=7: Blaetter 22435248, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/144
+k=8: Blaetter 80841824, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/144
+k=9: Blaetter 274423264, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/144
+k=10: Blaetter 839802240, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/144
+(Ausgabe k = 11 und Gesamtzeile verloren: Datei während des Laufs durch git stash ersetzt; siehe Abnahme.)

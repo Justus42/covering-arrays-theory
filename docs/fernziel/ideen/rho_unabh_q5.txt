@@ -1,0 +1,13 @@
+q=5 n=7 kmax=7 (R1: 7) breakT=0 sym=1 reps=25
+k=1: Blaetter 0, rho<1: 0, rho=1: 0
+k=2: Blaetter 0, rho<1: 0, rho=1: 0
+k=3: Blaetter 20475, rho<1: 0, rho=1: 8
+k=4: Blaetter 625950, rho<1: 0, rho=1: 0
+k=5: Blaetter 3258450, rho<1: 0, rho=1: 0
+k=6: Blaetter 24147500, rho<1: 0, rho=1: 0
+k=7: Blaetter 372490000, rho<1: 0, rho=1: 0
+GESAMT q=5: Blaetter 400542375, rho<1 gefunden: 0, rho=1: 8, kleinstes rho besucht = 105/105
+
+real	3m32.087s
+user	3m30.854s
+sys	0m0.000s

@@ -1,0 +1,27 @@
+q=5 threshold 1/1: KMAX=7, max plane delta 11, plane sizes 2..8
+  size 2: 300 patterns, 2 canonical
+  size 3: 2300 patterns, 4 canonical
+  size 4: 10100 patterns, 6 canonical
+  size 5: 16320 patterns, 6 canonical
+  size 6: 37200 patterns, 7 canonical
+  size 7: excluded (delta_min 12)
+  size 8: excluded (delta_min 18)
+  k=3 profile 4 (+4 singletons): sets 20475
+  k=4 profile 5 (+4 singletons): sets 40950
+  k=4 profile 4 2 (+3 singletons): sets 35100
+  k=5 profile 6 (+4 singletons): sets 40950
+  k=5 profile 5 2 (+3 singletons): sets 102375
+  k=5 profile 4 3 (+3 singletons): sets 73125
+  k=6 profile 6 2 (+3 singletons): sets 172575
+  k=6 profile 5 3 (+3 singletons): sets 257400
+  k=6 profile 5 2 2 (+2 singletons): sets 582075
+  k=6 profile 4 4 (+3 singletons): sets 90675
+  k=7 profile 6 3 (+3 singletons): sets 383175
+  k=7 profile 5 4 (+3 singletons): sets 397800
+  k=7 profile 5 3 2 (+2 singletons): sets 1397500
+  k=7 profile 5 2 2 2 (+1 singletons): sets 5399250
+  k=7 profile 4 4 2 (+2 singletons): sets 3022500
+  k=7 profile 4 3 3 (+2 singletons): sets 3419000
+part 0/1 profiles 16 skeletons 242403 sets 15434925 survivors(Z) 19933 found(rho<1/1) 0
+no S with rho < 1/1
+wall_seconds 3

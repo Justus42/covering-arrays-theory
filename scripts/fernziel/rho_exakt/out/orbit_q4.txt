@@ -1,0 +1,4 @@
+S_2(4): |S| = 6, k = 2, orbit size 20736
+S_3(4): |S| = 7, k = 3, orbit size 6912
+k=2: 13824 minimisers outside the orbits of S_2(4), S_3(4); example [(0, 0, 0), (0, 1, 1), (0, 2, 2), (1, 0, 1), (2, 0, 3), (3, 3, 1)]
+   orbit size of the example: 13824; all others in it: True

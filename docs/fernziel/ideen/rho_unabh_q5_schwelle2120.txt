@@ -1,0 +1,14 @@
+q=5 n=7 kmax=7 (R1: 7) breakT=0 sym=1 reps=35
+k=1: Blaetter 0, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/1
+k=2: Blaetter 0, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/1
+k=3: Blaetter 20475, rho<1: 0, rho=1: 8, unter Schwelle 8, min 105/105
+k=4: Blaetter 625950, rho<1: 0, rho=1: 0, unter Schwelle 10, min 144/140
+k=5: Blaetter 3258450, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/140
+k=6: Blaetter 77366250, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/140
+k=7: Blaetter 503595000, rho<1: 0, rho=1: 0, unter Schwelle 0, min -1/140
+GESAMT q=5: Blaetter 584866125, rho<1 gefunden: 0, rho=1: 8, kleinstes rho besucht = 105/105
+WERTE rho < 21/20 (2 verschieden): 1/1 36/35
+
+real	5m4.825s
+user	5m2.487s
+sys	0m0.060s

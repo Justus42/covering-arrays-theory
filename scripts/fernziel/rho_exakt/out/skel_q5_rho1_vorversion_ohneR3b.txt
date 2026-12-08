@@ -1,0 +1,28 @@
+q=5 threshold 1/1: KMAX=7, max plane delta 11, plane sizes 2..6
+  size 2: 300 patterns, 2 canonical
+  size 3: 2300 patterns, 4 canonical
+  size 4: 10100 patterns, 6 canonical
+  size 5: 16320 patterns, 6 canonical
+  size 6: 37200 patterns, 7 canonical
+  k=3 profile 4 (+4 singletons): sets 20475
+  k=4 profile 5 (+4 singletons): sets 40950
+  k=4 profile 4 2 (+3 singletons): sets 585000
+  k=5 profile 6 (+4 singletons): sets 40950
+  k=5 profile 5 2 (+3 singletons): sets 1462500
+  k=5 profile 4 3 (+3 singletons): sets 1755000
+  k=6 profile 6 2 (+3 singletons): sets 1170000
+  k=6 profile 5 3 (+3 singletons): sets 8190000
+  k=6 profile 5 2 2 (+2 singletons): sets 13032500
+  k=6 profile 4 4 (+3 singletons): sets 1755000
+  k=7 profile 6 3 (+3 singletons): sets 3510000
+  k=7 profile 5 4 (+3 singletons): sets 31297500
+  k=7 profile 5 3 2 (+2 singletons): sets 136500000
+  k=7 profile 5 2 2 2 (+1 singletons): sets 84085000
+  k=7 profile 4 4 2 (+2 singletons): sets 58500000
+  k=7 profile 4 3 3 (+2 singletons): sets 58597500
+profiles 16 skeletons 4200805 sets 400542375 survivors(Z) 785488 found(rho<1/1) 0
+no S with rho < 1/1
+
+real	1m18.518s
+user	1m18.047s
+sys	0m0.000s

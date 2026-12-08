@@ -1,0 +1,39 @@
+q=6 threshold 1/1: KMAX=9, max plane delta 17, plane sizes 2..10
+  size 2: 630 patterns, 2 canonical
+  size 3: 7140 patterns, 4 canonical
+  size 4: 58500 patterns, 8 canonical
+  size 5: 317520 patterns, 10 canonical
+  size 6: 814320 patterns, 11 canonical
+  size 7: 583200 patterns, 7 canonical
+  size 8: 755100 patterns, 11 canonical
+  size 9: excluded (delta_min 21)
+  size 10: excluded (delta_min 28)
+  k=4 profile 5 (+5 singletons): sets 658008
+  k=5 profile 6 (+5 singletons): sets 0
+  k=5 profile 5 2 (+4 singletons): sets 0
+  k=6 profile 7 (+5 singletons): sets 658008
+  k=6 profile 6 2 (+4 singletons): sets 0
+  k=6 profile 5 3 (+4 singletons): sets 2303028
+  k=7 profile 7 2 (+4 singletons): sets 0
+  k=7 profile 6 3 (+4 singletons): sets 2138526
+  k=7 profile 6 2 2 (+3 singletons): sets 0
+  k=7 profile 5 4 (+4 singletons): sets 0
+  k=8 profile 7 3 (+4 singletons): sets 7155837
+  k=8 profile 7 2 2 (+3 singletons): sets 0
+  k=8 profile 6 4 (+4 singletons): sets 7320339
+  k=8 profile 6 3 2 (+3 singletons): sets 0
+  k=8 profile 6 2 2 2 (+2 singletons): sets 0
+  k=8 profile 5 5 (+4 singletons): sets 22619025
+  k=8 profile 5 4 2 (+3 singletons): sets 0
+  k=9 profile 7 4 (+4 singletons): sets 0
+  k=9 profile 7 3 2 (+3 singletons): sets 394804800
+  k=9 profile 6 5 (+4 singletons): sets 27554085
+  k=9 profile 6 4 2 (+3 singletons): sets 596003400
+  k=9 profile 6 3 3 (+3 singletons): sets 0
+  k=9 profile 6 3 2 2 (+2 singletons): sets 0
+  k=9 profile 6 2 2 2 2 (+1 singletons): sets 2543805612
+  k=9 profile 5 5 2 (+3 singletons): sets 0
+  k=9 profile 5 4 3 (+3 singletons): sets 0
+part 0/4 profiles 26 skeletons 70779559 sets 3605020668 survivors(Z) 460 found(rho<1/1) 0
+no S with rho < 1/1
+wall_seconds 1094
