@@ -1,0 +1,7 @@
+Prüfrechnung zur Abnahme R3_POLYCHROM_OBEN (Claude, 08.12.2026)
+Skript: scripts/fernziel/ideen/r3r4_polychrom.py, Funktion solve(q, k, M), BUDGET = 400000 Konflikte, CaDiCaL 1.5.3 (python-sat)
+Ergebnis (None = Budget erschöpft, offen; Wörter, Familien):
+q=4 k=4 M=13: None (121 Wörter, 64 Familien), 5.4 s
+q=4 k=5 M=13: None (364, 334), 5.7 s
+q=5 k=4 M=21: None (341, 109), 7.8 s
+q=5 k=5 M=21: None (1365, 749), 11.4 s
