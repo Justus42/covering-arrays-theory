@@ -1,0 +1,9 @@
+K2 q=3: |S|=81 W-Summe=0 |A|=243 (=q^n: True) L=405 (=n q^(n-1): True); Bilanz Schritt 1-4 links=864 rechts=864 gleich=True; Fable §6: (q-1)B + qn(q-1)B - (q+1)(q^2-1)B = 0; Satz T Endform: links=54 rechts(N^d leer)=2430 beste=972 verletzt=False; L0.1=True L0.4=True -> OK
+K2 q=4: |S|=1024 W-Summe=0 |A|=4096 (=q^n: True) L=6144 (=n q^(n-1): True); Bilanz Schritt 1-4 links=19200 rechts=19200 gleich=True; Fable §6: (q-1)B + qn(q-1)B - (q+1)(q^2-1)B = 0; Satz T Endform: links=768 rechts(N^d leer)=61440 beste=20480 verletzt=False; L0.1=True L0.4=True -> OK
+Zufall q=3: 30 lochfreie Mengen (Seed 20261208), Satz-T-Verletzungen (alle Zerlegungen) 0, Identitaetsfehler 0, kleinstes Verhaeltnis rechts/links 15.4074
+Zufall q=4: 6 lochfreie Mengen (Seed 20261208), Satz-T-Verletzungen (alle Zerlegungen) 0, Identitaetsfehler 0, kleinstes Verhaeltnis rechts/links 23.8477
+Array CA_33_3_6_3.txt ohne Spalte 0: fehlende 3-Tupel 0; letzte Zeile gestrichen -> fehlend 10; wesentliche Zeilen 33/33; erste wesentliche Zeile 0 gestrichen -> fehlend 6 -> OK
+Array CA_340_4_6_4.txt: fehlende 4-Tupel 0; letzte Zeile gestrichen -> fehlend 10; wesentliche Zeilen 340/340; erste wesentliche Zeile 0 gestrichen -> fehlend 10 -> OK
+Array CA_4250_5_7_5.txt: fehlende 5-Tupel 0; letzte Zeile gestrichen -> fehlend 7; wesentliche Zeilen 4250/4250; erste wesentliche Zeile 0 gestrichen -> fehlend 15 -> OK
+Negativkontrolle lochhaltig: K2 minus 1 Punkt abgewiesen=False (erwartet False, m_F = q), K2 ohne eine ganze 2-Flaeche abgewiesen=True (erwartet True)
+GATE0 PASSED
