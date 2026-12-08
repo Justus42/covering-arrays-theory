@@ -281,7 +281,7 @@ static void profiles(int i, int maxm, long ksum, long dmin, long rmn) {
         j_planes = i; nprof++;
         long before = nsets;
         planes(0, 0, dmin, 0, 0, rmn);
-        if (!dumpmode) {
+        {   /* Fortschrittszeile (auch im dump-Modus; kanon_kat liest nur Zeilen "S ...") */
             printf("  k=%ld profile", kcur); for (int t = 0; t < i; t++) printf(" %d", prof[t]);
             printf(" (+%d singletons): sets %ld\n", q - i, nsets - before); fflush(stdout);
         }

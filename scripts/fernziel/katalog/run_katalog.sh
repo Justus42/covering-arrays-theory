@@ -37,8 +37,8 @@ gate0raw)
   # Vergleich nach dem Hauptlauf q = 4: python3 gate0_raw_cmp.py out/klassen_q4_3_2.txt out/gate0/raw_q4_*.txt
   ;;
 main)
-  Q=$2; A=$3; B=$4; NP=${5:-1}; tag=q${Q}_${A}_${B}
-  i=0; while [ $i -lt $NP ]; do ./build/enum_kat $Q $A $B dump $i $NP 1 > out/dump_${tag}_part$i.txt & i=$((i+1)); done; wait
+  Q=$2; A=$3; B=$4; NP=${5:-1}; TL=${6:-0}; tag=q${Q}_${A}_${B}
+  i=0; while [ $i -lt $NP ]; do timeout $TL ./build/enum_kat $Q $A $B dump $i $NP 1 > out/dump_${tag}_part$i.txt & i=$((i+1)); done; wait
   cat out/dump_${tag}_part*.txt | ./build/kanon_kat $Q classify > out/klassen_${tag}.txt
   ;;
 esac

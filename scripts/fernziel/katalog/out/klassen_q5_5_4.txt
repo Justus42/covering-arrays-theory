@@ -1,0 +1,12 @@
+# q=5 |G|=10368000 Eingabemengen 599 Abweichungen(rho,k,lochfrei) 0 Klassen 10
+K k=2 rho=6/5 Z=12 T=0 sing=12 zw=0 pin=0 heavy=3 exs=0/0/6 pinwand=0 muster=0 muster_reg=0 lines=1:21 profil=[3/3/3][3/3/3][3/3/3] bahn=1296000 treffer=18 vertreter=034.133.402.411.220.330.440
+K k=2 rho=6/5 Z=12 T=0 sing=12 zw=0 pin=0 heavy=3 exs=0/0/6 pinwand=0 muster=0 muster_reg=0 lines=1:21 profil=[3/3/3][3/3/3][3/3/3] bahn=216000 treffer=3 vertreter=044.143.402.411.220.330.440
+K k=4 rho=6/5 Z=24 T=0 sing=7 zw=6 pin=0 heavy=2 exs=6/0/6 pinwand=0 muster=0 muster_reg=0 lines=1:27 profil=[2/2/2,2/2/2,2/2/2,2/2/2][4/4/4,2/2/2][4/4/4,2/2/2] bahn=2592000 treffer=2 vertreter=104.203.302.031.401.110.220.330.440
+K k=3 rho=121/105 Z=13 T=2 sing=11 zw=1 pin=0 heavy=3 exs=1/0/8 pinwand=0 muster=0 muster_reg=0 lines=1:24 profil=[3/3/3,2/2/2][4/4/4][4/4/4] bahn=5184000 treffer=48 vertreter=034.403.422.431.110.220.330.440
+K k=3 rho=1/1 Z=15 T=0 sing=10 zw=3 pin=0 heavy=2 exs=3/0/6 pinwand=0 muster=0 muster_reg=0 lines=1:24 profil=[2/2/2,2/2/2,2/2/2][4/4/4][4/4/4] bahn=864000 treffer=8 vertreter=004.203.302.401.110.220.330.440
+K k=4 rho=171/140 Z=18 T=3 sing=10 zw=2 pin=0 heavy=3 exs=2/0/10 pinwand=0 muster=0 muster_reg=0 lines=1:25;2:1 profil=[3/3/2,2/2/2,2/2/2][5/5/4][5/5/5] bahn=2592000 treffer=120 vertreter=024.123.222.421.100.210.320.430.440
+K k=4 rho=36/35 Z=12 T=4 sing=9 zw=4 pin=0 heavy=2 exs=4/0/8 pinwand=0 muster=0 muster_reg=0 lines=1:27 profil=[2/2/2,2/2/2,2/2/2,2/2/2][5/5/5][5/5/5] bahn=216000 treffer=10 vertreter=404.413.422.431.000.110.220.330.440
+K k=4 rho=43/35 Z=16 T=4 sing=9 zw=3 pin=0 heavy=3 exs=3/0/9 pinwand=0 muster=0 muster_reg=0 lines=1:27 profil=[3/3/3,2/2/2,2/2/2][4/4/4,2/2/2][5/5/5] bahn=5184000 treffer=120 vertreter=034.413.422.431.000.110.220.330.440
+K k=4 rho=43/35 Z=16 T=4 sing=9 zw=3 pin=0 heavy=3 exs=3/0/9 pinwand=0 muster=0 muster_reg=0 lines=1:27 profil=[3/3/3,2/2/2,2/2/2][4/4/4,2/2/2][5/5/5] bahn=10368000 treffer=240 vertreter=324.413.422.431.000.110.220.330.440
+K k=4 rho=43/35 Z=16 T=4 sing=10 zw=0 pin=0 heavy=5 exs=0/0/12 pinwand=0 muster=0 muster_reg=0 lines=1:27 profil=[3/3/3,3/3/3][3/3/3,3/3/3][5/5/5] bahn=1296000 treffer=30 vertreter=124.133.422.431.000.110.220.330.440
+# Summe der Bahnlaengen (markierte Mengen) 29808000
