@@ -1,0 +1,91 @@
+LUECKEN
+ca-tools commit: 5882e8fe47b0fb4e4a9657c3219351caa497cb7c
+lower_bounds.csv sha256: 412b4c29c8ed58531242693e6724a898abd963b67828a5d2c75d5bd665d236ca
+ca_frame.csv sha256: e1f52a787f60d923d891093d9c2c21d7cf187ccd2f7da74423b5d14eeb1e4a65
+BODEN_ABGLEICH.csv sha256: 08321f7a778ef76d76fe1f0ccff527d211b1396b86ad8e7a14304edba83ed58c
+ca_frame.csv Spalten: t,v,k,N,basis,tier,id,constant_rows,constant_rows_basis,get,get_ref,construction,family,constructions_all,ids_all,prev_id,entered,generated,first_reached,lb,lb_rule,lb_reference,earliest_known_source,rebuild_from
+lower_bounds.csv Zeilen: 876; ca_frame (t,v)-Paare: 124; eigene Zellen: 55
+
+Zellen in lower_bounds.csv: 4546302; ohne Obergrenze in ca_frame (k > k_max): 0
+Eigene Zellen nicht im Bereich mit Obergrenze: []
+Konflikte (Boden > Obergrenze): 0 []
+Geloest (Boden = Obergrenze): 100777
+  OA Index 1 717
+  t=2        100019
+  v=2        36
+  sonstige   5
+Geloeste 'sonstige' Zellen (t, v: k-Liste):
+  t=3 v=3: [5, 6, 12, 13, 14]
+Ungeloest: 4445525
+
+Familie t=2: 966175 ungeloeste Zellen; 10 kleinste Abstaende:
+  t k v boden [quelle] ob [quelle] abstand rel
+  2 21 3 15 [ca-tools R5] 16 [ca_frame k=21 row/CITED/t2-v3-k21-1] 1 0.1667
+  2 8 4 21 [ca-tools R5] 22 [ca_frame k=9 row/CITED/t2-v4-k9-1] 1 0.2000
+  2 9 4 21 [ca-tools R5] 22 [ca_frame k=9 row/CITED/t2-v4-k9-1] 1 0.2000
+  2 7 6 41 [ca-tools R5] 42 [ca_frame k=8 row/CITED/t2-v6-k8-1] 1 0.2000
+  2 8 6 41 [ca-tools R5] 42 [ca_frame k=8 row/CITED/t2-v6-k8-1] 1 0.2000
+  2 22 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 23 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 24 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 25 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 26 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  (50. Abstand: 5; gleich grosse Abstaende danach: 9)
+Familie t=3: 2219749 ungeloeste Zellen; 10 kleinste Abstaende:
+  t k v boden [quelle] ob [quelle] abstand rel
+  3 21 2 18 [ca-tools R5] 19 [ca_frame k=22 row/CITED/t3-v2-k22-1] 1 0.1000
+  3 22 2 18 [ca-tools R5] 19 [ca_frame k=22 row/CITED/t3-v2-k22-1] 1 0.1000
+  3 23 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 24 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 25 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 26 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 27 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 28 2 18 [ca-tools R5] 20 [ca_frame k=28 row/VERIFIED/t3-v2-k28-1] 2 0.2000
+  3 7 3 37 [ca-tools R5] 39 [ca_frame k=7 row/CITED/t3-v3-k7-1] 2 0.2000
+  3 11 3 42 [ca-tools R2] 45 [ca_frame k=14 row/CITED/t3-v3-k14-1] 3 0.2000
+  (50. Abstand: 10; gleich grosse Abstaende danach: 2)
+Familie k=t+2: 43 ungeloeste Zellen; 10 kleinste Abstaende:
+  t k v boden [quelle] ob [quelle] abstand rel
+  4 6 3 99 [ca-tools R2] 111 [ca_frame k=6 row/CITED/t4-v3-k6-1] 12 0.6667
+  3 5 6 222 [ca-tools R2] 240 [ca_frame k=5 row/CITED/t3-v6-k5-1] 18 3.0000
+  4 6 4 285 [eigen A3/M6 (BODEN_ABGLEICH.md Nachtrag)] 328 [ca_frame k=6 derived/VERIFIED] 43 1.4828
+  3 5 10 1000 [ca-tools R0] 1050 [ca_frame k=5 row/CITED/t3-v10-k5-1] 50 inf
+  5 7 3 297 [ca-tools R2] 351 [ca_frame k=7 row/CITED/t5-v3-k7-1] 54 1.0000
+  3 5 14 2744 [ca-tools R0] 2842 [ca_frame k=5 row/CITED/t3-v14-k5-1] 98 inf
+  3 5 18 5832 [ca-tools R0] 5994 [ca_frame k=5 row/CITED/t3-v18-k5-1] 162 inf
+  5 7 4 1128 [eigen B2 (direkt; BODEN_ABGLEICH.csv)] 1312 [ca_frame k=7 row/VERIFIED/t5-v4-k7-2] 184 1.7692
+  6 8 3 891 [ca-tools R2] 1107 [ca_frame k=8 row/VERIFIED/t6-v3-k8-2] 216 1.3333
+  3 5 22 10648 [ca-tools R0] 10890 [ca_frame k=5 row/CITED/t3-v22-k5-1] 242 inf
+Familie t=v-1: 151261 ungeloeste Zellen; 10 kleinste Abstaende:
+  t k v boden [quelle] ob [quelle] abstand rel
+  2 21 3 15 [ca-tools R5] 16 [ca_frame k=21 row/CITED/t2-v3-k21-1] 1 0.1667
+  2 22 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 23 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 24 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 25 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 26 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 27 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 28 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 29 3 15 [ca-tools R5] 17 [ca_frame k=29 row/CITED/t2-v3-k29-1] 2 0.3333
+  2 30 3 15 [ca-tools R5] 18 [ca_frame k=52 row/VERIFIED/t2-v3-k52-1] 3 0.5000
+  (50. Abstand: 6; gleich grosse Abstaende danach: 39)
+Familie uebrige: 1229584 ungeloeste Zellen; 10 kleinste Abstaende:
+  t k v boden [quelle] ob [quelle] abstand rel
+  6 9 2 107 [ca-tools R5] 108 [ca_frame k=9 row/CITED/t6-v2-k9-1] 1 0.0233
+  5 10 2 55 [ca-tools R5] 56 [ca_frame k=10 row/CITED/t5-v2-k10-1] 1 0.0435
+  4 16 2 34 [ca-tools R2] 35 [ca_frame k=17 row/CITED/t4-v2-k17-1] 1 0.0556
+  4 17 2 34 [ca-tools R2] 35 [ca_frame k=17 row/CITED/t4-v2-k17-1] 1 0.0556
+  4 14 2 33 [ca-tools R5] 35 [ca_frame k=17 row/CITED/t4-v2-k17-1] 2 0.1176
+  4 15 2 33 [ca-tools R5] 35 [ca_frame k=17 row/CITED/t4-v2-k17-1] 2 0.1176
+  4 19 2 36 [ca-tools R2] 39 [ca_frame k=20 row/CITED/t4-v2-k20-1] 3 0.1500
+  4 20 2 36 [ca-tools R2] 39 [ca_frame k=20 row/CITED/t4-v2-k20-1] 3 0.1500
+  7 10 2 214 [ca-tools R2] 220 [ca_frame k=10 row/VERIFIED/t7-v2-k10-4] 6 0.0698
+  4 21 2 36 [ca-tools R2] 42 [ca_frame k=21 row/CITED/t4-v2-k21-1] 6 0.3000
+  (50. Abstand: 28; gleich grosse Abstaende danach: 1)
+
+Gegenkontrolle:
+  CAN(3,5,3): geloest (sonstige)
+  CAN(4,6,4): boden 285 (soll 285) ob 328 (soll 340) ABWEICHUNG
+  CAN(5,7,5): boden 3372 (soll 3372) ob 4250 (soll 4250) gleich
+
+LUECKEN.csv Zeilen: 204
