@@ -1,0 +1,8 @@
+polychrom_q3_n5_M5.txt N=45 t=3 k=5 v=3 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 7227f1e2489a41d1c28d017df6c01bd76e5b2f946f3ce546b4898034db7aae82
+faser_q4_n5_Z10.txt N=101 t=3 k=5 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 aa1ac943d8a55a9fce6bdc331e0accafb0acbf1fddedbb61ef1defb7629cbff5
+faser_q5_n6_Z2hoch4.txt N=976 t=4 k=6 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 32b17e7d92ea5bf80aceeb2529618c2ff1c35bd487b13dd43ea5cd66a5095fff
+faser_q5_n6_Z5xZ5.txt N=625 t=4 k=6 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 42a8be34213980272538090b7e325d418065c1cb6bd6cc437cfd91f733e6453e
+ell_s3_n5.txt N=124 t=3 k=5 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 ae82c7a3efd04996b1b0b94e7a8f7b8643162e00e65f654e6f7623be71ba0d13
+ell_s4_n7.txt N=5725 t=5 k=7 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 efe25f40958fcd07c105fac930266154e6500efebbd9c595ba0067d715b9f55a
+ell_s5_n7.txt N=13536 t=5 k=7 v=6 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 38edcd189dae2d6f17e9c8cffcac0c13edd5406433614e588e801f8c67e7c566
+ell_s7_n7.txt N=46992 t=5 k=7 v=8 ca_verify=0 verify_independent=0 | NEG(ohne Zeilen mit Praefix 0 0) ca_verify=1 verify_independent=1 | sha256 b1f3ba102838db0d63e63d61bfffe5331274dd5329cd40acf18a95c45a4b5311

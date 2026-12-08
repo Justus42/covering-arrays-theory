@@ -1,0 +1,4 @@
+Tabelle(4,6,4): N=340 | Z_4: |Stab|=1 | Z_2^2 (XOR): |Stab|=1
+Tabelle(5,7,5): N=4250 | Z_5: |Stab|=125
+b2_s3_n6: N=466 | Z_4: |Stab|=1 | Z_2^2 (XOR): |Stab|=1
+b2_s4_n7: N=5285 | Z_5: |Stab|=1
