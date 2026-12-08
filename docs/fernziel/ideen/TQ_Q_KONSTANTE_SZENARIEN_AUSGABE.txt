@@ -1,0 +1,23 @@
+I(6) Simpson: 0.002060949313114321  geschlossen: 0.0020609493131143013
+
+A) Fehlerterme wie D (delta = 20/sqrt q + 300/q, e = 10/floor(sqrt q) + 250/q), u_max = 1/100
+  Faktor 6: 1e+08: 3.000862; 1e+09: 3.002384; 1e+10: 3.002869; 1e+12: 3.003072 ; q->inf: 3.003095
+  Faktor 4: 1e+08: 3.001724; 1e+09: 3.003414; 1e+10: 3.003954; 1e+12: 3.004179 ; q->inf: 3.004204
+
+B) Szenarien fuer ein neues Stabilitaetslemma (delta = A/sqrt q bzw. A/q, e = halb so gross)
+  Faktor 6, u_max=0.0100, Fehler 20/sqrt q (wie D)  q=1e4,1e5,1e6,1e8: ['nan', 'nan', 'nan', '3.0009']
+  Faktor 6, u_max=0.0100, Fehler 2/sqrt q           q=1e4,1e5,1e6,1e8: ['nan', '2.9959', '3.0008', '3.0029']
+  Faktor 6, u_max=0.0100, Fehler 300/q              q=1e4,1e5,1e6,1e8: ['nan', '2.9995', '3.0027', '3.0031']
+  Faktor 6, u_max=0.0238, Fehler 20/sqrt q (wie D)  q=1e4,1e5,1e6,1e8: ['nan', 'nan', '2.9852', '3.0026']
+  Faktor 6, u_max=0.0238, Fehler 2/sqrt q           q=1e4,1e5,1e6,1e8: ['2.9822', '2.9977', '3.0026', '3.0046']
+  Faktor 6, u_max=0.0238, Fehler 300/q              q=1e4,1e5,1e6,1e8: ['nan', '3.0012', '3.0045', '3.0048']
+  Faktor 4, u_max=0.0100, Fehler 20/sqrt q (wie D)  q=1e4,1e5,1e6,1e8: ['nan', 'nan', 'nan', '3.0017']
+  Faktor 4, u_max=0.0100, Fehler 2/sqrt q           q=1e4,1e5,1e6,1e8: ['nan', '2.9963', '3.0017', '3.0040']
+  Faktor 4, u_max=0.0100, Fehler 300/q              q=1e4,1e5,1e6,1e8: ['nan', '3.0002', '3.0038', '3.0042']
+  Faktor 4, u_max=0.0238, Fehler 20/sqrt q (wie D)  q=1e4,1e5,1e6,1e8: ['nan', 'nan', '2.9853', '3.0042']
+  Faktor 4, u_max=0.0238, Fehler 2/sqrt q           q=1e4,1e5,1e6,1e8: ['2.9823', '2.9988', '3.0042', '3.0064']
+  Faktor 4, u_max=0.0238, Fehler 300/q              q=1e4,1e5,1e6,1e8: ['nan', '3.0027', '3.0063', '3.0067']
+
+C) c > 3 verlangt a/2 > 10/Q, also Q > 20/a; mit a <= Int_0^{1/42} kappa:
+  Faktor 6: a <= 0.003215, also q > 6221 noetig
+  Faktor 4: a <= 0.004441, also q > 4503 noetig

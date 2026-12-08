@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-08. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-09. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; M3P ohne Konto; neu `3,0008` ab `q ≥ 10⁸` ([Fable](docs/fernziel/R3_TQ_DICHOTOMIE_ABNAHME_CLAUDE.md), gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md).
+- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; M3P ohne Konto; neu `3,0008` ab `q ≥ 10⁸` ([Fable](docs/fernziel/R3_TQ_DICHOTOMIE_ABNAHME_CLAUDE.md), gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). Aufträge M (Fall b) und N (D4′) an ChatGPT, 09.12.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
