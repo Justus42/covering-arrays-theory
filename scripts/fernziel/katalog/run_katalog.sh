@@ -30,8 +30,11 @@ gate0)
   ./build/enum_kat 4 3 2 dump 0 1 1 | grep "^S " | sort > out/gate0/dump_q4_r1.txt
   ./build/enum_kat 4 3 2 dump 0 1 0 | grep "^S " | sort > out/gate0/dump_q4_r0.txt
   cmp out/gate0/dump_q4_r1.txt out/gate0/dump_q4_r0.txt && echo "dump q=4 3/2 mit und ohne R4/R5 byte-gleich" >> out/gate0/gate0.txt
+  ;;
+gate0raw)
   for k in 2 3 4 5; do ./build/raw_q4 $k 3 2 0 1; done > out/gate0/raw_q4_k2-5.txt
   for p in 0 1 2 3; do ./build/raw_q4 6 3 2 $p 4 > out/gate0/raw_q4_k6_part$p.txt & done; wait
+  # Vergleich nach dem Hauptlauf q = 4: python3 gate0_raw_cmp.py out/klassen_q4_3_2.txt out/gate0/raw_q4_*.txt
   ;;
 main)
   Q=$2; A=$3; B=$4; NP=${5:-1}; tag=q${Q}_${A}_${B}

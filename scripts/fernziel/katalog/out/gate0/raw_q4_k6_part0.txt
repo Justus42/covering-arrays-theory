@@ -1,0 +1,1 @@
+raw q=4 k=6 rho<3/2 part 0/4: lochfrei 26266813790, unter Schwelle 56808; nach rho (N/D, D=144): 204:40176 210:16632
