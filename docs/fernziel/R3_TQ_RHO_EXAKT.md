@@ -2,6 +2,7 @@
 
 - **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`). Auftrag: [`AUFTRAG_R3_TQ_RHO_EXAKT.md`](AUFTRAG_R3_TQ_RHO_EXAKT.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/r3-tq-rho-exakt-a3`, Basis `main @ d22f0c5`, vor dem Push auf `3d620c1` gesetzt (nur Registerzeilen betroffen).
 - **Lauf-ID:** `TQ-RHO-EXAKT`. **Zielzellen:** `CAN(4, 6, 4)`, `CAN(5, 7, 5)`, `CAN(6, 8, 6)` über die Formel M6.
+- **Zeitbudget:** höchstens 3 h; verbraucht rund 80 min Sitzung. Rechenzeit: Erstläufe (Gate 0 242 s, `q = 6` 1 233 s Wand, MILP-Versuche `q = 4` 600 s + 800 s, Rest unter 2 min), Wiederholung `q = 6` 1 094 s Wand. Keine Fremdmodell-Anfragen, keine Subagenten.
 - **Art:** Rechnung mit Zertifikat (vollständige Aufzählung mit begründeten Reduktionen). Keine neuen Beweise über die Reduktionen hinaus (§2; elementare Doppelzählung und Symmetrie).
 
 ## Ergebnis
@@ -67,6 +68,8 @@ Ausgabe [`out/gate0.txt`](../../scripts/fernziel/rho_exakt/out/gate0.txt) (Seed 
 | 5 | `enum_skel` ohne R3b (Vorversion) | R1–R3 | 7 | 400 542 375 | 0 | 78 s | ≈ 5·10^6 /s |
 | 6 | `enum_skel 6 1 1 run p 4`, `p = 0…3` | R1–R3b | 9 | 11 474 771 484 (Summe der 4 Teile; gleich der Vorabzählung im Zählmodus) | 0 | 1 233 s Wand (längster Teil), 3 965 s CPU | ≈ 2,9·10^6 /s je Kern |
 
+| 6 | Wiederholung nach Gate 0 (`out/repro/`) | R1–R3b | 9 | 11 474 771 484 | 0 | 1 094 s Wand | gleich |
+
 Hardware: Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB; `gcc 13.3.0 -O2`, Python 3.13.18. Keine Zufallsanteile im Hauptlauf (Aufzählung deterministisch).
 
 ## 5. Abweichungen und offene Punkte
@@ -74,7 +77,7 @@ Hardware: Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB; `gcc 13.3.0 -O2`, Python 3.13.
 - **Löser:** Das Zertifikat ist eine vollständige Aufzählung, nicht das MILP. Grund: CP-SAT bewies schon `q = 4` nicht in 800 s. HiGHS wurde bei `q ≥ 4` nicht als Hauptlöser gerechnet. Bedingung „ein Löser plus Nachzählung des Minimierers“: Aufzählung plus Nachzählung von `S_2(q)`; bei `q = 4` zwei getrennte Aufzählungen (`enum_q4`, `enum_skel`), bei `q = 5` zwei Fassungen von `enum_skel` (mit und ohne R3b).
 - **Reduktionen über die Symmetrie hinaus:** R1 (aus Identität (I)) und die Schranke `3 Z_x < qk` aus R2 sind keine Symmetrien, sondern notwendige Bedingungen für `ρ(S) < 1`. Begründet in §2, (I) zusätzlich numerisch geprüft.
 - **Modell:** Form V (Zielfunktion über (I)) ergänzt; nur in Gate 0 benutzt.
-- **Reihenfolge:** Der erste Gate-0-Lauf (Form A, 1.000 Mengen, bestanden 16:03 UTC) lag vor allen Hauptläufen; die Kontrollen der Aufzählungswerkzeuge kamen danach hinzu, der volle Gate-0-Lauf mit allen Werkzeugen lief parallel zum `q = 6`-Lauf. Der erste `q = 6`-Lauf begann 8 min vor dem Ende des vollen Gate-0-Laufs. Das Binary ist byte-gleich mit dem danach gebauten und geprüften (`cmp`). Der Lauf wurde nach bestandenem Gate wiederholt (`out/repro/`, Abschnitt 4). Die Hauptläufe `q = 4, 5` wurden nach dem Gate neu gerechnet; die Ausgaben sind gleich. REPRO_ZEILE
+- **Reihenfolge:** Der erste Gate-0-Lauf (Form A, 1.000 Mengen, bestanden 16:03 UTC) lag vor allen Hauptläufen; die Kontrollen der Aufzählungswerkzeuge kamen danach hinzu, der volle Gate-0-Lauf mit allen Werkzeugen lief parallel zum `q = 6`-Lauf. Der erste `q = 6`-Lauf begann 8 min vor dem Ende des vollen Gate-0-Laufs. Das Binary ist byte-gleich mit dem danach gebauten und geprüften (`cmp`). Der Lauf wurde nach bestandenem Gate wiederholt (`out/repro/`, Abschnitt 4). Die Hauptläufe `q = 4, 5` wurden nach dem Gate neu gerechnet; die Ausgaben sind gleich. Die Wiederholung ist in allen vier Teilen bis auf die Laufzeitzeile byte-gleich (Wand 1 094 s).
 - **`verifiers/`:** `sha256sum -c verifiers/SHA256SUMS` 3/3 OK, `git diff main -- verifiers/` leer. `python3 verifiers/test_verifiers.py` lief **nicht**: Es braucht das Binary `verifiers/ca_verify`, und das Kompilieren in `verifiers/` wurde in dieser Sitzung blockiert. Kein Array wird erzeugt oder gemeldet.
 - **Minimierer `q = 4`:** Die Rohaufzählung (`k ≤ 3`) liefert 41 472 Mengen mit `ρ = 1`. Das sind genau die Bahnen von `S_2(4)` (20 736), `S_2'` (13 824) und `S_3(4)` (6 912) ([`orbit_q4.py`](../../scripts/fernziel/rho_exakt/orbit_q4.py), [`out/orbit_q4.txt`](../../scripts/fernziel/rho_exakt/out/orbit_q4.txt)). Bei `k = 4, 5` ist das Minimum 5/4 bzw. 6/5.
 - **`q = 7`:** nicht gelaufen. Bei `k ≤ 12` und `δ ≤ 27` müssten Muster bis Größe 13 in 49 Zellen gelistet werden (`C(49, 13) ≈ 2,6·10^11`).
