@@ -1,0 +1,26 @@
+q=3 subsets with e=0, k>=1: 131964469
+min rho = 28/30, minimisers 324, first mask 0x0040454, cells: (0,0,2) (0,1,1) (0,2,0) (1,0,1) (2,0,0)
+k=1 min 15/15 count 864 mask 0x0040460
+k=2 min 28/30 count 324 mask 0x0040454
+k=3 min 45/45 count 36 mask 0x02888a0
+k=4 min 84/60 count 108 mask 0x02888a1
+k=5 min 123/75 count 108 mask 0x028a8a1
+k=6 min 162/90 count 12 mask 0x151430a
+k=7 min 213/105 count 270 mask 0x1394311
+k=8 min 264/120 count 3942 mask 0x138a9a1
+k=9 min 315/135 count 32850 mask 0x138a9a3
+k=10 min 366/150 count 167697 mask 0x1389db1
+k=11 min 417/165 count 554661 mask 0x1389db3
+k=12 min 468/180 count 1242774 mask 0x1389db7
+k=13 min 519/195 count 1957986 mask 0x1389dbf
+k=14 min 570/210 count 2241243 mask 0x1389dff
+k=15 min 621/225 count 1914762 mask 0x1389fff
+k=16 min 672/240 count 1245672 mask 0x138bfff
+k=17 min 723/255 count 625158 mask 0x138ffff
+k=18 min 774/270 count 243414 mask 0x139ffff
+k=19 min 825/285 count 73359 mask 0x13bffff
+k=20 min 876/300 count 16902 mask 0x13fffff
+k=21 min 927/315 count 2898 mask 0x17fffff
+k=22 min 978/330 count 351 mask 0x1ffffff
+k=23 min 1029/345 count 27 mask 0x3ffffff
+k=24 min 1080/360 count 1 mask 0x7ffffff

@@ -1,0 +1,4 @@
+q=4 FULL brute force KMAX=3, sets with e=0: 107360064
+k=1 min rho = 36/24 minimisers 76032
+k=2 min rho = 48/48 minimisers 34560
+k=3 min rho = 72/72 minimisers 6912

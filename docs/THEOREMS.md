@@ -80,3 +80,9 @@ Zuordnung der Marken `[OFFEN n]` in Dok. A zu den `P`-Nummern des BRIEF (aus Dok
 | P9 | `B1_full`-Anschlusslemmata: (i) welche 2D-Listen beim Einsetzen 3D-Abdeckung erhalten, (ii) Satz C.1 gilt für genau diese Ersatzlisten. | ungerade Primzahlen `p` | offen; Rechnung `91/68 + 20/27 = 2 + 145/1836` geprüft | Dok. B §1.2; BRIEF §2 | Abgrenzung `B1_full` gegen `49/27` |
 | P10 | Vollständige zeilen-gekoppelte LP-Zertifikate für `46/27`, `1879/1053`, `49/27` sowie ein allgemeines Inventar- und Kostenlemma. | Dok. C | offen; Werte sind Solverwerte ohne Zertifikat | Dok. C §2; BRIEF §2 | Bedingungen 1 und 3 in Dok. C |
 | P11 | Quantitatives Überlappungslemma mit Deckel `<= 1/2` für `HHH`-Zylinder und Herleitung von `38/81`. | Dok. C | offen; Gegenbeispiele im Zylindermodell (`\|H\| = 2`, `\|H\| = 6`) | Dok. C §2 (Bedingung 2); BRIEF §2 | Bedingung 2 in Dok. C |
+
+## 4. `t = q`, `k = q + 2` (R3/R4, Methode M3)
+
+| Name | Aussage in einem Satz | Geltungsbereich | Belegart | Fundstelle | benutzt in |
+| --- | --- | --- | --- | --- | --- |
+| `ρ_q` exakt (A3) | Für `q = 4, 5, 6` ist das lokale Minimum `ρ_q = min (Z_S + (3q/n) T_S)/(qk)` über lochfreie `S ⊆ [q]^3` mit `k ≥ 1` gleich 1 (erreicht von `S_2`); `ρ_3 = 14/15`. Mit M6 folgt `CAN(q, q+2, q) ≥` 285 / 3372 / 49410. | `q = 3, 4, 5, 6`; M6-Folgerung erbt Status B von M6 | Rechnung exakt mit Zertifikat (vollständige Aufzählung; Reduktionen R1–R3b per Argument, Identität (I) zusätzlich an 2.000 Mengen geprüft); Gate 0 mit Positiv- und Negativkontrollen; noch nicht abgenommen | [`fernziel/R3_TQ_RHO_EXAKT.md`](fernziel/R3_TQ_RHO_EXAKT.md); [`scripts/fernziel/rho_exakt/`](../scripts/fernziel/rho_exakt/) | Böden `CAN(4,6,4)`, `CAN(5,7,5)`, `CAN(6,8,6)` |
