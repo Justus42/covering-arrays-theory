@@ -1,0 +1,6 @@
+3 |S| 59 (q-1)q^q 54 Sum ab 929 (q+1)|U| 832
+3 |S| 60 (q-1)q^q 54 Sum ab 949 (q+1)|U| 860
+q 3 Mengen 30 Verletzungen 0
+4 |S| 674 (q-1)q^q 768 Sum ab 19803 (q+1)|U| 18315
+4 |S| 708 (q-1)q^q 768 Sum ab 20802 (q+1)|U| 18455
+q 4 Mengen 6 Verletzungen 0
