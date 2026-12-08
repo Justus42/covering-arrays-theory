@@ -1,0 +1,13 @@
+C_lin q=3: {'n': 5, 'd': 0, 'E': 18, 'H0': 0, 'P1': 0, 'Z': 0, 'G': 0, 'U3': 0, 'K4a': True, 'K4b': True} | Σ T_S = 0 (= U_3: True)
+C_lin q=4: {'n': 6, 'd': 0, 'E': 192, 'H0': 0, 'P1': 0, 'Z': 0, 'G': 0, 'U3': 0, 'K4a': True, 'K4b': True} | Σ T_S = 0 (= U_3: True)
+C_lin q=5: {'n': 7, 'd': 0, 'E': 2500, 'H0': 0, 'P1': 0, 'Z': 0, 'G': 0, 'U3': 0, 'K4a': True, 'K4b': True} | Σ T_S = 0 (= U_3: True)
+Parität q=3: {'n': 5, 'd': 54, 'E': 0, 'H0': 0, 'P1': 270, 'Z': 0, 'G': 972, 'U3': 1620, 'K4a': True, 'K4b': True} | Σ T_S = 1620 (= U_3: True)
+Parität q=4: {'n': 6, 'd': 768, 'E': 0, 'H0': 0, 'P1': 4608, 'Z': 0, 'G': 30720, 'U3': 61440, 'K4a': True, 'K4b': True} | Σ T_S = 61440 (= U_3: True)
+CA_340_4_6_4.txt: {'n': 6, 'd': 84, 'E': 0, 'H0': 6, 'P1': 489, 'Z': 2517, 'G': 213, 'U3': 232, 'K4a': True, 'K4b': True} | Σ T_S = 232 (= U_3: True)
+CA_4250_5_7_5.txt: {'n': 7, 'd': 1125, 'E': 0, 'H0': 0, 'P1': 7875, 'Z': 58875, 'G': 14125, 'U3': 16500, 'K4a': True, 'K4b': True} | Σ T_S = 16500 (= U_3: True)
+CA_111_4_6_3.txt: {'n': 6, 'd': 30, 'E': 0, 'H0': 0, 'P1': 180, 'Z': 378, 'G': 258, 'U3': 336, 'K4a': True, 'K4b': True} | Σ T_S = 336 (= U_3: True)
+CA_1312_5_7_4.txt: {'n': 7, 'd': 288, 'E': 0, 'H0': 336, 'P1': 1512, 'Z': 10584, 'G': 2808, 'U3': 5040, 'K4a': True, 'K4b': True} | Σ T_S = 5040 (= U_3: True)
+O1 Brute force q=3 (h = 1, 2): Gegenbeispiele 0
+Muster (6) q=3: Profile [[3, 1, 1], [2, 2, 1], [2, 2, 1]], keine Gerade doppelt: True
+Muster (6) q=4: Profile [[4, 1, 1, 1], [2, 2, 2, 1], [2, 2, 2, 1]], keine Gerade doppelt: True
+Muster (6) q=5: Profile [[5, 1, 1, 1, 1], [2, 2, 2, 2, 1], [2, 2, 2, 2, 1]], keine Gerade doppelt: True
