@@ -39,7 +39,7 @@ and, as an application of Gardiner's geometric lemma and the
 counting argument of Colbourn et al., improved finite lower bounds. Standard symbol fusion yields an
 upper bound of order $q^2$ along $q=2^h-1$, leaving an exponent gap.
 The work was produced by AI systems under the author's direction and
-checked by formal verification, independent computation and
+checked, in part by formal verification and otherwise by independent computation and
 cross-review between systems; it has not been reviewed by a human
 expert.
 \end{abstract}
@@ -82,15 +82,17 @@ Their argument uses a symbol cut with at most one extra row and
 F\"uredi's theorem on pair covers \cite{Furedi}. It also gives
 $\Delta_q\ge2q$ when no projective plane of order $q$ exists.
 For the different parameter $k=q+3$, the literature comparison
-records a bound $3q$ from Stevens, Moura and Mendelsohn (1998) and
-array derivation \cite{SMM}. This does not give that bound at $q+2$.
+records a lower bound $3q$ on the excess, obtained from Stevens, Moura
+and Mendelsohn (1998) \cite{SMM} by array derivation. This does not give
+that bound at $k=q+2$.
 Our documented, non-exhaustive priority search \cite{DataRepo} did not
 locate a previously published lower bound growing with $q$ at $k=q+2$
 that holds for all odd orders.
 
 % Beleg A: oct PRs 66, 67, 69, 71; B: method witness and Theorem D.
 Our principal results are Lemma~\ref{lem:parity} (parity and coupling)
-and the following three statements. The symbol cut and its pair cover
+and the following three statements, Theorem~A, Corollary~B and
+Theorem~C. The symbol cut and its pair cover
 are those of the CKRS argument \cite{CKRS}, and the outer-point parity
 count for $q+2$ points of a projective plane appears in
 Gardiner \cite{Gardiner}. Our contribution in Lemma~\ref{lem:parity}
@@ -116,7 +118,7 @@ along $q=2^h-1$. A separate construction for square prime powers
 has excess at most $q^{5/2}-q^{3/2}$. Even on the first sequence,
 the gap between the known lower and upper exponents is unresolved.
 We distinguish these general array bounds from restrictions on
-constructions retaining a complete Reed--Solomon core.
+constructions retaining a full Reed--Solomon core.
 
 The main lower bound, its higher-strength corollary and a root-free
 version of the asymptotic bound are formalized in Lean~4 with Mathlib
@@ -267,7 +269,7 @@ in the outer-point inequality proves the claim.
 \begin{remark}
 If $d=0$ then every excess vanishes, contradicting
 \eqref{eq:r1-k4-coupling} since $A>0$. This recovers Bush's theorem
-for $t=3$. The novelty question concerns quantitative excess, not
+for $t=3$. Our contribution concerns the quantitative excess, not
 the index-one nonexistence conclusion itself. The parity argument
 above uses neither a field nor the existence of a projective plane;
 it applies even when the symbol cut is far from an orthogonal array.
@@ -367,8 +369,8 @@ $A/q^2,S_0/d,R_0/d,P_0/d,qh_0/d$ tend to
 $1/4,1,1/3,5/6,5/4$, respectively, uniformly for bounded $x$.
 Thus $a^4=(2000/729)x^4+o(1)$ and $g^2=(5/3)x^2+o(1)$.
 Subadditivity of the fourth and square roots on the nonnegative
-reals gives $|u^{1/p}-v^{1/p}|\le |u-v|^{1/p}$ for $p=4,2$
-and $u,v\ge0$, so the errors remain $o(1)$ on taking roots.
+reals gives $|y^{1/p}-z^{1/p}|\le |y-z|^{1/p}$ for $p=4,2$
+and $y,z\ge0$, so the errors remain $o(1)$ on taking roots.
 Equation \eqref{eq:r1-k4-affine} implies
 $1\le ((2000/729)^{1/4}+\sqrt{5/3})x+o(1)$, proving the limit claim
 on taking minimum-size arrays.
@@ -377,7 +379,7 @@ on taking minimum-size arrays.
 
 \begin{remark}
 % Beleg A: K4FinBound, PR 69; B: editorial presentation.
-The earlier finite version for $q\ge101$ uses $d/q^2\le1/30$,
+An earlier version of this argument, for $q\ge101$, uses $d/q^2\le1/30$,
 $a<9/20$ and $g<53/100$. The threshold $81$ is a refinement
 of the same proof, not a change of method. The inequality
 \eqref{eq:r1-k4-affine} itself allows arbitrary $\beta>0$;
@@ -391,7 +393,8 @@ positive rationals $x,\alpha,\gamma$ with
  (2000/729)x^4<\alpha^4,\qquad (5/3)x^2<\gamma^2,
  \qquad \alpha+\gamma<1,
 \]
-there is $q_0$ such that $x^2q^3<d^2$ for every odd $q\ge q_0$.
+there is $q_0$ such that $x^2q^3<d^2$ for every odd $q\ge q_0$
+and every $\CA(q^3+d;3,q+2,q)$.
 These rational triples exist for every rational $0<x<c_*$, by density
 of the rationals, and only for such $x$. Since $d\ge0$, the eventual
 strict lower bounds for all such $x$ are equivalent to
@@ -762,10 +765,11 @@ Appendix~\ref{app:C-exceptional-lengths}.
 The repository data file
 \path{data/r1_satz_c_zeugen.csv} \cite{DataRepo}
 contains the lengths and exact rational weights for every
-odd $q$ from $3$ to $10001$.
+odd $q$ from $3$ to $10001$ (the value $q=10001$ is also covered
+analytically).
 The finite verification uses two separately implemented
 exact-arithmetic computations, with an additional independent
-integer-arithmetic check for this revision.
+integer-arithmetic check.
 
 For clarity, the positivity test can be performed entirely
 with integers. Set $D=q^2+\mu$ and form the three points
@@ -942,7 +946,7 @@ upper bound of this order for actual covering arrays. Stronger relaxations, for 
 joint realization of comparison rows or distance-distribution
 constraints, are not analyzed here.
 
-The one-block witness fails a purity condition for integral
+The relaxation witness fails a purity condition for integral
 realizations of its cell masses. To see the condition, let $r$ be
 a row with a singleton symbol $a=r_j$. In the fiber $s_j=a$,
 of size $q^2+\mu$, each of the $q+1$ other columns agrees with $r$
@@ -965,9 +969,10 @@ A different strengthening is the cutwise form
  \sum_{s:\,s_j\ne r_j}\binom{a(r,s)}3+\frac{S(r)}2\ \ge\ A
  \qquad(\text{every column } j)
 \]
-of the coupling, which holds for every covering array before the bound by
-$H$.
-Whether these conditions raise the exponent above $3/2$ remains open.
+of the coupling, which holds for every covering array (it is the
+inequality obtained in the proof of Lemma~\ref{lem:parity} before the sum
+is bounded by $H$).
+Whether the purity condition or this cutwise form raises the exponent above $3/2$ remains open.
 % Beleg C (core steps checked by Claude): docs/fernziel/openrouter/ASTRA_R1_{A,C,D}_2026-12-07.md;
 % R1_ASTRA_A_GEGENLESE_CLAUDE.md, R1_ASTRA_CD_GEGENLESE_CLAUDE.md.
 
@@ -1006,7 +1011,7 @@ Hence $o\le4\sum_i\binom i3a_i=4T(X)$; each collinear triple
 is counted exactly once because its line is unique.
 For Gardiner's sharper estimate, count the $q+1-i$ outer points
 of each odd secant with $i$ points in $X$. The weighted inequality
-in the remark after Lemma~\ref{lem:parity}, with $D_\sigma=0$
+in the first remark after Lemma~\ref{lem:parity}, with $D_\sigma=0$
 (the pair degrees in a plane are one), gives
 $q^2-1\le(4q-2)T(X)$. Since $(q^2-1)/(4q-2)>q/4$ for $q\ge3$,
 the stated integer bound follows.
@@ -1142,13 +1147,13 @@ and Theorem~A for $q\ge81$. The full dataset is in
 \path{data/r1_untergrenzen.csv}.
 
 The full dataset covers all 48 odd orders from 7 to 101. For
-$q=7,9,\ldots,25$ the CKRS comparison is also the R15 entry in the
+$q=7,9,\ldots,25$ the CKRS comparison is also the corresponding entry in the
 \texttt{ca-tools} table at commit
 \href{https://github.com/chrispbsmolen/ca-tools/commit/f3628a35caed3dc9f08c67cc4781d3efbe0417e1}{\texttt{f3628a35}}.
 Beyond 25 the CKRS values are from their theorem, not from that table.
 At $q=101$ the exact chain gives $d\ge351$, improving the integer
 bound from Theorem~A. Reproduction instructions and the underlying
-CSV are in the data repository \cite{DataRepo}.
+CSV are in the project repository \cite{DataRepo}.
 
 \section{Upper bounds and open problems}
 \label{sec:upper}
@@ -1935,7 +1940,7 @@ registered in the Palomar registry (see Data availability); the other
 three are formalized but not registered, since Lemma~\ref{lem:triples} is due to Gardiner and the
 supplement follows from the argument of CKRS. The inequality $o\le4T(X)$ of
 Lemma~\ref{lem:triples}, used only in the remark on order seven, is not
-formalized. All statements are proved without
+formalized. All nine formalized statements are proved without
 additional hypotheses, using only the standard axioms \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound}; F\"uredi's theorem
 enters through Gardiner's Lean formalization of Sane's proof
@@ -1966,8 +1971,9 @@ to pursue and to publish, and takes responsibility for the
 publication.
 
 Because no human expert has checked the work, it was built with the
-following safeguards, all documented in the repositories
-\cite{DataRepo,LeanRepo}.
+following safeguards, documented in the repositories
+\cite{DataRepo,LeanRepo} and in the development repository named in
+Section~\ref{sec:limitations}.
 \begin{enumerate}
 \item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B,
  Lemma~\ref{lem:triples} (except the inequality $o\le4T(X)$) and Theorem~D
@@ -1975,12 +1981,13 @@ following safeguards, all documented in the repositories
  are machine-checked in Lean~4 with Mathlib, using only
  the standard axioms; the formal statements were compared line by line
  with the statements in this paper by a separate AI reviewer session.
-\item Every finite computation (Table~\ref{tab:bounds}, the finite range
- of Theorem~C) was carried out in exact arithmetic by at least two
+\item The finite computations for Table~\ref{tab:bounds} and for the
+ finite range of Theorem~C were carried out in exact arithmetic by at least two
  independently written programs with identical output.
 \item Every prose proof was written by one system and cross-checked by
  another. The complete manuscript was read twice by a further system
- acting as referee; no fatal objection remained.
+ acting as an internal reviewer; no objection affecting the stated
+ results remained.
 \item The literature and priority comparison was carried out by two
  systems and checked against the original sources where these were
  accessible. It located the prior work of Gardiner \cite{Gardiner}
