@@ -1,0 +1,12 @@
+T1 Dreibein q = 5..31 ungerade: alle bestanden (k = h-1, X = 3h(h-1), Z = 3k(h+1), T = 0, r_S = 0, rho = 3(q+1)/(2q))
+T2 q=11: 9/9; F = (q^3-2q^2-5q+2)/4: True; rho_bar=18/11; Quote=0.7121; d q^2/B = 4.672; a_*/Codegroesse = 1.168 (ZU GROSS)
+T2 q=13: 9/9; F = (q^3-2q^2-5q+2)/4: True; rho_bar=21/13; Quote=0.6813; d q^2/B = 4.517; a_*/Codegroesse = 0.903 (passt)
+T2 q=17: 9/9; F = (q^3-2q^2-5q+2)/4: True; rho_bar=27/17; Quote=0.6405; d q^2/B = 4.350; a_*/Codegroesse = 0.621 (passt)
+T2 q=19: 9/9; F = (q^3-2q^2-5q+2)/4: True; rho_bar=30/19; Quote=0.6263; d q^2/B = 4.300; a_*/Codegroesse = 0.538 (passt)
+T3 [5]^7, 125 Zentren (Mindestabstand 4): Schnitte mit >1 Zentrum: 0; 2-Flaechen mit uneinheitlichen Kennzahlen: 0 von 65625; 4-Schnitte mit F2-Verstoss: 0
+T4 F_3 (F1) aus C-Momenten: q=21: ok, q=27: ok, q=33: ok, q=75: ok, q=81: ok
+T4 q=75: c_3 = 9.7690, C_min = 10, Entwicklung 9+54/q+261/q^2 = 9.7664
+T4 q=81: c_3 = 9.7085, C_min = 10, Entwicklung 9+54/q+261/q^2 = 9.7064
+T4 abgeschnittenes S_2 q=40: k=37 (p-2=37), T=0, e=0, rho=21/20 = 3-2p/q: True
+T4 abgeschnittenes S_2 q=80: k=76 (p-2=76), T=0, e=0, rho=21/20 = 3-2p/q: True
+GESAMT: alle bestanden
