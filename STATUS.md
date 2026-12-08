@@ -28,7 +28,8 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Lean R1: K3, K4-fin A (oct #66–#69); Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; Abnahmen 08.12. (Theorie, Rechnung, K3, P5, [`p(q)`](docs/fernziel/R3_POLYCHROM_OBEN_ABNAHME_CLAUDE.md)): ANSAETZE; `t = q`: flach `Θ(q^{q−1})`, [`2+c`](docs/fernziel/R3_TQ_KONSTANTE_ORDNUNG_ABNAHME_CLAUDE.md) B (B2 verbessert); offen: Ordnung allgemein. Fokus R1: [Übergabe](docs/UEBERGABE_R1_2026-12-06.md); [Tabelle](docs/fernziel/R1_TABELLE.md) fertig (`q ≥ 9` über ca-tools; melden: `q = 9…25`, nur `21` oder keine?); Vier-Spalten fertig (`R1-RUNDE`), Gegenlese?
+- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; Abnahmen 08.12. (Theorie, Rechnung, K3, P5, [`p(q)`](docs/fernziel/R3_POLYCHROM_OBEN_ABNAHME_CLAUDE.md)): ANSAETZE; `t = q`: flach `Θ(q^{q−1})`, [`2+c`](docs/fernziel/R3_TQ_KONSTANTE_ORDNUNG_ABNAHME_CLAUDE.md) B (B2 verbessert); offen: Ordnung allgemein. R1 abgeschlossen ([Übergabe](docs/fernziel/IDEEN_R1_EXPONENT_UND_BODEN_2026-12-08.md)).
+- Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md), `ea7b0e2`): 18 direkt (R1-D 10, B2 6, R2-K 2), 37 abgeleitet; Issue nach R3/R4-Manuskript neu rechnen.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
