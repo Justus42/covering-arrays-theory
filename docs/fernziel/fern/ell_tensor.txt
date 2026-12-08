@@ -1,0 +1,18 @@
+# TENSOR-AG: |A_T| fuer Tensor-Codes vom Geschlecht 0 (RS) und 1 (elliptisch); Einheit u = q^(t-1)
+# Spalten: s n t q | q^t | S_min | K4 | RS (g=0; Formel) | elliptisch min/max ueber Proben | bestes Rang-Array b2
+s=3 n=5 t=3 q=4 | q^t=64 | S_min=100 (2.250 u) | K4=88 (1.500 u) | RS=- | ell=124 (3.750 u) / 160 (6.000 u) (36 Proben, 36 Kurven mit >= n affinen Punkten) | b2=100 (2.250 u)
+   beste Kurve (a1,a3,a2,a4,a6)=(0, 1, 0, 2, 0) Punkte=[(2, 2), (1, 2), (2, 0), (1, 0), (0, 2)] | s=3 n=5 |A_T|=124 N_1=120 N_2=4 S=136
+s=4 n=5 t=3 q=5 | q^t=125 | S_min=185 (2.400 u) | K4=165 (1.600 u) | RS=- | ell=165 (1.600 u) / 325 (8.000 u) (60 Proben, 360 Kurven mit >= n affinen Punkten) | b2=165 (1.600 u)
+   beste Kurve (a1,a3,a2,a4,a6)=(3, 2, 3, 2, 0) Punkte=[(0, 0), (3, 1), (0, 2), (1, 0), (1, 1)] | s=4 n=5 |A_T|=165 N_1=160 N_2=5 S=185
+s=4 n=7 t=5 q=5 | q^t=3125 | S_min=5425 (3.680 u) | K4=4125 (1.600 u) | RS=- | ell=5725 (4.160 u) / 6365 (5.184 u) (60 Proben, 104 Kurven mit >= n affinen Punkten) | b2=5285 (3.456 u)
+   beste Kurve (a1,a3,a2,a4,a6)=(0, 1, 0, 0, 0) Punkte=[(2, 3), (0, 0), (0, 1), (1, 3), (1, 2), (2, 2), (3, 3)] | s=4 n=7 |A_T|=5725 N_1=5580 N_2=140 N_3=5 S=6385
+s=5 n=5 t=3 q=6 | q^t=216 | S_min=306 (2.500 u) | K4=276 (1.667 u) | RS=276 (1.667 u) = Formel | ell=276 (1.667 u) / 576 (10.000 u) (60 Proben, 1500 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(4, 3, 3, 0, 0) Punkte=[(4, 4), (1, 4), (3, 2), (4, 2), (3, 3)] | s=5 n=5 |A_T|=276 N_1=270 N_2=6 S=306
+s=5 n=7 t=5 q=6 | q^t=7776 | S_min=12516 (3.657 u) | K4=9936 (1.667 u) | RS=- | ell=13536 (4.444 u) / 15036 (5.602 u) (60 Proben, 750 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(4, 3, 2, 4, 3) Punkte=[(2, 3), (1, 0), (1, 3), (0, 4), (4, 0), (3, 0), (0, 3)] | s=5 n=7 |A_T|=13536 N_1=13320 N_2=210 N_3=6 S=14766
+s=7 n=5 t=3 q=8 | q^t=512 | S_min=680 (2.625 u) | K4=624 (1.750 u) | RS=624 (1.750 u) = Formel | ell=624 (1.750 u) / 1408 (14.000 u) (60 Proben, 11662 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(3, 6, 3, 5, 1) Punkte=[(4, 0), (3, 0), (5, 4), (5, 3), (6, 5)] | s=7 n=5 |A_T|=624 N_1=616 N_2=8 S=680
+s=7 n=7 t=5 q=8 | q^t=32768 | S_min=47440 (3.582 u) | K4=39936 (1.750 u) | RS=41896 (2.229 u) = Formel | ell=46992 (3.473 u) / 55224 (5.482 u) (60 Proben, 8232 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(6, 2, 4, 6, 3) Punkte=[(0, 4), (6, 0), (1, 0), (4, 5), (4, 4), (3, 1), (2, 5)] | s=7 n=7 |A_T|=46992 N_1=46592 N_2=392 N_3=8 S=50184
+s=8 n=7 t=5 q=9 | q^t=59049 | S_min=82305 (3.545 u) | K4=70713 (1.778 u) | RS=73593 (2.217 u) = Formel | ell=82233 (3.534 u) / 100665 (6.343 u) (60 Proben, 20608 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(2, 3, 6, 7, 4) Punkte=[(2, 4), (6, 4), (1, 6), (3, 3), (3, 6), (7, 5), (4, 6)] | s=8 n=7 |A_T|=82233 N_1=81720 N_2=504 N_3=9 S=86913

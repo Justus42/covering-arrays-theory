@@ -1,0 +1,65 @@
+# Sonde GRUPPEN: f = Summe_b |G \ S b S|; 30 Neustarts x 40000 Zuege je (G, q); Seed = |G|*100 + q
+G=Z21 (abelsche Kontrolle) |G|=21 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=0 | LOESUNG S=[0, 15, 12, 1, 19, 17, 13] Gegenprobe(Python)=True | Satz G: |SS|=21 <= (q^2+q+delta_2)/2=28 (delta_2=0; einseitig 0, 0); 2|G|=42 <= Summe sq + diag=56 (inv=0)
+G=SL(2,3) (Positivkontrolle) |G|=24 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=0 | LOESUNG S=[0, 11, 22, 15, 21, 13, 16] Gegenprobe(Python)=True | Satz G: |SS|=24 <= (q^2+q+delta_2)/2=29 (delta_2=3; einseitig 9, 9); 2|G|=48 <= Summe sq + diag=80 (inv=1)
+G=Z13:Z3 |G|=39 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=304
+G=Z13:Z3 |G|=39 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=156
+G=D20=Z20:Z2 |G|=40 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=336
+G=D20=Z20:Z2 |G|=40 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=194
+G=Z5:Z8 |G|=40 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=340
+G=Z5:Z8 |G|=40 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=188
+G=AGL(1,7)=Z7:Z6 |G|=42 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=290
+G=AGL(1,7)=Z7:Z6 |G|=42 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=164
+G=D21 |G|=42 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=396
+G=D21 |G|=42 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=228
+G=Z7:Z3 x Z2 |G|=42 q=7 q(q+1)/2=28 q^2-q+1=43 | bestes f=412
+G=Z7:Z3 x Z2 |G|=42 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=228
+G=Z11:Z4 |G|=44 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=300
+G=D22 |G|=44 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=300
+G=GL(2,3) |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=360
+G=GL(2,3) |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=192
+G=SL(2,3) x Z2 |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=404
+G=SL(2,3) x Z2 |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=152
+G=F16:C3 |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=384
+G=F16:C3 |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=216
+G=A4 x Z2 x Z2 |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=384
+G=A4 x Z2 x Z2 |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=200
+G=D24 |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=420
+G=D24 |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=238
+G=Z3:Z16 |G|=48 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=440
+G=Z3:Z16 |G|=48 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=224
+G=Z13:Z4 |G|=52 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=520
+G=Z13:Z4 |G|=52 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=308
+G=D26 |G|=52 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=584
+G=D26 |G|=52 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=348
+G=Z9:Z6 |G|=54 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=594
+G=Z9:Z6 |G|=54 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=162
+G=D27 |G|=54 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=654
+G=D27 |G|=54 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=404
+G=Z11:Z5 |G|=55 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=688
+G=Z11:Z5 |G|=55 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=390
+G=F8:C7 |G|=56 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=492
+G=F8:C7 |G|=56 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=318
+G=F8:C7 |G|=56 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=176
+G=D28 |G|=56 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=784
+G=D28 |G|=56 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=474
+G=D28 |G|=56 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=258
+G=Z7:Z8 |G|=56 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=796
+G=Z7:Z8 |G|=56 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=484
+G=Z7:Z8 |G|=56 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=200
+G=Z19:Z3 |G|=57 q=8 q(q+1)/2=36 q^2-q+1=57 | bestes f=780
+G=Z19:Z3 |G|=57 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=510
+G=Z19:Z3 |G|=57 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=276
+G=Z17:Z4 |G|=68 q=9 q(q+1)/2=45 q^2-q+1=73 | bestes f=1032
+G=Z17:Z4 |G|=68 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=692
+G=Z17:Z4 |G|=68 q=11 q(q+1)/2=66 q^2-q+1=111 | bestes f=416
+G=F8:C7 x Z2 |G|=112 q=12 q(q+1)/2=78 q^2-q+1=133 | bestes f=1928
+G=F8:C7 x Z2 |G|=112 q=13 q(q+1)/2=91 q^2-q+1=157 | bestes f=1112
+G=F8:C7 x Z2 |G|=112 q=14 q(q+1)/2=105 q^2-q+1=183 | bestes f=632
+G=F16:C5 |G|=80 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=1152
+G=F16:C5 |G|=80 q=11 q(q+1)/2=66 q^2-q+1=111 | bestes f=672
+G=F16:C5 |G|=80 q=12 q(q+1)/2=78 q^2-q+1=133 | bestes f=384
+G=Z13:Z6 |G|=78 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=1152
+G=Z13:Z6 |G|=78 q=11 q(q+1)/2=66 q^2-q+1=111 | bestes f=706
+G=Z7:Z6 x Z2 |G|=84 q=10 q(q+1)/2=55 q^2-q+1=91 | bestes f=1368
+G=Z7:Z6 x Z2 |G|=84 q=11 q(q+1)/2=66 q^2-q+1=111 | bestes f=798
+G=Z7:Z6 x Z2 |G|=84 q=12 q(q+1)/2=78 q^2-q+1=133 | bestes f=288

@@ -1,0 +1,63 @@
+# Teil 1: G1 auf Zufallsmengen (je Gruppe und q = 2..min(|G|,12): 300 Mengen); Verstoesse muessen 0 sein
+G=S3=D3 |G|=6: 1500 Mengen, Verstoesse G1: 0, Gleichheit: 170
+G=D4 |G|=8: 2100 Mengen, Verstoesse G1: 0, Gleichheit: 138
+G=Q8=Z4.Z2 |G|=8: 2100 Mengen, Verstoesse G1: 0, Gleichheit: 130
+G=D5 |G|=10: 2700 Mengen, Verstoesse G1: 0, Gleichheit: 255
+G=D6 |G|=12: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 168
+G=A4 |G|=12: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 419
+G=D7 |G|=14: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 288
+G=Z7:Z3 |G|=21: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 622
+G=D8 |G|=16: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 234
+G=Z8:Z2 (k=3) |G|=16: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 313
+G=Z8:Z2 (k=5) |G|=16: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 316
+G=Z4:Z4 |G|=16: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 262
+G=Z5:Z4 |G|=20: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 444
+G=Dic5=Z5:Z4 (k=4) |G|=20: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 334
+G=D9 |G|=18: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 334
+G=D10 |G|=20: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 246
+G=SL(2,3) |G|=24: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 509
+G=AGL(1,7) |G|=42: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 633
+G=GL(2,3) |G|=48: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 582
+G=F8:C7 |G|=56: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 725
+G=F16:C3 |G|=48: 3300 Mengen, Verstoesse G1: 0, Gleichheit: 591
+# Teil 2: alle Loesungen S (1 in S, S b S = G fuer alle b), vollstaendig; G2 und G3
+G=S3=D3 |G|=6 q=3 (q(q+1)/2=6, q^2/2=4.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=S3=D3 |G|=6 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=10 | G2-Verstoesse=0 kleinster Schlupf=14 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=0
+G=S3=D3 |G|=6 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=5 | G2-Verstoesse=0 kleinster Schlupf=22 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=6
+G=D4 |G|=8 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=8 | G2-Verstoesse=0 kleinster Schlupf=16 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=0
+G=D4 |G|=8 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=35 | G2-Verstoesse=0 kleinster Schlupf=26 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=0
+G=Q8=Z4.Z2 |G|=8 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=8 | G2-Verstoesse=0 kleinster Schlupf=0 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=0
+G=Q8=Z4.Z2 |G|=8 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=35 | G2-Verstoesse=0 kleinster Schlupf=14 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=0
+G=D5 |G|=10 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D5 |G|=10 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=50 | G2-Verstoesse=0 kleinster Schlupf=28 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=2
+G=D5 |G|=10 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=126 | G2-Verstoesse=0 kleinster Schlupf=38 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=0
+G=D6 |G|=12 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D6 |G|=12 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=252 | G2-Verstoesse=0 kleinster Schlupf=44 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=4
+G=A4 |G|=12 q=4 (q(q+1)/2=10, q^2/2=8.0): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=0 G3-Verstoesse=0 kleinster Schlupf=None
+G=A4 |G|=12 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=20 | G2-Verstoesse=0 kleinster Schlupf=22 | abelsche Index-2-Untergruppen=0 G3-Verstoesse=0 kleinster Schlupf=None
+G=A4 |G|=12 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=372 | G2-Verstoesse=0 kleinster Schlupf=26 | abelsche Index-2-Untergruppen=0 G3-Verstoesse=0 kleinster Schlupf=None
+G=D7 |G|=14 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D7 |G|=14 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=210 | G2-Verstoesse=0 kleinster Schlupf=46 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=2
+G=D8 |G|=16 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D8 |G|=16 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=96 | G2-Verstoesse=0 kleinster Schlupf=52 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=2
+G=D8 |G|=16 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=2408 | G2-Verstoesse=0 kleinster Schlupf=66 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=4
+G=Z8:Z2 (k=3) |G|=16 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=Z8:Z2 (k=3) |G|=16 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=96 | G2-Verstoesse=0 kleinster Schlupf=28 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=2
+G=Z8:Z2 (k=3) |G|=16 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=2464 | G2-Verstoesse=0 kleinster Schlupf=38 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=4
+G=Z8:Z2 (k=5) |G|=16 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=None
+G=Z8:Z2 (k=5) |G|=16 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=288 | G2-Verstoesse=0 kleinster Schlupf=20 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=0
+G=Z8:Z2 (k=5) |G|=16 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=2688 | G2-Verstoesse=0 kleinster Schlupf=32 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=4
+G=Z4:Z4 |G|=16 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=None
+G=Z4:Z4 |G|=16 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=2072 | G2-Verstoesse=0 kleinster Schlupf=36 | abelsche Index-2-Untergruppen=3 G3-Verstoesse=0 kleinster Schlupf=4
+G=Z5:Z4 |G|=20 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=0 G3-Verstoesse=0 kleinster Schlupf=None
+G=Z5:Z4 |G|=20 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=175 | G2-Verstoesse=0 kleinster Schlupf=50 | abelsche Index-2-Untergruppen=0 G3-Verstoesse=0 kleinster Schlupf=None
+G=Dic5=Z5:Z4 (k=4) |G|=20 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=Dic5=Z5:Z4 (k=4) |G|=20 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=Dic5=Z5:Z4 (k=4) |G|=20 q=8 (q(q+1)/2=36, q^2/2=32.0): Loesungen=11840 | G2-Verstoesse=0 kleinster Schlupf=20 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=4
+G=D9 |G|=18 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D9 |G|=18 q=7 (q(q+1)/2=28, q^2/2=24.5): Loesungen=378 | G2-Verstoesse=0 kleinster Schlupf=70 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=2
+G=D10 |G|=20 q=5 (q(q+1)/2=15, q^2/2=12.5): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D10 |G|=20 q=6 (q(q+1)/2=21, q^2/2=18.0): Loesungen=0 | G2-Verstoesse=0 kleinster Schlupf=None | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=None
+G=D10 |G|=20 q=8 (q(q+1)/2=36, q^2/2=32.0): Loesungen=9760 | G2-Verstoesse=0 kleinster Schlupf=92 | abelsche Index-2-Untergruppen=1 G3-Verstoesse=0 kleinster Schlupf=4
+# Teil 3: SL(2,3), q = 7, alle Loesungen
+SL(2,3) q=7: Loesungen=28 | kleinster Schlupf G1 (Schranke - |SS|)=5.5 | kleinster Schlupf G2 (rechte Seite - 2|G|)=32

@@ -1,0 +1,98 @@
+# FASER-KOORD: n_max(G) = groesste Familie von q-Mengen mit paarweise voller Summenmenge; Deckel ncap
+## q=3, ncap=8 (Ziel n=5; Schwelle M>=7 fuer <=34; CAN(3,5,3)=33)
+q=3 G=Z5 M=5 Mengen=6 Kanten=15 Schleifen=6 n_max>=8 Knoten=1 Zeit=0.0s => CAN(6,8,3) <= 1312
+  Zeuge: {0,1,2} {0,1,2} {0,1,2} {0,1,2} {0,1,2} {0,1,2} {0,1,2} {0,1,2}
+q=3 G=Z6 M=6 Mengen=10 Kanten=36 Schleifen=0 n_max=4 Knoten=84 Zeit=0.0s
+  Zeuge: {0,1,2} {0,1,3} {0,1,4} {0,2,4}
+q=3 G=Z7 M=7 Mengen=15 Kanten=36 Schleifen=0 n_max=3 Knoten=54 Zeit=0.0s
+  Zeuge: {0,1,2} {0,1,4} {0,2,4}
+q=3 G=Z8 M=8 Mengen=21 Kanten=9 Schleifen=0 n_max=2 Knoten=27 Zeit=0.0s
+  Zeuge: {0,1,2} {0,2,5}
+q=3 G=Z2xZ4 M=8 Mengen=21 Kanten=0 Schleifen=0 n_max=1 Knoten=21 Zeit=0.0s
+  Zeuge: {0,1,2}
+q=3 G=Z2xZ2xZ2 M=8 Mengen=21 Kanten=0 Schleifen=0 n_max=1 Knoten=21 Zeit=0.0s
+  Zeuge: {0,1,2}
+q=3 G=Z9 M=9 Mengen=28 Kanten=9 Schleifen=0 n_max=2 Knoten=33 Zeit=0.0s
+  Zeuge: {0,1,2} {0,3,6}
+q=3 G=Z3xZ3 M=9 Mengen=28 Kanten=30 Schleifen=0 n_max=4 Knoten=44 Zeit=0.0s
+  Zeuge: {0,1,2} {0,3,6} {0,4,8} {0,5,7}
+## q=4, ncap=10 (Ziel n=6; Schwelle M>=13 fuer 315 < 340 Tabelle)
+q=4 G=Z9 M=9 Mengen=56 Kanten=1042 Schleifen=12 n_max>=10 Knoten=27 Zeit=0.0s => CAN(8,10,4) <= 116508
+  Zeuge: {0,1,2,3} {0,1,2,5} {0,1,2,6} {0,1,3,7} {0,1,3,7} {0,1,3,7} {0,1,3,7} {0,1,3,7} {0,1,3,7} {0,1,3,7}
+q=4 G=Z3xZ3 M=9 Mengen=56 Kanten=1060 Schleifen=24 n_max>=10 Knoten=676 Zeit=0.0s => CAN(8,10,4) <= 116508
+  Zeuge: {0,1,2,3} {0,1,2,6} {0,1,3,6} {0,1,4,7} {0,1,5,8} {0,1,5,8} {0,1,5,8} {0,1,5,8} {0,1,5,8} {0,1,5,8}
+q=4 G=Z10 M=10 Mengen=84 Kanten=1440 Schleifen=0 n_max=5 Knoten=11792 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,1,3,6} {0,1,5,6} {0,1,5,8} {0,2,4,6}
+q=4 G=Z11 M=11 Mengen=120 Kanten=1360 Schleifen=0 n_max=3 Knoten=2179 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,1,3,7} {0,1,5,9}
+q=4 G=Z12 M=12 Mengen=165 Kanten=1168 Schleifen=0 n_max=3 Knoten=1621 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,1,4,8} {0,3,6,9}
+q=4 G=Z2xZ6 M=12 Mengen=165 Kanten=1440 Schleifen=0 n_max=4 Knoten=2565 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,1,4,8} {0,2,7,9} {0,3,6,9}
+q=4 G=Z13 M=13 Mengen=220 Kanten=512 Schleifen=0 n_max=3 Knoten=765 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,1,5,9} {0,3,6,9}
+q=4 G=Z14 M=14 Mengen=286 Kanten=384 Schleifen=0 n_max=2 Knoten=636 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,2,6,10}
+q=4 G=Z15 M=15 Mengen=364 Kanten=48 Schleifen=0 n_max=2 Knoten=404 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,3,7,11}
+q=4 G=Z16 M=16 Mengen=455 Kanten=128 Schleifen=0 n_max=2 Knoten=536 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,4,8,12}
+q=4 G=Z2xZ8 M=16 Mengen=455 Kanten=336 Schleifen=0 n_max=2 Knoten=739 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,4,8,12}
+q=4 G=Z4xZ4 M=16 Mengen=455 Kanten=568 Schleifen=0 n_max=3 Knoten=931 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,4,8,12} {0,5,10,15}
+q=4 G=Z2xZ2xZ4 M=16 Mengen=455 Kanten=904 Schleifen=0 n_max=3 Knoten=1308 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,4,8,12} {0,5,10,15}
+q=4 G=Z2xZ2xZ2xZ2 M=16 Mengen=455 Kanten=1960 Schleifen=0 n_max=5 Knoten=2022 Zeit=0.0s
+  Zeuge: {0,1,2,3} {0,4,8,12} {0,5,10,15} {0,6,11,13} {0,7,9,14}
+## q=5, ncap=7 (Ziel n=7; Schwelle M>=19 fuer 4111 < 4250 Tabelle)
+q=5 G=Z11 M=11 Mengen=210 Kanten=18925 Schleifen=75 n_max>=7 Knoten=3 Zeit=0.0s => CAN(5,7,5) <= 7102
+  Zeuge: {0,1,2,3,4} {0,1,2,3,6} {0,1,2,3,7} {0,1,2,3,7} {0,1,2,3,7} {0,1,2,3,7} {0,1,2,3,7}
+q=5 G=Z12 M=12 Mengen=330 Kanten=38510 Schleifen=5 n_max>=7 Knoten=7 Zeit=0.0s => CAN(5,7,5) <= 6510
+  Zeuge: {0,1,2,3,4} {0,1,2,3,7} {0,1,2,3,8} {0,1,2,4,8} {0,1,2,5,9} {0,1,2,6,9} {0,1,3,6,9}
+q=5 G=Z2xZ6 M=12 Mengen=330 Kanten=38785 Schleifen=5 n_max>=7 Knoten=7 Zeit=0.0s => CAN(5,7,5) <= 6510
+  Zeuge: {0,1,2,3,4} {0,1,2,3,8} {0,1,2,4,8} {0,1,2,5,9} {0,1,2,6,10} {0,1,2,6,11} {0,1,2,7,11}
+q=5 G=Z13 M=13 Mengen=495 Kanten=63255 Schleifen=15 n_max>=7 Knoten=7 Zeit=0.0s => CAN(5,7,5) <= 6009
+  Zeuge: {0,1,2,3,4} {0,1,2,3,8} {0,1,2,4,8} {0,1,2,5,10} {0,1,2,7,11} {0,1,4,7,8} {0,2,4,7,10}
+q=5 G=Z14 M=14 Mengen=715 Kanten=87550 Schleifen=0 n_max=6 Knoten=24678668 Zeit=2.1s
+  Zeuge: {0,1,2,3,4} {0,1,2,4,9} {0,1,2,7,12} {0,1,3,6,11} {0,1,4,7,12} {0,2,4,6,10}
+q=5 G=Z15 M=15 Mengen=1001 Kanten=94875 Schleifen=0 n_max=5 Knoten=1884177 Zeit=0.1s
+  Zeuge: {0,1,2,3,4} {0,1,2,5,10} {0,1,2,7,12} {0,1,4,8,12} {0,3,6,9,12}
+q=5 G=Z16 M=16 Mengen=1365 Kanten=94050 Schleifen=0 n_max=5 Knoten=537695 Zeit=0.1s
+  Zeuge: {0,1,2,3,4} {0,1,3,8,13} {0,1,4,9,14} {0,2,4,9,11} {0,2,6,8,12}
+q=5 G=Z2xZ8 M=16 Mengen=1365 Kanten=105000 Schleifen=0 n_max=4 Knoten=596114 Zeit=0.1s
+  Zeuge: {0,1,2,4,7} {0,1,2,8,9} {0,3,6,9,13} {0,3,7,8,12}
+q=5 G=Z4xZ4 M=16 Mengen=1365 Kanten=112350 Schleifen=0 n_max=4 Knoten=1977555 Zeit=0.2s
+  Zeuge: {0,1,2,3,4} {0,1,4,8,12} {0,1,4,11,14} {0,1,6,8,15}
+q=5 G=Z2xZ2xZ4 M=16 Mengen=1365 Kanten=132800 Schleifen=0 n_max=5 Knoten=1531351 Zeit=0.1s
+  Zeuge: {0,1,2,4,11} {0,1,2,4,12} {0,1,4,11,12} {0,2,4,11,12} {0,3,5,10,13}
+q=5 G=Z2xZ2xZ2xZ2 M=16 Mengen=1365 Kanten=199500 Schleifen=0 n_max=6 Knoten=54693796 Zeit=3.9s
+  Zeuge: {0,1,2,4,8} {0,1,2,4,15} {0,1,2,8,15} {0,1,4,8,15} {0,2,4,8,15} {0,3,5,9,14}
+q=5 G=Z17 M=17 Mengen=1820 Kanten=66350 Schleifen=0 n_max=4 Knoten=141457 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,1,2,7,12} {0,1,5,9,13} {0,3,6,9,12}
+q=5 G=Z18 M=18 Mengen=2380 Kanten=37875 Schleifen=0 n_max=3 Knoten=42665 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,1,5,10,13} {0,3,7,10,14}
+q=5 G=Z3xZ6 M=18 Mengen=2380 Kanten=19200 Schleifen=0 n_max=2 Knoten=21411 Zeit=0.0s
+  Zeuge: {0,1,2,3,9} {0,1,8,14,15}
+q=5 G=Z19 M=19 Mengen=3060 Kanten=20925 Schleifen=0 n_max=3 Knoten=26317 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,2,4,9,14} {0,3,6,9,14}
+q=5 G=Z20 M=20 Mengen=3876 Kanten=13175 Schleifen=0 n_max=3 Knoten=17275 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,1,5,10,15} {0,4,8,12,16}
+q=5 G=Z2xZ10 M=20 Mengen=3876 Kanten=12075 Schleifen=0 n_max=3 Knoten=15937 Zeit=0.0s
+  Zeuge: {0,1,2,4,19} {0,3,9,10,16} {0,4,8,12,16}
+q=5 G=Z21 M=21 Mengen=4845 Kanten=2725 Schleifen=0 n_max=3 Knoten=7520 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,1,6,11,16} {0,4,8,12,16}
+q=5 G=Z22 M=22 Mengen=5985 Kanten=750 Schleifen=0 n_max=2 Knoten=6695 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,2,7,12,17}
+q=5 G=Z23 M=23 Mengen=7315 Kanten=550 Schleifen=0 n_max=2 Knoten=7847 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,3,8,13,18}
+q=5 G=Z24 M=24 Mengen=8855 Kanten=50 Schleifen=0 n_max=2 Knoten=8900 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,4,9,14,19}
+q=5 G=Z2xZ12 M=24 Mengen=8855 Kanten=0 Schleifen=0 n_max=1 Knoten=8855 Zeit=0.0s
+  Zeuge: {0,1,2,3,4}
+q=5 G=Z2xZ2xZ6 M=24 Mengen=8855 Kanten=0 Schleifen=0 n_max=1 Knoten=8855 Zeit=0.0s
+  Zeuge: {0,1,2,3,4}
+q=5 G=Z25 M=25 Mengen=10626 Kanten=625 Schleifen=0 n_max=2 Knoten=10883 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,5,10,15,20}
+q=5 G=Z5xZ5 M=25 Mengen=10626 Kanten=3735 Schleifen=0 n_max=6 Knoten=12124 Zeit=0.0s
+  Zeuge: {0,1,2,3,4} {0,5,10,15,20} {0,6,12,18,24} {0,7,14,16,23} {0,8,11,19,22} {0,9,13,17,21}

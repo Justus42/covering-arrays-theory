@@ -1,0 +1,6 @@
+# TENSOR-AG: |A_T| fuer Tensor-Codes vom Geschlecht 0 (RS) und 1 (elliptisch); Einheit u = q^(t-1)
+# Spalten: s n t q | q^t | S_min | K4 | RS (g=0; Formel) | elliptisch min/max ueber Proben | bestes Rang-Array b2
+s=5 n=9 t=7 q=6 | q^t=279936 | S_min=476826 (4.220 u) | K4=357696 (1.667 u) | RS=- | ell=479796 (4.284 u) / 479796 (4.284 u) (6 Proben, 125 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(4, 3, 0, 4, 0) Punkte=[(4, 0), (2, 2), (0, 0), (4, 1), (3, 3), (0, 2), (1, 3), (1, 0), (3, 2)] | s=5 n=9 |A_T|=479796 N_1=472920 N_2=6600 N_3=270 N_4=6 S=521826
+s=7 n=9 t=7 q=8 | q^t=2097152 | S_min=3132200 (3.948 u) | K4=2555904 (1.750 u) | RS=- | ell=3144296 (3.995 u) / 3144296 (3.995 u) (6 Proben, 4802 Kurven mit >= n affinen Punkten) | b2=-
+   beste Kurve (a1,a3,a2,a4,a6)=(5, 3, 5, 1, 0) Punkte=[(0, 0), (3, 2), (6, 3), (1, 6), (4, 3), (1, 0), (3, 1), (4, 2), (6, 6)] | s=7 n=9 |A_T|=3144296 N_1=3125304 N_2=18480 N_3=504 N_4=8 S=3305072

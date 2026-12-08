@@ -1,0 +1,5 @@
+# FERN-POLY, 2026-12-08: python3 scripts/fernziel/fern/polychrom_n.py q n M sekunden [loeser]
+q=3 n=5 M=5 | Variablen=1215 Klauseln=3781 Flaechen=270 | SAT nach 0 s: Klassengroessen [45, 45, 47, 47, 47], kleinste 45 => CAN(3,5,3) <= 45
+q=3 n=5 M=6 | Variablen=1458 Klauseln=5266 Flaechen=270 | OFFEN nach 613 s (Zeitlimit 600 s), Loeser glucose4
+q=3 n=5 M=7 | Variablen=1701 Klauseln=6994 Flaechen=270 | OFFEN nach 602 s (Zeitlimit 600 s), Loeser glucose4
+q=3 n=5 M=6 | Variablen=1458 Klauseln=5266 Flaechen=270 | OFFEN nach 1500 s (timeout 1500, Rueckgabewert 124), Loeser cadical153

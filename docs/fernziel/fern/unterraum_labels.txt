@@ -1,0 +1,5 @@
+# UNTERRAUM-LABELS: |A| ueber 200 zufaellige C (Seed 20261208 + Fallnummer)
+Fall punkte2: m=2 q=3 n=5 t=3 dim C=4 | deckende Proben 198 von 200 | |A| min=51 median=89 max=243 | q^t=27, Exzess min=2.667 u (u=q^(t-1)=9) | erzwungen durch Dimension: 0 (0.000 q^t) | Kontrolle: Rang-Konstruktion s=2 (q=3, t=3); bestes Rang-Array b2: 45
+Fall spread4: m=4 q=5 n=5 t=3 dim C=7 | deckende Proben 200 von 200 | |A| min=263 median=353 max=893 | q^t=125, Exzess min=5.520 u (u=q^(t-1)=25) | erzwungen durch Dimension: 0 (0.000 q^t) | Kontrolle: Spread = Rang-Konstruktion ueber F_4 (q=5, t=3); bestes Rang-Array b2: 165
+Fall ebene+punkte3: m=3 q=5 n=7 t=5 dim C=11 | deckende Proben 200 von 200 | |A| min=21691 median=25821 max=39491 | q^t=3125, Exzess min=29.706 u (u=q^(t-1)=625) | erzwungen durch Dimension: 2605 (0.834 q^t) | gemischt (q=5, t=5); Tabelle 4250, bestes Rang-Array b2 5285
+Fall ebenen+punkte4: m=4 q=7 n=5 t=3 dim C=10 | deckende Proben 199 von 200 | |A| min=3515 median=4173 max=6639 | q^t=343, Exzess min=64.735 u (u=q^(t-1)=49) | erzwungen durch Dimension: 0 (0.000 q^t) | gemischt (q=7, t=3, q-1=6 keine Primzahlpotenz); OA: 343
