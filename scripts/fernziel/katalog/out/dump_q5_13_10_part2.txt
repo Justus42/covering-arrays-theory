@@ -1,0 +1,100 @@
+q=5 threshold 13/10: KMAX=11, max plane delta 23, plane sizes 2..12, rprune 1
+  size 2: 300 patterns, 2 canonical
+  size 3: 2300 patterns, 4 canonical
+  size 4: 12650 patterns, 10 canonical
+  size 5: 53130 patterns, 20 canonical
+  size 6: 176900 patterns, 38 canonical
+  size 7: 412300 patterns, 58 canonical
+  size 8: 728925 patterns, 78 canonical
+  size 9: excluded (delta_min 24)
+  size 10: excluded (delta_min 30)
+  size 11: excluded (delta_min 36)
+  size 12: excluded (delta_min 42)
+  k=2 profile 3 (+4 singletons): sets 0
+  k=3 profile 4 (+4 singletons): sets 0
+S 4 175 140 0,3,0 0,4,0 0,2,1 0,1,2 0,0,3 1,0,4 2,1,4 3,2,4 4,3,4
+S 4 175 140 0,3,0 0,4,0 0,2,1 0,1,2 0,0,3 1,0,4 2,1,4 3,2,4 4,4,4
+S 4 175 140 0,3,0 0,4,0 0,2,1 0,1,2 0,0,3 1,0,4 2,1,4 3,3,4 4,4,4
+S 4 175 140 0,3,0 0,4,0 0,2,1 0,1,2 0,0,3 1,0,4 2,2,4 3,3,4 4,4,4
+S 4 175 140 0,3,0 0,4,0 0,2,1 0,1,2 0,0,3 1,1,4 2,2,4 3,3,4 4,4,4
+  k=4 profile 5 (+4 singletons): sets 20475
+  k=4 profile 4 2 (+3 singletons): sets 0
+  k=4 profile 3 3 (+3 singletons): sets 0
+  k=5 profile 6 (+4 singletons): sets 20475
+  k=5 profile 5 2 (+3 singletons): sets 0
+  k=5 profile 4 3 (+3 singletons): sets 172575
+  k=5 profile 4 2 2 (+2 singletons): sets 0
+  k=6 profile 7 (+4 singletons): sets 27735
+  k=6 profile 6 2 (+3 singletons): sets 132667
+  k=6 profile 5 3 (+3 singletons): sets 0
+  k=6 profile 5 2 2 (+2 singletons): sets 1142485
+  k=6 profile 4 4 (+3 singletons): sets 0
+  k=6 profile 4 3 2 (+2 singletons): sets 2434373
+  k=6 profile 4 2 2 2 (+1 singletons): sets 0
+  k=6 profile 3 3 3 (+2 singletons): sets 0
+  k=7 profile 7 2 (+3 singletons): sets 43711
+  k=7 profile 6 3 (+3 singletons): sets 471194
+  k=7 profile 6 2 2 (+2 singletons): sets 2093663
+  k=7 profile 5 4 (+3 singletons): sets 219797
+  k=7 profile 5 3 2 (+2 singletons): sets 13483015
+  k=7 profile 5 2 2 2 (+1 singletons): sets 0
+  k=7 profile 4 4 2 (+2 singletons): sets 7492541
+  k=7 profile 4 3 3 (+2 singletons): sets 0
+  k=7 profile 4 3 2 2 (+1 singletons): sets 24094625
+  k=7 profile 4 2 2 2 2 (+0 singletons): sets 0
+  k=7 profile 3 3 3 2 (+1 singletons): sets 0
+  k=8 profile 6 4 (+3 singletons): sets 151494
+  k=8 profile 6 3 2 (+2 singletons): sets 0
+  k=8 profile 6 2 2 2 (+1 singletons): sets 5330850
+  k=8 profile 5 5 (+3 singletons): sets 597041
+  k=8 profile 5 4 2 (+2 singletons): sets 2545309
+  k=8 profile 5 3 3 (+2 singletons): sets 4733257
+  k=8 profile 5 3 2 2 (+1 singletons): sets 34309200
+  k=8 profile 5 2 2 2 2 (+0 singletons): sets 0
+  k=8 profile 4 4 3 (+2 singletons): sets 2140914
+  k=8 profile 4 4 2 2 (+1 singletons): sets 29932975
+  k=8 profile 4 3 3 2 (+1 singletons): sets 0
+  k=8 profile 4 3 2 2 2 (+0 singletons): sets 0
+  k=8 profile 3 3 3 3 (+1 singletons): sets 70950250
+  k=9 profile 6 5 (+3 singletons): sets 0
+  k=9 profile 6 4 2 (+2 singletons): sets 286892
+  k=9 profile 6 3 3 (+2 singletons): sets 0
+  k=9 profile 6 3 2 2 (+1 singletons): sets 1899875
+  k=9 profile 6 2 2 2 2 (+0 singletons): sets 0
+  k=9 profile 5 5 2 (+2 singletons): sets 863882
+  k=9 profile 5 4 3 (+2 singletons): sets 1704744
+  k=9 profile 5 4 2 2 (+1 singletons): sets 10060450
+  k=9 profile 5 3 3 2 (+1 singletons): sets 0
+  k=9 profile 5 3 2 2 2 (+0 singletons): sets 77095000
+  k=9 profile 4 4 4 (+2 singletons): sets 556699
+  k=9 profile 4 4 3 2 (+1 singletons): sets 180341275
+  k=9 profile 4 4 2 2 2 (+0 singletons): sets 0
+  k=9 profile 4 3 3 3 (+1 singletons): sets 121390575
+  k=9 profile 4 3 3 2 2 (+0 singletons): sets 0
+  k=9 profile 3 3 3 3 2 (+0 singletons): sets 0
+  k=10 profile 5 5 3 (+2 singletons): sets 381728
+  k=10 profile 5 5 2 2 (+1 singletons): sets 0
+  k=10 profile 5 4 4 (+2 singletons): sets 965262
+  k=10 profile 5 4 3 2 (+1 singletons): sets 0
+  k=10 profile 5 4 2 2 2 (+0 singletons): sets 66075400
+  k=10 profile 5 3 3 3 (+1 singletons): sets 0
+  k=10 profile 5 3 3 2 2 (+0 singletons): sets 506577300
+  k=10 profile 4 4 4 2 (+1 singletons): sets 0
+  k=10 profile 4 4 3 3 (+1 singletons): sets 46705925
+  k=10 profile 4 4 3 2 2 (+0 singletons): sets 0
+  k=10 profile 4 3 3 3 2 (+0 singletons): sets 0
+  k=10 profile 3 3 3 3 3 (+0 singletons): sets 583190894
+  k=11 profile 5 5 4 (+2 singletons): sets 0
+  k=11 profile 5 5 3 2 (+1 singletons): sets 0
+  k=11 profile 5 5 2 2 2 (+0 singletons): sets 0
+  k=11 profile 5 4 4 2 (+1 singletons): sets 677050
+  k=11 profile 5 4 3 3 (+1 singletons): sets 0
+  k=11 profile 5 4 3 2 2 (+0 singletons): sets 0
+  k=11 profile 5 3 3 3 2 (+0 singletons): sets 0
+  k=11 profile 4 4 4 3 (+1 singletons): sets 3270400
+  k=11 profile 4 4 4 2 2 (+0 singletons): sets 0
+  k=11 profile 4 4 3 3 2 (+0 singletons): sets 0
+  k=11 profile 4 3 3 3 3 (+0 singletons): sets 0
+k=4: 5 sets with rho < 13/10, min 175/140
+part 2/4 profiles 80 skeletons 1352483336 sets 1804583972 survivors(Z) 303529112 found(rho<13/10) 5
+min rho found = 175/140 at k=4; x-planes: [(3,0)(4,0)(2,1)(1,2)(0,3)] [(0,4)] [(1,4)] [(2,4)] [(3,4)]

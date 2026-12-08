@@ -1,0 +1,13 @@
+q=5 threshold 5/4: KMAX=10, max plane delta 20, plane sizes 2..11, rprune 1
+  size 2: 300 patterns, 2 canonical
+  size 3: 2300 patterns, 4 canonical
+  size 4: 12650 patterns, 10 canonical
+  size 5: 53130 patterns, 20 canonical
+  size 6: 165100 patterns, 30 canonical
+  size 7: 216000 patterns, 30 canonical
+  size 8: 222925 patterns, 31 canonical
+  size 9: excluded (delta_min 24)
+  size 10: excluded (delta_min 30)
+  size 11: excluded (delta_min 36)
+part 2/4 profiles 65 skeletons 527199137 sets 652983555 survivors(Z) 95484214 found(rho<5/4) 0
+no S with rho < 5/4

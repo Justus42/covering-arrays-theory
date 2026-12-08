@@ -1,0 +1,4 @@
+raw q=4 k=2 rho<3/2 part 0/1: lochfrei 4986432, unter Schwelle 345600; nach rho (N/D, D=48): 48:34560 60:311040
+raw q=4 k=3 rho<3/2 part 0/1: lochfrei 102259584, unter Schwelle 1911168; nach rho (N/D, D=72): 72:6912 84:152064 90:41472 96:1492992 102:217728
+raw q=4 k=4 rho<3/2 part 0/1: lochfrei 1305480384, unter Schwelle 2310336; nach rho (N/D, D=96): 120:117504 132:1430784 138:762048
+raw q=4 k=5 rho<3/2 part 0/1: lochfrei 11965849984, unter Schwelle 1069056; nach rho (N/D, D=120): 144:4608 156:13824 168:718848 174:331776

@@ -1,0 +1,29 @@
+# Reproduktion der A3-Minima (enum_kat, R4/R5 an)
+k=2: 75 sets with rho < 3/2, min 48/48
+k=3: 370 sets with rho < 3/2, min 72/72
+k=4: 135 sets with rho < 3/2, min 120/96
+k=5: 70 sets with rho < 3/2, min 144/120
+k=6: 21 sets with rho < 3/2, min 204/144
+part 0/1 profiles 42 skeletons 10855820 sets 11752354 survivors(Z) 5104039 found(rho<3/2) 671
+min rho found = 48/48 at k=2; x-planes: [(2,0)(1,1)(0,2)] [(0,0)] [(3,0)] [(0,3)]
+k=3: 8 sets with rho < 21/20, min 105/105
+k=4: 10 sets with rho < 21/20, min 144/140
+part 0/1 profiles 16 skeletons 260594 sets 7328978 survivors(Z) 83439 found(rho<21/20) 18
+min rho found = 105/105 at k=3; x-planes: [(3,0)(2,1)(1,2)(0,3)] [(4,0)] [(4,1)] [(4,2)] [(4,4)]
+# dieselben Laeufe ohne R4/R5
+k=2: 75 sets with rho < 3/2, min 48/48
+k=3: 370 sets with rho < 3/2, min 72/72
+k=4: 135 sets with rho < 3/2, min 120/96
+k=5: 70 sets with rho < 3/2, min 144/120
+k=6: 21 sets with rho < 3/2, min 204/144
+part 0/1 profiles 75 skeletons 606610284 sets 726131299 survivors(Z) 134193946 found(rho<3/2) 671
+k=3: 8 sets with rho < 21/20, min 105/105
+k=4: 10 sets with rho < 21/20, min 144/140
+part 0/1 profiles 18 skeletons 272077 sets 27164175 survivors(Z) 83470 found(rho<21/20) 18
+# Kanonisierung
+selftest q=3 seed=20261208 mengen=1000: invarianz-fehler 0 (3 Zufallselemente je Menge); negativ-paare 995, gleiche kanon. Form trotz verschiedener Invariante 0; bahnlaenge geprueft 200, fehler 0
+selftest q=4 seed=20261208 mengen=1000: invarianz-fehler 0 (3 Zufallselemente je Menge); negativ-paare 999, gleiche kanon. Form trotz verschiedener Invariante 0; bahnlaenge geprueft 3, fehler 0
+selftest q=5 seed=20261208 mengen=1000: invarianz-fehler 0 (3 Zufallselemente je Menge); negativ-paare 999, gleiche kanon. Form trotz verschiedener Invariante 0; bahnlaenge geprueft 0, fehler 0
+# Negativkontrolle: ohne z-Sortierung (muss Invarianzfehler melden)
+selftest q=4 seed=20261208 mengen=1000: invarianz-fehler 2907 (3 Zufallselemente je Menge); negativ-paare 999, gleiche kanon. Form trotz verschiedener Invariante 0; bahnlaenge geprueft 3, fehler 0
+dump q=4 3/2 mit und ohne R4/R5 byte-gleich
