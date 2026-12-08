@@ -1,0 +1,46 @@
+# FERN-AGL, 2026-12-08: python3 scripts/fernziel/fern/gruppen_exakt.py 900 <s> je s = 3,4,5 / 7 / 8 / 9 / 11 (vier Prozesse nebeneinander); Zeitlimit 900 s je Paar
+Kontrolle SL(2,3) |G|=24 q=7: Loesungen=28 (vollstaendig) Knoten=134556 erste=0,1,3,5,7,10,17 | 0.1 s (erwartet 28)
+AGL(1,3) |G|=6 q=3 (q-s=0, q(q+1)/2=6, q^2-|G|=3, rho(1)=4): Loesungen=0 (vollstaendig) Knoten=15 | 0.0 s => keine Loesung (exakt)
+AGL(1,3) |G|=6 q=4 (q-s=1, q(q+1)/2=10, q^2-|G|=10, rho(1)=4): Loesungen=1 (Abbruch nach Limit) Knoten=4 erste=0,1,2,3 | 0.0 s => Loesung, in Python nachgeprueft; q_min = 4
+AGL(1,4) |G|=12 q=4 (q-s=0, q(q+1)/2=10, q^2-|G|=4, rho(1)=4): Loesungen=0 (vollstaendig) Knoten=189 | 0.0 s => keine Loesung (exakt)
+AGL(1,4) |G|=12 q=5 (q-s=1, q(q+1)/2=15, q^2-|G|=13, rho(1)=4): Loesungen=1 (Abbruch nach Limit) Knoten=18 erste=0,1,2,4,9 | 0.0 s => Loesung, in Python nachgeprueft; q_min = 5
+AGL(1,5) |G|=20 q=5 (q-s=0, q(q+1)/2=15, q^2-|G|=5, rho(1)=6): Loesungen=0 (vollstaendig) Knoten=1739 | 0.0 s => keine Loesung (exakt)
+AGL(1,5) |G|=20 q=6 (q-s=1, q(q+1)/2=21, q^2-|G|=16, rho(1)=6): Loesungen=0 (vollstaendig) Knoten=15489 | 0.0 s => keine Loesung (exakt)
+AGL(1,5) |G|=20 q=7 (q-s=2, q(q+1)/2=28, q^2-|G|=29, rho(1)=6): Loesungen=1 (Abbruch nach Limit) Knoten=199 erste=0,1,2,3,5,12,16 | 0.0 s => Loesung, in Python nachgeprueft; q_min = 7
+AGL(1,7) |G|=42 q=7 (q-s=0, q(q+1)/2=28, q^2-|G|=7, rho(1)=8): Loesungen=0 (vollstaendig) Knoten=113820 | 0.6 s => keine Loesung (exakt)
+AGL(1,7) |G|=42 q=8 (q-s=1, q(q+1)/2=36, q^2-|G|=22, rho(1)=8): Loesungen=0 (vollstaendig) Knoten=16279419 | 40.5 s => keine Loesung (exakt)
+AGL(1,7) |G|=42 q=9 (q-s=2, q(q+1)/2=45, q^2-|G|=39, rho(1)=8): Loesungen=0 (vollstaendig) Knoten=116374234 | 212.3 s => keine Loesung (exakt)
+AGL(1,7) |G|=42 q=10 (q-s=3, q(q+1)/2=55, q^2-|G|=58, rho(1)=8): Loesungen=0 (vollstaendig) Knoten=444776852 | 768.7 s => keine Loesung (exakt)
+AGL(1,7) |G|=42 q=11 (q-s=4, q(q+1)/2=66, q^2-|G|=79, rho(1)=8): Loesungen=1 (Abbruch nach Limit) Knoten=95389 erste=0,1,2,3,4,5,7,17,26,32,36 | 0.1 s => Loesung, in Python nachgeprueft; q_min = 11
+AGL(1,8) |G|=56 q=8 (q-s=0, q(q+1)/2=36, q^2-|G|=8, rho(1)=8): Loesungen=0 (vollstaendig) Knoten=2267411 | 21.0 s => keine Loesung (exakt)
+AGL(1,8) |G|=56 q=9 (q-s=1, q(q+1)/2=45, q^2-|G|=25, rho(1)=8): OFFEN nach 900 s (Zeitlimit)
+AGL(1,8) |G|=56 q=9 Bergsteigen (40 Starts x 400 Zuege, Seed 8009): bestes f=318
+AGL(1,8) |G|=56 q=10 Bergsteigen (40 Starts x 400 Zuege, Seed 8010): bestes f=176
+AGL(1,8) |G|=56 q=11 Bergsteigen (40 Starts x 400 Zuege, Seed 8011): bestes f=78
+AGL(1,8) |G|=56 q=12 Bergsteigen (40 Starts x 400 Zuege, Seed 8012): bestes f=24
+AGL(1,8) |G|=56 q=13 Bergsteigen (40 Starts x 400 Zuege, Seed 8013): bestes f=2
+AGL(1,8) |G|=56 q=14 Bergsteigen (40 Starts x 400 Zuege, Seed 8014): bestes f=0 => Loesung [0, 2, 3, 4, 5, 6, 7, 10, 21, 31, 34, 38, 40, 54], nachgeprueft; q_min <= 14
+AGL(1,9) |G|=72 q=9 (q-s=0, q(q+1)/2=45, q^2-|G|=9, rho(1)=10): Loesungen=0 (vollstaendig) Knoten=12035557 | 143.5 s => keine Loesung (exakt)
+AGL(1,9) |G|=72 q=10 (q-s=1, q(q+1)/2=55, q^2-|G|=28, rho(1)=10): OFFEN nach 900 s (Zeitlimit)
+AGL(1,9) |G|=72 q=10 Bergsteigen (40 Starts x 400 Zuege, Seed 9010): bestes f=536
+AGL(1,9) |G|=72 q=11 Bergsteigen (40 Starts x 400 Zuege, Seed 9011): bestes f=334
+AGL(1,9) |G|=72 q=12 Bergsteigen (40 Starts x 400 Zuege, Seed 9012): bestes f=178
+AGL(1,9) |G|=72 q=13 Bergsteigen (40 Starts x 400 Zuege, Seed 9013): bestes f=80
+AGL(1,9) |G|=72 q=14 Bergsteigen (40 Starts x 400 Zuege, Seed 9014): bestes f=24
+AGL(1,9) |G|=72 q=15 Bergsteigen (40 Starts x 400 Zuege, Seed 9015): bestes f=4
+AGL(1,11) |G|=110 q=11 (q-s=0, q(q+1)/2=66, q^2-|G|=11, rho(1)=12): OFFEN nach 900 s (Zeitlimit)
+AGL(1,11) |G|=110 q=11 Bergsteigen (40 Starts x 400 Zuege, Seed 11011): bestes f=1602
+AGL(1,11) |G|=110 q=12 Bergsteigen (40 Starts x 400 Zuege, Seed 11012): bestes f=1222
+AGL(1,11) |G|=110 q=13 Bergsteigen (40 Starts x 400 Zuege, Seed 11013): bestes f=880
+AGL(1,11) |G|=110 q=14 Bergsteigen (40 Starts x 400 Zuege, Seed 11014): bestes f=596
+AGL(1,11) |G|=110 q=15 Bergsteigen (40 Starts x 400 Zuege, Seed 11015): bestes f=364
+AGL(1,11) |G|=110 q=16 Bergsteigen (40 Starts x 400 Zuege, Seed 11016): bestes f=198
+# Zusatz: python3 scripts/fernziel/fern/gruppen_exakt.py 600 A5 (die Spalte q-s hat bei A_5 keine Bedeutung)
+A_5 |G|=60 q=8 (q-s=-52, q(q+1)/2=36, q^2-|G|=4, rho(1)=16): Loesungen=0 (vollstaendig) Knoten=155779 | 0.7 s => keine Loesung (exakt)
+A_5 |G|=60 q=9 (q-s=-51, q(q+1)/2=45, q^2-|G|=21, rho(1)=16): OFFEN nach 600 s (Zeitlimit)
+A_5 |G|=60 q=9 Bergsteigen (40 Starts x 400 Zuege, Seed 60009): bestes f=604
+A_5 |G|=60 q=10 Bergsteigen (40 Starts x 400 Zuege, Seed 60010): bestes f=288
+A_5 |G|=60 q=11 Bergsteigen (40 Starts x 400 Zuege, Seed 60011): bestes f=136
+A_5 |G|=60 q=12 Bergsteigen (40 Starts x 400 Zuege, Seed 60012): bestes f=50
+A_5 |G|=60 q=13 Bergsteigen (40 Starts x 400 Zuege, Seed 60013): bestes f=8
+A_5 |G|=60 q=14 Bergsteigen (40 Starts x 400 Zuege, Seed 60014): bestes f=0 => Loesung [0, 1, 10, 18, 22, 25, 31, 32, 37, 42, 47, 52, 57, 59], nachgeprueft; q_min <= 14

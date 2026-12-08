@@ -25,6 +25,8 @@ Zehn Ideen, davon sechs verworfen, zwei offen, zwei überlebt. Aus den Überlebe
 
 Einheit ist überall `u = q^{t−1}`.
 
+**Nachtrag 08.12. (§9):** Abgleich mit [`R3_GRUPPEN_AUSSCHLUSS.md`](R3_GRUPPEN_AUSSCHLUSS.md) (PR 250): Satz G2 ist dieselbe Aussage wie dort §1 samt Zusatz, hier mit Beweistext; G1 und G3 kommen hinzu. Exakter Test der vollen affinen Gruppe: `q_min(AGL(1, s)) = 4, 5, 7, 11` für `s = 3, 4, 5, 7`, in jedem Fall `|G| < q_min²/2`.
+
 Befund am Rand, der die Richtung für Z1 ändert (C): Die besten bekannten Arrays auf der Diagonale `t = q` sind **geradenfreie, (fast) perfekte 1-Überdeckungen** (`(5,7,5)`: kein Wort hat Hamming-Abstand ≥ 2 zum Array). Die besten Rang-Arrays liegen im anderen Regime: 7–14 % Löcher, 67–96 % des Exzesses auf vollen Geraden.
 
 ## 1. Bezeichnungen
@@ -282,7 +284,7 @@ Für `n = q + 2`: `d (qJ + q + 1) + q E ≥ (q − 1) q^q + H_0`.
 
 1. **K4 für alle Arrays:** gilt, die Dichotomie ist aber leer: Tabellen-Arrays haben keine vollen Geraden (Idee 1). Die Aussage „das Extremalprofil besteht aus vollen Geraden“ trifft auf die realen Diagonal-Arrays nicht zu; in `C_lin` sind die reichen Flächen Permutationsmuster.
 2. **Z3, Kosten je Buchstabe:** Gemischte Vektorraumpartitionen vermeiden die Kosten nicht, sie vervielfachen sie (Idee 10). Gruppenfasern umgehen den Label-Mechanismus ganz, sind aber in den Klassen von Satz G bei `q²/2` gedeckelt.
-3. **Gruppenfärbungen:** Satz G; kein Beweis von `1/2` für alle Gruppen, Strukturliste in §4.1. Die Kollisionsungleichung gilt für jede Menge und bindet allein nicht.
+3. **Gruppenfärbungen:** Satz G; kein Beweis von `1/2` für alle Gruppen, Strukturliste in §4.1. Die Kollisionsungleichung gilt für jede Menge und bindet allein nicht. Abgleich mit PR 250 und exakter Test `AGL(1, s)`: §9.
 4. **Elliptische Kurven:** gemessen 3,47 bis 4,44 Einheiten, in keiner Zelle unter RS-RATIONAL oder unter dem besten Rang-Array (Idee 6).
 5. **C7:** scheitert in Stufe 1 außerhalb der Lift-Klasse (Idee 4).
 
@@ -290,7 +292,7 @@ Für `n = q + 2`: `d (qJ + q + 1) + q E ≥ (q − 1) q^q + H_0`.
 
 1. **Z1:** Untere Schranken über Geraden oder Löcher nicht weiter verfolgen. Der nächste sinnvolle Schritt ist eine Messreihe: `H_0`, Geraden und Flächengrößen für weitere Tabellen-Arrays nahe der Diagonale (soweit vorhanden), um zu sehen, ob „geradenfreie perfekte Überdeckung“ die Regel ist. Wenn ja, ist die Frage „wie teuer ist es, aus einer perfekten 1-Überdeckung der Größe `≈ q^q` alle leeren Flächen zu entfernen“ die richtige Fassung von Z1 (Satz H4).
 2. **Z2:** FASER-KOORD in abelschen Gruppen für `q ≤ 5` beendet; elliptische Tensor-Codes beendet. Offen und billig: das Würfelmodell `(3, 5)` mit 6 Farben (SAT mit Symmetriebrechung und DRAT), als Test, ob Färbungen bei endlichem `n` über die Gruppenfasern hinauskommen.
-3. **Z3:** Satz G von einem fremden Modell lesen lassen. Danach der nächste Fall: abelscher Normalteiler vom Index 3 und `F_Q ⋊ C_k` (das Überdeckungsbild mit `k` Geradenrichtungen, Idee 9); dort ist weder eine Schranke noch eine Lösung bekannt.
+3. **Z3:** Satz G von einem fremden Modell lesen lassen. Nach dem Nachtrag (§9) bleiben als Kandidaten: Gruppen gerader Ordnung mit vielen Quadratwurzeln **und ohne** abelsche Untergruppe vom Index 2 (`SL(2, p)`, `PSL(2, p)`), affine Untergruppen `F_Q ⋊ C_k` mit `Q` gerade oder `k` gerade, und Nebenklassenfärbungen. Die volle Gruppe `AGL(1, s)` ist nach §9.3 in den kleinen Fällen der schlechteste dieser Kandidaten.
 4. **Tafel:** keine Änderung durch diesen Auftrag. Ob Satz G und Satz H als Zeilen (Status C) aufgenommen werden, entscheidet der Auftraggeber.
 
 ## 7. Läufe (Pflichtfelder nach `AGENTS.md` §2) und Reproduktion
@@ -305,6 +307,7 @@ Gemeinsam: Datum 08.12.2026, Phase Fernziel R3/R4 (P5, Zeugenfilter). Hardware: 
 | `FERN-ELL` | `CA(N; n−2, n, s+1)`, `s = 3…8`, `n = 5, 7, 9` | Rang-Array aus Tensor-Code, exakte Aufzählung aller `q^n` Wörter (`rangbau.c`) | bis 60 Proben je Zelle, Seed `1000 s + n`; große Zellen 6 Proben | 93 s + 318 s | etwa 2 Mio. Wörter/s | Diagonale `q = 5`: 5725 (4,16 `u`); überall ≥ 3,47 `u` | Konstruktion, 4 Arrays dual verifiziert, nicht eingereicht; kein Rekord |
 | `FERN-GRUPPE` | `CA(⌊q^n/|G|⌋; t, t+2, q)`, `q = 7…14` | simuliertes Abkühlen auf `Σ_b |G ∖ S b S|` (`gruppen_sonde.c`); Satzprüfung vollständig | 30 Neustarts × 40.000 Züge, Seed `100 |G| + q`; Prüfung: Seed 20261208 | 495 s + 4,4 s | 155.000 Züge/s | 62 Paare: bestes `f ≥ 152`; Kontrollen `f = 0` | heuristische Suche erfolglos (Ursache unbekannt außer G2, G3); Satzprüfung: Rechnung exakt |
 | `FERN-LABEL` | `CA(N; 5, 7, 5)`, `CA(N; 3, 5, 7)` | Vereinigung von Zylindern, 200 Zufallscodes je Fall | Seed `20261208 +` Fallnummer | 2,2 s | – | 21691 und 3515 (29,7 `u`, 64,7 `u`) | Konstruktion erfolglos, Ursache: Dimensionszählung |
+| `FERN-AGL` (Nachtrag) | `CA(⌊q^n/|G|⌋; t, t+2, q)`, `G = AGL(1, s)`, `s = 3…11`, und `A_5` | vollständige Tiefensuche über `S ∋ 1` mit Schnitt `|P b P| + q² − |P|² ≥ |G|` (`gruppen_exakt.c`); bei Zeitlimit Bergsteigen | Zeitlimit 900 s je Paar; Bergsteigen 40 Starts × 400 Züge, Seed `1000 s + q` | exakt 75 CPU-Minuten (vier Prozesse nebeneinander, 22 min Wanduhr, dazu `A_5` 10 min), Bergsteigen 8 min | 580.000 Knoten/s | `q_min = 4, 5, 7, 11` für `s = 3, 4, 5, 7`; `s = 8, 9`: keine Lösung bei `q = s`; `s = 11` und `A_5` (`q = 9`): Zeitlimit | Rechnung exakt (vollständig) für `s ≤ 7` und für `q = s` bei `s = 8, 9`; sonst offen (Zeitlimit) oder Heuristik |
 
 Reproduktion (Repo-Wurzel; `S` ein Arbeitsverzeichnis):
 
@@ -317,6 +320,7 @@ B=docs/fernziel/r3r4/b2; python3 scripts/fernziel/fern/stabilisator.py "Tabelle(
 python3 scripts/fernziel/fern/gruppen_satz_check.py > docs/fernziel/fern/gruppen_satz_check.txt
 python3 scripts/fernziel/fern/gruppen_sonde.py 30 40000 > docs/fernziel/fern/gruppen_sonde.txt
 python3 scripts/fernziel/fern/unterraum_labels.py > docs/fernziel/fern/unterraum_labels.txt
+python3 scripts/fernziel/fern/gruppen_exakt.py 900 3,4,5              # ebenso 900 7, 900 8, 900 9, 900 11, 600 A5; Zeilen in fern/gruppen_exakt.txt
 python3 scripts/fernziel/fern/polychrom_n.py 3 5 5 120            # ebenso 3 5 6 600, 3 5 7 600; Zeilen in fern/polychrom_n.txt
 timeout 1500 python3 scripts/fernziel/fern/polychrom_n.py 3 5 6 1500 cadical153
 sh scripts/fernziel/fern/verify_lauf.sh $S/arr $S/ell > docs/fernziel/fern/verify.txt   # nach faser_array.py, siehe verify.txt
@@ -332,3 +336,53 @@ sh scripts/fernziel/fern/verify_lauf.sh $S/arr $S/ell > docs/fernziel/fern/verif
 - Die Stabilisatorprüfung hängt an der Symbolbenennung.
 - Idee 7 ist nicht gefiltert, nur gemessen.
 - Aussagen über das „Regime“ der Tabellen-Arrays stützen sich auf zwei Arrays (`q = 4, 5`).
+- §9.3 entscheidet `AGL(1, s)` nur für `s ≤ 7`; über das Wachstum von `q_min − s` sagen vier Werte nichts.
+
+## 9. Nachtrag 08.12.: Abgleich mit `R3_GRUPPEN_AUSSCHLUSS.md` und exakter Test `AGL(1, s)`
+
+Anlass: Hinweis des Auftraggebers nach der Abgabe. Gelesen ist [`R3_GRUPPEN_AUSSCHLUSS.md`](R3_GRUPPEN_AUSSCHLUSS.md) am Branch `claude/gruppen-ausschluss-1208` (PR 250, zum Zeitpunkt des Nachtrags nicht gemergt; der Link trägt erst danach). Rahmen wie dort: reguläre Gruppenfärbung, `S b S = G` für jedes `b`. Schreibweise: `ρ = sq`, `ρ(1) = 1 + inv(G)`.
+
+### 9.1 Abgleich mit Satz G
+
+| Aussage in PR 250 | Status dort | hier | Verhältnis |
+|---|---|---|---|
+| §1: `|G|` ungerade ⇒ `|G| ≤ q(q+1)/2` | B | G2, Folgerung (a) | dieselbe Aussage, dieselbe Paarung `(s, t) ↔ (t, s)`. Zwei Beweistexte, aber kein unabhängiger Beleg: beide stammen aus derselben Modellfamilie. |
+| Zusatz: `|G| ≤ q ρ(1) + ½ Σ_{s≠t} ρ(s⁻¹t)` | C, ungelesen | G2, Folgerung (b) | identisch. Beweistext in §4.1; geprüft an allen 33.396 Lösungen in 15 Gruppen (0 Verstöße, Gleichheit bei `Q_8`, `q = 4`). Die erste Form von G2 ist schärfer: statt `q ρ(1)` steht `½ (q ρ(1) + #{g : (ag)² = 1 für ein a ∈ S})`. |
+| §2: `AGL(1, s)` braucht `q − s = Ω(s^{1/3})` | C, kein Beweistext | nicht behandelt | §9.3 gibt exakte Werte für `s ≤ 7`; die beiden fehlenden Bausteine sind hier nicht geprüft. |
+| – | – | G1 (Konjugationsdefekt), G3 (Index 2) | zusätzlich; in PR 250 nicht enthalten |
+
+### 9.2 Was der Filter „gerade Ordnung, viele Quadratwurzeln“ noch durchlässt (C)
+
+1. **Viele Quadratwurzeln reichen nicht.** Die Diedergruppe der Ordnung `2m` hat `ρ(1) = m + 1` oder `m + 2` (mehr als die Hälfte der Elemente sind Quadratwurzeln der Eins) und ist nach G3 trotzdem bei `q²/2` gedeckelt. Der Filter braucht die Zusatzbedingung „keine abelsche Untergruppe vom Index 2“. `SL(2, p)` und `PSL(2, p)` für `p ≥ 5` erfüllen sie.
+2. **Bedingung an `S` (G1).** Aus `S·S = G` folgt `δ_2(S) ≥ 2|G| − q² − q`. Mengen, die unter Konjugation mit eigenen Elementen abgeschlossen sind (Vereinigungen von Konjugationsklassen, kommutative Mengen), scheiden in jeder Gruppe aus.
+3. **Affine Untergruppen `F_Q ⋊ C_k`, `k | Q − 1`.** Sind `Q` und `k` ungerade, so ist die Ordnung ungerade: ausgeschlossen (PR 250 §1, G2 (a)). Es bleiben `Q` gerade (dann `k` ungerade; `ρ(1) = Q`, `ρ = 1` außerhalb der Translationen, `ρ = 0` auf den Translationen `≠ 1`; nachgerechnet für `F_8 ⋊ C_7`, `F_16 ⋊ C_3`, `F_16 ⋊ C_5`) und `Q` ungerade mit `k` gerade (`ρ(1) = Q + 1`). In beiden Fällen ist G2 leer: wegen `q² ≥ Qk` und `Q > k` ist `q > k`, also schon `q ρ(1) > Qk = |G|`. Für affine Gruppen muss ein Ausschluss aus der Geometrie kommen (Geradenbild in PR 250 §2), nicht aus Quadratwurzeln.
+4. **Die Sonde (Idee 9) unter diesem Filter.** Von den 28 Gruppen sind 13 durch Beweis erledigt (3 ungerade, 10 mit abelscher Untergruppe vom Index 2). Die übrigen 15: volle affine Gruppen `AGL(1, 7)`, `AGL(1, 8) = F_8 ⋊ C_7`; affine Untergruppen `F_16 ⋊ C_3`, `F_16 ⋊ C_5`, `Z_13 ⋊ Z_4`, `Z_13 ⋊ Z_6`, `Z_17 ⋊ Z_4`; dazu `GL(2,3)`, `Z_5 ⋊ Z_8`, `Z_9 ⋊ Z_6`, `A_4 × Z_2²` und vier Produkte mit `Z_2`. In keiner fand die Sonde eine Lösung über `q(q+1)/2`. `SL(2, p)` und `PSL(2, p)` mit `p ≥ 5` (Ordnung 120 und 60 bei `p = 5`) waren nicht in der Liste.
+
+### 9.3 Exakter Test: volle affine Gruppe `AGL(1, s)`
+
+Skripte [`gruppen_exakt.c`](../../scripts/fernziel/fern/gruppen_exakt.c), [`gruppen_exakt.py`](../../scripts/fernziel/fern/gruppen_exakt.py); Ausgabe [`fern/gruppen_exakt.txt`](fern/gruppen_exakt.txt). Vollständige Tiefensuche über alle `S ∋ 1` (ohne Einschränkung, weil `g S h` die Eigenschaft erbt), Schnitt `|P b P| + q² − |P|² ≥ |G|` für jede Teilmenge `P` und jedes `b`. Kontrollen: Die Lösungszahlen stimmen mit der unabhängigen Aufzählung aus `gruppen_satz_check.py` überein (`SL(2,3)`, `q = 7`: 28; `A_4`: 20 und 372; `Z_5 ⋊ Z_4`, `q = 7`: 175; `D_8`, `q = 7`: 2408).
+
+| `s` | `|G|` | keine Lösung (exakt) für `q =` | Lösung bei | `q_min` | `q_min − s` | `q(q+1)/2` bei `q_min` | `|G| / q_min²` |
+|---|---|---|---|---|---|---|---|
+| 3 | 6 | 3 | 4 | **4** | 1 | 10 | 0,375 |
+| 4 | 12 | 4 | 5 | **5** | 1 | 15 | 0,480 |
+| 5 | 20 | 5, 6 | 7 | **7** | 2 | 28 | 0,408 |
+| 7 | 42 | 7, 8, 9, 10 | 11 | **11** | 4 | 66 | 0,347 |
+| 8 | 56 | 8 | 14 (Bergsteigen) | 9 bis 14 | 1 bis 6 | – | – |
+| 9 | 72 | 9 | – (bis 15 keine gefunden) | ≥ 10 | ≥ 1 | – | – |
+| 11 | 110 | – (`q = 11` Zeitlimit) | – (bis 16 keine gefunden) | offen | – | – | – |
+
+Befunde, je für die genannten Fälle:
+
+- `q = s` reicht nie (`s = 3, 4, 5, 7, 8, 9`, exakt). Das ist die kleinste Form der Aussage aus PR 250 §2.
+- In allen vier entschiedenen Fällen ist `|G| < q_min²/2`, also unter der abelschen Marke `q(q+1)/2`. Die volle affine Gruppe ist dort kein Gewinn gegenüber abelschen Gruppen und schlechter als `SL(2,3)` (`24/49 = 0,490`).
+- `q_min − s = 1, 1, 2, 4`. Das widerspricht `Ω(s^{1/3})` nicht und belegt es nicht; vier Werte sagen nichts über das Wachstum.
+- Die heuristischen Negativbefunde der Sonde für `AGL(1, 7)` (`q = 7, 8`) und `F_8 ⋊ C_7` (`q = 8`) sind damit exakt. Für `F_8 ⋊ C_7` bei `q = 9, 10` bleibt es bei Heuristik.
+
+Für `s = 8, 9, 11` lief die exakte Suche bei `q = 9`, `10`, `11` in das Zeitlimit von 900 s: offen, kein Befund. Das Bergsteigen ist heuristisch; „keine gefunden“ ist dort kein Nichtexistenzbeweis.
+
+### 9.4 Folge für Vorüberlegung 3
+
+Unverändert kein Gegenbeispiel zu `|G| ≤ (1/2 + o(1)) q²` und kein Beweis. Die Kandidatenliste des Auftraggebers wird um eine Bedingung enger (keine abelsche Untergruppe vom Index 2, G3) und um eine Beobachtung ergänzt (volle affine Gruppe in kleinen Fällen unter `q²/2`). Erster Blick auf den Kandidaten `A_5 = PSL(2, 5)` (Ordnung 60, `ρ(1) = 16`, über der abelschen Marke bei `q ≤ 10`): `q = 8` exakt keine Lösung; `q = 9` Zeitlimit 600 s, offen; Bergsteigen findet bei `q = 9…13` keine Lösung und bei `q = 14` eine (`60/196 = 0,31`). Das ist Heuristik (D) und kein Urteil über `PSL(2, p)`; ein exakter Test für `q = 9, 10` braucht eine Suche mit Symmetriereduktion.
+
+*Status:* §9.2 C (eigene Herleitung, ungelesen); §9.3 Rechnung exakt, wo so bezeichnet, sonst offen oder D.
