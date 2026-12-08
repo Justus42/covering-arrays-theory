@@ -1,0 +1,13 @@
+q=3: d=18, h_*=18, X=180, V_1=0, a_*/M=1, d*q^2/B=6.0000, Quote=1.0000
+  22/22 Pruefungen bestanden
+q=4: d=90, h_*=42, X=1800, V_1=1908, a_*/M=15/32, d*q^2/B=5.6250, Quote=0.9333
+  22/22 Pruefungen bestanden
+q=5: d=708, h_*=8, X=24780, V_1=49504, a_*/M=177/625, d*q^2/B=5.6640, Quote=0.8889
+  22/22 Pruefungen bestanden
+q=6: d=7530, h_*=150, X=421680, V_1=1203600, a_*/M=251/1296, d*q^2/B=5.8102, Quote=0.8571
+  22/22 Pruefungen bestanden
+q=7: d=98838, h_*=642, X=8302392, V_1=31128192, a_*/M=16473/117649, d*q^2/B=5.8808, Quote=0.8333
+  22/22 Pruefungen bestanden
+q=8: d=1552089, h_*=889, X=186250680, V_1=869160950, a_*/M=221727/2097152, d*q^2/B=5.9207, Quote=0.8148
+  22/22 Pruefungen bestanden
+GESAMT: alle bestanden
