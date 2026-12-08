@@ -28,8 +28,8 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: [`c = 2√10−6`](docs/fernziel/R3_TQ_3D_REICHWEITE_ABNAHME_CLAUDE.md) B, M3-Grenze `c ≤ 4` B ([Prüfung](docs/fernziel/R3_TQ_SCHEINKONTO_PRUEFUNG_CLAUDE.md)); Aufträge [A](docs/fernziel/AUFTRAG_R3_TQ_M3_KONSTANTE.md)/[B](docs/fernziel/AUFTRAG_R3_TQ_GERADEN.md) (ChatGPT) bereit; [Übergabe](docs/UEBERGABE_R3R4_2026-12-08.md). R1 abgeschlossen.
-- Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md), `ea7b0e2`): 18 direkt (R1-D 10, B2 6, R2-K 2), 37 abgeleitet; Issue nach R3/R4-Manuskript neu rechnen.
+- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: `Δ ≥ (12/5−o(1)) q^{q−2}` B, M3 `2/5 ≤ c* ≤ 1` B, Geradenseltenheit reicht nicht ([Abnahme A/B](docs/fernziel/R3_TQ_M3_GERADEN_ABNAHME_CLAUDE.md)); Aufträge A2/B2 (`AUFTRAG_R3_TQ_M3_ABSCHLUSS`, `…_FLAECHENTREU`) bereit; [Übergabe](docs/UEBERGABE_R3R4_2026-12-08.md). R1 abgeschlossen.
+- Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md), `ea7b0e2`): 18 direkt (R1-D 10, B2 6, R2-K 2), 37 abgeleitet; Issue nach R3/R4-Manuskript neu rechnen (neu: `CAN(5,7,5) ≥ 3321`, `CAN(6,8,6) ≥ 48848`, B).
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
