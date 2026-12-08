@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; M3P ohne Gegenkonto ([Abnahme G](docs/fernziel/R3_TQ_PROJEKTION_ABNAHME_CLAUDE.md)); A3 `ρ_{4,5,6} = 1` ([Abnahme](docs/fernziel/R3_TQ_RHO_EXAKT_ABNAHME_CLAUDE.md)); [Übergabe](docs/UEBERGABE_R3R4_2026-12-08.md). R1 abgeschlossen.
+- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; M3P ohne Gegenkonto ([G](docs/fernziel/R3_TQ_PROJEKTION_ABNAHME_CLAUDE.md)), lokales Hindernis H2 ([H-Nein](docs/fernziel/R3_TQ_M3P_NEIN_ABNAHME_CLAUDE.md)); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-08.md). R1 abgeschlossen.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md), `ea7b0e2`): 18 direkt (R1-D 10, B2 6, R2-K 2), 37 abgeleitet; A3/M6 285/3372/49410 freigegeben (Nachtrag); Issue nach Manuskript
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?

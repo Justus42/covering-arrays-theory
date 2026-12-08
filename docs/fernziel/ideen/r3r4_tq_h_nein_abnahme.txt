@@ -1,0 +1,2 @@
+q=5, n=5, 60 Mengen (OA + Zusatzpunkte): {'targets': 11340, 'h2b': 10, 'step1_regular_in_R': 0, 'viol_step1': 0, 'viol_h2': 0}
+keine Verletzung von H2 oder H3-Schritt I
