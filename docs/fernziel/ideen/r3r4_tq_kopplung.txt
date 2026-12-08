@@ -1,0 +1,2 @@
+CA_340_4_6_4.txt: d=84, J=15, K1 (Σ M_F = d + e_p je Orientierung) True, L=2: s=15, r_p min/max=6/26, R_L=201
+CA_4250_5_7_5.txt: d=1125, J=21, K1 (Σ M_F = d + e_p je Orientierung) True, L=2: s=19, r_p min/max=0/750, R_L=11250
