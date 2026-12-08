@@ -33,6 +33,8 @@ K3 (Ramsey-Reduktion) und das Gruppenlemma sind von Claude formuliert und von Cl
 3. **Gruppen jenseits Ordnung 60, `q ≥ 8`** (heuristische Suche in `SL(2,5)`, `PSL(2,7)`, `AGL(1,q)` u. a.). Empfehlung: zurückstellen; die Frage, ob nicht abelsche Gruppen `q²/2` übertreffen können, gehört zuerst als Theoriefrage in P5.
 4. **P5 (Ideenauftrag `t = q`, alle `q`) jetzt starten**, mit den Befunden von heute als Eingabe (Klassengrenze 2, `p(3) = 5`, Literatur zu Polynommethode und Färbungen). Empfehlung: ja. Offen: in welchem Modell.
 
+**Entscheidung Justus (08.12.2026):** Nr. 1 ja ([`AUFTRAG_R3_K3_GEGENLESE.md`](AUFTRAG_R3_K3_GEGENLESE.md)); Nr. 2 nein; Nr. 3 zurückgestellt, als Theoriefrage in P5; Nr. 4 ja, Ausführung Claude Code ([`AUFTRAG_IDEEN_R3R4_FERN.md`](AUFTRAG_IDEEN_R3R4_FERN.md)).
+
 ```
 HANDOVER
 branch: claude/abnahme-247-1208   commit: siehe PR
