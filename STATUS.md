@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4: F4 ruht; `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; M3P ohne Konto; neu `3,0008` ab `q ≥ 10⁸` ([Fable](docs/fernziel/R3_TQ_DICHOTOMIE_ABNAHME_CLAUDE.md), gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). Aufträge M (Fall b) und N (D4′) an ChatGPT, 09.12.
+- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4 `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; Q `3,0008` ab `10⁸` (gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). M/N abgenommen (09.12., [Abnahme](docs/fernziel/R3_TQ_M_N_ABNAHME_CLAUDE.md)): `3,0075` ab `10⁵`, über 3 ab `4598` (N, Gegenlese offen); M+N rechnerisch 3,0104.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
