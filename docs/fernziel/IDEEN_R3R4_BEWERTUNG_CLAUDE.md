@@ -127,6 +127,10 @@ Jeder Auftrag: ein Ziel, eine Tafelzeile, ein Durchgang, Abbruchregel; Entwickle
 4. P5 (Fernschuss `t = q` / alle `q`): jetzt, nach P3, oder gar nicht? Empfehlung: nach P3.
 5. Parken von G3, G7, G8, Streichen von G5: einverstanden?
 
+**Entscheidung Justus (08.12.2026):** 1 ja; 2 beide; 3 Rechnung in Claude Code (Opus), dieser Chat vergibt und prüft nur; 4 P5 nach P3; 5 ja. Aufträge: [`AUFTRAG_R3_UNENTBEHRLICH.md`](AUFTRAG_R3_UNENTBEHRLICH.md) (P1), [`AUFTRAG_R3_KLASSENKONSTANTE.md`](AUFTRAG_R3_KLASSENKONSTANTE.md) (P2, Theorie), [`AUFTRAG_R3R4_RECHNUNG.md`](AUFTRAG_R3R4_RECHNUNG.md) (P3 und P2, Rechnung), [`AUFTRAG_GEMINI_R3R4_LITERATUR.md`](AUFTRAG_GEMINI_R3R4_LITERATUR.md) (P4).
+
+**Nachtrag K4 (08.12., C):** Im Wortmodell sind Gruppenfärbungen `χ(w) = g_{w_1} ⋯ g_{w_k}` genau die Mengen `S ∋ 1`, `|S| = q`, mit `S·b·S = G` für jedes `b ∈ G`; dann `p(q) ≥ |G|`. Abelsch ist das die Summenfaser (`≤ q(q+1)/2`), nicht abelsch ist bis `q² − q + 1` Platz. `S_3` leistet es für `q = 3` nicht (von Hand). Die Suche ist Teil A2 des Rechenauftrags.
+
 ## 5. Reproduktion und Laufprotokoll (Pflichtfelder nach `AGENTS.md` §2)
 
 | Feld | `IDEEN-R3R4-ZEUGEN` | `IDEEN-R3R4-POLYCHROM` |
