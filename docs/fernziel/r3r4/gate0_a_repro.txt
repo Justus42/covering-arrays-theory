@@ -1,0 +1,60 @@
+## Gate 0 (a)
+2 2 3 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 1 Tripel, 0 verletzt, 3 Farben benutzt -> OK
+2 2 4 A vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 ed75f014513f977d, proof 182 B sha256 c113d54491e24460
+2 4 3 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 10 Tripel, 0 verletzt, 3 Farben benutzt -> OK
+2 4 4 A vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 b4fa3f731e558d80, proof 264 B sha256 5620fa0794596f6b
+2 6 3 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 35 Tripel, 0 verletzt, 3 Farben benutzt -> OK
+2 6 4 A vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 7762d93a98d5551c, proof 346 B sha256 59858451ce875cb6
+2 8 3 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 84 Tripel, 0 verletzt, 3 Farben benutzt -> OK
+2 8 4 A vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 b8995bc8c922a4dc, proof 428 B sha256 5c33e3e7d1ec98aa
+## Gate 0 (b)
+3 3 6 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 7 Tripel, 0 verletzt, 6 Farben benutzt -> OK
+3 3 7 A vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 31251e48d7dea484, proof 3013 B sha256 ecc085d546c47fb5
+3 3 6 B vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 7 Tripel, 0 verletzt, 6 Farben benutzt -> OK
+3 3 7 B vp cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 8b9a4163271c5774, proof 3010 B sha256 71f60b46565a1acb
+3 3 7 A none kissat | UNSAT | 0.1 s | drat-trim VERIFIED (0 s), cnf sha256 f133c047950d3a76, proof 574285 B sha256 f5cd97088016c279
+3 3 7 A vpl cadical | UNSAT | 0.0 s | drat-trim VERIFIED (0 s), cnf sha256 92e040e85d49d7e9, proof 3036 B sha256 15b9f9e16990e1a8
+## Gate 0 (c)
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=2: 1 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=2: 1 Tripel, 0 verletzt -> OK
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=3: 7 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=3: 10 Tripel, 0 verletzt -> OK
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=4: 31 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=4: 64 Tripel, 0 verletzt -> OK
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=5: 111 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=5: 334 Tripel, 0 verletzt -> OK
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=6: 351 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=6: 1549 Tripel, 0 verletzt -> OK
+Summenfaser q=3 Z_5 L=[0, 1, 2] k=7: 1023 Tripel, 0 verletzt -> OK
+Summenfaser q=4 Z_9 L=[0, 1, 3, 4] k=7: 6652 Tripel, 0 verletzt -> OK
+Summenfaser q=5 Z_13 L=[0, 1, 2, 6, 9] k=2: 1 Tripel, 0 verletzt -> OK
+Summenfaser q=5 Z_13 L=[0, 1, 2, 6, 9] k=3: 13 Tripel, 0 verletzt -> OK
+Summenfaser q=5 Z_13 L=[0, 1, 2, 6, 9] k=4: 109 Tripel, 0 verletzt -> OK
+Summenfaser q=5 Z_13 L=[0, 1, 2, 6, 9] k=5: 749 Tripel, 0 verletzt -> OK
+Summenfaser q=5 Z_13 L=[0, 1, 2, 6, 9] k=6: 4589 Tripel, 0 verletzt -> OK
+Summenfaser q=2 Z_3 L=[0, 1] k=8: 84 Tripel, 0 verletzt -> OK
+## Gate 0 (c) Negativkontrollen
+Summenfaser q=4 Z_9 L=[0, 1, 2, 4] k=4: 64 Tripel, 64 verletzt -> FEHLER
+Summenfaser q=5 Z_14 L=[0, 1, 2, 6, 9] k=4: 109 Tripel, 109 verletzt -> FEHLER
+## A1 q = 3
+3 5 6 A vp cadical | UNSAT | 0.5 s | drat-trim VERIFIED (0 s), cnf sha256 9fc13aa0ac83e317, proof 4017998 B sha256 aca89c58892543cf
+3 5 6 B vp cadical | UNSAT | 0.7 s | drat-trim VERIFIED (0 s), cnf sha256 8c93c0fb4a8ff50c, proof 4900524 B sha256 7914c873cf35c387
+3 5 6 A vp kissat | UNSAT | 0.7 s | drat-trim VERIFIED (1 s), cnf sha256 9fc13aa0ac83e317, proof 3856184 B sha256 a15ba6d161b223d1
+3 5 6 A vpl cadical | UNSAT | 0.5 s | drat-trim VERIFIED (0 s), cnf sha256 2f7f83773e63cb5c, proof 4036117 B sha256 8073344344f86b9c
+3 6 6 A vp cadical | UNSAT | 0.6 s | drat-trim VERIFIED (0 s), cnf sha256 5a1427fc0af58fe8, proof 3908470 B sha256 e5a966905e48a366
+3 7 6 A vp cadical | UNSAT | 0.7 s | drat-trim VERIFIED (1 s), cnf sha256 1469325250df1317, proof 4681315 B sha256 c29e9eafdecbd48e
+## A2 Gruppen
+f30f45651e151c62ffff59b27d874dd2e56b85ec8c14e0414363fcba2c16795a  /tmp/claude-0/s/028171780149/scratchpad/repro/groups60.txt
+q=3 total tested=500183 found=0 0 FOUND
+q=4 total tested=7465213 found=0 0 FOUND
+q=5 total tested=68357428 found=0 0 FOUND
+q=6 total tested=466196950 found=0 0 FOUND
+q=7 total tested=4996894951 found=3668 3668 FOUND
+Gruppe SmallGroup(24,3) SL(2,3) |G|=24 q=7 |H|=1 M=24: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=6: 21835 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(48,29) GL(2,3) |G|=48 q=7 |H|=2 M=24: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=6: 21835 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(48,32) C2 x SL(2,3) |G|=48 q=7 |H|=2 M=24: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=6: 21835 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(48,33) ((C4 x C2) : C2) : C3 |G|=48 q=7 |H|=2 M=24: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=6: 21835 Tripel, 0 verletzt -> OK
+SL(2,3): |G| = 24; Mengen S (|S| = 7, 1 in S) mit S b S = G fuer alle b: 28 von 100947
+Beispiel S (Matrizen (a b; c d) als a,b,c,d): [(1, 0, 0, 1), (0, 1, 2, 0), (0, 1, 2, 2), (0, 2, 1, 1), (1, 0, 1, 1), (1, 1, 1, 2), (2, 0, 2, 2)]
+Wortmodell q = 7, k = 6, M = 24: 21835 Tripel, 0 verletzt -> OK
+Folgerung (Wortmodell K3, Richtung <=): p(7) >= 24, gamma(7) <= 49/24 - 1 = 25/24

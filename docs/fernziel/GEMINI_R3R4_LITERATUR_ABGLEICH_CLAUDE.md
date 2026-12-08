@@ -18,3 +18,6 @@ Vorarbeiten zu RS-RATIONAL und zur Klassengrenze (Augment OA, Ji–Li–Yin, Col
 ## 3. Korrekturen an eigenen Angaben
 - „Han–Kiselev“ in der Auftragsliste war falsch erinnert (Han–Offner).
 - K2 in der Bewertung §3.1: Exponent und Quellen bestätigt; neu ist die Größe der Ausnahmemenge (`O(X log^{−B} X)` bei Jia, `o(X)` bei Selberg).
+
+## 4. Nachtrag: Riemannsche Vermutung (08.12.2026)
+Stand einer Websuche vom 08.12.: Levent Alpöge hat am 20.11.2026 einen formalen Beweis der Riemannschen Vermutung angekündigt (Lean, 175.187 Module, einschließlich der verallgemeinerten Vermutung für Dirichlet-L-Funktionen); der Export wurde von zwei unabhängigen Kernen akzeptiert, eine Begutachtung steht aus (Übersicht: `github.com/nasqret/riemann-rev`; Bericht: Al Jazeera, 21.11.2026). Folge für uns nur über K2: Gilt RH, so ist `γ(q) ≤ f(q) log² q / q` für fast alle `q` unbedingt (Selberg), und für alle `q` wird aus `O(q^{−0,475})` die Schranke `O(q^{−1/2} log q)` (Primzahllücke `O(√x log x)` unter RH, Cramér; aus dem Gedächtnis, zu prüfen). Das bleibt „fast alle“ bzw. Exponent `1/2`; die Ordnung `1/q` für alle `q` folgt nicht. Für die Hauptsätze ohne Belang. Formulierung bis zur Begutachtung: „unter RH“.

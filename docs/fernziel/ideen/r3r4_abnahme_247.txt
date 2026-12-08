@@ -1,0 +1,17 @@
+# r3r4_abnahme_247: Abnahmerechnung zu PR #247
+## G  SL(2,3), q = 7, M = 24
+Matrizen ueber F_3: |G| = 24 | b mit S b S != G: 0
+Tafel aus q7_24_3.json: |S| = 7 | b mit S b S != G: 0
+kleinste / groesste Klasse / floor(7^n/24): n=5: 670 / 736 / 700 | n=6: 4811 / 5087 / 4902 | n=7: 34041 / 34987 / 34314 | n=9: 1678940 / 1686200 / 1681400 | Bericht: 670, 4811, 34041, 1678940
+n = 5: Klassen 24 | alle Klassen CA der Staerke 3: ja | kleinste 670
+Wortmodell k = 4: Woerter 1555 Familien 235 | Familien ohne alle 24 Farben: 0
+
+## B  abgelegte T aus B2 nachgezaehlt
+s=3 n=6: Bericht 466 | nachgezaehlt {'spaltenweise': 508, 'verschraenkt': 466} | K4-Grenze q^t + 2(q-1)q^(t-2) = 352 | ok
+s=2 n=8: Bericht 1809 | nachgezaehlt {'spaltenweise': 2515, 'verschraenkt': 1809} | K4-Grenze q^t + 2(q-1)q^(t-2) = 1053 | ok
+
+## S  M_k(3) mit eigener Kodierung (Familien wie r3r4_polychrom.py, Wert-Praezedenz, CaDiCaL 1.5.3)
+q=3 k=4 M=6: loesbar | erwartet loesbar | ok
+q=3 k=5 M=5: loesbar | erwartet loesbar | ok
+q=3 k=5 M=6: unloesbar | erwartet unloesbar | ok
+q=3 k=6 M=6: unloesbar | erwartet unloesbar | ok

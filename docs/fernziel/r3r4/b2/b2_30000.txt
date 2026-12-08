@@ -1,0 +1,20 @@
+# B2 lokale Suche, r = 2; 20 Neustarts je Zelle, 30000 Zuege je Neustart
+  Selbsttest Kern gegen Python-Rang: ok
+  s=2 n=5 RS-RATIONAL-Start (bester Zufallscode (3000 Proben), [5,2,3]): |A|=63 S=69 S_min=45 S-S_min=24 g=-2.0000 N1=60 N2=3 unbedeckt=0
+  s=2 n=5 Block-MDS-Start: |A|=45 S=45 S_min=45 S-S_min=0 g=0.0000 N1=45 unbedeckt=0
+s=2 n=5 t=3 q=3 | bestes |A_T| (Lauf 0, Start zufall): |A|=45 S=45 S_min=45 S-S_min=0 g=0.0000 N1=45 unbedeckt=0 | Bereich n > s+1
+  s=2 n=6 Block-MDS: n > s^2 + 1, kein RS ueber F_{s^2}; Starts statt dessen Zufall
+s=2 n=6 t=4 q=3 | bestes |A_T| (Lauf 0, Start zufall): |A|=169 S=175 S_min=175 S-S_min=0 g=0.2222 N1=166 N2=3 unbedeckt=0 | Bereich n > s+1
+  s=2 n=7 RS-RATIONAL-Start (bester Zufallscode (3000 Proben), [7,3,4]): |A|=591 S=693 S_min=525 S-S_min=168 g=-0.8148 N1=546 N2=42 N3=3 unbedeckt=0
+  s=2 n=7 Block-MDS: n > s^2 + 1, kein RS ueber F_{s^2}; Starts statt dessen Zufall
+s=2 n=7 t=5 q=3 | bestes |A_T| (Lauf 5, Start zufall): |A|=543 S=597 S_min=525 S-S_min=72 g=-0.2222 N1=516 N2=27 unbedeckt=0 | Bereich n > s+1
+  s=2 n=8 Block-MDS: n > s^2 + 1, kein RS ueber F_{s^2}; Starts statt dessen Zufall
+s=2 n=8 t=6 q=3 | bestes |A_T| (Lauf 3, Start zufall): |A|=1809 S=2079 S_min=1855 S-S_min=224 g=0.1893 N1=1678 N2=129 N3=2 unbedeckt=0 | Bereich n > s+1
+  s=3 n=5 RS-RATIONAL-Start (bester Zufallscode (3000 Proben), [5,2,3]): |A|=124 S=136 S_min=100 S-S_min=36 g=-1.5000 N1=120 N2=4 unbedeckt=0
+  s=3 n=5 Block-MDS-Start: |A|=100 S=100 S_min=100 S-S_min=0 g=0.0000 N1=100 unbedeckt=0
+s=3 n=5 t=3 q=4 | bestes |A_T| (Lauf 0, Start zufall): |A|=100 S=100 S_min=100 S-S_min=0 g=0.0000 N1=100 unbedeckt=0 | Bereich n > s+1
+  s=3 n=6 Block-MDS-Start: |A|=505 S=517 S_min=490 S-S_min=27 g=-0.2344 N1=501 N2=4 unbedeckt=0
+s=3 n=6 t=4 q=4 | bestes |A_T| (Lauf 0, Start zufall): |A|=466 S=490 S_min=490 S-S_min=0 g=0.3750 N1=458 N2=8 unbedeckt=0 | Bereich n > s+1
+  s=3 n=7 RS-RATIONAL-Start (bester Zufallscode (3000 Proben), [7,3,4]): |A|=2200 S=2500 S_min=1960 S-S_min=540 g=-0.9375 N1=2112 N2=84 N3=4 unbedeckt=0
+  s=3 n=7 Block-MDS-Start: |A|=1924 S=1960 S_min=1960 S-S_min=0 g=0.1406 N1=1912 N2=12 unbedeckt=0
+s=3 n=7 t=5 q=4 | bestes |A_T| (Lauf 2, Start zufall): |A|=1900 S=1960 S_min=1960 S-S_min=0 g=0.2344 N1=1880 N2=20 unbedeckt=0 | Bereich n > s+1

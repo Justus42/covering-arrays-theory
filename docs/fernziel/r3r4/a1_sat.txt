@@ -1,0 +1,38 @@
+# R3R4-POLY-A1: SAT-Laeufe (Erstlauf), je Zeile: q k M Kodierung Symmetrie Loeser | Ergebnis | Zeit | Pruefung
+## q3k5B
+3 5 6 B vp cadical | UNSAT | 0.8 s | drat-trim VERIFIED (1 s), cnf sha256 8c93c0fb4a8ff50c, proof 4900524 B sha256 7914c873cf35c387
+## q3k5K
+3 5 6 A vp kissat | UNSAT | 0.6 s | drat-trim VERIFIED (1 s), cnf sha256 9fc13aa0ac83e317, proof 3856184 B sha256 a15ba6d161b223d1
+## q3k6
+3 6 6 A vp cadical | UNSAT | 0.7 s | drat-trim VERIFIED (1 s), cnf sha256 5a1427fc0af58fe8, proof 3908470 B sha256 e5a966905e48a366
+## q3k7
+3 7 6 A vp cadical | UNSAT | 0.7 s | drat-trim VERIFIED (0 s), cnf sha256 1469325250df1317, proof 4681315 B sha256 c29e9eafdecbd48e
+## q4k3
+4 3 13 A vp cadical | SAT | 0.2 s | Pruefung Wortmodell: 10 Tripel, 0 verletzt, 13 Farben benutzt -> OK
+## q4k4
+4 4 12 A vp cadical | offen | 1800.0 s | -
+## q4k5
+4 5 10 A vp cadical | offen | 1800.0 s | -
+## q5k2
+5 2 21 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 1 Tripel, 0 verletzt, 21 Farben benutzt -> OK
+## q5k3
+5 3 15 A vp cadical | SAT | 0.0 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 15 Farben benutzt -> OK
+5 3 16 A vp cadical | SAT | 0.2 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 16 Farben benutzt -> OK
+5 3 17 A vp cadical | SAT | 0.4 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 17 Farben benutzt -> OK
+5 3 18 A vp cadical | SAT | 0.5 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 18 Farben benutzt -> OK
+5 3 19 A vp cadical | SAT | 0.6 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 19 Farben benutzt -> OK
+5 3 20 A vp cadical | SAT | 0.6 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 20 Farben benutzt -> OK
+5 3 21 A vp cadical | SAT | 0.5 s | Pruefung Wortmodell: 13 Tripel, 0 verletzt, 21 Farben benutzt -> OK
+## q5k4
+5 4 14 A vp cadical | SAT | 0.9 s | Pruefung Wortmodell: 109 Tripel, 0 verletzt, 14 Farben benutzt -> OK
+5 4 15 A vp cadical | SAT | 0.8 s | Pruefung Wortmodell: 109 Tripel, 0 verletzt, 15 Farben benutzt -> OK
+5 4 16 A vp cadical | SAT | 0.7 s | Pruefung Wortmodell: 109 Tripel, 0 verletzt, 16 Farben benutzt -> OK
+5 4 17 A vp cadical | SAT | 3.3 s | Pruefung Wortmodell: 109 Tripel, 0 verletzt, 17 Farben benutzt -> OK
+5 4 18 A vp cadical | SAT | 14.4 s | Pruefung Wortmodell: 109 Tripel, 0 verletzt, 18 Farben benutzt -> OK
+5 4 19 A vp cadical | offen | 1800.0 s | -
+## q4k5_vpl_kissat
+4 5 10 A vpl kissat | offen | 1800.0 s | -
+## q4k4_vpl_kissat
+4 4 12 A vpl kissat | offen | 1800.0 s | -
+## q5k4_vpl_kissat
+5 4 19 A vpl kissat | offen | 1800.0 s | -
