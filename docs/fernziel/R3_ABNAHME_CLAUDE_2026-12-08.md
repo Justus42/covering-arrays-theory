@@ -68,6 +68,8 @@ Für beliebige Covering Arrays in R3 unverändert: zwischen `121/120` und 3. Die
 4. **Vorarbeiten** zu RS-RATIONAL und K4 (Augment OA, Ji–Li–Yin, CKRS; rationale Funktionen und Kugelzerlegungen in der Codierungstheorie): eigener Literaturauftrag vor F5. Empfehlung: zusammen mit der Auswertung von P4.
 5. **Bereiche (II), (III):** kein neuer Theorieauftrag, bis Teil B des Rechenauftrags und P3 vorliegen.
 
+**Entscheidung Justus (08.12.2026):** Nr. 1 zurückgestellt (Lean erst mit dem Zuschnitt von F5; die Aussage ist scharf und veraltet nicht, aber ihre Fassung (allgemeines `r`, Labels, starke Form) steht noch nicht fest, und für die laufende Forschung bringt die Formalisierung nichts). Nr. 2 ja: [`AUFTRAG_R3_RS_GERADE.md`](AUFTRAG_R3_RS_GERADE.md). Nr. 3 zurückgestellt. Nr. 4 ja: [`AUFTRAG_GEMINI_RS_VORARBEITEN.md`](AUFTRAG_GEMINI_RS_VORARBEITEN.md); Gemini-Bericht P4 abgeglichen in [`GEMINI_R3R4_LITERATUR_ABGLEICH_CLAUDE.md`](GEMINI_R3R4_LITERATUR_ABGLEICH_CLAUDE.md). Nr. 5 abwarten.
+
 ## 6. Reproduktion und Laufprotokoll
 
 | Feld | `ABNAHME-R3-1208` |
