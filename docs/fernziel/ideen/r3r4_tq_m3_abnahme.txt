@@ -1,0 +1,35 @@
+Teil 1, q=3: 3000 Zufallsmengen (2232 mit e=0), Verstoesse 0
+Teil 1, q=4: 3000 Zufallsmengen (1979 mit e=0), Verstoesse 0
+Teil 1, q=5: 1500 Zufallsmengen (919 mit e=0), Verstoesse 0
+Teil 2, q=3 vollstaendig (e=0, k<= 4): Verstoesse M1/M2/G3 0
+  k=1: min Quote 1 = 1.0000 (T=0, r_S=0); Zeuge [(0, 0, 0), (0, 1, 1), (1, 0, 2), (2, 2, 0)]
+  k=2: min Quote 14/15 = 0.9333 (T=2, r_S=0); Zeuge [(0, 0, 0), (0, 1, 1), (0, 2, 2), (1, 0, 1), (2, 0, 2)]
+  k=3: min Quote 1 = 1.0000 (T=0, r_S=0); Zeuge [(0, 0, 0), (0, 1, 1), (1, 0, 2), (1, 2, 1), (2, 1, 2), (2, 2, 0)]
+  k=4: min Quote 7/5 = 1.4000 (T=6, r_S=0); Zeuge [(0, 0, 0), (0, 1, 1), (0, 2, 2), (1, 0, 1), (1, 1, 2), (2, 1, 0), (2, 2, 1)]
+Teil 2, q=4 Zufallsabstieg (30x2500): min Quote 1 = 1.0000 bei k=2, T=1, r_S=0
+Teil 2, q=5 Zufallsabstieg (12x2500): min Quote 6/5 = 1.2000 bei k=4, T=0, r_S=0
+Teil 3, q=3: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 19/15
+Teil 3, q=4: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 3/2
+Teil 3, q=5: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 57/35
+Teil 3, q=6: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 41/24
+Teil 3, q=7: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 37/21
+Teil 3, q=8: S_2 (M3a/b) ok, Quote 1; Muster (6) (G4) ok, Quote 9/5
+Teil 4: Scheinkonten
+  A q=3: d=6, a_*=6, M=9, H_0=0, V={0: Fraction(0, 1), 1: Fraction(90, 1), 2: Fraction(120, 1)}, Quote=5/6, dq^2/B=2.0000: 11/11
+  B q=3: d=12, a_*=6, M=9, H_0=22, V={0: Fraction(22, 1), 1: Fraction(10, 1), 2: Fraction(160, 1), 5: 12}, Quote=83/90, dq^2/B=4.0000: 11/11
+  A q=4: d=42, a_*=21, M=64, H_0=114, V={0: Fraction(114, 1), 1: Fraction(2004, 1), 2: Fraction(1680, 1)}, Quote=11/15, dq^2/B=2.6250: 11/11
+  B q=4: d=72, a_*=24, M=64, H_0=24, V={0: Fraction(24, 1), 1: Fraction(1872, 1), 2: Fraction(1800, 1), 6: 72}, Quote=9/10, dq^2/B=4.5000: 11/11
+  A q=5: d=306, a_*=102, M=625, H_0=46, V={0: Fraction(46, 1), 1: Fraction(53228, 1), 2: Fraction(21420, 1)}, Quote=2/3, dq^2/B=2.4480: 11/11
+  B q=5: d=672, a_*=168, M=625, H_0=268, V={0: Fraction(268, 1), 1: Fraction(45164, 1), 2: Fraction(28224, 1), 7: 672}, Quote=92/105, dq^2/B=5.3760: 11/11
+  A q=6: d=3288, a_*=822, M=7776, H_0=168, V={0: Fraction(168, 1), 1: Fraction(1261248, 1), 2: Fraction(368256, 1)}, Quote=13/21, dq^2/B=2.5370: 11/11
+  B q=6: d=7470, a_*=1494, M=7776, H_0=780, V={0: Fraction(780, 1), 1: Fraction(1129200, 1), 2: Fraction(488040, 1), 8: 7470}, Quote=431/504, dq^2/B=5.7639: 11/11
+  A q=7: d=43740, a_*=8748, M=117649, H_0=1362, V={0: Fraction(1362, 1), 1: Fraction(32136642, 1), 2: Fraction(7348320, 1)}, Quote=7/12, dq^2/B=2.6025: 11/11
+  B q=7: d=100872, a_*=16812, M=117649, H_0=1470, V={0: Fraction(1470, 1), 1: Fraction(29643138, 1), 2: Fraction(9683712, 1), 9: 100872}, Quote=211/252, dq^2/B=6.0018: 11/11
+  A q=8: d=694926, a_*=115821, M=2097152, H_0=1982, V={0: Fraction(1982, 1), 1: Fraction(889485460, 1), 2: Fraction(166782240, 1)}, Quote=5/9, dq^2/B=2.6509: 11/11
+  B q=8: d=1608810, a_*=229830, M=2097152, H_0=2618, V={0: Fraction(2618, 1), 1: Fraction(836555020, 1), 2: Fraction(217189350, 1), 10: 1608810}, Quote=37/45, dq^2/B=6.1371: 11/11
+Teil 5, q=3: R7 d >= 4; M6 d >= 4 (Gamma = 16/27); CAN >= 31
+Teil 5, q=4: R7 d >= 22; M6 d >= 23 (Gamma = 81/160); CAN >= 279
+Teil 5, q=5: R7 d >= 190; M6 d >= 196 (Gamma = 101/225); CAN >= 3321
+Teil 5, q=6: R7 d >= 2124; M6 d >= 2192 (Gamma = 617/1512); CAN >= 48848
+Teil 5, q=7: R7 d >= 29037; M6 d >= 29973 (Gamma = 37/98); CAN >= 853516
+GESAMT Teil 4: alle bestanden
