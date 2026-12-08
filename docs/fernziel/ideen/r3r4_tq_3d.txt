@@ -1,0 +1,22 @@
+L: q=3, 4000 Zufallsmengen: Verstöße (2) 0, (3) 0, (4) 0, (10) 0
+   S_1 q=3: k=2, e=0, X=6, Z=12, T=0 (Soll k=q−1, X=qk, Z=2qk, T=0: True)
+L: q=4, 4000 Zufallsmengen: Verstöße (2) 0, (3) 0, (4) 0, (10) 0
+   S_1 q=4: k=3, e=0, X=12, Z=24, T=0 (Soll k=q−1, X=qk, Z=2qk, T=0: True)
+L: q=5, 1500 Zufallsmengen: Verstöße (2) 0, (3) 0, (4) 0, (10) 0
+   S_1 q=5: k=4, e=0, X=20, Z=40, T=0 (Soll k=q−1, X=qk, Z=2qk, T=0: True)
+G: C_lin q=3: d=0 E=18 Z=0 G=0 P1=0 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = d=0; γ_q=0.123008]
+G: C_lin q=4: d=0 E=192 Z=0 G=0 P1=0 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = d=0; γ_q=0.130032]
+G: C_lin q=5: d=0 E=2500 Z=0 G=0 P1=0 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = d=0; γ_q=0.133333]
+G: Parität q=3: d=54 E=0 Z=0 G=972 P1=270 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = 0.6; γ_q=0.123008]
+G: Parität q=4: d=768 E=0 Z=0 G=30720 P1=4608 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = 0.6666666666666666; γ_q=0.130032]
+G: CA_340_4_6_4.txt: d=84 E=0 Z=2517 G=213 P1=489 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = 0.5416666666666666; γ_q=0.130032]
+G: CA_4250_5_7_5.txt: d=1125 E=0 Z=58875 G=14125 P1=7875 | (17) True, Wiederholungssumme True, (14) True, (18) True, (13) True [(Z+G+QE)/(qJd) = 0.617989417989418; γ_q=0.133333]
+G: CA_111_4_6_3.txt: d=30 E=0 Z=378 G=258 P1=180 | (17) True, Wiederholungssumme True, (14) True
+G: CA_1312_5_7_4.txt: d=288 E=0 Z=10584 G=2808 P1=1512 | (17) True, Wiederholungssumme True, (14) True
+S: q=3: γ_q=0.123008, Γ_q=0.576880, Nenner=16.693597, (q−1)B/Nenner=3.2348, Schranke d ≥ 4
+S: q=4: γ_q=0.130032, Γ_q=0.488422, Nenner=35.694677, (q−1)B/Nenner=21.5158, Schranke d ≥ 22, B2: 22
+S: q=5: γ_q=0.133333, Γ_q=0.429630, Nenner=65.888889, (q−1)B/Nenner=189.7133, Schranke d ≥ 190, B2: 170
+S: q=6: γ_q=0.135151, Γ_q=0.387767, Nenner=109.855074, (q−1)B/Nenner=2123.5250, Schranke d ≥ 2124
+S: q=7: γ_q=0.136262, Γ_q=0.356455, Nenner=170.173382, (q−1)B/Nenner=29036.6093, Schranke d ≥ 29037, B2: 25095
+S: q=8: γ_q=0.136992, Γ_q=0.332154, Nenner=249.424455, (q−1)B/Nenner=470846.0194, Schranke d ≥ 470847
+S: q=9: γ_q=0.137499, Γ_q=0.312749, Nenner=350.189157, (q−1)B/Nenner=8850542.2041, Schranke d ≥ 8850543
