@@ -27,9 +27,10 @@ $q+2$ columns and odd alphabet size $q$. We quantify the obstruction
 for covering arrays: every $\CA(N;3,q+2,q)$ with odd $q\ge81$ satisfies
 $N-q^3>q^{3/2}/3$, and the asymptotic lower-bound constant is at least
 $((2000/729)^{1/4}+\sqrt{5/3})^{-1}\approx0.3879$.
-The best previously known general lower bound was a constant
-(Colbourn, K\'eri, Rivas Soriano and Schlage-Puchta, 2010), according to
-our literature comparison. Our proof uses parity in symbol cuts and
+Our documented, non-exhaustive literature comparison did not identify
+an earlier lower bound growing with $q$ and valid for all odd $q$; the
+best general bound we found is a constant (Colbourn, K\'eri, Rivas
+Soriano and Schlage-Puchta, 2010). Our proof uses parity in symbol cuts and
 an affine averaging inequality; its main conclusions are formalized
 in Lean~4. For $t\ge3$, odd $q\ge81$ and $k\ge q+t-1$, we obtain
 $\CAN(t,k,q)-q^t>q^{t-3/2}/3$. We give a matching exponent for a
@@ -1926,17 +1927,21 @@ Lemma~\ref{lem:triples} in Gardiner's strengthened form $q^2-1\le(4q-2)T(X)$
 (\texttt{triples\_parity\_bound}) and the bound $T(X)\ge\lceil q/4\rceil$
 (\texttt{triples\_lemma});
 Theorem~D and its supplement for orders without a projective plane
-(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). Of these, the six statements of
-Lemma~\ref{lem:parity}, Theorem~A, Corollary~B and Theorem~D form the
-claim set compared for registration; the other three are formalized but
-not part of it, since Lemma~\ref{lem:triples} is due to Gardiner and the
+(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). For Theorem~D the bound
+$\Delta_q\ge D(q)$ is formalized; the consequence $D(q)\ge(3q-1)/2$ is
+proved in this paper only. Of these, the six statements of
+Lemma~\ref{lem:parity}, Theorem~A, Corollary~B and Theorem~D are
+registered in the Palomar registry (see Data availability); the other
+three are formalized but not registered, since Lemma~\ref{lem:triples} is due to Gardiner and the
 supplement follows from the argument of CKRS. The inequality $o\le4T(X)$ of
 Lemma~\ref{lem:triples}, used only in the remark on order seven, is not
 formalized. All statements are proved without
 additional hypotheses, using only the standard axioms \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound}; F\"uredi's theorem
 enters through Gardiner's Lean formalization of Sane's proof
-\cite{Gardiner}, included with attribution under its MIT license.
+\cite{Gardiner}, included with attribution under its MIT license, and the
+proof of \texttt{triples\_parity\_bound} is Gardiner's own Lean proof
+\texttt{parity\_bound}, reproduced verbatim under the same license.
 The statements were compared line by line with this paper by a
 separate AI reviewer session.\footnote{Development history in
 \url{https://github.com/Justus42/open-conjecture-targets}, project
@@ -1949,7 +1954,9 @@ Theorem~C use exact arithmetic and independent code as documented,
 rather than formal verification of the full CSV.\par}
 
 \section*{Declaration of AI use and verification}
-The mathematical content of this paper (problem analysis, proofs,
+Apart from the cited prior work and the Lean code of R.~Gardiner reused
+with attribution (Section~\ref{sec:limitations}), the mathematical
+content of this paper (problem analysis, proofs,
 computations, the Lean formalization and the text) was produced by
 AI systems: Claude (Anthropic, including Claude Code for the Lean
 work), ChatGPT (OpenAI) and Gemini (Google). The author is not a
@@ -1964,6 +1971,7 @@ following safeguards, all documented in the repositories
 \begin{enumerate}
 \item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B,
  Lemma~\ref{lem:triples} (except the inequality $o\le4T(X)$) and Theorem~D
+ (the bound $\Delta_q\ge D(q)$; see Section~\ref{sec:limitations})
  are machine-checked in Lean~4 with Mathlib, using only
  the standard axioms; the formal statements were compared line by line
  with the statements in this paper by a separate AI reviewer session.
@@ -1992,9 +2000,14 @@ and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
 \cite{LeanRepo}, at commit
 \href{https://github.com/Justus42/combinatorics-lean/tree/bedb9bfd1ed59adb9abe2379fba91c35ef8df021/bush-excess}{\texttt{bedb9bf}},
 contains the Lean sources, build checks and the metadata of its Palomar registry entry.
-The manuscript and associated materials are intended for archival
-deposit on Zenodo.
-% TODO: Zenodo deposit DOI; pin final data snapshot after assembling packages.
+The six registered statements (Section~\ref{sec:limitations}) are recorded
+in the Palomar registry as
+\href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000038&version=1}{PALOMAR-2026-12-08-000038},
+version~1, with provenance \emph{source-based}: the entry formalizes this
+paper, and Theorem~D adapts \cite[Theorem~8.1]{CKRS}. Palomar's mechanical
+verification covers these six statements. This paper and its
+certificates are archived on Zenodo,
+\href{https://doi.org/ZENODO-DOI}{doi:ZENODO-DOI}.
 
 \appendix
 \section{Exceptional length triples for Theorem C}
