@@ -1,0 +1,24 @@
+# r3r4_gruppen_ausschluss: Gegenlese der Ausschlusskriterien fuer Gruppenfaerbungen
+## 1  Ungerade Ordnung: Zahl der b mit b^-1 in S b S gegen q(q+1)/2
+# Gruppe |G| q | Versuche | groesste Zahl getroffener b | q(q+1)/2 | Formel sqrt(s^-1 t) t^-1 stimmt | Verletzungen
+Z_7 x| Z_3 21 3 | 300 | 6 | 6 | ja | 0
+Z_7 x| Z_3 21 4 | 300 | 10 | 10 | ja | 0
+Z_7 x| Z_3 21 5 | 300 | 15 | 15 | ja | 0
+Z_7 x| Z_3 21 6 | 300 | 19 | 21 | ja | 0
+Z_7 x| Z_3 21 7 | 300 | 21 | 28 | ja | 0
+Z_13 x| Z_3 39 3 | 300 | 6 | 6 | ja | 0
+Z_13 x| Z_3 39 4 | 300 | 10 | 10 | ja | 0
+Z_13 x| Z_3 39 5 | 300 | 15 | 15 | ja | 0
+Z_13 x| Z_3 39 6 | 300 | 21 | 21 | ja | 0
+Z_13 x| Z_3 39 7 | 300 | 27 | 28 | ja | 0
+Z_11 x| Z_5 55 3 | 300 | 6 | 6 | ja | 0
+Z_11 x| Z_5 55 4 | 300 | 10 | 10 | ja | 0
+Z_11 x| Z_5 55 5 | 300 | 15 | 15 | ja | 0
+Z_11 x| Z_5 55 6 | 300 | 21 | 21 | ja | 0
+Z_11 x| Z_5 55 7 | 300 | 27 | 28 | ja | 0
+
+## 2  AG(2,s): kleinste Menge auf genau d vertikalen Geraden, die jede nichtvertikale Gerade trifft
+# s | d: kleinste Groesse (s + d - 1) ...
+3 | d=1: 3 (3) d=2: 4 (4) d=3: 5 (5)
+4 | d=1: 4 (4) d=2: 5 (5) d=3: 6 (6) d=4: 7 (7)
+5 | d=1: 5 (5) d=2: 6 (6) d=3: 7 (7) d=4: 8 (8) d=5: 9 (9)
