@@ -1,0 +1,18 @@
+C_lin q=3: q=3 n=5 N=27 d=0 E=18 H0=0 X=54 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 243, 3: 9}
+   Schwanz (3): L=1: R_L=18, Reserve=0, L=2: R_L=18, Reserve=0, L=3: R_L=0, Reserve=0 | alle >= 0: True
+C_lin q=4: q=4 n=6 N=256 d=0 E=192 H0=0 X=768 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 3584, 4: 64}
+   Schwanz (3): L=1: R_L=192, Reserve=0, L=2: R_L=192, Reserve=0, L=3: R_L=192, Reserve=0, L=4: R_L=0, Reserve=0 | alle >= 0: True
+C_lin q=5: q=5 n=7 N=3125 d=0 E=2500 H0=0 X=12500 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 62500, 5: 625}
+   Schwanz (3): L=1: R_L=2500, Reserve=0, L=2: R_L=2500, Reserve=0, L=3: R_L=2500, Reserve=0, L=4: R_L=2500, Reserve=0, L=5: R_L=0, Reserve=0 | alle >= 0: True
+CA_340_4_6_4.txt: q=4 n=6 N=340 d=84 E=0 H0=6 X=2523 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 2681, 2: 1059, 3: 99, 4: 1}
+   Schwanz (3): L=1: R_L=1260, Reserve=4686, L=2: R_L=201, Reserve=2568, L=3: R_L=3, Reserve=3429, L=4: R_L=0, Reserve=4686 | alle >= 0: True
+   flache Schranke mit C = max m_F = 4: d >= 12  (tatsächlich 84)
+CA_4250_5_7_5.txt: q=5 n=7 N=4250 d=1125 E=0 H0=0 X=59250 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 47750, 2: 12375, 3: 5250, 4: 250}
+   Schwanz (3): L=1: R_L=23625, Reserve=112375, L=2: R_L=11250, Reserve=75250, L=3: R_L=750, Reserve=66625, L=4: R_L=0, Reserve=88750, L=5: R_L=0, Reserve=112375 | alle >= 0: True
+   flache Schranke mit C = max m_F = 4: d >= 139  (tatsächlich 1125)
+CA_111_4_6_3.txt: q=3 n=6 N=111 d=30 E=0 H0=0 X=972 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 801, 2: 378, 3: 36}
+   Schwanz (3): L=1: R_L=450, Reserve=1176, L=2: R_L=72, Reserve=798, L=3: R_L=0, Reserve=1176 | alle >= 0: True
+   flache Schranke mit C = max m_F = 3: d >= 7  (tatsächlich 30)
+CA_1312_5_7_4.txt: q=4 n=7 N=1312 d=288 E=0 H0=336 X=13608 | (1) True, (1') True, Lemma1 True | m_F-Histogramm {1: 19152, 2: 1008, 4: 504, 5: 672, 6: 168}
+   Schwanz (3): L=1: R_L=6048, Reserve=19440, L=2: R_L=5040, Reserve=17424, L=3: R_L=5040, Reserve=18432, L=4: R_L=3528, Reserve=19440 | alle >= 0: True
+   flache Schranke mit C = max m_F = 6: d >= 72  (tatsächlich 288)
