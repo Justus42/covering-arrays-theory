@@ -1,0 +1,23 @@
+C-lokal q=9: 8/8; rho(P) = 2.2795
+C-lokal q=15: 8/8; rho(P) = 2.2800
+C-lokal q=21: 8/8; rho(P) = 2.2884
+C-lokal q=27: 8/8; rho(P) = 2.2953
+C-Konto q=21, C=20: 16/16; rho_bar = 2.3817; (Z+G+qP_1)/(qJd) = 0.8691; v_leer/(qB) = 0.5970
+C-Konto q=27, C=20: 16/16; rho_bar = 2.3699; (Z+G+qP_1)/(qJd) = 0.8511; v_leer/(qB) = 0.7238
+C-Konto q=33, C=20: 16/16; rho_bar = 2.3624; (Z+G+qP_1)/(qJd) = 0.8390; v_leer/(qB) = 0.8083
+C GESAMT: alle bestanden
+D1/D2 q=3: 600 Zufallsmengen, Verstoesse 0
+D1/D2 q=4: 600 Zufallsmengen, Verstoesse 0
+D1/D2 q=5: 300 Zufallsmengen, Verstoesse 0
+D1/D2 q=6: 150 Zufallsmengen, Verstoesse 0
+D1/D3 Zeugen q=16: S1:ok, S2:ok, S3:ok, (6):ok, K2:ok
+D1/D3 Zeugen q=24: S1:ok, S2:ok, S3:ok, (6):ok, K2:ok
+D1/D3 Zeugen q=32: S1:ok, S2:ok, S3:ok, (6):ok, K2:ok
+D1/D3 Zeugen q=48: S1:ok, S2:ok, S3:ok, (6):ok, K2:ok
+D7 Paarungstupel: 243, Verteilung [(4, 15), (5, 72), (7, 60), (8, 90), (10, 6)], Minimum 4
+D5-D7: A=0.964134, B=1.010374, p=0.939496, d1,d2>1/2: True, D7-Marge > 0: True, a = 13737009/200000000000000 = 6.8685e-08
+Q_s-Bedingung 20/sqrt(Q_s)+300/Q_s <= u - eps: True
+D9 eta=8e-08, Q=6.4e+17: a > e(Q): True, Marge >= 0: True
+D9 eta=1e-07, Q=2.5e+19: a > e(Q): True, Marge >= 0: True
+Kettengrenze: 3a/(2-a) bei a_max = 1.388e-05 < 1.4e-5: True; 0.889^2 < 4/5: True
+D8: erstes q mit 1 - e^(q) > b0(q): 1215; ganzzahlige Schranke dort strikt besser: True
