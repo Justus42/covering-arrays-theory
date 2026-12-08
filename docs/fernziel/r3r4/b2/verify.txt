@@ -1,0 +1,12 @@
+rang2_s2_n5 N=45 t=3 k=5 v=3 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 0bd8e351fb21821425a9d2182416b44f064dcef97b9a06dfdf240ced678ced12
+rang2_s2_n6 N=169 t=4 k=6 v=3 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 35f85876366c852adb68a88ada575a52e96b946e665347f18792c9870af7cc57
+rang2_s2_n7 N=543 t=5 k=7 v=3 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 196674fb2f611ba7b58393adc3a7013403a14cdfb14217f7ea76e5f93f51238b
+rang2_s2_n8 N=1809 t=6 k=8 v=3 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 2cf26d7b65cff88ceda08810663ebcecd690c7cf1b59477aebb4efdb19bfed19
+rang2_s3_n5 N=100 t=3 k=5 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 13a1f9d55d511a94d9abaec1c1605f5174826c529c28afc9758eb31c92dcc342
+rang2_s3_n6 N=466 t=4 k=6 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 077157b9ea0aa3c7bb9c58d96be2aff53a8c5eba8f27f32a6b60d9e3cc705f3d
+rang2_s3_n7 N=1900 t=5 k=7 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 e1556c5bcc4b534ac944b97220a811e1b9bc2b9cbad0638d0706186eecf395f5
+rang2_s3_n8 N=8536 t=6 k=8 v=4 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 6c954e696ac245a246c27b4b801f75145f30ba0828ed21e5742bbeafec7ebdad
+rang2_s4_n5 N=165 t=3 k=5 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 80419603d4ce8e1444043219c60a874c047744116ab042361ddb620317dbcb69
+rang2_s4_n6 N=1033 t=4 k=6 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 6f33e6548ac6bccc7924c57ec8510683cedd02f53bf1a94e8981a3a8fc17cd0a
+rang2_s4_n7 N=5285 t=5 k=7 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 a1ea5c76572b1196bf79936d8698e5ca2eb88c58989b5f9a7de3eed58242a79d
+rang2_s4_n8 N=28765 t=6 k=8 v=5 ca_verify=0 verify_independent=0 | NEG(ohne Praefix 0 0 0) 1/1 | sha256 e9393e0417e8b72e9169552384583051a559290052abfacd7c1b89af0e8c82f0

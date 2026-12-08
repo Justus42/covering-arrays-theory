@@ -1,0 +1,13 @@
+# B1 Block-MDS (RS ueber F_{s^2}), r = 2
+s=2 n=3 t=1 q^t=3 | |A|=3 S=3 S_min=3 S-S_min=0 g=0.0000 N1=3 unbedeckt=0 | S=S_min: True
+s=2 n=5 t=3 q^t=27 | |A|=45 S=45 S_min=45 S-S_min=0 g=0.0000 N1=45 unbedeckt=0 | S=S_min: True
+s=3 n=5 t=3 q^t=64 | |A|=100 S=100 S_min=100 S-S_min=0 g=0.0000 N1=100 unbedeckt=0 | S=S_min: True
+s=3 n=7 t=5 q^t=1024 | |A|=1924 S=1960 S_min=1960 S-S_min=0 g=0.1406 N1=1912 N2=12 unbedeckt=0 | S=S_min: True
+s=3 n=9 t=7 q^t=16384 | |A|=34336 S=35140 S_min=35140 S-S_min=0 g=0.1963 N1=34080 N2=252 N3=4 unbedeckt=0 | S=S_min: True
+s=4 n=5 t=3 q^t=125 | |A|=185 S=185 S_min=185 S-S_min=0 g=0.0000 N1=185 unbedeckt=0 | S=S_min: True
+s=4 n=7 t=5 q^t=3125 | |A|=5405 S=5425 S_min=5425 S-S_min=0 g=0.0320 N1=5400 N2=5 unbedeckt=0 | S=S_min: True
+s=2 n=4 t=2 (gerade, +1 K-Koordinate, 200 Proben) | S=S_min in 40 Proben | min S: |A|=15 S=15 S_min=15 S-S_min=0 g=0.0000 N1=15 unbedeckt=0 | min |A|: |A|=15 S=15 S_min=15 S-S_min=0 g=0.0000 N1=15 unbedeckt=0
+s=3 n=6 t=4 (gerade, +1 K-Koordinate, 200 Proben) | S=S_min in 8 Proben | min S: |A|=481 S=490 S_min=490 S-S_min=0 g=0.1406 N1=478 N2=3 unbedeckt=0 | min |A|: |A|=481 S=490 S_min=490 S-S_min=0 g=0.1406 N1=478 N2=3 unbedeckt=0
+s=4 n=6 t=4 (gerade, +1 K-Koordinate, 200 Proben) | S=S_min in 52 Proben | min S: |A|=1073 S=1085 S_min=1085 S-S_min=0 g=0.0960 N1=1070 N2=3 unbedeckt=0 | min |A|: |A|=1073 S=1085 S_min=1085 S-S_min=0 g=0.0960 N1=1070 N2=3 unbedeckt=0
+s=3 n=8 t=6 (gerade, +1 K-Koordinate, 200 Proben) | S=S_min in 2 Proben | min S: |A|=8584 S=8785 S_min=8785 S-S_min=0 g=0.1963 N1=8520 N2=63 N3=1 unbedeckt=0 | min |A|: |A|=8584 S=8785 S_min=8785 S-S_min=0 g=0.1963 N1=8520 N2=63 N3=1 unbedeckt=0
+s=4 n=8 t=6 (gerade, +1 K-Koordinate, 200 Proben) | S=S_min in 1 Proben | min S: |A|=28849 S=29365 S_min=29365 S-S_min=0 g=0.1651 N1=28720 N2=129 unbedeckt=0 | min |A|: |A|=28849 S=29365 S_min=29365 S-S_min=0 g=0.1651 N1=28720 N2=129 unbedeckt=0

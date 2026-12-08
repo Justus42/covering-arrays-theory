@@ -1,0 +1,15 @@
+# R3R4-POLY-A2 Pruefungen: kleinste SL(2,3)-Farbklasse auf [7]^n als CA(n-2, n, 7), beide Verifier
+SmallGroup(24,3) SL(2,3) n=5 q=7 Farben=24 kleinste Klasse 670 Zeilen (Farbe 13), sha256 ba8496b4695ee7ed1cf6dcbb263140263e272c1d36cefbb7d5963b41b2c00cee
+n=5 t=3 ca_verify=0 verify_independent=0
+SmallGroup(24,3) SL(2,3) n=6 q=7 Farben=24 kleinste Klasse 4811 Zeilen (Farbe 2), sha256 ae058b1fd90c77980fa75748a0fbe873b226e2958f14aec5efb953e4533275ac
+n=6 t=4 ca_verify=0 verify_independent=0
+SmallGroup(24,3) SL(2,3) n=7 q=7 Farben=24 kleinste Klasse 34041 Zeilen (Farbe 15), sha256 2b69ee01b500cb961ed7ec08ca842dd4542664237c3c5c831812b3fc006bb237
+n=7 t=5 ca_verify=0 verify_independent=0
+NEG n=5 ohne Praefix 0 0 0 (663 Zeilen): ca_verify=1 verify_independent=1
+# Gleichstand-Kontrollen (Schwelle T_q - 1), q = 4, 5, Wortmodell k = 5
+Gruppe SmallGroup(26,1) D26 |G|=26 q=5 |H|=2 M=13: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=5: 749 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(39,1) C13 : C3 |G|=39 q=5 |H|=3 M=13: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=5: 749 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(18,4) (C3 x C3) : C2 |G|=18 q=4 |H|=2 M=9: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=5: 334 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(36,9) (C3 x C3) : C4 |G|=36 q=4 |H|=4 M=9: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=5: 334 Tripel, 0 verletzt -> OK
+Gruppe SmallGroup(52,3) C13 : C4 |G|=52 q=5 |H|=4 M=13: Gruppenbedingung 0 Paare (a,b) verletzt; Wortmodell k=5: 749 Tripel, 0 verletzt -> OK
+NEG (S veraendert): Gruppe SmallGroup(52,3) C13 : C4 |G|=52 q=5 |H|=4 M=13: Gruppenbedingung 2176 Paare (a,b) verletzt; Wortmodell k=5: 749 Tripel, 647 verletzt -> FEHLER
