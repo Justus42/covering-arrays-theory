@@ -16,7 +16,7 @@
 | R6 | `δ_F = ((q+1)/2)((m−a)+(m−b)) + ((a−1)(q−b)+(b−1)(q−a))/2`; `Z ≥ ((q+1)²/2)(nd − P_1)` | ausmultipliziert; Wiederholungssumme `(n−1)(nd − P_1)` hergeleitet. Rechnung: (17) je Fläche und Summe an 9 Mengen exakt, (18) an 7 Mengen | B |
 | R7 | endliche Schranke (20) für alle `q ≥ 3` | Einsetzen in K4a nachgerechnet; Werte für `q = 3…9` selbst berechnet | **B** |
 | R8 | lokales Muster `S_1` mit `k = q−1`, `X = qk`, `Z = 2qk`, `T = 0` | Rechnung `q = 3, 4, 5` bestätigt | B |
-| R9, (29) | Methodengrenze `γ*_M3 ≤ 2/3`, `c_M3 ≤ 4` für die rein additive 3-Schnitt-Methode | gelesen. Die Konsistenz des Scheinkontos (25)–(28) ist plausibel, aber nicht nachgerechnet. Die Aussage hängt an der Definition von M3. | C+ |
+| R9, (29) | Methodengrenze `γ*_M3 ≤ 2/3`, `c_M3 ≤ 4` für die rein additive 3-Schnitt-Methode | gelesen. Die Aussage hängt an der Definition von M3. **Nachtrag 08.12.:** Konsistenz (25)–(28) mit eigenem Code nachgerechnet, 22/22 für `q = 3…8`, auch gerichtet ([Prüfung](R3_TQ_SCHEINKONTO_PRUEFUNG_CLAUDE.md)). Offen bleibt die flächentreue Kopplung (M3+). | **B** (für M3) |
 
 ## Neue Werte (aus (20), `H_0 = 0`)
 
