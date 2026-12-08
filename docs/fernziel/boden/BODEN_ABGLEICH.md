@@ -120,3 +120,15 @@ python3 scripts/fernziel/boden/pruefe_abgleich.py ca-tools docs/fernziel/boden/B
 - `ca-tools` rechnet R2 selbst. Werden die direkten Zeilen übernommen, entstehen die abgeleiteten dort automatisch. Für ein Issue genügen also die 18 direkten Zellen (bzw. die Sätze dahinter).
 - Die Zelle `(3, 9, 7)` hängt an Literatur (Hall 1953: jede Ebene der Ordnung 7 ist desarguessch; BBFT Thm. 6). Die Zelle `(3, 23, 21)` an Bruck–Ryser und Füredi.
 - B2 gilt ohne Körper (`q = 6`: `CAN(6, 8, 6) ≥ 48501`).
+
+## Nachtrag 08.12.2026: A3/M6 (Freigabe Justus)
+
+Mit dem exakten `ρ_q = 1` aus A3 ([Abnahme](../R3_TQ_RHO_EXAKT_ABNAHME_CLAUDE.md)) gibt die M6-Formel größere Werte als B2 auf der Diagonale `t = q`, `k = q + 2`:
+
+| `t` | `k` | `v` | bisher eigener Wert (B2) | neu (A3/M6) | ca-tools-Boden | Status |
+|---:|---:|---:|---:|---:|---:|---|
+| 4 | 6 | 4 | 278 | **285** (+7) | 257 (R13) | B (`ρ_4` unabhängig bestätigt) |
+| 5 | 7 | 5 | 3295 | **3372** (+77) | 3126 (R13) | B (`ρ_5` unabhängig bestätigt) |
+| 6 | 8 | 6 | 48501 | **49410** (+909) | 47952 (R2) | B− (`ρ_6` einfach gerechnet) |
+
+Folgerungen über Monotonie in `k` (`k > q + 2`) und die R2-Fortpflanzung sind hier nicht neu gerechnet. Das geschieht beim nächsten Lauf von `boden_abgleich.py`, vor einem Issue ohnehin Pflicht; dafür wird A3/M6 als Quelle eingetragen.
