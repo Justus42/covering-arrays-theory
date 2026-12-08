@@ -1,0 +1,98 @@
+# r3r4_abnahme_1208: Abnahmerechnung zu R3_KLASSENKONSTANTE, R3_UNENTBEHRLICH, R3_RS_RATIONAL
+## K  Klassensatz: Schlupf = |A_T| - q^t - (q-1) Summe_j |pi_F(B_j)| >= 0 fuer jede r-Menge freier Spalten
+# s n r | T gleichverteilt/entartet | Arrays, gepruefte r-Mengen | kleinster Schlupf | Gleichheit | min |pi_F(B_j)|/q^(t-2) | kleinstes (|A|-q^t)/((q-1)q^(t-2))
+2 4 2 | gleichverteilt | 6 36 | 0 | 2 | 1.000 | 5.000
+2 4 2 | entartet | 6 36 | 12 | 0 | 1.000 | 24.000
+2 5 2 | gleichverteilt | 6 60 | 16 | 0 | 1.000 | 10.000
+2 5 2 | entartet | 6 60 | 28 | 0 | 3.667 | 22.667
+2 6 2 | gleichverteilt | 6 90 | 20 | 0 | 1.667 | 7.111
+2 6 2 | entartet | 6 90 | 132 | 0 | 4.111 | 25.333
+3 4 2 | gleichverteilt | 6 36 | 0 | 4 | 1.000 | 3.000
+3 4 2 | entartet | 6 36 | 18 | 0 | 1.000 | 26.000
+3 5 2 | gleichverteilt | 6 60 | 6 | 0 | 1.000 | 4.000
+3 5 2 | entartet | 6 60 | 6 | 0 | 1.000 | 4.750
+5 4 2 | gleichverteilt | 6 36 | 0 | 4 | 1.000 | 3.000
+5 4 2 | entartet | 6 36 | 25 | 0 | 6.000 | 77.000
+2 5 3 | gleichverteilt | 6 60 | 6 | 0 | 1.000 | 10.000
+2 5 3 | entartet | 6 60 | 76 | 0 | 3.000 | 65.000
+2 6 3 | gleichverteilt | 6 120 | 6 | 0 | 1.000 | 8.000
+2 6 3 | entartet | 6 120 | 332 | 0 | 3.667 | 82.333
+3 5 3 | gleichverteilt | 6 60 | 3 | 0 | 1.000 | 4.000
+3 5 3 | entartet | 6 60 | 297 | 0 | 4.000 | 147.000
+
+## E  K1b: eps* = 1 - S_min/E[S] gegen (a + s b - delta)/(1 - delta), exakt; Schranke 2 P(X >= h)/(1 - delta)
+# s n | eps* | Identitaet | Schranke | eps* <= Schranke
+2 5 | 0.617682 | ok | 1.11297 | ok
+2 6 | 0.512269 | ok | 0.649378 | ok
+2 20 | 0.167168 | ok | 0.183792 | ok
+3 5 | 0.411641 | ok | 0.73741 | ok
+4 4 | 0.286814 | ok | 0.363018 | ok
+4 6 | 0.166517 | ok | 0.197808 | ok
+4 7 | 0.166669 | ok | 0.296082 | ok
+9 4 | 0.0854606 | ok | 0.104616 | ok
+9 5 | 0.0855845 | ok | 0.162923 | ok
+9 11 | 0.00295706 | ok | 0.00550193 | ok
+9 12 | 0.000992855 | ok | 0.00108246 | ok
+
+## R  RS-RATIONAL mit Erweiterungskoerpern und Punkt Unendlich
+# Fall s k | t n q | Punkte | |A| Formel | Staerke t | (|A|-q^t)/q^(t-1) | Klassenschranke 2(q-1)q^(t-2) erfuellt, Gleichheit
+ungerade 4 2 | 3 5 5 | mit Unendlich | 165 165 | ok | 1.6000 | ja =
+ungerade 5 2 | 3 5 6 | mit Unendlich | 276 276 | ok | 1.6667 | ja =
+ungerade 7 3 | 5 7 8 | mit Unendlich | 41896 41896 | ok | 2.2285 | ja >
+ungerade 8 2 | 3 5 9 | affin | 873 873 | ok | 1.7778 | ja =
+ungerade 8 3 | 5 7 9 | mit Unendlich | 73593 73593 | ok | 2.2167 | ja >
+ungerade 9 2 | 3 5 10 | affin | 1180 1180 | ok | 1.8000 | ja =
+ungerade 9 3 | 5 7 10 | mit Unendlich | 122050 122050 | ok | 2.2050 | ja >
+gerade (Kandidat D1) 3 1 | 2 4 4 | mit Unendlich | 22 22 | ok | 1.5000 | ja =
+gerade (Kandidat D1) 4 1 | 2 4 5 | mit Unendlich | 33 33 | ok | 1.6000 | ja =
+gerade (Kandidat D1) 5 2 | 4 6 6 | mit Unendlich | 1781 1781 | ok | 2.2454 | ja >
+gerade (Kandidat D1) 7 2 | 4 6 8 | affin | 5237 5237 | ok | 2.2285 | ja >
+gerade (Kandidat D1) 8 2 | 4 6 9 | mit Unendlich | 8177 8177 | ok | 2.2167 | ja >
+gerade (Kandidat D1) 9 2 | 4 6 10 | affin | 12205 12205 | ok | 2.2050 | ja >
+
+## T  Tabellenabgleich (ca_frame.csv): Zellen k = t+2, 3 <= t <= v-2, v-1 Primzahlpotenz, v keine Primzahlpotenz
+# t k v | Tabelle N (Familie) | RS-RATIONAL (ungerade t: Satz; gerade t: Kandidat D1) | Differenz RS - Tabelle
+3 5 6 | 240 (CKRS) | 276 | +36 
+3 5 10 | 1050 (transversalDesign) | 1180 | +130 
+3 5 14 | 2842 (transversalDesign) | 3108 | +266 
+3 5 18 | 5994 (transversalDesign) | 6444 | +450 
+4 6 6 | 1615 () | 1781 | +166 
+4 6 10 | 11710 (groupOrbit) | 12205 | +495 
+4 6 12 | 23772 (groupOrbit) | 24509 | +737 
+4 6 14 | 41160 (groupOrbit) | 44357 | +3197 
+4 6 18 | 108621 (derive) | 117437 | +8816 
+4 6 20 | 176000 (groupOrbit) | 177005 | +1005 
+4 6 24 | 359424 (groupOrbit) | 360917 | +1493 
+5 7 10 | 120000 (transversalDesign) | 122050 | +2050 
+5 7 12 | 290304 (groupOrbit) | 294108 | +3804 
+5 7 14 | 614656 (groupOrbit) | 620998 | +6342 
+5 7 18 | 1955178 (transversalDesign) | 2113866 | +158688 
+5 7 20 | 3542088 (augmentOA) | 3540100 | -1988 <-- unter der Tabelle
+5 7 24 | 8665676 (augmentOA) | 8662008 | -3668 <-- unter der Tabelle
+6 8 10 | 1229001 (augmentOA) | 1230706 | +1705 
+6 8 12 | 3546657 (augmentOA) | 3547930 | +1273 
+6 8 14 | 8724225 (augmentOA) | 8724730 | +505 
+6 8 18 | 38120409 (augmentOA) | 38118370 | -2039 <-- unter der Tabelle
+6 8 20 | 70901841 (augmentOA) | 70898026 | -3815 <-- unter der Tabelle
+6 8 24 | 208066905 (augmentOA) | 208058530 | -8375 <-- unter der Tabelle
+
+## U2  Leere Fasern nach Streichen aller d >= 2: direkt gegen Rangbedingung (delta >= 2; delta = 1: Teilmenge L mit Rang <= |L|-1; delta = 0: |L| >= 2, Rang <= |L|-2)
+# s n r | T | Fasern | leer (direkt) | Abweichungen | H = Zeilen d >= 2 | E = entbehrlich
+2 5 2 | gleichverteilt | 1080 | 0 | 0 | 19 | 124
+2 5 2 | entartet | 1080 | 678 | 0 | 688 | 892
+3 5 2 | gleichverteilt | 1920 | 0 | 0 | 8 | 88
+3 5 2 | entartet | 1920 | 1280 | 0 | 2052 | 2304
+2 6 3 | gleichverteilt | 1620 | 0 | 0 | 17 | 295
+2 6 3 | entartet | 1620 | 732 | 0 | 1287 | 1871
+3 6 2 | gleichverteilt | 3840 | 0 | 0 | 2 | 14
+3 6 2 | entartet | 3840 | 3840 | 0 | 4096 | 4096
+2 6 2 | gleichverteilt | 3645 | 153 | 0 | 228 | 679
+2 6 2 | entartet | 3645 | 3325 | 0 | 2091 | 2187
+
+## U1  E[entbehrliche Zeilen]: Formel A (d >= 2), B (d = 1) gegen Monte-Carlo-Mittel der direkten Zaehlung
+# s n r | N | A Formel, Mittel +- Standardfehler | B Formel, Mittel +- Standardfehler | z(A) z(B) | Zeilen mit d >= 2, die nicht entbehrlich sind
+2 5 2 | 1500 | 8.358 7.983 +- 0.256 | 46.565 46.766 +- 1.072 | -1.47 +0.19 | 0
+2 6 2 | 500 | 26.154 25.622 +- 1.192 | 112.908 111.288 +- 4.547 | -0.45 -0.36 | 0
+3 5 2 | 500 | 2.293 2.170 +- 0.181 | 28.072 27.314 +- 2.555 | -0.68 -0.30 | 0
+3 6 2 | 120 | 9.271 8.683 +- 0.824 | 66.164 64.225 +- 9.942 | -0.71 -0.20 | 0
+2 6 3 | 500 | 6.884 6.938 +- 0.506 | 104.535 109.068 +- 3.838 | +0.11 +1.18 | 0
