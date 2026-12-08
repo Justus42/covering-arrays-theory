@@ -337,7 +337,7 @@ facts: Pins ab rho 4/3 (q = 4) bzw. 5/4 (q = 5); Muster je 1 Klasse; jede Klasse
 gate_status: GATE0 PASSED (A3-Minima reproduziert; Kanonisierung 1000 Mengen je q = 3/4/5, 2 Negativkontrollen; Merkmale Python 0 Abweichungen; Rohzaehlung q = 4, k = 2..6 je (k, rho) gleich)
 verified: verifiers/ sha256sum -c 3/3, git diff main -- verifiers/ leer; test_verifiers.py nicht gelaufen; kein Array erzeugt
 run_log (letzte 3): LUECKEN | ABNAHME-LUECKEN | KATALOG-BILLIG
-files: 20 neu (Bericht, 2 CSV, 7 Skripte, Ausgaben out/) / 4 geaendert (STATUS.md, docs/RUN_LOG.md, docs/ANSAETZE.md, docs/THEOREMS.md) / geschuetzte Pfade: leer
+files: 38 neu (Bericht, 2 CSV, 8 Skripte inkl. .gitignore, 27 Ausgaben unter scripts/fernziel/katalog/out/) / 4 geaendert (STATUS.md, docs/RUN_LOG.md, docs/ANSAETZE.md, docs/THEOREMS.md) / geschuetzte Pfade: leer
 deviations: q = 5 nur bis 13/10 statt 3/2 (Budget: 4/3 geschaetzt >= 5 h CPU); neue Kuerzungen R4 (Identitaet I) und R5 (lochfrei) in enum_kat, geprueft gegen Rohzaehlung und Laeufe ohne R4/R5; Fortschrittszeile nach Gate 0 ergaenzt (Ausgabe byte-gleich); Budget: Wand ~50 min Rechnung (Erstlaeufe, keine Repro), CPU ~2 h, Sitzung ~75 min
 unverified: Vollstaendigkeit q = 5 und q = 4 fuer k = 7..11 beruht auf R1-R3b (R3b C+) und R4/R5 (Argument, §1); H2-Spur ist operative Lesart (H2b nicht im 3-Schnitt sichtbar)
 repro: cd scripts/fernziel/katalog && ./run_katalog.sh build && ./run_katalog.sh main 5 13 10 4 1800 (klassen_q5_13_10.txt bb2c857c..., katalog_q5.csv f190c9d9...)
