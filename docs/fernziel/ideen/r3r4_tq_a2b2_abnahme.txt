@@ -1,0 +1,53 @@
+A2-1 q=3: 2000 lochfreie Zufallsmengen, Verstoesse L1-L4 (alle L): 0
+A2-1 q=4: 2000 lochfreie Zufallsmengen, Verstoesse L1-L4 (alle L): 0
+A2-1 q=5: 1000 lochfreie Zufallsmengen, Verstoesse L1-L4 (alle L): 0
+A2-1 q=6: 400 lochfreie Zufallsmengen, Verstoesse L1-L4 (alle L): 0
+A2-1 q=3 vollstaendig k<=3: 180018 Mengen, Verstoesse 0
+A2-1 S_2: Verstoesse q=3..8: 0; rho = 1, 1, 1, 1, 1, 1
+A2-1 S_3(q): Verstoesse q=3..8: 0; rho = 14/15, 1, 36/35, 25/24, 22/21, 21/20
+A2-1 Muster (6): Verstoesse q=3..8: 0; rho = 19/15, 3/2, 57/35, 41/24, 37/21, 9/5
+A2-1 Rep: Verstoesse q=3..8: 0; rho = 7/3, 5/2, 13/5, 8/3, 19/7, 11/4
+A2-2 L5 (q=6..60, k<3q, L=ceil(q^(2/3))): groesster Wert u/(qk) - Schranke = -3.3147 bei q=60, k=59 (<= 0 heisst L5 gilt); k >= 3q: L2 gibt <= 2
+A2-3 q=3: b'_q = 4/9 (bei k=2), M2-Wert 4/9
+A2-3 q=4: b'_q = 15/32 (bei k=3), M2-Wert 15/32
+A2-3 q=5: b'_q = 12/25 (bei k=3), M2-Wert 12/25
+A2-3 q=6: b'_q = 35/72 (bei k=4), M2-Wert 35/72
+A2-3 q=7: b'_q = 24/49 (bei k=5), M2-Wert 24/49
+A2-3 q=10: b'_q (k<3q, L grob) ~ 0.4950 bei k=8; q/(q+2) = 0.8333
+A2-3 q=20: b'_q (k<3q, L grob) ~ 0.4988 bei k=16; q/(q+2) = 0.9091
+A2-3 q=50: b'_q (k<3q, L grob) ~ 0.4998 bei k=41; q/(q+2) = 0.9615
+A2-3 q=100: b'_q (k<3q, L grob) ~ 0.5000 bei k=83; q/(q+2) = 0.9804
+A2-3 q=200: b'_q (k<3q, L grob) ~ 0.5000 bei k=166; q/(q+2) = 0.9901
+A2-3 q=500: b'_q (k<3q, L grob) ~ 0.5000 bei k=416; q/(q+2) = 0.9960
+A2-3 q=1000: b'_q (k<3q, L grob) ~ 0.5000 bei k=912; q/(q+2) = 0.9980
+A2-4 q=4 rein S_2: 9/9; rho_bar=1, Quote=11/15, dq^2/B=3.000
+A2-4 q=4 rein S_3(q): 9/9; rho_bar=1, Quote=11/15, dq^2/B=3.375
+A2-4 q=4 rein Rep: nicht zulaessig (F <= 0)
+A2-4 q=4 Rep + S_2 gemischt: nicht zulaessig (a_* = 120 > M = 64)
+A2-4 q=5 rein S_2: 9/9; rho_bar=1, Quote=2/3, dq^2/B=2.448
+A2-4 q=5 rein S_3(q): 9/9; rho_bar=36/35, Quote=71/105, dq^2/B=2.688
+A2-4 q=5 rein Rep: nicht zulaessig (F <= 0)
+A2-4 q=5 Rep + S_2 gemischt: 9/9; rho_bar=25/17, Quote=121/153, dq^2/B=4.896
+A2-4 q=6 rein S_2: 9/9; rho_bar=1, Quote=13/21, dq^2/B=2.537
+A2-4 q=6 rein S_3(q): 9/9; rho_bar=25/24, Quote=319/504, dq^2/B=2.639
+A2-4 q=6 rein Rep: nicht zulaessig (F <= 0)
+A2-4 q=6 Rep + S_2 gemischt: 9/9; rho_bar=14/9, Quote=146/189, dq^2/B=4.000
+A2-4 q=7 rein S_2: 9/9; rho_bar=1, Quote=7/12, dq^2/B=2.602
+A2-4 q=7 rein S_3(q): 9/9; rho_bar=22/21, Quote=151/252, dq^2/B=2.699
+A2-4 q=7 rein Rep: nicht zulaessig (F <= 0)
+A2-4 q=7 Rep + S_2 gemischt: 9/9; rho_bar=31/19, Quote=29/38, dq^2/B=4.375
+A2-4 q=8 rein S_2: 9/9; rho_bar=1, Quote=5/9, dq^2/B=2.651
+A2-4 q=8 rein S_3(q): 9/9; rho_bar=21/20, Quote=103/180, dq^2/B=2.749
+A2-4 q=8 rein Rep: nicht zulaessig (F <= 0)
+A2-4 q=8 Rep + S_2 gemischt: 9/9; rho_bar=17/10, Quote=41/54, dq^2/B=4.686
+B2-1 q=3, n=5: 6 lochfreie Mengen, alle 4-Schnitte: Verstoesse F1/F2 0
+B2-1 q=4, n=6: 1 lochfreie Mengen, alle 4-Schnitte: Verstoesse F1/F2 0
+B2-2 Produktlemma s=2, q=3, r=2: kein Gegenbeispiel
+B2-2 Produktlemma s=2, q=4, r=2: kein Gegenbeispiel
+B2-2 Produktlemma s=2, q=4, r=3: kein Gegenbeispiel
+B2-3 q=4: S_2-Konto je Rolle 7 vs F4 8; R9 je L-Rolle 20 vs F6 27; Muster-(6)-Konto je L-Rolle 16 vs F6 27
+B2-3 q=5: S_2-Konto je Rolle 34 vs F4 81; R9 je L-Rolle 118 vs F6 256; Muster-(6)-Konto je L-Rolle 112 vs F6 256
+B2-3 q=6: S_2-Konto je Rolle 274 vs F4 1024; R9 je L-Rolle 1004 vs F6 3125; Muster-(6)-Konto je L-Rolle 996 vs F6 3125
+B2-3 q=7: S_2-Konto je Rolle 2916 vs F4 15625; R9 je L-Rolle 10982 vs F6 46656; Muster-(6)-Konto je L-Rolle 11208 vs F6 46656
+B2-3 q=8: S_2-Konto je Rolle 38607 vs F4 279936; R9 je L-Rolle 147818 vs F6 823543; Muster-(6)-Konto je L-Rolle 153220 vs F6 823543
+B2-3 F5: kleinstes q mit 10(1-(1-2/q)^2) < 1: 39
