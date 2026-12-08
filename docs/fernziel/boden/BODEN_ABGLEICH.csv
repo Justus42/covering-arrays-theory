@@ -1,0 +1,56 @@
+t,k,v,eigener_wert,ca_tools_boden,differenz,satz,fundstelle,status,direkt_oder_abgeleitet,ca_tools_commit
+3,9,7,357,354,3,R1-D/q7,docs/manuskript/r1_manuskript.tex Remark 'Order seven' (Hall; BBFT Thm. 6),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,11,9,746,740,6,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,13,11,1348,1343,5,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,15,13,2220,2209,11,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,17,15,3398,3387,11,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,19,17,4942,4925,17,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,21,19,6888,6871,17,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,23,21,9303,9273,30,R1-D/BR,"docs/manuskript/r1_manuskript.tex Thm. D (no plane => 2q, Bruck-Ryser); R1_TABELLE.md (S2)",B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,25,23,12202,12179,23,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+3,27,25,15666,15637,29,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,6,4,278,257,21,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,7,4,278,257,21,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,"abgeleitet (Monotonie k) aus CAN(4,6,4)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,7,5,640,626,14,R2-K,docs/fernziel/R2_R3_KOPPLUNG.md (R2-K); FERNZIEL R2 'Untergrenze R2-K',B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,10,7,2499,2478,21,R1-D/q7,docs/manuskript/r1_manuskript.tex Remark 'Order seven' (Hall; BBFT Thm. 6),B,"abgeleitet (R2) aus CAN(3,9,7)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,12,9,6714,6660,54,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,11,9)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,14,11,14828,14773,55,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,13,11)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,16,13,28860,28717,143,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,15,13)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,18,15,50970,50805,165,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,17,15)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,20,17,84014,83725,289,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,19,17)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,22,19,130872,130549,323,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,21,19)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,24,21,195363,194733,630,R1-D/BR,"docs/manuskript/r1_manuskript.tex Thm. D (no plane => 2q, Bruck-Ryser); R1_TABELLE.md (S2)",B,"abgeleitet (R2) aus CAN(3,23,21)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,26,23,280646,280117,529,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,25,23)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+4,28,25,391650,390925,725,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,27,25)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,7,4,1128,1028,100,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,8,4,1128,1028,100,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,"abgeleitet (Monotonie k) aus CAN(5,7,4)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,7,5,3295,3126,169,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,8,5,3295,3130,165,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,"abgeleitet (Monotonie k) aus CAN(5,7,5)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,11,7,17493,17346,147,R1-D/q7,docs/manuskript/r1_manuskript.tex Remark 'Order seven' (Hall; BBFT Thm. 6),B,"abgeleitet (R2) aus CAN(3,9,7)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,13,9,60426,59940,486,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,11,9)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,15,11,163108,162503,605,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,13,11)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,17,13,375180,373321,1859,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,15,13)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,19,15,764550,762075,2475,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,17,15)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,21,17,1428238,1423325,4913,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,19,17)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,23,19,2486568,2480431,6137,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,21,19)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,25,21,4102623,4089393,13230,R1-D/BR,"docs/manuskript/r1_manuskript.tex Thm. D (no plane => 2q, Bruck-Ryser); R1_TABELLE.md (S2)",B,"abgeleitet (R2) aus CAN(3,23,21)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,27,23,6454858,6442691,12167,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,25,23)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+5,29,25,9791250,9773125,18125,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,27,25)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,8,4,4524,4112,412,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,9,4,4524,4112,412,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,"abgeleitet (Monotonie k) aus CAN(6,8,4)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,8,5,16800,15630,1170,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,9,5,16800,15650,1150,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,"abgeleitet (Monotonie k) aus CAN(6,8,5)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,8,6,48501,47952,549,B2,docs/fernziel/R2_R3_KOPPLUNG.md (B2-e); R3_DIAGONALE.md (D2)/(D3); FERNZIEL R3 'Untergrenze B2',A,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,9,7,119214,117649,1565,R2-K,docs/fernziel/R2_R3_KOPPLUNG.md (R2-K); FERNZIEL R2 'Untergrenze R2-K',B,direkt,ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,10,7,119214,117649,1565,R2-K,docs/fernziel/R2_R3_KOPPLUNG.md (R2-K); FERNZIEL R2 'Untergrenze R2-K',B,"abgeleitet (Monotonie k) aus CAN(6,9,7)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,11,7,119214,117649,1565,R2-K,docs/fernziel/R2_R3_KOPPLUNG.md (R2-K); FERNZIEL R2 'Untergrenze R2-K',B,"abgeleitet (Monotonie k) aus CAN(6,9,7)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,12,7,122451,121422,1029,R1-D/q7,docs/manuskript/r1_manuskript.tex Remark 'Order seven' (Hall; BBFT Thm. 6),B,"abgeleitet (R2) aus CAN(3,9,7)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,14,9,543834,539460,4374,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,11,9)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,16,11,1794188,1787533,6655,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,13,11)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,18,13,4877340,4853173,24167,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,15,13)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,20,15,11468250,11431125,37125,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,17,15)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,22,17,24280046,24196525,83521,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,19,17)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,24,19,47244792,47128189,116603,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,21,19)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,26,21,86155083,85877253,277830,R1-D/BR,"docs/manuskript/r1_manuskript.tex Thm. D (no plane => 2q, Bruck-Ryser); R1_TABELLE.md (S2)",B,"abgeleitet (R2) aus CAN(3,23,21)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,28,23,148461734,148181893,279841,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,25,23)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
+6,30,25,244781250,244328125,453125,R1-D,docs/manuskript/r1_manuskript.tex Thm. D; docs/fernziel/R1_TABELLE.md (S1),B,"abgeleitet (R2) aus CAN(3,27,25)",ea7b0e22fb7759b5b4db332caa19c1cf6cdd4f96
