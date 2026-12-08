@@ -1,0 +1,219 @@
+{
+ "A": 33,
+ "A_minus_B": 6,
+ "B": 27,
+ "L": 165,
+ "L0_1_ok": true,
+ "L0_4_ok": true,
+ "L_je_richtung": [
+  33,
+  33,
+  33,
+  33,
+  33
+ ],
+ "N": 33,
+ "S": 33,
+ "ab_hist_nichtsingleton": {
+  "4": 60
+ },
+ "bilanz_schritt4": {
+  "geradenueberschuss_q_L_minus_nB": 90,
+  "gleich": true,
+  "links": 144,
+  "n0": 0,
+  "rechts": 144
+ },
+ "d": 6,
+ "d_durch_q_hoch_q_minus_2": 2.0,
+ "flaechen_gesamt": 270,
+ "flaechentypen": {
+  "singleton": 210,
+  "zweier": 60
+ },
+ "laufzeit_s": 0.0,
+ "m3": {
+  "d": 6,
+  "d_M6": 5,
+  "rho_q": "14/15"
+ },
+ "m_hist": {
+  "1": 210,
+  "2": 60
+ },
+ "mehrfache_zeilen": 0,
+ "mittel_L0_4": "24/1",
+ "n": 5,
+ "n0": 0,
+ "quelle": {
+  "ca_pruefung_fehlend": 0,
+  "datei": "CA_33_3_6_3.txt",
+  "sha256": "cd9d6a6893fac3a14dd8e2fd97decaf0ee09602d4522d2ddc79306713265f297",
+  "spalte_gestrichen": 2
+ },
+ "satz_t": {
+  "beste": {
+   "Nd": 0,
+   "U": 0,
+   "rechts": 240,
+   "regel": "m_F >= 3 (N^d leer)",
+   "verhaeltnis": 4.444444444444445
+  },
+  "links": 54,
+  "rechts_leer": 240,
+  "schwer_in_Nd": null,
+  "verhaeltnis_leer": 4.444444444444445,
+  "verletzt": false,
+  "zerlegungen_ab": [
+   {
+    "Nd": 0,
+    "U": 0,
+    "rechts": 240,
+    "regel": "a_F b_F >= 5 (N^d leer)",
+    "verhaeltnis": 4.444444444444445
+   },
+   {
+    "Nd": 60,
+    "U": 150,
+    "rechts": 600,
+    "regel": "a_F b_F >= 4",
+    "verhaeltnis": 11.11111111111111
+   }
+  ],
+  "zerlegungen_m": [
+   {
+    "Nd": 0,
+    "U": 0,
+    "rechts": 240,
+    "regel": "m_F >= 3 (N^d leer)",
+    "verhaeltnis": 4.444444444444445
+   },
+   {
+    "Nd": 60,
+    "U": 150,
+    "rechts": 600,
+    "regel": "m_F >= 2",
+    "verhaeltnis": 11.11111111111111
+   }
+  ]
+ },
+ "schnitte": {
+  "T_in_k0_schnitten": 0,
+  "anzahl": 90,
+  "familie_S_klassen": [],
+  "familien": [
+   {
+    "anteil_k": 1.0,
+    "anteil_kosten": 1.0,
+    "schluessel": "Z",
+    "schnitte": 60,
+    "sum_k": 60
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "-",
+    "schnitte": 30,
+    "sum_k": 0
+   }
+  ],
+  "k_hist": {
+   "0": 30,
+   "1": 60
+  },
+  "klassen": [
+   {
+    "anteil_k": 1.0,
+    "anteil_kosten": 1.0,
+    "schluessel": "1|1/1|Z|[2/2/2][2/2/2][2/2/2]|1:12|0",
+    "schnitte": 60,
+    "sum_k": 60
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "0|-|-|[][][]|1:9|0",
+    "schnitte": 30,
+    "sum_k": 0
+   }
+  ],
+  "kreuzpruefung_A3_katalog": {
+   "abweichungen": 0,
+   "schnitte": 60
+  },
+  "min_rho": "1/1",
+  "muster_H2": {
+   "anteil_k": 0.0,
+   "anteil_kosten": 0.0,
+   "schnitte": 0,
+   "sum_k": 0
+  },
+  "muster_reg": {
+   "anteil_k": 0.0,
+   "anteil_kosten": 0.0,
+   "schnitte": 0,
+   "sum_k": 0
+  },
+  "profile": [
+   {
+    "anteil_k": 1.0,
+    "anteil_kosten": 1.0,
+    "schluessel": "[2/2/2][2/2/2][2/2/2]",
+    "schnitte": 60,
+    "sum_k": 60
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "[][][]",
+    "schnitte": 30,
+    "sum_k": 0
+   }
+  ],
+  "rho": [
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "k=0",
+    "schnitte": 30,
+    "sum_k": 0
+   },
+   {
+    "anteil_k": 1.0,
+    "anteil_kosten": 1.0,
+    "schluessel": "1/1",
+    "schnitte": 60,
+    "sum_k": 60
+   }
+  ],
+  "rho_mittel_gewichtet": "1/1",
+  "rho_mittel_gewichtet_dez": 1.0,
+  "sum_k": 60,
+  "sum_kosten": "180/1",
+  "ueberschuss_anteile": {
+   "pin": 0.0,
+   "schwer": 0.0,
+   "zweier": 1.0
+  }
+ },
+ "schwer": {
+  "anzahl": 0
+ },
+ "spielraum_leer": {
+  "gesamt": 186,
+  "schritt1_geraden": 90,
+  "schritt3_t0": 0,
+  "schritt5": 96
+ },
+ "sum_W_t_minus_1": 120,
+ "sum_ab_nichtsingleton": 240,
+ "t_hist": {
+  "1": 90,
+  "2": 120,
+  "5": 33
+ },
+ "t_hist_ausserhalb_S": {
+  "1": 90,
+  "2": 120
+ }
+}

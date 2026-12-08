@@ -1,0 +1,780 @@
+{
+ "A": 4250,
+ "A_minus_B": 1125,
+ "B": 3125,
+ "L": 29750,
+ "L0_1_ok": true,
+ "L0_4_ok": true,
+ "L_je_richtung": [
+  4250,
+  4250,
+  4250,
+  4250,
+  4250,
+  4250,
+  4250
+ ],
+ "N": 4250,
+ "S": 4250,
+ "ab_hist_nichtsingleton": {
+  "16": 250,
+  "4": 12375,
+  "9": 5250
+ },
+ "bilanz_schritt4": {
+  "geradenueberschuss_q_L_minus_nB": 39375,
+  "gleich": true,
+  "links": 51875,
+  "n0": 0,
+  "rechts": 51875
+ },
+ "d": 1125,
+ "d_durch_q_hoch_q_minus_2": 9.0,
+ "flaechen_gesamt": 65625,
+ "flaechentypen": {
+  "schwer": 5500,
+  "singleton": 47750,
+  "zweier": 12375
+ },
+ "laufzeit_s": 16.5,
+ "m3": {
+  "d": 1125,
+  "d_M6": 247,
+  "rho_q": "1/1"
+ },
+ "m_hist": {
+  "1": 47750,
+  "2": 12375,
+  "3": 5250,
+  "4": 250
+ },
+ "mehrfache_zeilen": 0,
+ "mittel_L0_4": "6750/1",
+ "n": 7,
+ "n0": 0,
+ "quelle": {
+  "ca_pruefung_fehlend": 0,
+  "datei": "CA_4250_5_7_5.txt",
+  "sha256": "0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec",
+  "spalte_gestrichen": null
+ },
+ "satz_t": {
+  "beste": {
+   "Nd": 0,
+   "U": 0,
+   "rechts": 100750,
+   "regel": "m_F >= 5 (N^d leer)",
+   "verhaeltnis": 8.06
+  },
+  "links": 12500,
+  "rechts_leer": 100750,
+  "schwer_in_Nd": {
+   "Nd": 5500,
+   "U": 19375,
+   "rechts": 165750,
+   "regel": "m_F >= 3",
+   "verhaeltnis": 13.26
+  },
+  "verhaeltnis_leer": 8.06,
+  "verletzt": false,
+  "zerlegungen_ab": [
+   {
+    "Nd": 0,
+    "U": 0,
+    "rechts": 100750,
+    "regel": "a_F b_F >= 17 (N^d leer)",
+    "verhaeltnis": 8.06
+   },
+   {
+    "Nd": 250,
+    "U": 3625,
+    "rechts": 118500,
+    "regel": "a_F b_F >= 16",
+    "verhaeltnis": 9.48
+   },
+   {
+    "Nd": 5500,
+    "U": 19375,
+    "rechts": 165750,
+    "regel": "a_F b_F >= 9",
+    "verhaeltnis": 13.26
+   },
+   {
+    "Nd": 17875,
+    "U": 37500,
+    "rechts": 225000,
+    "regel": "a_F b_F >= 4",
+    "verhaeltnis": 18.0
+   }
+  ],
+  "zerlegungen_m": [
+   {
+    "Nd": 0,
+    "U": 0,
+    "rechts": 100750,
+    "regel": "m_F >= 5 (N^d leer)",
+    "verhaeltnis": 8.06
+   },
+   {
+    "Nd": 250,
+    "U": 3625,
+    "rechts": 118500,
+    "regel": "m_F >= 4",
+    "verhaeltnis": 9.48
+   },
+   {
+    "Nd": 5500,
+    "U": 19375,
+    "rechts": 165750,
+    "regel": "m_F >= 3",
+    "verhaeltnis": 13.26
+   },
+   {
+    "Nd": 17875,
+    "U": 37500,
+    "rechts": 225000,
+    "regel": "m_F >= 2",
+    "verhaeltnis": 18.0
+   }
+  ]
+ },
+ "schnitte": {
+  "T_in_k0_schnitten": 0,
+  "anzahl": 21875,
+  "familie_S_klassen": [
+   {
+    "anteil_k": 0.19047619047619047,
+    "anteil_kosten": 0.1852152721364744,
+    "schluessel": "10|57/35|S|[3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3]|1:45|0",
+    "schnitte": 750,
+    "sum_k": 7500
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00454914703493095,
+    "schluessel": "2|6/5|S|[3/3/3][3/3/3][3/3/3]|1:21|0",
+    "schnitte": 125,
+    "sum_k": 250
+   }
+  ],
+  "familien": [
+   {
+    "anteil_k": 0.5650793650793651,
+    "anteil_kosten": 0.5502843216896832,
+    "schluessel": "Z+S",
+    "schnitte": 9625,
+    "sum_k": 22250
+   },
+   {
+    "anteil_k": 0.23809523809523808,
+    "anteil_kosten": 0.25995125913891143,
+    "schluessel": "Z",
+    "schnitte": 5375,
+    "sum_k": 9375
+   },
+   {
+    "anteil_k": 0.19682539682539682,
+    "anteil_kosten": 0.18976441917140535,
+    "schluessel": "S",
+    "schnitte": 875,
+    "sum_k": 7750
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "-",
+    "schnitte": 6000,
+    "sum_k": 0
+   }
+  ],
+  "k_hist": {
+   "0": 6000,
+   "1": 3625,
+   "10": 750,
+   "2": 7750,
+   "3": 3000,
+   "5": 750
+  },
+  "katalog_abgleich": {
+   "fehlende": [],
+   "im_katalog": 250,
+   "nicht_im_katalog": 0,
+   "schwelle": "13/10"
+  },
+  "klassen": [
+   {
+    "anteil_k": 0.19047619047619047,
+    "anteil_kosten": 0.1852152721364744,
+    "schluessel": "10|57/35|S|[3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3]|1:45|0",
+    "schnitte": 750,
+    "sum_k": 7500
+   },
+   {
+    "anteil_k": 0.13968253968253969,
+    "anteil_kosten": 0.13344164635797454,
+    "schluessel": "2|8/5|Z+S|[2/2/2,2/2/2][2/2/2,2/2/2][3/3/3]|1:21|0",
+    "schnitte": 2750,
+    "sum_k": 5500
+   },
+   {
+    "anteil_k": 0.09523809523809523,
+    "anteil_kosten": 0.10235580828594638,
+    "schluessel": "5|9/5|Z|[2/2/2,2/2/2,2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2,2/2/2,2/2/2]|1:30|0",
+    "schnitte": 750,
+    "sum_k": 3750
+   },
+   {
+    "anteil_k": 0.08888888888888889,
+    "anteil_kosten": 0.09629027890603845,
+    "schluessel": "2|127/70|Z+S|[2/2/2,2/2/2][2/2/2,2/2/2][3/3/3]|1:21|0",
+    "schnitte": 1750,
+    "sum_k": 3500
+   },
+   {
+    "anteil_k": 0.08571428571428572,
+    "anteil_kosten": 0.09212022745735175,
+    "schluessel": "1|9/5|Z|[2/2/2][2/2/2][2/2/2]|1:18|0",
+    "schnitte": 3375,
+    "sum_k": 3375
+   },
+   {
+    "anteil_k": 0.06349206349206349,
+    "anteil_kosten": 0.06119685892228541,
+    "schluessel": "2|113/70|Z+S|[2/2/2,2/2/2][3/3/3][3/3/3]|1:21|0",
+    "schnitte": 1250,
+    "sum_k": 2500
+   },
+   {
+    "anteil_k": 0.047619047619047616,
+    "anteil_kosten": 0.04765773084213377,
+    "schluessel": "3|176/105|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 625,
+    "sum_k": 1875
+   },
+   {
+    "anteil_k": 0.031746031746031744,
+    "anteil_kosten": 0.03411860276198213,
+    "schluessel": "2|9/5|Z|[2/2/2,2/2/2][2/2/2,2/2/2][2/2/2,2/2/2]|1:21|0",
+    "schnitte": 625,
+    "sum_k": 1250
+   },
+   {
+    "anteil_k": 0.031746031746031744,
+    "anteil_kosten": 0.026536691037097212,
+    "schluessel": "2|7/5|Z+S|[2/2/2,2/2/2][3/3/3][3/3/3]|1:21|0",
+    "schnitte": 625,
+    "sum_k": 1250
+   },
+   {
+    "anteil_k": 0.02857142857142857,
+    "anteil_kosten": 0.024207961007311127,
+    "schluessel": "3|149/105|Z+S|[3/3/3,2/2/2][3/3/3,2/2/2][4/4/4]|1:24|0",
+    "schnitte": 375,
+    "sum_k": 1125
+   },
+   {
+    "anteil_k": 0.02857142857142857,
+    "anteil_kosten": 0.026320064987814785,
+    "schluessel": "3|54/35|Z+S|[3/3/3,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 375,
+    "sum_k": 1125
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.020687787706471703,
+    "schluessel": "3|191/105|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.01776333604115895,
+    "schluessel": "3|164/105|Z+S|[3/3/3,2/2/2][3/3/3,2/2/2][4/4/4]|1:24|0",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.022908204711616573,
+    "schluessel": "2|141/70|Z|[2/2/2,2/2/2][2/2/2,2/2/2][2/2/2,2/2/2]|1:21|0",
+    "schnitte": 375,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.017655023016517737,
+    "schluessel": "3|163/105|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][4/4/4]|1:24|0",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.008719198483617656,
+    "schluessel": "3|23/15|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.006552937990793393,
+    "schluessel": "3|121/105|Z+S|[3/3/3,2/2/2][4/4/4][4/4/4]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.009477389656106146,
+    "schluessel": "3|5/3|Z+S|[2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.00801516382344977,
+    "schluessel": "3|148/105|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][4/4/4]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.010398050365556457,
+    "schluessel": "3|64/35|Z+S|[3/3/3,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.00958570268074736,
+    "schluessel": "3|59/35|Z+S|[3/3/3,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.01115624153804495,
+    "schluessel": "3|206/105|Z+S|[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]|1:24|0",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00769022474952613,
+    "schluessel": "2|71/35|Z+S|[2/2/2,2/2/2][2/2/2,2/2/2][3/3/3]|1:21|0",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.008448415922014622,
+    "schluessel": "1|78/35|Z|[2/2/2][2/2/2][2/2/2]|1:18|0",
+    "schnitte": 250,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.006932033577037639,
+    "schluessel": "2|64/35|Z+S|[2/2/2,2/2/2][3/3/3][3/3/3]|1:21|0",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00454914703493095,
+    "schluessel": "2|6/5|S|[3/3/3][3/3/3][3/3/3]|1:21|0",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "0|-|-|[][][]|1:15|0",
+    "schnitte": 6000,
+    "sum_k": 0
+   }
+  ],
+  "kreuzpruefung_A3_katalog": {
+   "abweichungen": 0,
+   "schnitte": 15875
+  },
+  "min_rho": "121/105",
+  "muster_H2": {
+   "anteil_k": 0.0,
+   "anteil_kosten": 0.0,
+   "schnitte": 0,
+   "sum_k": 0
+  },
+  "muster_reg": {
+   "anteil_k": 0.0,
+   "anteil_kosten": 0.0,
+   "schnitte": 0,
+   "sum_k": 0
+  },
+  "profile": [
+   {
+    "anteil_k": 0.23492063492063492,
+    "anteil_kosten": 0.23742215001353914,
+    "schluessel": "[2/2/2,2/2/2][2/2/2,2/2/2][3/3/3]",
+    "schnitte": 4625,
+    "sum_k": 9250
+   },
+   {
+    "anteil_k": 0.19047619047619047,
+    "anteil_kosten": 0.1852152721364744,
+    "schluessel": "[3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3][3/3/3,3/3/3,3/3/3,3/3/3,3/3/3]",
+    "schnitte": 750,
+    "sum_k": 7500
+   },
+   {
+    "anteil_k": 0.10158730158730159,
+    "anteil_kosten": 0.09466558353642025,
+    "schluessel": "[2/2/2,2/2/2][3/3/3][3/3/3]",
+    "schnitte": 2000,
+    "sum_k": 4000
+   },
+   {
+    "anteil_k": 0.09523809523809523,
+    "anteil_kosten": 0.10235580828594638,
+    "schluessel": "[2/2/2,2/2/2,2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2,2/2/2,2/2/2]",
+    "schnitte": 750,
+    "sum_k": 3750
+   },
+   {
+    "anteil_k": 0.09206349206349207,
+    "anteil_kosten": 0.10056864337936637,
+    "schluessel": "[2/2/2][2/2/2][2/2/2]",
+    "schnitte": 3625,
+    "sum_k": 3625
+   },
+   {
+    "anteil_k": 0.08571428571428572,
+    "anteil_kosten": 0.08822095857026807,
+    "schluessel": "[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]",
+    "schnitte": 1125,
+    "sum_k": 3375
+   },
+   {
+    "anteil_k": 0.050793650793650794,
+    "anteil_kosten": 0.0570268074735987,
+    "schluessel": "[2/2/2,2/2/2][2/2/2,2/2/2][2/2/2,2/2/2]",
+    "schnitte": 1000,
+    "sum_k": 2000
+   },
+   {
+    "anteil_k": 0.047619047619047616,
+    "anteil_kosten": 0.04197129704847008,
+    "schluessel": "[3/3/3,2/2/2][3/3/3,2/2/2][4/4/4]",
+    "schnitte": 625,
+    "sum_k": 1875
+   },
+   {
+    "anteil_k": 0.047619047619047616,
+    "anteil_kosten": 0.0463038180341186,
+    "schluessel": "[3/3/3,2/2/2][3/3/3,2/2/2][3/3/3,2/2/2]",
+    "schnitte": 625,
+    "sum_k": 1875
+   },
+   {
+    "anteil_k": 0.02857142857142857,
+    "anteil_kosten": 0.025670186839967506,
+    "schluessel": "[2/2/2,2/2/2,2/2/2][3/3/3,2/2/2][4/4/4]",
+    "schnitte": 375,
+    "sum_k": 1125
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.006552937990793393,
+    "schluessel": "[3/3/3,2/2/2][4/4/4][4/4/4]",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.009477389656106146,
+    "schluessel": "[2/2/2,2/2/2,2/2/2][2/2/2,2/2/2,2/2/2][3/3/3,2/2/2]",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00454914703493095,
+    "schluessel": "[3/3/3][3/3/3][3/3/3]",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "[][][]",
+    "schnitte": 6000,
+    "sum_k": 0
+   }
+  ],
+  "rho": [
+   {
+    "anteil_k": 0.0,
+    "anteil_kosten": 0.0,
+    "schluessel": "k=0",
+    "schnitte": 6000,
+    "sum_k": 0
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.006552937990793393,
+    "schluessel": "121/105",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00454914703493095,
+    "schluessel": "6/5",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.031746031746031744,
+    "anteil_kosten": 0.026536691037097212,
+    "schluessel": "7/5",
+    "schnitte": 625,
+    "sum_k": 1250
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.00801516382344977,
+    "schluessel": "148/105",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.02857142857142857,
+    "anteil_kosten": 0.024207961007311127,
+    "schluessel": "149/105",
+    "schnitte": 375,
+    "sum_k": 1125
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.008719198483617656,
+    "schluessel": "23/15",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.02857142857142857,
+    "anteil_kosten": 0.026320064987814785,
+    "schluessel": "54/35",
+    "schnitte": 375,
+    "sum_k": 1125
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.017655023016517737,
+    "schluessel": "163/105",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.01776333604115895,
+    "schluessel": "164/105",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.13968253968253969,
+    "anteil_kosten": 0.13344164635797454,
+    "schluessel": "8/5",
+    "schnitte": 2750,
+    "sum_k": 5500
+   },
+   {
+    "anteil_k": 0.06349206349206349,
+    "anteil_kosten": 0.06119685892228541,
+    "schluessel": "113/70",
+    "schnitte": 1250,
+    "sum_k": 2500
+   },
+   {
+    "anteil_k": 0.19047619047619047,
+    "anteil_kosten": 0.1852152721364744,
+    "schluessel": "57/35",
+    "schnitte": 750,
+    "sum_k": 7500
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.009477389656106146,
+    "schluessel": "5/3",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.047619047619047616,
+    "anteil_kosten": 0.04765773084213377,
+    "schluessel": "176/105",
+    "schnitte": 625,
+    "sum_k": 1875
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.00958570268074736,
+    "schluessel": "59/35",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.2126984126984127,
+    "anteil_kosten": 0.22859463850528025,
+    "schluessel": "9/5",
+    "schnitte": 4750,
+    "sum_k": 8375
+   },
+   {
+    "anteil_k": 0.08888888888888889,
+    "anteil_kosten": 0.09629027890603845,
+    "schluessel": "127/70",
+    "schnitte": 1750,
+    "sum_k": 3500
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.020687787706471703,
+    "schluessel": "191/105",
+    "schnitte": 250,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.015873015873015872,
+    "anteil_kosten": 0.017330083942594096,
+    "schluessel": "64/35",
+    "schnitte": 250,
+    "sum_k": 625
+   },
+   {
+    "anteil_k": 0.009523809523809525,
+    "anteil_kosten": 0.01115624153804495,
+    "schluessel": "206/105",
+    "schnitte": 125,
+    "sum_k": 375
+   },
+   {
+    "anteil_k": 0.01904761904761905,
+    "anteil_kosten": 0.022908204711616573,
+    "schluessel": "141/70",
+    "schnitte": 375,
+    "sum_k": 750
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.00769022474952613,
+    "schluessel": "71/35",
+    "schnitte": 125,
+    "sum_k": 250
+   },
+   {
+    "anteil_k": 0.006349206349206349,
+    "anteil_kosten": 0.008448415922014622,
+    "schluessel": "78/35",
+    "schnitte": 250,
+    "sum_k": 250
+   }
+  ],
+  "rho_mittel_gewichtet": "1231/735",
+  "rho_mittel_gewichtet_dez": 1.674829931972789,
+  "sum_k": 39375,
+  "sum_kosten": "2308125/7",
+  "ueberschuss_anteile": {
+   "pin": 0.0,
+   "schwer": 0.47619047619047616,
+   "zweier": 0.5238095238095238
+  }
+ },
+ "schwer": {
+  "U_schwer": 19375,
+  "U_schwer_durch_B": 6.2,
+  "anteil_ebenen_singleton": 0.32985074626865674,
+  "anteil_schnitte_vereinzelt": 0.0,
+  "anzahl": 5500,
+  "ebenen_durch_zeugen_typ": {
+   "schwer": 82000,
+   "singleton": 55250,
+   "zweier": 30250
+  },
+  "festwert_konzentration_max": 5.0,
+  "festwert_konzentration_mittel": 1.3894736842105264,
+  "gitter_ausserhalb_S_t_hist": {
+   "2": 6875,
+   "3": 19000,
+   "4": 7750,
+   "5": 875
+  },
+  "je_orientierung": {
+   "01": 375,
+   "02": 375,
+   "03": 375,
+   "04": 375,
+   "06": 125,
+   "12": 375,
+   "13": 375,
+   "14": 375,
+   "15": 125,
+   "16": 250,
+   "23": 375,
+   "24": 375,
+   "25": 125,
+   "26": 375,
+   "34": 375,
+   "35": 125,
+   "36": 250,
+   "45": 125,
+   "56": 250
+  },
+  "nichtsingleton_ebenen_je_F_und_schnitt_hist": {
+   "1": 875,
+   "2": 5875,
+   "3": 6375,
+   "4": 2625,
+   "5": 500,
+   "6": 11250
+  },
+  "orientierungen_nach_zahl_konstanter_festkoordinaten": {
+   "0": 14,
+   "1": 5
+  },
+  "parallele_schwere_nachbarn_hist": {
+   "0": 1750,
+   "12": 3750
+  },
+  "parallele_schwere_nachbarn_je_festkoordinate_hist": {
+   "0,0,0,0,0": 1750,
+   "4,4,4,0,0": 3750
+  },
+  "vereinzelt_alle_q_schnitte": 0,
+  "vereinzelt_schnitte_je_F_hist": {
+   "0": 5500
+  }
+ },
+ "spielraum_leer": {
+  "gesamt": 88250,
+  "schritt1_geraden": 39375,
+  "schritt3_t0": 0,
+  "schritt5": 48875
+ },
+ "sum_W_t_minus_1": 45125,
+ "sum_ab_nichtsingleton": 100750,
+ "t_hist": {
+  "1": 40625,
+  "2": 23500,
+  "3": 7750,
+  "4": 1875,
+  "5": 125,
+  "7": 4250
+ },
+ "t_hist_ausserhalb_S": {
+  "1": 40625,
+  "2": 23500,
+  "3": 7750,
+  "4": 1875,
+  "5": 125
+ }
+}
