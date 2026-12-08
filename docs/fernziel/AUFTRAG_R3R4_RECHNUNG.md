@@ -21,13 +21,15 @@
 
 **Ergebnisform A.** Tabelle `q` | beste strukturierte Färbung `M` (gilt für alle `t`) | `γ(q) ≤ q²/M − 1` | Vergleich Summenfaser D6 und Rang-Schranke | beste obere Schranke `M_k(q)` mit `k` | Belegart. Dazu ein Satz zum Trend von `M/q²`.
 
-**Abbruch A.** Budget 4 h Wandzeit, je SAT-Instanz 30 min; Zeitlimit: „nicht entschieden“, kein Befund. Findet A2 für `q = 3, 4, 5` nichts über der Summenfaser und sinkt `M_k(q)` in A1 auf deren Wert: als Negativbefund festhalten, Ende von Teil A.
+**Abbruch A.** Budget 4 h Wandzeit, je SAT-Instanz 30 min; Zeitlimit: „nicht entschieden“, kein Befund. Findet A2 für `q = 3, 4, 5` nichts über der Summenfaser und sinkt `M_k(q)` in A1 auf deren Wert: als Befund **für diese `q`** festhalten, Ende von Teil A.
+
+**Regel für negative Befunde (Teil A und B).** Ein negativer Befund an kleinen Fällen ist ein Befund für diese Fälle. Er wird nicht als asymptotische Methodengrenze, Trendaussage für große `q` oder Unmöglichkeit formuliert; das verlangt einen gleichmäßigen Beweis und ist nicht Teil dieses Auftrags. Im Bericht je Aussage den Geltungsbereich nennen.
 
 ## Teil B: Rang-Klasse, `r = 2` (`n = t + 2`, `D = n + 1`, `q = s + 1`)
 
 **B1, Block-MDS explizit.** `K² ≅ F_{s²}`; für ungerades `n` (`D = 2d`) sei `Φ` die Prüfmatrix eines Reed–Solomon-Codes der Länge `n` und Kodimension `d` über `F_{s²}`, als `K`-lineare Abbildung gelesen. Für `s = 2` (`n = 3, 5`), `s = 3` (`n = 5, 7, 9`), `s = 4` (`n = 5, 7`): `|A_T|`, `S(C)`, `N_d`, Überdeckung; erwartet `S(C) = S_min`. Für gerades `n` eine `K`-Koordinate ergänzen und berichten, ob `S = S_min` erreichbar ist.
 
-**B2, kleinstes `|A_T|`.** `s ∈ {2, 3, 4}`, `n = 5, …, 8` (soweit `q^n ≤ 2·10⁶`): lokale Suche mit festen Seeds, 20 Neustarts je Zelle, festes Zugbudget; Startpunkte: Zufall, Block-MDS (B1), Tensor-Bau (`T_i(x,y) = (x p_i, y p_i)`, ungerades `n`). Je Zelle: bestes `|A_T|`, `S`, `N_d`, und `g(n) = (S_min − |A_T|)/q^{t−1}`.
+**B2, kleinstes `|A_T|`.** `s ∈ {2, 3, 4}`, `n = 5, …, 8` (soweit `q^n ≤ 2·10⁶`): lokale Suche mit festen Seeds, 20 Neustarts je Zelle, festes Zugbudget; Startpunkte: Zufall, Block-MDS (B1), RS-RATIONAL ([`AUFTRAG_R3_RS_RATIONAL.md`](AUFTRAG_R3_RS_RATIONAL.md): `T_i(x,y) = (x h_i, y h_i)`, ungerades `n`; für `n ≤ s + 1` ist `|A_T|` durch die Formel dort vorhergesagt, das ist eine Positivkontrolle; für `n > s + 1` mit dem besten verfügbaren linearen Code der Länge `n` über `F_s`). Zellen mit `n ≤ s + 1` und `n > s + 1` getrennt ausweisen. Je Zelle: bestes `|A_T|`, `S`, `N_d`, und `g(n) = (S_min − |A_T|)/q^{t−1}`.
 
 **Ergebnisform B.** Tabelle je Zelle; ein Satz zum Trend von `g(n)` bei festem `s`. Die besten Arrays je Zelle mit `ca_verify` und `verify_independent.py` prüfen (RULES §3), nicht einreichen.
 

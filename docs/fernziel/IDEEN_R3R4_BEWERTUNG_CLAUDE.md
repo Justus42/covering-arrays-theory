@@ -22,7 +22,7 @@ Aufwand: klein = ein Auftrag, ein Durchgang; mittel = Theorie plus Rechnung; gro
 | C2 UEBERGANGSKARTE | trägt (Rechnung §2.5) | macht die offene Zone `t − q = o(q)` sichtbar; nur D2 + RA3 | kein neuer Hauptsatz | klein | sicher | in F5 |
 | C1 D9/D10 in Haupttext | trägt | Schlagzeile `q·γ(q) ∈ [1, 3]` statt `[1/2, 3]`; D9/D10 sind B | D9/D10 nicht in Lean; Beweislänge | klein–mittel | hoch | in F5; Lean-Machbarkeit getrennt fragen; K3D nur als Bemerkung |
 | C4 UNENTBEHRLICH | (a) trägt; (b), (c) offen | beantwortet die Gutachterfrage „kann man ausdünnen?“; mit K1 ein rundes Strukturbild | nur zufällige `T`, nur Streichen (kein Tauschen); kleine Fälle stützen (b), (c) nur im Trend | klein | hoch für (b), mittel für (c) | Beweis anfordern, dann Gegenlese |
-| C3 / G2 KLASSENKONSTANTE | scharf gestellt (K1) | entweder Konstante `< 3` in der Schlagzeile oder Satz „`r + 1` ist in der Klasse scharf“; beides Hauptsatz-Niveau | Tensor-Gewinn bei `t = 3` stirbt für `t → ∞`; lokale Suche findet nur 3–5 % | mittel | mittel | **erster Forschungsauftrag** |
+| C3 / G2 KLASSENKONSTANTE | scharf gestellt (K1) | entweder Konstante `< 3` in der Schlagzeile oder Satz „`r + 1` ist in der Klasse scharf“; beides Hauptsatz-Niveau | Konstante 2 bisher nur für `n ≤ s + 1` (RS-RATIONAL, §2.6); für `t ≥ q` offen; lokale Suche findet nur 3–5 % | mittel | mittel | **erster Forschungsauftrag** |
 | G6 RS-EXPLIZIT | plausibel (D) | macht den Bau für `n ≤ s² + 1` explizit (deckt `t ≈ q` bis `q²`); `|A_T| ≤ S_min` in geschlossener Form | für `t → ∞` bei festem `q` keine Aussage; für große `n` ist `S_min` minimal schlechter als der Mittelwert | klein | hoch | mit C3 zusammen beauftragen |
 | G4 POLYCHROM → K3 | offen, neu gefasst | körperfrei, jedes `q`; exaktes endliches Modell; auch bei kleinem `q` neue Schranken möglich (`p(3) = 6` gäbe `γ(3) ≤ 1/2`) | verlangt mehr als nötig (Zerlegung statt Überdeckung); Ausgang offen | mittel | niedrig für „alle `q`“, mittel für einen Satz über `p(q)` | **zweiter Forschungsauftrag** (Rechnung zuerst) |
 | K2 FAST-ALLE-Q | D | drei Zeilen; entschärft „warum nur diese Alphabete?“ | hängt an Fremdsätzen der analytischen Zahlentheorie | klein | hoch | Literatur prüfen, dann in F5 |
@@ -65,7 +65,7 @@ Zu (b), (c): nicht geprüft. Die kleinen Fälle zeigen nur den Trend: entbehrlic
 ### 2.3 Tensor-Beispiel und Klassenminimum (G2, C3)
 
 - **Bestätigt:** `T_i(x,y) = (x p_i, y p_i)`, `n = 5`, `r = 2`: `|A_T| = q³ + 2q² − 2q` für `s = 5` (276) und `s = 7` (624). Mechanismus: `S(C) = S_min = q³ + 3q² − 3q` (Block-MDS), und genau die `q` konstanten Wörter haben `d = 2`, jedes spart `s`. Diese `q` Wörter sind entbehrlich (Kriterium), das Array lässt sich also noch um `q` Zeilen kürzen.
-- **Warum es nicht trägt (D, Herleitung):** Der Kern ist `Λ ⊗ K²` mit dem MDS-Code `Λ` der Relationen unter den `p_i`. Für ungerades `n` hat ein konstantes Wort Kerndimension `(n−1)/2`, zusammen sparen die `q` konstanten Wörter etwa `q·s^{(n−3)/2}`: bei `n = 5` Ordnung `q^{t−1}`, für `n > 5` weit darunter. Gebraucht wird `M(T)` der Ordnung `q^{t−1}` (K1).
+- **Korrektur (08.12.):** Die Einschätzung vom 07.12., der Gewinn gehe für `n > 5` verloren, war falsch (nur die konstanten Wörter gezählt). Der Bau ist der Fall `k = 2` von RS-RATIONAL (§2.6); dort tragen alle rationalen Abbildungen kleinen Grades Mehrfachüberdeckung, und die Konstante 2 hält für alle `n ≤ s + 1`. Offen ist nur `n > s + 1`, also `t ≥ q − 1`.
 - **Lokale Suche, `r = 2`** (ein Lauf je Zelle, nicht erschöpfend): bestes `|A_T|` = 45 = `S_min` (`s=2, n=5`); 169 gegen `S_min` 175 (`s=2, n=6`); 100 = `S_min` (`s=3, n=5`); 478 gegen 490 (`s=3, n=6`); `n = 7` nicht konvergiert. Gewinne unter `S_min` jeweils genau `s·N_2` bei `S = S_min`; 3–5 % des Überschusses. RG(b) (33, 99, 76, 304) ist in diesen Zellen weit entfernt. Kein Hinweis auf einen Gewinn führender Ordnung, kein Beweis dagegen.
 
 ### 2.4 Polychromatische Färbungen (G4): Wortmodell (K3, Zusatz Claude, C) und Rechnung
@@ -90,6 +90,12 @@ Lesart: `p(3) ≤ 6`, also ist die triviale Schranke nicht scharf; ob `p(3)` 5 o
 
 Die Formel der Quelle ist wörtlich (D2) aus [`R3_DIAGONALE.md`](R3_DIAGONALE.md): `δ_t ≥ f_q(t) = (q−1)(u−q)/(q·C(u,2) + u − q)`, `u = t + 1`, `t ≥ q`. Rechnung (Teil D, Brüche): Maximum `(q−1)/(2q²−q+1)` genau bei `t ∈ {2q−2, 2q−1}` und `f_q` streng wachsend auf `[q, 2q−2]` für `q = 2, …, 200`; `q·f_q(⌈(1+ε)q⌉) → 2ε/(1+ε)²` (z. B. `ε = 1/10`: 0,1654 bei `q = 10⁴`, Grenzwert 0,1653); `q² f_q(q+h)/(2(h+1)) → 1`.
 **Folgerung (B nach dieser Gegenlese; Autor ChatGPT):** Für festes `r ≥ 2`, `ε > 0` und `q = s + 1` (bzw. beschränkte Lücke) ist `Δ(t, t+r, q) = Θ_{r,ε}(q^{t−1})` gleichmäßig für `t ≥ (1+ε)q`: unten `f_q` für `t ≤ 2q−2`, danach D1/D2, Spaltenlöschung für `r > 2`; oben RA3 (`Σ_{h≥r} s^{−h}`, gleichmäßig in `t`). Kein Lean-Status. Offen bleibt `t − q = o(q)`.
+
+### 2.6 RS-RATIONAL (Ansatz ChatGPT, 08.12.; Zeugenfilter Claude)
+
+Bau und Kandidat: [`AUFTRAG_R3_RS_RATIONAL.md`](AUFTRAG_R3_RS_RATIONAL.md). Lauf `IDEEN-R3R4-RS-RATIONAL` ([`r3r4_rs_rational.py`](../../scripts/fernziel/ideen/r3r4_rs_rational.py), Ausgabe [`ideen/r3r4_rs_rational.txt`](ideen/r3r4_rs_rational.txt), 11 s, sha256 `4ce4cf42…90de1d`): `|A|` = Formel in allen sechs Zellen (276, 624, 1992, 41896, 294108, 620998); Stärke `t` in fünf Zellen direkt gezählt; Rangdefinition gegen Zylindervereinigung an 180.544 Wörtern, 0 Abweichungen; `S(C) = S_min`. Vielfachheiten wie von der Kugelzerlegung vorhergesagt (z. B. `s = 7`, `k = 3`: 728 Wörter mit Kerndimension 2, 8 mit 3).
+
+Lesart (D): Der Bau entfernt genau die eine Einheit, die K1 über `M(T)` zulässt: Dichte `q^n/s²` statt `q^n/(s(s−1))`, also Konstante `2 + O(1/q)` statt 3, gleichmäßig für `t ≤ q − 2`. Grenzen: (i) kein Beweis, nur sechs Zellen; (ii) im Bereich `t + 2 ≤ q` gibt es für Primzahlpotenzen `q` ein OA, als `CAN`-Aussage zählt der Satz nur für `q = s + 1` ohne Primzahlpotenz; (iii) über `γ(q)` (festes `q`, `t → ∞`) sagt er nichts. Wert: explizit, ohne Mittelung; zeigt, dass die Klassenkonstante im gemeinsamen Grenzübergang höchstens 2 ist; natürlicher Ausgangspunkt für `t ≥ q` über Kurven mit mehr Punkten.
 
 ## 3. Eigene Zusätze und Einwände
 
@@ -130,6 +136,8 @@ Jeder Auftrag: ein Ziel, eine Tafelzeile, ein Durchgang, Abbruchregel; Entwickle
 **Entscheidung Justus (08.12.2026):** 1 ja; 2 beide; 3 Rechnung in Claude Code (Opus), dieser Chat vergibt und prüft nur; 4 P5 nach P3; 5 ja. Aufträge: [`AUFTRAG_R3_UNENTBEHRLICH.md`](AUFTRAG_R3_UNENTBEHRLICH.md) (P1), [`AUFTRAG_R3_KLASSENKONSTANTE.md`](AUFTRAG_R3_KLASSENKONSTANTE.md) (P2, Theorie), [`AUFTRAG_R3R4_RECHNUNG.md`](AUFTRAG_R3R4_RECHNUNG.md) (P3 und P2, Rechnung), [`AUFTRAG_GEMINI_R3R4_LITERATUR.md`](AUFTRAG_GEMINI_R3R4_LITERATUR.md) (P4).
 
 **Nachtrag K4 (08.12., C):** Im Wortmodell sind Gruppenfärbungen `χ(w) = g_{w_1} ⋯ g_{w_k}` genau die Mengen `S ∋ 1`, `|S| = q`, mit `S·b·S = G` für jedes `b ∈ G`; dann `p(q) ≥ |G|`. Abelsch ist das die Summenfaser (`≤ q(q+1)/2`), nicht abelsch ist bis `q² − q + 1` Platz. `S_3` leistet es für `q = 3` nicht (von Hand). Die Suche ist Teil A2 des Rechenauftrags.
+
+**Ergänzungen nach Rückmeldung von ChatGPT (Justus, 08.12.):** (1) Neuer kleiner Theorieauftrag [`AUFTRAG_R3_RS_RATIONAL.md`](AUFTRAG_R3_RS_RATIONAL.md) (P6), Zeugenfilter §2.6. (2) P2 trennt den gemeinsamen Grenzübergang `t = t(q)` vom iterierten (`q` fest, `t → ∞`). (3) P3: Negative Rechenbefunde an kleinen Fällen sind Befunde für diese Fälle, keine asymptotische Methodengrenze; die Abbruchregel von P3 in der Tabelle oben gilt in dieser Fassung („als Negativsatz festhalten“ nur mit gleichmäßigem Beweis). (4) Keine Einreichungsfrist; Ausschöpfung der aussichtsreichen Ansätze hat Vorrang, in begrenzten Einzelaufträgen mit unabhängiger Gegenlese.
 
 ## 5. Reproduktion und Laufprotokoll (Pflichtfelder nach `AGENTS.md` §2)
 
