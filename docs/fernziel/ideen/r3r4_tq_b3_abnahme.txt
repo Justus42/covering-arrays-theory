@@ -1,0 +1,12 @@
+1. q=3: 1500 lochfreie Zufallsmengen, Verstoesse S2a/S3a/S3b/S4: 0
+1. q=4: 1500 lochfreie Zufallsmengen, Verstoesse S2a/S3a/S3b/S4: 0
+1. q=5: 600 lochfreie Zufallsmengen, Verstoesse S2a/S3a/S3b/S4: 0
+1. q=6: 250 lochfreie Zufallsmengen, Verstoesse S2a/S3a/S3b/S4: 0
+1. q=3 vollstaendig k<=3: 180018 Mengen, Verstoesse 0
+2. q=16 S_2: rho=1, k=14, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 14, T=0, 3T<=uqk: True
+2. q=16 S_3(q): rho=25/24, k=15, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 15, T=15, 3T<=uqk: True
+2. q=32 S_2: rho=1, k=30, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 30, T=0, 3T<=uqk: True
+2. q=32 S_3(q): rho=279/272, k=31, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 31, T=31, 3T<=uqk: True
+2. q=64 S_2: rho=1, k=62, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 62, T=0, 3T<=uqk: True
+2. q=64 S_3(q): rho=357/352, k=63, starke Knoten 2 in 2 Klassen, (2,2,2)-Flaechen in dritter Klasse 63, T=63, 3T<=uqk: True
+3. Konstanten: 24/24 bestanden; eta = a = 1/1000000000000000000
