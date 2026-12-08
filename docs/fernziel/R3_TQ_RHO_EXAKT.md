@@ -96,3 +96,25 @@ cd scripts/fernziel/rho_exakt && for p in 0 1 2 3; do ./build/enum_skel 6 1 1 ru
 Einzelläufe (aus `scripts/fernziel/rho_exakt/`, nach `./build.sh`): `./build/enum_q3`, `./build/enum_q4 5`, `./build/enum_q4 3 full`, `./build/enum_skel 4 1 1`, `./build/enum_skel 5 1 1`, `python3 m6.py`; Minimierer `q = 4`: `./build/enum_q4 3 full dump | grep rho1 > rho1.txt && python3 orbit_q4.py rho1.txt`.
 
 Alle Ausgaben mit SHA-256 in [`out/SHA256SUMS`](../../scripts/fernziel/rho_exakt/out/SHA256SUMS).
+
+## HANDOVER
+
+```
+HANDOVER
+run: TQ-RHO-EXAKT (A3, 08.12.2026)
+branch: claude/r3-tq-rho-exakt-a3 (Basis main @ 3d620c1)
+commit: siehe PR (letzter Commit des Branches)
+target: rho_q exakt, q = 4, 5, 6; Einsatz in M6 fuer CAN(q, q+2, q)
+live_record: ca-tools-Boden @ ea7b0e2: 257 / 3126 / 47952; eigene bisher (M6, b_q): 279 / 3321 / 48848
+result: rho_4 = rho_5 = rho_6 = 1 (zertifiziert exakt; Minimierer S_2(q)); rho_3 = 14/15; q = 7 nicht gelaufen
+bounds: M6 mit rho_q = 1: Delta >= 29 / 247 / 2754, CAN >= 285 / 3372 / 49410 (B, erbt M6)
+evidence: Aufzaehlung enum_skel (q = 6: 11 474 771 484 Mengen, 0 mit rho < 1; Repro byte-gleich); q = 4 zusaetzlich enum_q4 (+ Rohaufzaehlung k <= 3)
+gate_status: GATE0 PASSED (1000 Mengen je q = 4, 5; q = 3 Positivkontrolle = 2^27-Aufzaehlung; 3 Negativkontrollen schlagen an)
+verified: verifiers/ sha256sum -c 3/3, git diff main leer; test_verifiers.py nicht gelaufen (Kompilieren in verifiers/ blockiert); kein Array erzeugt
+run_log (letzte 3): ABNAHME-TQ-A2B2 | ABNAHME-TQ-B3 | TQ-RHO-EXAKT
+files: 20 neu (Bericht, 11 Skripte, Ausgaben) / 4 geaendert (STATUS.md, docs/ANSAETZE.md, docs/THEOREMS.md, docs/RUN_LOG.md) / geschuetzte Pfade: leer
+deviations: Zertifikat per Aufzaehlung statt MILP (CP-SAT beweist q = 4 nicht in 800 s); Reduktionen R1 (k-Schranke aus Identitaet I) und R2 (3 Z_x < qk) ueber Symmetrie hinaus, begruendet; Form V zusaetzlich; erster q = 6-Lauf begann vor Ende des vollen Gate 0, nach Gate wiederholt (gleich); Budget: ~80 min Sitzung, Erstlaeufe ~65 min Rechenzeit, Repro 18 min
+unverified: Vollstaendigkeit der Aufzaehlung beruht auf den Reduktionsargumenten R1-R3b (Argument, §2; I numerisch an 2000 Mengen, Reduktionen an q = 3, 4 gegen Rohaufzaehlung); Schranken erben Status B von M6
+repro: cd scripts/fernziel/rho_exakt && ./build.sh && for p in 0 1 2 3; do ./build/enum_skel 6 1 1 run $p 4; done  (SHA-256 in out/SHA256SUMS; enum_skel.c 78a80882…)
+decision_question: (a) Boeden 285/3372/49410 in den naechsten BODEN-ABGLEICH aufnehmen (M6 mit rho_q = 1; Tabelle 257/3126/47952); (b) q = 7 nur mit neuer Aufzaehlung (Musterlisten C(49,13)), Vorhersage nach M6 bei rho_7 = 1: CAN >= 861155 (bisher 853516)
+```
