@@ -39,6 +39,12 @@ Kein Fehler gefunden. Drei Einordnungen, die in den Lieferungen fehlen, stehen i
 - **Gerades `t` (D1).** Die Kandidatenformel `F_even` und Stärke `t` sind in sechs Zellen bestätigt (`s = 3, 4, 5, 7, 8, 9`; Teil R); bei `t = 2` wieder Gleichheit mit K4. Ein Beweis fehlt. Unter dem Kandidaten lägen drei weitere Zellen unter der Tabelle: `(6,8,18)` −2.039, `(6,8,20)` −3.815, `(6,8,24)` −8.375.
 - **D2, D3** (elliptische Kurven vermutlich Konstante 3; festes `q` braucht andere Objekte): Einschätzungen, plausibel, nicht geprüft.
 
+### 2.3 Nachtrag: gerade Stärke ([`R3_RS_GERADE.md`](R3_RS_GERADE.md), Lieferung ChatGPT 08.12.) – angenommen, B
+
+Geprüft: Rangmatrix mit `n + 1` Zeilen und Kerncodedimension `t + 1`; Vertreterwechsel als Symbolpermutation; Zählung der reduzierten Paare (`N_0 = 1`, `N_1 = s²`, `N_m = s^{2m} − s^{2m−2}`, erzeugende Funktion `(1 − s²z²)/(1 − s²z)`; `N_1` zusätzlich direkt nachgezählt); Kreuzdeterminante vom Grad `m + m' − 1`, auch gegen das Zentrum `[0:1]`; beide Inklusionen; Größenformel mit dem Sonderterm `C(n,k) s^k`; Stärke; `F ≤ q^n/s²` durch dieselbe Binomialpaarung, mittlerer Index nur einmal; Randfälle `s = 3, 4` (nur `k = 1`). Kein Fehler. Die Formel war bereits in sechs Zellen exakt bestätigt (§2.2).
+
+Damit gilt für jede Primzahlpotenz `s = q − 1` und **jede** Stärke `2 ≤ t ≤ q − 2`: `2(q−1) q^{t−2} ≤ min_T |A_T| − q^t ≤ (2 + 4/q) q^{t−1}`, mit Gleichheit links bei `t = 2` und `t = 3`. Die Bemerkung der Lieferung zu `t = 1` (K4 gilt dort nicht; Wiederholungscode) ist richtig; K4 ist für `t ≥ 2` formuliert. Die drei Tabellenzellen mit `t = 6` aus §2.2 beruhen jetzt auf einem bewiesenen Satz; die Entscheidung dazu bleibt zurückgestellt.
+
 ## 3. R3-UNENTBEHRLICH: Ausdünnung zufälliger Rang-Arrays
 
 - **Aussage 1** (Kriterium): Die Gegenlese von ChatGPT bestätigt die Schritte 1–4 aus der Bewertung §2.2 mit einer Präzisierung zu Schritt 1 (Existenzbeschreibung, keine Bijektion). Damit B.
@@ -53,7 +59,7 @@ Kein Fehler gefunden. Drei Einordnungen, die in den Lieferungen fehlen, stehen i
 | Bereich | untere Grenze (jedes `T`) | beste obere Grenze | Lücke |
 |---|---|---|---|
 | (I) `t ≤ q − 2`, `t` ungerade | 2 (K4, B) | 2 (RS-RATIONAL, B) | geschlossen; `t = 3` exakt |
-| (I) `t ≤ q − 2`, `t` gerade | 2 | 2 nur als Kandidat (D1, Rechnung) | Beweis D1 |
+| (I) `t ≤ q − 2`, `t` gerade | 2 | 2 (RS-GERADE, B, §2.3) | geschlossen; `t = 2` exakt |
 | (II) `t ≥ q`, `q → ∞` | 2 | 3 (Mittelung, A) | offen |
 | (III) `q` fest, `t → ∞` | `2 − 2/q` | `3 + O(1/q)` | offen |
 | zufälliges `T`, nur Streichen | – | 3 bleibt (Ausdünnung `q^{t−4}`, B) | – |
