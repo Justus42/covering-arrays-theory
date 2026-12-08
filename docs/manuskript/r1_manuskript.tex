@@ -27,9 +27,10 @@ $q+2$ columns and odd alphabet size $q$. We quantify the obstruction
 for covering arrays: every $\CA(N;3,q+2,q)$ with odd $q\ge81$ satisfies
 $N-q^3>q^{3/2}/3$, and the asymptotic lower-bound constant is at least
 $((2000/729)^{1/4}+\sqrt{5/3})^{-1}\approx0.3879$.
-The best previously known general lower bound was a constant
-(Colbourn, K\'eri, Rivas Soriano and Schlage-Puchta, 2010), according to
-our literature comparison. Our proof uses parity in symbol cuts and
+Our documented, non-exhaustive literature comparison did not identify
+an earlier lower bound growing with $q$ and valid for all odd $q$; the
+best general bound we found is a constant (Colbourn, K\'eri, Rivas
+Soriano and Schlage-Puchta, 2010). Our proof uses parity in symbol cuts and
 an affine averaging inequality; its main conclusions are formalized
 in Lean~4. For $t\ge3$, odd $q\ge81$ and $k\ge q+t-1$, we obtain
 $\CAN(t,k,q)-q^t>q^{t-3/2}/3$. We give a matching exponent for a
@@ -38,7 +39,7 @@ and, as an application of Gardiner's geometric lemma and the
 counting argument of Colbourn et al., improved finite lower bounds. Standard symbol fusion yields an
 upper bound of order $q^2$ along $q=2^h-1$, leaving an exponent gap.
 The work was produced by AI systems under the author's direction and
-checked by formal verification, independent computation and
+checked, in part by formal verification and otherwise by independent computation and
 cross-review between systems; it has not been reviewed by a human
 expert.
 \end{abstract}
@@ -81,15 +82,17 @@ Their argument uses a symbol cut with at most one extra row and
 F\"uredi's theorem on pair covers \cite{Furedi}. It also gives
 $\Delta_q\ge2q$ when no projective plane of order $q$ exists.
 For the different parameter $k=q+3$, the literature comparison
-records a bound $3q$ from Stevens, Moura and Mendelsohn (1998) and
-array derivation \cite{SMM}. This does not give that bound at $q+2$.
+records a lower bound $3q$ on the excess, obtained from Stevens, Moura
+and Mendelsohn (1998) \cite{SMM} by array derivation. This does not give
+that bound at $k=q+2$.
 Our documented, non-exhaustive priority search \cite{DataRepo} did not
 locate a previously published lower bound growing with $q$ at $k=q+2$
 that holds for all odd orders.
 
 % Beleg A: oct PRs 66, 67, 69, 71; B: method witness and Theorem D.
 Our principal results are Lemma~\ref{lem:parity} (parity and coupling)
-and the following three statements. The symbol cut and its pair cover
+and the following three statements, Theorem~A, Corollary~B and
+Theorem~C. The symbol cut and its pair cover
 are those of the CKRS argument \cite{CKRS}, and the outer-point parity
 count for $q+2$ points of a projective plane appears in
 Gardiner \cite{Gardiner}. Our contribution in Lemma~\ref{lem:parity}
@@ -115,7 +118,7 @@ along $q=2^h-1$. A separate construction for square prime powers
 has excess at most $q^{5/2}-q^{3/2}$. Even on the first sequence,
 the gap between the known lower and upper exponents is unresolved.
 We distinguish these general array bounds from restrictions on
-constructions retaining a complete Reed--Solomon core.
+constructions retaining a full Reed--Solomon core.
 
 The main lower bound, its higher-strength corollary and a root-free
 version of the asymptotic bound are formalized in Lean~4 with Mathlib
@@ -249,7 +252,7 @@ It gives the sharper cut inequality
 \[
  q^2-1\le(4q-2)T_\sigma+2qD_\sigma.
 \]
-Indeed, for integer $0\le h\le q+1$,
+Indeed, for every integer $0\le h\le q+1$,
 \[
  (q+1-h)\mathbf1_{h\text{ odd}}
  \le (4q-2)\binom h3+q(2h-h^2).
@@ -266,7 +269,7 @@ in the outer-point inequality proves the claim.
 \begin{remark}
 If $d=0$ then every excess vanishes, contradicting
 \eqref{eq:r1-k4-coupling} since $A>0$. This recovers Bush's theorem
-for $t=3$. The novelty question concerns quantitative excess, not
+for $t=3$. Our contribution concerns the quantitative excess, not
 the index-one nonexistence conclusion itself. The parity argument
 above uses neither a field nor the existence of a projective plane;
 it applies even when the symbol cut is far from an orthogonal array.
@@ -299,7 +302,7 @@ first bound $\sum_{il}M_{li}(M^2)_{il}$, then use
 $(M^2)_{il}^2\le(\sum_j M_{ij}^2)(\sum_j M_{jl}^2)$.
 The ordered sum counts each triangle six times.
 If $R=0$, then $H_s=0$ and the following bound is trivial.
-Otherwise H\"older on the $R$ positive triplets, with exponents
+Otherwise H\"older on the $R$ positive triples, with exponents
 $3/2$ and $3$ and
 $\min(m_J,\beta)\le(w_{ij}w_{jl}w_{il})^{1/3}$, yields
 \begin{equation}\label{eq:r1-k4-small}
@@ -366,8 +369,8 @@ $A/q^2,S_0/d,R_0/d,P_0/d,qh_0/d$ tend to
 $1/4,1,1/3,5/6,5/4$, respectively, uniformly for bounded $x$.
 Thus $a^4=(2000/729)x^4+o(1)$ and $g^2=(5/3)x^2+o(1)$.
 Subadditivity of the fourth and square roots on the nonnegative
-reals gives $|u^{1/p}-v^{1/p}|\le |u-v|^{1/p}$ for $p=4,2$
-and $u,v\ge0$, so the errors remain $o(1)$ on taking roots.
+reals gives $|y^{1/p}-z^{1/p}|\le |y-z|^{1/p}$ for $p=4,2$
+and $y,z\ge0$, so the errors remain $o(1)$ on taking roots.
 Equation \eqref{eq:r1-k4-affine} implies
 $1\le ((2000/729)^{1/4}+\sqrt{5/3})x+o(1)$, proving the limit claim
 on taking minimum-size arrays.
@@ -376,7 +379,7 @@ on taking minimum-size arrays.
 
 \begin{remark}
 % Beleg A: K4FinBound, PR 69; B: editorial presentation.
-The earlier finite version for $q\ge101$ uses $d/q^2\le1/30$,
+An earlier version of this argument, for $q\ge101$, uses $d/q^2\le1/30$,
 $a<9/20$ and $g<53/100$. The threshold $81$ is a refinement
 of the same proof, not a change of method. The inequality
 \eqref{eq:r1-k4-affine} itself allows arbitrary $\beta>0$;
@@ -384,13 +387,14 @@ Section~\ref{sec:small} uses the exact budgets rather than the
 uniform estimates at $\beta=2q/3$.
 \end{remark}
 
-The formalized limit statement is expressed without roots: for every
-positive rational $x,\alpha,\gamma$ with
+The formalized limit statement is expressed without roots: for all
+positive rationals $x,\alpha,\gamma$ with
 \[
  (2000/729)x^4<\alpha^4,\qquad (5/3)x^2<\gamma^2,
  \qquad \alpha+\gamma<1,
 \]
-there is $q_0$ such that $x^2q^3<d^2$ for every odd $q\ge q_0$.
+there is $q_0$ such that $x^2q^3<d^2$ for every odd $q\ge q_0$
+and every $\CA(q^3+d;3,q+2,q)$.
 These rational triples exist for every rational $0<x<c_*$, by density
 of the rationals, and only for such $x$. Since $d\ge0$, the eventual
 strict lower bounds for all such $x$ are equivalent to
@@ -545,8 +549,8 @@ respectively. Define
  a_i=\frac{(L_i)_2}{\tau^2},\qquad
  c_i=\frac{(L_i)_3}{\tau^3}.
 \]
-Let $(U,V)$ be the normalized right-hand sides of
-\eqref{eq:C-moments}. We show that $(U,V)$ is strictly
+Let $(U,W)$ be the normalized right-hand sides of
+\eqref{eq:C-moments}. We show that $(U,W)$ is strictly
 inside the triangle with vertices $(a_i,c_i)$.
 
 All finite decimals in the following estimates denote exact
@@ -555,8 +559,8 @@ rational numbers. For $j=0,1,2$, the floor inequalities imply
  \begin{aligned}
  \frac{L_0-j}{\tau}
    &\ge\frac34-\frac{1+j}{\tau}
-    \ge\frac34-\frac3{100}=.72,
- &\frac{L_0-j}{\tau}&\le .75,\\
+    \ge\frac34-\frac3{100}=0.72,
+ &\frac{L_0-j}{\tau}&\le 0.75,\\
  \frac{L_1-j}{\tau}
    &\ge2-\frac{2+j}{\tau}
     \ge2-\frac4{100}=1.96,
@@ -571,10 +575,10 @@ All these factors are positive. Multiplying two or three
 factors therefore gives the following bounds:
 \[
  \begin{aligned}
-  .51&\le .72^2=.5184
-      \le a_0\le .75^2=.5625\le .57,\\
-  .37&\le .72^3=.373248
-      \le c_0\le .75^3=.421875\le .43,\\
+  0.51&\le 0.72^2=0.5184
+      \le a_0\le 0.75^2=0.5625\le 0.57,\\
+  0.37&\le 0.72^3=0.373248
+      \le c_0\le 0.75^3=0.421875\le 0.43,\\
   3.84&\le1.96^2=3.8416
       \le a_1\le4,\\
   7.5&\le1.96^3=7.529536
@@ -589,7 +593,7 @@ In summary,
 \begin{equation}\label{eq:C-vertex-boxes}
  \begin{array}{c|cc}
   i&a_i&c_i\\ \hline
-  0&[.51,.57]&[.37,.43]\\
+  0&[0.51,0.57]&[0.37,0.43]\\
   1&[3.84,4]&[7.5,8]\\
   2&[140,144]&[1660,1728]
  \end{array}
@@ -601,7 +605,7 @@ in \eqref{eq:C-moments} gives
  \begin{aligned}
   U&=\frac{(1+2/q)(1+1/q)(1+\mu/q)}
             {1+\mu/q^2},\\
-  V&=\frac{(1+2/q)(1+1/q)(1+\mu)/\tau}
+  W&=\frac{(1+2/q)(1+1/q)(1+\mu)/\tau}
             {1+\mu/q^2}.
  \end{aligned}
 \]
@@ -612,10 +616,10 @@ Since $4\tau\le\mu<4\tau+1$ and $\tau\ge100$, we have
   1&\le1+\frac1q\le1.0001,\\
   0&<\frac{\mu}{q}
      <\frac4{\tau}+\frac1{\tau^2}
-     \le .0401,\\
+     \le 0.0401,\\
   0&<\frac{\mu}{q^2}
      <\frac4{\tau^3}+\frac1{\tau^4}
-     \le .00000401,\\
+     \le 0.00000401,\\
   4&\le\frac{1+\mu}{\tau}
      <4+\frac2{\tau}\le4.02.
  \end{aligned}
@@ -629,7 +633,7 @@ Thus $U>1$. The upper bound follows from
 \]
 For the other coordinate,
 \[
- V\ge\frac4{1.00000401}
+ W\ge\frac4{1.00000401}
      =\frac{400000000}{100000401}>3.99,
 \]
 where the last comparison is equivalent to
@@ -639,12 +643,12 @@ where the last comparison is equivalent to
 \]
 Likewise,
 \[
- V<1.0002\cdot1.0001\cdot4.02
+ W<1.0002\cdot1.0001\cdot4.02
    =4.0212060804<4.03.
 \]
 We have proved the target bounds
 \begin{equation}\label{eq:C-target-box}
- 1<U<1.05,\qquad 3.99<V<4.03.
+ 1<U<1.05,\qquad 3.99<W<4.03.
 \end{equation}
 
 In particular,
@@ -655,23 +659,23 @@ The three relevant slopes are
 \[
  s_{01}=\frac{c_1-c_0}{a_1-a_0},\qquad
  s_{02}=\frac{c_2-c_0}{a_2-a_0},\qquad
- s_{0*}=\frac{V-c_0}{U-a_0}.
+ s_{0*}=\frac{W-c_0}{U-a_0}.
 \]
 The denominators are positive, and the vertex and target
 bounds give
 \[
  \begin{aligned}
   s_{01}
-   &\le\frac{8-.37}{3.84-.57}
+   &\le\frac{8-0.37}{3.84-0.57}
      =\frac73<4,\\
   s_{02}
-   &\ge\frac{1660-.43}{144-.51}
+   &\ge\frac{1660-0.43}{144-0.51}
      =\frac{55319}{4783}>11,\\
   s_{0*}
-   &>\frac{3.99-.43}{1.05-.51}
+   &>\frac{3.99-0.43}{1.05-0.51}
      =\frac{178}{27}>4,\\
   s_{0*}
-   &<\frac{4.03-.37}{1-.57}
+   &<\frac{4.03-0.37}{1-0.57}
      =\frac{366}{43}<11.
  \end{aligned}
 \]
@@ -683,7 +687,7 @@ The vertices are noncollinear. For a first coordinate
 strictly between $a_0$ and $a_1$, the two boundary segments
 of their triangle are the segments from vertex $0$ to
 vertices $1$ and $2$. The strict slope inequalities
-therefore place $(U,V)$ strictly inside the triangle.
+therefore place $(U,W)$ strictly inside the triangle.
 
 Its barycentric coordinates are positive and sum to one.
 They give the required mixing probabilities satisfying
@@ -761,10 +765,11 @@ Appendix~\ref{app:C-exceptional-lengths}.
 The repository data file
 \path{data/r1_satz_c_zeugen.csv} \cite{DataRepo}
 contains the lengths and exact rational weights for every
-odd $q$ from $3$ to $10001$.
+odd $q$ from $3$ to $10001$ (the value $q=10001$ is also covered
+analytically).
 The finite verification uses two separately implemented
 exact-arithmetic computations, with an additional independent
-integer-arithmetic check for this revision.
+integer-arithmetic check.
 
 For clarity, the positivity test can be performed entirely
 with integers. Set $D=q^2+\mu$ and form the three points
@@ -939,9 +944,9 @@ columns). It excludes an $\omega(q^{3/2})$ lower bound from these
 model conditions alone, not from all possible methods. It gives no
 upper bound of this order for actual covering arrays. Stronger relaxations, for instance with
 joint realization of comparison rows or distance-distribution
-constraints, are not analysed here.
+constraints, are not analyzed here.
 
-The one-block witness fails a purity condition for integral
+The relaxation witness fails a purity condition for integral
 realizations of its cell masses. To see the condition, let $r$ be
 a row with a singleton symbol $a=r_j$. In the fiber $s_j=a$,
 of size $q^2+\mu$, each of the $q+1$ other columns agrees with $r$
@@ -959,14 +964,15 @@ with symbol $a$. For sufficiently large $q$ the witness has
 singleton positions but no constant words in its support, so
 this necessary condition fails.
 
-A different strengthening is the cut-wise form
+A different strengthening is the cutwise form
 \[
  \sum_{s:\,s_j\ne r_j}\binom{a(r,s)}3+\frac{S(r)}2\ \ge\ A
  \qquad(\text{every column } j)
 \]
-of the coupling, which holds for every covering array before the bound by
-$H$.
-Whether these conditions raise the exponent above $3/2$ remains open.
+of the coupling, which holds for every covering array (it is the
+inequality obtained in the proof of Lemma~\ref{lem:parity} before the sum
+is bounded by $H$).
+Whether the purity condition or this cutwise form raises the exponent above $3/2$ remains open.
 % Beleg C (core steps checked by Claude): docs/fernziel/openrouter/ASTRA_R1_{A,C,D}_2026-12-07.md;
 % R1_ASTRA_A_GEGENLESE_CLAUDE.md, R1_ASTRA_CD_GEGENLESE_CLAUDE.md.
 
@@ -1005,7 +1011,7 @@ Hence $o\le4\sum_i\binom i3a_i=4T(X)$; each collinear triple
 is counted exactly once because its line is unique.
 For Gardiner's sharper estimate, count the $q+1-i$ outer points
 of each odd secant with $i$ points in $X$. The weighted inequality
-in the remark after Lemma~\ref{lem:parity}, with $D_\sigma=0$
+in the first remark after Lemma~\ref{lem:parity}, with $D_\sigma=0$
 (the pair degrees in a plane are one), gives
 $q^2-1\le(4q-2)T(X)$. Since $(q^2-1)/(4q-2)>q/4$ for $q\ge3$,
 the stated integer bound follows.
@@ -1135,19 +1141,19 @@ $q$ & Thm.~D & Bruck--Ryser & Ineq.~\eqref{eq:r1-k4-affine} & Maximum & CKRS\\\h
 
 The exact chain, together with the geometric bounds for small orders,
 gives $9\Delta_q^2>q^3$ for every odd $q\ge65$ (and for odd
-$3\le q\le21$ and $q=33$): see Table~\ref{tab:bounds}, which lists all
-orders $q=33$ and $65\le q\le81$, the CKRS bounds for $q=3,5$, and
-Theorem~A for $q\ge81$. The full dataset is in
+$3\le q\le21$ and $q=33$): see Table~\ref{tab:bounds} for odd
+$7\le q\le21$, $q=33$ and odd $65\le q\le81$, the CKRS bounds for $q=3,5$,
+and Theorem~A for $q\ge81$. The full dataset is in
 \path{data/r1_untergrenzen.csv}.
 
 The full dataset covers all 48 odd orders from 7 to 101. For
-$q=7,9,\ldots,25$ the CKRS comparison is also the R15 entry in the
+$q=7,9,\ldots,25$ the CKRS comparison is also the corresponding entry in the
 \texttt{ca-tools} table at commit
 \href{https://github.com/chrispbsmolen/ca-tools/commit/f3628a35caed3dc9f08c67cc4781d3efbe0417e1}{\texttt{f3628a35}}.
-Beyond 25 the CKRS values are from its theorem, not from that table.
+Beyond 25 the CKRS values are from their theorem, not from that table.
 At $q=101$ the exact chain gives $d\ge351$, improving the integer
 bound from Theorem~A. Reproduction instructions and the underlying
-CSV are in the data repository \cite{DataRepo}.
+CSV are in the project repository \cite{DataRepo}.
 
 \section{Upper bounds and open problems}
 \label{sec:upper}
@@ -1180,9 +1186,8 @@ claim. It applies whether or not $q$ is a prime power.
 % and docs/extern/LIN2D_BEWEIS_codex.md.
 % No novelty claim for the construction or the underlying lift.
 
-For square prime powers, the project construction LIN-2D
-gives the following upper bound. It uses a coset lift of
-quadratic polynomials, recorded in \cite{DataRepo}.
+For square prime powers, a coset lift of quadratic polynomials,
+recorded in \cite{DataRepo}, gives the following upper bound.
 We make no priority claim for this construction.
 
 \begin{proposition}[Square prime powers]
@@ -1359,17 +1364,17 @@ rows, proving the proposition.
 \end{proof}
 
 The fusion bound and Proposition~\ref{prop:lin2d}
-apply on their respective sequences, not to all
+apply to their respective sequences, not to all
 odd integers. For example, the recorded upper
 excesses at $q=7,9,15,25$ are $127,216,712,3000$,
-respectively, in the table used for
+respectively, in the \texttt{ca-tools} table cited in
 Section~\ref{sec:small}; these are construction
 values, not asserted optima.
 
 For all odd prime powers, two recent preprints give
 $\Delta_q\le q(q^2-1)/2$ by adding a column to a Bush orthogonal
 array: an IRSI research note \cite[Corollary~2]{IRSI} and
-Bai \cite[Corollary~5.3]{Bai}, whose line-polychromatic colourings
+Bai \cite[Corollary~5.3]{Bai}, whose line-polychromatic colorings
 of affine planes also treat higher strength. Both bounds are of order
 $q^3$ and are weaker than the two special sequences above.
 
@@ -1910,7 +1915,7 @@ for unrestricted covering arrays.
 The main open problems are the lower and upper exponents (even along
 the fusion sequence), the constants, and whether stronger information
 from Desarguesian geometry can be exploited when such geometry is
-available. For strength four the non-linear MDS question is relevant
+available. For strength four the nonlinear MDS question is relevant
 to the corresponding index-one obstruction; the present results do
 not settle it. A uniform quadratic upper bound for all odd orders
 is still open in our investigation; we do not classify optimal arrays.
@@ -1927,19 +1932,23 @@ Lemma~\ref{lem:triples} in Gardiner's strengthened form $q^2-1\le(4q-2)T(X)$
 (\texttt{triples\_parity\_bound}) and the bound $T(X)\ge\lceil q/4\rceil$
 (\texttt{triples\_lemma});
 Theorem~D and its supplement for orders without a projective plane
-(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). Of these, the six statements of
-Lemma~\ref{lem:parity}, Theorem~A, Corollary~B and Theorem~D form the
-claim set compared for registration; the other three are formalized but
-not part of it, since Lemma~\ref{lem:triples} is due to Gardiner and the
+(\texttt{theoremD}, \texttt{theoremD\_no\_plane}). For Theorem~D the bound
+$\Delta_q\ge D(q)$ is formalized; the consequence $D(q)\ge(3q-1)/2$ is
+proved in this paper only. Of these, the six statements of
+Lemma~\ref{lem:parity}, Theorem~A, Corollary~B and Theorem~D are
+registered in the Palomar registry (see Data availability); the other
+three are formalized but not registered, since Lemma~\ref{lem:triples} is due to Gardiner and the
 supplement follows from the argument of CKRS. The inequality $o\le4T(X)$ of
 Lemma~\ref{lem:triples}, used only in the remark on order seven, is not
-formalized. All statements are proved without
+formalized. All nine formalized statements are proved without
 additional hypotheses, using only the standard axioms \texttt{propext},
 \texttt{Classical.choice} and \texttt{Quot.sound}; F\"uredi's theorem
 enters through Gardiner's Lean formalization of Sane's proof
-\cite{Gardiner}, included with attribution under its MIT licence.
+\cite{Gardiner}, included with attribution under its MIT license, and the
+proof of \texttt{triples\_parity\_bound} is Gardiner's own Lean proof
+\texttt{parity\_bound}, reproduced verbatim under the same license.
 The statements were compared line by line with this paper by a
-separate reviewer session.\footnote{Development history in
+separate AI reviewer session.\footnote{Development history in
 \url{https://github.com/Justus42/open-conjecture-targets}, project
 \texttt{can-464}; review record \texttt{pruefvermerke/palomar-r1-pruefer.md}.}
 The relaxation witness, the sharper cut inequality, the upper
@@ -1950,7 +1959,9 @@ Theorem~C use exact arithmetic and independent code as documented,
 rather than formal verification of the full CSV.\par}
 
 \section*{Declaration of AI use and verification}
-The mathematical content of this paper (problem analysis, proofs,
+Apart from the cited prior work and the Lean code of R.~Gardiner reused
+with attribution (Section~\ref{sec:limitations}), the mathematical
+content of this paper (problem analysis, proofs,
 computations, the Lean formalization and the text) was produced by
 AI systems: Claude (Anthropic, including Claude Code for the Lean
 work), ChatGPT (OpenAI) and Gemini (Google). The author is not a
@@ -1960,20 +1971,23 @@ to pursue and to publish, and takes responsibility for the
 publication.
 
 Because no human expert has checked the work, it was built with the
-following safeguards, all documented in the repositories
-\cite{DataRepo,LeanRepo}.
+following safeguards, documented in the repositories
+\cite{DataRepo,LeanRepo} and in the development repository named in
+Section~\ref{sec:limitations}.
 \begin{enumerate}
 \item Lemma~\ref{lem:parity}, Theorem~A, Corollary~B,
  Lemma~\ref{lem:triples} (except the inequality $o\le4T(X)$) and Theorem~D
+ (the bound $\Delta_q\ge D(q)$; see Section~\ref{sec:limitations})
  are machine-checked in Lean~4 with Mathlib, using only
  the standard axioms; the formal statements were compared line by line
- with the statements in this paper by a separate reviewer session.
-\item Every finite computation (Table~\ref{tab:bounds}, the finite range
- of Theorem~C) was carried out in exact arithmetic by at least two
+ with the statements in this paper by a separate AI reviewer session.
+\item The finite computations for Table~\ref{tab:bounds} and for the
+ finite range of Theorem~C were carried out in exact arithmetic by at least two
  independently written programs with identical output.
-\item Every prose proof was written by one system and read against by
+\item Every prose proof was written by one system and cross-checked by
  another. The complete manuscript was read twice by a further system
- acting as referee; no fatal objection remained.
+ acting as an internal reviewer; no objection affecting the stated
+ results remained.
 \item The literature and priority comparison was carried out by two
  systems and checked against the original sources where these were
  accessible. It located the prior work of Gardiner \cite{Gardiner}
@@ -1992,10 +2006,15 @@ machine-readable certificates in \path{data/r1_untergrenzen.csv}
 and \path{data/r1_satz_c_zeugen.csv}. The formalization repository
 \cite{LeanRepo}, at commit
 \href{https://github.com/Justus42/combinatorics-lean/tree/bedb9bfd1ed59adb9abe2379fba91c35ef8df021/bush-excess}{\texttt{bedb9bf}},
-contains the Lean sources, build checks and Palomar metadata.
-The manuscript and associated materials are intended for archival
-deposit on Zenodo.
-% TODO: Zenodo deposit DOI; pin final data snapshot after assembling packages.
+contains the Lean sources, build checks and the metadata of its Palomar registry entry.
+The six registered statements (Section~\ref{sec:limitations}) are recorded
+in the Palomar registry as
+\href{https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000038&version=1}{PALOMAR-2026-12-08-000038},
+version~1, with provenance \emph{source-based}: the entry formalizes this
+paper, and Theorem~D adapts \cite[Theorem~8.1]{CKRS}. Palomar's mechanical
+verification covers these six statements. This paper and its
+certificates are archived on Zenodo,
+\href{https://doi.org/10.5281/zenodo.24971487}{doi:10.5281/zenodo.24971487}.
 
 \appendix
 \section{Exceptional length triples for Theorem C}
@@ -2118,7 +2137,7 @@ odd secants, \emph{Combin. Probab. Comput.} \textbf{29} (2020), 31--43.
 \bibitem{Fan} X. Fan, A linear-in-$q$ range of dimensions for the MDS
 conjecture over $\mathbb F_q$ in odd characteristic,
 \href{https://arxiv.org/abs/2610.03740}{arXiv:2610.03740} (2026).
-\bibitem{DataRepo} Covering arrays theory, project repository,
+\bibitem{DataRepo} J. Jeserigk, Covering arrays theory, project repository,
 \url{https://github.com/Justus42/covering-arrays-theory}.
 \bibitem{LeanRepo} J. Jeserigk, Combinatorics in Lean, project \texttt{bush-excess},
 \url{https://github.com/Justus42/combinatorics-lean}.
