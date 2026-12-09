@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). O = M+N ([Abnahme](docs/fernziel/R3_TQ_O_P_ABNAHME_CLAUDE.md)): **`3,01` ab `q ≥ 48559`** (Satz O). `ω` ⇔ Lemma Z (offen).
+- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z (offen).
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
