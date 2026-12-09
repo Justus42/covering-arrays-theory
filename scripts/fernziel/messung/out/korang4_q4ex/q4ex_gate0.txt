@@ -1,0 +1,6 @@
+ortools 9.15.6755, workers 4
+OK   G0.1 q3_FB1 optimal 11: Status OPTIMAL, |W| = 11, 0.76 s
+OK   G0.1 q3_FA optimal 12: Status OPTIMAL, |W| = 12, 0.81 s
+FAIL G0.2 q4 FA, Sum x <= 19 unzulaessig (ohne FA-Schnitt): Status UNKNOWN, 868.3 s, Konflikte 51883077, Zweige 262321713
+OK   G0.3 q4 FA, bekanntes W (22) zulaessig (Programm B): |W| = 22
+GATE0 FAILED (4 Pruefungen, 1 Fehler), 870.1 s
