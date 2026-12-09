@@ -9,7 +9,7 @@
 
 ## Ergebnis in drei Sätzen
 
-Niemand hat einen Beweis von Lemma Z oder eine Bauweise. Zwei Modelle sind unabhängig voneinander beim **periodischen Quotientenmodell** gelandet (`S = Λ^{-1}(W)` mit `Λ: F_q^{q+2} → F_q^s`): Fable mit Ansatz 2, ChatGPT mit Ansatz 3. Dort gibt die Polynommethode auf der untersten Sprosse nachweislich einen echten Faktor `q`. Die Paarebene (Delsarte-LP, Hoffman-Bilanz) ist dagegen laut Fable für `ω` geschlossen.
+Niemand hat einen Beweis von Lemma Z oder eine Bauweise. Zwei Modelle sind unabhängig voneinander beim **periodischen Quotientenmodell** gelandet (`S = Λ^{-1}(W)` mit `Λ: F_q^{q+2} → F_q^s`): Fable mit Ansatz 2, ChatGPT mit Ansatz 3. Dort gibt die Polynommethode auf der untersten Sprosse einen Faktor `q` gegenüber der Zählung. **Korrektur (Claude, nach Sichtung):** Auf der Sprosse `s = 3` reicht schon die Bush-Schranke, denn `d = q^{q−1}·δ₃` mit `δ₃ ≥ 1`. Die erste aussagekräftige Sprosse ist `s = 4` (`d = O(q^{q−2})` heißt `δ₄ = O(1)`; Fables Skizze B2), die erste offene `s = 5`. Die Paarebene (Delsarte-LP, Hoffman-Bilanz) ist dagegen laut Fable für `ω` geschlossen.
 
 ## Bausteine
 
@@ -26,7 +26,7 @@ Niemand hat einen Beweis von Lemma Z oder eine Bauweise. Zwei Modelle sind unabh
 
 ## Einordnung
 
-- **Die Korang-Leiter ist der erste Ansatz mit nachweislichem Faktor `q` auf einer Sprosse.** Er deckt nur periodische Mengen ab. Gelänge er für alle `s`, wäre bewiesen, dass **jede lineare oder periodische Bauweise `ω(q^{q−2})` kostet**. Das ist ein eigenständiges, verständliches Ergebnis. Ob unsere eigenen Rang-Konstruktionen in diese Klasse fallen, prüft der Rechenauftrag mit. Für allgemeine `S` bleibt Lemma Z offen, weil `s = q+2` nicht uniform erreichbar ist.
+- **Die Korang-Leiter ist ein endlich gestelltes Modellproblem mit klarer Bedingung je Sprosse** (`δ_s = O(q^{s−4})` für `d = O(q^{q−2})`). Für `s ≤ 4` folgt `ω` mit Bush bzw. B2, für `s = 5` ist es offen. Er deckt nur periodische Mengen ab. Gelänge er für alle `s`, wäre bewiesen, dass **jede lineare oder periodische Bauweise `ω(q^{q−2})` kostet**. Das ist ein eigenständiges, verständliches Ergebnis. Ob unsere eigenen Rang-Konstruktionen in diese Klasse fallen, prüft der Rechenauftrag mit. Für allgemeine `S` bleibt Lemma Z offen, weil `s = q+2` nicht uniform erreichbar ist.
 - Die Spektralsicht (II) vereinheitlicht die Restterme `n₀`, `qP₁`, `G` und lässt sich billig prüfen. Sie verlangt dieselbe Faktor-`q`-Rigidität wie alle Vorgänger, nur jetzt auf der Fourier-Seite.
 - Neons Kniff und ChatGPTs Graphlemma sind Bausteine für die Leiter: Der Achsen-Disjunktheit-Kniff zählt Sekanten und Wiederholungen ohne Mehrfachnutzung, das Graphlemma schließt die naheliegende Klasse aus.
 
