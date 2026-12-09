@@ -1,0 +1,40 @@
+OK   K2 q=3: d = 54 (pred 54), Flaechen 270 (pred 270), alle m = q: True
+OK   K2 q=3: vbar = 6/5 (pred 6/5)
+OK   K2 q=3: v/(m-1) alle = 6/5..6/5 (pred 6/5)
+OK   K2 q=3: P1 = 270, n0 = 0 (pred 270, 0); (I) 648 = 648 (pred 648)
+OK   K2 q=3: Budget n d - P1 = 0 (pred 0), zweiter Weg 0
+OK   K2 q=3 eps=1/4: wertvoll 270 (pred 270, alle), eta = 1 (pred 1)
+OK   K2 q=3 eps=1/4: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=3 eps=1/4: K4 Anteil 1 (pred 1)
+OK   K2 q=3 eps=1/3: wertvoll 270 (pred 270, alle), eta = 1 (pred 1)
+OK   K2 q=3 eps=1/3: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=3 eps=1/3: K4 Anteil 1 (pred 1)
+OK   K2 q=3 eps=1/2: wertvoll 0 (pred 0, keine), eta = 0 (pred 0)
+OK   K2 q=3 eps=1/2: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=3 eps=1/2: K4 Anteil  (pred )
+OK   K2 q=3 H: c_H max 0 (pred 0); K3 schwer sum D = 0 (pred 0)
+OK   K2 q=3: Hochtyp-Zellen 162 (pred 162)
+OK   K2 q=4: d = 768 (pred 768), Flaechen 3840 (pred 3840), alle m = q: True
+OK   K2 q=4: vbar = 4/3 (pred 4/3)
+OK   K2 q=4: v/(m-1) alle = 4/3..4/3 (pred 4/3)
+OK   K2 q=4: P1 = 4608, n0 = 0 (pred 4608, 0); (I) 15360 = 15360 (pred 15360)
+OK   K2 q=4: Budget n d - P1 = 0 (pred 0), zweiter Weg 0
+OK   K2 q=4 eps=1/4: wertvoll 3840 (pred 3840, alle), eta = 1 (pred 1)
+OK   K2 q=4 eps=1/4: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=4 eps=1/4: K4 Anteil 1 (pred 1)
+OK   K2 q=4 eps=1/3: wertvoll 3840 (pred 3840, alle), eta = 1 (pred 1)
+OK   K2 q=4 eps=1/3: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=4 eps=1/3: K4 Anteil 1 (pred 1)
+OK   K2 q=4 eps=1/2: wertvoll 0 (pred 0, keine), eta = 0 (pred 0)
+OK   K2 q=4 eps=1/2: c_eps max 0, sum 0 (pred 0); K3 sum D = 0 (pred 0)
+OK   K2 q=4 eps=1/2: K4 Anteil  (pred )
+OK   K2 q=4 H: c_H max 0 (pred 0); K3 schwer sum D = 0 (pred 0)
+OK   K2 q=4: Hochtyp-Zellen 3072 (pred 3072)
+OK   Negativkontrolle (I) mit d+1 auf K2 q=3: 648 != 644
+OK   CA_33_3_6_3.txt (Spalte gestrichen: 0): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+OK   CA_33_3_6_3.txt: (I) 120 = (q-1)B - (q+1)d + n0 + qP1 = 120 (d 6, n0 0, P1 30)
+OK   CA_340_4_6_4.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+OK   CA_340_4_6_4.txt: (I) 2310 = (q-1)B - (q+1)d + n0 + qP1 = 2310 (d 84, n0 6, P1 489)
+OK   CA_4250_5_7_5.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 7
+OK   CA_4250_5_7_5.txt: (I) 45125 = (q-1)B - (q+1)d + n0 + qP1 = 45125 (d 1125, n0 0, P1 7875)
+GATE0 PASSED
