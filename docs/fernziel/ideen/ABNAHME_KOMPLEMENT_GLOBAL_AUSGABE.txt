@@ -1,0 +1,8 @@
+K2 q=3: Sum W = 4860, Jd = 540, Verhaeltnis = 9 (q^2 = 9), leer: True
+Beispiel two q=3: t(0) = 2, c(0) = 3, C(q,2) = 3
+K2 q=4: Sum W = 184320, Jd = 11520, Verhaeltnis = 16 (q^2 = 16), leer: True
+Beispiel two q=4: t(0) = 2, c(0) = 6, C(q,2) = 6
+Array q=4: d = 84, e_bar = 841/420 = 2.0024 (q/2 = 2.0), s_bar = 2.0619, K3-Schranke d/q^(q-2) >= 1.3700, tatsaechlich 5.2500
+  Leere je schwerer Flaeche (l_F <= q m (a+b-2)): True
+Array q=5: d = 1125, e_bar = 158/63 = 2.5079 (q/2 = 2.5), s_bar = 2.5079, K3-Schranke d/q^(q-2) >= 1.7045, tatsaechlich 9.0000
+  Leere je schwerer Flaeche (l_F <= q m (a+b-2)): True
