@@ -49,6 +49,10 @@ P hat N an drei eigenen Blockkonstruktionen geprüft. Sie haben eine mehrfach be
 | N | `3,007503` | `10⁵` (über 3 ab 4598) | B, gegengelesen |
 | **O = M+N** | **`3,01`**, `3,010405` ab `10⁵` | **48559** (über 3 ab 4592) | B, Gegenlese von M und O offen |
 
+## Nachtrag 09.12.: Gegenlese Fable
+
+Fable (andere Modellfamilie als der Autor ChatGPT, [Antwort](claude/R3_TQ_GEGENLESE_MNO_FABLE.md), Batch `msgbatch_01Js3…`, etwa 1,49 $) hat M, O und den Kern von N gegengelesen. Alle sieben Punkte sind geprüft, ohne Fund. N1d–N4 hat Fable ebenfalls mitgerechnet. Die Handwerte bei `q = 5` decken sich mit den Rohausgaben, `c(10⁵) = 3,0104050157`. Die Schwelle 48559 ist bestätigt, der Abstand zur Marke beträgt etwa 7–9·10⁻⁹. Ich habe die Antwort gelesen und die Zahlen mit meiner Rechnung abgeglichen. **Satz O steht damit als B in THEOREMS.**
+
 ## HANDOVER
 
 ```
