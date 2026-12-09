@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-09. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-09 (abends). Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -28,13 +28,13 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z (offen).
+- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-10.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z (offen).
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Ordnung `ω`: Theorieauftrag Korang-Leiter? [`SPEKTRAL`](docs/fernziel/messung/SPEKTRAL_MESSUNG.md): (II) exakt; `CA(4250;5,7,5)` Korang 4, `δ = 9`. [`KORANG4-SUCHE`](docs/fernziel/messung/KORANG4_SUCHE.md): Gate 0 nicht bestanden (F0 35 > 34), keine Suche; Folgelauf?
+- Korang-Leiter (K4, B): [`KORANG4-SUCHE`](docs/fernziel/messung/KORANG4_SUCHE.md) Durchgang 1 abgenommen ([Abnahme](docs/fernziel/R3_TQ_KORANG4_SUCHE_ABNAHME_CLAUDE.md)): F0 `26 ≤ min #W ≤ 34`. Nachtrag an Claude Code?
 
 ## Verweise
 
