@@ -1,0 +1,5 @@
+Modell F0: L = 12, Zeilen = 300, Variablen = 625, Nichtnull = 7500
+bekanntes W: |W| = 34, x_0 = 1, min Zeilensumme = 1, Zeilen < 1: 0 -> zulaessig = True
+ILP-Loesung: |W| = 35, x_0 = 1, Zeilen < 1: 0, delta4 = 10, K4 erfuellt = True
+Ueberdeckung je Zeile, bekanntes W: {np.int64(1): np.int64(211), np.int64(2): np.int64(72), np.int64(3): np.int64(15), np.int64(4): np.int64(2)}
+Ueberdeckung je Zeile, ILP-Loesung: {np.int64(1): np.int64(199), np.int64(2): np.int64(85), np.int64(3): np.int64(13), np.int64(4): np.int64(3)}

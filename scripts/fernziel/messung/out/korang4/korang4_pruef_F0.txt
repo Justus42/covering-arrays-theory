@@ -1,0 +1,1 @@
+q5_F0: |W| = 35, Kriterium B = True, 0 in W = True
