@@ -1,0 +1,2 @@
+{"g": [[1, 1, 0, 0], [0, 4, 0, 0], [0, 0, 1, 0], [0, 0, 0, 1]], "g_invertierbar": true, "punktmengen_gleich": true, "U_mengen_gleich": true, "L_FA": 12, "L_F0": 12}
+{'status': 'Time limit reached', 'best': 34, 'untere_schranke': 28, 'mip_gap': 0.17647058823513403, 'wall_s': 3600.01, 'mip_node_count': 55808, 'kriterium_A': True, 'k4_ok': True}

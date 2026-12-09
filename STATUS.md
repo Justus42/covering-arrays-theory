@@ -34,7 +34,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-Leiter ([Abnahme K4L/Bau](docs/fernziel/R3_TQ_K4L_BAU_ABNAHME_CLAUDE.md)): `√(2q) ≲ min δ₄ ≤ (q−1)√q`, `O(q)` offen; F0 `30 ≤ min #W ≤ 34`. Durchgang 2 läuft. Weiter oder ruhen?
+- Korang-Leiter ([K4L/Bau](docs/fernziel/R3_TQ_K4L_BAU_ABNAHME_CLAUDE.md), [Durchgang 2](docs/fernziel/R3_TQ_KORANG4_SUCHE_2_ABNAHME_CLAUDE.md)): `√(2q) ≲ min δ₄ ≤ (q−1)√q`, `O(q)` offen; F0 `30 ≤ min #W ≤ 34`; kein Rekord. Weiter (q = 4 exakt?) oder ruhen?
 
 ## Verweise
 

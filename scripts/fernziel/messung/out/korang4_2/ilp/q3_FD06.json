@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD06",
+ "q": 3,
+ "familie": "FD06",
+ "beschreibung": "Zufall, Seed 3006, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   1,
+   2,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   2
+  ],
+  [
+   1,
+   0,
+   2,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   2
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.52,
+ "cpu_s": 0.52,
+ "W": [
+  0,
+  8,
+  13,
+  15,
+  32,
+  33,
+  37,
+  39,
+  56,
+  57,
+  63,
+  70
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2200",
+  "1110",
+  "0210",
+  "2101",
+  "0201",
+  "1011",
+  "0111",
+  "2002",
+  "0102",
+  "0012",
+  "1212"
+ ],
+ "k4_min_delta": 1
+}
