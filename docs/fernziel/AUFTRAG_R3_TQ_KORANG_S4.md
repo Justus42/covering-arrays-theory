@@ -1,6 +1,6 @@
 # Auftrag (ChatGPT): KORANG-S4 — periodische echte Mengen mit Korang ≤ 4
 
-**Ziel (eines):** Einen vollständigen, sauberen Beweis liefern, dass periodische echte Mengen mit Korang `s ≤ 4` auf der Diagonale `t = q`, `k = q+2` den Überschuss `d = ω(q^{q−2})` brauchen. Mit expliziten Schranken. Das ist die unterste Sprosse der Korang-Leiter ([Sichtung](R3_TQ_IDEEN_KORRELATION_SICHTUNG_CLAUDE.md)). Fables Skizze B2 dazu ist bisher ungeprüft.
+**Ziel (eines):** Einen vollständigen, sauberen Beweis liefern, dass periodische echte Mengen mit Korang `s ≤ 4` (Kern ist `s = 4`) auf der Diagonale `t = q`, `k = q+2` den Überschuss `d = ω(q^{q−2})` brauchen. Mit expliziten Schranken. Das ist die unterste Sprosse der Korang-Leiter ([Sichtung](R3_TQ_IDEEN_KORRELATION_SICHTUNG_CLAUDE.md)). Fables Skizze B2 dazu ist bisher ungeprüft.
 
 **Rahmen.** Repo `Justus42/covering-arrays-theory`, `main`. Keine Repo-Änderung. Literatur nur aus dem eigenen Wissen zu klassischen Sätzen (Jamison, Brouwer–Schrijver, Rédei, Alon–Füredi), jeweils mit Fundstelle. Ein Durchgang. Parallel läuft eine Messung (Claude Code); nicht darauf warten.
 
@@ -14,11 +14,11 @@
 **Rahmenmodell.**
 - `q` Primzahlpotenz, `Λ: F_q^{q+2} → F_q^s` linear und surjektiv mit Spalten `λ_1, …, λ_{q+2}`, `W ⊆ F_q^s`, `S = Λ^{-1}(W)`.
 - Dann ist `|S| = |W|·q^{q+2−s}` und `d = q^{q+2−s}·(|W| − q^{s−2})`.
-- `d = O(q^{q−2})` heißt für `s = 3`: `|W| − q = O(1/q)`, also `|W| = q`; für `s = 4`: `|W| − q² = O(1)`.
+- `d = O(q^{q−2})` heißt `δ_s := |W| − q^{s−2} = O(q^{s−4})`. Für `s = 3` wäre das `δ₃ = 0`, also ein OA der Stärke `q` mit `q+2` Spalten; das verbietet die Bush-Schranke. Also gilt dort sofort `d ≥ q^{q−1}`. **Die erste echte Sprosse ist `s = 4`:** `d = O(q^{q−2})` heißt dort `δ₄ = O(1)`.
 
 **Teilfragen (drei, in dieser Reihenfolge):**
 1. **Reduktion.** Wann ist `S` echt? Genau dann, wenn `W` jede Nebenklasse jedes Unterraums `⟨λ_i, λ_j⟩` trifft. Sauber begründen, auch für abhängige Spaltenpaare (dann ist der Unterraum eindimensional), und die Formel für `d` bestätigen.
-2. **Sprosse `s = 3`.** Untere Schranke für `δ₃ = |W| − q` für **jedes** zulässige `Λ`, nicht nur für Bögen (Jamison bzw. Brouwer–Schrijver über die Projektion längs `λ_i` auf `AG(2,q)` mit den vorkommenden Richtungen). Gilt `δ₃ ≥ c·q`? Wie hängt das von der Zahl der Richtungen ab? Gib dazu eine passende Konstruktion als obere Schranke an.
+2. **Sprosse `s = 3`, nur zur Kalibrierung, kurz.** Bestätige `δ₃ ≥ 1` (Bush). Prüfe Fables Jamison-Schluss `δ₃ ≥ q − 1` für Bögen. Sag, ob und wie er für beliebige `Λ` gilt (Projektion längs `λ_i`; welche Richtungen kommen vor?). Höchstens eine halbe Seite.
 3. **Sprosse `s = 4`.**
    - Fables Skizze B2 prüfen und ohne Rückgriff auf M3P-Begriffe neu beweisen: `δ₄ = |W| − q² → ∞`, möglichst `δ₄ ≥ c·q`.
    - Folgerung explizit: Jede periodische echte Menge mit `s ≤ 4` hat `d ≥ c·q^{q−1}` bzw. `d/q^{q−2} → ∞`.
