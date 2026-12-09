@@ -1,0 +1,21 @@
+paar,art,W,S,kriterium_A,kriterium_B,direkt_fehlend
+0,ILP-Optimum,11,33,True,True,0
+1,ILP-Optimum ohne letzten Punkt,11,33,False,False,9
+2,Zufall |W| = 31,31,93,False,False,6
+3,Zufall |W| = 20,20,60,False,False,18
+4,ILP-Optimum,12,36,True,True,0
+5,ILP-Optimum ohne letzten Punkt,11,33,False,False,15
+6,Zufall |W| = 15,15,45,False,False,33
+7,Zufall |W| = 19,19,57,False,False,33
+8,ILP-Optimum,12,36,True,True,0
+9,ILP-Optimum ohne letzten Punkt,11,33,False,False,15
+10,Zufall |W| = 16,16,48,False,False,54
+11,Zufall |W| = 24,24,72,False,False,6
+12,ILP-Optimum,12,36,True,True,0
+13,ILP-Optimum ohne letzten Punkt,10,30,False,False,18
+14,Zufall |W| = 23,23,69,False,False,12
+15,Zufall |W| = 25,25,75,False,False,12
+16,ILP-Optimum,12,36,True,True,0
+17,ILP-Optimum ohne letzten Punkt,11,33,False,False,9
+18,Zufall |W| = 29,29,87,True,True,0
+19,Zufall |W| = 38,38,114,False,False,3
