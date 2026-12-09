@@ -1,0 +1,11 @@
+q=5: |K| = 125  Korang s = 4  |W| = 34  delta_4 = 9
+(II) q=4: True, D1 = 30, Qhat/(qB^2) = 0.457
+(II) q=5: True, D1 = 0, Qhat/(qB^2) = 1.235
+s=3 Gegenbeispiel q=3: True
+s=3 Gegenbeispiel q=4: True
+s=4 Schranke q=3: delta_4 >= 1  (sqrt(2q) = 2.45)
+s=4 Schranke q=4: delta_4 >= 2  (sqrt(2q) = 2.83)
+s=4 Schranke q=5: delta_4 >= 2  (sqrt(2q) = 3.16)
+s=4 Schranke q=7: delta_4 >= 3  (sqrt(2q) = 3.74)
+s=4 Schranke q=8: delta_4 >= 3  (sqrt(2q) = 4.00)
+s=4 Schranke q=9: delta_4 >= 3  (sqrt(2q) = 4.24)
