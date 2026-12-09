@@ -1,0 +1,142 @@
+[     0.0 s] start q3_FA (L = 8)
+[     0.0 s] start q3_FB1 (L = 10)
+[     0.0 s] start q3_FD00 (L = 8)
+[     2.0 s] fertig q3_FA: L 8, best 12, lb 12, optimal, 0.78 s, K4 True, A True
+[     2.0 s] fertig q3_FB1: L 10, best 11, lb 11, optimal, 0.32 s, K4 True, A True
+[     2.0 s] fertig q3_FD00: L 8, best 12, lb 12, optimal, 0.78 s, K4 True, A True
+[     2.0 s] start q3_FD01 (L = 8)
+[     2.0 s] start q3_FD02 (L = 10)
+[     2.0 s] start q3_FD03 (L = 10)
+[     4.0 s] fertig q3_FD01: L 8, best 12, lb 12, optimal, 0.97 s, K4 True, A True
+[     4.0 s] fertig q3_FD02: L 10, best 12, lb 12, optimal, 0.79 s, K4 True, A True
+[     4.0 s] start q3_FD04 (L = 10)
+[     4.0 s] start q3_FD05 (L = 8)
+[     6.0 s] fertig q3_FD03: L 10, best 12, lb 12, optimal, 1.34 s, K4 True, A True
+[     6.0 s] fertig q3_FD04: L 10, best 12, lb 12, optimal, 0.71 s, K4 True, A True
+[     6.0 s] fertig q3_FD05: L 8, best 12, lb 12, optimal, 0.4 s, K4 True, A True
+[     6.0 s] start q3_FD06 (L = 10)
+[     6.0 s] start q3_FD07 (L = 8)
+[     6.0 s] start q3_FD08 (L = 10)
+[     8.0 s] fertig q3_FD06: L 10, best 12, lb 12, optimal, 0.52 s, K4 True, A True
+[     8.0 s] fertig q3_FD07: L 8, best 12, lb 12, optimal, 0.49 s, K4 True, A True
+[     8.0 s] fertig q3_FD08: L 10, best 12, lb 12, optimal, 0.7 s, K4 True, A True
+[     8.0 s] start q3_FD09 (L = 10)
+[     8.0 s] start q3_FD10 (L = 8)
+[     8.0 s] start q3_FD11 (L = 10)
+[    10.0 s] fertig q3_FD09: L 10, best 12, lb 12, optimal, 0.6 s, K4 True, A True
+[    10.0 s] fertig q3_FD10: L 8, best 12, lb 12, optimal, 0.39 s, K4 True, A True
+[    10.0 s] fertig q3_FD11: L 10, best 11, lb 11, optimal, 0.27 s, K4 True, A True
+[    10.0 s] start q3_FD12 (L = 10)
+[    10.0 s] start q3_FD13 (L = 10)
+[    10.0 s] start q3_FD14 (L = 8)
+[    12.0 s] fertig q3_FD12: L 10, best 11, lb 11, optimal, 0.2 s, K4 True, A True
+[    12.0 s] fertig q3_FD13: L 10, best 12, lb 12, optimal, 1.15 s, K4 True, A True
+[    12.0 s] fertig q3_FD14: L 8, best 12, lb 12, optimal, 0.43 s, K4 True, A True
+[    12.0 s] start q3_FD15 (L = 8)
+[    12.0 s] start q3_FD16 (L = 10)
+[    12.0 s] start q3_FD17 (L = 8)
+[    14.0 s] fertig q3_FD15: L 8, best 12, lb 12, optimal, 0.7 s, K4 True, A True
+[    14.0 s] fertig q3_FD16: L 10, best 12, lb 12, optimal, 0.82 s, K4 True, A True
+[    14.0 s] fertig q3_FD17: L 8, best 12, lb 12, optimal, 0.46 s, K4 True, A True
+[    14.0 s] start q3_FD18 (L = 8)
+[    14.0 s] start q3_FD19 (L = 8)
+[    14.0 s] start q4_FA (L = 10)
+[    16.0 s] fertig q3_FD18: L 8, best 12, lb 12, optimal, 0.51 s, K4 True, A True
+[    16.0 s] fertig q3_FD19: L 8, best 12, lb 12, optimal, 0.52 s, K4 True, A True
+[    16.0 s] start q4_FB1 (L = 13)
+[    16.0 s] start q4_FB2_3_3 (L = 11)
+[     0.0 s] start q4_FC (L = 15)
+[     0.0 s] start q5_FC (L = 21)
+[     0.0 s] start q5_FB1 (L = 16)
+[     0.0 s] start q4_FC (L = 15)
+[     0.0 s] start q5_FC (L = 21)
+[     0.0 s] start q5_FB1 (L = 16)
+[   902.1 s] fertig q4_FC: L 15, best 23, lb 18, gap, 900.01 s, K4 True, A True
+[   902.1 s] fertig q5_FC: L 21, best 41, lb 26, gap, 900.02 s, K4 True, A True
+[   902.1 s] fertig q5_FB1: L 16, best 37, lb 26, gap, 900.02 s, K4 True, A True
+[   902.1 s] start q5_FB2_3_4 (L = 14)
+[   902.1 s] start q7_FA (L = 16)
+[   902.1 s] start q7_FC (L = 36)
+[  1804.3 s] fertig q5_FB2_3_4: L 14, best 36, lb 27, gap, 900.02 s, K4 True, A True
+[  1804.3 s] start q8_FA (L = 18)
+[  2646.5 s] out/korang4_2/korang4_B.json liegt vor: jetzt 4 Prozesse
+[  2646.5 s] start q8_FC (L = 45)
+[  2704.5 s] fertig q7_FA: L 16, best 74, lb 51, gap, 1800.03 s, K4 True, A True
+[  2704.5 s] fertig q7_FC: L 36, best 77, lb 50, gap, 1800.03 s, K4 True, A True
+[  2704.5 s] start q9_FA (L = 20)
+[  2704.5 s] start q9_FC (L = 55)
+[  3606.6 s] fertig q8_FA: L 18, best 94, lb 66, gap, 1800.04 s, K4 True, A True
+[  3606.6 s] start q7_FB1 (L = 22)
+[  4448.7 s] fertig q8_FC: L 45, best 322, lb 64, gap, 1800.51 s, K4 True, A True
+[  4448.7 s] start q7_FB2_3_6 (L = 20)
+[  4506.7 s] fertig q9_FA: L 20, best 588, lb 82, gap, 1800.07 s, K4 True, A True
+[  4506.7 s] start q7_FB2_4_5 (L = 22)
+[  4508.7 s] fertig q9_FC: L 55, best 1021, lb 1, gap, 1800.83 s, K4 True, A True
+[  4508.7 s] start q4_FD00 (L = 15)
+[  5408.8 s] fertig q7_FB1: L 22, best 82, lb 50, gap, 1800.02 s, K4 True, A True
+[  5408.8 s] start q5_FD00 (L = 19)
+[  5410.8 s] fertig q4_FD00: L 15, best 22, lb 19, gap, 900.03 s, K4 True, A True
+[  5410.8 s] start q4_FD01 (L = 11)
+[  6250.9 s] fertig q7_FB2_3_6: L 20, best 84, lb 50, gap, 1800.02 s, K4 True, A True
+[  6250.9 s] start q5_FD01 (L = 21)
+[  6308.9 s] fertig q7_FB2_4_5: L 22, best 83, lb 50, gap, 1800.04 s, K4 True, A True
+[  6308.9 s] start q4_FD02 (L = 13)
+[  6310.9 s] fertig q5_FD00: L 19, best 37, lb 26, gap, 900.04 s, K4 True, A True
+[  6310.9 s] start q5_FD02 (L = 21)
+[  6312.9 s] fertig q4_FD01: L 11, best 22, lb 19, gap, 900.06 s, K4 True, A True
+[  6312.9 s] start q4_FD03 (L = 13)
+[  7153.0 s] fertig q5_FD01: L 21, best 40, lb 26, gap, 900.01 s, K4 True, A True
+[  7153.0 s] start q5_FD03 (L = 19)
+[  7211.0 s] fertig q4_FD02: L 13, best 24, lb 20, gap, 900.05 s, K4 True, A True
+[  7211.0 s] start q4_FD04 (L = 13)
+[  7213.0 s] fertig q5_FD02: L 21, best 37, lb 26, gap, 900.02 s, K4 True, A True
+[  7213.0 s] start q5_FD04 (L = 21)
+[  7215.0 s] fertig q4_FD03: L 13, best 22, lb 19, gap, 900.03 s, K4 True, A True
+[  7215.0 s] start q4_FD05 (L = 15)
+[  8055.1 s] fertig q5_FD03: L 19, best 37, lb 26, gap, 900.09 s, K4 True, A True
+[  8055.1 s] start q5_FD05 (L = 16)
+[  8113.1 s] fertig q4_FD04: L 13, best 22, lb 18, gap, 900.02 s, K4 True, A True
+[  8113.1 s] start q4_FD06 (L = 15)
+[  8115.1 s] fertig q5_FD04: L 21, best 37, lb 26, gap, 900.01 s, K4 True, A True
+[  8115.1 s] start q5_FD06 (L = 17)
+[  8117.1 s] fertig q4_FD05: L 15, best 22, lb 19, gap, 900.02 s, K4 True, A True
+[  8117.1 s] start q4_FD07 (L = 13)
+[  8957.2 s] fertig q5_FD05: L 16, best 38, lb 26, gap, 900.01 s, K4 True, A True
+[  8957.2 s] start q5_FD07 (L = 19)
+[  9015.2 s] fertig q4_FD06: L 15, best 22, lb 19, gap, 900.04 s, K4 True, A True
+[  9015.2 s] start q4_FD08 (L = 13)
+[  9017.2 s] fertig q5_FD06: L 17, best 37, lb 26, gap, 900.01 s, K4 True, A True
+[  9017.2 s] start q5_FD08 (L = 16)
+[  9019.2 s] fertig q4_FD07: L 13, best 22, lb 19, gap, 900.02 s, K4 True, A True
+[  9019.2 s] start q4_FD09 (L = 15)
+[  9859.3 s] fertig q5_FD07: L 19, best 37, lb 26, gap, 900.01 s, K4 True, A True
+[  9859.3 s] nicht gelaufen (Frist): q5_FD09
+[  9859.3 s] nicht gelaufen (Frist): q4_FD10
+[  9859.3 s] nicht gelaufen (Frist): q5_FD10
+[  9859.3 s] nicht gelaufen (Frist): q4_FD11
+[  9859.3 s] nicht gelaufen (Frist): q5_FD11
+[  9859.3 s] nicht gelaufen (Frist): q4_FD12
+[  9859.3 s] nicht gelaufen (Frist): q5_FD12
+[  9859.3 s] nicht gelaufen (Frist): q4_FD13
+[  9859.3 s] nicht gelaufen (Frist): q5_FD13
+[  9859.3 s] nicht gelaufen (Frist): q4_FD14
+[  9859.3 s] nicht gelaufen (Frist): q5_FD14
+[  9859.3 s] nicht gelaufen (Frist): q4_FD15
+[  9859.3 s] nicht gelaufen (Frist): q5_FD15
+[  9859.3 s] nicht gelaufen (Frist): q4_FD16
+[  9859.3 s] nicht gelaufen (Frist): q5_FD16
+[  9859.3 s] nicht gelaufen (Frist): q4_FD17
+[  9859.3 s] nicht gelaufen (Frist): q5_FD17
+[  9859.3 s] nicht gelaufen (Frist): q4_FD18
+[  9859.3 s] nicht gelaufen (Frist): q5_FD18
+[  9859.3 s] nicht gelaufen (Frist): q4_FD19
+[  9859.3 s] nicht gelaufen (Frist): q5_FD19
+[  9859.3 s] nicht gelaufen (Frist): q7_FD00
+[  9859.3 s] nicht gelaufen (Frist): q7_FD01
+[  9859.3 s] nicht gelaufen (Frist): q7_FD02
+[  9859.3 s] nicht gelaufen (Frist): q7_FD03
+[  9859.3 s] nicht gelaufen (Frist): q7_FD04
+[  9917.3 s] fertig q4_FD08: L 13, best 24, lb 20, gap, 900.04 s, K4 True, A True
+[  9919.3 s] fertig q5_FD08: L 16, best 38, lb 26, gap, 900.01 s, K4 True, A True
+[  9921.3 s] fertig q4_FD09: L 15, best 22, lb 19, gap, 900.04 s, K4 True, A True
+[  9921.3 s] Ende, Wandzeit 9921.3 s

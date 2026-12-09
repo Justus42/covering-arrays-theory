@@ -1,0 +1,80 @@
+{
+ "id": "q3_FD12",
+ "q": 3,
+ "familie": "FD12",
+ "beschreibung": "Zufall, Seed 3012, Versuche 1",
+ "lambdas": [
+  [
+   0,
+   1,
+   1,
+   1
+  ],
+  [
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   1,
+   2,
+   2,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   0
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 11,
+ "untere_schranke": 11,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.2,
+ "cpu_s": 0.2,
+ "W": [
+  0,
+  4,
+  11,
+  19,
+  24,
+  36,
+  45,
+  51,
+  55,
+  58,
+  64
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 2,
+ "N": 33,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "1100",
+  "2010",
+  "1020",
+  "0220",
+  "0011",
+  "0021",
+  "0221",
+  "1002",
+  "1102",
+  "1012"
+ ],
+ "k4_min_delta": 1
+}

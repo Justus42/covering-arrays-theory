@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD09",
+ "q": 3,
+ "familie": "FD09",
+ "beschreibung": "Zufall, Seed 3009, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   2,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   0,
+   2
+  ],
+  [
+   1,
+   0,
+   2,
+   2
+  ],
+  [
+   1,
+   2,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   2,
+   0
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.6,
+ "cpu_s": 0.6,
+ "W": [
+  0,
+  2,
+  4,
+  5,
+  6,
+  7,
+  36,
+  41,
+  43,
+  46,
+  48,
+  53
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2000",
+  "1100",
+  "2100",
+  "0200",
+  "1200",
+  "0011",
+  "2111",
+  "1211",
+  "1021",
+  "0121",
+  "2221"
+ ],
+ "k4_min_delta": 1
+}

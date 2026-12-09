@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD15",
+ "q": 3,
+ "familie": "FD15",
+ "beschreibung": "Zufall, Seed 3015, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   1,
+   2,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   2
+  ],
+  [
+   1,
+   1,
+   1,
+   2
+  ],
+  [
+   0,
+   0,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   2,
+   1
+  ]
+ ],
+ "L": 8,
+ "zeilen": 72,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.7,
+ "cpu_s": 0.72,
+ "W": [
+  0,
+  3,
+  12,
+  16,
+  36,
+  39,
+  43,
+  48,
+  60,
+  69,
+  76,
+  78
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "0100",
+  "0110",
+  "1210",
+  "0011",
+  "0111",
+  "1211",
+  "0121",
+  "0202",
+  "0212",
+  "1122",
+  "0222"
+ ],
+ "k4_min_delta": 1
+}

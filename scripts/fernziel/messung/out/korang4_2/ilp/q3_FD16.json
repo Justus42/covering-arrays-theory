@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD16",
+ "q": 3,
+ "familie": "FD16",
+ "beschreibung": "Zufall, Seed 3016, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   2,
+   0,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   2
+  ],
+  [
+   1,
+   2,
+   0,
+   0
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.82,
+ "cpu_s": 0.8,
+ "W": [
+  0,
+  14,
+  19,
+  23,
+  30,
+  38,
+  39,
+  46,
+  54,
+  58,
+  65,
+  76
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2110",
+  "1020",
+  "2120",
+  "0101",
+  "2011",
+  "0111",
+  "1021",
+  "0002",
+  "1102",
+  "2012",
+  "1122"
+ ],
+ "k4_min_delta": 1
+}

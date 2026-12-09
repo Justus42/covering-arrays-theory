@@ -1,9 +1,12 @@
 """KORANG4-SUCHE: ein Durchgang ueber alle Kandidaten, P ILPs parallel (je ein Prozess).
 
-Aufruf: python3 korang4_lauf.py <outdir> <P> [id ...]
+Aufruf: python3 korang4_lauf.py <outdir> <P> [--frist <unix-zeit>] [--plus1 <datei>]
+                                [--auslassen id,id] [--reihenfolge id,id,...]
 - Liest <outdir>/korang4_kandidaten.json, schreibt <outdir>/ilp/<id>.json.
-- Schon vorhandene Ergebnisse (z. B. q5_F0 aus Gate 0) werden nicht neu gerechnet.
-- Rekordregel: |W| <= REKORD[q] -> keine weiteren ILPs fuer dieses q starten.
+- Schon vorhandene Ergebnisse werden nicht neu gerechnet.
+- --frist: ein ILP startet nur, wenn jetzt + Zeitgrenze <= Frist (sonst "nicht gelaufen").
+- --plus1: sobald diese Datei existiert, ein Prozess mehr (Kern von Teil B frei).
+- Rekordregel (Nachtrag C): |W| <= REKORD[q] -> keine weiteren ILPs fuer dieses q starten.
 - K4 verletzt -> alle Laeufe sofort anhalten.
 """
 import json
@@ -12,7 +15,9 @@ import subprocess
 import sys
 import time
 
-from korang4_suche import REKORD
+from korang4_suche import TLIM
+
+REKORD = {4: 20, 5: 33}  # Nachtrag C: q = 4 jetzt |W| <= 20
 
 
 def main():
@@ -21,9 +26,14 @@ def main():
     ilpdir = os.path.join(out, "ilp")
     os.makedirs(ilpdir, exist_ok=True)
     cands = json.load(open(os.path.join(out, "korang4_kandidaten.json")))
-    if len(sys.argv) > 3:
-        want = set(sys.argv[3:])
-        cands = [c for c in cands if c["id"] in want]
+    opt = dict(zip(sys.argv[3::2], sys.argv[4::2]))
+    frist = float(opt.get("--frist", "inf"))
+    plus1 = opt.get("--plus1")
+    skip = set(opt.get("--auslassen", "").split(","))
+    cands = [c for c in cands if c["id"] not in skip]
+    if "--reihenfolge" in opt:
+        byid = {c["id"]: c for c in cands}
+        cands = [byid[i] for i in opt["--reihenfolge"].split(",") if i in byid]
     queue = [c for c in cands if not os.path.exists(os.path.join(ilpdir, c["id"] + ".json"))]
     running = {}
     stop_q = set()
@@ -38,10 +48,16 @@ def main():
 
     halt = False
     while (queue or running) and not halt:
+        if plus1 and P == int(sys.argv[2]) and os.path.exists(plus1):
+            P += 1
+            note(f"{plus1} liegt vor: jetzt {P} Prozesse")
         while queue and len(running) < P:
             c = queue.pop(0)
             if c["q"] in stop_q:
                 note(f"uebersprungen (Rekordregel q = {c['q']}): {c['id']}")
+                continue
+            if time.time() + TLIM[c["q"]] > frist:
+                note(f"nicht gelaufen (Frist): {c['id']}")
                 continue
             pr = subprocess.Popen([sys.executable, "korang4_suche.py", "ilp", ilpdir, c["id"]],
                                   stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True)

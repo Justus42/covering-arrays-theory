@@ -1,0 +1,80 @@
+{
+ "id": "q3_FB1",
+ "q": 3,
+ "familie": "FB1",
+ "beschreibung": "q-1 Punkte (1,t,0,0), t != 1, dazu e3, e4, (1,1,1,1)",
+ "lambdas": [
+  [
+   1,
+   0,
+   0,
+   0
+  ],
+  [
+   1,
+   2,
+   0,
+   0
+  ],
+  [
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   1,
+   1,
+   1,
+   1
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 11,
+ "untere_schranke": 11,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.32,
+ "cpu_s": 0.26,
+ "W": [
+  0,
+  11,
+  12,
+  25,
+  35,
+  41,
+  47,
+  58,
+  69,
+  73,
+  77
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 2,
+ "N": 33,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2010",
+  "0110",
+  "1220",
+  "2201",
+  "2111",
+  "2021",
+  "1102",
+  "0212",
+  "1022",
+  "2122"
+ ],
+ "k4_min_delta": 1
+}
