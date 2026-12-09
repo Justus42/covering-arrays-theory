@@ -1,0 +1,24 @@
+q : 4
+N : 340
+d : 84
+Jd : 1260
+M1 H: s*, Sum zh, Anteil h>=3 : (3, 506, '6/253')
+M1 H': s*, Sum zh, Anteil h>=3 : (4, 969, '64/323')
+M2 eps=1/4: Anteil eff. Ueberschuss : 103/105
+M2 eps=1/2: Anteil eff. Ueberschuss : 9/10
+M2 eps=1/2: W/L/E, s_eps : (166, 263, 775, 5)
+M3: Verletzungen, Sum rechte Seite, Verhaeltnis, Vielfachheiten : (0, 1050, '525/46', {1: 84})
+
+q : 5
+N : 4250
+d : 1125
+Jd : 23625
+M1 H: s*, Sum zh, Anteil h>=3 : (2, 2875, '0')
+M1 H': s*, Sum zh, Anteil h>=3 : (6, 30250, '113/242')
+M2 eps=1/4: Anteil eff. Ueberschuss : 1
+M2 eps=1/2: Anteil eff. Ueberschuss : 10/21
+M2 eps=1/2: W/L/E, s_eps : (11875, 24000, 47875, 6)
+M3: Verletzungen, Sum rechte Seite, Verhaeltnis, Vielfachheiten : (0, 88750, '355/81', {1: 9875, 2: 375, 10: 500})
+
+M4 q = 9 max|A|, Anzahl, rho: (4, 27, '5/3')
+M4 q = 11 max|A|, Anzahl, rho: (4, 55, '21/11')

@@ -1,0 +1,48 @@
+{
+ "Jd": 23625,
+ "M1_H": {
+  "anteil_h3": "0",
+  "kontrolle": true,
+  "s_stern": 2,
+  "sum_zh": 2875
+ },
+ "M1_Hs": {
+  "anteil_h3": "113/242",
+  "kontrolle": true,
+  "s_stern": 6,
+  "sum_zh": 30250
+ },
+ "M2_1/2": {
+  "E": 47875,
+  "L": 24000,
+  "W": 11875,
+  "anteil_eff": "10/21",
+  "kontrolle": true,
+  "s_eps": 6
+ },
+ "M2_1/4": {
+  "E": 71875,
+  "L": 0,
+  "W": 11875,
+  "anteil_eff": "1",
+  "kontrolle": true,
+  "s_eps": 6
+ },
+ "M3": {
+  "flaechen": 5500,
+  "identitaet_abweichungen": 0,
+  "min_slack": 0,
+  "verhaeltnis": "355/81",
+  "verletzungen": 0
+ },
+ "d": 1125,
+ "laufzeit_s": 2.8,
+ "quelle": {
+  "N": 4250,
+  "ca_pruefung_fehlend": 0,
+  "datei": "CA_4250_5_7_5.txt",
+  "mehrfache_zeilen": 0,
+  "sha256": "0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec",
+  "spalte_gestrichen": null
+ }
+}

@@ -28,12 +28,13 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- Zweig `claude/lean-axiom-gate-negkontrolle-iq124a` löschen. R3/R4 `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; Q `3,0008` ab `10⁸` (gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). Satz N (gegengelesen): `3,0075` ab `10⁵`; O = M+N ([Abnahme](docs/fernziel/R3_TQ_O_P_ABNAHME_CLAUDE.md)): **`3,01` ab `q ≥ 48559`** (Satz O, Gegenlese Fable).
+- R3/R4 `t = q`: M3 `c* = 1`; M3+ in `[3+10⁻⁷, 4]`; Q `3,0008` ab `10⁸` (gegengelesen); A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-09.md). Satz N (gegengelesen): `3,0075` ab `10⁵`; O = M+N ([Abnahme](docs/fernziel/R3_TQ_O_P_ABNAHME_CLAUDE.md)): **`3,01` ab `q ≥ 48559`** (Satz O, Gegenlese Fable).
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
+- Lemma-S-Auftrag? (`ORDNUNG-MESSUNG`: `s*` 3/2, H′ 4/6)
 
 ## Verweise
 
