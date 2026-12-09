@@ -1,0 +1,48 @@
+{
+ "Jd": 60,
+ "M1_H": {
+  "anteil_h3": "",
+  "kontrolle": true,
+  "s_stern": 0,
+  "sum_zh": 0
+ },
+ "M1_Hs": {
+  "anteil_h3": "",
+  "kontrolle": true,
+  "s_stern": 0,
+  "sum_zh": 0
+ },
+ "M2_1/2": {
+  "E": 0,
+  "L": 0,
+  "W": 0,
+  "anteil_eff": "1",
+  "kontrolle": true,
+  "s_eps": 2
+ },
+ "M2_1/4": {
+  "E": 0,
+  "L": 0,
+  "W": 0,
+  "anteil_eff": "1",
+  "kontrolle": true,
+  "s_eps": 2
+ },
+ "M3": {
+  "flaechen": 0,
+  "identitaet_abweichungen": 0,
+  "min_slack": null,
+  "verhaeltnis": "",
+  "verletzungen": 0
+ },
+ "d": 6,
+ "laufzeit_s": 0.0,
+ "quelle": {
+  "N": 33,
+  "ca_pruefung_fehlend": 0,
+  "datei": "CA_33_3_6_3.txt",
+  "mehrfache_zeilen": 0,
+  "sha256": "cd9d6a6893fac3a14dd8e2fd97decaf0ee09602d4522d2ddc79306713265f297",
+  "spalte_gestrichen": 3
+ }
+}

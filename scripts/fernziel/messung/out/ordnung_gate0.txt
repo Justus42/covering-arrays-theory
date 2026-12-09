@@ -1,0 +1,37 @@
+OK   K2 q=3 M1_H: sum z h = 0 (pred 0)
+OK   K2 q=3 M1_H: s* = 4 (pred 4)
+OK   K2 q=3 M1_H: joint = {(0, 4): 405} (pred {(0, 4): 405})
+OK   K2 q=3 M1_H: #Z = 0, #H = 270 (pred 0, 270)
+OK   K2 q=3 M1_Hs: sum z h = 0 (pred 0)
+OK   K2 q=3 M1_Hs: s* = 4 (pred 4)
+OK   K2 q=3 M1_Hs: joint = {(0, 4): 405} (pred {(0, 4): 405})
+OK   K2 q=3 M1_Hs: #Z = 0, #H = 270 (pred 0, 270)
+OK   K2 q=3: d = 54 (pred 54)
+OK   K2 q=3 M2 eps=1/4: W/L/E = 0/0/2430 (pred 0/0/2430)
+OK   K2 q=3 M2 eps=1/4: s_eps = 4 (pred 4), Anteil eff = 1 (pred 1)
+OK   K2 q=3 M2 eps=1/2: W/L/E = 0/0/2430 (pred 0/0/2430)
+OK   K2 q=3 M2 eps=1/2: s_eps = 4 (pred 4), Anteil eff = 1 (pred 1)
+OK   K2 q=3 M3: Flaechen 270, Verletzungen 0, sum W 4860, sum D 0, sum T 0, sum rechts 1620, Zellen in V 0 (pred 270, 0, 4860, 0, 0, 1620, 0)
+OK   K2 q=4 M1_H: sum z h = 0 (pred 0)
+OK   K2 q=4 M1_H: s* = 5 (pred 5)
+OK   K2 q=4 M1_H: joint = {(0, 5): 6144} (pred {(0, 5): 6144})
+OK   K2 q=4 M1_H: #Z = 0, #H = 3840 (pred 0, 3840)
+OK   K2 q=4 M1_Hs: sum z h = 0 (pred 0)
+OK   K2 q=4 M1_Hs: s* = 5 (pred 5)
+OK   K2 q=4 M1_Hs: joint = {(0, 5): 6144} (pred {(0, 5): 6144})
+OK   K2 q=4 M1_Hs: #Z = 0, #H = 3840 (pred 0, 3840)
+OK   K2 q=4: d = 768 (pred 768)
+OK   K2 q=4 M2 eps=1/4: W/L/E = 0/0/61440 (pred 0/0/61440)
+OK   K2 q=4 M2 eps=1/4: s_eps = 5 (pred 5), Anteil eff = 1 (pred 1)
+OK   K2 q=4 M2 eps=1/2: W/L/E = 0/0/61440 (pred 0/0/61440)
+OK   K2 q=4 M2 eps=1/2: s_eps = 5 (pred 5), Anteil eff = 1 (pred 1)
+OK   K2 q=4 M3: Flaechen 3840, Verletzungen 0, sum W 184320, sum D 0, sum T 0, sum rechts 46080, Zellen in V 0 (pred 3840, 0, 184320, 0, 0, 46080, 0)
+OK   M4 q=8 A={0,1}: lochfrei True, partperm True, T = 0, rho = 9/4 (pred 9/4)
+OK   M4 Negativkontrolle q=9 A={0,1,2} (3-AP): T = 18 > 0
+OK   CA_33_3_6_3.txt (Spalte gestrichen: 0): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+     info: CA_33_3_6_3.txt ohne letzte Zeile lochfrei (alle 2-Flaechen belegt): False
+OK   CA_340_4_6_4.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+     info: CA_340_4_6_4.txt ohne letzte Zeile lochfrei (alle 2-Flaechen belegt): False
+OK   CA_4250_5_7_5.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 7
+     info: CA_4250_5_7_5.txt ohne letzte Zeile lochfrei (alle 2-Flaechen belegt): False
+GATE0 PASSED
