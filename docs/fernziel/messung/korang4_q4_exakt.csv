@@ -1,0 +1,26 @@
+kandidat,L,stabilisatorordnung,ergebnis,laufzeit_s,loeserstatus,lambdas
+q4_FA,10,648,nicht gerechnet,,Gate 0 nicht bestanden,1000 1100 1200 1300 0010 0001
+q4_FB1,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1000 1200 1300 0010 0001 1111
+q4_FB2_3_3,11,648,nicht gerechnet,,Gate 0 nicht bestanden,1000 0100 1100 0010 0001 0011
+q4_FC,15,72,nicht gerechnet,,Gate 0 nicht bestanden,1000 1111 1231 1321 0001 0100
+q4_BAU4,15,144,nicht gerechnet,,Gate 0 nicht bestanden,0001 1001 2011 3011 1331 0331
+q4_FD00,15,24,nicht gerechnet,,Gate 0 nicht bestanden,1303 1110 1313 1112 1002 1310
+q4_FD01,11,72,nicht gerechnet,,Gate 0 nicht bestanden,1003 1112 1221 1212 1012 0013
+q4_FD02,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1100 1022 1212 1032 1002 0100
+q4_FD03,13,36,nicht gerechnet,,Gate 0 nicht bestanden,1202 1110 0120 1101 0122 0011
+q4_FD04,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1221 1210 1232 1310 0101 1010
+q4_FD05,15,24,nicht gerechnet,,Gate 0 nicht bestanden,1001 0012 1012 0121 1202 0100
+q4_FD06,15,144,nicht gerechnet,,Gate 0 nicht bestanden,1113 0123 0113 0110 0130 1210
+q4_FD07,13,36,nicht gerechnet,,Gate 0 nicht bestanden,1023 1010 1330 1012 1211 1003
+q4_FD08,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1131 1202 1103 1310 0110 0111
+q4_FD09,15,24,nicht gerechnet,,Gate 0 nicht bestanden,1102 1031 1120 0132 1100 1003
+q4_FD10,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1223 1220 1121 0012 1030 1110
+q4_FD11,15,24,nicht gerechnet,,Gate 0 nicht bestanden,1203 0122 1032 0011 1133 1233
+q4_FD12,13,54,nicht gerechnet,,Gate 0 nicht bestanden,0001 1021 1210 1122 1311 1022
+q4_FD13,15,72,nicht gerechnet,,Gate 0 nicht bestanden,1211 1130 1222 0121 1232 1213
+q4_FD14,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1300 1221 0011 1111 1132 0112
+q4_FD15,13,54,nicht gerechnet,,Gate 0 nicht bestanden,1302 1203 1231 1300 1320 1113
+q4_FD16,11,72,nicht gerechnet,,Gate 0 nicht bestanden,1001 1130 1011 1201 1211 0100
+q4_FD17,13,54,nicht gerechnet,,Gate 0 nicht bestanden,0101 1303 1102 1123 1023 1111
+q4_FD18,13,36,nicht gerechnet,,Gate 0 nicht bestanden,1011 1002 0001 1222 0112 1103
+q4_FD19,15,24,nicht gerechnet,,Gate 0 nicht bestanden,1333 1231 0103 1210 1103 1111
