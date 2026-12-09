@@ -1,0 +1,17 @@
+== A) Zeugen
+q7 FC, 71 Punkte: L 36, abh. Paare 0, fehlende Nebenklassen 0, Stabilisator 1, delta4 22
+q7 FC, 70 Punkte (periodisch?): L 36, abh. Paare 0, fehlende Nebenklassen 0, Stabilisator 7, delta4 21
+q5 FD02, 37 Punkte: L 21, abh. Paare 0, fehlende Nebenklassen 0, Stabilisator 1, delta4 12
+q5 FD04, 37 Punkte: L 21, abh. Paare 0, fehlende Nebenklassen 0, Stabilisator 1, delta4 12
+== B) (q+2)-Bögen in PG(3,q) (je vier unabhängig)
+q = 4: Kandidaten nach Rahmen 0, Erweiterung um 1 Punkte zu q+2: keine (Bogen höchstens q+1)
+q = 5: Kandidaten nach Rahmen 6, Erweiterung um 2 Punkte zu q+2: keine (Bogen höchstens q+1)
+q = 7: Kandidaten nach Rahmen 60, Erweiterung um 4 Punkte zu q+2: keine (Bogen höchstens q+1)
+q = 8: Kandidaten nach Rahmen 120, Erweiterung um 5 Punkte zu q+2: keine (Bogen höchstens q+1)
+== C) Zentralstern Z1+Z2: zulässige (k, s, delta4)
+q = 4: keine
+q = 5: keine
+q = 7: keine
+q = 8: keine
+q = 9: [(2, 2, 6), (1, 3, 5), (0, 4, 4)]
+q = 11: [(5, 0, 10), (4, 1, 9), (3, 2, 8), (2, 3, 7), (1, 4, 6), (0, 5, 5)]
