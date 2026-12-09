@@ -143,3 +143,34 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def zeugen():
+    """Nachtrag: Zeugen aus der ChatGPT-Gegenlese (q = 3) und W35 nachprüfen."""
+    print("== C) Zeugen der Gegenlese")
+    fa3 = [(1, t, 0, 0) for t in range(3)] + [(0, 0, 1, 0), (0, 0, 0, 1)]
+    fb3 = [(1, 0, 0, 0), (1, 2, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1), (1, 1, 1, 1)]
+    dec = lambda s: [tuple(int(c) for c in t) for t in s.split()]
+    cases = [
+        ("FA q=3, 12", 3, fa3, dec("0000 0100 0202 1011 1020 1101 1120 1221 2012 2112 2210 2222")),
+        ("FB1 q=3, 11", 3, fb3, dec("0000 0101 0120 0202 0210 1012 1122 1221 2021 2112 2211")),
+    ]
+    for name, q, lams, W in cases:
+        vadd, smul = setup(q)
+        P = planes_of(q, lams, vadd, smul)
+        hist = Counter()
+        miss = 0
+        for U in P:
+            for _ in range(len(P[U])):  # je Paar zählen
+                c = coset_counts(q, W, U, vadd)
+                miss += q ** 4 // len(U) - len(c)
+                hist.update(c.values())
+        d = len(W) - q * q
+        J = len(lams) * (len(lams) - 1) // 2
+        X2 = sum(m * (m - 1) * k for m, k in hist.items())
+        print(f"{name}: delta {d}, fehlend {miss}, Belegung je Paar {dict(sorted(hist.items()))}, "
+              f"X2 {X2}, Mittel ||mu||^2 = {(X2 - J*d)}/{J}, Fable-Behauptung 2q+delta = {2*q+d}")
+
+
+if __name__ == "__main__":
+    zeugen()

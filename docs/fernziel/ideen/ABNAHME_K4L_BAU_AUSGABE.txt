@@ -15,3 +15,6 @@ Kleinstes delta nach K4 / K4':
   q = 7: K4 3, K4' 4
   q = 8: K4 3, K4' 4
   q = 9: K4 3, K4' 4
+== C) Zeugen der Gegenlese
+FA q=3, 12: delta 3, fehlend 0, Belegung je Paar {1: 62, 2: 26, 3: 2}, X2 64, Mittel ||mu||^2 = 34/10, Fable-Behauptung 2q+delta = 9
+FB1 q=3, 11: delta 2, fehlend 0, Belegung je Paar {1: 70, 2: 20}, X2 40, Mittel ||mu||^2 = 20/10, Fable-Behauptung 2q+delta = 8
