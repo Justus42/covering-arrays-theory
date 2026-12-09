@@ -34,7 +34,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Ordnung `ω`: Lemma S (`ORDNUNG-MESSUNG`: `s*` 3/2, H′ 4/6) oder Ideenrunde Lemma Z ([`KORRELATION`](docs/fernziel/messung/KORRELATION_MESSUNG.md): K2 (c) 1,06–1,50)?
+- Ordnung `ω`: Theorieauftrag Korang-Leiter? [`SPEKTRAL`](docs/fernziel/messung/SPEKTRAL_MESSUNG.md): (II) exakt; `CA(4250;5,7,5)` periodisch, Korang 4, `δ = 9`; `CA(340;4,6,4)` nicht.
 
 ## Verweise
 

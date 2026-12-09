@@ -1,0 +1,13 @@
+menge,modus,groesse,wert
+340_4_6_4,zq,K,1
+340_4_6_4,zq,s,6
+340_4_6_4,zq,W,340
+340_4_6_4,zq,delta,84
+340_4_6_4,zq,z4_typ_a_b,"0,0"
+340_4_6_4,zq,erzeuger,
+340_4_6_4,xor,K,1
+340_4_6_4,xor,s,6
+340_4_6_4,xor,W,340
+340_4_6_4,xor,delta,84
+340_4_6_4,xor,rang_F2,0
+340_4_6_4,xor,basis_bits,

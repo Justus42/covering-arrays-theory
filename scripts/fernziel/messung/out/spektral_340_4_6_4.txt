@@ -1,0 +1,8 @@
+340_4_6_4: N 340, d 84, fehlend 0
+D = [340, 30, 2574, 19372, 29678, 43482, 20124]
+a = [115600, 160, 3408, 25920, 169136, 995616, 82800]
+Qhat 119904, (II) True, (III) None, (III allg.) True
+Qhat/(qB^2) 0.457397, a_n/M 0.064837, a_(n-1)/M 0.779628, Rep 51, D1 30
+Kontrollen: sum_a True, a>=0 True, DFT True (max 0.00e+00), D direkt True, D1/D2/X zweiter Weg True/True/True
+P4 zq: |K| 1, s 6, |W| 340, delta 84, volle Pruefungen 339, zweiter Weg True, {'z4_typ': (0, 0)}
+P4 xor: |K| 1, s 6, |W| 340, delta 84, volle Pruefungen 339, zweiter Weg True, {'basis_bits': []}
