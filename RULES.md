@@ -103,3 +103,7 @@ Der Schlussbericht eines Auftrags endet mit einem kompakten `HANDOVER`-Codeblock
 - Jeder Lean-Auftrag liefert das vollständige Build-Log des maßgeblichen Laufs als `versuche/<auftrag>-lauf<N>-build.txt.gz` mit SHA-256 im Bericht; ein Auszug genügt nicht.
 - Fremde Axiome machen den Lauf rot (Gate im Workflow, [`AUFTRAG_LEAN_AXIOM_GATE.md`](docs/fernziel/AUFTRAG_LEAN_AXIOM_GATE.md)); bis das Gate steht, liest der Abnehmer die Axiomlisten im vollen Log selbst.
 - Lean bleibt in `Justus42/open-conjecture-targets`; ein eigenes, schlankes Lean-Repo erst zur Veröffentlichung (Palomar).
+
+## 8. Einreichungen (seit 09.12.2026, Entscheidung Justus)
+
+- Ehrliche Transparenz in jeder Einreichung (Palomar, Zenodo, ca-tools): Die Metadaten nennen gleich, **welche zentrale Idee von welchem KI-Modell stammt**, nicht nur, dass KI beteiligt war (Learning aus dem R1-Einreichungsfenster). Credit an die beteiligten Modelle ausdrücklich.
