@@ -11,7 +11,7 @@
 | (I) | `Σ_{x∉S}(t−1)_+ = (q−1)B − (q+1)d + n₀ + qP₁` | von Hand aus `Σ_{x∉S} t = qL − n|S|`; Code: gilt an beiden Arrays und K2 | **B** |
 | K3′ | `d = ((q−1)B + n₀ + qP₁)/(q+1+Jv̄)`, `v̄ ≤ ē` | von Hand; Code: reproduziert `d = 84`, `1125`, K2 exakt; `v̄ = 11/6`, `361/189`, K2 `2q/(q+2)` | **B** |
 | Satz T′ | `(q−1)B − (q+1)d ≤ X_l + √(2|U∖S|·X)` für jede Flächenmenge `𝒟` | von Hand (Zerlegung `W∖U`, Cauchy-Schwarz mit `(t−1)² ≤ 2C(t,2)`); Code: `1057,5 ≤ 2116`, `17183,7 ≤ 33250`, K2 fast scharf | **B** (Prüfung Claude) |
-| Korollar E′ | `√(θc) + εc/2 ≥ 1 − O((1+c)/q)`; E gilt bei Träger `o(qB)` statt `o(B)` | von Hand | **B** (Prüfung Claude) |
+| Korollar E′ | `√(θc) + εc/2 ≥ 1 − O((1+c)/q)`; E gilt bei Träger `o(qB)` statt `o(B)` | von Hand. **Nachtrag:** Die Schicht- und Boxfolgerungen gelten nur mit der Zusatzbedingung `εc ≤ 1`, die ich übersehen hatte ([Gegenlese](R3_TQ_GEGENLESE_T_STRICH_R_CHATGPT.md), Korrektur 4.3) | **B** (Hauptform, gegengelesen); Schichtfolgerung korrigiert |
 | Lemma R | `ε`-wertvoll ⇒ `min(a,b) ≥ εq` und harmonischer Typ `≤ 2/ε`; `d/q^{q−2} ≥ (2−o(1))/(η_ε+ε)`; Lemma Z ⇔ `ω` | von Hand | **B** (Prüfung Claude) |
 | §5 Naben | Alternative (W)/(N) per Markov | von Hand | **B** |
 | Lemma Z | wertvolle Flächen tragen `o(Jd)` bei `d = O(q^{q−2})` | — | Vermutung (äquivalent zu `ω`) |
