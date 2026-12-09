@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD08",
+ "q": 3,
+ "familie": "FD08",
+ "beschreibung": "Zufall, Seed 3008, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   0,
+   2,
+   0
+  ],
+  [
+   1,
+   2,
+   2,
+   0
+  ],
+  [
+   1,
+   1,
+   0,
+   0
+  ],
+  [
+   1,
+   0,
+   0,
+   2
+  ],
+  [
+   1,
+   2,
+   0,
+   0
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.7,
+ "cpu_s": 0.68,
+ "W": [
+  0,
+  2,
+  12,
+  20,
+  35,
+  40,
+  49,
+  50,
+  60,
+  69,
+  70,
+  73
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2000",
+  "0110",
+  "2020",
+  "2201",
+  "1111",
+  "1121",
+  "2121",
+  "0202",
+  "0212",
+  "1212",
+  "1022"
+ ],
+ "k4_min_delta": 1
+}

@@ -1,0 +1,8 @@
+58 Lösungen geprüft, Abweichungen: 0
+q | bestes #W (Kandidat) | delta4 | K4'-Schranke #W >=
+3 | 11 (q3_FB1) | 2 | 11
+4 | 22 (q4_FA) | 6 | 18
+5 | 35 (q5_F0) | 10 | 28
+7 | 74 (q7_FA) | 25 | 53
+8 | 94 (q8_FA) | 30 | 68
+9 | 588 (q9_FA) | 507 | 85

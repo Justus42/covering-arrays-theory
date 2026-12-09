@@ -1,0 +1,80 @@
+{
+ "id": "q3_FD11",
+ "q": 3,
+ "familie": "FD11",
+ "beschreibung": "Zufall, Seed 3011, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   0,
+   2,
+   0
+  ],
+  [
+   1,
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   1,
+   1,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   2
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 11,
+ "untere_schranke": 11,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.27,
+ "cpu_s": 0.26,
+ "W": [
+  0,
+  2,
+  4,
+  24,
+  35,
+  40,
+  45,
+  63,
+  64,
+  71,
+  75
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 2,
+ "N": 33,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2000",
+  "1100",
+  "0220",
+  "2201",
+  "1111",
+  "0021",
+  "0012",
+  "1012",
+  "2212",
+  "0122"
+ ],
+ "k4_min_delta": 1
+}

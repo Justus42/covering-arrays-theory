@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD18",
+ "q": 3,
+ "familie": "FD18",
+ "beschreibung": "Zufall, Seed 3018, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   0,
+   1,
+   0
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   1,
+   1
+  ]
+ ],
+ "L": 8,
+ "zeilen": 72,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.51,
+ "cpu_s": 0.51,
+ "W": [
+  0,
+  19,
+  22,
+  25,
+  32,
+  38,
+  44,
+  48,
+  57,
+  69,
+  72,
+  80
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "1020",
+  "1120",
+  "1220",
+  "2101",
+  "2011",
+  "2211",
+  "0121",
+  "0102",
+  "0212",
+  "0022",
+  "2222"
+ ],
+ "k4_min_delta": 1
+}

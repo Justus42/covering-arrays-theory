@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD19",
+ "q": 3,
+ "familie": "FD19",
+ "beschreibung": "Zufall, Seed 3019, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   0,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   2,
+   2,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   2
+  ],
+  [
+   0,
+   1,
+   2,
+   0
+  ]
+ ],
+ "L": 8,
+ "zeilen": 72,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.52,
+ "cpu_s": 0.51,
+ "W": [
+  0,
+  5,
+  16,
+  17,
+  20,
+  27,
+  29,
+  43,
+  69,
+  74,
+  76,
+  77
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2100",
+  "1210",
+  "2210",
+  "2020",
+  "0001",
+  "2001",
+  "1211",
+  "0212",
+  "2022",
+  "1122",
+  "2122"
+ ],
+ "k4_min_delta": 1
+}

@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD02",
+ "q": 3,
+ "familie": "FD02",
+ "beschreibung": "Zufall, Seed 3002, Versuche 1",
+ "lambdas": [
+  [
+   0,
+   1,
+   1,
+   2
+  ],
+  [
+   1,
+   1,
+   2,
+   1
+  ],
+  [
+   0,
+   0,
+   1,
+   2
+  ],
+  [
+   0,
+   1,
+   2,
+   2
+  ],
+  [
+   0,
+   0,
+   0,
+   1
+  ]
+ ],
+ "L": 10,
+ "zeilen": 90,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.79,
+ "cpu_s": 0.8,
+ "W": [
+  0,
+  3,
+  4,
+  10,
+  40,
+  43,
+  44,
+  50,
+  60,
+  72,
+  74,
+  80
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "0100",
+  "1100",
+  "1010",
+  "1111",
+  "1211",
+  "2211",
+  "2121",
+  "0202",
+  "0022",
+  "2022",
+  "2222"
+ ],
+ "k4_min_delta": 1
+}

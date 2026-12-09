@@ -1,0 +1,23 @@
+M invertierbar: True
+M * FA-Spalten: [(0, 1, 0, 0), (1, 0, 0, 0), (2, 4, 0, 0), (3, 3, 0, 0), (4, 2, 0, 0), (0, 0, 1, 0), (0, 0, 0, 1)]
+gleich F0-Spalten (als Liste, exakt): True
+q5_F0: LP-Relaxation (x_0 = 1: False) = 25.0000
+q5_F0: LP-Relaxation (x_0 = 1: True) = 25.4444
+q4_FA: LP-Relaxation (x_0 = 1: False) = 16.0000
+q4_FA: LP-Relaxation (x_0 = 1: True) = 16.4286
+q4_FC: LP-Relaxation (x_0 = 1: False) = 16.0000
+q4_FC: LP-Relaxation (x_0 = 1: True) = 16.4286
+q5_FC: LP-Relaxation (x_0 = 1: False) = 25.0000
+q5_FC: LP-Relaxation (x_0 = 1: True) = 25.2222
+q5_FB1: LP-Relaxation (x_0 = 1: False) = 25.0000
+q5_FB1: LP-Relaxation (x_0 = 1: True) = 25.1667
+q5_FB2_3_4: LP-Relaxation (x_0 = 1: False) = 25.0000
+q5_FB2_3_4: LP-Relaxation (x_0 = 1: True) = 25.3636
+q7_FA: LP-Relaxation (x_0 = 1: False) = 49.0000
+q7_FA: LP-Relaxation (x_0 = 1: True) = 49.4615
+q7_FC: LP-Relaxation (x_0 = 1: False) = 49.0000
+q7_FC: LP-Relaxation (x_0 = 1: True) = 49.1436
+q8_FA: LP-Relaxation (x_0 = 1: False) = 64.0000
+q8_FA: LP-Relaxation (x_0 = 1: True) = 64.4667
+q8_FC: LP-Relaxation (x_0 = 1: False) = 64.0000
+[korang4_mcheck.py bei q8_FC (x_0 = 1) abgebrochen 14:50 UTC, um die 4 Kerne nicht zu ueberbuchen; q8_FC, q9_FA, q9_FC LP am Ende]

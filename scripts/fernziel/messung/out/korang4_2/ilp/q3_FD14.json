@@ -1,0 +1,82 @@
+{
+ "id": "q3_FD14",
+ "q": 3,
+ "familie": "FD14",
+ "beschreibung": "Zufall, Seed 3014, Versuche 1",
+ "lambdas": [
+  [
+   1,
+   1,
+   2,
+   1
+  ],
+  [
+   1,
+   1,
+   0,
+   1
+  ],
+  [
+   1,
+   0,
+   2,
+   1
+  ],
+  [
+   0,
+   1,
+   1,
+   0
+  ],
+  [
+   1,
+   0,
+   1,
+   0
+  ]
+ ],
+ "L": 8,
+ "zeilen": 72,
+ "variablen": 81,
+ "best": 12,
+ "untere_schranke": 12,
+ "status": "optimal",
+ "highs_status": 0,
+ "highs_message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+ "wall_s": 0.43,
+ "cpu_s": 0.43,
+ "W": [
+  0,
+  14,
+  23,
+  28,
+  37,
+  43,
+  54,
+  60,
+  61,
+  67,
+  69,
+  75
+ ],
+ "zeitgrenze_s": 900,
+ "kriterium_A": true,
+ "delta4": 3,
+ "N": 36,
+ "k4_ok": true,
+ "W_koord": [
+  "0000",
+  "2110",
+  "2120",
+  "1001",
+  "1011",
+  "1211",
+  "0002",
+  "0202",
+  "1202",
+  "1112",
+  "0212",
+  "0122"
+ ],
+ "k4_min_delta": 1
+}
