@@ -38,7 +38,7 @@
 
 P hat N an drei eigenen Blockkonstruktionen geprüft. Sie haben eine mehrfach belegte Schnittgerade (14, 23 bzw. 26 Punkte), `T ≈ q` und einen Restüberschuss bis 21. Damit sind sie strukturell anders als meine `S₂`/`S₃`-Abwandlungen. Ich habe sie nach dem Bauplan neu erzeugt (andere Zufallsfolge) und mit meinem eigenen Prüfer getestet: D3′, D4′, N1 und N4 halten. P hat einen Fehlversuch bei der eigenen Konstruktion offen benannt. Das betraf keine Ungleichung von N.
 
-**Urteil P:** Die Gegenlese ist gründlich und bestätigt N vollständig. **N ist damit B und steht als Satz N in THEOREMS.**
+**Urteil P:** Die Gegenlese ist gründlich und bestätigt N vollständig. *Einschränkung (Hinweis Justus):* P stammt vom selben Modell wie N (ChatGPT). Die Gegenlese ist damit unabhängig im Chat, aber nicht im Modell. Gegenlesen sollte künftig eine andere Modellfamilie (Fable, Gemini). **N ist damit B und steht als Satz N in THEOREMS.**
 
 ## Stand der Diagonalkonstante (echte Arrays, `t = q`, `k = q + 2`)
 
@@ -60,5 +60,5 @@ evidence: Handpruefung O1-O4 und Reihe; eigener Code abnahme_o_p_check.py (Konst
 verified: verifiers/ unveraendert (sha256sum -c 3/3, git diff main leer)
 unverified: unabhaengige Gegenlese von M und O (Kette von mir entworfen); Liefercode nicht ausgefuehrt
 deviations: keine
-next: Gegenlese M+O (klein); danach THEOREMS (Satz O) und Entscheidung Manuskript
+next: Gegenlese M+O durch andere Modellfamilie (Fable-Batch), N1c dort mitpruefen; danach THEOREMS (Satz O) und Entscheidung Manuskript
 ```
