@@ -1,0 +1,28 @@
+OK   K2 q=3: N 81, Qhat 13122 = a_n 13122 = M 13122; nur a_0, a_n > 0: True
+OK   K2 q=3: (II) 43740 = 43740
+OK   K2 q=3: Kontrollen sum a = q^n N True, a >= 0 True, M = N(q^n-N) True, DFT True, D direkt True, D1/D2/X True/True/True
+OK   K2 q=3: (III) (D1 = 0) 1782 = 1782
+OK   K2 q=3: Lesart C(m,2) = 0 fuer m < 2 gibt Qhat_lit 0, (II) dann verletzt (erwartet verletzt)
+OK   K2 q=3: P4 Z_3: |K| 81 (erwartet q^(n-1) = 81), Korang s 1, zweiter Weg True
+OK   K2 q=4: N 1024, Qhat 3145728 = a_n 3145728 = M 3145728; nur a_0, a_n > 0: True
+OK   K2 q=4: (II) 11796480 = 11796480
+OK   K2 q=4: Kontrollen sum a = q^n N True, a >= 0 True, M = N(q^n-N) True, DFT True, D direkt True, D1/D2/X True/True/True
+OK   K2 q=4: (III) (D1 = 0) 49152 = 49152
+OK   K2 q=4: Lesart C(m,2) = 0 fuer m < 2 gibt Qhat_lit 0, (II) dann verletzt (erwartet verletzt)
+OK   K2 q=4: P4 Z_4: |K| 1024 (erwartet q^(n-1) = 1024), Korang s 1, zweiter Weg True
+INFO K2 q=4: P4 XOR: |K| 64, Rang F_2 6, s 3
+OK   K2 q=5: N 15625, Qhat 976562500 = a_n 976562500 = M 976562500; nur a_0, a_n > 0: True
+OK   K2 q=5: (II) 4101562500 = 4101562500
+OK   K2 q=5: Kontrollen sum a = q^n N True, a >= 0 True, M = N(q^n-N) True, DFT True, D direkt None, D1/D2/X True/True/True
+OK   K2 q=5: (III) (D1 = 0) 1375000 = 1375000
+OK   K2 q=5: Lesart C(m,2) = 0 fuer m < 2 gibt Qhat_lit 0, (II) dann verletzt (erwartet verletzt)
+OK   K2 q=5: P4 Z_5: |K| 15625 (erwartet q^(n-1) = 15625), Korang s 1, zweiter Weg None
+OK   Wuerfel q=3: Qhat 0 (erwartet 0), (II) 328050 = 328050, DFT True
+OK   K2_q3_plus7_seed1: N 88, D1 74, Qhat 12666, (II) 49626 = 49626; DFT True, D direkt True, D1/D2 True/True; (III allg.) True
+OK   K2_q3_plus40_seed2: N 121, D1 460, Qhat 10110, (II) 84888 = 84888; DFT True, D direkt True, D1/D2 True/True; (III allg.) True
+OK   K2_q4_plus60_seed3: N 1084, D1 724, Qhat 3124576, (II) 12932608 = 12932608; DFT True, D direkt True, D1/D2 True/True; (III allg.) True
+OK   Negativkontrolle (II) mit d+1 auf K2 q=3: 43740 != 44226
+OK   CA_33_3_6_3.txt (Spalte gestrichen: 0): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+OK   CA_340_4_6_4.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 10
+OK   CA_4250_5_7_5.txt (Spalte gestrichen: None): voll fehlend 0, letzte Zeile gestrichen fehlend 7
+GATE0 PASSED

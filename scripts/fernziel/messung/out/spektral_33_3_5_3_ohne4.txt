@@ -1,0 +1,6 @@
+33_3_5_3_ohne4: N 33, d 6, fehlend 0
+D = [33, 0, 120, 540, 210, 186]
+a = [1089, 0, 180, 720, 5940, 90]
+Qhat 270, (II) True, (III) True, (III allg.) True
+Qhat/(qB^2) 0.123457, a_n/M 0.012987, a_(n-1)/M 0.857143, Rep 0, D1 0
+Kontrollen: sum_a True, a>=0 True, DFT True (max 1.42e-14), D direkt True, D1/D2/X zweiter Weg True/True/True
