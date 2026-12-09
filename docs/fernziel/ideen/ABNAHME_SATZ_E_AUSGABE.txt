@@ -1,0 +1,16 @@
+CA q=4: d = 84, (I) gilt: True, Sum(t-1)_+ = 2310, X = 2523, n0 = 6, qP1 = 1956
+  v_bar = 11/6 = 1.8333, K3' exakt -> d = 84 (soll 84)
+  T' (D = alle): 1057.5 <= |U\S| = 2116: True
+  schwere Flaechen: 100, mittleres v/(m-1) = 1.837 = 0.459 q, Min 1.000, Max 2.778, harmonischer Gittertyp = 2.448
+CA q=5: d = 1125, (I) gilt: True, Sum(t-1)_+ = 45125, X = 59250, n0 = 0, qP1 = 39375
+  v_bar = 361/189 = 1.9101, K3' exakt -> d = 1125 (soll 1125)
+  T' (D = alle): 17183.7 <= |U\S| = 33250: True
+  schwere Flaechen: 5500, mittleres v/(m-1) = 2.092 = 0.418 q, Min 1.750, Max 3.056, harmonischer Gittertyp = 2.903
+K2 q=3: d = 54, (I) gilt: True, Sum(t-1)_+ = 648, X = 1620, n0 = 0, qP1 = 810
+  v_bar = 6/5 = 1.2000, K3' exakt -> d = 54 (soll 54)
+  T' (D = alle): 129.6 <= |U\S| = 162: True
+  schwere Flaechen: 270, mittleres v/(m-1) = 1.200 = 0.400 q, Min 1.200, Max 1.200, harmonischer Gittertyp = 5.000
+K2 q=4: d = 768, (I) gilt: True, Sum(t-1)_+ = 15360, X = 46080, n0 = 0, qP1 = 18432
+  v_bar = 4/3 = 1.3333, K3' exakt -> d = 768 (soll 768)
+  T' (D = alle): 2560.0 <= |U\S| = 3072: True
+  schwere Flaechen: 3840, mittleres v/(m-1) = 1.333 = 0.333 q, Min 1.333, Max 1.333, harmonischer Gittertyp = 6.000
