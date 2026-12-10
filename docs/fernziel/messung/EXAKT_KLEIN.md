@@ -9,7 +9,7 @@
 - **Lauf-IDs:** `EXAKT-KLEIN-A` (Teil A), `EXAKT-KLEIN-B` (Teil B).
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB, höchstens 4 Rechenprozesse gleichzeitig (drat-trim zusätzlich, siehe unten). Ein Container-Neustart um 06:05 UTC brach die laufenden Prozesse ab (§A.3).
 - **Werkzeuge:** CaDiCaL **3.1.0** (Tag `rel-3.1.0`, `6b3d70b9`, aus den Quellen gebaut, `--seed=1`, dieselbe Version wie in M3-Q3-M42); `drat-trim` (`marijnheule/drat-trim` @ `2e3b2dc0`, Standardmodus); Python 3.13.18. `moves/sec` entfällt bei SAT.
-- **Zeit:** Teil A 05:18–07:15 UTC (1 h 57 min, Grenze 2 h). Teil B 06:37–09:35 UTC Rechnung (2 h 58 min, Grenze 4 h), danach Bericht. Gesamt 05:18 bis etwa 10:00 UTC, also etwa 4 h 45 min Wandzeit (Grenze 6 h; A und B überlappen 06:37–07:15, siehe Abweichungen). Reproduktion separat: 0 s.
+- **Zeit:** Teil A 05:18–07:15 UTC (1 h 57 min, Grenze 2 h). Teil B 06:37–09:35 UTC Rechnung (2 h 58 min, Grenze 4 h), danach Bericht. Gesamt 05:18–09:36 UTC, also 4 h 18 min Wandzeit (Grenze 6 h; A und B überlappen 06:37–07:15, siehe Abweichungen). Reproduktion separat: 0 s.
 
 ## Teil A: `m₃(3)` (`M = 42`, `full-bg3`)
 
