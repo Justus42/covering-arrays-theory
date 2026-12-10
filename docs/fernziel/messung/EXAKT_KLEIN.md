@@ -2,14 +2,14 @@
 
 > **Befund.**
 > - **Teil A (`m₃(3)`):** Die Zeitgrenze ist erreicht, `m₃(3)` bleibt offen: weiter `42 ≤ m₃(3) ≤ 43`. Von den 8 Teilfällen, die nach dem Repo-Stand (§6.5.4) noch offen waren, sind 4 jetzt `UNSAT` mit `s VERIFIED` (1401/29, 1403/22, 1403/26, 1403/28). **Offen bleiben 3 nicht äquivalente Teilfälle (1401/30, 1401/34, 1403/31) und 1401/33 (≡ 1401/30).** Kein `SAT`.
-> - **Teil B (`CAN(2,8,4)`):** Gate 0 ist bestanden. Der Wert ist in der Literatur nicht bekannt, und die Positivkontrolle `CAN(2,6,4) = 19` ist in 20 s reproduziert. Ergebnis des Laufs: __B_BEFUND__
+> - **Teil B (`CAN(2,8,4)`):** Gate 0 ist bestanden. Der Wert ist in der Literatur nicht bekannt, und die Positivkontrolle `CAN(2,6,4) = 19` ist in 20 s reproduziert. Der Lauf `CA(21;2,8,4)?` erreicht die Zeitgrenze, **`CAN(2,8,4)` bleibt offen (`21` oder `22`).** 0 von 21 Fällen sind entschieden: alle 21 nach je 900 s `UNKNOWN`, 4 Fälle zusätzlich je 55–60 min ohne Ergebnis. Kein `SAT`, also kein Array. Die Kodierung beweist schon den bekannten Boden `CAN(2,7,4) ≥ 21` nicht in 1000 s je Fall.
 > - Nichts eingereicht, keine Meldung nach außen.
 
 - **Datum / Phase:** 10.12.2026, Fernziel (Exaktläufe), Auftrag [`AUFTRAG_EXAKT_KLEIN.md`](../AUFTRAG_EXAKT_KLEIN.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/practical-hopper-7b0nfd`, Basis `main @ 6820729`.
 - **Lauf-IDs:** `EXAKT-KLEIN-A` (Teil A), `EXAKT-KLEIN-B` (Teil B).
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB, höchstens 4 Rechenprozesse gleichzeitig (drat-trim zusätzlich, siehe unten). Ein Container-Neustart um 06:05 UTC brach die laufenden Prozesse ab (§A.3).
 - **Werkzeuge:** CaDiCaL **3.1.0** (Tag `rel-3.1.0`, `6b3d70b9`, aus den Quellen gebaut, `--seed=1`, dieselbe Version wie in M3-Q3-M42); `drat-trim` (`marijnheule/drat-trim` @ `2e3b2dc0`, Standardmodus); Python 3.13.18. `moves/sec` entfällt bei SAT.
-- **Zeit:** Teil A 05:18–07:15 UTC (1 h 57 min, Grenze 2 h). Teil B ab 06:37 UTC (Gate 0), __B_ZEIT__. Gesamt __GESAMT__ (Grenze 6 h). Reproduktion separat: 0 s.
+- **Zeit:** Teil A 05:18–07:15 UTC (1 h 57 min, Grenze 2 h). Teil B 06:37–09:35 UTC Rechnung (2 h 58 min, Grenze 4 h), danach Bericht. Gesamt 05:18 bis etwa 10:00 UTC, also etwa 4 h 45 min Wandzeit (Grenze 6 h; A und B überlappen 06:37–07:15, siehe Abweichungen). Reproduktion separat: 0 s.
 
 ## Teil A: `m₃(3)` (`M = 42`, `full-bg3`)
 
@@ -100,11 +100,37 @@ CSV: [`exakt_klein_teil_b_gate0.csv`](exakt_klein_teil_b_gate0.csv); Funktionste
 
 ### B.4 Lauf `CA(21; 2, 8, 4)`
 
-__B_LAUF__
+- **Zielzelle:** Entscheidungsfrage „gibt es `CA(21; 2, 8, 4)`?“. Tabelle (ca-tools @ `9a4b533`): Boden 21, Obergrenze 22.
+- **Algorithmus:** CaDiCaL 3.1.0 (`--seed=1`) je Fall mit DRAT-Ausgabe; drat-trim wäre bei `UNSAT` gelaufen. Worker-Pool [`teil_b_pool.sh`](../../../scripts/fernziel/exakt_klein/teil_b_pool.sh) mit Warteschlange und Frist 09:45 UTC; Fall-Treiber [`teil_b_fall.py`](../../../scripts/fernziel/exakt_klein/teil_b_fall.py).
+- **Kodierungen:**
+  - **v1:** wie §B.2. Größe je Fall etwa 18 400–18 600 Variablen und 56 000–57 000 Klauseln.
+  - **v2:** v1 plus **implizierte Blockklauseln**. Im Block der Größe `n` von Spalte 0 muss jede andere Spalte alle 4 Symbole zeigen, also kommt jedes Symbol dort höchstens `n − 3`-mal vor; bei `n = 4` heißt das genau einmal. Jedes CA erfüllt diese Klauseln, die Lösungsmenge ändert sich also nicht. Ein `UNSAT` von v2 hätte deshalb dieselbe Aussage wie eines von v1 (Argument: Schubfach). v2 reproduziert die Kontrolle `k = 6` (18 `UNSAT`, 19 SAT nur `5554/5554`), war bei `k = 7, N = 20` in 600 s aber auch nicht entscheidend ([`exakt_klein_teil_b_v2test.csv`](exakt_klein_teil_b_v2test.csv)).
+- **Durchgang 1** (06:58–09:15 UTC, v1, je 900 s, 3 und ab 07:15 4 Worker; ab 07:28 nur noch 2): **21/21 `UNKNOWN`**, 18 900 s CaDiCaL. CSV: [`exakt_klein_teil_b.csv`](exakt_klein_teil_b.csv). Die Zeilen vor 07:18 hatten noch keine Spalte `encoding`; dort ist `v1` nachgetragen.
+- **Langläufe** (2 Kerne, [`exakt_klein_teil_b_lang.csv`](exakt_klein_teil_b_lang.csv)):
+  - `6555/6555` (also `UCA(21;8,4)`) v2: 3600 s `UNKNOWN`; v1: 3300 s `UNKNOWN`.
+  - `6654/6555` v2: 3600 s `UNKNOWN`.
+  - `9444/9444` v2: 3300 s `UNKNOWN`.
+- **Durchsatz:** `moves/sec` entfällt. **Bestwert:** kein Fall entschieden.
+
+| `V0` \ `V1` | 9444 | 8544 | 7644 | 7554 | 6654 | 6555 |
+|---|---|---|---|---|---|---|
+| 9444 | U (900 s; v2 3300 s U) | U | U | U | U | U |
+| 8544 | – | U | U | U | U | U |
+| 7644 | – | – | U | U | U | U |
+| 7554 | – | – | – | U | U | U |
+| 6654 | – | – | – | – | U | U (v2 3600 s U) |
+| 6555 | – | – | – | – | – | U (v2 3600 s U; v1 3300 s U) |
+
+U = `UNKNOWN` (Zeitgrenze). Kein Fall `UNSAT`, kein Fall `SAT`.
+
+**Fortschritt (gelöste Teilfälle): 0 / 21.**
 
 ### B.5 Belegart Teil B
 
-__B_BELEG__
+- **Heuristische Suche erfolglos / Exaktlauf ohne Entscheidung (Zeitgrenze).** Ursache: Die SAT-Kodierung mit dieser Symmetriebrechung ist zu schwach. Sie entscheidet keinen der 21 Fälle in 900 s, und schon die Kontrolle `CA(20;2,7,4)` (bekannt unmöglich) bleibt nach 1000 s je Fall offen. Kokkala et al. schätzen die vollständige Klassifikation von `CA(21;7,4)` auf etwa 130 Kernjahre. Selbst den uniformen Fall, den ihr Verfahren in 2,9 s ausschließt, schafft die Kodierung in 1 h nicht.
+- **Rechnung mit DRAT-Zertifikat:** nur Gate 0 (`CA(18;2,6,4)` und `CA(16;2,6,4)` unmöglich, je Fall `s VERIFIED`).
+- **Argument (nicht gegengelesen):** Die Gültigkeit der Symmetriebrechung (§B.2) und der Fallaufteilung sowie die Implikation der v2-Klauseln. Für den Befund „offen“ ist keines davon tragend.
+- **Folgen über R2** (`CAN(3,9,4) ≥ 88`, `CAN(4,10,4) ≥ 352`) treten **nicht** ein; nichts eingetragen.
 
 ## Abweichungen
 
@@ -112,4 +138,44 @@ __B_BELEG__
 - Ein Container-Neustart (06:05 UTC) kostete 3 fast fertige Läufe (§A.3).
 - drat-trim lief neben den 4 Löserprozessen als fünfter Prozess (nacheinander, über eine Sperre).
 - Teil B: Die Kodierung habe ich geschrieben, während Teil A rechnete (ohne Rechnung). Gate 0 (nur Literatur, 06:37) und die Positivkontrolle (06:39, 2 Kerne) begannen, als in Teil A nur noch die DRAT-Prüfungen auf einem Kern liefen und kein Teil-A-Fall mehr lösbar war. Durchgang 1 lief bis 07:15 mit 3 statt 4 Prozessen.
-__B_ABW__
+- Teil B: Über den Auftrag hinaus habe ich v2 (implizierte Klauseln) gebaut und die Kontrolle bei `k = 7` gemessen. Durchgang 1 lief bis 07:28 auf 3–4, danach auf 2 Kernen; die 2 anderen rechneten die Langläufe.
+- Teil B: Die Positivkontrolle bei `k = 7` (nicht verlangt) ist nicht bestanden (§B.3).
+
+## Gates
+
+- `sha256sum -c verifiers/SHA256SUMS`: 3/3 OK. `python3 verifiers/test_verifiers.py`: 23/23. `git diff origin/main -- verifiers/`: leer.
+- Geschützte Pfade (`verifiers/`, `submission/`, `staging/`, `results/phase7*`, `data/phase8_baer/`, `results/phase8_baer/`) und `data/phase9_m3/`: ohne Diff.
+- Kontroll-Array `CA(19;2,6,4)`: `ca_verify` Exit 0, `verify_independent.py` Exit 0; Negativkontrolle (letzte Zeile gestrichen) `ca_verify` Exit 1.
+- Kein neues Array, nichts unter `results/`, nichts eingereicht.
+
+## Reproduktion
+
+```sh
+# Werkzeuge
+git clone --depth 1 --branch rel-3.1.0 https://github.com/arminbiere/cadical.git && (cd cadical && ./configure && make -j4)
+git clone https://github.com/marijnheule/drat-trim.git && (cd drat-trim && git checkout 2e3b2dc0 && make)
+g++ -O3 -std=c++17 -o enum_cubes_q3 scripts/p9exakt/enum_cubes_q3.cpp && ./enum_cubes_q3 42 cubes_42.txt   # SHA-256 72c07f82…
+# Teil A, ein Teilfall (Beispiel 1403/26, Beweis-SHA-256 e1f15109…e1547557)
+python3 scripts/fernziel/exakt_klein/teil_a_fall.py 1403 26 --encoding stab324 --cubes-file cubes_42.txt \
+  --workdir work --timeout 900 --cadical cadical/build/cadical --drat-trim drat-trim/drat-trim
+# Teil B, Gate 0 und ein Fall
+python3 scripts/fernziel/exakt_klein/teil_b_fall.py 18 6 4 6-4-4-4 6-4-4-4 --workdir work --timeout 600 \
+  --cadical cadical/build/cadical --drat-trim drat-trim/drat-trim
+python3 scripts/fernziel/exakt_klein/teil_b_fall.py 21 8 4 6-5-5-5 6-5-5-5 [--implied] --workdir work --timeout 900 \
+  --cadical cadical/build/cadical --drat-trim drat-trim/drat-trim
+```
+
+CaDiCaL läuft mit `--seed=1` deterministisch, der Beweis von 1403/17 war byte-gleich zum Stand vom 03.12. Die Zeitgrenzen sind Wandzeit; ein `UNKNOWN` kann auf einem schnelleren Rechner anders ausgehen.
+
+## Entscheidungsfragen für Justus
+
+1. **Rest `m₃(3)`** (1401/30, 1401/34, 1403/31; 33 ≡ 30).
+   - (a) Weiterrechnen mit derselben Kodierung, je Fall mindestens 2 h CaDiCaL plus etwa 1,5-mal so viel drat-trim, 3 Kerne.
+     - Vorhersage: offen. 1401/29 brauchte 790 s, 1401/30 und 34 reichten 2640 s nicht.
+     - Vergleich: `42 ≤ m₃(3) ≤ 43`; die Lift-Tabelle ist nicht berührt, denn `m₃` ist eine Modellgröße und nicht `CAN(3,6,3) = 33`.
+   - (b) Die 3 Fälle weiter zerlegen (z. B. nach dem Träger von `A_{u,2}` auf `H_0`). Das wäre eine neue Kodierung und braucht ein neues Argument.
+2. **`CAN(2,8,4)`** (Tabelle 21–22).
+   - (a) Ruhen lassen.
+   - (b) Stärkeres Verfahren, nur mit Gate „`CA(20;2,7,4)` in ≤ 1 h als unmöglich bewiesen (DRAT)“. Kandidaten: Spaltenerweiterung mit Isomorphieverwerfung nach Kokkala et al., oder Cube-and-Conquer mit eigenem Cuber.
+     - Vorhersage: ungewiss; Kokkala et al. schätzen schon `CA(21;7,4)` auf 130 Kernjahre.
+     - Ertrag bei 22: R2 hebt `CAN(3,9,4) ≥ 88` (statt 84) und `CAN(4,10,4) ≥ 352` (statt 336).
