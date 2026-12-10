@@ -14,7 +14,7 @@
 - **Version:** Python 3.13, numpy 2.5.3, scipy 1.18.1, Clarabel 0.11.1, SCS 3.3.2 (`pip install clarabel==0.11.1 scs==3.3.2`).
 - **Parameter / Seed:** wie SDP-RESTMENGE (Clarabel `1e-9`, bei `q = 5` FC mit M4 `1e-8`; SCS `cpu_dense`, `q = 5` zufällig `1e-7`, `q = 7, 8` `1e-6` mit Zeitgrenze 3000 s, `q = 9` `1e-7`). Seeds nur in der Blockdiagonalisierung (1, Prüfmatrix 7) und der Stichprobe im exakten Prüfer (11). `λ`-Raster `2^{-40}`.
 - **Hardware:** Intel Xeon @ 2,10 GHz, 4 Kerne, 15,7 GiB, ohne Swap. Bis zu drei Prozesse gleichzeitig (§5).
-- **Zeit:** Beginn 08:54 UTC, Ende ca. 10:20 UTC (Wandzeit rund 1 h 25 min von höchstens 4 h). Teil 1 08:54–09:46 UTC.
+- **Zeit:** Beginn 08:54 UTC, Ende 09:51 UTC (Wandzeit rund 57 min von höchstens 4 h). Teil 1 08:54–09:46 UTC.
 - **Durchsatz:** `moves/sec` entfällt (keine lokale Suche).
 - **Bestwert:** Tabelle §3; `unc`/Orbits entfallen.
 - **Belegart:** exakte Zertifikate (Schranken `M ≤ …`): **Rechnung, exakt rational** (Prüfung ohne Gleitkomma, §1). SDP- und LP-Werte: **numerisch** (Löserausgabe). Die Dual-CSV (Teil 3): numerische Löserausgabe.
@@ -121,7 +121,7 @@ Hinweis zur Eindeutigkeit: Die Duale sind Löserausgaben; ist die optimale duale
 - **`q = 11` nicht gelaufen (Speicher):** untere Schätzung `nT ≥ 41 564`, Orbitale ≥ 512 799, nnz ≥ 1,1·10¹⁰ (≥ 755 GiB für SCS, ≥ 80 GiB allein für die dichten Blockmatrizen); `F_11` hat keinen Frobenius. Modell nicht gebaut.
 - **Teil 3:** Duale der Stufe „LP + M3“ (kein Dual zu M4, das am Optimum nicht aktiv ist); `Y`-Bahnen unter der linearen Gruppe `G` (bei `q = 4` ohne Frobenius). „Liegen `a, b` in einer gemeinsamen Sekantenebene“ ist für `a, b ∈ A'` nach Definition von `A` stets falsch (Spalte `gem_sek` steht trotzdem da). „Rang von `⟨a, b⟩` mit den Spalten“ als zwei Häufigkeitsspalten umgesetzt (`rang_mit_spalte`, `rang_mit_spaltenpaar`); das ist meine Lesart des Auftrags.
 - **Parallelbetrieb:** bis zu drei Prozesse gleichzeitig (`q = 7` mit `q = 5` zufällig, `q = 9`, `q = 8`); Laufzeiten daher nicht mit RESTMENGE vergleichbar.
-- **Budget:** Wandzeit 08:54 bis ca. 10:20 UTC von höchstens 4 h; Teil 1 bis 09:46 (52 min, Grenze 1,5 h). Rechenzeit im längsten Strang: `q = 7` 6 min (abgebrochen) + 42 min. Reproduktion: die exakte Prüfung lief zweimal je Fall (im Lauf bzw. getrennt und löserfrei aus den Daten), sonst keine Wiederholungsläufe.
+- **Budget:** Wandzeit 08:54 bis 09:51 UTC (57 min) von höchstens 4 h; Teil 1 bis 09:46 (52 min, Grenze 1,5 h). Rechenzeit im längsten Strang: `q = 7` 6 min (abgebrochen) + 42 min. Reproduktion: die exakte Prüfung lief zweimal je Fall (im Lauf bzw. getrennt und löserfrei aus den Daten), sonst keine Wiederholungsläufe.
 
 ## 6. Reproduktion
 
