@@ -16,7 +16,7 @@
   4. CP-SAT auf Fenstern ([`cpsat_lns.py`](../../../scripts/fernziel/nachopt464/cpsat_lns.py), OR-Tools 9.15.6755): `w` Zeilen frei, alle übrigen fest, gesucht ist eine Belegung der freien Zeilen, die jedes von den festen Zeilen verfehlte Tupel deckt. Fensterwahl: die Hälfte aus den Zeilen mit den wenigsten allein gedeckten Tupeln, bis drei Viertel aus Zeilen nahe an ungedeckten Tupeln, Rest zufällig.
 - **Zentrale Parameter & Seeds:** siehe Tabelle unten und [`nachopt_464.csv`](nachopt_464.csv). Seeds 11–14, 21, 22, 31, 41, 51, 52 (Tabu), 3, 5, 7, 11, 13 (CP-SAT, je 1 Worker). Stufenbudget 20 M bis 100 M Iterationen, danach neue Streichung.
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB, höchstens 4 Rechenprozesse gleichzeitig.
-- **Zeit:** Beginn 10:20 UTC. Gate 0 10:20–10:34 (14 min). Suche 10:33–11:49 UTC. Bericht bis 12:10 UTC. Gesamt 1 h 50 min Wandzeit (Grenze 3 h). CPU-Summe Suche etwa 4,7 (Tabu 2,6 h, CP-SAT 1,8 h, Kontrolle und Eichung 0,2 h, Proben 0,1 h) h. Reproduktion: entfällt (kein Array).
+- **Zeit:** Beginn 10:20 UTC. Gate 0 10:20–10:34 (14 min). Suche 10:33–11:49 UTC. Bericht bis 11:53 UTC. Gesamt 1 h 33 min Wandzeit (Grenze 3 h). CPU-Summe Suche etwa 4,7 (Tabu 2,6 h, CP-SAT 1,8 h, Kontrolle und Eichung 0,2 h, Proben 0,1 h) h. Reproduktion: entfällt (kein Array).
 - **Durchsatz:** Tabu ungewichtet 2,5–4,4·10⁵ Züge/s je Kern, gewichtet 1,8–2,2·10⁵ Züge/s (Iterationen geteilt durch Laufzeit, CSV).
 - **Bestwert:** bei `N = 327` `unc = 6` in jedem Lauf (Ausgang 328); bei `N = 339` `unc = 1` (Ausgang 340, gewichtet).
 - **Belegart:** Heuristische Suche erfolglos. Ursache: lokale Starrheit des Ausgangsarrays (unten) und Wand der lokalen Suche bei etwa 340 (Eichung). CP-SAT-Fenster: INFEASIBLE ist je Fenster exakt (Solver-Aussage, kein Zertifikat geprüft), sagt aber nur, dass *dieses* Fenster bei *diesen* festen Zeilen nicht reicht.
@@ -141,7 +141,7 @@ run_log_last3:
 gate_status: verifiers 3/3 SHA OK, test_verifiers 23/23, diff verifiers/ leer; Gate 0 bestanden 10:34 (PK 200→199, #214: 198)
 files: 18 neu + 39 Logs / 3 geaendert (STATUS.md, docs/ANSAETZE.md, docs/RUN_LOG.md) / geschuetzte Pfade: leer
 deviations: b1c0-c3 vor Zeitgrenze beendet; PK-Log gekuerzt (tail); 2 CP-SAT-Proben ohne Log;
-  328 nachgebaut (keine Datei in ca-tools); Budget Gate 0 14 min, Suche 76 min, gesamt 1 h 50 min von 3 h; Repro entfaellt
+  328 nachgebaut (keine Datei in ca-tools); Budget Gate 0 14 min, Suche 76 min, gesamt 1 h 33 min von 3 h; Repro entfaellt
 unverified: Einordnung "ohne volle Flaechen, Satz A greift nicht" (Lesart);
   "Wand der lokalen Suche bei ~340" (vier Eichlaeufe, ein Seed je N);
   CP-SAT INFEASIBLE je Fenster (Solver-Aussage, kein Zertifikat geprueft)
