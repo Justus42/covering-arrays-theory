@@ -82,6 +82,14 @@ Eine Zeile je Ansatz. Status nur: offen, laeuft, geparkt, verworfen, erledigt. *
 
 **Erledigt (Zeilen im Archiv [`history/ANSAETZE_erledigt.md`](history/ANSAETZE_erledigt.md)):** `PGL-CCL`, `GTQV`, `LIFT-M(R)`, `P8-KLASSEN`, `TH-QUAD`, `TH-PRIM`, `Q4-MIN22`, `SPUR-Q27`, `RICHTUNG`, `NEARBUSH-T4`.
 
+## Teilpermutationen
+
+Punkt (ii) der Ordnungsfrage für `t = q`, Stand Abend 10.12.2026. [Abnahme TEILPERM → GERADENEINFACH](fernziel/R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md), [Satzregister §4](THEOREMS.md#4-t--q-k--q--2-r3r4-methode-m3).
+
+- **Erledigt:** Lemma Z im starren Bereich (R) für `q ≥ 4`. Satz L (B) zeigt, dass (R) dort leer ist. Für geradeneinfache Arrays ist die Reduktion abgeschlossen: Satz F (B) setzt Lemma Z mit der Leere des Fensters `T̄ = O(1)`, `m̃ = Ω(q)`, `n₀ = O(q^{q+1})` gleich.
+- **Offen:** die Leere dieses Fensters, der Bereich unter (R) und nicht geradeneinfache Arrays. Engpass: Strukturterme `Θ_part`, `Θ_D` in L\*. Für F1, F3 und F4-A (B-r) sind Zweitprüfungen durch eine andere Modellfamilie als ChatGPT offen. Lemma Bel bleibt S.
+- **Verworfen:** [`AUFTRAG_FABLE_UNTER_R.md`](fernziel/AUFTRAG_FABLE_UNTER_R.md) blieb ein Entwurf und wurde nicht abgeschickt. Die [Messung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) fand beide untersuchten echten Arrays außerhalb der robusten Klasse. Das Array für `q = 5` ist geradeneinfach und scheitert an der Zellregel. Darauf folgte GERADENEINFACH.
+
 ## Nicht tun
 
 - **CPHF-Suche `t = 6`:** Bai2026d Tab. 3 dominiert ([CPHF_T6 §10.5](phase9/CPHF_T6_EINREICHUNG.md)).
