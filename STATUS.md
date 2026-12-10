@@ -28,12 +28,12 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-10.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z: Klasse (a) B ([Abnahme](docs/fernziel/R3_TQ_K2_INSELN_ABNAHME_CLAUDE.md)); offen Teilpermutationen, `𝔓_k`.
+- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-10.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z: Klassen (a), (a′) B ([Abnahme](docs/fernziel/R3_TQ_DUAL_FASTVOLL_ABNAHME_CLAUDE.md)); offen `δL ≥ 1`, Teilpermutationen.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). Fable DUAL läuft. EXAKT-KLEIN: `(2,8,4)` offen, `m_3(3)` 3 Fälle offen.
+- Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). SDP ≥ q²/12 (Satz U). `(2,8,4)` offen.
 
 ## Verweise
 
