@@ -1,0 +1,5 @@
+q,Lage,LP,SDP_Clarabel,SDP_SCS,M_wahr_bzw_bester_Fund,Zertifikat_M_le,Laufzeit,Bloecke,stufe_clarabel,stufe_scs,status_clarabel,status_scs
+5,FC,15.909091,11.465818,11.465820,9 (exakt),11.465829 -> 11,"clarabel 48.4s, scs 126.1s","M3: N=285 -> [34, 26, 24, 17, 17, 15, 14, 12, 12, 11, 11, 7, 7, 5, 5]; M4: N=624 -> [78, 54, 54, 36, 36, 33, 32, 26, 25, 24, 24, 16, 15, 11, 10]",M3+M4,M3+M4,AlmostSolved,solved (cpu_dense)
+5,FD,15.909091,11.314414,11.314415,9 (exakt),11.314415 -> 11,"clarabel 100.3s, scs 237.2s","M3: N=309 -> [48, 32, 26, 24, 24, 17, 16, 13, 13]; M4: N=624 -> [100, 56, 56, 50, 50, 34, 34, 22, 22]",M3+M4,M3+M4,AlmostSolved,solved (cpu_dense)
+5,random,16.803279,11.790258,11.790258,9 (exakt),11.790320 -> 11,"clarabel 1210.7s, scs 1193.7s","M3: N=309 -> [154, 78, 77]",M3; M4 am Optimum min.EW 3.07e-02,M3; M4 am Optimum min.EW 3.07e-02,AlmostSolved,solved (cpu_dense)
+7,FC,34.428571,nicht gelaufen,23.075707,13 (bester Fund),23.079633 -> 23,scs 3111.4s,"M3: N=1141 -> [66, 66, 64, 64, 64, 64, 64, 64, 62, 62, 62, 62, 62, 62, 62, 62, 34, 33, 31, 31]",,M3; M4 am Optimum min.EW 2.61e-02,,solved (inaccurate - reached time_limit_secs) (cpu_dense)
