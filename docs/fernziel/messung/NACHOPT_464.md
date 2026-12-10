@@ -126,3 +126,29 @@ Begriffe wie in [Lemma Z (Fable)](../claude/R3_TQ_LEMMA_Z_FABLE.md): `q = 4`, `n
 
 - Die Nachoptimierung erreicht weder 327 noch 339. Ein Weg unter 328 braucht nach diesem Befund Struktur (Orbit- oder Gruppenansatz bei `t = 4, 5, 6` mit Vorhersage), nicht mehr lokale Suche.
 - [`FERNZIEL.md`](../FERNZIEL.md) Zeile „Obergrenze, Tabelle“ nennt für `(4,6,4)` noch `d = 84` (340); mit 328 wäre es 72. Nicht geändert (nicht Teil des Auftrags).
+
+## HANDOVER
+
+```
+branch: claude/nachopt-464 (Basis main @ 0ae3126)
+commit: e65ed0d (Inhalt), danach nur dieser Block
+target: CAN(4,6,4) < 328 (Lücke zu 285 messen)
+live_record: 328 (ca-tools 9a4b533, ca_frame derived; Colbourn-Regel 340)
+run_log_last3:
+  ABNAHME-EXAKT-SDP2 | SDP-Zertifikate q=5/7/8 nachgerechnet | B
+  LIT-RESTMENGE | Literatursuche M(Λ) | Literatur, ungeprüft
+  NACHOPT-464 | 327 nicht erreicht (unc 6), 340→339 auch nicht | Heuristische Suche erfolglos
+gate_status: verifiers 3/3 SHA OK, test_verifiers 23/23, diff verifiers/ leer; Gate 0 bestanden 10:34 (PK 200→199, #214: 198)
+files: 18 neu + 39 Logs / 3 geaendert (STATUS.md, docs/ANSAETZE.md, docs/RUN_LOG.md) / geschuetzte Pfade: leer
+deviations: b1c0-c3 vor Zeitgrenze beendet; PK-Log gekuerzt (tail); 2 CP-SAT-Proben ohne Log;
+  328 nachgebaut (keine Datei in ca-tools); Budget Gate 0 14 min, Suche 76 min, gesamt 1 h 50 min von 3 h; Repro entfaellt
+unverified: Einordnung "ohne volle Flaechen, Satz A greift nicht" (Lesart);
+  "Wand der lokalen Suche bei ~340" (vier Eichlaeufe, ein Seed je N);
+  CP-SAT INFEASIBLE je Fenster (Solver-Aussage, kein Zertifikat geprueft)
+repro: python3 scripts/fernziel/nachopt464/derive328.py <ca-tools@9a4b533>/table/arrays/CA_1312_5_7_4.txt out.txt 0
+  -> sha256 2a16c13d2d32b08af0ed0071c335db1607d84f08557d1a3378e52df33d25d079 (CA(328;4,6,4), beide Verifier Exit 0)
+decision_question:
+  A Parken: Formel -, Vorhersage -, Tabelle 328
+  B Orbit-/Gruppensuche t=4: Formel N = |Orbits|-Summe, Vorhersage fehlt (Vorab-Pruefregel), Tabelle 328
+  C Nachopt. t=5: CA(1311;5,7,4) gaebe floor(1311/4) = 327, Vorhersage fehlt, Tabelle 1312
+```

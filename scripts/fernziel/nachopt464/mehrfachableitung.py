@@ -1,3 +1,6 @@
+#!/usr/bin/env python3
+"""mehrfachableitung.py - smallest number of rows with fixed symbols in t-4 fixed columns of a
+CA(N; t, k, 4) (multiple derivation to t = 4). Usage: mehrfachableitung.py array.txt t"""
 import sys, itertools
 from collections import Counter
 f=sys.argv[1]; t=int(sys.argv[2]); j=t-4
