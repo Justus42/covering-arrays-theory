@@ -1,0 +1,6 @@
+q=5 random: #K=317 #A=309 |PStab|=1 |G|=4 ng=77 nT=1847
+  M3: N=309 Orbitale=23871 Blöcke=[154, 78, 77] (2.9s)
+  Reduktionsfehler (Eigenwerte) 5.69e-15
+  M4 am M3-Optimum: kleinster Eigenwert 3.073e-02 (größter 1.159e+01)
+  sdp clarabel: Wert 11.790258 (dual 11.790258193518754) Status AlmostSolved t=1205.4s lin_viol=2.1e-09 min_rel_eig=-5.481817979778753e-10
+  Zertifikat: {"bound": 11.790320315102129, "floor": 11, "lam_h": 1.4677538386049593e-07, "YC": 10.790258046743357, "sum_pos_r": 6.212158048755395e-05, "max_abs_r": 8.650636997842298e-07, "err_total": 3.740616937507114e-12, "blocks": [{"N": 309, "min_eig_dual": 1.3534754723632642e-09, "max_eig_dual": 36.947661556602135}]}

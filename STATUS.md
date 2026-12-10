@@ -28,13 +28,12 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-10.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z (offen).
+- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`; [Übergabe](docs/UEBERGABE_R3R4_2026-12-10.md). **Satz O: `3,01` ab `q ≥ 48559`.** `ω` ⇔ Lemma Z: Teilklassen B ([Abnahme](docs/fernziel/R3_TQ_LEMMA_Z_ABNAHME_CLAUDE.md)); offen K2-Inseln, `𝔓_k`.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
-- Exaktlauf ([`LUECKEN`](docs/fernziel/luecken/LUECKEN.md))? `(3,7,3)` 37–39, `(4,6,3)` 99–111. `(2,8,4)`: offen, 0/21 ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)); `m_3(3)`-Rest länger?
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-Leiter ([Abnahme](docs/fernziel/R3_TQ_RESTMENGE_SCHRANKE_ABNAHME_CLAUDE.md)): `o(q)` braucht neue Methoden; ruhen lassen? Suchfall `q = 7` Zweistern `δ = 12`?
+- Korang-Leiter: Drei-Punkt-SDP trägt ([Abnahme](docs/fernziel/R3_TQ_SDP_RESTMENGE_ABNAHME_CLAUDE.md)): `M ≤ 23` statt 34 (`q = 7` FC); SDP `≈ 0,47 q²`. Analytischer Dual? [`EXAKT-KLEIN`](docs/fernziel/messung/EXAKT_KLEIN.md): `(2,8,4)` offen (0/21), `m_3(3)` 3 Fälle offen; weiter?
 
 ## Verweise
 
