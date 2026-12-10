@@ -1,0 +1,57 @@
+# Gate 0.1 NACHOPT-464: CA(328;4,6,4) nachgebaut aus ca-tools 9a4b533 table/arrays/CA_1312_5_7_4.txt
+ce8e016120e6d388da9882e4ef16b23597ebf5d85fd59bdb5e16abe2b31cce92  table/arrays/CA_1312_5_7_4.txt
+cmd: python3 scripts/fernziel/nachopt464/derive328.py CA_1312_5_7_4.txt out.txt <spalte>
+verifier gates:
+verifiers/ca_verify.c: OK
+verifiers/verify_independent.py: OK
+verifiers/test_verifiers.py: OK
+Summary: 23/23 test cases passed.
+git diff main -- verifiers/ : 0 Zeilen
+## Spalte 0 (Ausgangsarray)
+verify 2026-12-10T11:27:30Z
+read 328 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets fully cover all 256 tuples
+ca_verify exit=0 time=.004269725 s
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets cover all 256 tuples (3840 total interactions) [elapsed: 0.0038s]
+verify_independent exit=0 time=.034106967 s
+2a16c13d2d32b08af0ed0071c335db1607d84f08557d1a3378e52df33d25d079  scripts/fernziel/nachopt464/out/CA_328_4_6_4_start_c0.txt
+read 327 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+negativkontrolle (letzte Zeile gestrichen) ca_verify exit=1
+## Spalte 1
+read 328 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+read 327 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+verify 2026-12-10T11:27:30Z
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets fully cover all 256 tuples
+ca_verify exit=0 time=.020146428 s
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets cover all 256 tuples (3840 total interactions) [elapsed: 0.0080s]
+verify_independent exit=0 time=.084068187 s
+d98a0cdde1b0f913d52c24c8fcedbba37e630ae28ceebda60a03cc5273b2f8a7  start_c1.txt
+negativkontrolle (letzte Zeile gestrichen) ca_verify exit=1
+## Spalte 2
+read 328 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+read 327 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+verify 2026-12-10T11:27:30Z
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets fully cover all 256 tuples
+ca_verify exit=0 time=.019777970 s
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets cover all 256 tuples (3840 total interactions) [elapsed: 0.0090s]
+verify_independent exit=0 time=.068029832 s
+b2f5da227cfb3ea802343cbdcd939efa1b6c545d70f23dc09a213f87fc55a0d7  start_c2.txt
+negativkontrolle (letzte Zeile gestrichen) ca_verify exit=1
+## Spalte 3
+read 328 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+read 327 rows x 6 columns over v=4 (t=4, 4 threads)
+checked 15 column sets in 0.00 s (avx2, one-hot lanes)
+verify 2026-12-10T11:27:30Z
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets fully cover all 256 tuples
+ca_verify exit=0 time=.020326435 s
+VERIFIED: CA(N=328; t=4, k=6, v=4) - all 15 column sets cover all 256 tuples (3840 total interactions) [elapsed: 0.0080s]
+verify_independent exit=0 time=.083990310 s
+4efa5fa3f32e7111861445be0d1146d6a2cc7051bbc8e0f42ed5468e3cfb8f52  start_c3.txt
+negativkontrolle (letzte Zeile gestrichen) ca_verify exit=1

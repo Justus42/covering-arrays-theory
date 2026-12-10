@@ -1,0 +1,5 @@
+read N=328 k=6 t=4 v=4 sets=15 unc=0 seed=52 tenure=2 noise=0 weight=1 stage_iters=100000000
+delete -> N=327 unc=6 (row 92 covered 6 alone)
+delete -> N=327 unc=10 (row 254 covered 6 alone)
+delete -> N=327 unc=6 (row 174 covered 6 alone)
+delete -> N=327 unc=15 (row 26 covered 6 alone)

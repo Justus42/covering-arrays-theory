@@ -1,0 +1,14 @@
+# Positivkontrolle NACHOPT-464: CA(200;4,14,3) -> 199 (PR #214: 198)
+start: ca-tools 9a4b533 table/arrays/CA_200_4_14_3.txt sha256 e1a522b601f80bcf65a6073e1f25388692df966c9e1e9abcdfba4c989418ae51
+cmd: nopt -i CA_200_4_14_3.txt -t 4 -v 3 -s 1 --target-n 198 --time 600 --tag pk200 (tenure 4, stage-iters 2000000, nopt.c ohne --noise)
+verify 2026-12-10T10:37:29Z
+read 199 rows x 14 columns over v=3 (t=4, 4 threads)
+checked 1001 column sets in 0.00 s (avx2, one-hot lanes)
+VERIFIED: CA(N=199; t=4, k=14, v=3) - all 1001 column sets fully cover all 81 tuples
+ca_verify exit=0 time=.019637087 s
+VERIFIED: CA(N=199; t=4, k=14, v=3) - all 1001 column sets cover all 81 tuples (81081 total interactions) [elapsed: 0.0249s]
+verify_independent exit=0 time=.079353311 s
+0d2a8c6b9ff996691fdde7d3f73c44dde3fc5245fb0d6f74f63937d29cfab3b0  scripts/fernziel/nachopt464/out/pk/PK_CA_199_4_14_3.txt
+read 198 rows x 14 columns over v=3 (t=4, 4 threads)
+checked 1001 column sets in 0.00 s (avx2, one-hot lanes)
+negativkontrolle (letzte Zeile gestrichen) ca_verify exit=1

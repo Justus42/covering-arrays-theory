@@ -1,0 +1,3 @@
+STAGE 340 FAIL 11585536 60.00 2
+TIMEOUT at N=340 best_unc=2; best CA N=-1
+END bestN=-1 iters=11585536 seconds=60.00

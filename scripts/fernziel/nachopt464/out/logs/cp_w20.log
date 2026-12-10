@@ -1,0 +1,11 @@
+window 1 free=20 need=180 unc=6 status=UNKNOWN 150.0s
+window 2 free=20 need=177 unc=6 status=UNKNOWN 150.0s
+window 3 free=20 need=177 unc=6 status=UNKNOWN 150.0s
+window 4 free=20 need=179 unc=6 status=UNKNOWN 150.0s
+window 5 free=20 need=172 unc=6 status=UNKNOWN 150.0s
+window 6 free=20 need=182 unc=6 status=UNKNOWN 150.0s
+window 7 free=20 need=184 unc=6 status=UNKNOWN 150.0s
+window 8 free=20 need=188 unc=6 status=UNKNOWN 150.0s
+window 9 free=20 need=176 unc=6 status=UNKNOWN 150.0s
+window 10 free=20 need=183 unc=6 status=UNKNOWN 150.0s
+TIMEOUT N=327 best_unc=6 windows=10

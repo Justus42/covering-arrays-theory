@@ -1,0 +1,2 @@
+ca-tools@9a4b533:table/arrays/CA_5332_6_8_4.txt N=5332 k=8 t=6 fixed=2 min rows=332 cols=(0, 1) syms=(0, 2)
+ca-tools@9a4b533:table/arrays/CA_1312_5_7_4.txt N=1312 k=7 t=5 fixed=1 min rows=328 cols=(0,) syms=(0,)

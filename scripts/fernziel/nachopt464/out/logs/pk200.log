@@ -1,0 +1,12 @@
+10:23:37
+STAGE 198 FAIL 2000000 61.39 2
+STAGE 198 FAIL 2000000 61.00 1
+STAGE 198 FAIL 1094656 33.74 2
+TIMEOUT at N=198 best_unc=2; best CA N=199
+END bestN=199 iters=19234254 seconds=600.03
+10:33:37
+delete -> N=198 unc=40 (row 9 covered 9 alone)
+delete -> N=198 unc=40 (row 84 covered 9 alone)
+delete -> N=198 unc=99 (row 50 covered 9 alone)
+
+[exited with code 0]

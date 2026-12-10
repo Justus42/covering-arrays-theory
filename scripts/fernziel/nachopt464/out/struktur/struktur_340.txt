@@ -1,0 +1,10 @@
+N=340 n=6 q=4 d=N-q^(n-2)=84 J=15
+empty faces (uncovered t-tuples): 0
+sum (m_F - 1) = 1260, J*d = 1260
+m_F distribution: {1: 2681, 2: 1059, 3: 99, 4: 1}
+full faces N_v = 1
+heavy faces (m_F>=3) per orientation: 01:7 02:7 03:5 04:8 05:13 12:4 13:10 14:4 15:3 23:6 24:13 25:3 34:5 35:6 45:6
+heavy faces total = 100
+rows by number of tuples covered alone: {4: 28, 5: 19, 6: 34, 7: 38, 8: 65, 9: 78, 10: 76, 11: 2}
+duplicate rows: 0
+NCK-free entries (single, not jointly): 0 of 2040; rows by free entries: {0: 340}

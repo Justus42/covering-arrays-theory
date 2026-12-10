@@ -1,0 +1,13 @@
+read N=340 k=6 t=4 v=4 sets=15 unc=0 seed=31 tenure=4 noise=0 weight=1 stage_iters=20000000
+delete -> N=339 unc=4 (row 306 covered 4 alone)
+delete -> N=339 unc=10 (row 336 covered 4 alone)
+delete -> N=339 unc=10 (row 51 covered 4 alone)
+delete -> N=339 unc=5 (row 204 covered 4 alone)
+delete -> N=339 unc=4 (row 306 covered 4 alone)
+delete -> N=339 unc=9 (row 1 covered 4 alone)
+delete -> N=339 unc=10 (row 48 covered 4 alone)
+delete -> N=339 unc=8 (row 310 covered 4 alone)
+delete -> N=339 unc=9 (row 173 covered 4 alone)
+delete -> N=339 unc=6 (row 6 covered 4 alone)
+delete -> N=339 unc=10 (row 15 covered 4 alone)
+delete -> N=339 unc=5 (row 124 covered 4 alone)
