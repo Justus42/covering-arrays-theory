@@ -1,30 +1,35 @@
-# Auftrag (Fable über die Bridge): Moonshot M1, Stufe 1 — ein globales Transportgesetz für Fremdinzidenzen
+# Auftrag (Fable über die Bridge): Moonshot M1 — Gegenlese Hall-Transport und simultane Projektionsschranke
 
-**Modell:** Claude Fable 5.2, Denkstufe high, ein Durchgang. **Gegenlese:** ChatGPT (mit Code). **Abnahme:** Claude. Antwort auf Deutsch, knapp, höchstens etwa 5.000 Wörter. Jede Aussage mit Status: **Beweis**, **Skizze**, **Vermutung**, **widerlegt**. Schreib die Antwort, bevor das Denkbudget aufgebraucht ist.
+**Modell:** Claude Fable 5.2, Denkstufe high, ein Durchgang. **Gegenlese deiner neuen Aussagen:** ChatGPT (mit Code). **Abnahme:** Claude. Antwort auf Deutsch, knapp, höchstens etwa 5.000 Wörter. Jede Aussage mit Status: **Beweis**, **Skizze**, **Vermutung**, **widerlegt**. Schreib die Antwort, bevor das Denkbudget aufgebraucht ist.
+
+(Ersetzt die frühere, nicht abgeschickte Fassung „Stufe 1: Transportgesetz formulieren“: ChatGPT hat inzwischen ein Transportgesetz geliefert.)
 
 ## Lesebasis (alle mitgeschickt)
 
-`R3_TQ_BESTANDSAUFNAHME_CHATGPT.md` (ganz; §2–§3 sind der Anlass), `R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md` (Stand aller Ergebnisse vom 10.12.), `claude/R3_TQ_SATZ_E_FABLE.md` (K3′, Satz T′), `claude/R3_TQ_K2_INSELN_FABLE.md` (Satz I, Kopplung), `claude/R3_TQ_FAST_VOLL_FABLE.md` (Profile `δL ≈ 1`), `claude/R3_TQ_GERADENEINFACH_FABLE.md` (E\*, L\*, die Strukturterme), `docs/THEOREMS.md` §4.
+`R3_TQ_HALL_TRANSPORT_CHATGPT.md` (Prüfling, ganz), `R3_TQ_BESTANDSAUFNAHME_CHATGPT.md` (§2–§3), `R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`, `claude/R3_TQ_SATZ_E_FABLE.md` (K3′, Satz T′, Lemma R), `claude/R3_TQ_LEMMA_Z_FABLE.md` (Dreibein §2.2), `docs/THEOREMS.md` §4.
 
 ## Rahmen
 
-Die Bestandsaufnahme kommt zu dem Schluss: Die allgemeine Preisformel steckt schon in K3′ (`d·(q+1+J v̄) = (q−1)B + n₀ + qP₁`); Satz F ist ihre geradeneinfache Spezialisierung. Weitere Bilanzen für immer kleinere Unterklassen liefern nur Konstanten. Was fehlt, ist ein Gesetz, das kontrolliert, **wo** Fremdinzidenzen einer wertvollen Fläche relativ zu den Gittern anderer wertvoller Flächen landen. Satz T′ sagt: Wertvolle Gitter müssen in einem billigen Array verstreut sein. Das Dreibein zeigt lokale Verträglichkeit, nicht globale Existenz.
+Die Bestandsaufnahme verlangt statt weiterer Klassen-Bilanzen ein globales Gesetz, das kontrolliert, wo Fremdinzidenzen landen. ChatGPT schlägt vor (Handherleitung, **nicht gegengelesen**):
+- **H0** (lokal, Kantenüberdeckung im 3-Würfel): `0 ≤ h(Q; I, K) ≤ e_Q`.
+- **H1** (global, alle Arrays): `V ≤ H + 5E` mit `H = Σ_Q Σ_{I,K} h`, `E = Jd`. Folge im billigen Fenster `d ≤ CB/q²`: `H ≥ (1 − o(1))qB`, also `H/(qE) ≥ 2/C − o(1)`, bei trivialem Deckel `H ≤ qE`.
+- **Grenzen:** Das Dreibein sättigt den lokalen Deckel (`Σh = 3e_Q − 1`); eine **Lift-Konstruktion** zeigt, dass eine einzelne linienüberdeckende Projektion `A_i` mit `|A_i| = B + 2B/q²` Hall-Defekt `≈ (1/3)·binom(q+1, 2)·δ` tragen kann. Offen ist die **simultane** Realisierbarkeit aller `n` Projektionen eines gemeinsamen billigen `S` (Farbbedingung §5).
 
-**Zielaussage von M1 (Gesamtziel, nicht dieser Stufe):** Für feste `C, ε > 0` gibt es `f_{C,ε}(q) → 0`, sodass bei `d ≤ CB/q²` die Gitterwerte aller `ε`-wertvollen Flächen zusammen höchstens `f_{C,ε}(q)·qJd` betragen. Das schlösse Lemma Z ohne Fallunterscheidung.
+Meine Vorprüfung (Claude): H1 Schritte 2–4 plausibel (Markenmasse `2V`; behaltene ≤ `2E + 2H`; gelöschte ≤ `8E` über `m_G ≤ 2e_G`); `|A| = (q² + 2)q^{k−3}` stimmt.
 
-## Ziel dieser Stufe (eines)
+## Ziel (eines)
 
-**Ein Transportgesetz formulieren und am Papier testen:** eine Inzidenz- oder Gewichtsungleichung, die Außeninzidenzen einer wertvollen Fläche über gemeinsam fixierte Koordinaten zu Gitterinzidenzen anderer Flächen verfolgt, deren Kapazitätsseite **nicht** durch Dreibein-Konten sättigbar ist. Oder begründen, warum es mit den vorhandenen Mitteln kein solches Gesetz gibt.
+**H0/H1 und die Lift-Konstruktion als Beweis bestätigen oder widerlegen, und dann eine simultane Schranke `H = o(qE)` im billigen Fenster beweisen** — oder die genaue Stelle, an der jede solche Schranke bricht.
 
 Teilfragen, in dieser Reihenfolge:
 
-1. **Formulieren.** Ein Kandidatengesetz in exakter Form (Bedarf ≤ Kapazität), ohne globale Typ-2-, Partner- oder Geradeneinfachheitsannahme. Benenne den Schritt, der eine **gemeinsame Koordinatenbelegung über mehrere Würfel** braucht und den ein isolierter 3- oder 4-Würfel nicht erfasst.
-2. **Papiertest.** Das Gesetz an den bekannten Profilen prüfen: Dreibein (`q = 4`), Doppel-Dreibein, die FAST-VOLL-Profile bei `δL ≈ 1`, und das echte `CA(4250; 5, 7, 5)` (Messwerte in GERADENEINFACH §1.4). Trennt es die lokalen Scheinkonten von echten Arrays?
-3. **Nur wenn 1–2 tragen:** Was folgt für Lemma Z, und welche erste Rechnung (ChatGPT/Codex) würde das Gesetz an echten Arrays prüfen?
+1. **Gegenlese.** H0 (Kantenüberdeckungs-Identität mit Parallelkanten), H1 Schritte 1–5 (besonders (b), (c) und die Gruppierung `(G, p, i)` in Schritt 4), Dreibein-Kontrolle §4.1, Lift §4.3 (Linienüberdeckung, `H(A)`-Formel). Je bestätigt / lückenhaft (Stelle + Reparatur) / falsch.
+2. **Simultan.** `H` ist die Summe der Hall-Defekte aller `n` Projektionen `A_i = π_{−i}(S)`. Welche Kopplung zwischen den `A_i` erzwingt, dass nicht alle zugleich Defekte auf der Skala `binom(q+1, 2)·δ_i` tragen? Nutze die Farbformulierung (§5), Satz T′ und die Bilanz K3′. Ziel: `H = o(qB)` bei `d ≤ CB/q²`, damit Widerspruch zu H1 und Lemma Z.
+3. **Nur falls 2 scheitert:** die genaue Obstruktion und eine kleine endliche Fassung (die ChatGPT parallel bei `q = 3, 4` rechnet, siehe `AUFTRAG_CHATGPT_HALL_TEST.md`) als Prüfstein benennen.
 
 ## Abbruchregel (hart)
 
-Sofort stoppen und die Stelle benennen, wenn: Bedarf und Kapazität beide wieder nur `Θ(qB)` sind; alle bisherigen Gegenprofile das Gesetz erfüllen; oder das Argument punktweise `D ≤ 2`, gleich große Partner oder Typ `≤ 2` zurückfordert. Eine Umbenennung der Zielaussage ist kein Ergebnis; ein lokales Argument nicht als global ausgeben.
+Wenn Teilfrage 1 einen Fehler in H1 findet: dort stoppen, Stelle und ggf. Reparatur liefern. In Teilfrage 2 sofort stoppen, wenn die Schranke nur `Θ(qE)` mit anderer Konstante gibt oder punktweise `D ≤ 2`, gleich große Partner, Typ `≤ 2` oder Geradeneinfachheit zurückfordert. Ein lokales Argument nicht als global ausgeben.
 
 ## Form
 
