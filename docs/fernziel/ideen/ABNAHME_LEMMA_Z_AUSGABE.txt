@@ -1,0 +1,2 @@
+Dreibein: 25 von 25 Fällen bestanden (q = 4..12)
+(★) q=3 Parität ohne Ursprung: #S, #voll, links, rechts = (80, 260, 120, 120)
