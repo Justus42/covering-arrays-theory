@@ -121,7 +121,27 @@ def partitions(N: int, v: int, lo: int) -> list[tuple[int, ...]]:
     return out
 
 
-def build(N: int, k: int, v: int, V0: tuple[int, ...] | None, V1: tuple[int, ...] | None):
+def atmost_seq(f: CNF, xs: list[int], K: int) -> None:
+    """sum xs <= K (sequenzieller Zaehler, nur eine Richtung)."""
+    if K >= len(xs):
+        return
+    if K == 0:
+        for x in xs:
+            f.add([-x])
+        return
+    s = [[f.var() for _ in range(K)] for _ in xs]
+    for i, x in enumerate(xs):
+        f.add([-x, s[i][0]])
+        if i > 0:
+            for j in range(K):
+                f.add([-s[i - 1][j], s[i][j]])
+            for j in range(1, K):
+                f.add([-x, -s[i - 1][j - 1], s[i][j]])
+            f.add([-x, -s[i - 1][K - 1]])
+
+
+def build(N: int, k: int, v: int, V0: tuple[int, ...] | None, V1: tuple[int, ...] | None,
+          implied: bool = False):
     f = CNF()
     x = [[[f.var() for _ in range(v)] for _ in range(k)] for _ in range(N)]
     for r in range(N):
@@ -164,6 +184,13 @@ def build(N: int, k: int, v: int, V0: tuple[int, ...] | None, V1: tuple[int, ...
         for s in range(v):
             for j in range(1, K + 1):
                 f.add([tot[0][s][j]] if j <= V0[s] else [-tot[0][s][j]])
+        if implied:
+            # Implizierte Klauseln (v2): Im Block der Groesse n von Spalte 0 muss jede andere
+            # Spalte alle v Symbole zeigen, also jedes Symbol hoechstens n - (v - 1) mal.
+            for bl in blocks:
+                for c in range(1, k):
+                    for s in range(v):
+                        atmost_seq(f, [x[rr][c][s] for rr in bl], len(bl) - (v - 1))
         # 3. Spalten c >= 1: Schluessel (Gesamt, Block 0, ..., Block v-2) lex nicht steigend
         for c in range(1, k):
             keys = []
@@ -231,6 +258,7 @@ def main() -> None:
     ap.add_argument("--v1", default=None, help="Vektor Spalte 1")
     ap.add_argument("--cnf", required=True)
     ap.add_argument("--list-cases", action="store_true")
+    ap.add_argument("--implied", action="store_true", help="v2: implizierte Blockklauseln")
     a = ap.parse_args()
     if a.list_cases:
         P = partitions(a.N, a.v, a.v)
@@ -241,7 +269,7 @@ def main() -> None:
         return
     V0 = tuple(int(t) for t in a.v0.split(",")) if a.v0 else None
     V1 = tuple(int(t) for t in a.v1.split(",")) if a.v1 else None
-    f, _ = build(a.N, a.k, a.v, V0, V1)
+    f, _ = build(a.N, a.k, a.v, V0, V1, implied=a.implied)
     f.write(a.cnf)
     print(f"vars={f.n} clauses={len(f.cl)}", file=sys.stderr)
 

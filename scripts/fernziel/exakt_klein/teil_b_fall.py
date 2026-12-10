@@ -18,7 +18,7 @@ import time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from ca2_sat import build  # noqa: E402
 
-FIELDS = ["N", "k", "v", "V0", "V1", "cnf_sha256", "vars", "clauses", "status", "cadical_rc",
+FIELDS = ["N", "k", "v", "V0", "V1", "encoding", "cnf_sha256", "vars", "clauses", "status", "cadical_rc",
           "drat_trim_rc", "drat_trim_line", "drat_sha256", "drat_bytes", "solve_sec", "drat_sec",
           "timeout_sec"]
 
@@ -45,16 +45,17 @@ def main() -> None:
     ap.add_argument("--cadical", required=True)
     ap.add_argument("--drat-trim", required=True)
     ap.add_argument("--csv", default=None)
+    ap.add_argument("--implied", action="store_true", help="v2-Kodierung (implizierte Blockklauseln)")
     a = ap.parse_args()
     V0 = tuple(int(t) for t in a.V0.split("-"))
     V1 = tuple(int(t) for t in a.V1.split("-"))
-    f, x = build(a.N, a.k, a.v, V0, V1)
+    f, x = build(a.N, a.k, a.v, V0, V1, implied=a.implied)
     os.makedirs(a.workdir, exist_ok=True)
-    tag = f"N{a.N}_k{a.k}_v{a.v}_{a.V0}_{a.V1}"
+    tag = f"N{a.N}_k{a.k}_v{a.v}_{a.V0}_{a.V1}" + ("_v2" if a.implied else "")
     cnf = os.path.join(a.workdir, tag + ".cnf")
     drat = os.path.join(a.workdir, tag + ".drat")
     f.write(cnf)
-    row = dict(N=a.N, k=a.k, v=a.v, V0=a.V0, V1=a.V1, cnf_sha256=sha256(cnf)[0], vars=f.n,
+    row = dict(N=a.N, k=a.k, v=a.v, V0=a.V0, V1=a.V1, encoding="v2" if a.implied else "v1", cnf_sha256=sha256(cnf)[0], vars=f.n,
                clauses=len(f.cl), status="UNKNOWN", cadical_rc="", drat_trim_rc=-1,
                drat_trim_line="", drat_sha256="", drat_bytes=0, solve_sec="", drat_sec="0.000",
                timeout_sec=a.timeout)
@@ -78,7 +79,7 @@ def main() -> None:
         A = []
         for r in range(a.N):
             A.append([next(s for s in range(a.v) if x[r][c][s] in tv) for c in range(a.k)])
-        out = os.path.join(a.workdir, f"CA_{a.N}_2_{a.k}_{a.v}__{a.V0}_{a.V1}.txt")
+        out = os.path.join(a.workdir, f"CA_{a.N}_2_{a.k}_{a.v}__{a.V0}_{a.V1}_{row['encoding']}.txt")
         with open(out, "w", encoding="utf-8") as fh:
             for rr in A:
                 fh.write(" ".join(map(str, rr)) + "\n")
