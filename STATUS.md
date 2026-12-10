@@ -34,7 +34,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-Leiter ([Abnahme](docs/fernziel/R3_TQ_RESTMENGE_SCHRANKE_ABNAHME_CLAUDE.md)): `o(q)` braucht neue Methoden; ruhen lassen? Suchfall `q = 7` Zweistern `δ = 12`?
+- Korang-Leiter: SDP-Test läuft (`SDP-RESTMENGE`), Suchfall `q = 7` ruht. `EXAKT-KLEIN` läuft.
 
 ## Verweise
 
