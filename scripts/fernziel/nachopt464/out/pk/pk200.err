@@ -1,0 +1,12 @@
+read N=200 k=14 t=4 v=3 sets=1001 unc=0 seed=1 tenure=4 stage_iters=2000000
+delete -> N=199 unc=7 (row 154 covered 7 alone)
+delete -> N=198 unc=9 (row 123 covered 9 alone)
+delete -> N=198 unc=30 (row 7 covered 9 alone)
+delete -> N=198 unc=115 (row 45 covered 9 alone)
+delete -> N=198 unc=115 (row 95 covered 9 alone)
+delete -> N=198 unc=107 (row 44 covered 9 alone)
+delete -> N=198 unc=23 (row 53 covered 9 alone)
+delete -> N=198 unc=13 (row 194 covered 9 alone)
+delete -> N=198 unc=40 (row 9 covered 9 alone)
+delete -> N=198 unc=40 (row 84 covered 9 alone)
+delete -> N=198 unc=99 (row 50 covered 9 alone)
