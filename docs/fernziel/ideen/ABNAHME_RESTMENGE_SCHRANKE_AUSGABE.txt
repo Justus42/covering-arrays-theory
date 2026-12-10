@@ -1,0 +1,5 @@
+q=4: L = 15, #K = 109, H0\K = 3 Vektoren, nur <N>: True; Zeuge #R = 8 (q^2/2 = 8), Differenzen in K: 0
+q=8: L = 45, #K = 953, H0\K = 7 Vektoren, nur <N>: True; Zeuge #R = 32 (q^2/2 = 32), Differenzen in K: 0
+q=5 FC, W=V: #K = 341, P_K = 212500, J*m*·delta = 63000, J*b·delta = 315000
+q=5, m=9: Summen 5544, 7308, 3024; Phi = 1260, a m (M0 - m) = 1260, M0 = 55/3
+q=9, m=27: Summen 176418, 208494, 80190; Phi = 48114, a m (M0 - m) = 48114, M0 = 333/5
