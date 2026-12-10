@@ -1,0 +1,14 @@
+window 1 free=16 need=143 unc=6 status=UNKNOWN 120.1s
+window 2 free=16 need=145 unc=6 status=UNKNOWN 120.0s
+window 3 free=16 need=139 unc=6 status=UNKNOWN 120.0s
+window 4 free=16 need=143 unc=6 status=UNKNOWN 120.0s
+window 5 free=16 need=146 unc=6 status=UNKNOWN 120.0s
+window 6 free=16 need=137 unc=6 status=UNKNOWN 120.0s
+window 7 free=16 need=136 unc=6 status=UNKNOWN 120.0s
+window 8 free=16 need=144 unc=6 status=UNKNOWN 120.0s
+window 9 free=16 need=143 unc=6 status=UNKNOWN 120.0s
+window 10 free=16 need=139 unc=6 status=UNKNOWN 120.0s
+window 11 free=16 need=141 unc=6 status=UNKNOWN 120.0s
+window 12 free=16 need=138 unc=6 status=UNKNOWN 120.0s
+window 13 free=16 need=147 unc=6 status=UNKNOWN 120.0s
+TIMEOUT N=327 best_unc=6 windows=13

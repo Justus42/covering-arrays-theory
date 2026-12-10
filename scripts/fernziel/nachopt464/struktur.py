@@ -34,3 +34,7 @@ for r in A:
 uc = Counter(sum(1 for s in itertools.combinations(range(n), n - 2) if cnt[(s, tuple(r[c] for c in s))] == 1) for r in A)
 print("rows by number of tuples covered alone: %s" % dict(sorted(uc.items())))
 print("duplicate rows: %d" % (N - len(set(A))))
+# NCK-free entries: entry (r, c) whose every t-tuple (column sets through c) is covered at least twice
+sets = list(itertools.combinations(range(n), n - 2))
+free = [sum(1 for c in range(n) if all(cnt[(s, tuple(r[x] for x in s))] >= 2 for s in sets if c in s)) for r in A]
+print("NCK-free entries (single, not jointly): %d of %d; rows by free entries: %s" % (sum(free), N * n, dict(sorted(Counter(free).items()))))

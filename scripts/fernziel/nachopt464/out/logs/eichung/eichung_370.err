@@ -1,0 +1,1 @@
+read N=370 k=6 t=4 v=4 sets=15 unc=916 seed=1 tenure=4 noise=0 weight=0 stage_iters=2000000000

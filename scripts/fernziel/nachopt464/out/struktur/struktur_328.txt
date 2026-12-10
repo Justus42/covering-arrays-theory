@@ -1,0 +1,11 @@
+N=328 n=6 q=4 d=N-q^(n-2)=72 J=15
+empty faces (uncovered t-tuples): 0
+sum (m_F - 1) = 1080, J*d = 1080
+m_F distribution: {1: 3402, 2: 198, 4: 93, 5: 132, 6: 15}
+full faces N_v = 0
+heavy faces (m_F>=3) per orientation: 01:16 02:16 03:16 04:16 05:16 12:16 13:16 14:16 15:16 23:16 24:16 25:16 34:16 35:16 45:16
+heavy faces total = 240
+rows by number of tuples covered alone: {6: 48, 7: 12, 10: 198, 15: 70}
+duplicate rows: 0
+NCK-free entries (single, not jointly): 0 of 1968; rows by free entries: {0: 328}
+heavy face profiles (m,a,b): count: {(4, 3, 3): 93, (5, 4, 4): 132, (6, 4, 4): 15}

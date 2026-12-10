@@ -1,0 +1,17 @@
+lauf,ausgang,verfahren,parameter,N,status,stufen,sekunden,iterationen,bestes_unc
+b1c0,328 Spalte 0,Tabu,seed=11 tenure=2 noise=0 stage_iters=20000000,327,FAIL,12,544.6,240000000,6
+b1c1,328 Spalte 1,Tabu,seed=12 tenure=4 noise=0 stage_iters=20000000,327,FAIL,4,293.1,80000000,6
+b1c2,328 Spalte 2,Tabu,seed=13 tenure=4 noise=0 stage_iters=20000000,327,FAIL,2,157.4,40000000,6
+b1c3,328 Spalte 3,Tabu,seed=14 tenure=8 noise=0 stage_iters=20000000,327,FAIL,2,156.5,40000000,6
+b2k340,340 CKRS,Tabu,seed=21 tenure=4 noise=0 stage_iters=20000000,339,FAIL,22,1440.0,426453248,2
+b2n10,328 Spalte 2,Tabu+Rauschen,seed=22 tenure=4 noise=0.1 stage_iters=20000000,327,FAIL,20,1440.0,393668352,6
+b3w327,328 Spalte 0,Tabu+Gewichte,seed=41 tenure=10 noise=0 stage_iters=50000000,327,FAIL,5,1200.0,235559424,6
+b3w340,340 CKRS,Tabu+Gewichte,seed=31 tenure=4 noise=0 stage_iters=20000000,339,FAIL,12,1200.0,230405888,1
+b4w327,328 Spalte 3,Tabu+Gewichte,seed=52 tenure=2 noise=0 stage_iters=100000000,327,FAIL,4,1500.0,329835264,6
+b4w340,340 CKRS,Tabu+Gewichte,seed=51 tenure=10 noise=0 stage_iters=100000000,339,FAIL,3,1500.0,274010624,2
+cp_w12,328 Spalte 0,CP-SAT-Fenster,"w=12; INFEASIBLE 25, UNKNOWN 2, FEASIBLE 0",327,FAIL,27,855.1,,6
+cp_w12c1,328 Spalte 1,CP-SAT-Fenster,"w=12; INFEASIBLE 44, UNKNOWN 3, FEASIBLE 0",327,FAIL,47,1234.8,,6
+cp_w12k340,340 CKRS,CP-SAT-Fenster,"w=12; INFEASIBLE 24, UNKNOWN 8, FEASIBLE 0",339,FAIL,32,1207.8,,4
+cp_w16,328 Spalte 0,CP-SAT-Fenster,"w=16; INFEASIBLE 0, UNKNOWN 13, FEASIBLE 0",327,FAIL,13,1560.1,,6
+cp_w20,328 Spalte 0,CP-SAT-Fenster,"w=20; INFEASIBLE 0, UNKNOWN 10, FEASIBLE 0",327,FAIL,10,1500.0,,6
+pk200,"200 (4,14,3) PR #214",Tabu,seed=1 tenure=4 noise=0 stage_iters=2000000,198,FAIL,3,156.1,5094656,1
