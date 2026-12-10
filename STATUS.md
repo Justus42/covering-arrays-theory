@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-09 (abends). Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-10. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -34,7 +34,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-Leiter ([Abnahme](docs/fernziel/R3_TQ_RESTMENGE_SCHRANKE_ABNAHME_CLAUDE.md)): `o(q)` braucht neue Methoden; ruhen lassen? Suchfall `q = 7` Zweistern `δ = 12`?
+- Korang-Leiter: Drei-Punkt-SDP trägt ([SDP-RESTMENGE](docs/fernziel/messung/SDP_RESTMENGE.md)): `M ≤ 23` statt 34 (`q = 7` FC, Zertifikat). Weiter `q = 9`/`11`? Suchfall `q = 7` Zweistern `δ = 12`?
 
 ## Verweise
 
