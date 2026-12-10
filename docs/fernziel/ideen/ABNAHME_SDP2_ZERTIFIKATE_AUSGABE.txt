@@ -1,0 +1,8 @@
+### zert_q7_fc_m3_scs.npz --q 7 (8s)
+{"q": 7, "lage": "FC", "floor": 23, "bound_float": 23.07663753801313, "bound_num": "457079897286119320486590184197", "bound_den": "19807040628566084398385987584", "sha256_daten": "eedfd425207857f24b537a2e5a8eb0a18ff366b470d3b1f5771901946b250179"}
+
+### zert_q8_fc_m3_frob_scs.npz --q 8 --frobenius (9s)
+{"q": 8, "lage": "FC", "floor": 32, "bound_float": 32.43469018286047, "bound_num": "160608806556717703183395131537", "bound_den": "4951760157141521099596496896", "sha256_daten": "45123eb4c67debbb74032bdbab9ab1dccfe899f51dcebe471814436df236a9f5"}
+
+### zert_q5_fc_m3_clarabel.npz --q 5 (1s)
+{"q": 5, "lage": "FC", "floor": 11, "bound_float": 11.466022466043032, "bound_num": "3633727565327453160405596660411", "bound_den": "316912650057057350374175801344", "sha256_daten": "5dac4583bc8ac3d0ce7732681387b0fad2953ea3c89eff320e4692b6f87e7778"}

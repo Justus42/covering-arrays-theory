@@ -68,24 +68,37 @@ def main():
     ap.add_argument("--eps", type=float, default=None)
     ap.add_argument("--extra", action="store_true")
     ap.add_argument("--zeuge", action="store_true", help="Zeugenpunkt prüfen (Gate 0)")
+    ap.add_argument("--nur-zeuge", dest="nur_zeuge", action="store_true", help="nach der Zeugenprüfung enden")
     ap.add_argument("--nur-m3", action="store_true", help="Ablation: nur M3, ohne M4")
     ap.add_argument("--out", default=None)
     ap.add_argument("--verbose", action="store_true")
     ap.add_argument("--zertifikat", action="store_true", help="gerundetes duales Zertifikat prüfen")
-    ap.add_argument("--npz", default=None, help="Primal- und Dualvektor speichern (für zertifikat.py)")
+    ap.add_argument("--npz", default=None, help="Primal-, Dualvektor und volle Dualmatrizen speichern")
+    ap.add_argument("--zertifikat-exakt", dest="zertifikat_exakt", action="store_true",
+                    help="exakt rationales Zertifikat (zertifikat_exakt.py, SDP-RESTMENGE-2)")
     ap.add_argument("--scs-ls", dest="indirect", default=None,
                     help="SCS linear_solver (qdldl, cpu_dense, cpu_indirect); Standard auto")
     ap.add_argument("--time-limit", type=float, default=1800)
+    ap.add_argument("--frobenius", action="store_true",
+                    help="Gruppe um den Frobenius erweitern (semilinear; nur wenn er Lambda erhält)")
+    ap.add_argument("--nur-schaetzung", dest="nur_schaetzung", action="store_true",
+                    help="nur Modell und Blöcke bauen, nnz(A) ausgeben, nicht lösen")
     a = ap.parse_args()
     t0 = time.time()
     geo = Geo(a.q, a.lage)
     npg, G = geo.stabilizer()
     P = geo.perms(G)
+    if a.frobenius:  # SDP-RESTMENGE-2: semilineare Gruppe G x| <sigma>, Elemente p o sigma^k
+        F = geo.frobenius_perms()
+        P = np.unique(np.concatenate([P[:, f] for f in F]), axis=0)
+        assert P.shape[0] == len(G) * F.shape[0]
     mod = Model(geo, P)
     log = dict(q=a.q, lage=a.lage, stufe=a.stufe, solver=a.solver, extra=a.extra, nur_m3=a.nur_m3,
+               frobenius=a.frobenius, G_gesamt=int(P.shape[0]),
                K=int(geo.inK.sum()), A=int(len(geo.A)), pstab=npg, G=len(G), ng=mod.ng, nT=mod.nT,
                host=platform.node(), cpus=os.cpu_count())
-    print(f"q={a.q} {a.lage}: #K={log['K']} #A={log['A']} |PStab|={npg} |G|={len(G)} ng={mod.ng} nT={mod.nT}", flush=True)
+    print(f"q={a.q} {a.lage}: #K={log['K']} #A={log['A']} |PStab|={npg} |G|={len(G)} |G gesamt|={P.shape[0]} "
+          f"ng={mod.ng} nT={mod.nT}", flush=True)
     rows, h = mod.linear(lp_fourier=True, extra=a.extra)
     c = mod.objective()
     blocks = []
@@ -100,6 +113,12 @@ def main():
             log["blocks"][nm] = dict(N=len(X), orbitals=norb, sizes=sizes, time=round(dt, 1))
             print(f"  {nm}: N={len(X)} Orbitale={norb} Blöcke={sizes} ({dt:.1f}s)", flush=True)
         print(f"  Reduktionsfehler (Eigenwerte) {log['red_err']:.2e}", flush=True)
+    if a.nur_schaetzung:
+        nnz = sum(b[2].nnz for b in blocks) + sum(len(r_[0]) for r_ in rows)
+        import resource
+        print(f"  nnz(A) = {nnz:.4g}; Spitzenspeicher Aufbau "
+              f"{resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2**20:.2f} GB", flush=True)
+        return
     if a.zeuge:
         x, graw, hit = mod.witness_point(ZEUGEN[(a.q, a.lage)])
         res = dict(obj=float(1 - c @ x))
@@ -123,6 +142,8 @@ def main():
                           g_off_A=float(graw[geo.inK & (np.arange(geo.n) != 0)].max()))
         log["zeuge"] = res
         print("  Zeuge:", json.dumps(res), flush=True)
+        if a.nur_zeuge:
+            return
     eps = a.eps if a.eps is not None else (1e-9 if a.solver == "clarabel" else 1e-7)
     r = S.solve(blocks, rows, h, c, solver=a.solver, eps=eps, time_limit=a.time_limit, indirect=a.indirect,
                 verbose=a.verbose)
@@ -140,21 +161,39 @@ def main():
     log["gsize"] = [int(v) for v in mod.gsize]
     print(f"  {a.stufe} {a.solver}: Wert {r['value']:.6f} (dual {r['dual_value']}) Status {r['status']} "
           f"t={r['time']:.1f}s lin_viol={r['lin_viol']:.1e} min_rel_eig={r['min_rel_eig']}", flush=True)
-    if a.zertifikat and a.stufe == "sdp":
+    Yfulls = []
+    if (a.zertifikat or a.zertifikat_exakt or a.npz) and a.stufe == "sdp":
         import zertifikat as Z
-        Yfulls, k = [], 1
+        k = 1
         for (nm, X, mat), phis in zip(mats, log["_phis"]):
             Ys = []
             for (Phi, nrm) in phis:
                 s_ = Phi.shape[1]
                 Ys.append(Z.svec_to_mat(r["dual"][k], s_)); k += 1
             Yfulls.append(Z.dual_full(len(X), phis, Ys))
+    if a.zertifikat and a.stufe == "sdp":
         cert = Z.certify(mod, rows, h, [m_ for _, _, m_ in mats], r["dual"][0], Yfulls)
         log["zertifikat"] = cert
         print("  Zertifikat:", json.dumps(cert), flush=True)
     log.pop("_phis", None)
     if a.npz:
-        np.savez_compressed(a.npz, x=xs, lam=r["dual"][0], **{f"Y{i}": z for i, z in enumerate(r["dual"][1:])})
+        # SDP-RESTMENGE-2: zusätzlich die vollen Dualmatrizen (Y_M3, ggf. Y_M4) für zertifikat_exakt.py
+        extra = {f"Yfull_{nm}": Yf for (nm, _, _), Yf in zip(mats, Yfulls)} if a.stufe == "sdp" else {}
+        np.savez_compressed(a.npz, x=xs, lam=r["dual"][0], q=a.q, lage=a.lage, nur_m3=a.nur_m3, frobenius=a.frobenius,
+                            value=r["value"], dual_value=np.nan if r["dual_value"] is None else r["dual_value"],
+                            **extra)
+        print(f"  npz: {a.npz}", flush=True)
+    if a.zertifikat_exakt and a.stufe == "sdp":
+        import zertifikat_exakt as ZE
+        t_ex = time.time()
+        cert = ZE.certify_exact(mod, [m_ for _, _, m_ in mats], r["dual"][0], Yfulls)
+        cert["zeit"] = round(time.time() - t_ex, 1)
+        log["zertifikat_exakt"] = cert
+        print("  Zertifikat exakt:", json.dumps(cert), flush=True)
+    import resource
+    log["maxrss_gb"] = round(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss / 2 ** 20, 2)
+    log["total_time_end"] = round(time.time() - t0, 1)
+    print(f"  Spitzenspeicher {log['maxrss_gb']} GB, Gesamtzeit {log['total_time_end']} s", flush=True)
     if a.out:
         with open(a.out, "a") as f:
             f.write(json.dumps(log) + "\n")

@@ -1,0 +1,4 @@
+q=9 FC: #K=3321 #A=3241 |PStab|=72 |G|=576 |G gesamt|=1152 ng=5 nT=779
+  M3: N=3241 Orbitale=9157 Blöcke=[90, 45, 24, 24, 21, 21, 14, 12, 12, 12, 10, 10, 10, 10, 10, 10, 10, 10, 7, 6, 6, 6, 6, 6, 6, 5, 3, 3, 3, 3, 2, 2] (26.0s)
+  Reduktionsfehler (Eigenwerte) 2.30e-14
+  Zeuge: {"obj": 27.0, "lin_viol": 0.0, "min_eig_blocks": -5.860283193280679e-12, "raw": {"sum_g": 27.0, "minEigM3": -7.007949290289588e-15, "minEigM4": -2.5196429209505167e-14, "T_le_g": true, "g_off_A": 0.0}}
