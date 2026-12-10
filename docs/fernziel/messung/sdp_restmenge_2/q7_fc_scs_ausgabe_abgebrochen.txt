@@ -1,0 +1,23 @@
+q=7 FC: #K=1261 #A=1141 |PStab|=6 |G|=36 ng=33 nT=2854
+  M3: N=1141 Orbitale=36187 Blöcke=[66, 66, 64, 64, 64, 64, 64, 64, 62, 62, 62, 62, 62, 62, 62, 62, 34, 33, 31, 31] (7.2s)
+  Reduktionsfehler (Eigenwerte) 5.63e-15
+------------------------------------------------------------------
+	       SCS v3.3.2 - Splitting Conic Solver
+	(c) Brendan O'Donoghue, Stanford University, 2012
+------------------------------------------------------------------
+problem:  variables n: 2887, constraints m: 46153
+cones: 	  l: linear vars: 11479
+	  s: psd vars: 34674, ssize: 20
+settings: eps_abs: 1.0e-06, eps_rel: 1.0e-06, eps_infeas: 1.0e-07
+	  alpha: 1.50, scale: 1.00e-01, adaptive_scale: 1
+	  max_iters: 200000, normalize: 1, rho_x: 1.00e-06
+	  acceleration_lookback: 10, acceleration_interval: 5
+	  time_limit_secs: 3.00e+03
+lin-sys:  dense-direct-cholesky
+	  nnz(A): 100136297, nnz(P): 0
+------------------------------------------------------------------
+ iter | pri res | dua res |   gap   |   obj   |  scale  | time (s)
+------------------------------------------------------------------
+     0| 1.32e+01  3.20e+01  1.33e+02 -8.65e+01  1.00e-01  3.72e+01 
+   250| 2.48e-03  1.35e-01  5.00e-02 -2.24e+01  1.00e-01  1.35e+02 
+   500| 3.43e-04  1.69e-02  4.19e-03 -2.21e+01  1.09e-02  2.29e+02 
