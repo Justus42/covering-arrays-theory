@@ -33,7 +33,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-Leiter: Drei-Punkt-SDP trägt ([Abnahme](docs/fernziel/R3_TQ_SDP_RESTMENGE_ABNAHME_CLAUDE.md)): `M ≤ 23` statt 34 (`q = 7` FC); SDP `≈ 0,47 q²`. Analytischer Dual? [`EXAKT-KLEIN`](docs/fernziel/messung/EXAKT_KLEIN.md): `(2,8,4)` offen (0/21), `m_3(3)` 3 Fälle offen; weiter?
+- Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). Analyt. Dual? Fable K2-INSELN läuft. EXAKT-KLEIN: `(2,8,4)` offen, `m_3(3)` 3 Fälle offen.
 
 ## Verweise
 

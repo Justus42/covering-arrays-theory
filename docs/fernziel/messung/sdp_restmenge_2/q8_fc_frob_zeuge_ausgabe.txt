@@ -1,0 +1,4 @@
+q=8 FC: #K=2129 #A=1968 |PStab|=7 |G|=49 |G gesamt|=147 ng=17 nT=2108
+  M3: N=1968 Orbitale=26374 Blöcke=[82, 80, 80, 80, 80, 80, 80, 80, 24, 18] (7.2s)
+  Reduktionsfehler (Eigenwerte) 6.68e-15
+  Zeuge: {"obj": 16.0, "lin_viol": 0.0, "min_eig_blocks": -1.5146715497657214e-13, "raw": {"sum_g": 16.0, "minEigM3": -1.698703320414642e-15, "minEigM4": -1.0659914194801012e-14, "T_le_g": true, "g_off_A": 0.0}}

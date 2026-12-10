@@ -1,0 +1,38 @@
+q=9 FC: #K=3321 #A=3241 |PStab|=72 |G|=576 |G gesamt|=1152 ng=5 nT=779
+  M3: N=3241 Orbitale=9157 Blöcke=[90, 45, 24, 24, 21, 21, 14, 12, 12, 12, 10, 10, 10, 10, 10, 10, 10, 10, 7, 6, 6, 6, 6, 6, 6, 5, 3, 3, 3, 3, 2, 2] (28.3s)
+  Reduktionsfehler (Eigenwerte) 2.30e-14
+------------------------------------------------------------------
+	       SCS v3.3.2 - Splitting Conic Solver
+	(c) Brendan O'Donoghue, Stanford University, 2012
+------------------------------------------------------------------
+problem:  variables n: 784, constraints m: 10466
+cones: 	  l: linear vars: 3296
+	  s: psd vars: 7170, ssize: 32
+settings: eps_abs: 1.0e-07, eps_rel: 1.0e-07, eps_infeas: 1.0e-07
+	  alpha: 1.50, scale: 1.00e-01, adaptive_scale: 1
+	  max_iters: 200000, normalize: 1, rho_x: 1.00e-06
+	  acceleration_lookback: 10, acceleration_interval: 5
+	  time_limit_secs: 1.80e+03
+lin-sys:  dense-direct-cholesky
+	  nnz(A): 5627291, nnz(P): 0
+------------------------------------------------------------------
+ iter | pri res | dua res |   gap   |   obj   |  scale  | time (s)
+------------------------------------------------------------------
+     0| 1.43e+01  5.62e+02  2.34e+02 -1.68e+02  1.00e-01  1.48e+00 
+   250| 5.23e-04  1.17e+00  1.37e-03 -2.60e+01  1.27e+00  6.27e+00 
+   500| 8.90e-05  2.89e-01  2.37e-04 -2.60e+01  3.78e-01  1.10e+01 
+   750| 9.05e-06  4.20e-02  9.86e-06 -2.60e+01  7.59e-02  1.64e+01 
+   875| 1.16e-08  1.07e-04  2.30e-08 -2.60e+01  7.59e-02  1.84e+01 
+------------------------------------------------------------------
+status:  solved
+timings: total: 1.84e+01s = setup: 1.43e+00s + solve: 1.70e+01s
+	 lin-sys: 9.47e+00s, cones: 3.19e+00s, accel: 3.29e-02s
+------------------------------------------------------------------
+objective = -26.000000
+------------------------------------------------------------------
+  M4 am M3-Optimum: kleinster Eigenwert -1.461e-10 (größter 2.689e+01)
+  sdp scs: Wert 27.000000 (dual 27.000000020772177) Status solved t=18.5s lin_viol=-1.1e-11 min_rel_eig=-2.215488076214915e-10
+  Zertifikat: {"bound": 27.000561537789817, "floor": 27, "lam_h": 25.776353046003198, "YC": 0.22364697476904677, "sum_pos_r": 0.0005615170056961145, "max_abs_r": 0.00010708809550122122, "err_total": 4.8118449709405087e-11, "blocks": [{"N": 3241, "min_eig_dual": -8.526692954357765e-14, "max_eig_dual": 1.547663179204607}]}
+  npz: /tmp/claude-0/s/806433228072/scratchpad/runs/q9_fc_m3_frob_scs.npz
+  Zertifikat exakt: {"bound_float": 27.000561531767854, "floor": 27, "bound_num": "273818224257958079396364560210539", "bound_den": "10141204801825835211973625643008", "lam_h": 25.776353045999713, "YC": 0.22364697476904677, "sum_pos_r": 0.0005615109990934568, "n_pos_r": 398, "max_abs_r": 0.00010708809530802646, "t_lambda": 40, "lam_nonzero": 15, "blocks": [{"min_eig_dual": -8.526692954357765e-14, "max_eig_dual": 1.547663179204607, "rank": 1629, "w": 22, "limbs": 3, "stichprobe": 3541, "abw_float": 6.892264536872972e-13, "s": 52, "N": 3241}], "sha256_daten": "65a161a92798547dcb1f40804f1858754f56e23f404a75a51f14ec7a82937dc3", "zeit": 7.5}
+  Spitzenspeicher 4.54 GB, Gesamtzeit 127.3 s
