@@ -1,0 +1,2 @@
+cube_idx,step_idx,total_steps,case_label,encoding,cnf_sha256,cnf_vars,cnf_clauses,status,cadical_rc,drat_trim_rc,drat_trim_line,drat_sha256,drat_bytes,solve_sec,drat_sec,timeout_sec
+1403,17,35,01_01_12+Stab324,stab324,40d7320cbb717f20c758c156f06601361fdd768d87ded34ac63b85a712a09942,3357,6878,UNSAT_DRAT_VERIFIED,20,0,s VERIFIED,ba5d23ac176c10396640c5d472c278805df76241a2341c6e5c57a881c9bc20d1,61525285,19.390,15.883,300

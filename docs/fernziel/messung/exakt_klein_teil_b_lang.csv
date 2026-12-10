@@ -1,0 +1,5 @@
+N,k,v,V0,V1,encoding,cnf_sha256,vars,clauses,status,cadical_rc,drat_trim_rc,drat_trim_line,drat_sha256,drat_bytes,solve_sec,drat_sec,timeout_sec
+21,8,4,6-6-5-4,6-5-5-5,v2,7c0a1fc8c3583b2972c5249978edb21fee37cec43ff2ceca6d62fb01b77aa5fc,19682,58872,UNKNOWN,0,-1,cadical_rc=0,,0,3600.011,0.000,3600
+21,8,4,6-5-5-5,6-5-5-5,v2,5ddb119bb0ac2ed9b439366510e5de222480a67773851f291e84dbffabc25c41,19437,57962,UNKNOWN,0,-1,cadical_rc=0,,0,3600.020,0.000,3600
+21,8,4,9-4-4-4,9-4-4-4,v2,b3441e9c59accf50e1465007ea744d1c00a524dc54320f3211df86c39efab317,20375,60769,UNKNOWN,0,-1,cadical_rc=0,,0,3300.014,0.000,3300
+21,8,4,6-5-5-5,6-5-5-5,v1,400de0c4c0a1675f230492a58f74e9a17588f4ec2d18fd139e7b7f53f9942dde,18093,55190,UNKNOWN,0,-1,cadical_rc=0,,0,3300.017,0.000,3300
