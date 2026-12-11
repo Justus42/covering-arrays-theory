@@ -112,3 +112,16 @@ Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vo
 **Strukturbefund (für das Manuskript):** Alle Größen zweiter Ordnung (Diskrepanz `D`, `Ψ`, `Φ`, `Q`, `P₂`, Paarmomente) sind als Hebel für KV-H ausgeschlossen. Sie können bei minimalen `T` im Fenster von der Ordnung `qb` sein (Nr. 48, 53), während `h = s` klein bleibt. Ein Beweis von KV-H muss die Größe erster Ordnung `h` bzw. `E = Σ(N−1)₊` direkt kontrollieren. Die beiden bekannten minimalen Familien trennen die Phänomene: Die Schnitt-Reparatur hat Löcher ohne schwere Flächen (`h = (q−2)s`), die Sternersetzung schwere Flächen ohne Löcher (`h = s`).
 
 **Stand Abbruchkriterium §4.4:** Alle Angriffe auf KV-H sind ohne Erfolg (Stabilität, Split-LP, MDS-Nähe, KV-Q-min). Es gibt kein Gegenmodell; alle drei bekannten minimalen Familien haben `h = O(q·s)`. Empfehlung: **parken**. Die Ordnungsfrage ist auf KV-H reduziert, und KV-H ist eine präzise, gut gestützte Vermutung erster Ordnung mit dokumentierten Barrieren. Nicht verfolgt: Weg 4 (alle `q` Farben gemeinsam, Lemma Z ohne KV-H).
+
+## 11. Nachtrag 11.12. 10:40 (Fable Weg 4)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 55 | Lemma F (exakte Fehlfarbenbilanz `Σ_a h_a = Σ_y R(y) − q²d`), Lemma W1 (`Σ_a h_a^{(i)} = n₀ + n₁^{(i)}`, über `i` summiert = K3′), Lemma W2 (Leergeraden-Identität ohne `K = 0`) | [Fable Weg 4](claude/R3_TQ_WEG4_FABLE.md) §§1–2 | offen | C |
+| 56 | Robuster Bush über alle Farben gibt nur `d ≥ (2 − o(1))·B/q²` (< Satz O); Mittelung mit KV1 höchstens Konstante 1 | Fable §3 | offen | C |
+| 57 | Vermutungskette **KV-H ⇒ KV-U ⇒ KV-L ⇒ Z ⟺ Z-D** (Folgerungen bewiesen, Aussagen offen); exakter Spezialfall Z-T | Fable §4 | offen | C |
+| 58 | Z-T im periodischen Rang-4-Fall mit komplanaren Spaltenpunkten: `s ≥ (1 − 1/q)·b` (Jamison / Brouwer–Schrijver) | Fable §4.2 | offen | Skizze |
+
+**Lesart.** Weg 4 endet wie die Wege 1–3 an einer exakten Identität. Nimmt man alle Farben zusammen, ist man wieder bei `S` und K3′. Neu und brauchbar ist die Vermutungskette. KV-L ist schwächer als KV-H, betrifft ein einzelnes Objekt (eine Farbklasse in einem fast lateinischen Hyperwürfel) und benutzt genau die Zusatzinformation der Mehrfarbigkeit. Nr. 58 deutet an, dass die Kosten in der lateinischen Hülle sogar von der Ordnung `b` statt `b/q²` sein könnten.
+
+**Entscheidung (Empfehlung Claude): parken.** Abschlussvermutungen fürs Manuskript: KV-H und, schwächer, KV-L. Optionale kostenlose Abrundung über ChatGPT: Gegenlese der Lemmata F, W1, W2 und der Kette ([Auftrag](AUFTRAG_CHATGPT_GEGENLESE_WEG4.md)); Z-T exakt für `q = 3, 4` ([Auftrag](AUFTRAG_CHATGPT_ZT_EXAKT.md)).
