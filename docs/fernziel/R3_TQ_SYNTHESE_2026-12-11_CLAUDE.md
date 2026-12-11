@@ -100,3 +100,15 @@ Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vo
 | 51 | Schnitt-Reparatur `q = 5`: `D(T) = b/q²` exakt, Zertifikat über Konfliktmatching (75 disjunkte Abstand-2-Paare) | MDS-Nähe §2.2 | Code | B-r |
 
 **Stand:** Das Split-LP-Gate ist negativ und erledigt; jede Methode über Abstandsverteilungen scheidet für KV-H aus. Weg 3 wird geparkt: Es gibt keine Literatur, und die `q = 3`-Daten sprechen eher gegen eine allgemeine MDS-Nähe. Das ist allerdings nur ein Hinweis, denn das Fenster bei `q = 3` ist winzig. Offen ist nur noch Weg 2 (Fable, läuft). Bringt er keinen Beweis von KV-Q für minimale `T`, wird geparkt.
+
+## 10. Nachtrag 11.12. 10:10 (Fable Weg 2)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 52 | Satz A (Sternersetzung): Für jedes `R ⊆ C⁰ = {c ∈ C : c_∞ = 0}` ist `T_R = (C∖R) ∪ {c + e_t : c ∈ R, t ∈ F_q}` lochfrei, inklusionsminimal, `s = h = (q−1)|R|` | [Fable](claude/R3_TQ_KVQ_MIN_FABLE.md) §2 | Claude: Überdeckung, Löcher `c + u·e_∞`, Privatheit der Punkte mit `c_∞ ≠ 0` nachvollzogen; ChatGPT offen | C (B nach Gegenlese) |
+| 53 | Satz B: minimale Familie im Fenster `C₀ = 1` mit `Q/(qb) → 1/2`, `P₁ = 0`, `m_F = q−2` auf `binom(q−2,2)·b/q³` Flächen; Korollar für alle `C₀` | Fable §§3–4 | offen (zwei Zählwege bei Fable; Prüfwerte §6) | C |
+| 54 | **KV-Q ist auch für inklusionsminimale `T` falsch.** Weg 2 geschlossen. | Fable §5 | hängt an 53 | C |
+
+**Strukturbefund (für das Manuskript):** Alle Größen zweiter Ordnung (Diskrepanz `D`, `Ψ`, `Φ`, `Q`, `P₂`, Paarmomente) sind als Hebel für KV-H ausgeschlossen. Sie können bei minimalen `T` im Fenster von der Ordnung `qb` sein (Nr. 48, 53), während `h = s` klein bleibt. Ein Beweis von KV-H muss die Größe erster Ordnung `h` bzw. `E = Σ(N−1)₊` direkt kontrollieren. Die beiden bekannten minimalen Familien trennen die Phänomene: Die Schnitt-Reparatur hat Löcher ohne schwere Flächen (`h = (q−2)s`), die Sternersetzung schwere Flächen ohne Löcher (`h = s`).
+
+**Stand Abbruchkriterium §4.4:** Alle Angriffe auf KV-H sind ohne Erfolg (Stabilität, Split-LP, MDS-Nähe, KV-Q-min). Es gibt kein Gegenmodell; alle drei bekannten minimalen Familien haben `h = O(q·s)`. Empfehlung: **parken**. Die Ordnungsfrage ist auf KV-H reduziert, und KV-H ist eine präzise, gut gestützte Vermutung erster Ordnung mit dokumentierten Barrieren. Nicht verfolgt: Weg 4 (alle `q` Farben gemeinsam, Lemma Z ohne KV-H).
