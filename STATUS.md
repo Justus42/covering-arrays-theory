@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-10. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-11. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`. Satz O: `3,01` ab `q ≥ 48559`. `ω` ⇔ Lemma Z. (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L: (R) leer für `q ≥ 4`; Satz F: geradeneinfaches Lemma Z ⇔ Fenster leer (`T̄ = O(1)`, `m̃ = Ω(q)`, `n₀ = O(q^{q+1})`). Offen: Fenster, Bereich unter (R), nicht geradeneinfache Arrays; (i) `δL ≥ 1`, (iii) `√q ≲ L < q/2`. [Übergabe](docs/UEBERGABE_R3R4_2026-12-11.md).
+- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`. Satz O: `3,01` ab `q ≥ 48559`. `ω` ⇔ Lemma Z. (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L: (R) leer für `q ≥ 4`; Satz F: geradeneinfaches Lemma Z ⇔ Fenster leer (`T̄ = O(1)`, `m̃ = Ω(q)`, `n₀ = O(q^{q+1})`). Offen: Fenster, (R), nicht geradeneinfache Arrays. Z-T: Satz H (Rang 4/5), `F₄`-Hülle 8–24, Nr. 58 leer ([Abnahme](docs/fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md)).
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?

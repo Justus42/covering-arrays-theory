@@ -162,3 +162,4 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-10 | `N0-MECHANISMUS` | Fable `claude:msgbatch_01VoUm6dmkHLFKfg49GzhLMH` (~2,01 US-$), Lemma E und (R) | C1^w, E in 𝔓^rob, Satz L: (R) leer für q ≥ 4 | B | [Lieferung](fernziel/claude/R3_TQ_N0_MECHANISMUS_FABLE.md)
 2026-12-10 | `LEMMA-E-MESSUNG` | ChatGPT, echte Arrays bei ca-tools 0030f9b | q = 4 (340), q = 5 (4250) außerhalb 𝔓^rob | Messung | [Lieferung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md)
 2026-12-10 | `GERADENEINFACH` | Fable `claude:msgbatch_01UPz6Y5P8GDnv6LCgqyR5i6` (~1,81 US-$), Lemma Z | C1\*, B\*, E\*, L\*, L\*.b, P, F, D1; D2 nach Reparatur in Maximum-Fassung | B; D2 B nach Reparatur | [Lieferung](fernziel/claude/R3_TQ_GERADENEINFACH_FABLE.md)
+2026-12-11 | `ZT-STOERUNG` | ChatGPT, Z-T unter Störung q=3 (MILP), q=4 (Heuristik, P ⊆ F₄-Hülle) | q=3: s=4 bis m≤2, s=3 bei m=6,9; F₄-Hülle s ≤ 24 | Messung | [Lieferung](fernziel/R3_TQ_ZT_STOERUNG_CHATGPT.md)
