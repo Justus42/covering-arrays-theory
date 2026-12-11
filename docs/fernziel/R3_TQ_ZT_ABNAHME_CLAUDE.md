@@ -163,3 +163,19 @@ Lieferung: [Gegenlese](R3_TQ_GEGENLESE_DICHOTOMIE_CHATGPT.md) (ChatGPT, Lesestan
 | 85 | offen. Messung (25 Lagen, `q = 7–13`, `N = 2, 4, 8`): `J₂` trifft je nach Lage alle bis eine Richtung (Momentkurve `q = 13`: 1 von 91); ab `J₄` fast immer volle Unterstützung. Bei kleinem `q` liegt `N` aber nahe am Mittel `μ ≈ q/2`, also keine Aussage über die Asymptotik; Energie nicht messbar ohne `W` | Messung |
 
 **Stand Rang 7:** Werkzeuge (Lemma S, Satz G, Satz M, Satz R), billige Klassen und notwendige Bedingungen sind abgenommen. Offen bleibt allein Nr. 85: ob bei wachsendem `q` die Kollisionen fast injektiver Formen über `Θ(q²)` Richtungen streuen können.
+
+## Nachtrag 9, 11.12. 23:30 (Rang 7 wandernde Kollisionen, Fable)
+
+Lieferung: [Rang 7 Kollisionen](claude/R3_TQ_RANG7_KOLLISIONEN_FABLE.md) (Fable, Erstlauf `claude:msgbatch_01TidaPqGr8NrqZM9VY6vNAD` ohne Text bei Tokengrenze, ~2,94 $; Fortsetzung `claude:msgbatch_01D3EMATDBh72TJV1prqVjWh`, ~1,12 $). Auftrag bewusst offen gestellt. Gelesen: Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 86 | Schattenungleichung `Σ_{f∈U^⊥} X ≥ q^{−(u−1)} Σ_{f∈v^⊥} X` für jeden Unterraum `U ∋ v`, jeder Rang | C |
+| 87 | Satz O: im Fenster muss Energie auf Formen mit überdurchschnittlich vielen annullierten Richtungen liegen (`q ≥ 8C₀²`) | C |
+| 88 | Satz A: mindestens `q²/(8C₀)` Richtungen tragen Mengen `Λ_v` fast injektiver Formen der Größe `Θ(q³)` mit fast maximaler additiver Energie (`≥ q⁹/(256C₀⁷)`); höchstens `32C₀³q^{3/2}` solche Richtungen in einem Vierraum | C |
+| 89 | σ-Regel für Formen mit genau einer Kollision, Lemma J2, Satz Q (`q` ungerade, Rangbedingung ⇒ `δ ≥ (4−o(1))q³`, nur Konstante) | C |
+| 90 | Hankel-Ansatz (Potenzsummen) in der vorgeschlagenen Form falsch (Momentkurve) | C |
+| 91 | Modellsatz: Überschuss je Richtung exakt auf einem affinen Dreiraum ist unmöglich | C (Modell), Übertragung Skizze |
+| 85 | offen; enger gefasst: fehlt der robuste Schritt „hohe additive Energie ⇒ Dreiraum-Struktur“ in allen Charakteristiken | offen |
+
+**Lesart:** Rang 7 ist nicht geschlossen, aber auf ein Problem der additiven Kombinatorik zurückgeführt: Mengen fast maximaler additiver Energie müssen strukturiert sein (Balog–Szemerédi–Gowers, Freiman-Typ-Sätze). Ob die bekannten inversen Sätze (mit Verlusten, die nur von `C₀` abhängen) die Struktur liefern, die der Modellsatz braucht, ist die nächste Frage. Gegenlese der Nr. 86–91 durch ChatGPT steht aus.
