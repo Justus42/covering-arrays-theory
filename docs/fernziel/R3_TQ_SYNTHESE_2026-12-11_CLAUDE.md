@@ -87,3 +87,16 @@ Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vo
 **Folgerung:** Jeder Beweis von KV-H muss die Minimalität wesentlich benutzen. Distanz- und Momentenschranken für beliebige `T` reichen nicht. Danach parallel:
 - **Weg 2 (Fable):** `Q = o(qb)` für minimale `T` ⇒ KV-H über Lemma N. [Auftrag](AUFTRAG_FABLE_KVQ_MIN.md)
 - **Weg 3 (ChatGPT):** Nähe zu einem MDS-Code, gemessen an fehlenden Codepunkten `|C \ T|` (nicht `|T Δ C|`). Wegen `h ≤ q²|C \ T|` genügt `|C \ T| = o(b/q)`. [Auftrag](AUFTRAG_CHATGPT_MDS_NAEHE.md)
+
+## 9. Nachtrag 11.12. 09:55 (Split-LP, MDS-Nähe)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 46 | Lemma II.3 (Kang–Xiong) gilt ohne Linearität und für jedes ganzzahlige `q ≥ 2` (zyklische Charaktere) | [Split-LP](R3_TQ_SPLIT_LP_CHATGPT.md) §0 | — | C (nur gebraucht, falls später verwendet) |
+| 47 | Blockverfeinerung bringt bei koordinatensymmetrischen Nebenbedingungen exakt keinen Gewinn (Symmetrisierung über `S_n` einer konvexen LP); Einzel-Fourierschranke ändert das Optimum nicht; LP-Maximum = Flächenkapazitätsschranke | Split-LP §§1.3, 2 | Claude (Symmetrisierungsargument nachvollzogen) | B; rationale LP-Zertifikate B-r |
+| 48 | Paarmoment `qP₁ + 2P₂` ist für beliebige lochfreie `T` im Fenster `Θ(q²b)` (Hamming ∪ Teilwürfel + Auffüllung; obere Schranke `2J·L_q(s)`) | Split-LP §4 | bestätigt Dot (Nr. 45) | B |
+| 49 | Literatur: kein Stabilitätssatz für fast-OA vom Index 1 ohne Linearität (Martínez u. a. 2406.19516, Potapov 2109.14962, Excess-Coverage-Arrays geprüft) | [MDS-Nähe](R3_TQ_MDS_NAEHE_CHATGPT.md) §1 | — | Literaturbefund, nicht erschöpfend |
+| 50 | `q = 3`: Alle 72 perfekten Codes aufgezählt (zwei Wege). Minimale Zeugen verfehlen jeden perfekten Code um 4–7 von 9 Punkten (`s = 2`: `D = 4 > b/q`) | MDS-Nähe §2.1 | Code, doppelte Aufzählung | B-r; nur `q = 3` |
+| 51 | Schnitt-Reparatur `q = 5`: `D(T) = b/q²` exakt, Zertifikat über Konfliktmatching (75 disjunkte Abstand-2-Paare) | MDS-Nähe §2.2 | Code | B-r |
+
+**Stand:** Das Split-LP-Gate ist negativ und erledigt; jede Methode über Abstandsverteilungen scheidet für KV-H aus. Weg 3 wird geparkt: Es gibt keine Literatur, und die `q = 3`-Daten sprechen eher gegen eine allgemeine MDS-Nähe. Das ist allerdings nur ein Hinweis, denn das Fenster bei `q = 3` ist winzig. Offen ist nur noch Weg 2 (Fable, läuft). Bringt er keinen Beweis von KV-Q für minimale `T`, wird geparkt.
