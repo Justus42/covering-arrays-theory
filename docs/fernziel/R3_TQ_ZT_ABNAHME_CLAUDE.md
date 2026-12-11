@@ -103,3 +103,17 @@ Lieferungen: [Gegenlese FT-R](R3_TQ_GEGENLESE_FTR_CHATGPT.md) (ChatGPT, Lesestan
 - FT-R ist abgenommen: Im Fenster (Rang 5/6) müssen Ausreißer außerhalb der linearen Hülle zahlreich und additiv stark strukturiert sein.
 - Rang 7: Die Gegenlage des Zählwegs ist selbst weit vom Fenster entfernt. Die Werkzeuge aus Nr. 77 machen Rang 7 zu einer Frage über die Lage der „seltenen“ Richtungen (Nr. 79). Gegenlese von Nr. 76/77 durch ChatGPT steht aus.
 - Nr. 78 ist die erste Z-T-artige Schranke für **alle** additiven Hüllen, aber nur mit Konstante 2, nicht `ω`.
+
+## Nachtrag 5, 11.12. 17:55 (Gegenlese Rang 7 gewichtet)
+
+Lieferung: [Gegenlese](R3_TQ_GEGENLESE_RANG7G_CHATGPT.md) (ChatGPT, Lesestand `def31a6`). Gelesen vollständig ohne Anhang-Code.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| 76 | richtig in der Schranke `δ ≥ (q−1)q⁵/(4q²−7q+5) > q⁴/4`. **Präzisierung:** Nicht alle seltenen Frequenzen annullieren nur die `3q−3` Außenrichtungen (Gegenbeispiel `q = 8`, `f = (0,1,1,2,4,6)`, `m = 1`, annulliert nur `e₁`). Richtig: Die Frequenzen in `G` (keine Kernrichtung annulliert) annullieren ausschließlich die `3q−3` Außenrichtungen; die Energiebilanz behandelt `G` und `G^c` getrennt. | C → **B** |
+| 77 | Lemma S (mit Wegfall von „+1“ ab `u = 3`) und Satz G richtig. Satz G gilt für jedes `h`; eine günstige Überdeckung bei wachsendem `h` muss eigens gezeigt werden. | C → **B** |
+| 77a | `F₂`-verdrehte Lage (`q = 2^e ≥ 8`): Zählweg scheitert ebenfalls (`q·P(m < 2) ≥ (q−1)/(8q)`), trotzdem `δ ≥ (q−1)q⁴/(2q+2√q+8)` | **B** |
+| 79 | Notwendige Bedingung richtig: im Fenster `\|D_h\| > (3/4 − 1/q)q²/C₀` für `h = 2C₀`, und `P(m < h) > (3/4 − 1/q)/(C₀²q)`. Rang 7 allgemein offen. | **B** (notwendige Bedingung) |
+| – | Momentkurve | Skizze, C |
+
+**Stand Z-T am Abend des 11.12.:** periodisch Rang 4–6 bewiesen (H, FT), robust in Rang 5/6 (FT-R), jede lineare Hülle `s ≥ 2b/(q²+q)` (Nr. 78). Rang 7: Werkzeuge (Lemma S, Satz G) und eine notwendige Bedingung abgenommen; zwei Prüflagen (Nr. 73, `F₂`-verdreht) liegen weit außerhalb des Fensters. Offen ist die gewichtete Überdeckung für beliebige Lagen.
