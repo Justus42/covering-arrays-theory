@@ -75,3 +75,58 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 | 44 | `q = 4`-MILP in 12 s ohne Ergebnis | Gegenmodell §1.3 | — | keine Aussage |
 
 **Stand Abbruchkriterium §4.4:** Ein Gegenmodell wurde nicht gefunden, und alle Befunde (Rang 4, Teilwürfel, Schnitt-Reparatur, `q = 3`) liegen weit unter `q³s`. KV-H ist damit eine gut gestützte, offene Abschlussvermutung. Der Stabilitätsangriff (Tiling) ist gescheitert. Letzter Beweisversuch mit neuem Werkzeug: blockverfeinerte Delsarte-Positivität ([Auftrag](AUFTRAG_CHATGPT_SPLIT_LP.md)). Bringt er keinen Gewinn, wird geparkt.
+
+## 8. Nachtrag 11.12. 09:50 (Dot zum Split-LP; Wege 2 und 3)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 45 | Das Ziel des Split-LP-Auftrags (`qP₁ + 2P₂ = o(qb)`) ist durch Hamming ∪ Teilwürfel analytisch unerreichbar: `P₂ ≳ (b/q²)·binom(q−3,2)(q−1)² = Θ(q²b)`, die Menge erfüllt alle LP-Bedingungen. Eine LP über Abstandsverteilungen sieht die Minimalität nicht. | Dot (ChatGPT) | Claude (Zählung nachvollzogen) | B; Fehler im Auftragszuschnitt (Claude), gleiche Falle wie KV-Q |
+
+Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vorab als „kein Gewinn“.
+
+**Folgerung:** Jeder Beweis von KV-H muss die Minimalität wesentlich benutzen. Distanz- und Momentenschranken für beliebige `T` reichen nicht. Danach parallel:
+- **Weg 2 (Fable):** `Q = o(qb)` für minimale `T` ⇒ KV-H über Lemma N. [Auftrag](AUFTRAG_FABLE_KVQ_MIN.md)
+- **Weg 3 (ChatGPT):** Nähe zu einem MDS-Code, gemessen an fehlenden Codepunkten `|C \ T|` (nicht `|T Δ C|`). Wegen `h ≤ q²|C \ T|` genügt `|C \ T| = o(b/q)`. [Auftrag](AUFTRAG_CHATGPT_MDS_NAEHE.md)
+
+## 9. Nachtrag 11.12. 09:55 (Split-LP, MDS-Nähe)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 46 | Lemma II.3 (Kang–Xiong) gilt ohne Linearität und für jedes ganzzahlige `q ≥ 2` (zyklische Charaktere) | [Split-LP](R3_TQ_SPLIT_LP_CHATGPT.md) §0 | — | C (nur gebraucht, falls später verwendet) |
+| 47 | Blockverfeinerung bringt bei koordinatensymmetrischen Nebenbedingungen exakt keinen Gewinn (Symmetrisierung über `S_n` einer konvexen LP); Einzel-Fourierschranke ändert das Optimum nicht; LP-Maximum = Flächenkapazitätsschranke | Split-LP §§1.3, 2 | Claude (Symmetrisierungsargument nachvollzogen) | B; rationale LP-Zertifikate B-r |
+| 48 | Paarmoment `qP₁ + 2P₂` ist für beliebige lochfreie `T` im Fenster `Θ(q²b)` (Hamming ∪ Teilwürfel + Auffüllung; obere Schranke `2J·L_q(s)`) | Split-LP §4 | bestätigt Dot (Nr. 45) | B |
+| 49 | Literatur: kein Stabilitätssatz für fast-OA vom Index 1 ohne Linearität (Martínez u. a. 2406.19516, Potapov 2109.14962, Excess-Coverage-Arrays geprüft) | [MDS-Nähe](R3_TQ_MDS_NAEHE_CHATGPT.md) §1 | — | Literaturbefund, nicht erschöpfend |
+| 50 | `q = 3`: Alle 72 perfekten Codes aufgezählt (zwei Wege). Minimale Zeugen verfehlen jeden perfekten Code um 4–7 von 9 Punkten (`s = 2`: `D = 4 > b/q`) | MDS-Nähe §2.1 | Code, doppelte Aufzählung | B-r; nur `q = 3` |
+| 51 | Schnitt-Reparatur `q = 5`: `D(T) = b/q²` exakt, Zertifikat über Konfliktmatching (75 disjunkte Abstand-2-Paare) | MDS-Nähe §2.2 | Code | B-r |
+
+**Stand:** Das Split-LP-Gate ist negativ und erledigt; jede Methode über Abstandsverteilungen scheidet für KV-H aus. Weg 3 wird geparkt: Es gibt keine Literatur, und die `q = 3`-Daten sprechen eher gegen eine allgemeine MDS-Nähe. Das ist allerdings nur ein Hinweis, denn das Fenster bei `q = 3` ist winzig. Offen ist nur noch Weg 2 (Fable, läuft). Bringt er keinen Beweis von KV-Q für minimale `T`, wird geparkt.
+
+## 10. Nachtrag 11.12. 10:10 (Fable Weg 2)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 52 | Satz A (Sternersetzung): Für jedes `R ⊆ C⁰ = {c ∈ C : c_∞ = 0}` ist `T_R = (C∖R) ∪ {c + e_t : c ∈ R, t ∈ F_q}` lochfrei, inklusionsminimal, `s = h = (q−1)|R|` | [Fable](claude/R3_TQ_KVQ_MIN_FABLE.md) §2 | Claude: Überdeckung, Löcher `c + u·e_∞`, Privatheit der Punkte mit `c_∞ ≠ 0` nachvollzogen; [ChatGPT](R3_TQ_GEGENLESE_KVQ_MIN_CHATGPT.md) alle Stellen B, Code exakt | B |
+| 53 | Satz B: minimale Familie im Fenster `C₀ = 1` mit `Q/(qb) → 1/2`, `P₁ = 0`, `m_F = q−2` auf `binom(q−2,2)·b/q³` Flächen; Korollar für alle `C₀` | Fable §§3–4 | ChatGPT: B, Prüfwerte `q = 4, 5, 7` exakt; Wortlaut bei `q = 4` (Flächentypen fallen zusammen) und Verlustidentität §7 (nur über `M(x) ≥ 1`) redaktionell korrigiert | B |
+| 54 | **KV-Q ist auch für inklusionsminimale `T` falsch.** Weg 2 geschlossen. | Fable §5 | ChatGPT | B |
+
+**Strukturbefund (für das Manuskript):** Alle Größen zweiter Ordnung (Diskrepanz `D`, `Ψ`, `Φ`, `Q`, `P₂`, Paarmomente) sind als Hebel für KV-H ausgeschlossen. Sie können bei minimalen `T` im Fenster von der Ordnung `qb` sein (Nr. 48, 53), während `h = s` klein bleibt. Ein Beweis von KV-H muss die Größe erster Ordnung `h` bzw. `E = Σ(N−1)₊` direkt kontrollieren. Die beiden bekannten minimalen Familien trennen die Phänomene: Die Schnitt-Reparatur hat Löcher ohne schwere Flächen (`h = (q−2)s`), die Sternersetzung schwere Flächen ohne Löcher (`h = s`).
+
+**Stand Abbruchkriterium §4.4:** Alle Angriffe auf KV-H sind ohne Erfolg (Stabilität, Split-LP, MDS-Nähe, KV-Q-min). Es gibt kein Gegenmodell; alle drei bekannten minimalen Familien haben `h = O(q·s)`. Empfehlung: **parken**. Die Ordnungsfrage ist auf KV-H reduziert, und KV-H ist eine präzise, gut gestützte Vermutung erster Ordnung mit dokumentierten Barrieren. Nicht verfolgt: Weg 4 (alle `q` Farben gemeinsam, Lemma Z ohne KV-H).
+
+## 11. Nachtrag 11.12. 10:40 (Fable Weg 4)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 55 | Lemma F (exakte Fehlfarbenbilanz `Σ_a h_a = Σ_y R(y) − q²d`), Lemma W1 (`Σ_a h_a^{(i)} = n₀ + n₁^{(i)}`, über `i` summiert = K3′), Lemma W2 (Leergeraden-Identität ohne `K = 0`) | [Fable Weg 4](claude/R3_TQ_WEG4_FABLE.md) §§1–2 | offen | C |
+| 56 | Robuster Bush über alle Farben gibt nur `d ≥ (2 − o(1))·B/q²` (< Satz O); Mittelung mit KV1 höchstens Konstante 1 | Fable §3 | offen | C |
+| 57 | Vermutungskette **KV-H ⇒ KV-U ⇒ KV-L ⇒ Z ⟺ Z-D** (Folgerungen bewiesen, Aussagen offen); exakter Spezialfall Z-T | Fable §4 | offen | C |
+| 58 | Z-T im periodischen Rang-4-Fall mit komplanaren Spaltenpunkten: `s ≥ (1 − 1/q)·b` (Jamison / Brouwer–Schrijver) | Fable §4.2 | offen | Skizze |
+
+**Lesart.** Weg 4 endet wie die Wege 1–3 an einer exakten Identität. Nimmt man alle Farben zusammen, ist man wieder bei `S` und K3′. Neu und brauchbar ist die Vermutungskette. KV-L ist schwächer als KV-H, betrifft ein einzelnes Objekt (eine Farbklasse in einem fast lateinischen Hyperwürfel) und benutzt genau die Zusatzinformation der Mehrfarbigkeit. Nr. 58 deutet an, dass die Kosten in der lateinischen Hülle sogar von der Ordnung `b` statt `b/q²` sein könnten.
+
+**Entscheidung (Empfehlung Claude): parken.** Abschlussvermutungen fürs Manuskript: KV-H und, schwächer, KV-L. Optionale kostenlose Abrundung über ChatGPT: Gegenlese der Lemmata F, W1, W2 und der Kette ([Auftrag](AUFTRAG_CHATGPT_GEGENLESE_WEG4.md)); Z-T exakt für `q = 3, 4` ([Auftrag](AUFTRAG_CHATGPT_ZT_EXAKT.md)).
+
+## 12. Nachtrag 11.12. 10:50 (Gegenlese Weg 4, Z-T exakt)
+
+- **Nr. 55–57 → B** ([Gegenlese](R3_TQ_GEGENLESE_WEG4_CHATGPT.md), 6/6 Stellen, exakte Kontrolle an `CA(340)` und einem `q = 3`-Beispiel). Präzisierungen: KV-L wird mit `C₀′ = 3C`, `C₁ = 7C` angewandt; Z-D meint die gewichtete Gitterlast mit festem Abstand; „höchstens Konstante 1“ in §3.3 ist nur die Diagnose für `V₃ = 0`; „schwächer“ heißt bewiesene Implikationsrichtung, nicht strikt. Nr. 58 bleibt Skizze.
+- **Nr. 59 (Z-T, Messung):** `q = 3` exakt für alle lateinischen Hyperwürfel (alle 24 sind affin, also isomorph): `s_min = 4 = 4·b/q² = (4/9)·b`. `q = 4` nur Intervalle: `F₄`-Hülle `s ∈ [3, 31]`, `Z/4`-Hülle `s ∈ [24, 40]` (Untergrenze `6·b/q²` aus exakten Schnitt-Teilproblemen). [Z-T](R3_TQ_ZT_EXAKT_CHATGPT.md). Kein asymptotischer Befund. Bei `Z/4` ist die Hülle schon klar teurer als `b/q²`, bei `F₄` ist die Untergrenze noch schwach.
