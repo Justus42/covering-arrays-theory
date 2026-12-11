@@ -35,3 +35,18 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 2. **ChatGPT (kostenlos):** Gate (KV1 an `CA(340)`, `CA(4250)` messen) und periodischer Gegenmodell-Pilot (Rang-4-Quotienten): Gibt es kurze Arrays mit `s = O(b/q²)` und `Ω(qb)` Löchern? Ein solcher Bau verwirft KV-H als Hebel (nicht Lemma Z) und lenkt auf simultane Lochschnittmengen über viele Farben um.
 3. **Literatur-Gate:** Die von ChatGPT genannten arXiv-Treffer (2608.01134, 2608.25716) sind nur per Suchtreffer gesehen und **nicht geprüft**; vor jeder Verwendung Abstract und Aussage verifizieren.
 4. **Parken**, wenn sowohl KV-H als Hebel (durch Gegenmodell) als auch der Stabilitätsangriff scheitern. Dann ist die Ordnungsfrage auf eine präzise Stabilitätsvermutung reduziert; das ist ein guter Abschlusszustand für das Manuskript.
+
+## 5. Nachtrag 11.12. vormittags (nach Fable KV, Gegenlese KV, Literatur)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 32 | KV1, Bilanz `h = V_T + q(s − P₁^T)`, KV-H ⇒ Lemma Z, notwendige Bedingung KV-A | [KV-Bericht](R3_TQ_KRITISCHE_VERKUERZUNG_CHATGPT.md) | [Fable KV](claude/R3_TQ_KV_FABLE.md) | B |
+| 33 | Lemma N (`h ≤ Q − q(q−1)s/2`), Scheibenkorollar, Spektralidentitäten, Satz Fl (mit Annahme `m_F ≤ L`), KV-P ⇒ Z, KV-2 ⇒ Z, `q = 6` (Tarry) | Fable KV | [Gegenlese KV](R3_TQ_GEGENLESE_KV_CHATGPT.md) | B |
+| 34 | Rang-4-Pilot geschlossen: unbedeckt `≤ qδ((q+1)δ−q+1)/2` | [KV-Pilot](R3_TQ_KV_PILOT_CHATGPT.md) und Fable KV, unabhängig, identische Formel | wechselseitig | B |
+| 35 | **KV-Q ist falsch** (Hamming-Code ∪ Teilwürfel: `h = 0`, `Q = Ω(q²b)`); ebenso unbedingtes `m_F ≤ q` | Gegenlese KV §6 | — (Gegenbeispiel analytisch + Code) | widerlegt |
+
+**Korrektur meiner Empfehlung von 08:04:** KV-Q ist kein brauchbarer Endpunkt; ich hatte es als „präzise Vermutung fürs Manuskript“ vorgeschlagen. Richtig bleibt: KV-H ist im Fenster gleichwertig zu `E(T) = Σ_x (N(x)−1)_+ = o(qb)` (Ballvielfachheiten, nicht Flächenvielfachheiten).
+
+**Reduktion auf inklusionsminimale `T` (Claude, Handargument, Gegenlese offen):** Löcher sind monoton fallend in `T` (aus `T′ ⊆ T` folgt `N_{T′} ≤ N_T`, also `h(T′) ≥ h(T)`). Jedes lochfreie `T` enthält ein inklusionsminimales lochfreies `T′` mit `s′ ≤ s`. Also genügt KV-H für **inklusionsminimale** `T`; dort ist jeder Punkt in einer 2-Fläche allein. Das schließt das Gegenbeispiel aus Nr. 35 aus (die Teilwürfelpunkte sind redundant).
+
+**Literatur ([Bericht](R3_TQ_LITERATUR_KVQ_CHATGPT.md), Links verifiziert von ChatGPT):** Grishin–Zabokritskiy, *Quantitative Tiling Stability From Quadratic Discrepancy In Hamming Spaces*, [arXiv:2608.25716](https://arxiv.org/abs/2608.25716): bei perfekter Kardinalität `N = b` und für beliebige, auch nichtlineare Codes kontrolliert der Diskrepanzüberschuss den Tiling-Defekt `Φ₁ = Σ_x (N(x)−1)²` — genau die Ballvielfachheiten aus KV-H. Offen (dort §7.3 selbst als offen genannt): die Erweiterung auf `N = b + s`. Das ist der konkrete Brückenschritt.
