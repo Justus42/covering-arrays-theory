@@ -85,3 +85,21 @@ Lieferungen: [Rang 7 Moment](R3_TQ_RANG7_MOMENT_CHATGPT.md) (ChatGPT, Lesestand 
 **Lesart:**
 - Der Zählweg zu Rang 7 ist zu: Für die Gegenlage sind Frequenzen mit kleinem `m` genau so häufig, wie Tschebyschow erlaubt. Offen bleibt eine gewichtete Fassung (Fourierenergie auf den seltenen Frequenzen statt ihrer Anzahl), und ob es zu dieser Lage überhaupt ein `W` mit kleinem Überschuss gibt. Die Lage `C` aus Nr. 73 ist damit der natürliche Kandidat für eine Gegenmodellsuche zu Z-T in Rang 7.
 - FT-R sagt, falls richtig: Im Fenster müssen Ausreißer außerhalb der Hülle zahlreich **und** additiv stark strukturiert sein. Das ist eine Strukturaussage in Richtung KV-L, kein Ausschluss.
+
+## Nachtrag 4, 11.12. 16:05 (Gegenlese FT-R, Rang 7 gewichtet)
+
+Lieferungen: [Gegenlese FT-R](R3_TQ_GEGENLESE_FTR_CHATGPT.md) (ChatGPT, Lesestand `96b66ea`), [Rang 7 gewichtet](claude/R3_TQ_RANG7_GEWICHTET_FABLE.md) (Fable `claude:msgbatch_01QxrLMx1NdXT3dMvkEkwNXK`, ~2,19 $). Gelesen: ChatGPT vollständig ohne Anhang-Code; Fable Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Urteil | Belegart |
+|---|---|---|---|
+| 75 | FT-R | **richtig** (ChatGPT, unabhängige Herleitung und exakter Code). Präzisierungen: Fehlerterm `O(1/q + ρ^{1/4})` statt `O(ρ^{1/4})`; Rang-6-Vorfaktor `C₀^{−1/3}` braucht die Fallunterscheidung `u ≥ q^{17/6}` bzw. `u < q^{17/6}`; (b) nur im Ast `S₀ ≥ τ`. Beleggrenze: Keiner der sechs geometrischen Testfälle liegt im aktiven Ast; dort trägt die Handrechnung. | C → **B** |
+| 76 | Die Lage aus Nr. 73 ist **kein Gegenmodell**: seltene Frequenzen annullieren nur die `3q−3` Richtungen durch `e₄, e₅, e₆`, daraus `δ > q⁴/4` | Fable, Handrechnung, nicht gegengelesen | C |
+| 77 | **Scheibenlemma** (Richtungen in einem `u`-dimensionalen Unterraum kosten zusammen höchstens `q^{(u−1)/2} + 1` effektive Richtungen) und **Satz G** (gewichtete Aufspaltung, `h` darf mit `q` wachsen) | Fable, nicht gegengelesen | C |
+| 78 | In **jeder** `F_q`-linearen Hülle, jedem Rang (auch voll): `δ ≥ A/k ≥ 2A/(q(q+1))`, also `s ≥ 2b/(q² + q)` | von Hand nachgerechnet: FT (7) mit `S ≥ (1−1/q)A` und `k ≤ q(q+1)/2` | B |
+| 78a | `F₅`-Hülle: `s_min ≥ 44` (vorher 40) | nachgerechnet: `k = 15`, `S = 500 + 0,6δ ≤ 12δ` ⇒ `δ ≥ 43,86` | B |
+| 79 | Rang 7 allgemein: `E[X·1_{m<h}] = o(A)` nicht entschieden. Notwendig für ein `W` im Fenster: Frequenzen mit `m < 2C₀` annullieren zusammen mehr als `(3/4 − 1/q)q²/C₀` verschiedene Richtungen | Fable, offene Stelle benannt | offen |
+
+**Lesart:**
+- FT-R ist abgenommen: Im Fenster (Rang 5/6) müssen Ausreißer außerhalb der linearen Hülle zahlreich und additiv stark strukturiert sein.
+- Rang 7: Die Gegenlage des Zählwegs ist selbst weit vom Fenster entfernt. Die Werkzeuge aus Nr. 77 machen Rang 7 zu einer Frage über die Lage der „seltenen“ Richtungen (Nr. 79). Gegenlese von Nr. 76/77 durch ChatGPT steht aus.
+- Nr. 78 ist die erste Z-T-artige Schranke für **alle** additiven Hüllen, aber nur mit Konstante 2, nicht `ω`.
