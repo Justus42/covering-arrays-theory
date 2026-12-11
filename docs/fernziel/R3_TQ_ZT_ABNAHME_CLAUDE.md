@@ -148,3 +148,18 @@ Lieferung: [Rang 7 Dichotomie](claude/R3_TQ_RANG7_DICHOTOMIE_FABLE.md) (Fable, E
 | 85 | Offene Stelle Rang 7: können die Kollisionen fast injektiver Formen über `Θ(q²)` Richtungen wandern? Ansatz: Potenzsummen-Relation | offen |
 
 **Lesart:** Rang 7 ist nicht geschlossen, aber eingegrenzt: Alles läuft auf fast injektive Formen und die Frage hinaus, ob ihre Kollisionen über viele Richtungen streuen können. Gegenlese der Nr. 80–84 durch ChatGPT steht aus.
+
+## Nachtrag 8, 11.12. 22:30 (Gegenlese Rang 7 Dichotomie)
+
+Lieferung: [Gegenlese](R3_TQ_GEGENLESE_DICHOTOMIE_CHATGPT.md) (ChatGPT, Lesestand `15b2772`). Gelesen vollständig.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| 80 | richtig für die konkrete Momentobstruktion (Nullform, Beispielrechnungen); K₅-Aussage nur im Fenster (`k = Θ(q²)`). **Nicht gezeigt:** dass keine Unterraumstatistik eine Dichotomie leisten kann | C → **B** (eingeschränkt) |
+| 81 | bereinigte Momentformel exakt an 22/22 Histogrammen; Satz M richtig. Reparatur: `M4 ≥ q^{−u}[(K_u − μ)_+]⁴` (positive Teilklammer) | C → **B** |
+| 82 | Satz R und die drei billigen Klassen richtig; bei „festem Kern“ Schwellen und großes `q` explizit, nicht für jedes kleine `q` (`q = 7, 11` space3: interne Richtungen schon in `J₂` bzw. `J₄` getroffen) | C → **B** |
+| 83 | richtig, alle Konstanten tragen | C → **B** |
+| 84 | richtig; Grenzwert `q·P(m<4) → 1` durch ergänzte obere Schranke `≤ 1 − 1/q²` (ungerade Primkörper `q ≡ 2 mod 3`) belegt; `q = 11` exakt reproduziert | C → **B** |
+| 85 | offen. Messung (25 Lagen, `q = 7–13`, `N = 2, 4, 8`): `J₂` trifft je nach Lage alle bis eine Richtung (Momentkurve `q = 13`: 1 von 91); ab `J₄` fast immer volle Unterstützung. Bei kleinem `q` liegt `N` aber nahe am Mittel `μ ≈ q/2`, also keine Aussage über die Asymptotik; Energie nicht messbar ohne `W` | Messung |
+
+**Stand Rang 7:** Werkzeuge (Lemma S, Satz G, Satz M, Satz R), billige Klassen und notwendige Bedingungen sind abgenommen. Offen bleibt allein Nr. 85: ob bei wachsendem `q` die Kollisionen fast injektiver Formen über `Θ(q²)` Richtungen streuen können.
