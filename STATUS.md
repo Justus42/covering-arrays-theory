@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: M3 `c* = 1`; A3 `ρ_{4,5,6} = 1`. Satz O: `3,01` ab `q ≥ 48559`. `ω` ⇔ Lemma Z. (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L: (R) leer für `q ≥ 4`; Satz F: geradeneinfaches Lemma Z ⇔ Fenster leer (`T̄ = O(1)`, `m̃ = Ω(q)`, `n₀ = O(q^{q+1})`). Offen: Fenster, (R), nicht geradeneinfache Arrays. Z-T: Satz H (Rang 4/5, B), `F₄`-Hülle 8–24; Front Rang 6/7 ([Abnahme](docs/fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md)).
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` ab `q ≥ 48559` (Grenze 3,0108). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implikationen B, Aussagen offen; [Synthese](docs/fernziel/R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md)). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): Satz H (Rang 4/5, B), `F₄`-Hülle 8–24; Front Rang 6/7, nächst: Rang-6-Suche `q = 5` lokal ([Abnahme](docs/fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md)). (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L, F; offen: Fenster, (R), nicht geradeneinfache Arrays.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?
