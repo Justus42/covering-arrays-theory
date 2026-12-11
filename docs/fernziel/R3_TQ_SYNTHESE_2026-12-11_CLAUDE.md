@@ -64,3 +64,14 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 **Lesart.** Der Stabilitätssatz sagt „kleine Diskrepanz ⇒ fast perfekt“. Wir haben „kleine Kardinalität“, nicht „kleine Diskrepanz“. Die Brücke von der Kardinalität zur Diskrepanz ist genau KV-H in anderer Gestalt. Das ist der vierte Weg, der an einer exakten Umformung statt an einer Ungleichung endet.
 
 **Abbruchkriterium §4.4:** zur Hälfte erfüllt. Der Stabilitätsangriff ist gescheitert. KV-H als Hebel ist dagegen **nicht** durch ein Gegenmodell widerlegt (Rang 4 ausgeschlossen, Teilwürfel-Familie verschwindet nach Minimierung). Entscheidend ist jetzt die Gegenmodellfrage für minimale `T`: [Auftrag](AUFTRAG_CHATGPT_KVH_GEGENMODELL.md). Findet sich ein Gegenmodell, wird geparkt. Findet sich keins und zeigen die exakten Kleinfälle `h ≪ q³s`, bleibt KV-H die präzise Abschlussvermutung.
+
+## 7. Nachtrag 11.12. 09:40 (nach KV-H-Gegenmodell)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 41 | `q = 3` exakt, `s = 1…12`: Maxima von `h` mit und ohne Minimalität; im Fenster (`s ≤ 2`) höchstens `h = 6`, `h/s ≤ 3` | [Gegenmodell](R3_TQ_KVH_GEGENMODELL_CHATGPT.md) §1 | Zeugen unabhängig geprüft; Vollständigkeit beruht auf eigenem Branch-and-Bound | C-r |
+| 42 | Schnitt-Reparatur-Familie für jede Primzahlpotenz `q ≥ 4`: inklusionsminimal, `s = 2b/q²`, `h = (2q−4)b/q²`, `h/(qb) → 0` | Gegenmodell §2 | Code exakt für `q = 5, 7`; Beweisgegenlese offen | C |
+| 43 | Für jede Ersetzung `(C \ R) ∪ A` eines perfekten Codes gilt `h ≤ q²|R|`; ein Gegenmodell braucht also `|R| ≥ c·q·s` (fast größenneutrale Reparatur) | Gegenmodell §2.4 | Claude (Löcher nur in den disjunkten Bällen der entfernten Codepunkte, Ballgröße `q²`) | B |
+| 44 | `q = 4`-MILP in 12 s ohne Ergebnis | Gegenmodell §1.3 | — | keine Aussage |
+
+**Stand Abbruchkriterium §4.4:** Ein Gegenmodell wurde nicht gefunden, und alle Befunde (Rang 4, Teilwürfel, Schnitt-Reparatur, `q = 3`) liegen weit unter `q³s`. KV-H ist damit eine gut gestützte, offene Abschlussvermutung. Der Stabilitätsangriff (Tiling) ist gescheitert. Letzter Beweisversuch mit neuem Werkzeug: blockverfeinerte Delsarte-Positivität ([Auftrag](AUFTRAG_CHATGPT_SPLIT_LP.md)). Bringt er keinen Gewinn, wird geparkt.
