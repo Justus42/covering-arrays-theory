@@ -75,3 +75,15 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 | 44 | `q = 4`-MILP in 12 s ohne Ergebnis | Gegenmodell §1.3 | — | keine Aussage |
 
 **Stand Abbruchkriterium §4.4:** Ein Gegenmodell wurde nicht gefunden, und alle Befunde (Rang 4, Teilwürfel, Schnitt-Reparatur, `q = 3`) liegen weit unter `q³s`. KV-H ist damit eine gut gestützte, offene Abschlussvermutung. Der Stabilitätsangriff (Tiling) ist gescheitert. Letzter Beweisversuch mit neuem Werkzeug: blockverfeinerte Delsarte-Positivität ([Auftrag](AUFTRAG_CHATGPT_SPLIT_LP.md)). Bringt er keinen Gewinn, wird geparkt.
+
+## 8. Nachtrag 11.12. 09:50 (Dot zum Split-LP; Wege 2 und 3)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 45 | Das Ziel des Split-LP-Auftrags (`qP₁ + 2P₂ = o(qb)`) ist durch Hamming ∪ Teilwürfel analytisch unerreichbar: `P₂ ≳ (b/q²)·binom(q−3,2)(q−1)² = Θ(q²b)`, die Menge erfüllt alle LP-Bedingungen. Eine LP über Abstandsverteilungen sieht die Minimalität nicht. | Dot (ChatGPT) | Claude (Zählung nachvollzogen) | B; Fehler im Auftragszuschnitt (Claude), gleiche Falle wie KV-Q |
+
+Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vorab als „kein Gewinn“.
+
+**Folgerung:** Jeder Beweis von KV-H muss die Minimalität wesentlich benutzen. Distanz- und Momentenschranken für beliebige `T` reichen nicht. Danach parallel:
+- **Weg 2 (Fable):** `Q = o(qb)` für minimale `T` ⇒ KV-H über Lemma N. [Auftrag](AUFTRAG_FABLE_KVQ_MIN.md)
+- **Weg 3 (ChatGPT):** Nähe zu einem MDS-Code, gemessen an fehlenden Codepunkten `|C \ T|` (nicht `|T Δ C|`). Wegen `h ≤ q²|C \ T|` genügt `|C \ T| = o(b/q)`. [Auftrag](AUFTRAG_CHATGPT_MDS_NAEHE.md)
