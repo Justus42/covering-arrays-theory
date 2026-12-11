@@ -1,0 +1,37 @@
+# Synthese 10./11.12.2026: was die gescheiterten Wege zeigen und wo der nächste Ansatzpunkt liegt — Claude
+
+Prüfer und Orchestrator (Claude Opus 5.5). Grundlage: die Urteilsliste [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) (Nr. 1–22) und die Lieferungen seit dem 10.12. abends. Belegart wie dort: B = bewiesen und von anderer Modellfamilie gegengelesen; B-r = rechnergestützt.
+
+## 1. Nachtrag zur Urteilsliste (Nr. 23–31)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 23 | H0, H1 (`V ≤ H + 5E`, alle Arrays), Lift-Konstruktion | [`R3_TQ_HALL_TRANSPORT_CHATGPT.md`](R3_TQ_HALL_TRANSPORT_CHATGPT.md) | [Fable M1](claude/R3_TQ_M1_HALL_FABLE.md) | B |
+| 24 | Lemma H2: `H = qE − T`, `K/m* ≤ T ≤ K` | Fable M1 | [HALL-TEST B](R3_TQ_HALL_TEST_B_CHATGPT.md) (Hand + Code) | B |
+| 25 | Lift über `Z/4Z` braucht `N ≥ 336` | [HALL-TEST A](R3_TQ_HALL_TEST_A_CHATGPT.md) | — | B-r (Enumeration, nur ChatGPT) |
+| 26 | Lemma Δ ist exakt der Delsarte-Test vom Gewicht `n`; allgemeine Fassung mit `q^{q+1}A₁` | [M2](R3_TQ_M2_DELSARTE_CHATGPT.md) | Claude (Stichprobe: `K = q^n P₁^{⊗n}`) | B |
+| 27 | MK1 (Hüllkurve, alle Arrays), MK2a/b, MK3; unter `K = 0`: `d ≥ (5+√17−o(1))q^{q−2}`, einheitlich `12` | [Mehrwürfel](R3_TQ_MEHRWUERFEL_KOPPLUNG_CHATGPT.md) | [Fable MK](claude/R3_TQ_MK_KAPAZITAET_FABLE.md) | B |
+| 28 | Lemma Y (exakte Identität für `ΣY_F` unter `K = 0`) | Fable MK | [Gegenlese MK](R3_TQ_GEGENLESE_MK_KAPAZITAET_CHATGPT.md) | B |
+| 29 | MK2c: `m_max ≤ ⌊(3q − √(7q²−2q))/2⌋`, `d ≥ (6+2√7−o(1))q^{q−2}` unter `K = 0` | Fable MK | ebd. | B (exakte Wurzel statt `0,1771q`) |
+| 30 | `K = 0` ⇒ `d < q^{q−1}`; kein Array mit `K = 0` für `2 ≤ q ≤ 21` | Fable MK | ebd. | B |
+| 31 | Hebel geschlossen: Hall (`H = o(qE)`), bedingte Gram-Bedingung (G), Kantenkapazität `ΣY_F = o(qE)` | Fable M1, M2, Fable MK | jeweils | B (als Negativbefund) |
+
+## 2. Das Muster hinter den drei gescheiterten Wegen
+
+Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinander an **derselben** Stelle gescheitert, und jedes Mal mit einer **exakten Identität** statt mit einer Lücke: `H = qE − T` (H2), Δ = Delsarte-Gewicht `n`, `ΣY_F` durch Lemma Y festgelegt. In allen drei Fällen sind Bedarf und Kapazität Funktionen derselben ersten Momente, die K3′ bereits vollständig bindet (`d·(q+1+Jv̄) = (q−1)B + n₀ + qP₁`). Jede weitere Zählung dieser Art liefert deshalb höchstens eine bessere Konstante (3,01 → 8 → 9,12 → 11,29 → 12, die letzten nur unter Isolation). **Diagnose:** Lemma Z ist keine Zähl-, sondern eine **Starrheits- bzw. Stabilitätsaussage**: Fast optimale Konfigurationen müssen nahe an einer perfekten Struktur sein. Zählungen erster Ordnung sehen diesen Unterschied nicht.
+
+## 3. Der nächste Ansatzpunkt: kritische Verkürzung (KV)
+
+[`R3_TQ_KRITISCHE_VERKUERZUNG_CHATGPT.md`](R3_TQ_KRITISCHE_VERKUERZUNG_CHATGPT.md) (Handherleitung, nicht gegengelesen) setzt genau dort an und wechselt die Art der Aussage:
+
+- **KV1 (Kopplung, Beweisvorschlag):** Für jede Farbe `a` ist die Schicht `T_a ⊆ [q]^{q+1}` ein lochfreies „kurzes Array“ mit `|T_a| = b + s_a`, `b = q^{q−1}`. Über den gemeinsamen privaten Kern `P` (Punkte mit einfacher Faser und lauter Singleton-Geraden) folgt im billigen Fenster: **jede Schicht lässt etwa `qb` Punkte unüberdeckt** (Abstand ≥ 2), obwohl `b` Radius-1-Bälle der Größe `q²` den Raum genau füllen könnten. Claude hat KV1 nachgerechnet (`|P| ≥ B − d − 2qδ`; `z ∈ P` liegt in `H_a` für alle fremden Farben); plausibel, Gegenlese offen.
+- **KV-H (offen, hinreichend):** Kurze Arrays mit kleinem Überschuss `s ≤ C₀ b/q²` haben nur `o(qb)` Löcher. Das ist eine **Stabilitätsaussage für perfekte Codes in kritischer Dimension** (bei Primzahlpotenzen ist der Hamming-Code mit `h = 0` das Extrem). KV-H ⇒ Lemma Z (Wahl einer Farbe mit `s_a ≤ d/q`).
+- **KV-A (schwächer, hinreichend):** Fast minimale kurze Arrays teilen `ω(b/q)` Punkte mit irgendeinem 1-perfekten Code; KV1 zeigt, dass die Schichten eines billigen Arrays höchstens `O(b/q)` teilen.
+- **Warum das anders ist:** Die Kopplung über mehrere Würfel, an der alle drei Wege scheiterten, steckt in KV1 bereits drin. Übrig bleibt eine Aussage über **ein** Objekt in einer Dimension weniger, zu der es eine Literatur (Stabilität perfekter Codes, Tiling-Stabilität) geben könnte. Die erste Momentenbilanz liefert dafür nachweislich nur `h ≤ Θ(q³ s)`; der fehlende Faktor muss aus Stabilität kommen, nicht aus Zählung.
+
+## 4. Plan und Abbruchkriterien
+
+1. **Fable:** KV1 und KV-A gegenlesen; dann KV-H (oder eine Variante über viele Farben) angreifen. Abbruch, wenn nur `h ≤ c·q³ s` herauskommt.
+2. **ChatGPT (kostenlos):** Gate (KV1 an `CA(340)`, `CA(4250)` messen) und periodischer Gegenmodell-Pilot (Rang-4-Quotienten): Gibt es kurze Arrays mit `s = O(b/q²)` und `Ω(qb)` Löchern? Ein solcher Bau verwirft KV-H als Hebel (nicht Lemma Z) und lenkt auf simultane Lochschnittmengen über viele Farben um.
+3. **Literatur-Gate:** Die von ChatGPT genannten arXiv-Treffer (2608.01134, 2608.25716) sind nur per Suchtreffer gesehen und **nicht geprüft**; vor jeder Verwendung Abstract und Aussage verifizieren.
+4. **Parken**, wenn sowohl KV-H als Hebel (durch Gegenmodell) als auch der Stabilitätsangriff scheitern. Dann ist die Ordnungsfrage auf eine präzise Stabilitätsvermutung reduziert; das ist ein guter Abschlusszustand für das Manuskript.
