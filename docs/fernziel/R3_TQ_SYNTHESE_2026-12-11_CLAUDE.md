@@ -50,3 +50,17 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 **Reduktion auf inklusionsminimale `T` (Claude, Handargument, Gegenlese offen):** Löcher sind monoton fallend in `T` (aus `T′ ⊆ T` folgt `N_{T′} ≤ N_T`, also `h(T′) ≥ h(T)`). Jedes lochfreie `T` enthält ein inklusionsminimales lochfreies `T′` mit `s′ ≤ s`. Also genügt KV-H für **inklusionsminimale** `T`; dort ist jeder Punkt in einer 2-Fläche allein. Das schließt das Gegenbeispiel aus Nr. 35 aus (die Teilwürfelpunkte sind redundant).
 
 **Literatur ([Bericht](R3_TQ_LITERATUR_KVQ_CHATGPT.md), Links verifiziert von ChatGPT):** Grishin–Zabokritskiy, *Quantitative Tiling Stability From Quadratic Discrepancy In Hamming Spaces*, [arXiv:2608.25716](https://arxiv.org/abs/2608.25716): bei perfekter Kardinalität `N = b` und für beliebige, auch nichtlineare Codes kontrolliert der Diskrepanzüberschuss den Tiling-Defekt `Φ₁ = Σ_x (N(x)−1)²` — genau die Ballvielfachheiten aus KV-H. Offen (dort §7.3 selbst als offen genannt): die Erweiterung auf `N = b + s`. Das ist der konkrete Brückenschritt.
+
+## 6. Nachtrag 11.12. 09:15 (nach BRÜCKE-TILING)
+
+| # | Ergebnis | Quelle | Gegenlese | Urteil |
+|---|---|---|---|---|
+| 36 | Reduktion von KV-H auf inklusionsminimale `T` (exakt, über Monotonie von `h`); jeder Punkt hat eine private 2-Fläche; Hamming∪Teilwürfel minimiert eindeutig zu `C` | [Brücke](R3_TQ_BRUECKE_TILING_CHATGPT.md) §1 | Claude (Handargument, andere Modellfamilie) | B |
+| 37 | Störungsfassung von Grishin–Zabokritskiy Thm. 4.2 für `N = b + s` (`δ_N`, `c_s`, zentriertes `Ψ`, Profilbenchmark `δ_*`), exakt codegeprüft | Brücke §2.2 | offen | C (nur nötig, falls im Manuskript verwendet) |
+| 38 | Unveränderte Thm.-4.1-Ungleichung gilt für `N > b` nicht (q=4-Schicht, `D − δ = −6457/121104`, exakter Zeuge) | Brücke §3.2 | Code exakt | B-r |
+| 39 | Tiling-Brücke liefert **keine obere** Diskrepanzschranke; verfügbar nur `h ≤ (qJ + q)s = Θ(q³s)` (alte Ordnung) | Brücke §2.3 | — | Stabilitätsangriff gescheitert |
+| 40 | Alle 59 echten Schichten aus `CA(340)` und `CA(4250)` sind bereits inklusionsminimal (aber weit außerhalb des billigen Fensters) | Brücke §3.2 | Code | Messung |
+
+**Lesart.** Der Stabilitätssatz sagt „kleine Diskrepanz ⇒ fast perfekt“. Wir haben „kleine Kardinalität“, nicht „kleine Diskrepanz“. Die Brücke von der Kardinalität zur Diskrepanz ist genau KV-H in anderer Gestalt. Das ist der vierte Weg, der an einer exakten Umformung statt an einer Ungleichung endet.
+
+**Abbruchkriterium §4.4:** zur Hälfte erfüllt. Der Stabilitätsangriff ist gescheitert. KV-H als Hebel ist dagegen **nicht** durch ein Gegenmodell widerlegt (Rang 4 ausgeschlossen, Teilwürfel-Familie verschwindet nach Minimierung). Entscheidend ist jetzt die Gegenmodellfrage für minimale `T`: [Auftrag](AUFTRAG_CHATGPT_KVH_GEGENMODELL.md). Findet sich ein Gegenmodell, wird geparkt. Findet sich keins und zeigen die exakten Kleinfälle `h ≪ q³s`, bleibt KV-H die präzise Abschlussvermutung.
