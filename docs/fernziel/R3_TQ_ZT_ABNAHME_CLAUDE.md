@@ -37,3 +37,22 @@ Stand: 11.12.2026, 13:30. Claude (Opus 5.5), Orchestrator R3/R4. Kurzabnahme nac
 
 - Branch `claude/zt-moonshot`, Aufträge `AUFTRAG_CHATGPT_NR58.md`, `AUFTRAG_CHATGPT_ZT_STOERUNG.md`; drei Lieferungen und diese Abnahme.
 - `verifiers/` unberührt. Kein Array, keine Meldung nach außen.
+
+## Nachtrag 11.12. 14:30 (Fable-Gegenlese, Rang 6)
+
+Lieferungen: [Fable-Gegenlese](claude/R3_TQ_GEGENLESE_H_FABLE.md) (`claude:msgbatch_01RyJVpaWV91XtLk78BLieE7`, ~1,08 $), [Rang 6](R3_TQ_RANG6_CHATGPT.md) (ChatGPT, Lesestand `73b40c6`). Gelesen: Fable vollständig; Rang 6 §0–5 und `verify.log`, nicht Code und Zeugenlisten.
+
+| Nr. | Aussage | Urteil | Belegart |
+|---|---|---|---|
+| 61 | Satz H | Randfälle geprüft (Fable): keine Voraussetzung fehlt. Präzisierung: `ℓ` muss `F_q`-linear sein (Z/4-Hülle nicht erfasst); „mindestens `q+1` Spalten außerhalb `H`“ ist nötig (Gegenbeispiel mit `q` Spalten). **Priorität:** Der Schubfachschritt steht für Rang 4 schon im Bau Korang 4 §1.6 (7), auf Kegeln dort stärker. Neu sind Varianzidentität, Nicht-Kegel, Rang ≥ 5. | B (bleibt) |
+| 62 | Lange Arrays, `W` in Hyperebene | richtig, mit Korang-4-Bau verträglich (Baer-Kegel: Belegungsschranke `A/q` dort scharf); schließt in der Hyperebenenklasse `δ₄ = o(q)` aus | C → **B** |
+| 63 | H-R | richtig; „`Ω(q)` Schichten“ nur bei `u = O(A/q)`, allgemein `ℓu ≥ (1 − o(1))A`; (d) ab `q ≥ q₀(C, C₀)`. Erledigt von KV-L nur `C₁ < 1` oder `o(q)` Schichten. | C → **B** |
+| 64 | Zufallsgrenze für Hyperebenenzählung | richtig ab `q ≥ 11`, nur `d = q`. Skizze Fable: greift bei festem Rang ab `r ≥ 8`; **Rang 6 und 7 entscheidet weder H noch das Zufallsmodell.** | C → **B** (Existenzaussage) |
+| 67 | Rang 6 exakt reduziert auf Blockieren der Sekantenrichtungen in `AG(5, q)`; bei `q = 5` nur eine Lage von `C` | Rang 6 §1 | B |
+| 68 | Echte lineare Zylinder `W = π^{-1}(W₀)` haben `δ ≥ c·q^{(9−k)/2}`, also nie `O(q²)` | Rang 6 §3, von Hand nachgerechnet (H auf `W₀`) | B |
+| 69 | Kein Kern der Kodimension 2 enthält für jede Lage von `C` eine Sekante (Vereinigungsschranke `\|D\|/q² < 1`); daraus `ker f ∪ ker g` blockiert alles, also allgemein `s ≤ (1 − 1/q)·b` in jeder additiven Hülle | Rang 6 §4, von Hand nachgerechnet | B |
+| 70 | Suchmessung Rang 5/6 (`q = 5, 7`), Heuristik 5–8 s | **ohne Aussagekraft:** bei `q = 7` liegen die Werte (2024–2058) praktisch auf der trivialen Zwei-Hyperebenen-Schranke `q⁴ − q³ = 2058`, bei `q = 5` (435) knapp darunter (500). Die Suche ist kaum über ihren Startwert hinausgekommen. | Messung (schwach) |
+
+**Eigener Fehler:** Die Signalschwelle `δ/q² < 1/2` bei `q = 7` im Auftrag RANG6 war durch Satz H bereits ausgeschlossen (`H/q² > 0,93`). Vor dem Versand nicht nachgerechnet.
+
+**Lesart:** Die Front liegt bei Rang 6 und 7: H liefert dort nur eine Konstante, die Zufallsgrenze greift noch nicht. Zylinder sind ausgeschlossen, die Kodimension-2-Verfeinerung von H ist ausgeschlossen. Offen ist, ob nichtzylindrische `W` mit `δ = O(q²)` existieren; die Messung sagt dazu nichts.
