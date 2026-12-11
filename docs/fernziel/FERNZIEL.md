@@ -82,6 +82,7 @@ Belegarten: **A** maschinell (Verifier, DRAT, Lean), **B** bewiesen und gegengel
 | Obergrenze, Tabelle | 84 (`(4,6,4)`), 1125 (`(5,7,5)`) | A (Tabelle) | `ca_frame.csv` |
 | Befund | Summieren aller B2-Schnittungleichungen bringt nichts; die R2-Punktierungsparität greift in R3 nicht (Kugelbelegung im Mittel ≈ q statt 1) | C (ChatGPT, Einschätzung) | [`R2_R3_KOPPLUNG.md`](R2_R3_KOPPLUNG.md) §5 |
 | Methodengrenze SDP | 3-Punkt-SDP nach Gijswijt–Polak, auf 2-Flächen übertragen (Momente bis Tripel, Flächen-Lokalisierung, Kugel-Hüllschnitte): `(4,6,4)` 278 (= B2), `(5,7,5)` 3284 (< 3295); `q = 2` exakt bis `t = 7`; `(3,5,3)` 31, `(4,6,3)` 96 (unter Literatur) | C, numerisch (TB-SDP, Negativbefund) | [`TB_SDP.md`](TB_SDP.md) |
+| **Fernziel, Stabilitätssatz** | Stabilitätssatz für lateinische Hyperwürfel (Z-T ⇒ mit Störung KV-L ⇒ Lemma Z): Jede Teilmenge `T` eines lateinischen Hyperwürfels `L ⊆ [q]^{q+1}`, die alle 2-Flächen trifft, hat `s = \|T\| − b = ω(b/q²)`. Stand: Satz H (Rang 4/5); Front Rang 6/7; `F₄`-Hülle `8 ≤ s_min ≤ 24`; nächster Schritt Rang-6-Suche `q = 5` lokal | Satz H, Rang 4/5: **B** (Gegenlese Fable); Z-T, KV-L allgemein offen; Implikationen KV-L ⇒ Z: B; `s_min ≤ 24`: Messung | [Abnahme Z-T](R3_TQ_ZT_ABNAHME_CLAUDE.md) mit Nachtrag, [Synthese](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) §§11–12, [`THEOREMS.md`](../THEOREMS.md) §4, [`ANSAETZE.md`](../ANSAETZE.md) `TQ-ZT` |
 
 ### R4: `3 ≤ t ≤ q`, `k = q + 2`, allgemein
 
