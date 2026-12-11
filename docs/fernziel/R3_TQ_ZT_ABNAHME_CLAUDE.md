@@ -70,3 +70,18 @@ Lieferung: [Tomographie](R3_TQ_MOONSHOT_TOMOGRAPHIE_CHATGPT.md) (ChatGPT, eigene
 | 72 | Rang 7: hinreichend wäre, dass für jedes feste `h` die Frequenzen mit `m(f) < h` nur `o(q^{d−1})` ausmachen, uniform in `C` | nur Anschlussziel, Gegenkandidaten (viele parallele Sekanten) zuerst | offen |
 
 **Lesart:** FT ist ein anderer Hebel als H: Es benutzt die tatsächlichen Geradenüberschüsse (Obergrenze `q − 1`), nicht nur Hyperebenenbelegungen, und die exakt berechenbare Varianz der Sekantenmultiplizität. Die Front verschiebt sich auf Rang 7. Im vollen Rang (`d = q`) gibt FT nur `δ ≳ b^{2/3}q^{−1/3}`, also kein allgemeines Z-T. Priorität (Fourier-Methoden für Richtungs-Blockiermengen) nicht geprüft; vor einer Veröffentlichung Literaturprüfung.
+
+## Nachtrag 3, 11.12. 15:40 (Rang 7 viertes Moment, FT-R)
+
+Lieferungen: [Rang 7 Moment](R3_TQ_RANG7_MOMENT_CHATGPT.md) (ChatGPT, Lesestand `edafdb3`), [FT-R](claude/R3_TQ_FT_STOERUNG_FABLE.md) (Fable `claude:msgbatch_01CeVkCiF3J8aVUioagQ4YTn`, ~1,63 $). Gelesen: ChatGPT §0–4 und `check.log`; Fable Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Urteil | Belegart |
+|---|---|---|---|
+| 72 | Hinreichende Bedingung Rang 7: `P(m < h) = o(1/q)` uniform | **in dieser Allgemeinheit falsch** (Nr. 73); die Implikation selbst bleibt richtig | widerlegt |
+| 73 | **Gegenfamilie „zwei windschiefe Geraden“**, `q = 2^e ≥ 8`: `C = {t e₁ : t ∈ S′} ∪ {e₃ + t e₂ : t ∈ S} ∪ {e₄, e₅, e₆}` mit `S` additive `F₂`-Hyperebene: `k = q²/4 + 2q − 1`, `q·P(m < 4) ≥ (q−1)²(q−2)/(2q³) → 1/2`; viertes zentrales Moment `Ω(q⁵)` | von Hand nachgerechnet: Richtungszahl; auf dem Ereignis `a = b ≠ 0`, `c ∉ aS`, `u, v, w` verschieden ist `f` auf den `q−2` Kernpunkten injektiv (Nebenklassen `aS`, `c + aS` disjunkt), also höchstens drei kollidierende Paare; Zählung `(q−1)²(q−2)/(2q⁴)`. Exakte Enumeration `q = 8` zweifach (ChatGPT). | B |
+| 74 | Exakte Formel für das vierte zentrale Moment von `m` aus den Rangzählungen der Tripel und Quadrupel von `D` | gegen 22 vollständige Histogramme exakt geprüft (ChatGPT); nicht von Hand | Code |
+| 75 | **FT-R** (Fable): robuste Form von FT mit Ausreißern `O = W ∖ H`; für `u = 0` genau FT+. Im Fenster, Rang 5/6, `u ≤ CA/q`: additive Energie `Λ(O) ≥ (1−o(1))A²/(C₀+C)`; Rang 6 zusätzlich `u ≥ (1−o(1))C₀^{−1/3}q^{8/3}`. Kein Gegenmodell; strukturierte Ausreißer (affiner Unterraum der Dimension `r−3`) nicht ausgeschlossen. | Beweisvorschlag, Gegenlese durch ChatGPT offen | C |
+
+**Lesart:**
+- Der Zählweg zu Rang 7 ist zu: Für die Gegenlage sind Frequenzen mit kleinem `m` genau so häufig, wie Tschebyschow erlaubt. Offen bleibt eine gewichtete Fassung (Fourierenergie auf den seltenen Frequenzen statt ihrer Anzahl), und ob es zu dieser Lage überhaupt ein `W` mit kleinem Überschuss gibt. Die Lage `C` aus Nr. 73 ist damit der natürliche Kandidat für eine Gegenmodellsuche zu Z-T in Rang 7.
+- FT-R sagt, falls richtig: Im Fenster müssen Ausreißer außerhalb der Hülle zahlreich **und** additiv stark strukturiert sein. Das ist eine Strukturaussage in Richtung KV-L, kein Ausschluss.
