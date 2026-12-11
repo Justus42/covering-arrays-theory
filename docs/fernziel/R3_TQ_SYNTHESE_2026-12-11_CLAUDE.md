@@ -105,9 +105,9 @@ Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vo
 
 | # | Ergebnis | Quelle | Gegenlese | Urteil |
 |---|---|---|---|---|
-| 52 | Satz A (Sternersetzung): Für jedes `R ⊆ C⁰ = {c ∈ C : c_∞ = 0}` ist `T_R = (C∖R) ∪ {c + e_t : c ∈ R, t ∈ F_q}` lochfrei, inklusionsminimal, `s = h = (q−1)|R|` | [Fable](claude/R3_TQ_KVQ_MIN_FABLE.md) §2 | Claude: Überdeckung, Löcher `c + u·e_∞`, Privatheit der Punkte mit `c_∞ ≠ 0` nachvollzogen; ChatGPT offen | C (B nach Gegenlese) |
-| 53 | Satz B: minimale Familie im Fenster `C₀ = 1` mit `Q/(qb) → 1/2`, `P₁ = 0`, `m_F = q−2` auf `binom(q−2,2)·b/q³` Flächen; Korollar für alle `C₀` | Fable §§3–4 | offen (zwei Zählwege bei Fable; Prüfwerte §6) | C |
-| 54 | **KV-Q ist auch für inklusionsminimale `T` falsch.** Weg 2 geschlossen. | Fable §5 | hängt an 53 | C |
+| 52 | Satz A (Sternersetzung): Für jedes `R ⊆ C⁰ = {c ∈ C : c_∞ = 0}` ist `T_R = (C∖R) ∪ {c + e_t : c ∈ R, t ∈ F_q}` lochfrei, inklusionsminimal, `s = h = (q−1)|R|` | [Fable](claude/R3_TQ_KVQ_MIN_FABLE.md) §2 | Claude: Überdeckung, Löcher `c + u·e_∞`, Privatheit der Punkte mit `c_∞ ≠ 0` nachvollzogen; [ChatGPT](R3_TQ_GEGENLESE_KVQ_MIN_CHATGPT.md) alle Stellen B, Code exakt | B |
+| 53 | Satz B: minimale Familie im Fenster `C₀ = 1` mit `Q/(qb) → 1/2`, `P₁ = 0`, `m_F = q−2` auf `binom(q−2,2)·b/q³` Flächen; Korollar für alle `C₀` | Fable §§3–4 | ChatGPT: B, Prüfwerte `q = 4, 5, 7` exakt; Wortlaut bei `q = 4` (Flächentypen fallen zusammen) und Verlustidentität §7 (nur über `M(x) ≥ 1`) redaktionell korrigiert | B |
+| 54 | **KV-Q ist auch für inklusionsminimale `T` falsch.** Weg 2 geschlossen. | Fable §5 | ChatGPT | B |
 
 **Strukturbefund (für das Manuskript):** Alle Größen zweiter Ordnung (Diskrepanz `D`, `Ψ`, `Φ`, `Q`, `P₂`, Paarmomente) sind als Hebel für KV-H ausgeschlossen. Sie können bei minimalen `T` im Fenster von der Ordnung `qb` sein (Nr. 48, 53), während `h = s` klein bleibt. Ein Beweis von KV-H muss die Größe erster Ordnung `h` bzw. `E = Σ(N−1)₊` direkt kontrollieren. Die beiden bekannten minimalen Familien trennen die Phänomene: Die Schnitt-Reparatur hat Löcher ohne schwere Flächen (`h = (q−2)s`), die Sternersetzung schwere Flächen ohne Löcher (`h = s`).
 
