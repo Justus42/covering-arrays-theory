@@ -133,3 +133,18 @@ Lieferung: [Literatur Z-T](R3_TQ_LITERATUR_ZT_CHATGPT.md) (ChatGPT Deep Research
 **Exportkorrektur übernommen:** Der Bericht verwechselte in Abschnitt Z die Hülle `L` (Größe `q^q`, Mindestabstand 2) mit einer Teilmenge `T` der Größe `b`. Richtig: Ein `T ⊆ L` der Größe `b`, das jede 2-Fläche trifft, wäre ein perfekter Radius-1-Code; das ist in `L` unmöglich, weil Punkte von `L ∖ T` zu `T` Abstand ≥ 2 haben. Also `s > 0` für jede lateinische Hülle, auch nichtlineare (elementar, B); asymptotisch nichts.
 
 **Beleggrenzen:** knapp 20 Volltexte, keine Neuheitsbehauptung („in den geprüften Quellen nicht gefunden“). Zwei Autorenangaben im Bericht waren falsch und sind im Export korrigiert; Jamison nicht im Volltext; Quelle [15] (Math. Z. 2026) und die Übersicht 2024 bibliographisch unvollständig. Vor einem Manuskript alle Zitate mit einer Zitatprüfung nachziehen.
+
+## Nachtrag 7, 11.12. 21:20 (Rang 7 Dichotomie, Fable)
+
+Lieferung: [Rang 7 Dichotomie](claude/R3_TQ_RANG7_DICHOTOMIE_FABLE.md) (Fable, Erstlauf `claude:msgbatch_01NJeyYyCUuBcot29qjS16Cn` ohne Text bei Tokengrenze, ~2,83 $; Fortsetzung `claude:msgbatch_013J8MPLyR4QZchHcCj7Kpny`, ~0,97 $). Gelesen: Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 80 | Dichotomie als Beweisschema bricht: Unterraummaße `K_u` trennen die Fälle nicht (`F₂`-verdreht: `K_u < 4q`, trotzdem schwerer Tail); ab dem sechsten Moment trägt allein die Nullform zu viel | C |
+| 81 | **Satz M** (Fall II): `t₂ + u₂ = o(q⁵)` und `u₃′ = o(q⁶)` ⇒ kein `W` im Fenster; bereinigte Formel für das vierte Moment mit positiven Koeffizienten ab `q ≥ 4` | C |
+| 82 | **Satz R** (Fall I): schwere Richtungen sind immer billig; es bleibt die Energie auf fast injektiven Formen `J_N`. Billige Klassen: fast alle Punkte in einem affinen Vierraum, auf `o(√q)` Geraden, oder mit „festem Kern“ ⇒ Z-T | C |
+| 83 | Notwendige Bedingung, schärfer als Nr. 79: mindestens `q²/(4C₀)` Richtungen mit je `≥ q³/(2C₀²)` fast injektiven Formen in `v^⊥` | C |
+| 84 | Neue Gegenfamilie zum Zählweg über Primkörpern: verdrehte Kubik (`space3`), `q ≡ 2 mod 3`, `q·P(m < 4) → 1`; kein Gegenmodell zu Z-T (`δ > q⁴/4`). Plausibel gegen das `q = 11`-Histogramm aus Rang 7 Moment (`q·P(m<4) = 204720/161051 ≈ 1,27`) | C |
+| 85 | Offene Stelle Rang 7: können die Kollisionen fast injektiver Formen über `Θ(q²)` Richtungen wandern? Ansatz: Potenzsummen-Relation | offen |
+
+**Lesart:** Rang 7 ist nicht geschlossen, aber eingegrenzt: Alles läuft auf fast injektive Formen und die Frage hinaus, ob ihre Kollisionen über viele Richtungen streuen können. Gegenlese der Nr. 80–84 durch ChatGPT steht aus.
