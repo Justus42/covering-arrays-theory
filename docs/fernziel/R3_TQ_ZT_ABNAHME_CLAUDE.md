@@ -117,3 +117,19 @@ Lieferung: [Gegenlese](R3_TQ_GEGENLESE_RANG7G_CHATGPT.md) (ChatGPT, Lesestand `d
 | – | Momentkurve | Skizze, C |
 
 **Stand Z-T am Abend des 11.12.:** periodisch Rang 4–6 bewiesen (H, FT), robust in Rang 5/6 (FT-R), jede lineare Hülle `s ≥ 2b/(q²+q)` (Nr. 78). Rang 7: Werkzeuge (Lemma S, Satz G) und eine notwendige Bedingung abgenommen; zwei Prüflagen (Nr. 73, `F₂`-verdreht) liegen weit außerhalb des Fensters. Offen ist die gewichtete Überdeckung für beliebige Lagen.
+
+## Nachtrag 6, 11.12. 19:40 (Literatur- und Prioritätsprüfung)
+
+Lieferung: [Literatur Z-T](R3_TQ_LITERATUR_ZT_CHATGPT.md) (ChatGPT Deep Research, mit Exportkorrektur). Gelesen vollständig.
+
+| Kürzel | Befund | Folge fürs Manuskript |
+|---|---|---|
+| R3 (Nr. 60) | geometrischer Kern klassisch: Brouwer–Schrijver 1978 (Original geöffnet), Jamison 1977 (nur Verlagseintrag) | Brouwer–Schrijver zitieren; nur die Reduktion auf `AG(2, q)` ist Projektschritt |
+| H (Nr. 61) | Bausteine bekannt (Bruen, Ball: `t`-fache Blockiermengen; Vinh: spektrale Inzidenz), identische oder implizierende Aussage nicht gefunden | Vorliteratur nennen, nur die Kombination behaupten; Priorität Bau Korang 4 §1.6 intern |
+| FT (Nr. 71) | Umfeld bekannt (Carbery–Stones–Wright, Koh–Kwak: X-ray/Radon über endlichen Körpern; Ellenberg–Oberlin–Tao: Kakeya, aber mit „enthält eine Gerade“ statt „trifft jede Gerade“), Aussage nicht gefunden | nicht als „erste Fourier-Methode für Blockiermengen“ darstellen |
+| S/G (Nr. 77) | Umfeld bekannt, Aussage nicht gefunden; „Subspace coverings with multiplicities“ (Bishnoi–Boyadzhiyska–Das–Mészáros) ist ein anderes Problem | wie FT |
+| Z | Stabilitätsaussage mit Skala `ω(b/q²)` nicht gefunden; nearly perfect covering codes (Boruchovsky–Etzion–Roth 2025, binär) nur verwandt | als offene Frage motivieren |
+
+**Exportkorrektur übernommen:** Der Bericht verwechselte in Abschnitt Z die Hülle `L` (Größe `q^q`, Mindestabstand 2) mit einer Teilmenge `T` der Größe `b`. Richtig: Ein `T ⊆ L` der Größe `b`, das jede 2-Fläche trifft, wäre ein perfekter Radius-1-Code; das ist in `L` unmöglich, weil Punkte von `L ∖ T` zu `T` Abstand ≥ 2 haben. Also `s > 0` für jede lateinische Hülle, auch nichtlineare (elementar, B); asymptotisch nichts.
+
+**Beleggrenzen:** knapp 20 Volltexte, keine Neuheitsbehauptung („in den geprüften Quellen nicht gefunden“). Zwei Autorenangaben im Bericht waren falsch und sind im Export korrigiert; Jamison nicht im Volltext; Quelle [15] (Math. Z. 2026) und die Übersicht 2024 bibliographisch unvollständig. Vor einem Manuskript alle Zitate mit einer Zitatprüfung nachziehen.
