@@ -56,3 +56,17 @@ Lieferungen: [Fable-Gegenlese](claude/R3_TQ_GEGENLESE_H_FABLE.md) (`claude:msgba
 **Eigener Fehler:** Die Signalschwelle `δ/q² < 1/2` bei `q = 7` im Auftrag RANG6 war durch Satz H bereits ausgeschlossen (`H/q² > 0,93`). Vor dem Versand nicht nachgerechnet.
 
 **Lesart:** Die Front liegt bei Rang 6 und 7: H liefert dort nur eine Konstante, die Zufallsgrenze greift noch nicht. Zylinder sind ausgeschlossen, die Kodimension-2-Verfeinerung von H ist ausgeschlossen. Offen ist, ob nichtzylindrische `W` mit `δ = O(q²)` existieren; die Messung sagt dazu nichts.
+
+## Nachtrag 2, 11.12. 15:10 (Satz FT, Tomographie)
+
+Lieferung: [Tomographie](R3_TQ_MOONSHOT_TOMOGRAPHIE_CHATGPT.md) (ChatGPT, eigener Moonshot von Justus, Lesestand `main @ 7d2c669`). Gegenlese Claude (andere Modellfamilie), jeder Schritt von Hand, kein eigener Code.
+
+| Nr. | Aussage | Urteil | Belegart |
+|---|---|---|---|
+| 71 | **Satz FT:** `W ⊆ F_q^d` trifft jede Gerade mit Richtung in `D` (Sekantenrichtungen von `≥ q+1` verschiedenen Punkten): `A ≤ qδ + √q·δ^{3/2}`, schärfer FT+ und FT-k | Nachgerechnet: (1) `0 ≤ E_v ≤ q−1`, `ΣE_v = δ`; (2) für `f ∈ v^⊥` ist `F̂(f)` die Transformierte von `E_v`, also `\|F̂\| ≤ δ`, Parseval auf `H/v` gibt `A·ΣE_v²`; `m(f) ≥ 1` per Schubfach, daher `X ≤ δ²` überall; `E m = k/q`, `Var m = k(q−1)/q²` (paarweise Unabhängigkeit, weil `D` dedupliziert ist); `E X = S` (Parseval, nachgerechnet); `E(mX) = (1/q)Σ_vΣ_ℓ E_v² ≤ k(q−1)δ/q`; Kovarianzschluss, `k` kürzt sich über (7) heraus. Keine Lücke gefunden. | **B** |
+| 71a | Fester Rang `r ≥ 5`: `δ ≥ (1−o(1))q^{(2r−5)/3}`, `s/(b/q²) ≥ (1−o(1))q^{(7−r)/3}`: **Z-T für periodische `T` in Rang 5 und 6**; Rang 7 nur Konstante; Rang 4 bleibt H besser | Asymptotik nachgerechnet | B |
+| 71b | `F₄`-Hülle (`Λ = id`, Rang 5): `s_min ≥ 10` (FT+, `δ = 9` verletzt, `δ = 10` erfüllt, nachgerechnet); `F₅`-Hülle (Rang 6 = voll): `s_min ≥ 40` | exakt; mit Nr. 66: **`10 ≤ s_min(F₄) ≤ 24`** | B |
+| 71c | Lange Arrays, `W` in Hyperebene: Rang 6 ebenfalls ausgeschlossen | wie Nr. 62 | B |
+| 72 | Rang 7: hinreichend wäre, dass für jedes feste `h` die Frequenzen mit `m(f) < h` nur `o(q^{d−1})` ausmachen, uniform in `C` | nur Anschlussziel, Gegenkandidaten (viele parallele Sekanten) zuerst | offen |
+
+**Lesart:** FT ist ein anderer Hebel als H: Es benutzt die tatsächlichen Geradenüberschüsse (Obergrenze `q − 1`), nicht nur Hyperebenenbelegungen, und die exakt berechenbare Varianz der Sekantenmultiplizität. Die Front verschiebt sich auf Rang 7. Im vollen Rang (`d = q`) gibt FT nur `δ ≳ b^{2/3}q^{−1/3}`, also kein allgemeines Z-T. Priorität (Fourier-Methoden für Richtungs-Blockiermengen) nicht geprüft; vor einer Veröffentlichung Literaturprüfung.

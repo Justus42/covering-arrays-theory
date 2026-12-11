@@ -189,3 +189,4 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-11 | `ZT-STOERUNG` | ChatGPT, Z-T unter Störung q=3 (MILP), q=4 (Heuristik, P ⊆ F₄-Hülle) | q=3: s=4 bis m≤2, s=3 bei m=6,9; F₄-Hülle s ≤ 24 | Messung | [Lieferung](fernziel/R3_TQ_ZT_STOERUNG_CHATGPT.md)
 2026-12-11 | `RANG6` | ChatGPT, Gegenmodellsuche Rang 5/6 (q=5,7), Heuristik 5–8 s | kein kleiner Zeuge; Werte nahe trivialer Schranke q⁴−q³; Zylinder und Kodim-2 ausgeschlossen | Messung (schwach) + B | [Lieferung](fernziel/R3_TQ_RANG6_CHATGPT.md)
 2026-12-11 | `GEGENLESE-H` | Fable `claude:msgbatch_01RyJVpaWV91XtLk78BLieE7` (~1,08 US-$), Satz H, H-R, §1.5, §3.1 | alles richtig, Präzisierungen | B | [Lieferung](fernziel/claude/R3_TQ_GEGENLESE_H_FABLE.md)
+2026-12-11 | `ZT-TOMOGRAPHIE` | ChatGPT (Moonshot Justus), Satz FT, exakte Kontrollen q=3,4,5 | Z-T periodisch Rang 5/6; F₄-Hülle s_min ≥ 10, F₅-Hülle ≥ 40 | B (Hand, Claude) | [Lieferung](fernziel/R3_TQ_MOONSHOT_TOMOGRAPHIE_CHATGPT.md)
