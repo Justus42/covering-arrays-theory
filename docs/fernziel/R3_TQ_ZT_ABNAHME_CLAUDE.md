@@ -179,3 +179,18 @@ Lieferung: [Rang 7 Kollisionen](claude/R3_TQ_RANG7_KOLLISIONEN_FABLE.md) (Fable,
 | 85 | offen; enger gefasst: fehlt der robuste Schritt „hohe additive Energie ⇒ Dreiraum-Struktur“ in allen Charakteristiken | offen |
 
 **Lesart:** Rang 7 ist nicht geschlossen, aber auf ein Problem der additiven Kombinatorik zurückgeführt: Mengen fast maximaler additiver Energie müssen strukturiert sein (Balog–Szemerédi–Gowers, Freiman-Typ-Sätze). Ob die bekannten inversen Sätze (mit Verlusten, die nur von `C₀` abhängen) die Struktur liefern, die der Modellsatz braucht, ist die nächste Frage. Gegenlese der Nr. 86–91 durch ChatGPT steht aus.
+
+## Nachtrag 10, 12.12. 08:40 (Gegenlese Rang 7 Kollisionen)
+
+Lieferung: [Gegenlese](R3_TQ_GEGENLESE_KOLLISIONEN_CHATGPT.md) (ChatGPT, Lesestand `04813c5`). Gelesen vollständig.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| 86 | Schattenungleichung richtig (Parseval auf `H/U`, Kreuzterme nichtnegativ) | C → **B** |
+| 87 | Satz O richtig mit Schwelle `q ≥ 8C₀²` und Konstante; „logisch unabhängig“ nicht bewiesen, richtig ist „zusätzliche notwendige Bedingung“ | C → **B** |
+| 88 | Satz A richtig mit allen Konstanten; „fast maximal“ heißt konstanter Anteil `c(C₀)` von `\|Λ\|³`, nicht `1 − o(1)`; Vierraumschranke richtig | C → **B** |
+| 89 | σ-Regel, Lemma J2, Satz Q richtig; Satz Q braucht `q ≥ 5` und Ausnahmerichtungen `ξ = o(q²)` für die Kurzfassung `δ ≥ (4−o(1))q³`; σ-Regel an allen fünf Momentlagen exakt bestätigt | C → **B** |
+| 90 | Widerlegung des konkreten Hankel-Nichtverschwindens richtig; keine allgemeine Aussage gegen Potenzsummenmethoden | C → **B** |
+| 91 | richtig **nur im exakten Modell** M1–M3 (gesättigte Defekte `q−1` auf genau einem affinen Dreiraum je Richtung) | **B** (Modell) |
+
+**Was für die Übertragung fehlt (ChatGPT §6.4):** Satz A liefert additive Struktur der **Frequenzen** im Dualraum; der Modellsatz braucht Struktur der **Liniendefekte** im Urraum (gesättigt bei `q−1`, auf einem Dreiraum). Dazwischen liegen: eine robuste Fassung von M1, der Weg vom Fourierträger zu den Defekten, mehrere Flachstücke je Richtung, und in Erweiterungskörpern der Unterschied zwischen `F_p`-additiver und `F_q`-linearer Struktur. Der Engpass ist also breiter als „BSG + Freiman“.
