@@ -210,3 +210,18 @@ Lieferung: [Rang 7 Struktur](claude/R3_TQ_RANG7_STRUKTUR_FABLE.md) (Fable `claud
 | 98 | quantitativ `δ ≥ q^{3+ε₀}` | Skizze |
 
 **Lesart:** Fable umgeht die inversen Sätze: `J_N` ist unter `F_q^*` abgeschlossen, zusammen mit `|J_N ∩ v^⊥| = O(q³)` erzwingt das gesättigte Skalarklassen und damit schwere Hyperebenen im Urraum; der `F_p`/`F_q`-Unterschied entfällt. Falls die Gegenlese hält, ist Z-T für periodische `T` bis Rang 7 bewiesen. Fable hatte den Originaltext von Satz R nicht vorliegen (nur die Gegenlese-Angaben); die Eingänge E1–E4 sind gegen die abgenommenen Fassungen zu prüfen.
+
+## Nachtrag 12, 12.12. 09:45 (Gegenlese Satz Z7)
+
+Lieferung: [Gegenlese Z7](R3_TQ_GEGENLESE_Z7_CHATGPT.md) (ChatGPT, Lesestand `c41f08c`, Handrechnung ohne Code). Gelesen vollständig.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| E1–E4 | stimmen mit den abgenommenen Fassungen überein; `J_N` skalarabgeschlossen, `0 ∉ J_N` | B |
+| 92–94 | richtig mit allen Konstanten (Schwellen in Satz F und E3 präzisiert) | C → **B** |
+| 95 | Schubfachschluss in Schritt 4 trägt die Konstante nicht (ein `F_v` kann mehrere schwere Ebenen enthalten); **lokale Reparatur:** `c_K = β⁴/(16C₀⁴)` | C → **B** nach Korrektur |
+| 96 | **Satz Z7 richtig** nach der Korrektur; alle Schwellen nur von `C₀` abhängig | C → **B** |
+| 97 | Gegenmodelle tragen als abstrakte Defektfunktionen; Skalarabschluss des `F_p`-Modells `Θ(q^{7/2})` statt `Θ(q⁴)` | C → **B** (korrigiert) |
+| 98 | Exponent `q^{3+ε₀}` nicht abgenommen | Skizze |
+
+**Stand:** Z-T ist für periodische `T` in `F_q`-linearer Hülle bis Quotientenrang 7 bewiesen (Satz H, FT, Z7), qualitativ (`q ≥ q₀(C₀)`). Nicht erfasst: Rang ≥ 8, voller Rang, nichtlineare Hüllen, KV-L.
