@@ -163,3 +163,65 @@ Lieferung: [Gegenlese](R3_TQ_GEGENLESE_DICHOTOMIE_CHATGPT.md) (ChatGPT, Lesestan
 | 85 | offen. Messung (25 Lagen, `q = 7–13`, `N = 2, 4, 8`): `J₂` trifft je nach Lage alle bis eine Richtung (Momentkurve `q = 13`: 1 von 91); ab `J₄` fast immer volle Unterstützung. Bei kleinem `q` liegt `N` aber nahe am Mittel `μ ≈ q/2`, also keine Aussage über die Asymptotik; Energie nicht messbar ohne `W` | Messung |
 
 **Stand Rang 7:** Werkzeuge (Lemma S, Satz G, Satz M, Satz R), billige Klassen und notwendige Bedingungen sind abgenommen. Offen bleibt allein Nr. 85: ob bei wachsendem `q` die Kollisionen fast injektiver Formen über `Θ(q²)` Richtungen streuen können.
+
+## Nachtrag 9, 11.12. 23:30 (Rang 7 wandernde Kollisionen, Fable)
+
+Lieferung: [Rang 7 Kollisionen](claude/R3_TQ_RANG7_KOLLISIONEN_FABLE.md) (Fable, Erstlauf `claude:msgbatch_01TidaPqGr8NrqZM9VY6vNAD` ohne Text bei Tokengrenze, ~2,94 $; Fortsetzung `claude:msgbatch_01D3EMATDBh72TJV1prqVjWh`, ~1,12 $). Auftrag bewusst offen gestellt. Gelesen: Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 86 | Schattenungleichung `Σ_{f∈U^⊥} X ≥ q^{−(u−1)} Σ_{f∈v^⊥} X` für jeden Unterraum `U ∋ v`, jeder Rang | C |
+| 87 | Satz O: im Fenster muss Energie auf Formen mit überdurchschnittlich vielen annullierten Richtungen liegen (`q ≥ 8C₀²`) | C |
+| 88 | Satz A: mindestens `q²/(8C₀)` Richtungen tragen Mengen `Λ_v` fast injektiver Formen der Größe `Θ(q³)` mit fast maximaler additiver Energie (`≥ q⁹/(256C₀⁷)`); höchstens `32C₀³q^{3/2}` solche Richtungen in einem Vierraum | C |
+| 89 | σ-Regel für Formen mit genau einer Kollision, Lemma J2, Satz Q (`q` ungerade, Rangbedingung ⇒ `δ ≥ (4−o(1))q³`, nur Konstante) | C |
+| 90 | Hankel-Ansatz (Potenzsummen) in der vorgeschlagenen Form falsch (Momentkurve) | C |
+| 91 | Modellsatz: Überschuss je Richtung exakt auf einem affinen Dreiraum ist unmöglich | C (Modell), Übertragung Skizze |
+| 85 | offen; enger gefasst: fehlt der robuste Schritt „hohe additive Energie ⇒ Dreiraum-Struktur“ in allen Charakteristiken | offen |
+
+**Lesart:** Rang 7 ist nicht geschlossen, aber auf ein Problem der additiven Kombinatorik zurückgeführt: Mengen fast maximaler additiver Energie müssen strukturiert sein (Balog–Szemerédi–Gowers, Freiman-Typ-Sätze). Ob die bekannten inversen Sätze (mit Verlusten, die nur von `C₀` abhängen) die Struktur liefern, die der Modellsatz braucht, ist die nächste Frage. Gegenlese der Nr. 86–91 durch ChatGPT steht aus.
+
+## Nachtrag 10, 12.12. 08:40 (Gegenlese Rang 7 Kollisionen)
+
+Lieferung: [Gegenlese](R3_TQ_GEGENLESE_KOLLISIONEN_CHATGPT.md) (ChatGPT, Lesestand `04813c5`). Gelesen vollständig.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| 86 | Schattenungleichung richtig (Parseval auf `H/U`, Kreuzterme nichtnegativ) | C → **B** |
+| 87 | Satz O richtig mit Schwelle `q ≥ 8C₀²` und Konstante; „logisch unabhängig“ nicht bewiesen, richtig ist „zusätzliche notwendige Bedingung“ | C → **B** |
+| 88 | Satz A richtig mit allen Konstanten; „fast maximal“ heißt konstanter Anteil `c(C₀)` von `\|Λ\|³`, nicht `1 − o(1)`; Vierraumschranke richtig | C → **B** |
+| 89 | σ-Regel, Lemma J2, Satz Q richtig; Satz Q braucht `q ≥ 5` und Ausnahmerichtungen `ξ = o(q²)` für die Kurzfassung `δ ≥ (4−o(1))q³`; σ-Regel an allen fünf Momentlagen exakt bestätigt | C → **B** |
+| 90 | Widerlegung des konkreten Hankel-Nichtverschwindens richtig; keine allgemeine Aussage gegen Potenzsummenmethoden | C → **B** |
+| 91 | richtig **nur im exakten Modell** M1–M3 (gesättigte Defekte `q−1` auf genau einem affinen Dreiraum je Richtung) | **B** (Modell) |
+
+**Was für die Übertragung fehlt (ChatGPT §6.4):** Satz A liefert additive Struktur der **Frequenzen** im Dualraum; der Modellsatz braucht Struktur der **Liniendefekte** im Urraum (gesättigt bei `q−1`, auf einem Dreiraum). Dazwischen liegen: eine robuste Fassung von M1, der Weg vom Fourierträger zu den Defekten, mehrere Flachstücke je Richtung, und in Erweiterungskörpern der Unterschied zwischen `F_p`-additiver und `F_q`-linearer Struktur. Der Engpass ist also breiter als „BSG + Freiman“.
+
+## Nachtrag 11, 12.12. 09:35 (Rang 7 Struktur, Fable: Beweisvorschlag Z7)
+
+Lieferung: [Rang 7 Struktur](claude/R3_TQ_RANG7_STRUKTUR_FABLE.md) (Fable `claude:msgbatch_01TojiNihVZKVWHKTEZWJ7o1`, ~2,52 $, ohne Fortsetzung). Auftrag offen gestellt. Gelesen: Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 92 | Lemma KL: `Σ_{t≠0} X(tf) = q·Σ_a h_a² − δ²`, `h_a = \|W ∩ f^{-1}(a)\| − q⁴ ≥ 0` (Hyperebenenüberschüsse) | C; von Claude nachgerechnet (Parseval auf `F_q`, `h_a ≥ 0` wie in Satz H) |
+| 93 | Satz F (robustes M1/M3): jede gute Richtung hat einen affinen Dreiraum `B_v ∋ v` mit `\|W ∩ B_v\| ≥ q² + βq³` und vielen gesättigten `J_N`-Klassen | C |
+| 94 | Lemma AX: Energie je projektivem Punkt begrenzt; höchstens `C_A q^{3/2}` gute `v` mit `a ∈ U_v` (`q ≥ 121C₀³`) | C |
+| 95 | Satz KR: einseitige Kreuzung, robust, mehrere Flachstücke je Richtung erlaubt | C |
+| 96 | **Satz Z7: Z-T für periodische `T` vom Quotientenrang 7** (`F_q`-lineare Hülle, `q ≥ q₀(C₀)`) | C, **Gegenlese vordringlich** |
+| 97 | Brücke „additive Energie ⇒ Dreiraum“ über inverse Sätze in der gestellten Form falsch (Bohr-Kasten, `F_p`-Unterraum) | C |
+| 98 | quantitativ `δ ≥ q^{3+ε₀}` | Skizze |
+
+**Lesart:** Fable umgeht die inversen Sätze: `J_N` ist unter `F_q^*` abgeschlossen, zusammen mit `|J_N ∩ v^⊥| = O(q³)` erzwingt das gesättigte Skalarklassen und damit schwere Hyperebenen im Urraum; der `F_p`/`F_q`-Unterschied entfällt. Falls die Gegenlese hält, ist Z-T für periodische `T` bis Rang 7 bewiesen. Fable hatte den Originaltext von Satz R nicht vorliegen (nur die Gegenlese-Angaben); die Eingänge E1–E4 sind gegen die abgenommenen Fassungen zu prüfen.
+
+## Nachtrag 12, 12.12. 09:45 (Gegenlese Satz Z7)
+
+Lieferung: [Gegenlese Z7](R3_TQ_GEGENLESE_Z7_CHATGPT.md) (ChatGPT, Lesestand `c41f08c`, Handrechnung ohne Code). Gelesen vollständig.
+
+| Nr. | Urteil | Belegart |
+|---|---|---|
+| E1–E4 | stimmen mit den abgenommenen Fassungen überein; `J_N` skalarabgeschlossen, `0 ∉ J_N` | B |
+| 92–94 | richtig mit allen Konstanten (Schwellen in Satz F und E3 präzisiert) | C → **B** |
+| 95 | Schubfachschluss in Schritt 4 trägt die Konstante nicht (ein `F_v` kann mehrere schwere Ebenen enthalten); **lokale Reparatur:** `c_K = β⁴/(16C₀⁴)` | C → **B** nach Korrektur |
+| 96 | **Satz Z7 richtig** nach der Korrektur; alle Schwellen nur von `C₀` abhängig | C → **B** |
+| 97 | Gegenmodelle tragen als abstrakte Defektfunktionen; Skalarabschluss des `F_p`-Modells `Θ(q^{7/2})` statt `Θ(q⁴)` | C → **B** (korrigiert) |
+| 98 | Exponent `q^{3+ε₀}` nicht abgenommen | Skizze |
+
+**Stand:** Z-T ist für periodische `T` in `F_q`-linearer Hülle bis Quotientenrang 7 bewiesen (Satz H, FT, Z7), qualitativ (`q ≥ q₀(C₀)`). Nicht erfasst: Rang ≥ 8, voller Rang, nichtlineare Hüllen, KV-L.
