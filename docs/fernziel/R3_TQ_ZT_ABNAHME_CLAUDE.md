@@ -194,3 +194,19 @@ Lieferung: [Gegenlese](R3_TQ_GEGENLESE_KOLLISIONEN_CHATGPT.md) (ChatGPT, Lesesta
 | 91 | richtig **nur im exakten Modell** M1–M3 (gesättigte Defekte `q−1` auf genau einem affinen Dreiraum je Richtung) | **B** (Modell) |
 
 **Was für die Übertragung fehlt (ChatGPT §6.4):** Satz A liefert additive Struktur der **Frequenzen** im Dualraum; der Modellsatz braucht Struktur der **Liniendefekte** im Urraum (gesättigt bei `q−1`, auf einem Dreiraum). Dazwischen liegen: eine robuste Fassung von M1, der Weg vom Fourierträger zu den Defekten, mehrere Flachstücke je Richtung, und in Erweiterungskörpern der Unterschied zwischen `F_p`-additiver und `F_q`-linearer Struktur. Der Engpass ist also breiter als „BSG + Freiman“.
+
+## Nachtrag 11, 12.12. 09:35 (Rang 7 Struktur, Fable: Beweisvorschlag Z7)
+
+Lieferung: [Rang 7 Struktur](claude/R3_TQ_RANG7_STRUKTUR_FABLE.md) (Fable `claude:msgbatch_01TojiNihVZKVWHKTEZWJ7o1`, ~2,52 $, ohne Fortsetzung). Auftrag offen gestellt. Gelesen: Kopf und Ergebnistabelle.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 92 | Lemma KL: `Σ_{t≠0} X(tf) = q·Σ_a h_a² − δ²`, `h_a = \|W ∩ f^{-1}(a)\| − q⁴ ≥ 0` (Hyperebenenüberschüsse) | C; von Claude nachgerechnet (Parseval auf `F_q`, `h_a ≥ 0` wie in Satz H) |
+| 93 | Satz F (robustes M1/M3): jede gute Richtung hat einen affinen Dreiraum `B_v ∋ v` mit `\|W ∩ B_v\| ≥ q² + βq³` und vielen gesättigten `J_N`-Klassen | C |
+| 94 | Lemma AX: Energie je projektivem Punkt begrenzt; höchstens `C_A q^{3/2}` gute `v` mit `a ∈ U_v` (`q ≥ 121C₀³`) | C |
+| 95 | Satz KR: einseitige Kreuzung, robust, mehrere Flachstücke je Richtung erlaubt | C |
+| 96 | **Satz Z7: Z-T für periodische `T` vom Quotientenrang 7** (`F_q`-lineare Hülle, `q ≥ q₀(C₀)`) | C, **Gegenlese vordringlich** |
+| 97 | Brücke „additive Energie ⇒ Dreiraum“ über inverse Sätze in der gestellten Form falsch (Bohr-Kasten, `F_p`-Unterraum) | C |
+| 98 | quantitativ `δ ≥ q^{3+ε₀}` | Skizze |
+
+**Lesart:** Fable umgeht die inversen Sätze: `J_N` ist unter `F_q^*` abgeschlossen, zusammen mit `|J_N ∩ v^⊥| = O(q³)` erzwingt das gesättigte Skalarklassen und damit schwere Hyperebenen im Urraum; der `F_p`/`F_q`-Unterschied entfällt. Falls die Gegenlese hält, ist Z-T für periodische `T` bis Rang 7 bewiesen. Fable hatte den Originaltext von Satz R nicht vorliegen (nur die Gegenlese-Angaben); die Eingänge E1–E4 sind gegen die abgenommenen Fassungen zu prüfen.
