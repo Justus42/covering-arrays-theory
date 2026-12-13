@@ -115,7 +115,7 @@ class Bau:
 
 
 class Modell:
-    def __init__(self, q, mode="bin", delta=0, maxw=None, log=print, norm_eq=False):
+    def __init__(self, q, mode="bin", delta=0, maxw=None, log=print, norm_eq=False, lokw=None):
         """mode: 'bin' (R), 'real' (P+), 'box' (P+ mit 0 <= x <= 1)."""
         self.q, self.mode = q, mode
         self.binary = mode == "bin"
@@ -147,6 +147,34 @@ class Modell:
             if p == 2:
                 chi = chi.real
             is0 = not np.any(f[:q] != f[q])
+            if p > 2 and not is0:
+                # rationaler, zirkulanter Block: Zeilen (R, s), Eintrag sum_{u: f(u) = s'-s} y(R + (u + R'))
+                # (Gram-Matrix der Polynome sum_{f(t)=s} x^(t+R); gleichwertig zu den Bloecken a f, a in F_p)
+                fv = tr  # q prim: f(t) selbst
+                dim = p * NR
+                ka = np.arange(NR)
+                RR, CC, VV = [], [], []
+                AB = (ka[:, None] * NR + ka[None, :])
+                for d in range(p):
+                    Td = np.nonzero(fv == d)[0]
+                    cc = Cblk[:, :, Td].reshape(NR * NR, -1)
+                    key_r = np.repeat(np.arange(NR * NR), len(Td))
+                    key_c = cc.ravel()
+                    o = np.lexsort((key_c, key_r))
+                    kr, kc = key_r[o], key_c[o]
+                    new = np.ones(len(kr), dtype=bool)
+                    new[1:] = (kr[1:] != kr[:-1]) | (kc[1:] != kc[:-1])
+                    starts = np.nonzero(new)[0]
+                    cnt = np.diff(np.append(starts, len(kr)))
+                    ur, uc = kr[starts], kc[starts]
+                    a_, b_ = ur // NR, ur % NR
+                    for s_ in range(p):
+                        RR.append((a_ * p + s_) * dim + b_ * p + (s_ + d) % p)
+                        CC.append(uc)
+                        VV.append(cnt.astype(float))
+                B.add("psd", f"mom f={''.join(map(str, f))} |O|={fsizes[fi]} (rational)", dim,
+                      np.concatenate(RR), np.concatenate(CC), np.concatenate(VV))
+                continue
             keep = list(range(NR))
             if p == 2:
                 keep = [a for a, R in enumerate(rows) if len(R) == 1 or R[1] == 0 or tr[R[1]] == 0]
@@ -166,11 +194,15 @@ class Modell:
                 vv = np.concatenate([vv.ravel(), np.ones(len(r0))])
             B.add("psd", f"mom f={''.join(map(str, f))} |O|={fsizes[fi]}", dim, rr, cc, vv)
         # ---- Lokalisierungen mit Zeilen leer + Punkte ----
-        dim = n + 1
+        wts = (L.P != 0).sum(axis=1)
+        lokpts = np.arange(n) if lokw is None else np.nonzero(wts <= lokw)[0]
+        self.lokpts = lokpts
+        dim = len(lokpts) + 1
+        log(f"  Lokalisierung: {dim} Zeilen (lokw={lokw})")
         I, J = np.meshgrid(np.arange(dim), np.arange(dim), indexing="ij")
-        # Tupel m_i m_j: Punkt i-1 bzw. leer (-1)
-        mi = np.where(I > 0, I - 1, -1)
-        mj = np.where(J > 0, J - 1, -1)
+        # Tupel m_i m_j: Punkt lokpts[i-1] bzw. leer (-1)
+        mi = np.where(I > 0, lokpts[np.maximum(I - 1, 0)], -1)
+        mj = np.where(J > 0, lokpts[np.maximum(J - 1, 0)], -1)
         ent = (I * dim + J)
 
         def lok(name, terms):
