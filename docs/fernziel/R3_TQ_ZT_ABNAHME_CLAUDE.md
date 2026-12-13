@@ -254,3 +254,34 @@ Lieferung: [Lochschnitt](R3_TQ_LOCHSCHNITT_CODEX.md) (PR #379, Branch `codex/tq-
 **Anmerkungen.** (a) Die Konstanten sind großzügig, z. B. ist der Verlust in §4 höchstens `B + 5CqB`. (b) Im Extremfall verlangt (4) im Kern: `m` Farbklassen in `U_I`, deren Kugeln an fast jedem `y ∈ Y_I` alle Farben zeigen, also fast perfekte Codes (Mindestabstand 3, Größe `≈ b`) im Lochschnitt von `h` kurzen Arrays. Das ist dieselbe Starrheit wie beim perfekten Code `K`: Eine exakte Schicht hat überhaupt keine Löcher (`B_1(K) = W`). (c) (4) ist eine **Lockerung**: Klassengrößen und Flächenabdeckung der Farben aus `J` fallen weg. Hauptrisiko des Wegs ist, dass (4) für künstliche Familien falsch ist. Ein Gegenbeispiel kenne ich nicht. (d) §6 zeigt, dass Momente einzelner Schichten (4) nicht entscheiden. Das passt zu Fables Befund (Nr. 100), dass zweite Momente allein nicht reichen dürften.
 
 **Empfehlung:** #379 mergen.
+
+## Nachtrag 15, 13.12. 23:15 (Gegenlese Z-T robust, ChatGPT)
+
+Lieferung: [Gegenlese Z-T robust](R3_TQ_GEGENLESE_ROBUST_CHATGPT.md) zu [Z-T robust](claude/R3_TQ_ZT_ROBUST_CLAUDECODE.md) (#378). Prüfcode aus Anhang A von mir neu ausgeführt, die Rohausgabe ist identisch mit Anhang B. Den FL-Gegenfall habe ich nachvollzogen: `W = V`, `q = 3`, `C₀ = 72`, also weit außerhalb jedes echten Fensters. Er trifft nur das unqualifiziert quadrierte endliche Korollar.
+
+| Aussage (Z-T robust) | Belegart |
+|---|---|
+| Lemma T, Satz P mit Klassenform, Lemma A/B, `m`-Identität | **B** |
+| Satz R (Definitionsbereich der Vorabschätzung `δ ≤ (q−2)A` ausdrücklich, für R automatisch); R5 | **B** |
+| KV-L periodisch-linear mit linearer lateinischer Hülle, Rang ≤ 6, `C₁ < 2` (bzw. `C₀ < 2/7`); Prüffamilie (gesamte Ausreißermenge im Flat) | **B** |
+| Rang 7, kleine Konstanten, `C₀ ≤ 0,131525` bei `C = 7C₀` (alle sechs Schwellen exakt bestätigt) | **B** |
+| Schichtform | **B** |
+| FL Hauptungleichung, mit Fallunterscheidung `N₀ ≤ qε` / `e < q` (Gegenlese §5.2) | **B** in reparierter Fassung |
+| FL endliche Fensterform und Bogen-Ausschluss: nur mit Positivteil, `(q−1−D₀)_+² > 2qD₀`, obere Wurzel; Qvist bestätigt | **B** in reparierter Fassung; die unqualifizierte Fassung ist falsch |
+| Lemma U; Bedingung 2 nur im **Unabhängigkeitsteil** automatisch; Bedingung 4 folgt nur bis auf Konstanten | **B** mit dieser Reichweite |
+| §3 (zwei Flats, Nicht-Bogen, robustes Z7) | Skizze, offen |
+
+**Folge:** Damit ist B: In der periodisch-linearen Klasse ist KV-L für `C₁ < 2` in Rang ≤ 6 ausgeschlossen. Die Schranke `C₁ = 2` ist nur die Grenze der Abschätzung `N ≥ 1`, keine bewiesene Scharfheit. Nächster Rechentest wäre die exakte Zwei-Flat-Rechnung (Rang 5, `q = 5, 7`), Entscheidungsfrage (c) im Bericht von #378.
+
+## Nachtrag 16, 13.12. 23:20 (Gegenlese Satz T und Flächenmodell, ChatGPT)
+
+Lieferung: [Gegenlese Satz T](R3_TQ_GEGENLESE_SATZ_T_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch. Das Zusatzlemma (höchstens eine Fläche je Koordinatenpaar) habe ich nachvollzogen: `E_v(Φ′/v) = |W∩Φ′| − |Φ′|/q` hängt nicht von der Richtung ab.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 101 | Satz T, Schritte 1–4, in jedem Rang; Fensterfolgen (`κ ≤ C₀`, `θ ≥ 8κ` für `q ≥ 8C₀²`, Tail `≥ q^{6−d}/(16C₀³)`, weniger als `q²/(9C₀³) − 1` schwere Nichtnullformen ⇒ Fenster leer); gilt auch für Pseudolösungen | **B** (C → B, Konstanten unverändert) |
+| 102 | Lokales Flächenmodell im vollen Rang: `≤ 6` Kollisionen, genau `q²(q−1)` Formen in `J_7` (`q ≥ 7`, gemessen `q = 7, 11`); lokale Sättigung mit `J_7` verträglich | **B (Modell)** + Messung |
+| 102a | Kreuzung im exakten Modell (alle `D` modelliert) führt zum Widerspruch, nach drei Ergänzungen: Zählung der Hyperflächen in Schritt 1, Zusatzlemma zur Eindeutigkeit der Koordinatenpaare, Auswahl `w`-paralleler Flächen vor dem Quotienten | **B (Modell)** in ergänzter Fassung |
+| — | Übertragung auf beliebiges `W` oder Pseudolösungen, Z-T ab Rang 8 | offen |
+
+**Wichtig für den Pseudolösungs-Auftrag:** Satz T benutzt keine Zweiwertigkeit, die Kreuzung dagegen schon (`B_v ⊂ W`). Gibt es Pseudolösungen im Fenster, fällt genau die Kreuzung als Werkzeug weg.
