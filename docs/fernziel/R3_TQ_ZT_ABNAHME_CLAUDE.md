@@ -285,3 +285,13 @@ Lieferung: [Gegenlese Satz T](R3_TQ_GEGENLESE_SATZ_T_CHATGPT.md). Prüfcode von 
 | — | Übertragung auf beliebiges `W` oder Pseudolösungen, Z-T ab Rang 8 | offen |
 
 **Wichtig für den Pseudolösungs-Auftrag:** Satz T benutzt keine Zweiwertigkeit, die Kreuzung dagegen schon (`B_v ⊂ W`). Gibt es Pseudolösungen im Fenster, fällt genau die Kreuzung als Werkzeug weg.
+
+## Nachtrag 17, 13.12. 23:25 (zweiter unabhängiger Lauf der Gegenlese Z-T robust)
+
+[Zweiter Lauf](R3_TQ_GEGENLESE_ROBUST_CHATGPT_2.md): Derselbe Auftrag wurde versehentlich zweimal abgeschickt. Gelesen wurde `main` bei `c73a851`. Eigener Code, von mir neu ausgeführt, die Rohausgabe ist identisch. Die Urteile stimmen mit Nachtrag 15 überein.
+- **Gleiche Reparaturen:** Positivteil in FL, Fall `e = q`, Reichweite von Lemma U.
+- **Gleiche Schwellen:** alle sechs.
+- **Unabhängig gewählter FL-Gegenfall:** `Π = ⟨(1,1,1,1)⟩` statt `⟨(1,1,1,2)⟩`.
+- **Zweiter Literaturbeleg für Qvist:** Bariffi–Mattheus–Neri–Rosenthal, Lemma 4.3 (DOI 10.1007/s10623-022-01054-y).
+
+Damit sind die B-Einstufungen aus Nachtrag 15 doppelt gestützt.
