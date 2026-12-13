@@ -1,0 +1,3 @@
+q=3: volles LP 2.764982   nur parallele Geraden 2.764982   (Zeilen 24 / 12)
+q=4: volles LP 13.196638   nur parallele Geraden 13.196638   (Zeilen 45 / 21)
+q=5: volles LP 90.304871   nur parallele Geraden 90.304871   (Zeilen 132 / 60)

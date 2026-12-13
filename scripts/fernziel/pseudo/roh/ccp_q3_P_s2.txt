@@ -1,0 +1,27 @@
+start 0: |W|=15 delta0=6  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.0s
+start 1: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.0s
+start 2: |W|=14 delta0=5  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.0s
+start 3: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 4: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 5: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 6: |W|=13 delta0=4  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 7: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 8: |W|=15 delta0=6  ->  delta=4.242641  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.1s
+start 9: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.1s
+start 10: |W|=14 delta0=5  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.2s
+start 11: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.2s
+start 12: |W|=15 delta0=6  ->  delta=3.286335  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.2s
+start 13: |W|=13 delta0=4  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.2s
+start 14: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.2s
+start 15: |W|=14 delta0=5  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 5  t=0.2s
+start 16: |W|=15 delta0=6  ->  delta=3.286335  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.2s
+start 17: |W|=14 delta0=5  ->  delta=3.133398  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.2s
+start 18: |W|=15 delta0=6  ->  delta=3.837613  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.3s
+start 19: |W|=15 delta0=6  ->  delta=3.530090  ||F||^2=6.0000 Ziel 6.0000  Iterationen 6  t=0.3s
+
+bestes delta = 3.133398  (Nr. 78: A/k = 1.5000)
+Werte der Geradenueberschuesse E (gerundet): {0.0: 42, 1.566699: 12}
+Anzahl verschiedener F-Werte: 3  min/max F: -0.34815531191139576 0.6963106238227914
+Energieanteil nach m(f): {1: 0.7273, 2: 0.0909, 3: 0.1212, 6: 0.0606}
+exakt (Raster 1/1000000): E in [0,q-1]: False, delta = 3.133395, ||F||^2 - Ziel = 1.118e-05
+exakt (Raster 1/1000000000): E in [0,q-1]: True, delta = 3.133401, ||F||^2 - Ziel = 1.200e-05

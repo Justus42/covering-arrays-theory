@@ -1,0 +1,20 @@
+q=3: v_0 = (0, 1) (Koordinaten 0..3), Schwelle 2.7650
+   lam=0.22222  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.59259  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.25926  LL<=(q-1)mu   w=(0, 1)  Abstand der Geraden=0
+q=4: v_0 = (0, 1) (Koordinaten 0..4), Schwelle 13.1966
+   lam=0.46875  LL>=0         w=(0, 1)  Abstand der Geraden=4
+   lam=0.23438  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.46875  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.23438  LL<=(q-1)mu   w=(0, 1)  Abstand der Geraden=0
+q=5: v_0 = (0, 1) (Koordinaten 0..5), Schwelle 90.3049
+   lam=0.06720  LL>=0         w=(0, 1)  Abstand der Geraden=5
+   lam=0.11520  LL>=0         w=(0, 1)  Abstand der Geraden=5
+   lam=0.43200  LL>=0         w=(0, 1)  Abstand der Geraden=5
+   lam=0.07680  LL>=0         w=(0, 1)  Abstand der Geraden=5
+   lam=0.03840  LL>=0         w=(0, 1)  Abstand der Geraden=4
+   lam=0.03840  LL>=0         w=(0, 1)  Abstand der Geraden=4
+   lam=0.46080  LL>=0         w=(0, 1)  Abstand der Geraden=4
+   lam=0.26880  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.32000  LL>=0         w=(0, 1)  Abstand der Geraden=2
+   lam=0.21760  LL<=(q-1)mu   w=(0, 1)  Abstand der Geraden=0

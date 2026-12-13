@@ -1,0 +1,11 @@
+q=3 P : N=1 w=1.414214  delta=3.414214  ||F||^2-Ziel=1.238e-06 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.1381  delta/(A/q^2)=3.414
+q=3 P+: N=1 w=1.808143  delta=3.808143  ||F||^2-Ziel=1.632e-07 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.2694  delta/(A/q^2)=3.808
+q=4 P : N=5 w=1.732051  delta=16.732051  ||F||^2-Ziel=6.666e-07 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.0458  delta/(A/q^2)=4.183
+q=4 P+: N=6 w=2.000000  delta=20.000000  ||F||^2-Ziel=0.000e+00 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.2500  delta/(A/q^2)=5.000
+q=5 P : N=31 w=2.000000  delta=126.000000  ||F||^2-Ziel=0.000e+00 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.0080  delta/(A/q^2)=5.040
+q=5 P+: N=36 w=3.538827  delta=147.538827  ||F||^2-Ziel=1.205e-08 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: True  delta/(A/q)=1.1803  delta/(A/q^2)=5.902
+q=7 P : N=2801 w=2.449490  delta=16808.449490  ||F||^2-Ziel=1.260e-06 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: None  delta/(A/q)=1.0001  delta/(A/q^2)=7.001
+q=7 P+: N=3179 w=5.091408  delta=19079.091408  ||F||^2-Ziel=2.575e-07 (>=0: True)  Mindestabstand Traeger=3  alle Geraden geprueft: None  delta/(A/q)=1.1352  delta/(A/q^2)=7.946
+
+q=3 Muster G: Werte [-2, 1, 4], Geradensummen [0, 9], sum G=18, ||G||^2=198
+  s = 0.174077656: max E = 1.566699 <= 2: True, min E >= 0: True, ||F||^2 = 6.000000001 >= 6: True, delta = 3.133397807 (18/sqrt(33) = 3.133397807)

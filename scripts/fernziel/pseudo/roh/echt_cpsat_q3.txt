@@ -1,0 +1,9 @@
+q=3 n=27 A=9 k=6 Geraden=54 zeitlimit=60.0 threads=4 lb=None
+  t=     0.0s  |W|=16  delta=7  bound=1
+  t=     0.0s  |W|=15  delta=6  bound=1
+  t=     0.0s  |W|=14  delta=5  bound=1
+  t=     0.0s  |W|=13  delta=4  bound=1
+status OPTIMAL obj 13.0 bound 13.0 wall 0.0
+Pruefung alle Geraden getroffen: True |W| = 13 delta = 4
+delta_echt in [ 4 , 4 ]
+W = 0 4 8 9 10 11 12 15 19 21 22 23 25
