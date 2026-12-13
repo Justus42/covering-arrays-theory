@@ -1,0 +1,9 @@
+delta=16.41500: max ||F||^2 gefunden 47.0022 (Ziel 48.0000) -> nicht gefunden
+delta=16.62250: max ||F||^2 gefunden 47.6325 (Ziel 48.0000) -> nicht gefunden
+delta=16.72625: max ||F||^2 gefunden 47.9799 (Ziel 48.0000) -> nicht gefunden
+delta=16.77812: max ||F||^2 gefunden 48.1617 (Ziel 48.0000) -> zulaessig
+delta=16.75219: max ||F||^2 gefunden 48.0702 (Ziel 48.0000) -> zulaessig
+delta=16.73922: max ||F||^2 gefunden 48.0249 (Ziel 48.0000) -> zulaessig
+
+kleinstes delta mit gefundener Pseudoloesung: 16.73922
+E-Werte: {0.0: 580, 1.73922: 10, 3.0: 50}

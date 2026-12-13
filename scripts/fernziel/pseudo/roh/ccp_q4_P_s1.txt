@@ -1,0 +1,27 @@
+start 0: |W|=118 delta0=54  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=0.3s
+start 1: |W|=117 delta0=53  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=0.6s
+start 2: |W|=121 delta0=57  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=0.8s
+start 3: |W|=123 delta0=59  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=1.1s
+start 4: |W|=117 delta0=53  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=1.4s
+start 5: |W|=117 delta0=53  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=1.7s
+start 6: |W|=120 delta0=56  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=2.0s
+start 7: |W|=121 delta0=57  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=2.3s
+start 8: |W|=120 delta0=56  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=2.6s
+start 9: |W|=122 delta0=58  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=2.9s
+start 10: |W|=121 delta0=57  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=3.2s
+start 11: |W|=120 delta0=56  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 8  t=3.5s
+start 12: |W|=118 delta0=54  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=3.8s
+start 13: |W|=118 delta0=54  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=4.1s
+start 14: |W|=117 delta0=53  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=4.4s
+start 15: |W|=121 delta0=57  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 8  t=4.8s
+start 16: |W|=116 delta0=52  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=5.1s
+start 17: |W|=119 delta0=55  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 9  t=5.5s
+start 18: |W|=120 delta0=56  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=5.9s
+start 19: |W|=122 delta0=58  ->  delta=19.909473  ||F||^2=48.0000 Ziel 48.0000  Iterationen 7  t=6.1s
+
+bestes delta = 19.909473  (Nr. 78: A/k = 6.4000)
+Werte der Geradenueberschuesse E (gerundet): {-0.0: 480, 1.244342: 160}
+Anzahl verschiedener F-Werte: 8  min/max F: -0.6999423939430909 1.4776561649909108
+Energieanteil nach m(f): {1: 0.9677, 2: 0.0, 3: 0.0, 4: 0.0, 6: 0.0, 10: 0.0323}
+exakt (Raster 1/1000000): E in [0,q-1]: False, delta = 19.909518, ||F||^2 - Ziel = 6.491e-05
+exakt (Raster 1/1000000000): E in [0,q-1]: True, delta = 19.909492, ||F||^2 - Ziel = 9.600e-05

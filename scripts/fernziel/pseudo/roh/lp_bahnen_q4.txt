@@ -1,0 +1,12 @@
+q=4 n=256 A=64 k=10 Formenbahnen=6  t=0.0s
+Punktbahnen=6  t=0.0s
+K fertig  t=0.0s
+LL-Zeilen=15  t=0.0s
+
+q=4: Nr.78 A/k=6.4000  LP(P) delta*=13.19664  LP(P+) delta*=14.82041
+  Verhaeltnis LP(P)/(A/k) = 2.0620,  LP(P)/(A/q^2) = 3.2992
+  Energie je m an der Schwelle (P):
+   {1: np.float64(0.6121), 3: np.float64(0.1869), 4: np.float64(0.1869), 10: np.float64(0.0142)}
+Laufzeit 0.2s
+[P] Dualzulaessig exakt: True;  q^d E X <= 720.001 d + 16 d^2;  Schranke < Ziel exakt fuer alle delta in [0, 13.1966]: True
+[P+] Dualzulaessig exakt: True;  q^d E X <= 720.001 d + 16 d^2;  Schranke < Ziel exakt fuer alle delta in [0, 14.8204]: True

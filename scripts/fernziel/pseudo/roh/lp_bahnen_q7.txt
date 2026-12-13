@@ -1,0 +1,12 @@
+q=7 n=823543 A=117649 k=28 Formenbahnen=80  t=1.9s
+Punktbahnen=80  t=2.5s
+K fertig  t=11.5s
+LL-Zeilen=388  t=41.1s
+
+q=7: Nr.78 A/k=4201.7500  LP(P) delta*=8329.46411  LP(P+) delta*=8767.32544
+  Verhaeltnis LP(P)/(A/k) = 1.9824,  LP(P)/(A/q^2) = 3.4692
+  Energie je m an der Schwelle (P):
+   {1: np.float64(0.4961), 2: np.float64(0.4395), 3: np.float64(0.0156), 7: np.float64(0.0028), 8: np.float64(0.0105), 9: np.float64(0.0107), 10: np.float64(0.0051), 11: np.float64(0.0028), 12: np.float64(0.0005), 15: np.float64(0.0122), 16: np.float64(0.0011), 21: np.float64(0.0023), 28: np.float64(0.0008)}
+Laufzeit 44.0s
+[P] Dualzulaessig exakt: True;  q^d E X <= 8.23278e+06 d + 208.607 d^2;  Schranke < Ziel exakt fuer alle delta in [0, 8329.4570]: True
+[P+] Dualzulaessig exakt: True;  q^d E X <= 8.28487e+06 d + 202.547 d^2;  Schranke < Ziel exakt fuer alle delta in [0, 8767.3176]: True

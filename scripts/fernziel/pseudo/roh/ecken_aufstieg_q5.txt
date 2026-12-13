@@ -1,0 +1,2 @@
+delta=108.00000: max ||F||^2 gefunden 432.0000 (Ziel 500.0000) -> nicht gefunden
+[Zeitlimit 1800 s erreicht, timeout hat den Lauf beendet; nur ein delta ausgewertet]

@@ -1,0 +1,32 @@
+q=4 n=256 A=64 k=10 Geraden=640 zeitlimit=30.0 threads=4 lb=None
+  t=     0.0s  |W|=163  delta=99  bound=1
+  t=     0.0s  |W|=157  delta=93  bound=2
+  t=     0.0s  |W|=121  delta=57  bound=5
+  t=     0.0s  |W|=119  delta=55  bound=11
+  t=     0.0s  |W|=116  delta=52  bound=18
+  t=     0.0s  |W|=115  delta=51  bound=19
+  t=     0.1s  |W|=114  delta=50  bound=58
+  t=     0.1s  |W|=113  delta=49  bound=58
+  t=     0.2s  |W|=112  delta=48  bound=60
+  t=     0.3s  |W|=111  delta=47  bound=60
+  t=     0.3s  |W|=110  delta=46  bound=60
+  t=     0.6s  |W|=109  delta=45  bound=60
+  t=     0.6s  |W|=108  delta=44  bound=60
+  t=     0.6s  |W|=105  delta=41  bound=60
+  t=     0.6s  |W|=104  delta=40  bound=60
+  t=     0.8s  |W|=103  delta=39  bound=61
+  t=     1.1s  |W|=102  delta=38  bound=61
+  t=     1.2s  |W|=101  delta=37  bound=61
+  t=     1.3s  |W|=99  delta=35  bound=61
+  t=     1.4s  |W|=98  delta=34  bound=61
+  t=     1.4s  |W|=96  delta=32  bound=61
+  t=     1.6s  |W|=95  delta=31  bound=62
+  t=     1.8s  |W|=94  delta=30  bound=62
+  t=     1.9s  |W|=93  delta=29  bound=62
+  t=     1.9s  |W|=91  delta=27  bound=62
+  t=     1.9s  |W|=89  delta=25  bound=62
+  t=     1.9s  |W|=88  delta=24  bound=62
+status FEASIBLE obj 88.0 bound 64.0 wall 30.0
+Pruefung alle Geraden getroffen: True |W| = 88 delta = 24
+delta_echt in [ 0 , 24 ]
+W = 0 2 3 5 11 15 19 20 24 25 26 28 35 37 40 46 49 53 54 55 56 61 64 69 73 77 78 79 80 86 91 93 96 97 98 100 107 108 115 119 120 122 123 125 128 132 133 134 136 143 147 151 153 156 158 159 161 164 169 170 171 173 178 180 185 191 193 199 202 204 209 210 211 213 217 220 225 228 230 231 235 239 240 247 248 252 253 254

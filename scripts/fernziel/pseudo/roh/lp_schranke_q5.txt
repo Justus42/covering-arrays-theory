@@ -1,0 +1,48 @@
+q=5 d=5 A=625 k=15 Formenbahnen=14
+Bahnen (Groesse, m): [(1, 15), (24, 10), (60, 7), (120, 6), (60, 6), (40, 6), (240, 4), (240, 4), (240, 4), (480, 3), (180, 3), (720, 2), (360, 2), (360, 1)]
+Nr. 78 fuer P: delta >= A/k = 125/3 = 41.6667
+Nr. 78 fuer P+/echt: delta >= 2500/57 = 43.8596
+
+[P] Zeilen=132  LP-Schwelle delta* = 90.304871
+  Dualschranke  q^d*E X <= 0 + 13600 d + 41 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 90.304797]  (Endpunkte True, Leitkoeffizient 41)
+
+[P+] Zeilen=132  LP-Schwelle delta* = 98.994154
+  Dualschranke  q^d*E X <= 0 + 13600 d + 41 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 98.994066]  (Endpunkte True, Leitkoeffizient 41)
+
+[R] Zeilen=251  LP-Schwelle delta* = 98.994154
+  Dualschranke  q^d*E X <= 0 + 13600 d + 41 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 98.994066]  (Endpunkte True, Leitkoeffizient 41)
+
+Zusammenfassung q=5: A/k=41.6667  P: LP 90.3049 (zertifiziert >= 90.3048)  P+: LP 98.9942 (zertifiziert >= 98.9941)  R: LP 98.9942 (zertifiziert >= 98.9941)
+
+[P] Optimum an delta = 90.30496: E X = 500.0006; Energie je Bahn (m, |O|, Anteil):
+   O=0: m=15 Anteil 0.0052
+   O=1: m=10 |O|=24 X=2044.8264 Anteil 0.0314 (X/delta^2=0.2507)
+   O=2: m=7 |O|=60 X=48.6395 Anteil 0.0019 (X/delta^2=0.0060)
+   O=4: m=6 |O|=60 X=194.5578 Anteil 0.0075 (X/delta^2=0.0239)
+   O=8: m=4 |O|=240 X=109.4388 Anteil 0.0168 (X/delta^2=0.0134)
+   O=9: m=3 |O|=480 X=342.8310 Anteil 0.1053 (X/delta^2=0.0420)
+   O=10: m=3 |O|=180 X=24.3197 Anteil 0.0028 (X/delta^2=0.0030)
+   O=11: m=2 |O|=720 X=709.9818 Anteil 0.3272 (X/delta^2=0.0871)
+   O=12: m=2 |O|=360 X=734.3015 Anteil 0.1692 (X/delta^2=0.0900)
+   O=13: m=1 |O|=360 X=1444.2834 Anteil 0.3328 (X/delta^2=0.1771)
+
+[R] Optimum an delta = 98.99425: E X = 559.3972; Energie je Bahn (m, |O|, Anteil):
+   O=0: m=15 Anteil 0.0056
+   O=1: m=10 |O|=24 X=2450.6569 Anteil 0.0336 (X/delta^2=0.2501)
+   O=2: m=7 |O|=60 X=5.5313 Anteil 0.0002 (X/delta^2=0.0006)
+   O=4: m=6 |O|=60 X=22.1251 Anteil 0.0008 (X/delta^2=0.0023)
+   O=8: m=4 |O|=240 X=12.4454 Anteil 0.0017 (X/delta^2=0.0013)
+   O=9: m=3 |O|=480 X=408.6733 Anteil 0.1122 (X/delta^2=0.0417)
+   O=10: m=3 |O|=180 X=2.7656 Anteil 0.0003 (X/delta^2=0.0003)
+   O=11: m=2 |O|=720 X=820.1122 Anteil 0.3378 (X/delta^2=0.0837)
+   O=12: m=2 |O|=360 X=822.8779 Anteil 0.1695 (X/delta^2=0.0840)
+   O=13: m=1 |O|=360 X=1642.9901 Anteil 0.3384 (X/delta^2=0.1677)
+  P: delta=  45.1524  max E X = 219.7360  Ziel 500.0000
+  P: delta=  90.3049  max E X = 500.0000  Ziel 500.0000
+  P: delta= 135.4573  max E X = 816.4124  Ziel 500.0000
+  P: delta= 180.6097  max E X = 1172.0568  Ziel 500.0000
+  P: delta= 225.7622  max E X = 1569.4546  Ziel 500.0000
+  P: delta= 270.9146  max E X = 2008.6058  Ziel 500.0000
