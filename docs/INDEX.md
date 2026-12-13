@@ -49,6 +49,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`UEBERGABE_PRUEFER_CHAT_2026-11-27.md`](UEBERGABE_PRUEFER_CHAT_2026-11-27.md) | überholt durch `STATUS.md`, `ANSAETZE.md` |
 | [`UEBERGABE_OPUS_CHAT_2026-12-03.md`](UEBERGABE_OPUS_CHAT_2026-12-03.md) | aktuell: Übergabe Prüfer-/Orchestrator-Chat (Regeln, offene Fäden, Sonntagsliste) |
 | [`UEBERGABE_R3R4_2026-12-11.md`](UEBERGABE_R3R4_2026-12-11.md) | aktuell: Übergabe Orchestrator-Chat R3/R4 (Stand Lemma Z, Korang, Hauptsatz, nächste Schritte) |
+| [`UEBERGABE_R3R4_2026-12-13.md`](UEBERGABE_R3R4_2026-12-13.md) | aktuell: Übergabe R3/R4, Stand Z-T (Nr. 60–98), laufende Aufträge, Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-11b.md`) |
 | [`phase1_dzoba_audit.md`](phase1_dzoba_audit.md) | abgeschlossen |
 
 ## `docs/phase8/`
