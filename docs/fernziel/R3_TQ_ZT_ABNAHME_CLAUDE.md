@@ -324,3 +324,18 @@ Lieferung: [Pseudolösungen in `A_q`](claude/R3_TQ_PSEUDOLOESUNGEN_CLAUDECODE.md
 | 117 | Fables Kerne `κ` bestätigt (`q = 4, 5, 7`) | C + Messung |
 
 **Lesart.** Pseudolösungen im Fenster sind weder ausgeschlossen noch gefunden. Das LP zeigt aber, was zweite Momente allein in `A_q` hergeben: einen konstanten Faktor über Nr. 78, nicht `ω`. Ein Beweis von Z-T im vollen Rang braucht also mehr als das zweite Moment: höhere Momente (Z7 benutzt schon `ΣE⁴`), Zweiwertigkeit (Kreuzung, Nr. 102a) oder Struktur. Das bestätigt Fables Vermutung.
+
+## Nachtrag 20, 14.12. 00:25 (Gegenlese Pseudolösungen, ChatGPT)
+
+Lieferung: [Gegenlese Pseudolösungen](R3_TQ_GEGENLESE_PSEUDO_CHATGPT.md). Vier Originalläufe sind bytegleich. ChatGPT hat die LP-Koeffizienten unabhängig über ganzzahlige Charakterzählung neu gebildet und die Dualzertifikate exakt rational geprüft, `q = 7` eingeschlossen. Das Begleit-ZIP liegt nicht im Repo, Code und Rohausgaben stehen vollständig in den Anhängen.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 113 | Grad-2-LP ist eine Relaxation von P und P+ (mit der Identität `1ᵀY1 = δ²`); sichere untere Schranken P: `δ > 2,7649 / 13,1966 / 90,3048 / 8329,457` (`q = 3, 4, 5, 7`), exakte Dualpolynome `42δ+6δ²`, `720δ+16δ²`, `13600δ+41δ²` | **B** (gerundete Werte 2,765 und 13,197 nicht wörtlich verwenden) |
+| 114 | Echte `W` in `A_q`: `δ ≥ 4, 15, 99, 8768` für `q = 3, 4, 5, 7`; also `F₄`-Hülle `s_min ≥ 15`, `F₅`-Hülle `s_min ≥ 99` | **B** |
+| 114a | **Neu, allgemein:** Gemischte Geradenpaar-Zeilen sind Mittel paralleler Zeilen, also redundant (jedes `q`, jedes `δ`) | **B** |
+| 115 | Dünne Familie; sogar optimal unter allen nichtnegativen Pseudolösungen. Im Fenster braucht eine Pseudolösung also negative Werte | **B** |
+| 116 | Satz H1 mit expliziter Gleichheitskonstruktion | **B** |
+| — | „Grad 2 liefert kein `ω`“ | **Vermutung** (vier Datenpunkte) |
+
+**Korrektur zu Nachtrag 19, Lesart:** Dort stand, zweite Momente gäben „einen konstanten Faktor, nicht `ω`“. Das ist eine Beobachtung bei `q ≤ 7`, kein Satz.
