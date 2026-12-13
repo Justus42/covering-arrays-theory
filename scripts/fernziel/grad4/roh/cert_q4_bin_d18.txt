@@ -1,0 +1,1 @@
+q=4 mode=bin delta=18 maxw=None: 255 Paarklassen, 256 Zeilen je Block

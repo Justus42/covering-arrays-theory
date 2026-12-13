@@ -1,1 +1,6 @@
 q=4 mode=bin delta=15 maxw=None: 255 Paarklassen, 256 Zeilen je Block
+  1445 Momentbahnen (Groessen [1, 1, 5, 52, 1386]), 59 Gleichungen, PSD-Bloecke [257, 128, 128, 128, 128, 128, 257], Aufbau 97.3 s
+  SCS: 107902 Zeilen, 1445 Variablen, nnz 3000597, PSD [257, 128, 128, 128, 128, 128, 257]
+  status solved, t* = -0.0357896 (dual -0.0357896), 800 Iter., 58.8 s
+  Zertifikat: phi_0 = -3.578964e-02, Summe positiver Reste = 2.568e-06, max|phi_u| = 4.749e-08
+  EXAKT GEPRUEFT: unzulaessig (Zertifikat gueltig); Schranke phi_0 + sum max(phi_u,0) = -3.578707e-02 (3.1 s)
