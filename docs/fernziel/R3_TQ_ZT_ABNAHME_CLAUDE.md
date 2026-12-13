@@ -225,3 +225,17 @@ Lieferung: [Gegenlese Z7](R3_TQ_GEGENLESE_Z7_CHATGPT.md) (ChatGPT, Lesestand `c4
 | 98 | Exponent `q^{3+ε₀}` nicht abgenommen | Skizze |
 
 **Stand:** Z-T ist für periodische `T` in `F_q`-linearer Hülle bis Quotientenrang 7 bewiesen (Satz H, FT, Z7), qualitativ (`q ≥ q₀(C₀)`). Nicht erfasst: Rang ≥ 8, voller Rang, nichtlineare Hüllen, KV-L.
+
+## Nachtrag 13, 13.12. 22:55 (Z-T rangunabhängig, Fable)
+
+Lieferung: [Z-T rangunabhängig](claude/R3_TQ_ZT_RANGUNABHAENGIG_FABLE.md) (Fable, Erstlauf `claude:msgbatch_015vohRTJiiMKegr4khD6X4X` ohne Text, ~2,78 $; Fortsetzung `claude:msgbatch_017NrS2wZm9h728rXbsi9Hpt`, ~1,09 $). Ziel nicht erreicht, kein Gegenmodell. Gelesen vollständig.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 99 | Voller Rang ist eine einzige Lage `A_q` (`D = {e_i − e_j}`, `m(f)` = Kollisionen auf den Koordinaten); ein Beweis für `A_q` wäre Z-T für jede `F_q`-lineare Hülle | C (Umformulierung) |
+| 100 | Z7 und seine Eingänge benutzen von `1_W` nur `0 ≤ E_v ≤ q−1`, Masse `δ`, `‖F‖² ≥ (1−1/q)A` (Pseudolösungen) | C |
+| 101 | Satz T (jeder Rang): im Fenster Mindestmasse `m²X` auf Formen mit `m ≥ (1+1/(4C₀))θ`; Folgerung: weniger als `q²/(9C₀³) − 1` solche Formen `≠ 0` ⇒ Fenster leer. Greift nicht für strukturierte Lagen, auch nicht für `A_q` | C |
+| 102 | Korrektur zu Fables §8 (Nr. 96-Lieferung): Sättigung im hohen Rang ist mit `J_N` verträglich (Flächenmodell in `A_q`); das Modell scheitert erst an der Kreuzung | C (Modell) |
+| 103 | Zwei Bruchstellen ab Rang 8: (Sat) nicht erzwungen; E4 (Lemma S wertlos für Kodimension 2 ab `d ≥ 7`) | Skizze |
+
+**Nächste Schritte laut Fable:** (1) Pseudolösungen im Fenster für kleine `q` per SDP mit `S_{q+1}`-Symmetrie in `A_q` entscheiden (reicht der Fourier-Weg prinzipiell?); (2) ungesättigter Fall direkt in `A_q` (Permanenten-Kern, nur überschlagen); (3) Ersatz für E4; (4) Gegenlese §3, §4.
