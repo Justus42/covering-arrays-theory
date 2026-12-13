@@ -272,3 +272,16 @@ Lieferung: [Gegenlese Z-T robust](R3_TQ_GEGENLESE_ROBUST_CHATGPT.md) zu [Z-T rob
 | §3 (zwei Flats, Nicht-Bogen, robustes Z7) | Skizze, offen |
 
 **Folge:** Damit ist B: In der periodisch-linearen Klasse ist KV-L für `C₁ < 2` in Rang ≤ 6 ausgeschlossen. Die Schranke `C₁ = 2` ist nur die Grenze der Abschätzung `N ≥ 1`, keine bewiesene Scharfheit. Nächster Rechentest wäre die exakte Zwei-Flat-Rechnung (Rang 5, `q = 5, 7`), Entscheidungsfrage (c) im Bericht von #378.
+
+## Nachtrag 16, 13.12. 23:20 (Gegenlese Satz T und Flächenmodell, ChatGPT)
+
+Lieferung: [Gegenlese Satz T](R3_TQ_GEGENLESE_SATZ_T_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch. Das Zusatzlemma (höchstens eine Fläche je Koordinatenpaar) habe ich nachvollzogen: `E_v(Φ′/v) = |W∩Φ′| − |Φ′|/q` hängt nicht von der Richtung ab.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 101 | Satz T, Schritte 1–4, in jedem Rang; Fensterfolgen (`κ ≤ C₀`, `θ ≥ 8κ` für `q ≥ 8C₀²`, Tail `≥ q^{6−d}/(16C₀³)`, weniger als `q²/(9C₀³) − 1` schwere Nichtnullformen ⇒ Fenster leer); gilt auch für Pseudolösungen | **B** (C → B, Konstanten unverändert) |
+| 102 | Lokales Flächenmodell im vollen Rang: `≤ 6` Kollisionen, genau `q²(q−1)` Formen in `J_7` (`q ≥ 7`, gemessen `q = 7, 11`); lokale Sättigung mit `J_7` verträglich | **B (Modell)** + Messung |
+| 102a | Kreuzung im exakten Modell (alle `D` modelliert) führt zum Widerspruch, nach drei Ergänzungen: Zählung der Hyperflächen in Schritt 1, Zusatzlemma zur Eindeutigkeit der Koordinatenpaare, Auswahl `w`-paralleler Flächen vor dem Quotienten | **B (Modell)** in ergänzter Fassung |
+| — | Übertragung auf beliebiges `W` oder Pseudolösungen, Z-T ab Rang 8 | offen |
+
+**Wichtig für den Pseudolösungs-Auftrag:** Satz T benutzt keine Zweiwertigkeit, die Kreuzung dagegen schon (`B_v ⊂ W`). Gibt es Pseudolösungen im Fenster, fällt genau die Kreuzung als Werkzeug weg.
