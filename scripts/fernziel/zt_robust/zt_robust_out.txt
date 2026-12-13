@@ -1,0 +1,375 @@
+zt_robust.py, Seed 20261213
+
+######## q=3, Rang r=4 (d=3), A=9, k=6 Richtungen, Lage C=[(0, 0, 0), (0, 1, 2), (0, 2, 2), (1, 2, 0)]
+== E exakt (greedy in H): q=3 r=4 A=9 |W|=15 delta=6 N0=15 u=0 k=6 tau=12
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 486 <= A k tau = 648: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 0 <= 12: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 24: PASS
+== Z1 ein Flat (Fable-Familie), dim 1: q=3 r=4 A=9 |W|=15 delta=6 N0=13 u=2 k=6 tau=14
+   Schichten mit Ausreissern ell=2
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 414 <= A k tau = 756: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 4 <= 12: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 84 <= C(q+1,2) A u = 108
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 84
+   Bedingung 4: |Sigma(O)| = 8 <= (q+1)u = 8, |U0 cap Sigma(O)| = 1 <= (q+1) delta = 24: PASS
+   Flach dim 1: |Z|=3 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=7 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 6, Klassen 6, Sum_K m(phi_K) = 9, Sum_[phi] m Y0 = 138 <= A k tau = 756; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): True, min s >= (q-1)/2: PASS
+== Z2 zwei Flats, dim 1: q=3 r=4 A=9 |W|=14 delta=5 N0=10 u=4 k=6 tau=14
+   Schichten mit Ausreissern ell=2
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 270 <= A k tau = 756: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 6 <= 10: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 116 <= C(q+1,2) A u = 216
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 116
+   Bedingung 4: |Sigma(O)| = 13 <= (q+1)u = 16, |U0 cap Sigma(O)| = 2 <= (q+1) delta = 20: PASS
+   Flach dim 1: |Z|=3 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=6 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 6, Klassen 6, Sum_K m(phi_K) = 9, Sum_[phi] m Y0 = 48 <= A k tau = 756; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): True, min s >= (q-1)/2: PASS
+   Flach dim 1: |Z|=3 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=6 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 6, Klassen 6, Sum_K m(phi_K) = 9, Sum_[phi] m Y0 = 90 <= A k tau = 756; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): True, min s >= (q-1)/2: PASS
+== R 3 zufaellige Ausreisser: q=3 r=4 A=9 |W|=14 delta=5 N0=11 u=3 k=6 tau=13
+   Schichten mit Ausreissern ell=2
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 324 <= A k tau = 702: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 6 <= 10: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 92 <= C(q+1,2) A u = 162
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 92
+   Bedingung 4: |Sigma(O)| = 10 <= (q+1)u = 12, |U0 cap Sigma(O)| = 1 <= (q+1) delta = 20: PASS
+== G greedy frei in V: q=3 r=4 A=9 |W|=9 delta=0 N0=3 u=6 k=6 tau=6
+   Schichten mit Ausreissern ell=2
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 324 <= A k tau = 324: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 0 <= 0: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 108 <= C(q+1,2) A u = 324
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 108.0 <= 108
+   Bedingung 4: |Sigma(O)| = 24 <= (q+1)u = 24, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 0: PASS
+
+######## q=4, Rang r=4 (d=3), A=16, k=10 Richtungen, Lage C=[(0, 1, 1), (0, 2, 3), (1, 0, 3), (3, 0, 2), (3, 0, 3)]
+== E exakt (greedy in H): q=4 r=4 A=16 |W|=28 delta=12 N0=28 u=0 k=10 tau=36
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 3168 <= A k tau = 5760: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 9 Paare (f; beta, beta'), max l1 = 0 <= 24: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 50 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   (*) je Form exakt (q in {3,4}): 150 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 60: PASS
+== Z1 ein Flat (Fable-Familie), dim 1: q=4 r=4 A=16 |W|=28 delta=12 N0=25 u=3 k=10 tau=39
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 2464 <= A k tau = 6240: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 9 Paare (f; beta, beta'), max l1 = 6 <= 24: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 50 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 390 <= C(q+1,2) A u = 480
+   (*) je Form exakt (q in {3,4}): 150 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 390
+   Bedingung 4: |Sigma(O)| = 15 <= (q+1)u = 15, |U0 cap Sigma(O)| = 5 <= (q+1) delta = 60: PASS
+   Flach dim 1: |Z|=4 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=13 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 21, Sum_[phi] m Y0 = 695 <= A k tau = 6240; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== Z2 zwei Flats, dim 1: q=4 r=4 A=16 |W|=30 delta=14 N0=24 u=6 k=10 tau=48
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 2656 <= A k tau = 7680: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 9 Paare (f; beta, beta'), max l1 = 12 <= 28: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 50 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 552 <= C(q+1,2) A u = 960
+   (*) je Form exakt (q in {3,4}): 150 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 552
+   Bedingung 4: |Sigma(O)| = 28 <= (q+1)u = 30, |U0 cap Sigma(O)| = 8 <= (q+1) delta = 70: PASS
+   Flach dim 1: |Z|=4 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=15 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 21, Sum_[phi] m Y0 = 728 <= A k tau = 7680; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+   Flach dim 1: |Z|=4 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=15 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 21, Sum_[phi] m Y0 = 728 <= A k tau = 7680; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== R 4 zufaellige Ausreisser: q=4 r=4 A=16 |W|=26 delta=10 N0=22 u=4 k=10 tau=34
+   Schichten mit Ausreissern ell=2
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 1888 <= A k tau = 5440: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 9 Paare (f; beta, beta'), max l1 = 8 <= 20: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 50 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 480 <= C(q+1,2) A u = 640
+   (*) je Form exakt (q in {3,4}): 150 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 480
+   Bedingung 4: |Sigma(O)| = 20 <= (q+1)u = 20, |U0 cap Sigma(O)| = 1 <= (q+1) delta = 50: PASS
+== G greedy frei in V: q=4 r=4 A=16 |W|=21 delta=5 N0=6 u=15 k=10 tau=30
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 1728 <= A k tau = 4800: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 9 Paare (f; beta, beta'), max l1 = 6 <= 10: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 50 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 451 <= C(q+1,2) A u = 2400
+   (*) je Form exakt (q in {3,4}): 150 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 451
+   Bedingung 4: |Sigma(O)| = 54 <= (q+1)u = 75, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 25: PASS
+
+######## q=5, Rang r=4 (d=3), A=25, k=14 Richtungen, Lage C=[(3, 1, 4), (3, 2, 3), (3, 4, 3), (4, 1, 0), (4, 1, 1), (4, 4, 3)]
+== E exakt (greedy in H): q=5 r=4 A=25 |W|=45 delta=20 N0=45 u=0 k=14 tau=80
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 12000 <= A k tau = 28000: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 23 Paare (f; beta, beta'), max l1 = 0 <= 40: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 90 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 120: PASS
+== Z1 ein Flat (Fable-Familie), dim 1: q=5 r=4 A=25 |W|=45 delta=20 N0=41 u=4 k=14 tau=84
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 9700 <= A k tau = 29400: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 23 Paare (f; beta, beta'), max l1 = 8 <= 40: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 90 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 1260 <= C(q+1,2) A u = 1500
+   Bedingung 4: |Sigma(O)| = 24 <= (q+1)u = 24, |U0 cap Sigma(O)| = 9 <= (q+1) delta = 120: PASS
+   Flach dim 1: |Z|=5 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=21 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 9, Klassen 9, Sum_K m(phi_K) = 25, Sum_[phi] m Y0 = 1680 <= A k tau = 29400; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== Z2 zwei Flats, dim 1: q=5 r=4 A=25 |W|=47 delta=22 N0=39 u=8 k=14 tau=96
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 10900 <= A k tau = 33600: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 23 Paare (f; beta, beta'), max l1 = 12 <= 44: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 90 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 1960 <= C(q+1,2) A u = 3000
+   Bedingung 4: |Sigma(O)| = 43 <= (q+1)u = 48, |U0 cap Sigma(O)| = 4 <= (q+1) delta = 132: PASS
+   Flach dim 1: |Z|=5 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=23 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 9, Klassen 9, Sum_K m(phi_K) = 25, Sum_[phi] m Y0 = 3480 <= A k tau = 33600; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+   Flach dim 1: |Z|=5 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=23 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 11, Klassen 11, Sum_K m(phi_K) = 24, Sum_[phi] m Y0 = 2286 <= A k tau = 33600; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== R 5 zufaellige Ausreisser: q=5 r=4 A=25 |W|=46 delta=21 N0=41 u=5 k=14 tau=89
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 9850 <= A k tau = 31150: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 23 Paare (f; beta, beta'), max l1 = 10 <= 42: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 90 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 1436 <= C(q+1,2) A u = 1875
+   Bedingung 4: |Sigma(O)| = 29 <= (q+1)u = 30, |U0 cap Sigma(O)| = 3 <= (q+1) delta = 126: PASS
+== G greedy frei in V: q=5 r=4 A=25 |W|=42 delta=17 N0=11 u=31 k=14 tau=99
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 6100 <= A k tau = 34650: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 23 Paare (f; beta, beta'), max l1 = 16 <= 34: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 90 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 1046 <= C(q+1,2) A u = 11625
+   Bedingung 4: |Sigma(O)| = 110 <= (q+1)u = 186, |U0 cap Sigma(O)| = 4 <= (q+1) delta = 102: PASS
+
+######## q=4, Rang r=5 (d=4), A=64, k=10 Richtungen, Lage C=[(1, 1, 3, 1), (1, 1, 3, 2), (1, 2, 0, 3), (2, 0, 0, 0), (3, 0, 0, 1)]
+== E exakt (greedy in H): q=4 r=5 A=64 |W|=112 delta=48 N0=112 u=0 k=10 tau=144
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 49664 <= A k tau = 92160: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 0 <= 96: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 240: PASS
+== Z1 ein Flat (Fable-Familie), dim 2: q=4 r=5 A=64 |W|=104 delta=40 N0=92 u=12 k=10 tau=132
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 34560 <= A k tau = 84480: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 24 <= 80: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 6240 <= C(q+1,2) A u = 7680
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 6240
+   Bedingung 4: |Sigma(O)| = 60 <= (q+1)u = 60, |U0 cap Sigma(O)| = 1 <= (q+1) delta = 200: PASS
+   Flach dim 2: |Z|=16 |Z cap H|=4; |U0 cap K_ij| <= |Z cap H|+delta=44 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 17, Sum_[phi] m Y0 = 6000 <= A k tau = 84480; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== Z2 zwei Flats, dim 2: q=4 r=5 A=64 |W|=108 delta=44 N0=84 u=24 k=10 tau=156
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 31616 <= A k tau = 99840: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 32 <= 88: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 9279 <= C(q+1,2) A u = 15360
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 9279
+   Bedingung 4: |Sigma(O)| = 108 <= (q+1)u = 120, |U0 cap Sigma(O)| = 12 <= (q+1) delta = 220: PASS
+   Flach dim 2: |Z|=16 |Z cap H|=4; |U0 cap K_ij| <= |Z cap H|+delta=48 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 17, Sum_[phi] m Y0 = 1976 <= A k tau = 99840; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+   Flach dim 2: |Z|=16 |Z cap H|=4; |U0 cap K_ij| <= |Z cap H|+delta=48 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 8, Klassen 8, Sum_K m(phi_K) = 16, Sum_[phi] m Y0 = 3408 <= A k tau = 99840; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== R 16 zufaellige Ausreisser: q=4 r=5 A=64 |W|=113 delta=49 N0=97 u=16 k=10 tau=163
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 40192 <= A k tau = 104320: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 18 <= 98: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 6840 <= C(q+1,2) A u = 10240
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 6840
+   Bedingung 4: |Sigma(O)| = 66 <= (q+1)u = 80, |U0 cap Sigma(O)| = 7 <= (q+1) delta = 245: PASS
+== G greedy frei in V: q=4 r=5 A=64 |W|=89 delta=25 N0=25 u=64 k=10 tau=139
+   Schichten mit Ausreissern ell=3
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 28416 <= A k tau = 88960: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 20 <= 50: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 6604 <= C(q+1,2) A u = 40960
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 6604
+   Bedingung 4: |Sigma(O)| = 221 <= (q+1)u = 320, |U0 cap Sigma(O)| = 3 <= (q+1) delta = 125: PASS
+
+######## q=5, Rang r=5 (d=4), A=125, k=15 Richtungen, Lage C=[(0, 2, 2, 3), (2, 1, 1, 3), (3, 1, 2, 2), (3, 4, 3, 2), (4, 1, 2, 0), (4, 3, 0, 1)]
+== E exakt (greedy in H): q=5 r=5 A=125 |W|=229 delta=104 N0=229 u=0 k=15 tau=416
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 339750 <= A k tau = 780000: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 124 Paare (f; beta, beta'), max l1 = 0 <= 208: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 465 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 624: PASS
+== Z1 ein Flat (Fable-Familie), dim 2: q=5 r=5 A=125 |W|=225 delta=100 N0=205 u=20 k=15 tau=420
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 254250 <= A k tau = 787500: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 124 Paare (f; beta, beta'), max l1 = 40 <= 200: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 465 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 31500 <= C(q+1,2) A u = 37500
+   Bedingung 4: |Sigma(O)| = 120 <= (q+1)u = 120, |U0 cap Sigma(O)| = 36 <= (q+1) delta = 600: PASS
+   Flach dim 2: |Z|=25 |Z cap H|=5; |U0 cap K_ij| <= |Z cap H|+delta=105 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 13, Klassen 13, Sum_K m(phi_K) = 37, Sum_[phi] m Y0 = 13400 <= A k tau = 787500; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 2; M Bogen (arc): False
+== Z2 zwei Flats, dim 2: q=5 r=5 A=125 |W|=236 delta=111 N0=196 u=40 k=15 tau=484
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 277625 <= A k tau = 907500: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 124 Paare (f; beta, beta'), max l1 = 40 <= 222: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 465 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 48476 <= C(q+1,2) A u = 75000
+   Bedingung 4: |Sigma(O)| = 217 <= (q+1)u = 240, |U0 cap Sigma(O)| = 33 <= (q+1) delta = 666: PASS
+   Flach dim 2: |Z|=25 |Z cap H|=5; |U0 cap K_ij| <= |Z cap H|+delta=116 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 13, Klassen 13, Sum_K m(phi_K) = 37, Sum_[phi] m Y0 = 12278 <= A k tau = 907500; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 2; M Bogen (arc): False
+   Flach dim 2: |Z|=25 |Z cap H|=5; |U0 cap K_ij| <= |Z cap H|+delta=116 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 11, Klassen 11, Sum_K m(phi_K) = 31, Sum_[phi] m Y0 = 23784 <= A k tau = 907500; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== R 25 zufaellige Ausreisser: q=5 r=5 A=125 |W|=233 delta=108 N0=208 u=25 k=15 tau=457
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 281375 <= A k tau = 856875: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 124 Paare (f; beta, beta'), max l1 = 26 <= 216: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 465 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 33394 <= C(q+1,2) A u = 46875
+   Bedingung 4: |Sigma(O)| = 131 <= (q+1)u = 150, |U0 cap Sigma(O)| = 20 <= (q+1) delta = 648: PASS
+== G greedy frei in V: q=5 r=5 A=125 |W|=199 delta=74 N0=48 u=151 k=15 tau=447
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 168625 <= A k tau = 838125: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 124 Paare (f; beta, beta'), max l1 = 44 <= 148: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 465 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 29260 <= C(q+1,2) A u = 283125
+   Bedingung 4: |Sigma(O)| = 550 <= (q+1)u = 906, |U0 cap Sigma(O)| = 14 <= (q+1) delta = 444: PASS
+
+######## q=7, Rang r=4 (d=3), A=49, k=24 Richtungen, Lage C=[(0, 2, 2), (0, 4, 4), (1, 1, 6), (1, 6, 1), (2, 0, 3), (3, 1, 4), (3, 3, 0), (5, 4, 4)]
+== E exakt (greedy in H): q=7 r=4 A=49 |W|=91 delta=42 N0=91 u=0 k=24 tau=252
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 92512 <= A k tau = 296352: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2, 3]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 90 Paare (f; beta, beta'), max l1 = 0 <= 84: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 224 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 336: PASS
+== Z1 ein Flat (Fable-Familie), dim 1: q=7 r=4 A=49 |W|=91 delta=42 N0=85 u=6 k=24 tau=258
+   Schichten mit Ausreissern ell=6
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 87220 <= A k tau = 303408: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2, 3]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 90 Paare (f; beta, beta'), max l1 = 12 <= 84: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 224 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 7224 <= C(q+1,2) A u = 8232
+   Bedingung 4: |Sigma(O)| = 48 <= (q+1)u = 48, |U0 cap Sigma(O)| = 8 <= (q+1) delta = 336: PASS
+   Flach dim 1: |Z|=7 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=43 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 20, Klassen 20, Sum_K m(phi_K) = 60, Sum_[phi] m Y0 = 9852 <= A k tau = 303408; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== Z2 zwei Flats, dim 1: q=7 r=4 A=49 |W|=98 delta=49 N0=86 u=12 k=24 tau=306
+   Schichten mit Ausreissern ell=6
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 91826 <= A k tau = 359856: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2, 3]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 90 Paare (f; beta, beta'), max l1 = 24 <= 98: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 224 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 11658 <= C(q+1,2) A u = 16464
+   Bedingung 4: |Sigma(O)| = 88 <= (q+1)u = 96, |U0 cap Sigma(O)| = 11 <= (q+1) delta = 392: PASS
+   Flach dim 1: |Z|=7 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=50 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 20, Klassen 20, Sum_K m(phi_K) = 60, Sum_[phi] m Y0 = 13256 <= A k tau = 359856; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+   Flach dim 1: |Z|=7 |Z cap H|=1; |U0 cap K_ij| <= |Z cap H|+delta=50 fuer alle Paare: PASS; verschiedene Loch-Hyperebenen 17, Klassen 17, Sum_K m(phi_K) = 59, Sum_[phi] m Y0 = 10124 <= A k tau = 359856; Sum_nu s(nu) = Sum_K m(phi_K): PASS, min s = 1; M Bogen (arc): False
+== R 7 zufaellige Ausreisser: q=7 r=4 A=49 |W|=97 delta=48 N0=90 u=7 k=24 tau=295
+   Schichten mit Ausreissern ell=4
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 100744 <= A k tau = 346920: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2, 3]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 90 Paare (f; beta, beta'), max l1 = 14 <= 96: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 224 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 7980 <= C(q+1,2) A u = 9604
+   Bedingung 4: |Sigma(O)| = 54 <= (q+1)u = 56, |U0 cap Sigma(O)| = 8 <= (q+1) delta = 384: PASS
+== G greedy frei in V: q=7 r=4 A=49 |W|=91 delta=42 N0=13 u=78 k=24 tau=330
+   Schichten mit Ausreissern ell=6
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 45374 <= A k tau = 388080: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2, 3]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 90 Paare (f; beta, beta'), max l1 = 36 <= 84: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 224 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 3336 <= C(q+1,2) A u = 107016
+   Bedingung 4: |Sigma(O)| = 313 <= (q+1)u = 624, |U0 cap Sigma(O)| = 6 <= (q+1) delta = 336: PASS
+
+######## bekannte Zeugen (H-R §4), Spalten c_i = e_i, c_d = 0
+== Zeuge q=3, 0 Zusatzpunkte: q=3 r=4 A=9 |W|=13 delta=4 N0=13 u=0 k=6 tau=8
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 360 <= A k tau = 432: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 0 <= 8: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 16: PASS
+== Zeuge q=3, 3 Zusatzpunkte: q=3 r=4 A=9 |W|=16 delta=7 N0=13 u=3 k=6 tau=17
+   Schichten mit Ausreissern ell=1
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 360 <= A k tau = 918: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 3 Paare (f; beta, beta'), max l1 = 6 <= 14: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 24 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 98 <= C(q+1,2) A u = 162
+   (*) je Form exakt (q in {3,4}): 48 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 98
+   Bedingung 4: |Sigma(O)| = 9 <= (q+1)u = 12, |U0 cap Sigma(O)| = 6 <= (q+1) delta = 28: PASS
+== Zeuge q=4, 0 Zusatzpunkte: q=4 r=5 A=64 |W|=95 delta=31 N0=95 u=0 k=10 tau=93
+   Schichten mit Ausreissern ell=0
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 36992 <= A k tau = 59520: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 0 <= 62: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 0 <= C(q+1,2) A u = 0
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 0
+   Bedingung 4: |Sigma(O)| = 0 <= (q+1)u = 0, |U0 cap Sigma(O)| = 0 <= (q+1) delta = 155: PASS
+== Zeuge q=4, 4 Zusatzpunkte: q=4 r=5 A=64 |W|=99 delta=35 N0=95 u=4 k=10 tau=109
+   Schichten mit Ausreissern ell=1
+   Lemma 1 (E>=0, Summe delta) und Lemma B (Summe (R-1)_+ + U0 in Ausreisser-Nebenklassen <= delta): PASS
+   Lemma A (Sum G_nu^2 <= tau) und Sum_f m(f) X0(f) = A Sum_nu Sum G^2 = 36992 <= A k tau = 69760: PASS
+   m(f) >= 1 fuer alle f != 0; Tschebyschow |J_h| <= qA k(q-1)/(k-qh)^2 fuer h in [1, 2]: PASS
+   Hyperebenen-Identitaet Sum_[f],a (U_f(a)-N0/q)^2 = A N0 - N0^2/q: PASS
+   Lemma T (Schichtprofile gleich bis auf e-Differenz, l1 <= 2 delta): 40 Paare (f; beta, beta'), max l1 = 8 <= 70: PASS
+   (*) Klassenebene sqrt(Y0) <= 2 sqrt(q-1) delta + sqrt(Y_iota): 210 Terme PASS; Sum Y_iota = Sum_ij (A n_ij - n_ij^2) = 2223 <= C(q+1,2) A u = 2560
+   (*) je Form exakt (q in {3,4}): 630 Terme PASS; Anzeige Sum N(f)(sqrt X0 - 2delta)_+^2 = 0.0 <= 2223
+   Bedingung 4: |Sigma(O)| = 16 <= (q+1)u = 20, |U0 cap Sigma(O)| = 6 <= (q+1) delta = 175: PASS
+
+######## Satz R, explizite Schranke u >= (2A/(q+1))(lam_h - 4 C0 theta sqrt(gam_h lam_h)), Anzeige
+   q=1e+04 r=6 C0=1 C=1 h=20: u/(A/q) >= 1.7886 (abgerundet)
+   q=1e+06 r=6 C0=1 C=1 h=60: u/(A/q) >= 1.9554 (abgerundet)
+   q=1e+08 r=6 C0=2 C=1.9 h=300: u/(A/q) >= 1.9838 (abgerundet)
+   q=1e+08 r=7 C0=0.05 C=1 h=300: u/(A/q) >= 1.5869 (abgerundet)
+   q=1e+12 r=7 C0=0.05 C=1.9 h=3000: u/(A/q) >= 1.4408 (abgerundet)
+
+######## Rang 7, Grenzbereich q -> oo: Ausschluss falls 2(1 - 4 C0 sqrt(C0+C)) > C (exakte Bisektion in Fraction)
+   KV-L periodisch-linear mit C = 7 C0: Ausschluss fuer C0 <= 0.131525 (abgerundet; Rang 7, q >= q0)
+   C = 0.00: Ausschluss fuer C0 <= 0.396850 (abgerundet)
+   C = 0.50: Ausschluss fuer C0 <= 0.220841 (abgerundet)
+   C = 1.00: Ausschluss fuer C0 <= 0.118208 (abgerundet)
+   C = 1.50: Ausschluss fuer C0 <= 0.050198 (abgerundet)
+   C = 1.90: Ausschluss fuer C0 <= 0.009046 (abgerundet)
+
+ENDE: alle Pruefungen bestanden
