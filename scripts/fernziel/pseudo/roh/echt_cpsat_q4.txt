@@ -1,0 +1,33 @@
+q=4 n=256 A=64 k=10 Geraden=640 zeitlimit=2700.0 threads=3 lb=None
+  t=     0.0s  |W|=163  delta=99  bound=1
+  t=     0.0s  |W|=157  delta=93  bound=4
+  t=     0.0s  |W|=121  delta=57  bound=5
+  t=     0.0s  |W|=119  delta=55  bound=12
+  t=     0.0s  |W|=116  delta=52  bound=19
+  t=     0.0s  |W|=115  delta=51  bound=20
+  t=     0.1s  |W|=114  delta=50  bound=58
+  t=     0.1s  |W|=113  delta=49  bound=58
+  t=     0.2s  |W|=111  delta=47  bound=60
+  t=     0.4s  |W|=110  delta=46  bound=60
+  t=     0.5s  |W|=109  delta=45  bound=60
+  t=     0.7s  |W|=108  delta=44  bound=61
+  t=     0.8s  |W|=107  delta=43  bound=61
+  t=     0.9s  |W|=106  delta=42  bound=61
+  t=     1.1s  |W|=105  delta=41  bound=61
+  t=     1.2s  |W|=104  delta=40  bound=61
+  t=     1.2s  |W|=103  delta=39  bound=61
+  t=     1.2s  |W|=102  delta=38  bound=61
+  t=     1.5s  |W|=101  delta=37  bound=62
+  t=     1.5s  |W|=100  delta=36  bound=62
+  t=     2.0s  |W|=99  delta=35  bound=62
+  t=     2.5s  |W|=98  delta=34  bound=62
+  t=     2.8s  |W|=97  delta=33  bound=62
+  t=     2.9s  |W|=96  delta=32  bound=62
+  t=     3.4s  |W|=95  delta=31  bound=62
+  t=     3.6s  |W|=94  delta=30  bound=63
+  t=     3.6s  |W|=93  delta=29  bound=63
+  t=     3.6s  |W|=92  delta=28  bound=63
+  t=     3.8s  |W|=90  delta=26  bound=63
+  t=     3.9s  |W|=89  delta=25  bound=63
+  t=     4.0s  |W|=88  delta=24  bound=63
+[manuell abgebrochen nach ca. 6 min: Schranke blieb bei 63, keine Verbesserung nach t=4 s]

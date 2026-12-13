@@ -1,0 +1,36 @@
+q=3 d=3 A=9 k=6 Formenbahnen=4
+Bahnen (Groesse, m): [(1, 6), (8, 3), (6, 2), (12, 1)]
+Nr. 78 fuer P: delta >= A/k = 3/2 = 1.5000
+Nr. 78 fuer P+/echt: delta >= 18/11 = 1.6364
+
+[P] Zeilen=24  LP-Schwelle delta* = 2.764982
+  Dualschranke  q^d*E X <= 0 + 42 d + 6 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 2.764980]  (Endpunkte True, Leitkoeffizient 6)
+
+[P+] Zeilen=24  LP-Schwelle delta* = 3.128988
+  Dualschranke  q^d*E X <= 0 + 42 d + 6 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 3.128985]  (Endpunkte True, Leitkoeffizient 6)
+
+[R] Zeilen=49  LP-Schwelle delta* = 3.128988
+  Dualschranke  q^d*E X <= 0 + 42 d + 6 d^2
+  exakt geprueft: Schranke < Ziel fuer alle delta in [0, 3.128985]  (Endpunkte True, Leitkoeffizient 6)
+
+Zusammenfassung q=3: A/k=1.5000  P: LP 2.7650 (zertifiziert >= 2.7650)  P+: LP 3.1290 (zertifiziert >= 3.1290)  R: LP 3.1290 (zertifiziert >= 3.1290)
+
+[P] Optimum an delta = 2.76498: E X = 6.0000; Energie je Bahn (m, |O|, Anteil):
+   O=0: m=6 Anteil 0.0472
+   O=1: m=3 |O|=8 X=4.4724 Anteil 0.2209 (X/delta^2=0.5850)
+   O=2: m=2 |O|=6 X=4.4724 Anteil 0.1656 (X/delta^2=0.5850)
+   O=3: m=1 |O|=12 X=7.6451 Anteil 0.5663 (X/delta^2=1.0000)
+
+[R] Optimum an delta = 3.12899: E X = 7.0430; Energie je Bahn (m, |O|, Anteil):
+   O=0: m=6 Anteil 0.0515
+   O=1: m=3 |O|=8 X=4.4917 Anteil 0.1890 (X/delta^2=0.4588)
+   O=2: m=2 |O|=6 X=4.4917 Anteil 0.1417 (X/delta^2=0.4588)
+   O=3: m=1 |O|=12 X=9.7906 Anteil 0.6178 (X/delta^2=1.0000)
+  P: delta=   1.3825  max E X = 1.9113  Ziel 6.0000
+  P: delta=   2.7650  max E X = 6.0000  Ziel 6.0000
+  P: delta=   4.1475  max E X = 10.2742  Ziel 6.0000
+  P: delta=   5.5300  max E X = 15.3978  Ziel 6.0000
+  P: delta=   6.9125  max E X = 18.8013  Ziel 6.0000
+  P: delta=   8.2949  max E X = 20.4379  Ziel 6.0000
