@@ -310,3 +310,17 @@ Lieferung: [Lochschnitt-Kreise](R3_TQ_LOCHSCHNITT_KREISE_CODEX.md) (Draft-PR #38
 **Einordnung.** Im exakten Fall ist der Würfelgraph eines Zweifarbkerns automatisch bipartit, nach Farben sogar 3-regulär: Jede Farbe schneidet einen 3-Würfel in `q` Punkten, je Ebene genau einer. Ungerade Kreise entstehen nur an Flächen mit Überschuss. Kriterium B verlangt daher zu zeigen, dass der Lochschnitt der beobachteten Schichten keine zwei fast exakten, so verzahnten Kerne aufnehmen kann. Das ist dieselbe Starrheit wie in Nr. 104 (b) und wie bei Fable (Schnittreduktion). Kriterium B ist aber enger als (4) aus #379, weil es die Flächendeckung der verborgenen Farben mitnimmt. Das Risiko einer zu weiten Lockerung ist kleiner.
 
 **Empfehlung:** #383 aus dem Draft-Status nehmen und mergen.
+
+## Nachtrag 19, 14.12. 00:10 (Pseudolösungen, Claude Code)
+
+Lieferung: [Pseudolösungen in `A_q`](claude/R3_TQ_PSEUDOLOESUNGEN_CLAUDECODE.md), PR #385. Den PR konnte ich wegen eines RUN_LOG-Konflikts nicht mergen, deshalb ist er hier zusammengeführt. Kurzabnahme: `lp_schranke.py 4` von mir neu ausgeführt, SHA-256 der Ausgabe identisch (`9e193bab…`). STATUS hat 3996 Zeichen. Alles C bzw. Messung, Gegenlese durch ChatGPT beauftragt.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 113 | Symmetrisiertes Grad-2-Programm (LP über `S_{q+1}`-Formenbahnen) mit exakt rationalen Dualzertifikaten: `δ_pseudo ≥ 2,765 / 13,197 / 90,30 / 8329,46` für `q = 3, 4, 5, 7`; Verhältnis zu Nr. 78 etwa 2, wachsend nicht | C + Messung |
+| 114 | Echte `W` in `A_q` (Norm exakt, P+): `F₄`-Hülle `s_min ≥ 15` (vorher 10), `F₅`-Hülle `s_min ≥ 99` (vorher 44); `q = 3` exakt 4 | C + Messung |
+| 115 | Dünne Pseudolösungen (Gewicht `q−1` auf einem Code mit Mindestabstand 3): `δ = A/q − 1 + √(q−1)`, also oberhalb des Fensters | C |
+| 116 | Satz H1: Spektrum nur auf `m ≤ 1` ⇒ `δ ≥ A·√((q−1)/(1+k(q−1))) ≈ √2·A/q`; Nr. 78 ist nie scharf | C |
+| 117 | Fables Kerne `κ` bestätigt (`q = 4, 5, 7`) | C + Messung |
+
+**Lesart.** Pseudolösungen im Fenster sind weder ausgeschlossen noch gefunden. Das LP zeigt aber, was zweite Momente allein in `A_q` hergeben: einen konstanten Faktor über Nr. 78, nicht `ω`. Ein Beweis von Z-T im vollen Rang braucht also mehr als das zweite Moment: höhere Momente (Z7 benutzt schon `ΣE⁴`), Zweiwertigkeit (Kreuzung, Nr. 102a) oder Struktur. Das bestätigt Fables Vermutung.
