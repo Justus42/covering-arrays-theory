@@ -8,7 +8,7 @@ steps = int(sys.argv[6]) if len(sys.argv) > 6 else 12
 quiet = lambda *a: None
 def t_of(d):
     m = Modell(q, mode, d, maxw, log=quiet)
-    r = solve(m, log=quiet, eps=1e-8)
+    r = solve(m, log=quiet, eps=float(__import__("os").environ.get("EPS","1e-6")))
     print(f"  delta = {d:.6f}: t* = {r['t']:.3e} ({r['status']})", flush=True)
     return r["t"]
 tol = 1e-6
