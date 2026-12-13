@@ -239,3 +239,18 @@ Lieferung: [Z-T rangunabhängig](claude/R3_TQ_ZT_RANGUNABHAENGIG_FABLE.md) (Fabl
 | 103 | Zwei Bruchstellen ab Rang 8: (Sat) nicht erzwungen; E4 (Lemma S wertlos für Kodimension 2 ab `d ≥ 7`) | Skizze |
 
 **Nächste Schritte laut Fable:** (1) Pseudolösungen im Fenster für kleine `q` per SDP mit `S_{q+1}`-Symmetrie in `A_q` entscheiden (reicht der Fourier-Weg prinzipiell?); (2) ungesättigter Fall direkt in `A_q` (Permanenten-Kern, nur überschlagen); (3) Ersatz für E4; (4) Gegenlese §3, §4.
+
+## Nachtrag 14, 13.12. 23:30 (Gegenlese #379, Codex-Lochschnitt)
+
+Lieferung: [Lochschnitt](R3_TQ_LOCHSCHNITT_CODEX.md) (PR #379, Branch `codex/tq-lochschnitt`). Gegenlese durch mich (Kreuzmodell: Codex/GPT, gelesen von Claude), §§1–7 vollständig, alle Abschätzungen von Hand nachgerechnet.
+
+| Nr. | Aussage | Ergebnis | Belegart |
+|---|---|---|---|
+| 104 | Notwendige Bedingung (1): aus einem CA mit Überschuss `d ≤ CB/q²` gibt es `h` Schichten mit `|Y_I| ≥ hB/4`, `|U_I \ A_J| ≤ 8CB/h`, `|A_J \ U_I| ≤ 3Cb` und `min L_I ≤ (1+8C)qB`; dazu die unabhängige Menge `X` mit disjunkten behaltenen Geraden | korrekt. Geprüft: Kern `|P| ≥ B−(2q+1)d`, `X ⊂ U_I`, Zuweisung über Schubfach (`k = q+1` Treffer, `q` Farben), (3) in beiden Fällen, `ΣM ≤ q·C(k,2)·d` über `min(u,q)²−u ≤ q(u−1)`, Streichzählung `2(k−1)Σs_c`, Disjunktheit über Abstand genau 2 | **B** |
+| 105 | Folgerung: (4) für jedes feste `C` ⇒ Lemma Z | korrekt (trivial aus Nr. 104) | **B** |
+| 106 | §6 Gegenprobe: zwei Familien isometrischer Schichten (Sternersetzung im perfekten Code `K`) mit `|U_I| = q−h` bzw. `0` | korrekt, `q = 5` im Skript bestätigt | **B** |
+| 107 | Zwischenlemma (4) | offen | — |
+
+**Anmerkungen.** (a) Die Konstanten sind großzügig, z. B. ist der Verlust in §4 höchstens `B + 5CqB`. (b) Im Extremfall verlangt (4) im Kern: `m` Farbklassen in `U_I`, deren Kugeln an fast jedem `y ∈ Y_I` alle Farben zeigen, also fast perfekte Codes (Mindestabstand 3, Größe `≈ b`) im Lochschnitt von `h` kurzen Arrays. Das ist dieselbe Starrheit wie beim perfekten Code `K`: Eine exakte Schicht hat überhaupt keine Löcher (`B_1(K) = W`). (c) (4) ist eine **Lockerung**: Klassengrößen und Flächenabdeckung der Farben aus `J` fallen weg. Hauptrisiko des Wegs ist, dass (4) für künstliche Familien falsch ist. Ein Gegenbeispiel kenne ich nicht. (d) §6 zeigt, dass Momente einzelner Schichten (4) nicht entscheiden. Das passt zu Fables Befund (Nr. 100), dass zweite Momente allein nicht reichen dürften.
+
+**Empfehlung:** #379 mergen.
