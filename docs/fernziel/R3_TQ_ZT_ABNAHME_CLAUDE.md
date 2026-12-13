@@ -295,3 +295,18 @@ Lieferung: [Gegenlese Satz T](R3_TQ_GEGENLESE_SATZ_T_CHATGPT.md). Prüfcode von 
 - **Zweiter Literaturbeleg für Qvist:** Bariffi–Mattheus–Neri–Rosenthal, Lemma 4.3 (DOI 10.1007/s10623-022-01054-y).
 
 Damit sind die B-Einstufungen aus Nachtrag 15 doppelt gestützt.
+## Nachtrag 18, 13.12. 23:55 (Gegenlese #383, Codex: Lochschnitt-Kreise)
+
+Lieferung: [Lochschnitt-Kreise](R3_TQ_LOCHSCHNITT_KREISE_CODEX.md) (Draft-PR #383, Branch `codex/tq-gitterfarben`). Gegenlese durch mich (Kreuzmodell), §§1–5 vollständig, beide von Codex genannten Prüfpunkte nachgerechnet. Den Modellcode in §5 habe ich neu ausgeführt, die Ausgabe ist identisch.
+
+| Nr. | Aussage | Ergebnis | Belegart |
+|---|---|---|---|
+| 108 | Satz 1: Für die lockere Fassung ist `min L/(qB) ≥ min_R Φ(R)/(16B)`, mit `Φ` = Unterdeckung plus fraktionale Packung ungerader Kreise | korrekt: paarweise Farbzerlegung, jeder ungerade Kreis enthält eine gleichfarbige Kante, Zahl der Paare mit `|R| ≤ 3b` ist mindestens `q/16` | **B** |
+| 109 | Satz 2: Im echten Array gibt es mindestens `q/10` disjunkte Zweifarbkerne `R`. Für sie gilt (3): Größe `≈ 2b`, höchstens `(2+80C)B` irreguläre Zellen, Flächenüberschuss je Orientierung `≤ 16Cb/q²`, `Λ(R) ≤ 16Cb/q²` | korrekt. Kern: Jede gleichfarbige Kante liegt auf einer Fläche mit Überschuss in `T_c` oder `T_{d′}`, also trifft jeder ungerade Kreis eine der höchstens `s_c + s_{d′}` markierten Flächen je Orientierung. Das Ausdünnen auf `X_c` erzeugt keine neuen Kanten. Die Ausnahmen bei den regulären Zellen gehen in (4) nicht ein. | **B** |
+| 110 | Folgerungen: höchstens Anteil `48C/q` nicht bipartiter 3-Würfel bei drei festen Achsen; (5) Rückkehrer ungerader Wörter `≤ 32Ctb/q²` bei einem Anteil `1−o(1)` definierter Starts | korrekt: Last `t_o/t` je Orientierung, auch bei wiederholten Orientierungen; Zählung der Singleton- und Dreierflächen | **B** |
+| 111 | §5: Würfel- und Achtermodell trennen die gemeinsame Färbung | korrekt, `q = 4…16` reproduziert | **B (Modell)** |
+| 112 | Kriterium A (lockere Fassung), Kriterium B (Lemma Z) | offen | — |
+
+**Einordnung.** Im exakten Fall ist der Würfelgraph eines Zweifarbkerns automatisch bipartit, nach Farben sogar 3-regulär: Jede Farbe schneidet einen 3-Würfel in `q` Punkten, je Ebene genau einer. Ungerade Kreise entstehen nur an Flächen mit Überschuss. Kriterium B verlangt daher zu zeigen, dass der Lochschnitt der beobachteten Schichten keine zwei fast exakten, so verzahnten Kerne aufnehmen kann. Das ist dieselbe Starrheit wie in Nr. 104 (b) und wie bei Fable (Schnittreduktion). Kriterium B ist aber enger als (4) aus #379, weil es die Flächendeckung der verborgenen Farben mitnimmt. Das Risiko einer zu weiten Lockerung ist kleiner.
+
+**Empfehlung:** #383 aus dem Draft-Status nehmen und mergen.
