@@ -1,0 +1,12 @@
+# disjunkt.py q=5 r=4 e=1 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=5 r=4 e=2 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=5 r=4 e=3 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=5 r=4 e=1 W=k3 (|W|=3) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=5 r=4 e=2 W=k3 (|W|=3) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.2 s
+# disjunkt.py q=5 r=4 e=3 W=k3 (|W|=3) zeit=30.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=7 r=4 e=1 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 3.3 s
+# disjunkt.py q=7 r=4 e=2 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 5.0 s
+# disjunkt.py q=7 r=4 e=3 W=alle (|W|=6) zeit=30.0 arbeiter=4: INFEASIBLE nach 3.7 s
+# disjunkt.py q=7 r=4 e=1 W=k3 (|W|=3) zeit=30.0 arbeiter=4: UNKNOWN nach 30.0 s
+# disjunkt.py q=7 r=4 e=2 W=k3 (|W|=3) zeit=30.0 arbeiter=4: UNKNOWN nach 30.2 s
+# disjunkt.py q=7 r=4 e=3 W=k3 (|W|=3) zeit=30.0 arbeiter=4: UNKNOWN nach 30.0 s

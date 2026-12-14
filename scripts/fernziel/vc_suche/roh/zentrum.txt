@@ -1,0 +1,8 @@
+# zentrum.py q=4 r=4 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=5 r=4 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=7 r=4 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=8 r=4 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=9 r=4 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=4 r=5 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=5 r=5 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# zentrum.py q=7 r=5 zeit=60.0 arbeiter=4: INFEASIBLE nach 0.1 s

@@ -1,0 +1,18 @@
+# sa_lauf.py q=7 r=4 schritte=20000000 T=2->0.2 seeds=1..4 start=mds SA_W=4
+e=10 seed=1: nu_g=21 (untere Schranke vc); vc=21 (OPTIMAL, vc>=21) vc/e=2.100  [27.6 s]
+  Zeuge: zeugen/sa_q7_r4_e10_s1_mds.txt
+e=10 seed=2: nu_g=21 (untere Schranke vc); vc=21 (OPTIMAL, vc>=21) vc/e=2.100  [26.3 s]
+  Zeuge: zeugen/sa_q7_r4_e10_s2_mds.txt
+e=10 seed=3: nu_g=19 (untere Schranke vc); vc=19 (OPTIMAL, vc>=19) vc/e=1.900  [26.3 s]
+e=10 seed=4: nu_g=19 (untere Schranke vc); vc=19 (OPTIMAL, vc>=19) vc/e=1.900  [26.5 s]
+e=11 seed=1: nu_g=25 (untere Schranke vc); vc=25 (OPTIMAL, vc>=25) vc/e=2.273  [29.8 s]
+  Zeuge: zeugen/sa_q7_r4_e11_s1_mds.txt
+e=11 seed=2: nu_g=29 (untere Schranke vc); vc=29 (OPTIMAL, vc>=29) vc/e=2.636  [29.0 s]
+  Zeuge: zeugen/sa_q7_r4_e11_s2_mds.txt
+e=11 seed=3: nu_g=26 (untere Schranke vc); vc=26 (OPTIMAL, vc>=26) vc/e=2.364  [29.1 s]
+  Zeuge: zeugen/sa_q7_r4_e11_s3_mds.txt
+e=11 seed=4: nu_g=24 (untere Schranke vc); vc=24 (OPTIMAL, vc>=24) vc/e=2.182  [29.7 s]
+  Zeuge: zeugen/sa_q7_r4_e11_s4_mds.txt
+e=13 seed=1: nu_g=30 (untere Schranke vc); vc=30 (OPTIMAL, vc>=30) vc/e=2.308  [34.7 s]
+  Zeuge: zeugen/sa_q7_r4_e13_s1_mds.txt
+# ABGEBROCHEN nach Zeitbudget (Auftrag: etwa 2 h)

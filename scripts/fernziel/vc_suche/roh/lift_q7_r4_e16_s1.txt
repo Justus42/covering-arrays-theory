@@ -1,0 +1,2 @@
+# lift.py zeugen/sa_q7_r4_e16_s1_mds.txt: q=7 r=4 e=16 -> r=5
+gueltige t: 0

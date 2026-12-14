@@ -554,3 +554,22 @@ Lieferung: [Gegenlese Stufe 4](R3_TQ_GEGENLESE_STUFE4_CHATGPT.md). Prüfcode von
 | 153 | Folgerung 5.2 (gewichtete Summe, nicht punktweise); Z-T ⇐ `Σvc_G = o(r)·Σe_G` **uniform**; oberste Stufe: `α(T) ≤ b − b/(q+1)`, also `vc(T) ≥ s + b/(q+1)`, und `vc(T) ≤ Cs` ⇒ `s ≥ b/((C−1)(q+1))` | **B** |
 
 **Wichtige Folgerung aus Nr. 153 (oberste Stufe).** Auf der Stufe `r = q+1` gibt es keine Transversale. Es gilt `vc(T) ≥ s + b/(q+1)`. Im Fenster `s = Cb/q²` ist dort also `vc/s ≳ q/C`. Packungs-Stabilität mit beschränktem `C` kann auf der obersten Stufe nur gelten, wenn Z-T schon gilt. Der Hebel liegt deshalb auf Stufen `r ≤ q`, wo lineare Hüllen Transversalen haben. Gemessen ist dort `vc/e ≤ 2` (Nr. 156). Bei `r = q` gäbe eine absolute Konstante sogar `s ≥ c·b/q`.
+
+## Nachtrag 35, 14.12. 16:05 (Literatur Packung, Gegenlese Lemma K, vc-Suche)
+
+**Lieferungen:**
+- [Literatur Packung](R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) (ChatGPT)
+- [Gegenlese Lemma K](R3_TQ_GEGENLESE_LEMMA_K_CHATGPT.md) (ChatGPT; Prüfcode von mir neu ausgeführt, identisch)
+- [vc-Suche](R3_TQ_VC_SUCHE_CLAUDECODE.md) (Claude Code, Sonnet; PR #409, hier zusammengeführt; den besten Zeugen habe ich mit `pruefe_vc.py` neu geprüft: `vc = 29`, `e = 11`)
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 148 | Lemma K, alle Teile, auch nichtabelsch (zyklische Umordnung mit Absorption von `c⁻¹`): volles Kreuz im 4-Flach einer Gruppenhülle kostet `e_K ≥ q` | **B** |
+| 154 | Lemma K′: `e ≥ 2(q−1) − z` in jeder lateinischen Hülle; `e ≥ (q−1) + z` in abelschen Gruppenhüllen; also `e ≥ ⌈3(q−1)/2⌉` | **B** |
+| 156 | **Korrektur:** „`vc/e ≤ 2` in allen gerechneten Flachs“ ist widerlegt. `q = 7`, `r = 4`: Zeuge mit `e = 11`, `vc = 29`, also `vc/e = 29/11 ≈ 2,64`; sieben Zeugen über 2. Bei `r = 5, 6` (`q = 7`) gefunden nur 1,56 bzw. 1,19 | Messung (`α` exakt per CP-SAT, unabhängig nachgeprüft) |
+| 157 | **Lemma C** (ChatGPT, Literaturbericht §4; von mir gegengelesen): lineare Hülle, `4 ≤ r ≤ q`, `e = 1` ⇒ es gibt ein eindeutiges Defektzentrum `c ∈ L`, die Doppelflächen sind genau die `F_ij(c)`; `c ∈ S` ⇒ `vc = 1`, `c ∉ S` ⇒ `vc = C(r,2)`. Zweiter Fall braucht `q ≥ 5` | **B** (Kreuzmodell) |
+| 158 | Literatur: Best–Marbach–Stones–Wanless (DCC 2019), Thm. 2 ⇒ `vc ≤ 3e` für `r = 3`; Potapov (Bitrades) ⇒ zwei volle Transversalen unterscheiden sich in `≥ 2^{r−2}` Punkten; abstrakte Barriere (Lemma B): ohne Koordinatenkopplung kein `r`-unabhängiges `C` | Literatur bzw. C |
+| 159 | Satz Z (vc-Suche): Bei `e = 1` enthält keine Überdeckung eine volle Kugel `B(c)` | C |
+| 160 | Satz L (Lift `r → r+m`) erhält `vc/e` nach unten, unter einer starken Zusatzbedingung | C |
+
+**Lesart.** Lemma C macht die Frage bei `e = 1` zu einer reinen Existenzfrage. Gibt es in einer linearen Hülle eine Überdeckung vom zweiten Typ, so ist `vc/e = C(r,2)`. Gibt es sie für wachsendes `r`, ist die Packungs-Stabilität mit `C = o(r)` punktweise widerlegt und der Weg über Nr. 153 in dieser Form zu. Bisher bekannt: höchstens 29/11 (Nr. 156).
