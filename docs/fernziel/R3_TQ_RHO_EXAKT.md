@@ -1,6 +1,6 @@
 # A3: exaktes lokales Minimum `ρ_q` für `q = 4, 5, 6` (`docs/fernziel/R3_TQ_RHO_EXAKT.md`)
 
-- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`). Auftrag: [`AUFTRAG_R3_TQ_RHO_EXAKT.md`](AUFTRAG_R3_TQ_RHO_EXAKT.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/r3-tq-rho-exakt-a3`, Basis `main @ d22f0c5`, vor dem Push auf `3d620c1` gesetzt (nur Registerzeilen betroffen).
+- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`). Auftrag: [`AUFTRAG_R3_TQ_RHO_EXAKT.md`](auftraege/AUFTRAG_R3_TQ_RHO_EXAKT.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/r3-tq-rho-exakt-a3`, Basis `main @ d22f0c5`, vor dem Push auf `3d620c1` gesetzt (nur Registerzeilen betroffen).
 - **Lauf-ID:** `TQ-RHO-EXAKT`. **Zielzellen:** `CAN(4, 6, 4)`, `CAN(5, 7, 5)`, `CAN(6, 8, 6)` über die Formel M6.
 - **Zeitbudget:** höchstens 3 h; verbraucht rund 80 min Sitzung. Rechenzeit: Erstläufe (Gate 0 242 s, `q = 6` 1 233 s Wand, MILP-Versuche `q = 4` 600 s + 800 s, Rest unter 2 min), Wiederholung `q = 6` 1 094 s Wand. Keine Fremdmodell-Anfragen, keine Subagenten.
 - **Art:** Rechnung mit Zertifikat (vollständige Aufzählung mit begründeten Reduktionen). Keine neuen Beweise über die Reduktionen hinaus (§2; elementare Doppelzählung und Symmetrie).

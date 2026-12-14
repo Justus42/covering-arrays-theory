@@ -1,6 +1,6 @@
 # Gegenlese IDEEN (Fable) (`docs/fernziel/IDEEN_FABLE_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler Fable. Bezug: [`IDEEN_FABLE.md`](IDEEN_FABLE.md) (PR #180), Auftrag [`AUFTRAG_IDEEN.md`](AUFTRAG_IDEEN.md). Kein Neuheitsanspruch.
+**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler Fable. Bezug: [`IDEEN_FABLE.md`](IDEEN_FABLE.md) (PR #180), Auftrag [`AUFTRAG_IDEEN.md`](auftraege/AUFTRAG_IDEEN.md). Kein Neuheitsanspruch.
 
 | Teil | Urteil | Belegart |
 |---|---|---|

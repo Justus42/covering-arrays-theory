@@ -1,6 +1,6 @@
 # Abnahme Neuheitsabgleich (Gemini Deep Research, 04.12.2026) (`docs/fernziel/NEUHEIT_ABNAHME_CLAUDE.md`)
 
-- **Gegenstand:** [`GEMINI_NEUHEIT_2026-12-04.pdf`](GEMINI_NEUHEIT_2026-12-04.pdf) zum Auftrag [`AUFTRAG_GEMINI_NEUHEIT.md`](AUFTRAG_GEMINI_NEUHEIT.md), Aussagen A1–A5. A6 (Rang-Konstruktion) war nicht enthalten.
+- **Gegenstand:** [`GEMINI_NEUHEIT_2026-12-04.pdf`](GEMINI_NEUHEIT_2026-12-04.pdf) zum Auftrag [`AUFTRAG_GEMINI_NEUHEIT.md`](auftraege/AUFTRAG_GEMINI_NEUHEIT.md), Aussagen A1–A5. A6 (Rang-Konstruktion) war nicht enthalten.
 - **Prüfung Claude:** CKRS 2010 im Original abgerufen (Rostocker PDF): Thm. 8.1, Gl. (8), Gl. (17). Übrige Quellen nicht nachgelesen.
 
 | Aussage | Gemini | Claude | Folge |
@@ -20,7 +20,7 @@
 
 **Nachtrag 06.12. (Sekundärquelle, Volltext von Claude gelesen):** Selényi, *New methods for pseudoexhaustive testing*, Periodica Polytechnica EE 31 (1987) 11–20, beschreibt Tang–Woo 1983 als binäre Vektoren mit Gewicht `≡ c mod (n−k+1)` (also S1 im binären Fall, keine Achsenmenge) und Tang–Chen 1984b als binäre pseudoerschöpfende Testmengen aus zyklischen Codes (effizient für `k > 3`, `n` eingeschränkt). Kein Hinweis auf Rangdefekt-Auswahl über projektivem Alphabet. **Entscheidung Justus:** Tang–Chen 1984b, Tang–Woo 1983, Akers 1987 werden nicht beschafft; im Manuskript als ausdrückliche Limitation geführt.
 
-## Turán-Lesart (Gemini Deep Research, 06.12.; [PDF](GEMINI_TURAN_2026-12-06.pdf), Auftrag [`AUFTRAG_GEMINI_TURAN.md`](AUFTRAG_GEMINI_TURAN.md))
+## Turán-Lesart (Gemini Deep Research, 06.12.; [PDF](GEMINI_TURAN_2026-12-06.pdf), Auftrag [`AUFTRAG_GEMINI_TURAN.md`](auftraege/AUFTRAG_GEMINI_TURAN.md))
 
 - **Befund (D):** (T1) `γ(q) ≤ (3+o(1))/q` (Rang), (T2) `γ(q) ≥ (q−1)/(2q²−q+1)` bzw. `(121/120−o(1))/q`, (T3) `γ(q) < 3` in keiner der im Volltext gelesenen Arbeiten (Turán im Hyperwürfel, Daisies, Covering Arrays, Codes); ebenso nicht `γ(q) = Θ(1/q)`. Die Gleichwertigkeit Treffmenge der 2-Flächen ⇔ `CA(N; n−2, n, q)` nutzt die Turán-Literatur nur binär (Gregor, Lawrence et al., Choi–Kim–Oh), für `q ≥ 3` nirgends.
 - **Bekannt und im Manuskript zu nennen:** `γ(2) = 1/3` (Kostochka, Johnson–Entringer); Tang–Chen 1984 gibt nur `γ(q) ≤ (q−1)²/(2q−1) ~ q/2`; **`q = 3`: `CAN(3,5,3) ≥ 33` (CKRS Thm. 8.1) ergibt per Symbolschnitt `γ(3) ≥ 2/9`, besser als unsere allgemeine Formel `1/8` bei `q = 3`.**
@@ -34,7 +34,7 @@
 
 **Nachtrag 06.12. abends (Volltext von Justus, von Claude gelesen): Bush, *Orthogonal arrays of index unity*, Ann. Math. Statist. 23 (1952) 426–434.** S. 430: für ungerades `s` ist `f(s³, s, 3) ≤ s + 1`, d. h. kein OA mit Index 1, Stärke 3, `q + 2` Spalten bei ungeradem `q` (Beweis über disjunkte Blöcke und Parität von `s`). S. 431: allgemein `k ≤ s + t − 1` für `t ≤ s`, `s` gerade, und `k ≤ s + t − 2` für ungerades `s`, `3 ≤ t ≤ s`; Beweis über abgeleitete Arrays (feste Zeile, Blöcke mit 0 dort = OA der Stärke `t − 1`), also derselbe Symbolschnitt wie in unserem Korollar `q^{t−3/2}/3`. Folge: K4 ist eine quantitative Fassung von Bushs Satz (Fall `d = 0` von (4.1) ist ein neuer Beweis desselben Satzes, kein neuer Satz); die Reduktion im Korollar wird Bush zugeschrieben. PDF nicht im Repo (JSTOR).
 
-## R1-Neuheitsabgleich (Gemini Deep Research, 06.12.; [PDF](GEMINI_NEUHEIT_R1_2026-12-06.pdf), Auftrag [`AUFTRAG_R1_NEUHEIT.md`](AUFTRAG_R1_NEUHEIT.md))
+## R1-Neuheitsabgleich (Gemini Deep Research, 06.12.; [PDF](GEMINI_NEUHEIT_R1_2026-12-06.pdf), Auftrag [`AUFTRAG_R1_NEUHEIT.md`](auftraege/AUFTRAG_R1_NEUHEIT.md))
 
 - **Befund (D, viele Quellen nur Abstract/Auszug):** N2 (Paritätslemma je Symbolschnitt, Kopplung (4.1)) und N3 (mit `q` wachsende Untergrenze für `CAN(3, q+2, q) − q³`) **nicht gefunden**; bekannt nur CKRS Thm. 8.1 (12), `2q` ohne Ebene, und bei `k = q+3` `3q` (Stevens–Moura–Mendelsohn 1998 + Derivation). N4: Reduktion Standard (CKRS Gl. (2), (7)), konkrete Schranke nicht gefunden. N5: bekannt bzw. zugeordnet (Bush/Bose + CKRS Lemma 3.1; Baer-Kegel ca-tools).
 - **N1, Formulierung:** Meine Fassung im Auftrag („Tripel auf Sekanten ungerader Länge“) war falsch zitiert; Gegenbeispiel `ℓ ∪ {P}`. Unser Lemma ([`R1_CKRS_UNGERADE_SEKANTEN.md`](R1_CKRS_UNGERADE_SEKANTEN.md) §3) zählt **alle** kollinearen Tripel, `T(S) ≥ ⌈q/4⌉` über `o ≤ 4T`, in beliebigen Ebenen; Gemini leitet dieselbe korrigierte Fassung her. Kein Fehler im Beweis.

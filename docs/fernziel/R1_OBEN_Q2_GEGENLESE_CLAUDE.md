@@ -1,6 +1,6 @@
 # Gegenlese R1-OBEN-Q2, Stufe 1 (`docs/fernziel/R1_OBEN_Q2_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus); Entwickler ChatGPT; Auftrag [`AUFTRAG_R1_OBEN_Q2.md`](AUFTRAG_R1_OBEN_Q2.md), Lieferung [`R1_OBEN_Q2_CHATGPT.md`](R1_OBEN_Q2_CHATGPT.md).
+**Stand:** 07.12.2026, Claude (Opus); Entwickler ChatGPT; Auftrag [`AUFTRAG_R1_OBEN_Q2.md`](auftraege/AUFTRAG_R1_OBEN_Q2.md), Lieferung [`R1_OBEN_Q2_CHATGPT.md`](R1_OBEN_Q2_CHATGPT.md).
 
 **Ergebnis:** Abbruch nach Stufe 1 angenommen; keine Stufe 2. `O(q²)` für alle ungeraden `q` bleibt offen. Ertrag ist eine Verschärfung von U5.
 

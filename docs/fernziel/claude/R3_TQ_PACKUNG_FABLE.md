@@ -1,6 +1,6 @@
 # Packungs-Stabilität: widerlegt – Gegenmodelle mit `vc/e ≈ r` bis `r = √q + 2`; `vc` ist die falsche Größe
 
-**Auftrag:** [`AUFTRAG_FABLE_CC_PACKUNGSSTABILITAET.md`](../AUFTRAG_FABLE_CC_PACKUNGSSTABILITAET.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/packung`. Code und unveränderte Rohausgaben: [`scripts/fernziel/packung/`](../../../scripts/fernziel/packung/). Keine Bridge-Anfragen.
+**Auftrag:** [`AUFTRAG_FABLE_CC_PACKUNGSSTABILITAET.md`](../auftraege/AUFTRAG_FABLE_CC_PACKUNGSSTABILITAET.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/packung`. Code und unveränderte Rohausgaben: [`scripts/fernziel/packung/`](../../../scripts/fernziel/packung/). Keine Bridge-Anfragen.
 
 **Status:** Handbeweise in einem Durchgang plus Rechnungen (Suche in C und Python, CP-SAT, unabhängige Zähler in der vollen Hülle). Nicht gegengelesen. Z-T (`s = ω(b/q²)`) ist **nicht** bewiesen und **nicht** widerlegt. Widerlegt ist die Aussage, über die der Weg laufen sollte, in ihrer punktweisen Form: `vc(S) ≤ C·e(S)` mit `C = o(r)` für Überdeckungen eines `r`-Flachs. Die Gegenmodelle reichen bis `r = √q + 2`.
 

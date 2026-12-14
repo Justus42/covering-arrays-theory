@@ -1,6 +1,6 @@
 # Gegenlese R3-Diagonale (`docs/fernziel/R3_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R3_DIAGONALE.md`](R3_DIAGONALE.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R3_DIAGONALE.md`](AUFTRAG_R3_DIAGONALE.md)). §2.2 des Auftrags stammt von Claude; ihre Prüfung (D1–D3) ist ChatGPTs Gegenlese dazu.
+- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R3_DIAGONALE.md`](R3_DIAGONALE.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R3_DIAGONALE.md`](auftraege/AUFTRAG_R3_DIAGONALE.md)). §2.2 des Auftrags stammt von Claude; ihre Prüfung (D1–D3) ist ChatGPTs Gegenlese dazu.
 - **Ergebnis:** Kein Fehler gefunden. D1–D5 und D9–D10 tragen, **Belegart B**. D7, D8, D12, D13 tragen als Aussagen über die genannten Bauart- bzw. Relaxationsklassen (B). Abbruch (iii) zu Recht gezogen. Kein Neuheitsurteil; Wang–Zhang–Feng 2012 im Original gelesen (keine Überschneidung, §2.4), Graham–Harary–Livingston–Stout 1993 nicht.
 
 ## 1. Geprüfte Schritte

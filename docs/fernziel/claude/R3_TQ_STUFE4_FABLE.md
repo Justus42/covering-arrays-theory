@@ -1,6 +1,6 @@
 # Stufe 4 und höher: Z-T nicht erreicht – Kugelbild, Matching-Schranke über den Packungsabstand, Bruchstelle Stabilität
 
-**Auftrag:** [`AUFTRAG_FABLE_CC_STUFE4.md`](../AUFTRAG_FABLE_CC_STUFE4.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/stufe4`. Code und unveränderte Rohausgaben: [`scripts/fernziel/stufe4/`](../../../scripts/fernziel/stufe4/). Keine Bridge-Anfragen.
+**Auftrag:** [`AUFTRAG_FABLE_CC_STUFE4.md`](../auftraege/AUFTRAG_FABLE_CC_STUFE4.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/stufe4`. Code und unveränderte Rohausgaben: [`scripts/fernziel/stufe4/`](../../../scripts/fernziel/stufe4/). Keine Bridge-Anfragen.
 
 **Status:** Handbeweise in einem Durchgang plus Rechnungen (CP-SAT, lokale Suche, unabhängiger Zähler). Nicht gegengelesen. Z-T (`s = ω(b/q²)`) ist **nicht** bewiesen, auch nicht für `A_q`. Eine Schranke `ρ_r = o(r³q)` ist nicht bewiesen. Ein Gegenmodell (`ρ_r` von der Ordnung `r³q` in linearen Hüllen) gibt es ebenfalls nicht.
 

@@ -1,6 +1,6 @@
 # Abnahme: Gegenlese K3 (ChatGPT, 08.12.2026)
 
-- **Lieferung:** [`R3_K3_GEGENLESE_CHATGPT.md`](R3_K3_GEGENLESE_CHATGPT.md), unverändert abgelegt. Auftrag: [`AUFTRAG_R3_K3_GEGENLESE.md`](AUFTRAG_R3_K3_GEGENLESE.md).
+- **Lieferung:** [`R3_K3_GEGENLESE_CHATGPT.md`](R3_K3_GEGENLESE_CHATGPT.md), unverändert abgelegt. Auftrag: [`AUFTRAG_R3_K3_GEGENLESE.md`](auftraege/AUFTRAG_R3_K3_GEGENLESE.md).
 - **Prüfer:** Claude (Orchestrator). Autor der K3-Skizze war Claude ([Bewertung §2.4](IDEEN_R3R4_BEWERTUNG_CLAUDE.md)); der ausgeschriebene Beweis stammt von ChatGPT, die Prüfung des Ausschriebs hier.
 - **Namenshinweis:** „K3“ bezeichnet hier das **Wortmodell** für `p(q)` (R3/R4), nicht K3 aus R1/Lean (`K3_POLYNOM`, `K3_STUFE_*`). Vorschlag: in neuen R3-Texten „Wortmodell-Satz“ schreiben.
 

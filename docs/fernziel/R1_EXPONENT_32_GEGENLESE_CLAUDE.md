@@ -1,6 +1,6 @@
 # Gegenlese R1-EXPONENT-3/2 (ChatGPT): Satz K4 (`docs/fernziel/R1_EXPONENT_32_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug [`R1_EXPONENT_32_CHATGPT.md`](R1_EXPONENT_32_CHATGPT.md), Auftrag [`AUFTRAG_R1_EXPONENT_32.md`](AUFTRAG_R1_EXPONENT_32.md). Den Beweis (§5) habe ich Schritt für Schritt nachgerechnet, die Rechnungen §3–§4 nicht wiederholt.
+**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug [`R1_EXPONENT_32_CHATGPT.md`](R1_EXPONENT_32_CHATGPT.md), Auftrag [`AUFTRAG_R1_EXPONENT_32.md`](auftraege/AUFTRAG_R1_EXPONENT_32.md). Den Beweis (§5) habe ich Schritt für Schritt nachgerechnet, die Rechnungen §3–§4 nicht wiederholt.
 
 ## Satz K4
 

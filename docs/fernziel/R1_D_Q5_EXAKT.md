@@ -1,6 +1,6 @@
 # R1-D: exakte Überdeckung bei `q = 5`, `k = 7` (`docs/fernziel/R1_D_Q5_EXAKT.md`)
 
-- **Datum/Phase:** 04.12.2026, Fernziel R1, Zeile „Grenzfall `Ω = 0`“ ([`FERNZIEL.md`](FERNZIEL.md) §2). Auftrag: [`AUFTRAG_R1D_Q5_EXAKT.md`](AUFTRAG_R1D_Q5_EXAKT.md). Freigabe: Justus (Sitzungsauftrag 04.12.2026).
+- **Datum/Phase:** 04.12.2026, Fernziel R1, Zeile „Grenzfall `Ω = 0`“ ([`FERNZIEL.md`](FERNZIEL.md) §2). Auftrag: [`AUFTRAG_R1D_Q5_EXAKT.md`](auftraege/AUFTRAG_R1D_Q5_EXAKT.md). Freigabe: Justus (Sitzungsauftrag 04.12.2026).
 - **Ausführung:** Claude Code (Opus). **Abnahme:** offen (Claude Fable). Keine Selbstabnahme, nicht gegengelesen.
 - **Lauf-ID:** `R1D-Q5-EXAKT`.
 - **Zielzelle:** keine `CA`-Zelle im engeren Sinn; Frage nach einer Menge `F` nicht konstanter Wörter in `{0..4}^7`, die jedes nicht konstante Tripelobjekt genau einmal trifft (notwendig für `CA(N; 3, 7, 5)` mit `Ω = 0`, jedes `N`). Vergleich Tabelle: `CA(165; 3, 7, 5)`, `Δ = 40`.

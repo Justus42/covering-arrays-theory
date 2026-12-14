@@ -9,7 +9,7 @@
 > - Bedingung 4 (M4 über `V`) ist in allen gerechneten Fällen nicht bindend: Am Optimum der Stufe „LP + M3“ ist M4 strikt positiv definit (kleinster Eigenwert 0,026 bis 0,038). Dieselbe Zahl ergibt sich mit und ohne M4.
 > - Kein Array, kein Treffer, nichts eingereicht.
 
-- **Datum / Phase:** 10.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_SDP_RESTMENGE.md`](../AUFTRAG_SDP_RESTMENGE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/admiring-galileo-6vk9my`, Basis `main @ 6820729`.
+- **Datum / Phase:** 10.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_SDP_RESTMENGE.md`](../auftraege/AUFTRAG_SDP_RESTMENGE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/admiring-galileo-6vk9my`, Basis `main @ 6820729`.
 - **Lauf-ID:** `SDP-RESTMENGE`.
 - **Zielzelle:** keine Array-Zelle. Gegenstand ist `M(Λ)` = größtes `#R ⊆ V = F_q^4` mit `(R − R) ∩ K ⊆ {0}`, `K = ∪ U_ij` (Sekantenebenen der Lage `Λ`, `L = J`). Bezug: Korang-Leiter, Zelle `CA(q^2·#W; 4, q+2, q)` (Lücke B).
 - **Modus / Algorithmus:** Drei-Punkt-SDP vom Schrijver-Typ mit Translationsinvarianz (§1), gemittelt über `G` = linearer Stabilisator von `Λ` × Skalare (§2), numerisch blockdiagonalisiert; Löser Clarabel (Innere-Punkte) und SCS (ADMM).

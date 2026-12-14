@@ -1,6 +1,6 @@
 # Gegenlese R1-(c): Streuung, Grenzfall, Gegenzeugen (`docs/fernziel/R1_C_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026, Claude (Fable). Gegenstand: [`R1_C_STREUUNG.md`](R1_C_STREUUNG.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R1C_PERMUTATION.md`](AUFTRAG_R1C_PERMUTATION.md)). Die Vorüberlegungen §2 des Auftrags stammen von Claude; ihre Prüfung (§1 des Berichts) ist ChatGPTs Gegenlese dazu.
+- **Datum:** 04.12.2026, Claude (Fable). Gegenstand: [`R1_C_STREUUNG.md`](R1_C_STREUUNG.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R1C_PERMUTATION.md`](auftraege/AUFTRAG_R1C_PERMUTATION.md)). Die Vorüberlegungen §2 des Auftrags stammen von Claude; ihre Prüfung (§1 des Berichts) ist ChatGPTs Gegenlese dazu.
 - **Ergebnis:** Kein Fehler gefunden. S0 (`q = 3`), S1 und S2 tragen; **Belegart B**. Abbruch (ii) ist zu Recht gezogen. Die Vermutung aus dem Auftrag §2.3 (Streubreite `w` erzwingt `d ≳ w·q^{3/2}`) ist **widerlegt**; das Maß war falsch gewählt (Fehler im Auftrag, nicht im Bericht). Kein Neuheitsurteil.
 
 ## 1. Geprüfte Schritte
@@ -27,7 +27,7 @@
 2. **Was bleibt.** Für echte Arrays gilt `M·d ≥ (3/4 − o(1))·q²` mit `M = max δ_ij(a,b)`, `d = o(q²)`. Der fraktionale Zeuge hat `M = d/q`; über `3/2` käme man mit einem ganzzahligen Satz `M = o(d/q)` oder einer zeilengewichteten Fassung. Das ist die Mechanik von K3, schärfer benannt.
 3. **Neu und belastbar:** Für `q = 3` hat kein `CA(N; 3, 5, 3)` den ganzen Paarüberschuss auf einer Permutation (`Ω > 0` für jedes `N`).
 4. **Zusatz Claude (C, ungelesen).** Die exakte Überdeckung braucht die Gleichheit der konstanten Multiplizitäten nicht als Zusatzbedingung: aus `n_ij(a,a) = q − 1 + t_ijl(a)` folgt `t_ijl(a) = t(a)` für alle `i, j, l`. Exakte Überdeckung ist also gleichwertig zu `𝒟(q, m)` mit `m(a) ≥ −1`; ergänzt man für `m(a) = −1` je eine konstante Zeile, entsteht ein echtes `CA` mit `Δ = Σ_a max(m(a), 0)`.
-5. **Folge (D).** Der Grenzfall ist zweischneidig. Existiert `𝒟(q, m)` für größere ungerade `q` mit `Σ m(a) = O(q^{3/2})`, wäre das eine Obergrenze weit unter der Tabelle. Existiert es nie, ist der fraktionale Zeuge ganzzahlig nicht einmal im Kern erreichbar. `q = 5` (4 200 Objekte, 78 120 Wörter) ist exakt entscheidbar und der nächste sinnvolle Test: [`AUFTRAG_R1D_Q5_EXAKT.md`](AUFTRAG_R1D_Q5_EXAKT.md).
+5. **Folge (D).** Der Grenzfall ist zweischneidig. Existiert `𝒟(q, m)` für größere ungerade `q` mit `Σ m(a) = O(q^{3/2})`, wäre das eine Obergrenze weit unter der Tabelle. Existiert es nie, ist der fraktionale Zeuge ganzzahlig nicht einmal im Kern erreichbar. `q = 5` (4 200 Objekte, 78 120 Wörter) ist exakt entscheidbar und der nächste sinnvolle Test: [`AUFTRAG_R1D_Q5_EXAKT.md`](auftraege/AUFTRAG_R1D_Q5_EXAKT.md).
 
 ## 3. Nicht geprüft
 

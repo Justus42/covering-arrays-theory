@@ -1,6 +1,6 @@
 # Abnahme: Aufträge A (M3-Konstante) und B (Geradenwiederholung), ChatGPT 08.12.2026
 
-- **Lieferungen** (unverändert): [`R3_TQ_M3_KONSTANTE_CHATGPT.md`](R3_TQ_M3_KONSTANTE_CHATGPT.md) (A) und [`R3_TQ_GERADEN_CHATGPT.md`](R3_TQ_GERADEN_CHATGPT.md) (B). Aufträge: [A](AUFTRAG_R3_TQ_M3_KONSTANTE.md), [B](AUFTRAG_R3_TQ_GERADEN.md). Beide lesen `main @ fd5f4d2`.
+- **Lieferungen** (unverändert): [`R3_TQ_M3_KONSTANTE_CHATGPT.md`](R3_TQ_M3_KONSTANTE_CHATGPT.md) (A) und [`R3_TQ_GERADEN_CHATGPT.md`](R3_TQ_GERADEN_CHATGPT.md) (B). Aufträge: [A](auftraege/AUFTRAG_R3_TQ_M3_KONSTANTE.md), [B](auftraege/AUFTRAG_R3_TQ_GERADEN.md). Beide lesen `main @ fd5f4d2`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_m3_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_m3_abnahme.py), Ausgabe [`ideen/r3r4_tq_m3_abnahme.txt`](ideen/r3r4_tq_m3_abnahme.txt), 60 s, Seed 20261208. Der Code von ChatGPT wurde nicht ausgeführt.
 

@@ -1,6 +1,6 @@
 # Abnahme: Reichweite der 3-Schnitt-Methode (ChatGPT, 08.12.2026)
 
-- **Lieferung:** [`R3_TQ_3D_REICHWEITE_CHATGPT.md`](R3_TQ_3D_REICHWEITE_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_3D_REICHWEITE.md`](AUFTRAG_R3_TQ_3D_REICHWEITE.md).
+- **Lieferung:** [`R3_TQ_3D_REICHWEITE_CHATGPT.md`](R3_TQ_3D_REICHWEITE_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_3D_REICHWEITE.md`](auftraege/AUFTRAG_R3_TQ_3D_REICHWEITE.md).
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Prüfrechnung, eigener Code:** [`r3r4_tq_3d.py`](../../scripts/fernziel/ideen/r3r4_tq_3d.py), Ausgabe [`ideen/r3r4_tq_3d.txt`](ideen/r3r4_tq_3d.txt) (2 s).
 

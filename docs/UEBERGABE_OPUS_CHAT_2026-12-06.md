@@ -180,7 +180,7 @@ Alle Sätze kommen nur mit den Axiomen `propext`, `Classical.choice` und `Quot.s
 | `K3Coupling*` (+`Parity`) | Paritätslemma, Kopplung (4.1) | #66 (Stufe A) |
 | `K3Fin*` (+`Triangle`) | K3-fin (b), budgetierte Endungleichung | #67 (Stufe B) |
 | `K3Limit*` | K3 (c): `∀ c < 9/4 ∃ q₀ …: c q⁷ ≤ (N − q³)⁵`, Aussage `K3Bound` | **#68, gemergt, Abnahme fehlt** |
-| (neu) | **K4-fin:** `∀ q N, 101 ≤ q → Odd q → IsCoveringArray N 3 (q+2) q A → (q:ℚ)³ < 9·(N − q³)²` | **läuft:** [`AUFTRAG_LEAN_K4.md`](fernziel/AUFTRAG_LEAN_K4.md), Claude Code in der K3C-Session |
+| (neu) | **K4-fin:** `∀ q N, 101 ≤ q → Odd q → IsCoveringArray N 3 (q+2) q A → (q:ℚ)³ < 9·(N − q³)²` | **läuft:** [`AUFTRAG_LEAN_K4.md`](fernziel/auftraege/AUFTRAG_LEAN_K4.md), Claude Code in der K3C-Session |
 
 **Prüfpunkte bei einer Lean-Abnahme:**
 - Die Aussage in `*Challenge.lean` stimmt wörtlich mit dem Auftrag überein und importiert nur Mathlib.

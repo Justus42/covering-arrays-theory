@@ -1,6 +1,6 @@
 # Schubfach zweiter Ordnung: Z-T nicht erreicht – Kopplung im 3-Flach, Konstante 3, Grenze jeder festen Stufe
 
-**Auftrag:** [`AUFTRAG_FABLE_CC_SCHUBFACH2.md`](../AUFTRAG_FABLE_CC_SCHUBFACH2.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/schubfach2`. Code und unveränderte Rohausgaben: [`scripts/fernziel/schubfach2/`](../../../scripts/fernziel/schubfach2/).
+**Auftrag:** [`AUFTRAG_FABLE_CC_SCHUBFACH2.md`](../auftraege/AUFTRAG_FABLE_CC_SCHUBFACH2.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/schubfach2`. Code und unveränderte Rohausgaben: [`scripts/fernziel/schubfach2/`](../../../scripts/fernziel/schubfach2/).
 
 **Status:** Handbeweise in einem Durchgang plus kleine exakte Rechnungen (CP-SAT). Nicht gegengelesen. Z-T (`s = ω(b/q²)`) ist **nicht** bewiesen, auch nicht für `A_q`. Es gibt auch kein Gegenmodell zu Z-T selbst.
 

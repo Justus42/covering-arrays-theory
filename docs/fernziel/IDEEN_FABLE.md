@@ -1,6 +1,6 @@
 # IDEEN – neue Ansätze für R1 und R2, beide Richtungen, mit Zeugenfilter (`docs/fernziel/IDEEN_FABLE.md`)
 
-- Datum 06.12.2026, Phase Fernziel. Ausführung: Fable (Claude Code); Rechnungen durch Opus- und Sonnet-Subagenten nach schriftlicher Spezifikation, von Fable nachgerechnet (§6). Auftrag: [`AUFTRAG_IDEEN.md`](AUFTRAG_IDEEN.md).
+- Datum 06.12.2026, Phase Fernziel. Ausführung: Fable (Claude Code); Rechnungen durch Opus- und Sonnet-Subagenten nach schriftlicher Spezifikation, von Fable nachgerechnet (§6). Auftrag: [`AUFTRAG_IDEEN.md`](auftraege/AUFTRAG_IDEEN.md).
 - Status aller Aussagen bei Abgabe: **C** (Herleitung, nicht gegengelesen). Kein Neuheitsanspruch, keine Literatursuche über das Repo hinaus. Die Tafel ([`FERNZIEL.md`](FERNZIEL.md)) ist in diesem Bericht nicht geändert.
 - Nachtrag 06.12. nach der Gegenlese (Claude, [`IDEEN_FABLE_GEGENLESE_CLAUDE.md`](IDEEN_FABLE_GEGENLESE_CLAUDE.md), PR #183): RL, RL-R2 und RG (a)–(c) sind dort **B**; ZP, Zylindersumme und die Urteile der Ideen sind nicht geprüft und bleiben C bzw. D. Korrigiert ist die Kurzform von RL-R2: `(3g + 4 + o(1)) q^{t−1}` gilt für `g = o(√q)`; für jedes `q` gilt `(1 + O((g+1)/q)) (3g + 4) q^{t−1}` (§3.1). Die exakte Form (RL-R2) ist unverändert. Die vier Arrays aus `rang_grenze` sind jetzt mit beiden Verifiern geprüft (§3.3, §6).
 - Skripte: [`scripts/fernziel/ideen/`](../../scripts/fernziel/ideen/), Ausgaben: [`ideen/`](ideen/).

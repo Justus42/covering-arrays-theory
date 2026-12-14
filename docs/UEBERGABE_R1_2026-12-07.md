@@ -12,8 +12,8 @@
 ## 1. Stand R1
 
 - Satz A (`9Δ² > q³`, ungerades `q ≥ 81`), Korollar B (`Δ > q^{t−3/2}/3` für `k ≥ q+t−1`), Grenzwertkonstante `c* ≈ 0,3879`: **A** (oct #69, #71).
-- Satz C (Methodengrenze im Profilmodell): untere Hälfte B; obere Hälfte bisher nur für `q ≥ 1 000 001` (grobe Intervalle). Auftrag [`fernziel/AUFTRAG_R1_SATZ_C_SCHWELLE.md`](fernziel/AUFTRAG_R1_SATZ_C_SCHWELLE.md) läuft bzw. ist vergeben; Lieferung abnehmen, Schwelle ins Manuskript.
-- Satz D (kleine `q`): **B**, Handbeweis mit Füredi 1989 (Discrete Math. 74, vier Seiten). `q = 7`: `Δ₇ ≥ 14` (Hall, BBFT). Lean-Auftrag [`fernziel/AUFTRAG_LEAN_SATZ_D.md`](fernziel/AUFTRAG_LEAN_SATZ_D.md) (PR #224), Stufe 0 (Bauplan) vergeben.
+- Satz C (Methodengrenze im Profilmodell): untere Hälfte B; obere Hälfte bisher nur für `q ≥ 1 000 001` (grobe Intervalle). Auftrag [`fernziel/AUFTRAG_R1_SATZ_C_SCHWELLE.md`](fernziel/auftraege/AUFTRAG_R1_SATZ_C_SCHWELLE.md) läuft bzw. ist vergeben; Lieferung abnehmen, Schwelle ins Manuskript.
+- Satz D (kleine `q`): **B**, Handbeweis mit Füredi 1989 (Discrete Math. 74, vier Seiten). `q = 7`: `Δ₇ ≥ 14` (Hall, BBFT). Lean-Auftrag [`fernziel/AUFTRAG_LEAN_SATZ_D.md`](fernziel/auftraege/AUFTRAG_LEAN_SATZ_D.md) (PR #224), Stufe 0 (Bauplan) vergeben.
 - Exponent: unten 3/2, oben `≈ q²`. Ehrliche Einschätzung: offen; die Methode endet bei 3/2, alle bekannten Bauten haben einen OA-Kern (dort ist `Ω(q²)` bewiesen).
 - Empirie oben (AUFTRAG_R1_OBEN_EMPIRIE Stufe 1, versehentlich zweimal gelaufen: PR #222 und #223): kein Bau unter `≈ 2,6 q²` für ungerade `q ≤ 31`; Daten trennen `q^{3/2}` und `q²` bis 31 nicht. Empfehlung an Justus: #223 mergen (Fusions-Arrays `q = 27, 29, 31` dual verifiziert, gzip-Abweichung von `RULES.md` §3 dokumentiert), #222 schließen. Stufe 2: Empfehlung C (parken): keine Vorhersage unter der Tabelle, der Löser scheiterte am 04.12. schon an der Positivkontrolle, ein Fehlschlag wäre ohne Aussage.
 

@@ -1,6 +1,6 @@
 # Gegenlese R3-OBEN: projektive Rang-Konstruktion (`docs/fernziel/R3_OBEN_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R3_OBEN.md`](R3_OBEN.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R3_OBEN.md`](AUFTRAG_R3_OBEN.md)).
+- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R3_OBEN.md`](R3_OBEN.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_R3_OBEN.md`](auftraege/AUFTRAG_R3_OBEN.md)).
 - **Ergebnis:** Kein Fehler gefunden. **O4a, O4b, O5, O6 tragen, Belegart B.** Damit gilt für `q = s + 1`, `s` Primzahlpotenz: `(121/120 − o(1))/q ≤ γ(q) ≤ (3s+1)/(s(s−1))`, also `γ(q) = Θ(1/q)`. O1–O3 tragen; die S1-Werte bei `q = 4, 5` ab `n = 11` bzw. `7` sind nur zulässige Obergrenzen. Kein Neuheitsurteil.
 
 ## 1. Geprüfte Schritte

@@ -4,7 +4,7 @@
 
 **Lesebasis:** `Justus42/covering-arrays-theory`, `main`, ausschließlich die im Auftrag bezeichneten Textstellen:
 
-- [`AUFTRAG_R3_K3_GEGENLESE.md`](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/AUFTRAG_R3_K3_GEGENLESE.md), Blob `98fca9094427400e69034ad8852f19d80d8d20c3`.
+- [`AUFTRAG_R3_K3_GEGENLESE.md`](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/auftraege/AUFTRAG_R3_K3_GEGENLESE.md), Blob `98fca9094427400e69034ad8852f19d80d8d20c3`.
 - [`IDEEN_R3R4_BEWERTUNG_CLAUDE.md`](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/IDEEN_R3R4_BEWERTUNG_CLAUDE.md), §2.4, Z. 71–88, Blob `d93e83e57a7f405054344a4657ea452f001e12c8`.
 - [`R3R4_RECHNUNG.md`](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/R3R4_RECHNUNG.md), §A2.1, Z. 73–85, und §A1.2, Z. 35–42, Blob `427fa6c94c98d7412b2d79280050754866ae7843`.
 

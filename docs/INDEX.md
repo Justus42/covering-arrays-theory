@@ -100,23 +100,23 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 
 | Dokument | Status |
 |---|---|
-| [`AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md`](fernziel/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) | aktuell (Bestandsaufnahme R3/R4) |
-| [`AUFTRAG_CHATGPT_F3_KERN.md`](fernziel/AUFTRAG_CHATGPT_F3_KERN.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_F4A.md`](fernziel/AUFTRAG_CHATGPT_F4A.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_KERN_DICHTE.md`](fernziel/AUFTRAG_CHATGPT_KERN_DICHTE.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md`](fernziel/AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md) | abgeschlossen |
-| [`AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md`](fernziel/AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_GERADENEINFACH.md`](fernziel/AUFTRAG_FABLE_GERADENEINFACH.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_KERN_BELEGUNG.md`](fernziel/AUFTRAG_FABLE_KERN_BELEGUNG.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_N0_MECHANISMUS.md`](fernziel/AUFTRAG_FABLE_N0_MECHANISMUS.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_TEILPERM_GLOBAL.md`](fernziel/AUFTRAG_FABLE_TEILPERM_GLOBAL.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_TEILPERM_ROBUST.md`](fernziel/AUFTRAG_FABLE_TEILPERM_ROBUST.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_UNTER_R.md`](fernziel/AUFTRAG_FABLE_UNTER_R.md) | überholt durch die [Messung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) (Entwurf, nicht abgeschickt) |
+| [`AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md`](fernziel/auftraege/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) | aktuell (Bestandsaufnahme R3/R4) |
+| [`AUFTRAG_CHATGPT_F3_KERN.md`](fernziel/auftraege/AUFTRAG_CHATGPT_F3_KERN.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_F4A.md`](fernziel/auftraege/AUFTRAG_CHATGPT_F4A.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_KERN_DICHTE.md`](fernziel/auftraege/AUFTRAG_CHATGPT_KERN_DICHTE.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md`](fernziel/auftraege/AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md) | abgeschlossen |
+| [`AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md`](fernziel/auftraege/AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_GERADENEINFACH.md`](fernziel/auftraege/AUFTRAG_FABLE_GERADENEINFACH.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_KERN_BELEGUNG.md`](fernziel/auftraege/AUFTRAG_FABLE_KERN_BELEGUNG.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_N0_MECHANISMUS.md`](fernziel/auftraege/AUFTRAG_FABLE_N0_MECHANISMUS.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_TEILPERM_GLOBAL.md`](fernziel/auftraege/AUFTRAG_FABLE_TEILPERM_GLOBAL.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_TEILPERM_ROBUST.md`](fernziel/auftraege/AUFTRAG_FABLE_TEILPERM_ROBUST.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_UNTER_R.md`](fernziel/auftraege/AUFTRAG_FABLE_UNTER_R.md) | überholt durch die [Messung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) (Entwurf, nicht abgeschickt) |
 | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) | aktuell (verbindliche Abnahme) |
 | [`R3_TQ_F3_KERN_CHATGPT.md`](fernziel/R3_TQ_F3_KERN_CHATGPT.md) | abgeschlossen (F3; Zweitprüfung offen) |
 | [`R3_TQ_F4A_CHATGPT.md`](fernziel/R3_TQ_F4A_CHATGPT.md) | abgeschlossen (F4-A; Zweitprüfung offen) |

@@ -1,6 +1,6 @@
 # Kriterium B mit allen Kernen gemeinsam: Ziel nicht erreicht, fünf Teilergebnisse mit Bruchstelle
 
-**Ungeprüft · Belegart C · Claude Code · 14.12.2026.** Auftrag: [`AUFTRAG_FABLE_CC_KRITERIUM_B.md`](../AUFTRAG_FABLE_CC_KRITERIUM_B.md). Basis `main` bei `b9ddf29`. Handbeweise, dazu eine exakte Kontrollrechnung an zwei echten Arrays (§7). Nicht gegengelesen.
+**Ungeprüft · Belegart C · Claude Code · 14.12.2026.** Auftrag: [`AUFTRAG_FABLE_CC_KRITERIUM_B.md`](../auftraege/AUFTRAG_FABLE_CC_KRITERIUM_B.md). Basis `main` bei `b9ddf29`. Handbeweise, dazu eine exakte Kontrollrechnung an zwei echten Arrays (§7). Nicht gegengelesen.
 
 **Lemma Z ist nicht bewiesen, Kriterium B ist nicht bewiesen, und ich habe kein Gegenmodell zu Kriterium B.** Unten steht, was ich beweisen kann und wo die Linie bricht.
 

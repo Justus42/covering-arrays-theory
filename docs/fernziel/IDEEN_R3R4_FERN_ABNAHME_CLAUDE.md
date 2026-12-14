@@ -1,6 +1,6 @@
 # Abnahme: IDEEN-FERN (P5), PR #251, mit Nachtrag
 
-- **Lieferung:** [`IDEEN_R3R4_FERN.md`](IDEEN_R3R4_FERN.md) (Claude Code, Commits `ff1204a`, `572ba9d`), unverändert übernommen. Auftrag: [`AUFTRAG_IDEEN_R3R4_FERN.md`](AUFTRAG_IDEEN_R3R4_FERN.md).
+- **Lieferung:** [`IDEEN_R3R4_FERN.md`](IDEEN_R3R4_FERN.md) (Claude Code, Commits `ff1204a`, `572ba9d`), unverändert übernommen. Auftrag: [`AUFTRAG_IDEEN_R3R4_FERN.md`](auftraege/AUFTRAG_IDEEN_R3R4_FERN.md).
 - **Prüfer:** Claude (Orchestrator). Autor ist eine andere Sitzung derselben Modellfamilie. Nachvollzogene Beweise heißen hier **C+** (gelesen, kein fremdes Modell).
 - **Prüfrechnung, eigener Code:** [`r3r4_abnahme_251.py`](../../scripts/fernziel/ideen/r3r4_abnahme_251.py), Ausgabe [`ideen/r3r4_abnahme_251.txt`](ideen/r3r4_abnahme_251.txt) (unter 1 s).
 
@@ -24,7 +24,7 @@ Angenommen. Der Bericht ist ehrlich und vollständig: Keine der drei Zielfragen 
 1. **Rang-Klasse bei `t ≥ q`: auch über Kurven nichts.** Elliptische Codes liegen ab `n = 7` bei mindestens 3,47 und damit über RS und über dem besten Rang-Array. Zusammen mit K4 und RS ist die Klasse ausgereizt.
 2. **Satz H ist der wertvollste Teil.** Er beziffert genau, was jedem Beweis von Z1 fehlt: Jede leere Fläche muss mit `c/(q−1)` Punkten bewertet werden statt mit `O(1/q²)`. Der Zeuge `C_lin` ist ganzzahlig und linear. Außerdem muss jedes Argument einen Orientierungsgraphen mit chromatischer Zahl `≥ q + 2` benutzen (H2). Das ist das bisher genaueste Hindernis für die Untergrenze und gehört in jedes spätere Manuskript als Methodengrenze.
 3. **Messung an realen Arrays.** Die besten Tabellen-Arrays auf der Diagonale haben keine vollen Geraden und kaum Löcher. Gerade sie liegen bei kleinem `q` weit unter der Rang-Klasse: Mein Tabellenabgleich ergibt Überschüsse von 1,1 bis 1,8 `q^{t−1}` bei `(4,6,3)`, `(4,6,4)`, `(5,7,4)`, `(5,7,5)`, gegen etwa 3,4 für die besten Rang-Arrays. Untergrenzen über volle Geraden (K4) greifen für beliebige Arrays nicht.
-4. **Gruppenfärbungen:** G3 schließt alle Gruppen mit abelscher Untergruppe vom Index 2 aus, G2 alle ungerader Ordnung. Übrig bleiben Gruppen gerader Ordnung ohne solche Untergruppe, etwa `SL(2,p)` und `PSL(2,p)`. Asymptotisch zählt aber nur, ob `p(q) ≥ q² − 3q` möglich ist. Die besten Gruppen liegen bei etwa `q²/2`. Das entscheidet der ChatGPT-Auftrag [`AUFTRAG_R3_POLYCHROM_OBEN.md`](AUFTRAG_R3_POLYCHROM_OBEN.md), nicht eine größere Gruppensuche.
+4. **Gruppenfärbungen:** G3 schließt alle Gruppen mit abelscher Untergruppe vom Index 2 aus, G2 alle ungerader Ordnung. Übrig bleiben Gruppen gerader Ordnung ohne solche Untergruppe, etwa `SL(2,p)` und `PSL(2,p)`. Asymptotisch zählt aber nur, ob `p(q) ≥ q² − 3q` möglich ist. Die besten Gruppen liegen bei etwa `q²/2`. Das entscheidet der ChatGPT-Auftrag [`AUFTRAG_R3_POLYCHROM_OBEN.md`](auftraege/AUFTRAG_R3_POLYCHROM_OBEN.md), nicht eine größere Gruppensuche.
 
 ## Entscheidung zur Frage des Berichts
 

@@ -1,6 +1,6 @@
 # Gegenlese RANG-ALLGEMEIN (`docs/fernziel/R3_RANG_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 05.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug: [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), Auftrag [`AUFTRAG_RANG_ALLGEMEIN.md`](AUFTRAG_RANG_ALLGEMEIN.md). Kein Neuheitsanspruch; Neuheitsabgleich (Gemini Deep Research) läuft getrennt.
+**Stand:** 05.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug: [`R3_RANG_ALLGEMEIN.md`](R3_RANG_ALLGEMEIN.md), Auftrag [`AUFTRAG_RANG_ALLGEMEIN.md`](auftraege/AUFTRAG_RANG_ALLGEMEIN.md). Kein Neuheitsanspruch; Neuheitsabgleich (Gemini Deep Research) läuft getrennt.
 
 | Teil | Urteil | Belegart |
 |---|---|---|

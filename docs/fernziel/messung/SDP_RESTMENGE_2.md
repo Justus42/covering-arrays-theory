@@ -7,7 +7,7 @@
 > - **Teil 3:** Duale (`λ` je linearer Bedingung, `Y` je `G`-Bahn mit Invarianten) für `q = 4, 5, 7` FC als CSV.
 > - Kein Array, kein Treffer, nichts eingereicht.
 
-- **Datum / Phase:** 10.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_SDP_RESTMENGE_2.md`](../AUFTRAG_SDP_RESTMENGE_2.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/great-thompson-7z4fpj`, Basis `main @ 7f47e0f`.
+- **Datum / Phase:** 10.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_SDP_RESTMENGE_2.md`](../auftraege/AUFTRAG_SDP_RESTMENGE_2.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/great-thompson-7z4fpj`, Basis `main @ 7f47e0f`.
 - **Lauf-ID:** `SDP-RESTMENGE-2`.
 - **Zielzelle:** keine Array-Zelle. Gegenstand wie in [`SDP_RESTMENGE.md`](SDP_RESTMENGE.md): `M(Λ)` = größtes `#R ⊆ F_q^4` mit `(R − R) ∩ K ⊆ {0}`.
 - **Modus / Algorithmus:** Drei-Punkt-SDP aus SDP-RESTMENGE (Stufe „LP + M3“, M4 am Optimum geprüft), blockreduziert; Löser Clarabel 0.11.1 bzw. SCS 3.3.2; danach exakt rationales duales Zertifikat (§1).

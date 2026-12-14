@@ -1,6 +1,6 @@
 # Gegenlese R1-OBEN (`docs/fernziel/R1_OBEN_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R1_OBEN.md`](R1_OBEN.md) (ChatGPT, zum Auftrag [`AUFTRAG_R1_OBEN.md`](AUFTRAG_R1_OBEN.md)).
+- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`R1_OBEN.md`](R1_OBEN.md) (ChatGPT, zum Auftrag [`AUFTRAG_R1_OBEN.md`](auftraege/AUFTRAG_R1_OBEN.md)).
 - **Ergebnis:** Kein Fehler gefunden. U1, U2a, U2b, U5, U6 tragen, **Belegart B** (Klassensätze). Ziel `o(q²)` nicht erreicht; Abbruch (iii) zu Recht. Rollouts (Anhang A/B) nicht neu ausgeführt; sie sind für die Sätze nicht nötig.
 
 ## Geprüft

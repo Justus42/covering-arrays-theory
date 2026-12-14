@@ -1,6 +1,6 @@
 # R1-OBEN-EMPIRIE, Stufe 1: Bestandsaufnahme `Δ(3, q+2, q)`, ungerades `q ≤ 31` (`docs/fernziel/R1_OBEN_EMPIRIE.md`)
 
-**Stand:** 07.12.2026, Claude Code (Cloud). Auftrag [`AUFTRAG_R1_OBEN_EMPIRIE.md`](AUFTRAG_R1_OBEN_EMPIRIE.md), Abnahme Claude (Opus). Nur Stufe 1; Stufe 2 nach Entscheidung von Justus (07.12.) **nicht gestartet**, Ansatz geparkt (Abschnitt Abschluss). Keine Meldung nach außen. Belegart der Einordnung: C (Rechnung) bzw. D (Einschätzung), wie markiert.
+**Stand:** 07.12.2026, Claude Code (Cloud). Auftrag [`AUFTRAG_R1_OBEN_EMPIRIE.md`](auftraege/AUFTRAG_R1_OBEN_EMPIRIE.md), Abnahme Claude (Opus). Nur Stufe 1; Stufe 2 nach Entscheidung von Justus (07.12.) **nicht gestartet**, Ansatz geparkt (Abschnitt Abschluss). Keine Meldung nach außen. Belegart der Einordnung: C (Rechnung) bzw. D (Einschätzung), wie markiert.
 
 ## Ergebnis
 

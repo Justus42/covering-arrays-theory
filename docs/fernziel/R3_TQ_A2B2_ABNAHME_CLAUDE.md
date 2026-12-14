@@ -1,6 +1,6 @@
 # Abnahme: Aufträge A2 (M3 abschließen) und B2 (flächentreue Kopplung), ChatGPT 08.12.2026
 
-- **Lieferungen** (unverändert): [`R3_TQ_M3_ABSCHLUSS_CHATGPT.md`](R3_TQ_M3_ABSCHLUSS_CHATGPT.md) (A2) und [`R3_TQ_FLAECHENTREU_CHATGPT.md`](R3_TQ_FLAECHENTREU_CHATGPT.md) (B2). Aufträge: [A2](AUFTRAG_R3_TQ_M3_ABSCHLUSS.md), [B2](AUFTRAG_R3_TQ_FLAECHENTREU.md). Beide lesen `main @ cc565a2`.
+- **Lieferungen** (unverändert): [`R3_TQ_M3_ABSCHLUSS_CHATGPT.md`](R3_TQ_M3_ABSCHLUSS_CHATGPT.md) (A2) und [`R3_TQ_FLAECHENTREU_CHATGPT.md`](R3_TQ_FLAECHENTREU_CHATGPT.md) (B2). Aufträge: [A2](auftraege/AUFTRAG_R3_TQ_M3_ABSCHLUSS.md), [B2](auftraege/AUFTRAG_R3_TQ_FLAECHENTREU.md). Beide lesen `main @ cc565a2`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_a2b2_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_a2b2_abnahme.py), Ausgabe [`ideen/r3r4_tq_a2b2_abnahme.txt`](ideen/r3r4_tq_a2b2_abnahme.txt), 11 s, Seed 20261208. Der Code der Lieferungen wurde nicht ausgeführt.
 - **Eigener Fehler:** Im ersten Lauf meldete mein F1/F2-Test 2.880 Verstöße. Die Ursache war mein Test, der für 3-Schnitte `|S| − q²` statt `|S| − q` rechnete. Nach der Korrektur: 0 Verstöße.

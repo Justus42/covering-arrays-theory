@@ -1,6 +1,6 @@
 # Gegenlese Manuskript R1 F1 (`docs/manuskript/MANUSKRIPT_R1_F1_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus). Lieferung ChatGPT (zweiter Versuch nach Filter-Abbruch), Auftrag [`AUFTRAG_MANUSKRIPT_R1_F1.md`](../fernziel/AUFTRAG_MANUSKRIPT_R1_F1.md). `pdflatex` zweimal: 10 Seiten, 0 Fehler, keine undefinierten Referenzen.
+**Stand:** 07.12.2026, Claude (Opus). Lieferung ChatGPT (zweiter Versuch nach Filter-Abbruch), Auftrag [`AUFTRAG_MANUSKRIPT_R1_F1.md`](../fernziel/auftraege/AUFTRAG_MANUSKRIPT_R1_F1.md). `pdflatex` zweimal: 10 Seiten, 0 Fehler, keine undefinierten Referenzen.
 
 | Abschnitt | Urteil |
 |---|---|

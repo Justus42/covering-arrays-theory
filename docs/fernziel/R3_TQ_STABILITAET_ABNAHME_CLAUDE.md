@@ -1,6 +1,6 @@
 # Abnahme: Auftrag B3 (Stabilität und gewichtete Fortpflanzung), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_STABILITAET_CHATGPT.md`](R3_TQ_STABILITAET_CHATGPT.md). Auftrag: [B3](AUFTRAG_R3_TQ_STABILITAET.md). Lesestand `main @ d22f0c5`.
+- **Lieferung** (unverändert): [`R3_TQ_STABILITAET_CHATGPT.md`](R3_TQ_STABILITAET_CHATGPT.md). Auftrag: [B3](auftraege/AUFTRAG_R3_TQ_STABILITAET.md). Lesestand `main @ d22f0c5`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_b3_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_b3_abnahme.py), Ausgabe [`ideen/r3r4_tq_b3_abnahme.txt`](ideen/r3r4_tq_b3_abnahme.txt), 17 s, Seed 20261208. Der Code der Lieferung wurde nicht ausgeführt.
 - **Grenze der Rechnung:** Die Schwellen von S1 (`u ≤ 10⁻⁶`, also `q ≳ 10³⁰`) sind an Rechnern unerreichbar. Geprüft wurden deshalb die schwellenfreien Zwischenungleichungen, die Konstantenarithmetik und die Struktur bekannter Zeugen, diese qualitativ mit `τ = 1/4`. Der Rest ist Handprüfung.

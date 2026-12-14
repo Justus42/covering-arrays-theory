@@ -1,7 +1,7 @@
 # Abnahme: KORANG4-SUCHE, zweiter Durchgang (Claude Code, PR #323) — 09.12.2026
 
 - **Prüfer:** Claude (Opus, Orchestrator R3/R4), nicht Autor.
-- **Lieferung:** [`messung/KORANG4_SUCHE.md`](messung/KORANG4_SUCHE.md), Abschnitt „Zweiter Durchgang“; CSV [`messung/korang4_ilp_2.csv`](messung/korang4_ilp_2.csv). Auftrag: [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](AUFTRAG_KORANG4_SUCHE_NACHTRAG.md).
+- **Lieferung:** [`messung/KORANG4_SUCHE.md`](messung/KORANG4_SUCHE.md), Abschnitt „Zweiter Durchgang“; CSV [`messung/korang4_ilp_2.csv`](messung/korang4_ilp_2.csv). Auftrag: [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](auftraege/AUFTRAG_KORANG4_SUCHE_NACHTRAG.md).
 - **Eigener Code:** [`abnahme_korang4_2_check.py`](../../scripts/fernziel/ideen/abnahme_korang4_2_check.py) (eigene Körper und Nebenklassen aus [`abnahme_k4l_bau_check.py`](../../scripts/fernziel/ideen/abnahme_k4l_bau_check.py)), Ausgabe [`ideen/ABNAHME_KORANG4_2_AUSGABE.txt`](ideen/ABNAHME_KORANG4_2_AUSGABE.txt).
 - **Zusammenführung:** PR #323 hatte Konflikte mit `main` (STATUS, RUN_LOG). Dieser Zweig enthält #323 vollständig plus Auflösung und Abnahme.
 

@@ -1,6 +1,6 @@
 # Abnahme LEAN-K3-A (`docs/fernziel/K3_STUFE_A_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K3_STUFE_A.md`](AUFTRAG_LEAN_K3_STUFE_A.md); Ausführung Claude Code, `open-conjecture-targets` PR #66, Lauf 27 (Run 47674961371) grün, 1 von 3 Runden.
+**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K3_STUFE_A.md`](auftraege/AUFTRAG_LEAN_K3_STUFE_A.md); Ausführung Claude Code, `open-conjecture-targets` PR #66, Lauf 27 (Run 47674961371) grün, 1 von 3 Runden.
 
 | Prüfpunkt | Befund |
 |---|---|

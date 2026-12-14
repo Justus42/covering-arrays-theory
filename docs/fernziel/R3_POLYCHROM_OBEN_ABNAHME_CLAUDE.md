@@ -1,6 +1,6 @@
 # Abnahme: Obere Schranke für die polychromatische Zahl (ChatGPT, 08.12.2026)
 
-- **Lieferung:** [`R3_POLYCHROM_OBEN_CHATGPT.md`](R3_POLYCHROM_OBEN_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_POLYCHROM_OBEN.md`](AUFTRAG_R3_POLYCHROM_OBEN.md).
+- **Lieferung:** [`R3_POLYCHROM_OBEN_CHATGPT.md`](R3_POLYCHROM_OBEN_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_POLYCHROM_OBEN.md`](auftraege/AUFTRAG_R3_POLYCHROM_OBEN.md).
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 
 ## Urteil

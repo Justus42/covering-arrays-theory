@@ -1,6 +1,6 @@
 # Abnahme LEAN-K4 (`docs/fernziel/K4_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K4.md`](AUFTRAG_LEAN_K4.md); Ausführung Claude Code, `open-conjecture-targets` PR #69 (Head `f028c16`), Lauf 32 (Run 47694030363, Commit `2178d5a`), Runde 1 von 3.
+**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K4.md`](auftraege/AUFTRAG_LEAN_K4.md); Ausführung Claude Code, `open-conjecture-targets` PR #69 (Head `f028c16`), Lauf 32 (Run 47694030363, Commit `2178d5a`), Runde 1 von 3.
 
 | Prüfpunkt | Befund |
 |---|---|
@@ -14,4 +14,4 @@
 
 **Urteil:** (M7) und K4-fin **A**, sobald PR #69 gemergt ist. Die Grenzwertform mit Konstante `0,3879` (§5.4) ist nicht gebaut und bleibt B.
 
-**Einschränkungen:** wie bei Stufe C. Das CI-Log habe ich nur als ausgewählten Auszug gelesen (API gesperrt); die Axiome werden im Workflow nur ausgegeben, nicht als Fehler gewertet. Behebung: [`AUFTRAG_LEAN_AXIOM_GATE.md`](AUFTRAG_LEAN_AXIOM_GATE.md). K4-fin ist für echte Arrays bewiesen, nicht für das Profilmodell M; für die Tafel ist das genau die gewünschte Aussage.
+**Einschränkungen:** wie bei Stufe C. Das CI-Log habe ich nur als ausgewählten Auszug gelesen (API gesperrt); die Axiome werden im Workflow nur ausgegeben, nicht als Fehler gewertet. Behebung: [`AUFTRAG_LEAN_AXIOM_GATE.md`](auftraege/AUFTRAG_LEAN_AXIOM_GATE.md). K4-fin ist für echte Arrays bewiesen, nicht für das Profilmodell M; für die Tafel ist das genau die gewünschte Aussage.

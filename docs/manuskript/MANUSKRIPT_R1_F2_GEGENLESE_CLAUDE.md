@@ -1,6 +1,6 @@
 # Zusammensetzung und Gegenlese Manuskript R1 F2 (`docs/manuskript/MANUSKRIPT_R1_F2_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus). Auftrag [`AUFTRAG_MANUSKRIPT_R1_F2.md`](../fernziel/AUFTRAG_MANUSKRIPT_R1_F2.md), Lieferungen ChatGPT Pakete A, B, C (je mit Lesebestätigung der Quellen am Commit `37b67ee`). `pdflatex` zweimal: 23 Seiten (vorher 11), 0 Fehler, 0 undefinierte Referenzen, 0 Overfull-Boxen.
+**Stand:** 07.12.2026, Claude (Opus). Auftrag [`AUFTRAG_MANUSKRIPT_R1_F2.md`](../fernziel/auftraege/AUFTRAG_MANUSKRIPT_R1_F2.md), Lieferungen ChatGPT Pakete A, B, C (je mit Lesebestätigung der Quellen am Commit `37b67ee`). `pdflatex` zweimal: 23 Seiten (vorher 11), 0 Fehler, 0 undefinierte Referenzen, 0 Overfull-Boxen.
 
 | Paket | Urteil | Prüfung |
 |---|---|---|

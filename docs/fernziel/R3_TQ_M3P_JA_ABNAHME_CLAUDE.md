@@ -1,6 +1,6 @@
 # Abnahme: Auftrag H-Ja (M3P-Gegenkonto), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_M3P_JA_CHATGPT.md`](R3_TQ_M3P_JA_CHATGPT.md). Auftrag: [H-Ja](AUFTRAG_R3_TQ_M3P_JA.md). Lesestand der Lieferung `a1184bd`.
+- **Lieferung** (unverändert): [`R3_TQ_M3P_JA_CHATGPT.md`](R3_TQ_M3P_JA_CHATGPT.md). Auftrag: [H-Ja](auftraege/AUFTRAG_R3_TQ_M3P_JA.md). Lesestand der Lieferung `a1184bd`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Prüfung:** Beide Ausschlüsse sind kurz und von Hand nachgerechnet. Der Liefercode (§3.1) lief unverändert, der Rohoutput §3.2 stimmt zeichengleich (3 s). Eigener Code ist nicht nötig: Die Beweise sind elementar, und die Rechnung dient nur der Diagnose.
 

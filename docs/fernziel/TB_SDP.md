@@ -1,6 +1,6 @@
 # TB-SDP: Semidefinite Untergrenze für `k = t + 2` (`docs/fernziel/TB_SDP.md`)
 
-- **Datum/Phase:** 04.12.2026, Fernziel R3 (und `CAN(4,6,4)`), Testballon nach [`AUFTRAG_TESTBALLONE.md`](AUFTRAG_TESTBALLONE.md) §TB-SDP. Ein Durchgang.
+- **Datum/Phase:** 04.12.2026, Fernziel R3 (und `CAN(4,6,4)`), Testballon nach [`AUFTRAG_TESTBALLONE.md`](auftraege/AUFTRAG_TESTBALLONE.md) §TB-SDP. Ein Durchgang.
 - **Ausführung:** Claude Code (Opus). **Abnahme:** offen (Claude). Nicht gegengelesen. **Status C.**
 - **Lauf-ID:** `TB-SDP`.
 - **Zielzellen:** `CA(N; 4, 6, 4)` (B2: `N ≥ 278`, Tabelle 340) und `CA(N; 5, 7, 5)` (B2: `N ≥ 3295`, Tabelle 4250). Kontrollen: `q = 2`, `t = 2..7`; `(3,5,3)`; `(4,6,3)`.

@@ -1,6 +1,6 @@
 # Abnahme LEAN-RL-RG (`docs/fernziel/RL_RG_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_RL_RG.md`](AUFTRAG_LEAN_RL_RG.md); Ausführung Claude Code, `open-conjecture-targets` PR #65, Lauf 26 (Run 47670114320) grün.
+**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_RL_RG.md`](auftraege/AUFTRAG_LEAN_RL_RG.md); Ausführung Claude Code, `open-conjecture-targets` PR #65, Lauf 26 (Run 47670114320) grün.
 
 | Prüfpunkt | Befund |
 |---|---|

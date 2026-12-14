@@ -1,6 +1,6 @@
 # Abnahme: Untergrenze auf der Diagonale `t = q` (ChatGPT, 08.12.2026)
 
-- **Lieferung:** [`R3_TQ_UNTEN_CHATGPT.md`](R3_TQ_UNTEN_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_UNTEN.md`](AUFTRAG_R3_TQ_UNTEN.md).
+- **Lieferung:** [`R3_TQ_UNTEN_CHATGPT.md`](R3_TQ_UNTEN_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_UNTEN.md`](auftraege/AUFTRAG_R3_TQ_UNTEN.md).
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Prüfrechnung, eigener Code:** [`r3r4_tq_flach.py`](../../scripts/fernziel/ideen/r3r4_tq_flach.py), Ausgabe [`ideen/r3r4_tq_flach.txt`](ideen/r3r4_tq_flach.txt) (2 s). Exakt gezählt wurden `m_F`, `a_F`, `b_F`, `X`, `E`, `H_0`, `R_L`, und zwar an `C_lin` (`q = 3, 4, 5`) und an vier echten Tabellen-Arrays aus ca-tools: `(4,6,4)` mit 340 Zeilen, `(5,7,5)` mit 4250, `(4,6,3)` mit 111 und `(5,7,4)` mit 1312.
 

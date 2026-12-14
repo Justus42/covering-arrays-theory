@@ -1,6 +1,6 @@
 # KATALOG-BILLIG: billige lochfreie 3-Schnitte (`docs/fernziel/katalog/KATALOG_BILLIG.md`)
 
-- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`), Datengrundlage für „Stabilität bis `ρ ≈ 3/2`“ (TQ-PROJ, Teil 2 von H-Nein). Auftrag: [`AUFTRAG_KATALOG_BILLIG.md`](../AUFTRAG_KATALOG_BILLIG.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `ccr-16ce0666-4zrzem`, Basis `main @ 6b45060`.
+- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`), Datengrundlage für „Stabilität bis `ρ ≈ 3/2`“ (TQ-PROJ, Teil 2 von H-Nein). Auftrag: [`AUFTRAG_KATALOG_BILLIG.md`](../auftraege/AUFTRAG_KATALOG_BILLIG.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `ccr-16ce0666-4zrzem`, Basis `main @ 6b45060`.
 - **Lauf-ID:** `KATALOG-BILLIG`. **Zielzellen:** keine Array-Zelle. Gegenstand sind lokale 3-Schnitte `S ⊆ [q]^3` für `CAN(q, q+2, q)`, `q = 4, 5`.
 - **Modus:** vollständige Aufzählung mit Klassifikation, ohne neue Beweise. Werkzeuge: [`scripts/fernziel/katalog/`](../../../scripts/fernziel/katalog/). Keine Zufallsanteile im Hauptlauf; der Seed `20261208` gilt nur für die Gate-0-Stichproben.
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB; `gcc 13.3.0 -O2`, Python 3.13.18.

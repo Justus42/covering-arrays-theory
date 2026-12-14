@@ -1,6 +1,6 @@
 # Gegenlese Manuskript R3/R4 (`docs/manuskript/MANUSKRIPT_R3R4_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Entwurf: ChatGPT ([`r3r4_manuskript.tex`](r3r4_manuskript.tex), [Notizen](MANUSKRIPT_R3R4_NOTIZEN.md)), Auftrag [`AUFTRAG_MANUSKRIPT_R3R4.md`](../fernziel/AUFTRAG_MANUSKRIPT_R3R4.md). Interner Entwurf, keine Einreichung.
+**Stand:** 06.12.2026, Claude (Opus). Entwurf: ChatGPT ([`r3r4_manuskript.tex`](r3r4_manuskript.tex), [Notizen](MANUSKRIPT_R3R4_NOTIZEN.md)), Auftrag [`AUFTRAG_MANUSKRIPT_R3R4.md`](../fernziel/auftraege/AUFTRAG_MANUSKRIPT_R3R4.md). Interner Entwurf, keine Einreichung.
 
 ## Mathematik (Schritt für Schritt nachgerechnet)
 

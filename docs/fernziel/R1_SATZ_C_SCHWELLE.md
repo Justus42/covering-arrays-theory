@@ -1,6 +1,6 @@
 # R1-SATZ-C-SCHWELLE: Einblock-Zeuge für jedes ungerade `q ≥ 3` (`docs/fernziel/R1_SATZ_C_SCHWELLE.md`)
 
-- Datum/Phase: 07.12.2026, Fernziel R1 (Manuskript, Satz C). Auftrag: [`AUFTRAG_R1_SATZ_C_SCHWELLE.md`](AUFTRAG_R1_SATZ_C_SCHWELLE.md). Ausführung: Claude Code, ein Durchgang.
+- Datum/Phase: 07.12.2026, Fernziel R1 (Manuskript, Satz C). Auftrag: [`AUFTRAG_R1_SATZ_C_SCHWELLE.md`](auftraege/AUFTRAG_R1_SATZ_C_SCHWELLE.md). Ausführung: Claude Code, ein Durchgang.
 - Lauf-ID: `R1-SATZ-C-SCHWELLE`. Ziel: obere Schranke `d_𝓜(q) ≤ q⌈4√q⌉` aus Satz C (`docs/manuskript/r1_manuskript.tex` §6) für kleine `q`; Modell `𝓜(q, d)`, `k = q + 2`, `t = 3`, `v = q`. Keine Array-Suche, kein `CA(N; t, k, v)`-Kandidat.
 - **Ergebnis:** `q₁ = 3`. Für **jedes** ungerade `q` mit `3 ≤ q ≤ 1000001` ist der Einblock-Zeuge mit `m = ⌈4√q⌉`, `d = qm` zulässig (exakt rational, zwei getrennte Implementierungen, byte-gleich, Wiederholungslauf byte-gleich). Im Auftragsbereich `9 ≤ q ≤ 1000001` also `q₁ = 9` = untere Bereichsgrenze; die drei Werte `q = 3, 5, 7` bestehen ebenfalls.
   - Mit den **Standardlängen** des Manuskripts (`⌊3√q/4⌋, 2⌊√q⌋, 12⌊√q⌋`) gilt es für alle ungeraden `q ≥ 131` und zusätzlich `q = 119` (499 937 Werte). Für die übrigen 63 ungeraden `q ≤ 129` scheitern sie an `L₂ = 12⌊√q⌋ > k` (bei `q ≤ 15` zusätzlich `L₀ < 3`, bei `q = 3, 5, 7, 15` auch an einem Gewicht `≤ 0`); dort trägt ein frei gewähltes Tripel (Tabelle §3).

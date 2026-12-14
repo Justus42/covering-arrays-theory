@@ -1,8 +1,8 @@
 # Abnahme: Konstante über 2 und Ordnungsfrage auf der Diagonale `t = q` (ChatGPT, 08.12.2026, zwei parallele Lieferungen)
 
 - **Lieferungen**, beide unverändert abgelegt:
-  - [`R3_TQ_KONSTANTE_CHATGPT.md`](R3_TQ_KONSTANTE_CHATGPT.md), Auftrag [`AUFTRAG_R3_TQ_KONSTANTE.md`](AUFTRAG_R3_TQ_KONSTANTE.md)
-  - [`R3_TQ_ORDNUNG_CHATGPT.md`](R3_TQ_ORDNUNG_CHATGPT.md), Auftrag [`AUFTRAG_R3_TQ_ORDNUNG.md`](AUFTRAG_R3_TQ_ORDNUNG.md)
+  - [`R3_TQ_KONSTANTE_CHATGPT.md`](R3_TQ_KONSTANTE_CHATGPT.md), Auftrag [`AUFTRAG_R3_TQ_KONSTANTE.md`](auftraege/AUFTRAG_R3_TQ_KONSTANTE.md)
+  - [`R3_TQ_ORDNUNG_CHATGPT.md`](R3_TQ_ORDNUNG_CHATGPT.md), Auftrag [`AUFTRAG_R3_TQ_ORDNUNG.md`](auftraege/AUFTRAG_R3_TQ_ORDNUNG.md)
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Prüfrechnung, eigener Code:** [`r3r4_tq_k4a.py`](../../scripts/fernziel/ideen/r3r4_tq_k4a.py), Ausgabe [`ideen/r3r4_tq_k4a.txt`](ideen/r3r4_tq_k4a.txt) (3 s).
 

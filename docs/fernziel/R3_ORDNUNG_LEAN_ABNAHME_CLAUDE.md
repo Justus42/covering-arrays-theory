@@ -1,6 +1,6 @@
 # Abnahme LEAN-R3-ORDNUNG (`docs/fernziel/R3_ORDNUNG_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Auftrag: [`AUFTRAG_LEAN_R3_ORDNUNG.md`](AUFTRAG_LEAN_R3_ORDNUNG.md). Ausführung: Claude Code, `Justus42/open-conjecture-targets` PR #64 (Commits `3e5e47f`…`6f13b4a`), Actions-Lauf 25 (Run 47662487279) grün.
+**Stand:** 06.12.2026, Claude (Opus). Auftrag: [`AUFTRAG_LEAN_R3_ORDNUNG.md`](auftraege/AUFTRAG_LEAN_R3_ORDNUNG.md). Ausführung: Claude Code, `Justus42/open-conjecture-targets` PR #64 (Commits `3e5e47f`…`6f13b4a`), Actions-Lauf 25 (Run 47662487279) grün.
 
 | Prüfpunkt | Befund |
 |---|---|

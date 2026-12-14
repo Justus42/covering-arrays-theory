@@ -1,6 +1,6 @@
 # Abnahme LEAN-K3-C (`docs/fernziel/K3_STUFE_C_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus), neuer Prüfer-Chat. Auftrag [`AUFTRAG_LEAN_K3_STUFE_C.md`](AUFTRAG_LEAN_K3_STUFE_C.md); Ausführung Claude Code, `open-conjecture-targets` PR #68 (gemergt, `main @ eb7031d`), Lauf 30 (Run 47691251245, Commit `0ec4172`), Runde 1 von 2.
+**Stand:** 06.12.2026, Claude (Opus), neuer Prüfer-Chat. Auftrag [`AUFTRAG_LEAN_K3_STUFE_C.md`](auftraege/AUFTRAG_LEAN_K3_STUFE_C.md); Ausführung Claude Code, `open-conjecture-targets` PR #68 (gemergt, `main @ eb7031d`), Lauf 30 (Run 47691251245, Commit `0ec4172`), Runde 1 von 2.
 
 | Prüfpunkt | Befund |
 |---|---|
@@ -16,4 +16,4 @@
 
 **Einschränkung:** Das CI-Log habe ich nicht selbst gelesen, nur den vom Entwickler per `grep` ausgewählten Auszug `versuche/lean-k3-stufe-c-lauf30.txt` (GitHub-API für `open-conjecture-targets` in dieser Sitzung gesperrt, 403). Die `K3Limit`-Axiome werden im Workflow nur ausgegeben, nicht als Fehler gewertet (T03). Lean lokal nicht neu gebaut.
 
-**Einordnung:** K3 (`q^{7/5}`) ist mathematisch durch K4 (`q^{3/2}`, B) überholt; der Wert dieser Abnahme ist, dass die ganze K3-Kette bis zur Endaussage maschinell steht. K4 in Lean läuft ([`AUFTRAG_LEAN_K4.md`](AUFTRAG_LEAN_K4.md)).
+**Einordnung:** K3 (`q^{7/5}`) ist mathematisch durch K4 (`q^{3/2}`, B) überholt; der Wert dieser Abnahme ist, dass die ganze K3-Kette bis zur Endaussage maschinell steht. K4 in Lean läuft ([`AUFTRAG_LEAN_K4.md`](auftraege/AUFTRAG_LEAN_K4.md)).
