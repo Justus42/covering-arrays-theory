@@ -1,0 +1,6 @@
+q=157 r=5 n=4 |C|=196 |L|=607573201 |S|=4831204 e=961311
+u_F-Histogramm (alle Typen): 1:29085820 2:9613110  max u_F=2  Ueberdeckung=ja
+Konfliktkanten=9613110  Gradhistogramm: 0:24649 4:4806555
+N_k: 1:3744306345 2:9613110 5:961311
+N_ge2=10574421  sum(r-k)N_k=28839330  volle Cliquen N_r=961311
+Konfliktgraph = 961311 disjunkte K_5 + 24649 isolierte Punkte => vc=3845244, e=961311, vc/e=4.000000, N_ge2/e=11.0000, sigma/e<=30.0000, g_r=1200.0

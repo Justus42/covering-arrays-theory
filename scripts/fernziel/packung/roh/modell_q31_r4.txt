@@ -1,0 +1,28 @@
+q=31 r=4 P=[(1, 0), (0, 1), (2, 19), (11, 3)]
+Bedingung (M): True
+|C| = 41, blockiert alle Richtungen: True, Homothetien z - delta*P in C: 10
+  name = 
+  q = 31
+  r = 4
+  S = 1271
+  ueberdeckung = True
+  u_hist = {0: 0, 1: 3906, 2: 1860}
+  e = 310
+  cliquen = 310
+  matching = 0
+  vc_cliquenschranke = 930
+  alpha = 341
+  alpha_ob = 341
+  status = OPTIMAL
+  vc = 930
+  vc_unten = 930
+  N = {1: 147560, 2: 1860, 4: 310}
+  N_ge2 = 2170
+  sigma = 3720
+  sigma_direkt = 3720
+  g_r = 132.0
+  vc/e = 3.0
+  vc_unten/e = 3.0
+  sigma/e = 12.0
+  sigma/(vc g_r) = 0.0303
+Laufzeit 5.3 s

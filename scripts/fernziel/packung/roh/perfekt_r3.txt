@@ -1,0 +1,11 @@
+ENDE q=3 r=3 gefunden=0 knoten=8 primitiv=2
+P 5 3: 1 0 0 1 4 4
+ENDE q=5 r=3 gefunden=1 knoten=24 primitiv=2
+P 7 3: 1 0 0 1 6 6
+ENDE q=7 r=3 gefunden=1 knoten=48 primitiv=3
+P 11 3: 1 0 0 1 3 10
+P 11 3: 1 0 0 1 4 4
+ENDE q=11 r=3 gefunden=6 knoten=120 primitiv=2
+P 13 3: 1 0 0 1 2 5
+P 13 3: 1 0 0 1 3 3
+ENDE q=13 r=3 gefunden=13 knoten=168 primitiv=2

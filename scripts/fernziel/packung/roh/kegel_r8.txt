@@ -1,0 +1,23 @@
+# Kegelsuche q=8 r=8: 132 Knoten, Suche nach Treffer beendet
+# Sternmodell q=8 r=8 Index n=7, t=8 Segmente der Laenge m=1: 1 Loesung(en), 0.0 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7)] W=[(0, 2), (1, 0), (5, 5), (2, 6), (4, 7), (7, 1), (6, 3), (3, 4)]
+  |C|=9 eps=|C|-q=1 blockiert=True Kanten=8 vc(Gamma_C)=1 (OPTIMAL) Cliquenschranke t(m-1)+1=1 vc/eps=1.0000
+  Ebene: #(z,delta) mit k>=2: 56, N_>=2/e = 56.0000, r(q+r-2)/2 = 56.0, volle Homothetien: 0
+# Kegelsuche q=29 r=8: 132321 Knoten, Suche vollstaendig
+# Sternmodell q=29 r=8 Index n=7, t=8 Segmente der Laenge m=4: 0 Loesung(en), 0.1 s
+# Kegelsuche q=43 r=8: 517869 Knoten, Suche vollstaendig
+# Sternmodell q=43 r=8 Index n=7, t=8 Segmente der Laenge m=6: 0 Loesung(en), 0.3 s
+# Kegelsuche q=64 r=8: 3719 Knoten, Suche nach Treffer beendet
+# Sternmodell q=64 r=8 Index n=7, t=8 Segmente der Laenge m=9: 1 Loesung(en), 0.7 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 18), (0, 42), (0, 54), (0, 58)] W=[(0, 2), (1, 0), (4, 4), (8, 24), (16, 7), (32, 57), (2, 13), (33, 44)]
+  |C|=73 eps=|C|-q=9 blockiert=True Kanten=360 vc(Gamma_C)=65 (OPTIMAL) Cliquenschranke t(m-1)+1=65 vc/eps=7.2222
+  Ebene: #(z,delta) mit k>=2: 1665, N_>=2/e = 185.0000, r(q+r-2)/2 = 280.0, volle Homothetien: 0
+# Kegelsuche q=71 r=8: 2140173 Knoten, Suche vollstaendig
+# Sternmodell q=71 r=8 Index n=7, t=8 Segmente der Laenge m=10: 0 Loesung(en), 1.2 s
+# Kegelsuche q=113 r=8: 7578775 Knoten, Suche vollstaendig
+# Sternmodell q=113 r=8 Index n=7, t=8 Segmente der Laenge m=16: 0 Loesung(en), 4.1 s
+# Kegelsuche q=127 r=8: 13461 Knoten, Suche nach Treffer beendet
+# Sternmodell q=127 r=8 Index n=7, t=8 Segmente der Laenge m=18: 1 Loesung(en), 0.0 s
+P=[(1, 0), (0, 0), (0, 1), (0, 4), (0, 74), (0, 82), (0, 83), (0, 108)] W=[(0, 124), (1, 0), (9, 118), (27, 19), (3, 32), (94, 39), (81, 8), (116, 45)]
+  |C|=145 eps=|C|-q=18 blockiert=True Kanten=1368 vc(Gamma_C)=137 (OPTIMAL) Cliquenschranke t(m-1)+1=137 vc/eps=7.6111
+  Ebene: #(z,delta) mit k>=2: 6768, N_>=2/e = 376.0000, r(q+r-2)/2 = 532.0, volle Homothetien: 0

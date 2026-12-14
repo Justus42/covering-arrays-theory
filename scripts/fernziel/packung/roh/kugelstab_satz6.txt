@@ -1,0 +1,12 @@
+q=4 r=4 Nr.0: |S|=32 e=16 N_>=2=143 2|E|=272 kleinste rechte Seite ueber U=264  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 264, 272), (1, 264, 272), (2, 338, 390), (3, 356, 336), (4, 272, 264)]
+q=4 r=4 Nr.1: |S|=33 e=17 N_>=2=140 2|E|=290 kleinste rechte Seite ueber U=252  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 252, 290), (1, 252, 290), (2, 320, 390), (3, 398, 324), (4, 290, 252)]
+q=4 r=4 Nr.2: |S|=32 e=16 N_>=2=139 2|E|=266 kleinste rechte Seite ueber U=264  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 264, 266), (1, 264, 266), (2, 326, 384), (3, 338, 324), (4, 266, 264)]
+q=4 r=4 Nr.3: |S|=35 e=19 N_>=2=147 2|E|=332 kleinste rechte Seite ueber U=264  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 264, 332), (1, 264, 332), (2, 344, 420), (3, 440, 384), (4, 332, 264)]
+q=4 r=4 Nr.4: |S|=29 e=13 N_>=2=124 2|E|=218 kleinste rechte Seite ueber U=218  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 228, 218), (1, 228, 218), (2, 296, 294), (3, 302, 288), (4, 218, 228)]
+q=4 r=4 Nr.5: |S|=27 e=11 N_>=2=111 2|E|=178 kleinste rechte Seite ueber U=178  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 192, 178), (1, 192, 178), (2, 238, 276), (3, 226, 228), (4, 178, 192)]
+alle Zusicherungen bestanden (Satz 6 fuer U = 0..q, Paarschranke)
+q=5 r=4 Nr.0: |S|=49 e=24 N_>=2=253 2|E|=424 kleinste rechte Seite ueber U=424  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 528, 424), (1, 528, 424), (2, 606, 666), (3, 668, 636), (4, 424, 528), (5, 424, 528)]
+q=5 r=4 Nr.1: |S|=47 e=22 N_>=2=248 2|E|=374 kleinste rechte Seite ueber U=374  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 464, 374), (1, 464, 374), (2, 560, 630), (3, 582, 576), (4, 462, 504), (5, 374, 464)]
+q=5 r=4 Nr.2: |S|=51 e=26 N_>=2=274 2|E|=454 kleinste rechte Seite ueber U=454  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 576, 454), (1, 576, 454), (2, 646, 704), (3, 698, 668), (4, 542, 616), (5, 454, 576)]
+q=5 r=4 Nr.3: |S|=48 e=23 N_>=2=265 2|E|=388 kleinste rechte Seite ueber U=388  (U, leicht+vc_schwer, schwer+vc_leicht): [(0, 528, 388), (1, 528, 388), (2, 606, 630), (3, 588, 600), (4, 432, 548), (5, 388, 528)]
+alle Zusicherungen bestanden (Satz 6 fuer U = 0..q, Paarschranke)

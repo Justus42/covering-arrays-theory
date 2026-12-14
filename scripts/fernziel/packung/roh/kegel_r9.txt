@@ -1,0 +1,18 @@
+# Kegelsuche q=9 r=9: 938 Knoten, Suche nach Treffer beendet
+# Sternmodell q=9 r=9 Index n=8, t=9 Segmente der Laenge m=1: 1 Loesung(en), 0.0 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 4), (0, 5), (0, 6), (0, 7), (0, 8)] W=[(0, 2), (1, 0), (2, 1), (5, 4), (4, 3), (6, 8), (8, 7), (7, 6), (3, 5)]
+  |C|=10 eps=|C|-q=1 blockiert=True Kanten=9 vc(Gamma_C)=1 (OPTIMAL) Cliquenschranke t(m-1)+1=1 vc/eps=1.0000
+  Ebene: #(z,delta) mit k>=2: 72, N_>=2/e = 72.0000, r(q+r-2)/2 = 72.0, volle Homothetien: 0
+# Kegelsuche q=17 r=9: 101872 Knoten, Suche vollstaendig
+# Sternmodell q=17 r=9 Index n=8, t=9 Segmente der Laenge m=2: 0 Loesung(en), 0.1 s
+# Kegelsuche q=25 r=9: 430430 Knoten, Suche vollstaendig
+# Sternmodell q=25 r=9 Index n=8, t=9 Segmente der Laenge m=3: 0 Loesung(en), 0.3 s
+# Kegelsuche q=41 r=9: 2691663 Knoten, Suche vollstaendig
+# Sternmodell q=41 r=9 Index n=8, t=9 Segmente der Laenge m=5: 0 Loesung(en), 1.6 s
+# Kegelsuche q=49 r=9: 12905974 Knoten, Suche vollstaendig
+# Sternmodell q=49 r=9 Index n=8, t=9 Segmente der Laenge m=6: 0 Loesung(en), 7.3 s
+# Kegelsuche q=73 r=9: 591187 Knoten, Suche nach Treffer beendet
+# Sternmodell q=73 r=9 Index n=8, t=9 Segmente der Laenge m=9: 1 Loesung(en), 0.3 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 31), (0, 33), (0, 34), (0, 49), (0, 58)] W=[(0, 72), (1, 0), (25, 48), (15, 28), (52, 67), (3, 47), (41, 66), (59, 29), (5, 2)]
+  |C|=82 eps=|C|-q=9 blockiert=True Kanten=405 vc(Gamma_C)=73 (OPTIMAL) Cliquenschranke t(m-1)+1=73 vc/eps=8.1111
+  Ebene: #(z,delta) mit k>=2: 2376, N_>=2/e = 264.0000, r(q+r-2)/2 = 360.0, volle Homothetien: 0

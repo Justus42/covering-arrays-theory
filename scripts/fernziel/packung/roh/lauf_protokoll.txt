@@ -1,0 +1,64 @@
+START 2026-12-14 15:11:45, 4 Kerne, cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Python 3.13.18
+15:11:45 START stern_voll_q31_r7: python3 stern.py kegel 31 7 1 c > $B/s31.txt; grep '^C ' $B/s31.txt | cut -c3- | $B/voll $(grep '^VOLL' $B/s31.txt | cut -c6-)
+15:11:45 START perfekt_r5_q149: $B/perfekt 149 5 1
+15:11:45 START perfekt_r5_q137: $B/perfekt 137 5 1
+15:11:45 START kegel_r9: for q in 9 17 25 41 49 73; do python3 stern.py kegel $q 9 1 0; done
+15:11:57 ENDE  kegel_r9: Status 0
+15:11:57 START kegel_r8: for q in 8 29 43 64 71 113 127; do python3 stern.py kegel $q 8 1 0; done
+15:12:14 ENDE  kegel_r8: Status 0
+15:12:14 START voll_q157_r5: $B/voll 157 5 4 1 0 0 1 2 135 40 72 61 121
+15:12:41 ENDE  perfekt_r5_q137: Status 0
+15:12:41 START perfekt_r5_q157: $B/perfekt 157 5 1
+15:12:45 ENDE  perfekt_r5_q157: Status 0
+15:12:45 START perfekt_r5_klein: for q in 13 17 29 37 41 53 61 73 89 97 101 109 113; do $B/perfekt $q 5 1; done
+15:13:27 ENDE  perfekt_r5_q149: Status 0
+15:13:27 START zyklisch_doppel_r6_a: python3 zyklisch.py doppel 3 5 1300 1
+15:13:45 ENDE  perfekt_r5_klein: Status 0
+15:13:45 START zyklisch_doppel_r6_b: python3 zyklisch.py doppel 3 1301 1800 1
+15:13:53 ENDE  zyklisch_doppel_r6_a: Status 0
+15:13:53 START zyklisch_doppel_r6_c: python3 zyklisch.py doppel 3 1801 2100 1
+15:14:13 ENDE  zyklisch_doppel_r6_b: Status 0
+15:14:13 START zyklisch_doppel_r6_d: python3 zyklisch.py doppel 3 2101 2281 1
+15:14:28 ENDE  zyklisch_doppel_r6_c: Status 0
+15:14:28 START kegel_r7: for q in 13 19 25 31 37 43 49 61 67 73 79 97 103 109 127; do python3 stern.py kegel $q 7 1 0; done
+15:14:36 ENDE  kegel_r7: Status 0
+15:14:36 START kegel_r6: for q in 11 16 31 41 61 71 81 101; do python3 stern.py kegel $q 6 1 0; done
+15:14:40 ENDE  kegel_r6: Status 0
+15:14:40 START kegel_r4_r5: for a in "7 4" "13 4" "9 5" "13 5" "17 5" "25 5" "29 5" "37 5" "41 5"; do python3 stern.py kegel $a 1 0; done
+15:14:42 ENDE  kegel_r4_r5: Status 0
+15:14:42 START stern_r4_huelle: for a in "7 4 2" "7 4 3" "11 4 2" "13 4 3" "19 4 3" "29 4 4"; do python3 stern.py $a 1 1; done
+15:14:48 ENDE  stern_r4_huelle: Status 0
+15:14:48 START stern_r4_suche: for a in "5 4 2" "11 4 5" "13 4 4" "17 4 4" "25 4 4" "16 4 5" "31 4 5" "41 4 5" "25 4 3"; do python3 stern.py $a 1 0; done
+15:14:55 ENDE  zyklisch_doppel_r6_d: Status 0
+15:14:55 START stern_voll_q29_r5: python3 stern.py kegel 29 5 1 c > $B/s29.txt; grep '^C ' $B/s29.txt | cut -c3- | $B/voll $(grep '^VOLL' $B/s29.txt | cut -c6-)
+15:14:56 ENDE  stern_voll_q29_r5: Status 0
+15:14:56 START zyklisch_bahn_r7: python3 zyklisch.py bahn 7 60000000 2
+15:14:59 ENDE  zyklisch_bahn_r7: Status 0
+15:14:59 START zyklisch_bahn_r5: python3 zyklisch.py bahn 5 20000 3
+15:14:59 ENDE  zyklisch_bahn_r5: Status 0
+15:14:59 START zyklisch_fest: python3 zyklisch.py fest 200000 1 0 0 1 2 3; python3 zyklisch.py fest 3000000 1 0 0 1 2 19 11 3; python3 zyklisch.py fest 3000000 1 0 0 1 2 135 40 72 61 121
+15:15:01 ENDE  zyklisch_fest: Status 0
+15:15:01 START koerper_selbsttest: python3 koerper.py
+15:15:01 ENDE  koerper_selbsttest: Status 0
+15:15:01 START lemma_q: python3 lemma_q_test.py 5 4 40 1; python3 lemma_q_test.py 7 4 30 2; python3 lemma_q_test.py 4 4 30 4; python3 lemma_q_test.py 5 5 20 3
+15:15:06 ENDE  voll_q157_r5: Status 0
+15:15:06 START perfekt_r3: for q in 3 5 7 11 13; do $B/perfekt $q 3 100000000 0 2; done
+15:15:06 ENDE  perfekt_r3: Status 0
+15:15:06 START perfekt_r4: for q in 7 13 19 31 37 43 61 67 73 79 97 103; do $B/perfekt $q 4 100000000 0 1; done
+15:15:08 ENDE  perfekt_r4: Status 0
+15:15:08 START potenz: python3 potenz.py 3 1000000 3 5 7 9 11 13; python3 potenz.py 4 100000000 4 16 25 49 64; python3 potenz.py 5 3000000 9 25
+15:15:10 ENDE  potenz: Status 0
+15:15:10 START voll_r4: $B/voll 31 4 3 1 0 0 1 2 19 11 3; $B/voll 37 4 3 1 0 0 1 2 28 7 18; $B/voll 43 4 3 1 0 0 1 2 7 7 39
+15:15:10 ENDE  voll_r4: Status 0
+15:15:10 START modell_q31_r4: python3 modell.py 31 4 300 1 0 0 1 2 19 11 3
+15:15:16 ENDE  modell_q31_r4: Status 0
+15:15:16 START modell_r3: python3 modell.py 5 3 60 1 0 0 1 4 4; python3 modell.py 7 3 60 1 0 0 1 6 6; python3 modell.py 13 3 60 1 0 0 1 2 5
+15:15:19 ENDE  modell_r3: Status 0
+15:15:19 START ebene_gross: python3 ebene_gross.py 31 1 0 0 1 2 19 11 3; python3 ebene_gross.py 157 1 0 0 1 2 135 40 72 61 121; python3 ebene_gross.py 9901 1 1 7611 6471 6471 2512 3207 7611 2512 3207; python3 ebene_gross.py 2281 1 1 1617 663 663 1617 504 1393 651 2035 1126 1134; python3 ebene_gross.py 3980551 1 1 3804947 1914803 3416770 924913 1914803 3416770 2018611 3842159 3842159 3804947 924913 2018611
+15:15:38 ENDE  ebene_gross: Status 0
+15:15:38 START kugelstab_satz6: python3 kugelstab.py 4 4 6 1; python3 kugelstab.py 5 4 4 2
+15:15:40 ENDE  stern_r4_suche: Status 0
+15:15:41 ENDE  kugelstab_satz6: Status 0
+15:16:05 ENDE  lemma_q: Status 0
+15:18:35 ENDE  stern_voll_q31_r7: Status 0
+ENDE 2026-12-14 15:18:35

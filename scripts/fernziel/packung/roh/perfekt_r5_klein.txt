@@ -1,0 +1,13 @@
+ENDE q=13 r=5 gefunden=0 knoten=3710 primitiv=2
+ENDE q=17 r=5 gefunden=0 knoten=12642 primitiv=3
+ENDE q=29 r=5 gefunden=0 knoten=188333 primitiv=2
+ENDE q=37 r=5 gefunden=0 knoten=786510 primitiv=2
+ENDE q=41 r=5 gefunden=0 knoten=1412891 primitiv=6
+ENDE q=53 r=5 gefunden=0 knoten=6925036 primitiv=2
+ENDE q=61 r=5 gefunden=0 knoten=16784283 primitiv=2
+ENDE q=73 r=5 gefunden=0 knoten=50455769 primitiv=5
+ENDE q=89 r=5 gefunden=0 knoten=178004200 primitiv=3
+ENDE q=97 r=5 gefunden=0 knoten=292031938 primitiv=5
+ENDE q=101 r=5 gefunden=0 knoten=379164163 primitiv=2
+ENDE q=109 r=5 gefunden=0 knoten=619979905 primitiv=6
+ENDE q=113 r=5 gefunden=0 knoten=756132179 primitiv=3

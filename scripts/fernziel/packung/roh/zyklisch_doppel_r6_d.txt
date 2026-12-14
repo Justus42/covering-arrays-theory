@@ -1,0 +1,7 @@
+# Doppelbahn r=6: Primzahlen q = 1 mod 15, 2101 <= q <= 2281
+q=2131: 0 Treffer, 4536900 Tests
+q=2161: 0 Treffer, 4665600 Tests
+q=2221: 0 Treffer, 4928400 Tests
+q=2251: 0 Treffer, 5062500 Tests
+TREFFER q=2281 r=6 P=1 1 1617 663 663 1617 504 1393 651 2035 1126 1134
+q=2281: 1 Treffer, 1148233 Tests

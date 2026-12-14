@@ -1,0 +1,6 @@
+# Zweite Liste (nach der ersten gestartet): Hyperoval-Stern und weitere Kegelsuchen
+hyperoval_q0_16|python3 hyperoval.py 16
+hyperoval_q0_2_4_8|python3 hyperoval.py 2; python3 hyperoval.py 4; python3 hyperoval.py 8
+kegel_r9_mehr|for q in 81 89 97; do python3 stern.py kegel $q 9 1 0; done
+kegel_r10|for q in 19 37 64 73; do python3 stern.py kegel $q 10 1 0; done
+hyperoval_q0_4_huelle|python3 hyperoval.py 4 1

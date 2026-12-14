@@ -1,0 +1,45 @@
+q=31 r=4 Index n=3 |Delta|=10 primitives Element 3
+P = [(1, 0), (0, 1), (2, 19), (11, 3)]
+|C| = 41  (Soll 1 + r(q-1)/(r-1) = 41)
+Geradenbelegungen ueber alle 6 Richtungen: {1: 126, 2: 60}
+jede Gerade getroffen: True
+Konfliktkanten in C: 60  (Soll C(r,2)(q-1)/(r-1) = 60)
+Konfliktgraph von C = 10 disjunkte K_4 + isolierter Punkt 0: True
+Ebene: |C| - q = 10, vc(Gamma_C) = 30 = (r-1)(|C|-q)
+Huelle (Lemma Q): e = q^1 * 10 = 310, vc = 3 e, N_>=2 = 7 e
+q=157 r=5 Index n=4 |Delta|=39 primitives Element 5
+P = [(1, 0), (0, 1), (2, 135), (40, 72), (61, 121)]
+|C| = 196  (Soll 1 + r(q-1)/(r-1) = 196)
+Geradenbelegungen ueber alle 10 Richtungen: {1: 1180, 2: 390}
+jede Gerade getroffen: True
+Konfliktkanten in C: 390  (Soll C(r,2)(q-1)/(r-1) = 390)
+Konfliktgraph von C = 39 disjunkte K_5 + isolierter Punkt 0: True
+Ebene: |C| - q = 39, vc(Gamma_C) = 156 = (r-1)(|C|-q)
+Huelle (Lemma Q): e = q^2 * 39 = 961311, vc = 4 e, N_>=2 = 11 e
+q=9901 r=5 Index n=4 |Delta|=2475 primitives Element 2
+P = [(1, 1), (7611, 6471), (6471, 2512), (3207, 7611), (2512, 3207)]
+|C| = 12376  (Soll 1 + r(q-1)/(r-1) = 12376)
+Geradenbelegungen ueber alle 10 Richtungen: {1: 74260, 2: 24750}
+jede Gerade getroffen: True
+Konfliktkanten in C: 24750  (Soll C(r,2)(q-1)/(r-1) = 24750)
+Konfliktgraph von C = 2475 disjunkte K_5 + isolierter Punkt 0: True
+Ebene: |C| - q = 2475, vc(Gamma_C) = 9900 = (r-1)(|C|-q)
+Huelle (Lemma Q): e = q^2 * 2475 = 242623757475, vc = 4 e, N_>=2 = 11 e
+q=2281 r=6 Index n=5 |Delta|=456 primitives Element 7
+P = [(1, 1), (1617, 663), (663, 1617), (504, 1393), (651, 2035), (1126, 1134)]
+|C| = 2737  (Soll 1 + r(q-1)/(r-1) = 2737)
+Geradenbelegungen ueber alle 15 Richtungen: {1: 27375, 2: 6840}
+jede Gerade getroffen: True
+Konfliktkanten in C: 6840  (Soll C(r,2)(q-1)/(r-1) = 6840)
+Konfliktgraph von C = 456 disjunkte K_6 + isolierter Punkt 0: True
+Ebene: |C| - q = 456, vc(Gamma_C) = 2280 = (r-1)(|C|-q)
+Huelle (Lemma Q): e = q^3 * 456 = 5411787042696, vc = 5 e, N_>=2 = 16 e
+q=3980551 r=7 Index n=6 |Delta|=663425 primitives Element 3
+P = [(1, 1), (3804947, 1914803), (3416770, 924913), (1914803, 3416770), (2018611, 3842159), (3842159, 3804947), (924913, 2018611)]
+|C| = 4643976  (Soll 1 + r(q-1)/(r-1) = 4643976)
+Geradenbelegungen ueber alle 21 Richtungen: {1: 69659646, 2: 13931925}
+jede Gerade getroffen: True
+Konfliktkanten in C: 13931925  (Soll C(r,2)(q-1)/(r-1) = 13931925)
+Konfliktgraph von C = 663425 disjunkte K_7 + isolierter Punkt 0: True
+Ebene: |C| - q = 663425, vc(Gamma_C) = 3980550 = (r-1)(|C|-q)
+Huelle (Lemma Q): e = q^4 * 663425 = 166557657235078055613473446323425, vc = 6 e, N_>=2 = 22 e

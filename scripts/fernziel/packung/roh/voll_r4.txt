@@ -1,0 +1,18 @@
+q=31 r=4 n=3 |C|=41 |L|=29791 |S|=1271 e=310
+u_F-Histogramm (alle Typen): 1:3906 2:1860  max u_F=2  Ueberdeckung=ja
+Konfliktkanten=1860  Gradhistogramm: 0:31 3:1240
+N_k: 1:147560 2:1860 4:310
+N_ge2=2170  sum(r-k)N_k=3720  volle Cliquen N_r=310
+Konfliktgraph = 310 disjunkte K_4 + 31 isolierte Punkte => vc=930, e=310, vc/e=3.000000, N_ge2/e=7.0000, sigma/e<=12.0000, g_r=132.0
+q=37 r=4 n=3 |C|=49 |L|=50653 |S|=1813 e=444
+u_F-Histogramm (alle Typen): 1:5550 2:2664  max u_F=2  Ueberdeckung=ja
+Konfliktkanten=2664  Gradhistogramm: 0:37 3:1776
+N_k: 1:253968 2:2664 4:444
+N_ge2=3108  sum(r-k)N_k=5328  volle Cliquen N_r=444
+Konfliktgraph = 444 disjunkte K_4 + 37 isolierte Punkte => vc=1332, e=444, vc/e=3.000000, N_ge2/e=7.0000, sigma/e<=12.0000, g_r=156.0
+q=43 r=4 n=3 |C|=57 |L|=79507 |S|=2451 e=602
+u_F-Histogramm (alle Typen): 1:7482 2:3612  max u_F=2  Ueberdeckung=ja
+Konfliktkanten=3612  Gradhistogramm: 0:43 3:2408
+N_k: 1:402136 2:3612 4:602
+N_ge2=4214  sum(r-k)N_k=7224  volle Cliquen N_r=602
+Konfliktgraph = 602 disjunkte K_4 + 43 isolierte Punkte => vc=1806, e=602, vc/e=3.000000, N_ge2/e=7.0000, sigma/e<=12.0000, g_r=180.0

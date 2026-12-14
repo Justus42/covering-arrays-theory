@@ -1,0 +1,6 @@
+# Kegelsuche q=81 r=9: 21430548 Knoten, Suche vollstaendig
+# Sternmodell q=81 r=9 Index n=8, t=9 Segmente der Laenge m=10: 0 Loesung(en), 13.3 s
+# Kegelsuche q=89 r=9: 41717101 Knoten, Suche vollstaendig
+# Sternmodell q=89 r=9 Index n=8, t=9 Segmente der Laenge m=11: 0 Loesung(en), 23.5 s
+# Kegelsuche q=97 r=9: 43227108 Knoten, Suche vollstaendig
+# Sternmodell q=97 r=9 Index n=8, t=9 Segmente der Laenge m=12: 0 Loesung(en), 23.8 s

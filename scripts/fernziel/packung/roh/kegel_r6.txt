@@ -1,0 +1,22 @@
+# Kegelsuche q=11 r=6: 781 Knoten, Suche vollstaendig
+# Sternmodell q=11 r=6 Index n=5, t=6 Segmente der Laenge m=2: 0 Loesung(en), 0.0 s
+# Kegelsuche q=16 r=6: 45 Knoten, Suche nach Treffer beendet
+# Sternmodell q=16 r=6 Index n=5, t=6 Segmente der Laenge m=3: 1 Loesung(en), 0.0 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 6), (0, 9)] W=[(0, 2), (1, 0), (4, 4), (8, 1), (2, 12), (9, 14)]
+  |C|=19 eps=|C|-q=3 blockiert=True Kanten=36 vc(Gamma_C)=13 (OPTIMAL) Cliquenschranke t(m-1)+1=13 vc/eps=4.3333
+  Ebene: #(z,delta) mit k>=2: 180, N_>=2/e = 60.0000, r(q+r-2)/2 = 60.0, volle Homothetien: 0
+# Kegelsuche q=31 r=6: 7475 Knoten, Suche vollstaendig
+# Sternmodell q=31 r=6 Index n=5, t=6 Segmente der Laenge m=6: 0 Loesung(en), 0.0 s
+# Kegelsuche q=41 r=6: 9409 Knoten, Suche vollstaendig
+# Sternmodell q=41 r=6 Index n=5, t=6 Segmente der Laenge m=8: 0 Loesung(en), 0.0 s
+# Kegelsuche q=61 r=6: 24653 Knoten, Suche vollstaendig
+# Sternmodell q=61 r=6 Index n=5, t=6 Segmente der Laenge m=12: 0 Loesung(en), 0.0 s
+# Kegelsuche q=71 r=6: 27397 Knoten, Suche vollstaendig
+# Sternmodell q=71 r=6 Index n=5, t=6 Segmente der Laenge m=14: 0 Loesung(en), 0.0 s
+# Kegelsuche q=81 r=6: 35 Knoten, Suche nach Treffer beendet
+# Sternmodell q=81 r=6 Index n=5, t=6 Segmente der Laenge m=16: 1 Loesung(en), 0.6 s
+P=[(1, 0), (0, 0), (0, 1), (0, 2), (0, 14), (0, 16)] W=[(0, 20), (1, 0), (63, 45), (49, 49), (10, 17), (18, 29)]
+  |C|=97 eps=|C|-q=16 blockiert=True Kanten=816 vc(Gamma_C)=91 (OPTIMAL) Cliquenschranke t(m-1)+1=91 vc/eps=5.6875
+  Ebene: #(z,delta) mit k>=2: 2912, N_>=2/e = 182.0000, r(q+r-2)/2 = 255.0, volle Homothetien: 0
+# Kegelsuche q=101 r=6: 54745 Knoten, Suche vollstaendig
+# Sternmodell q=101 r=6 Index n=5, t=6 Segmente der Laenge m=20: 0 Loesung(en), 0.1 s

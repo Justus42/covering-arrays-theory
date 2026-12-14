@@ -1,0 +1,7 @@
+q0=4 q=16 r=6 |E|=4 |U|=5 |C|=19 (Soll q+q0-1=19) Richtungen=6
+Geradenbelegungen ueber alle 6 Richtungen: {1: 90, 4: 6} -> jede Gerade getroffen
+eps=|C|-q=3  Konfliktkanten in C=36 (Soll (q0+2) C(q0,2)=36)  vc(Gamma_C)=13 (OPTIMAL), Soll q0^2-3=13, vc/eps=4.3333, r-1-2/(r-3)=4.3333
+#(z,delta) mit k>=2: 180, N_>=2/e=60.0000, r(q+r-2)/2=60.0, volle Homothetien: 0
+Huelle: q=16, r=6, S=77824, ueberdeckung=True, e=12288, cliquen=0, matching=29696, vc_cliquenschranke=29696, alpha=24576, alpha_ob=24576, status=OPTIMAL, vc=53248, vc_unten=53248, N_ge2=737280, sigma=1474560, sigma_direkt=1474560, g_r=240.0, vc/e=4.3333, vc_unten/e=4.3333, sigma/e=120.0, sigma/(vc g_r)=0.1154
+Huelle: u_hist={0: 0, 1: 921600, 4: 61440} N={1: 5529600, 2: 737280}
+Laufzeit 120.9 s

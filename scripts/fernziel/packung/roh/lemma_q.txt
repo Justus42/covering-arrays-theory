@@ -1,0 +1,128 @@
+# lemma_q_test q=5 r=4 anzahl=40 seed=1
+lauf=0 |C|=9 ueberdeckung=False |S|=45 Homothetien=1 Kanten=200
+lauf=1 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=35
+lauf=2 |C|=8 ueberdeckung=True |S|=40 Homothetien=0 Kanten=100 e=15 vc(S)=15 q^(r-3)*vc(Gamma)=15 Cliquenschranke=15
+lauf=3 |C|=4 ueberdeckung=False |S|=20 Homothetien=0 Kanten=0
+lauf=4 |C|=9 ueberdeckung=False |S|=45 Homothetien=0 Kanten=165
+lauf=5 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=25
+lauf=6 |C|=10 ueberdeckung=False |S|=50 Homothetien=4 Kanten=265
+lauf=7 |C|=7 ueberdeckung=True |S|=35 Homothetien=0 Kanten=60 e=10 vc(S)=10 q^(r-3)*vc(Gamma)=10 Cliquenschranke=10
+lauf=8 |C|=8 ueberdeckung=False |S|=40 Homothetien=0 Kanten=135
+lauf=9 |C|=8 ueberdeckung=True |S|=40 Homothetien=0 Kanten=100 e=15 vc(S)=15 q^(r-3)*vc(Gamma)=15 Cliquenschranke=15
+lauf=10 |C|=14 ueberdeckung=True |S|=70 Homothetien=8 Kanten=455 e=45 vc(S)=55 q^(r-3)*vc(Gamma)=65 Cliquenschranke=45
+lauf=11 |C|=11 ueberdeckung=True |S|=55 Homothetien=1 Kanten=275 e=30 vc(S)=42 q^(r-3)*vc(Gamma)=50 Cliquenschranke=32
+lauf=12 |C|=6 ueberdeckung=False |S|=30 Homothetien=0 Kanten=75
+lauf=13 |C|=11 ueberdeckung=False |S|=55 Homothetien=3 Kanten=275
+lauf=14 |C|=14 ueberdeckung=False |S|=70 Homothetien=8 Kanten=470
+lauf=15 |C|=9 ueberdeckung=True |S|=45 Homothetien=0 Kanten=135 e=20 vc(S)=20 q^(r-3)*vc(Gamma)=20 Cliquenschranke=15
+lauf=16 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=50
+lauf=17 |C|=4 ueberdeckung=False |S|=20 Homothetien=0 Kanten=0
+lauf=18 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=45
+lauf=19 |C|=8 ueberdeckung=True |S|=40 Homothetien=0 Kanten=100 e=15 vc(S)=15 q^(r-3)*vc(Gamma)=15 Cliquenschranke=15
+lauf=20 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=50
+lauf=21 |C|=7 ueberdeckung=False |S|=35 Homothetien=0 Kanten=100
+lauf=22 |C|=7 ueberdeckung=False |S|=35 Homothetien=0 Kanten=135
+lauf=23 |C|=12 ueberdeckung=False |S|=60 Homothetien=3 Kanten=330
+lauf=24 |C|=11 ueberdeckung=False |S|=55 Homothetien=4 Kanten=275
+lauf=25 |C|=5 ueberdeckung=True |S|=25 Homothetien=0 Kanten=0 e=0 vc(S)=0 q^(r-3)*vc(Gamma)=0 Cliquenschranke=0
+lauf=26 |C|=8 ueberdeckung=False |S|=40 Homothetien=1 Kanten=130
+lauf=27 |C|=6 ueberdeckung=False |S|=30 Homothetien=0 Kanten=45
+lauf=28 |C|=5 ueberdeckung=False |S|=25 Homothetien=0 Kanten=60
+lauf=29 |C|=6 ueberdeckung=False |S|=30 Homothetien=0 Kanten=50
+lauf=30 |C|=8 ueberdeckung=False |S|=40 Homothetien=1 Kanten=150
+lauf=31 |C|=7 ueberdeckung=True |S|=35 Homothetien=0 Kanten=75 e=10 vc(S)=10 q^(r-3)*vc(Gamma)=10 Cliquenschranke=10
+lauf=32 |C|=10 ueberdeckung=False |S|=50 Homothetien=2 Kanten=210
+lauf=33 |C|=5 ueberdeckung=True |S|=25 Homothetien=0 Kanten=0 e=0 vc(S)=0 q^(r-3)*vc(Gamma)=0 Cliquenschranke=0
+lauf=34 |C|=10 ueberdeckung=True |S|=50 Homothetien=1 Kanten=215 e=25 vc(S)=30 q^(r-3)*vc(Gamma)=30 Cliquenschranke=28
+lauf=35 |C|=9 ueberdeckung=True |S|=45 Homothetien=1 Kanten=170 e=20 vc(S)=20 q^(r-3)*vc(Gamma)=20 Cliquenschranke=20
+lauf=36 |C|=10 ueberdeckung=False |S|=50 Homothetien=1 Kanten=225
+lauf=37 |C|=6 ueberdeckung=False |S|=30 Homothetien=0 Kanten=65
+lauf=38 |C|=10 ueberdeckung=False |S|=50 Homothetien=2 Kanten=225
+lauf=39 |C|=8 ueberdeckung=True |S|=40 Homothetien=0 Kanten=100 e=15 vc(S)=15 q^(r-3)*vc(Gamma)=15 Cliquenschranke=15
+# alle Zusicherungen bestanden; 13 von 40 Mengen sind Ueberdeckungen
+# lemma_q_test q=7 r=4 anzahl=30 seed=2
+lauf=0 |C|=18 ueberdeckung=False |S|=126 Homothetien=7 Kanten=812
+lauf=1 |C|=10 ueberdeckung=True |S|=70 Homothetien=0 Kanten=133 e=21 vc(S)=21 q^(r-3)*vc(Gamma)=21 Cliquenschranke=20
+lauf=2 |C|=15 ueberdeckung=False |S|=105 Homothetien=2 Kanten=567
+lauf=3 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=126
+lauf=4 |C|=18 ueberdeckung=True |S|=126 Homothetien=2 Kanten=735 e=77 vc(S)=91 q^(r-3)*vc(Gamma)=91 Cliquenschranke=67
+lauf=5 |C|=10 ueberdeckung=True |S|=70 Homothetien=0 Kanten=140 e=21 vc(S)=21 q^(r-3)*vc(Gamma)=21 Cliquenschranke=21
+lauf=6 |C|=17 ueberdeckung=False |S|=119 Homothetien=3 Kanten=700
+lauf=7 |C|=7 ueberdeckung=True |S|=49 Homothetien=0 Kanten=0 e=0 vc(S)=0 q^(r-3)*vc(Gamma)=0 Cliquenschranke=0
+lauf=8 |C|=11 ueberdeckung=False |S|=77 Homothetien=0 Kanten=287
+lauf=9 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=77
+lauf=10 |C|=11 ueberdeckung=False |S|=77 Homothetien=0 Kanten=308
+lauf=11 |C|=9 ueberdeckung=False |S|=63 Homothetien=0 Kanten=112
+lauf=12 |C|=15 ueberdeckung=False |S|=105 Homothetien=2 Kanten=560
+lauf=13 |C|=6 ueberdeckung=False |S|=42 Homothetien=0 Kanten=42
+lauf=14 |C|=19 ueberdeckung=False |S|=133 Homothetien=8 Kanten=924
+lauf=15 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=147
+lauf=16 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=133
+lauf=17 |C|=9 ueberdeckung=True |S|=63 Homothetien=0 Kanten=91 e=14 vc(S)=14 q^(r-3)*vc(Gamma)=14 Cliquenschranke=14
+lauf=18 |C|=13 ueberdeckung=False |S|=91 Homothetien=2 Kanten=392
+lauf=19 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=77
+lauf=20 |C|=11 ueberdeckung=False |S|=77 Homothetien=0 Kanten=280
+lauf=21 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=77
+lauf=22 |C|=20 ueberdeckung=True |S|=140 Homothetien=10 Kanten=1029 e=91 vc(S)=105 q^(r-3)*vc(Gamma)=105 Cliquenschranke=93
+lauf=23 |C|=7 ueberdeckung=False |S|=49 Homothetien=0 Kanten=35
+lauf=24 |C|=9 ueberdeckung=False |S|=63 Homothetien=0 Kanten=203
+lauf=25 |C|=11 ueberdeckung=True |S|=77 Homothetien=0 Kanten=175 e=28 vc(S)=28 q^(r-3)*vc(Gamma)=28 Cliquenschranke=28
+lauf=26 |C|=15 ueberdeckung=False |S|=105 Homothetien=0 Kanten=518
+lauf=27 |C|=8 ueberdeckung=False |S|=56 Homothetien=0 Kanten=119
+lauf=28 |C|=16 ueberdeckung=False |S|=112 Homothetien=2 Kanten=630
+lauf=29 |C|=8 ueberdeckung=True |S|=56 Homothetien=0 Kanten=42 e=7 vc(S)=7 q^(r-3)*vc(Gamma)=7 Cliquenschranke=7
+# alle Zusicherungen bestanden; 8 von 30 Mengen sind Ueberdeckungen
+# lemma_q_test q=4 r=4 anzahl=30 seed=4
+lauf=0 |C|=10 ueberdeckung=True |S|=40 Homothetien=2 Kanten=204 e=24 vc(S)=24 q^(r-3)*vc(Gamma)=24 Cliquenschranke=24
+lauf=1 |C|=3 ueberdeckung=False |S|=12 Homothetien=0 Kanten=8
+lauf=2 |C|=9 ueberdeckung=False |S|=36 Homothetien=4 Kanten=172
+lauf=3 |C|=7 ueberdeckung=False |S|=28 Homothetien=2 Kanten=104
+lauf=4 |C|=4 ueberdeckung=False |S|=16 Homothetien=0 Kanten=28
+lauf=5 |C|=8 ueberdeckung=False |S|=32 Homothetien=2 Kanten=128
+lauf=6 |C|=9 ueberdeckung=False |S|=36 Homothetien=3 Kanten=172
+lauf=7 |C|=3 ueberdeckung=False |S|=12 Homothetien=0 Kanten=0
+lauf=8 |C|=4 ueberdeckung=False |S|=16 Homothetien=0 Kanten=28
+lauf=9 |C|=4 ueberdeckung=False |S|=16 Homothetien=0 Kanten=20
+lauf=10 |C|=9 ueberdeckung=False |S|=36 Homothetien=7 Kanten=184
+lauf=11 |C|=6 ueberdeckung=False |S|=24 Homothetien=0 Kanten=68
+lauf=12 |C|=8 ueberdeckung=True |S|=32 Homothetien=1 Kanten=132 e=16 vc(S)=24 q^(r-3)*vc(Gamma)=28 Cliquenschranke=20
+lauf=13 |C|=7 ueberdeckung=False |S|=28 Homothetien=1 Kanten=96
+lauf=14 |C|=7 ueberdeckung=False |S|=28 Homothetien=4 Kanten=112
+lauf=15 |C|=4 ueberdeckung=False |S|=16 Homothetien=0 Kanten=24
+lauf=16 |C|=9 ueberdeckung=True |S|=36 Homothetien=4 Kanten=176 e=20 vc(S)=24 q^(r-3)*vc(Gamma)=24 Cliquenschranke=20
+lauf=17 |C|=6 ueberdeckung=True |S|=24 Homothetien=0 Kanten=52 e=8 vc(S)=8 q^(r-3)*vc(Gamma)=8 Cliquenschranke=8
+lauf=18 |C|=10 ueberdeckung=True |S|=40 Homothetien=4 Kanten=212 e=24 vc(S)=28 q^(r-3)*vc(Gamma)=28 Cliquenschranke=24
+lauf=19 |C|=3 ueberdeckung=False |S|=12 Homothetien=0 Kanten=0
+lauf=20 |C|=5 ueberdeckung=False |S|=20 Homothetien=0 Kanten=44
+lauf=21 |C|=2 ueberdeckung=False |S|=8 Homothetien=0 Kanten=0
+lauf=22 |C|=7 ueberdeckung=False |S|=28 Homothetien=1 Kanten=100
+lauf=23 |C|=4 ueberdeckung=False |S|=16 Homothetien=0 Kanten=20
+lauf=24 |C|=9 ueberdeckung=False |S|=36 Homothetien=6 Kanten=180
+lauf=25 |C|=6 ueberdeckung=True |S|=24 Homothetien=0 Kanten=60 e=8 vc(S)=8 q^(r-3)*vc(Gamma)=8 Cliquenschranke=7
+lauf=26 |C|=6 ueberdeckung=False |S|=24 Homothetien=2 Kanten=96
+lauf=27 |C|=9 ueberdeckung=True |S|=36 Homothetien=4 Kanten=168 e=20 vc(S)=27 q^(r-3)*vc(Gamma)=32 Cliquenschranke=24
+lauf=28 |C|=6 ueberdeckung=False |S|=24 Homothetien=1 Kanten=76
+lauf=29 |C|=3 ueberdeckung=False |S|=12 Homothetien=0 Kanten=0
+# alle Zusicherungen bestanden; 7 von 30 Mengen sind Ueberdeckungen
+# lemma_q_test q=5 r=5 anzahl=20 seed=3
+lauf=0 |C|=14 ueberdeckung=True |S|=350 Homothetien=2 Kanten=3825 e=225 (e) nicht geprueft: FEASIBLE/OPTIMAL
+lauf=1 |C|=8 ueberdeckung=True |S|=200 Homothetien=0 Kanten=875 e=75 vc(S)=75 q^(r-3)*vc(Gamma)=75 Cliquenschranke=75
+lauf=2 |C|=5 ueberdeckung=False |S|=125 Homothetien=0 Kanten=475
+lauf=3 |C|=10 ueberdeckung=False |S|=250 Homothetien=2 Kanten=2050
+lauf=4 |C|=10 ueberdeckung=False |S|=250 Homothetien=0 Kanten=1750
+lauf=5 |C|=10 ueberdeckung=False |S|=250 Homothetien=1 Kanten=2050
+lauf=6 |C|=14 ueberdeckung=True |S|=350 Homothetien=5 Kanten=3825 e=225 (e) nicht geprueft: FEASIBLE/OPTIMAL
+lauf=7 |C|=11 ueberdeckung=False |S|=275 Homothetien=0 Kanten=2275
+lauf=8 |C|=11 ueberdeckung=True |S|=275 Homothetien=0 Kanten=2075 e=150 vc(S)=175 q^(r-3)*vc(Gamma)=175 Cliquenschranke=131
+lauf=9 |C|=10 ueberdeckung=False |S|=250 Homothetien=1 Kanten=1925
+lauf=10 |C|=7 ueberdeckung=False |S|=175 Homothetien=1 Kanten=925
+lauf=11 |C|=10 ueberdeckung=False |S|=250 Homothetien=0 Kanten=1925
+lauf=12 |C|=7 ueberdeckung=False |S|=175 Homothetien=0 Kanten=925
+lauf=13 |C|=11 ueberdeckung=False |S|=275 Homothetien=0 Kanten=2250
+lauf=14 |C|=5 ueberdeckung=False |S|=125 Homothetien=0 Kanten=325
+lauf=15 |C|=11 ueberdeckung=False |S|=275 Homothetien=1 Kanten=2375
+lauf=16 |C|=5 ueberdeckung=False |S|=125 Homothetien=0 Kanten=475
+lauf=17 |C|=9 ueberdeckung=False |S|=225 Homothetien=0 Kanten=1450
+lauf=18 |C|=9 ueberdeckung=False |S|=225 Homothetien=0 Kanten=1500
+lauf=19 |C|=8 ueberdeckung=False |S|=200 Homothetien=0 Kanten=1100
+# alle Zusicherungen bestanden; 4 von 20 Mengen sind Ueberdeckungen
