@@ -339,3 +339,17 @@ Lieferung: [Gegenlese Pseudolösungen](R3_TQ_GEGENLESE_PSEUDO_CHATGPT.md). Vier 
 | — | „Grad 2 liefert kein `ω`“ | **Vermutung** (vier Datenpunkte) |
 
 **Korrektur zu Nachtrag 19, Lesart:** Dort stand, zweite Momente gäben „einen konstanten Faktor, nicht `ω`“. Das ist eine Beobachtung bei `q ≤ 7`, kein Satz.
+
+## Nachtrag 21, 14.12. 06:05 (Grad 4, Claude Code; Fable-Batch Starrheit)
+
+**Grad 4** ([Bericht](claude/R3_TQ_GRAD4_CLAUDECODE.md), PR #388): Kurzabnahme durch Lesen von Bericht und `cert.py`. Das Zertifikat schreibt jeden dualen PSD-Block als `L Lᵀ/D²` mit ganzzahligem `L`, ist also exakt PSD. Die Bilanz `φ_0 + Σ max(φ_u, 0) < 0` wird in `Fraction` gerechnet und nutzt `0 ≤ y_u ≤ 1` für Momente von 0/1-Lösungen. Neu gerechnet habe ich nichts, ein Lauf dauert etwa 6 min und braucht SCS. Alles C bzw. Messung, Gegenlese an ChatGPT.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 118 | Lasserre-Stufe 2 mit Zweiwertigkeit, symmetrisiert: `q = 4` ⇒ `δ ≥ 19` für echte `W`, also `F₄`-Hülle `19 ≤ s_min ≤ 24` (vorher 15). Exakte Zertifikate für `δ = 15…18` | C |
+| 119 | Ohne Zweiwertigkeit (P+, reine vierte Momente) kaum Gewinn: `q = 3` +2,4 %, `q = 4` `δ = 15` zulässig. Den Gewinn tragen die Lokalisierung der Geradenbedingung mit allen Punktpaaren (Grad 3) und `0 ≤ x ≤ 1` | Messung |
+| — | `q = 5` nicht lösbar, Wachstum mit `q` offen | — |
+
+**Lesart.** Die wirksame Zutat ist die Zweiwertigkeit, nicht das höhere Moment. Das passt zur Kreuzung (Nr. 102a) und zu Codex' Kernen. Ein Beweisweg für den vollen Rang sollte also mit der 0/1-Struktur arbeiten und nicht mit Spektralmomenten allein.
+
+**Fable-Batch Starrheit** (`claude:msgbatch_01Q4nc3mxqCumk8xrxSBhHmS`): Das Denken lief bis zur Grenze von 128.000 Tokens, es kam kein Text (~2,91 $). Fortsetzung offen.
