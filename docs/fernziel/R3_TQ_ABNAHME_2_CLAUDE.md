@@ -1,0 +1,201 @@
+# Abnahme R3/R4, Teil 2 (`docs/fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`)
+
+Stand: 14.12.2026. Angelegt von Claude Code nach [`auftraege/AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md`](auftraege/AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md). Reine Ordnungsarbeit, keine neuen Urteile.
+
+- **Fortsetzung von** [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) (Kopf und Nachtrag 1–38, Stand 14.12.2026, 19:05). Neue Nachträge ab **Nachtrag 39** stehen in dieser Datei; die erste Datei bleibt unverändert.
+- Bei Widerspruch gilt wie bisher der spätere Nachtrag.
+- Register: [`../THEOREMS.md`](../THEOREMS.md) §4, [`../ANSAETZE.md`](../ANSAETZE.md). Übergabe: [`../UEBERGABE_R3R4_2026-12-14b.md`](../UEBERGABE_R3R4_2026-12-14b.md).
+
+## Zuordnung Nr. → Nachtrag → Datei (Nr. 1–170)
+
+Erzeugt mit [`scripts/aufraeumen/nummern_tabelle.py`](../../scripts/aufraeumen/nummern_tabelle.py) aus den Urteilstabellen der drei Dateien (erste Spalte mit Nummer) und aus Aufzählungspunkten der Form „**Nr. X“. Genannt ist jeder Abschnitt, in dem die Nummer ein Urteil trägt; der erste ist die Erstnennung, der letzte ist maßgeblich. Alle Nummern 1–170 sind belegt. Unternummern (`61a`, `137′` usw.) stehen in eigenen Zeilen.
+
+Hinweise:
+- Nr. 1–22: Urteilsliste vom 10.12. Nr. 23–59: Synthese vom 11.12. (§1 und Nachträge §5–§12). Nr. 58 steht in der Synthese (§11, Skizze) und im Kopf der Z-T-Abnahme (leer, nicht eingetragen).
+- Nr. 127–133 (Z-T robust, #378) wurden in Nachtrag 15 und 17 ohne Nummern beurteilt und in Nachtrag 25 nummeriert.
+- In Nachtrag 6 (Literatur) stehen Nummern nur in Klammern der ersten Spalte, z. B. „H (Nr. 61)“.
+
+| Nr. | Nachtrag bzw. Abschnitt | Datei |
+|---|---|---|
+| 1 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 2 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 3 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 4 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 5 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 6 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 7 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 8 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 9 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 10 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 11 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 12 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 13 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 14 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 15 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 16 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 17 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 18 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 19 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 20 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 21 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 22 | Urteilsliste | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) |
+| 23 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 24 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 25 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 26 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 27 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 28 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 29 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 30 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 31 | §1 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 32 | §5 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 33 | §5 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 34 | §5 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 35 | §5 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 36 | §6 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 37 | §6 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 38 | §6 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 39 | §6 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 40 | §6 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 41 | §7 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 42 | §7 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 43 | §7 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 44 | §7 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 45 | §8 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 46 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 47 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 48 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 49 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 50 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 51 | §9 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 52 | §10 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 53 | §10 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 54 | §10 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 55 | §11, §12 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 56 | §11, §12 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 57 | §11, §12 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 58 | §11; Kopf (Urteile) | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md), [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 59 | §12 | [`R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md`](R3_TQ_SYNTHESE_2026-12-11_CLAUDE.md) |
+| 60 | Kopf (Urteile), Nachtrag 6 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 61 | Kopf (Urteile), Nachtrag 1, Nachtrag 6 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 61a | Kopf (Urteile) | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 61b | Kopf (Urteile) | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 62 | Kopf (Urteile), Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 63 | Kopf (Urteile), Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 64 | Kopf (Urteile), Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 65 | Kopf (Urteile) | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 66 | Kopf (Urteile) | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 67 | Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 68 | Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 69 | Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 70 | Nachtrag 1 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 71 | Nachtrag 2, Nachtrag 6 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 71a | Nachtrag 2 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 71b | Nachtrag 2 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 71c | Nachtrag 2 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 72 | Nachtrag 2, Nachtrag 3 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 73 | Nachtrag 3 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 74 | Nachtrag 3 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 75 | Nachtrag 3, Nachtrag 4 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 76 | Nachtrag 4, Nachtrag 5 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 77 | Nachtrag 4, Nachtrag 5, Nachtrag 6 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 77a | Nachtrag 5 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 78 | Nachtrag 4 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 78a | Nachtrag 4 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 79 | Nachtrag 4, Nachtrag 5 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 80 | Nachtrag 7, Nachtrag 8 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 81 | Nachtrag 7, Nachtrag 8 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 82 | Nachtrag 7, Nachtrag 8 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 83 | Nachtrag 7, Nachtrag 8 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 84 | Nachtrag 7, Nachtrag 8 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 85 | Nachtrag 7, Nachtrag 8, Nachtrag 9 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 86 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 87 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 88 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 89 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 90 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 91 | Nachtrag 9, Nachtrag 10 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 92 | Nachtrag 11 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 93 | Nachtrag 11 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 94 | Nachtrag 11 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 95 | Nachtrag 11, Nachtrag 12 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 96 | Nachtrag 11, Nachtrag 12 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 97 | Nachtrag 11, Nachtrag 12 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 98 | Nachtrag 11, Nachtrag 12 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 99 | Nachtrag 13 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 100 | Nachtrag 13 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 101 | Nachtrag 13, Nachtrag 16 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 102 | Nachtrag 13, Nachtrag 16 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 102a | Nachtrag 16 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 103 | Nachtrag 13 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 104 | Nachtrag 14 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 105 | Nachtrag 14 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 106 | Nachtrag 14 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 107 | Nachtrag 14 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 108 | Nachtrag 18 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 109 | Nachtrag 18 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 110 | Nachtrag 18 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 111 | Nachtrag 18 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 112 | Nachtrag 18 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 113 | Nachtrag 19, Nachtrag 20 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 114 | Nachtrag 19, Nachtrag 20 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 114a | Nachtrag 20 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 115 | Nachtrag 19, Nachtrag 20 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 116 | Nachtrag 19, Nachtrag 20 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 117 | Nachtrag 19 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 118 | Nachtrag 21, Nachtrag 22 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 119 | Nachtrag 21, Nachtrag 22 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 120 | Nachtrag 23, Nachtrag 24 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 121 | Nachtrag 23, Nachtrag 24 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 122 | Nachtrag 23, Nachtrag 24 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 123 | Nachtrag 23, Nachtrag 24 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 123a | Nachtrag 24 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 124 | Nachtrag 23 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 125 | Nachtrag 23 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 126 | Nachtrag 23 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 127 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 128 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 129 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 130 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 131 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 132 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 133 | Nachtrag 25 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 134 | Nachtrag 26, Nachtrag 28 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 135 | Nachtrag 26 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 136 | Nachtrag 26 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 137 | Nachtrag 26, Nachtrag 28 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 137′ | Nachtrag 28 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 138 | Nachtrag 26, Nachtrag 28 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 139 | Nachtrag 26, Nachtrag 28 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 140 | Nachtrag 26 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 141 | Nachtrag 27 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 142 | Nachtrag 29, Nachtrag 30 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 143 | Nachtrag 29, Nachtrag 30 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 144 | Nachtrag 29, Nachtrag 30 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 145 | Nachtrag 29, Nachtrag 30 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 146 | Nachtrag 29, Nachtrag 30 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 147 | Nachtrag 29 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 148 | Nachtrag 29, Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 149 | Nachtrag 31, Nachtrag 32 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 150 | Nachtrag 33, Nachtrag 34 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 151 | Nachtrag 33, Nachtrag 34 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 152 | Nachtrag 33, Nachtrag 34 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 153 | Nachtrag 33, Nachtrag 34 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 154 | Nachtrag 33, Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 155 | Nachtrag 33 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 156 | Nachtrag 33, Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 157 | Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 158 | Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 159 | Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 160 | Nachtrag 35 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 161 | Nachtrag 36, Nachtrag 38 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 162 | Nachtrag 36 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 163 | Nachtrag 36, Nachtrag 38 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 164 | Nachtrag 36 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 165 | Nachtrag 36 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 166 | Nachtrag 36 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 167 | Nachtrag 36, Nachtrag 38 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 168 | Nachtrag 37 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 169 | Nachtrag 37 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+| 170 | Nachtrag 37 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
+

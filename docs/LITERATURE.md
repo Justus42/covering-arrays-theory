@@ -41,6 +41,9 @@ Abkürzungen der Leser: **PC** = Claude im Prüferchat, **AG** = Antigravity, **
 | CK2002 | Chateauneuf, Kreher (2002) | nicht im Repo | nicht ermittelt | ungelesen | — | keine | L7 §5 |
 | CL2018 | Colbourn, Lanus (2018) | nicht im Repo | nicht ermittelt | ungelesen | — | keine | L7 §5 |
 | NCK2013 | Nayeri, Colbourn, Konjevod (2013) | nicht im Repo | nicht ermittelt | ungelesen | — | keine | L7 §5 |
+| GHW2025 | M. Gentle, D. Horsley, I. M. Wanless, „Excess coverage arrays and Levenshtein's conjecture“, *Des. Codes Cryptogr.* 93 (2025), 5257–5269 | `doi:10.1007/s10623-025-01722-9` | nicht ermittelt | geprüft anhand der angegebenen Textstellen (Literaturwache Packung): Lemma 11, Lemma 13, Fig. 3 | ChatGPT 14.12.2026; Kurzabnahme Claude (Nachtrag 35) | keine (Werkzeug: Überschussmuster und erzwungene Löschzeilen; Urteil dort: Werkzeug) | [`R3_TQ_LITERATUR_PACKUNG_CHATGPT.md`](fernziel/R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) §2.2 |
+| KKO2015 | J. I. Kokkala, D. S. Krotov, P. R. J. Östergård, „On the classification of MDS codes“, *IEEE Trans. Inform. Theory* (2015) | `arXiv:1411.5822` | frei (arXiv) | geprüft anhand der angegebenen Textstellen (Literaturwache Packung): Theorem III.7 | ChatGPT 14.12.2026; Kurzabnahme Claude (Nachtrag 35) | keine (Werkzeug für kleine `q`: Klassifikation möglicher Zieltransversalen, `q = 5, 7`; Urteil dort: Werkzeug) | [`R3_TQ_LITERATUR_PACKUNG_CHATGPT.md`](fernziel/R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) §2.6 |
+| MMMT2024 | Martínez, Merino, Montoya, Tonelli-Cueto, „Almost Orthogonal Arrays: Search Three Ways“ | `arXiv:2406.19516` | frei (arXiv), PDF-Fassung | geprüft anhand der angegebenen Textstellen (Literaturwache Packung): Definitionen 2.3, 2.6, Proposition 2.5 | ChatGPT 14.12.2026; Kurzabnahme Claude (Nachtrag 35) | keine (Werkzeug für Formulierung und Defektmaße; keine Löschstabilität; Urteil dort: Werkzeug) | [`R3_TQ_LITERATUR_PACKUNG_CHATGPT.md`](fernziel/R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) §2.7 |
 
 ## 2. Endliche Geometrie und Kombinatorik
 
@@ -70,6 +73,8 @@ Abkürzungen der Leser: **PC** = Claude im Prüferchat, **AG** = Antigravity, **
 | BMP2010 | A. A. Bruen, F. Mazzocca, O. Polverino, „Blocking sets, linear groups and transversal designs“, *Quaderni di Matematica* (2010) | `doi:10.4399/97888548357195` | nicht zugänglich (Suche ohne Treffer, DOI-Abruf nicht freigegeben) | ungelesen; bibliographische Daten sekundär | PC 29.11. (nur Bibliographie) | keine; Bezug zu den Klassen in `M(R)` laut L8 offen | L8 §6, §7.3, §7.5 |
 | BallBlokhuis1996 | Ball, Blokhuis (1996), Thm. 3.1 (doppelt blockierende Mengen) | nicht im Repo | nicht ermittelt | ungelesen; nur aus Bericht | — | keine (in Phase 8 nicht benutzt) | L8 §7.2, §7.3, §7.5 |
 | Ball1999 | Ball (1999), Thm. 4.1 (= Blokhuis–Ball 1999, Thm. 10.3) | nicht im Repo | nicht ermittelt | ungelesen; nur aus Bericht | — | keine (in Phase 8 nicht benutzt) | L8 §7.2 |
+| BMSW2019 | D. Best, T. Marbach, R. J. Stones, I. M. Wanless, „Covers and partial transversals of Latin squares“, *Des. Codes Cryptogr.* 87 (2019), 1109–1136 | `doi:10.1007/s10623-018-0499-9`, `arXiv:1712.02460` | frei (arXiv) | geprüft anhand der angegebenen Textstellen (Literaturwache Packung): Theorem 1–3 | ChatGPT 14.12.2026; Kurzabnahme Claude (Nachtrag 35) | Nr. 158 (Literatur): Thm. 2 ⇒ `vc ≤ 3e` für `r = 3`; keine Verbesserung für wachsendes `r` (Urteil dort: direkte Antwort für `r = 3`, erste Zitierquelle) | [`R3_TQ_LITERATUR_PACKUNG_CHATGPT.md`](fernziel/R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) §2.1; [Abnahme Z-T](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) Nachtrag 35 |
+| Potapov2013 | V. N. Potapov, „Multidimensional Latin bitrades“, *Sib. Math. J.* 54 (2013), 317–324 | `doi:10.1134/S0037446613020146` | Autoren-PDF (Link im Bericht) | geprüft anhand der angegebenen Textstellen (Literaturwache Packung): Proposition 2 | ChatGPT 14.12.2026; Kurzabnahme Claude (Nachtrag 35) | Nr. 158 (Literatur): zwei verschiedene volle Transversalen derselben Hülle unterscheiden sich in `≥ 2^{r−2}` Punkten je Seite (eigene Folgerung im Bericht); Trennung, keine Reparatur (Urteil dort: starkes Werkzeug) | [`R3_TQ_LITERATUR_PACKUNG_CHATGPT.md`](fernziel/R3_TQ_LITERATUR_PACKUNG_CHATGPT.md) §2.3; [Abnahme Z-T](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) Nachtrag 35 |
 
 ## 3. Sonstige
 
@@ -85,3 +90,7 @@ Abkürzungen der Leser: **PC** = Claude im Prüferchat, **AG** = Antigravity, **
 - [`LITERATURE_CHECK_CAN_QPLUS2.md`](LITERATURE_CHECK_CAN_QPLUS2.md) (29.11.2026): Literaturkarte `CAN(t, q+2, q)`, `t >= 4`; Quellen dort, nicht im Register.
 - [`LITERATURE_CHECK_OZBUDAK_POTAPOV.md`](LITERATURE_CHECK_OZBUDAK_POTAPOV.md) (29.11.2026): Özbudak–Potapov, `ca-tools` PRs `#102`–`#104`, Bauart gegen `L_t(R)`; Urteil (3), Manuskript nicht zugänglich; Quellen dort, nicht im Register.
 - **Standardsätze ohne Literaturangabe im Repo**, z. B. der Heiratssatz von Hall (M3 Satz 3) oder Ruzsa–Szemerédi (Dok. A §4.2).
+
+## 5. Beobachtung
+
+- 14.12.2026: `chrispbsmolen/ca-tools` PR #271 (Noulas), `CA(303; 4, 28, 3)` und `CA(312; 4, 29, 3)`, offen; Bauart: Färbung des Konfliktgraphen für Reparaturzeilen. Angabe aus dem Auftrag `AUFRAEUMEN_12-14`, PR nicht selbst gelesen.

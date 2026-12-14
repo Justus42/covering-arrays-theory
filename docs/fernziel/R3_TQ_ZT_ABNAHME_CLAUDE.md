@@ -614,3 +614,7 @@ Lieferung: [Gegenlese Packung](R3_TQ_GEGENLESE_PACKUNG_CHATGPT.md). Die unabhän
 | 167 | Satz 6 (auch in nichtlinearen Hüllen); Folgerung K: `Σ_G N_{≥2} ≤ νΣ_G e_G` ⇒ `s ≥ (q−1)b/(1+νq(q−1)/(r(r−1)))`; Z-T ⇐ `ν = o(r²q)` uniform; triviale Wahl `ν = q·C(r,2)` gibt nur `(2−o(1))b/q²` | **B** |
 
 Präzisierung: Die Widerlegung betrifft die punktweise Stabilität. Gegen eine gemittelte Stabilität über die Schnitte eines globalen `T` und gegen einen Ansatz speziell bei `r = q` sagt sie nichts.
+
+---
+
+Fortsetzung ab Nachtrag 39: [`R3_TQ_ABNAHME_2_CLAUDE.md`](R3_TQ_ABNAHME_2_CLAUDE.md)

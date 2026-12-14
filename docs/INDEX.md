@@ -32,6 +32,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`REDUNDANZ_T3.md`](REDUNDANZ_T3.md) | aktuell |
 | [`RICHTUNGSMENGEN.md`](RICHTUNGSMENGEN.md) | aktuell |
 | [`RUN_LOG.md`](RUN_LOG.md) | aktuell |
+| [`RUN_LOG_ARCHIV_BIS_2026-12-12.md`](RUN_LOG_ARCHIV_BIS_2026-12-12.md) | abgeschlossen (Läufe 29.11.–12.12.2026, aus `RUN_LOG.md` verschoben am 14.12.) |
 | [`STAGING_PHASE7_37.md`](STAGING_PHASE7_37.md) | abgeschlossen (Paket #91) |
 | [`STAGING_REVIEW_PR34.md`](STAGING_REVIEW_PR34.md) | abgeschlossen |
 | [`T4_MINUS3Q2_ANALYSIS.md`](T4_MINUS3Q2_ANALYSIS.md) | abgeschlossen |
@@ -50,7 +51,8 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`UEBERGABE_OPUS_CHAT_2026-12-03.md`](UEBERGABE_OPUS_CHAT_2026-12-03.md) | aktuell: Übergabe Prüfer-/Orchestrator-Chat (Regeln, offene Fäden, Sonntagsliste) |
 | [`UEBERGABE_R3R4_2026-12-11.md`](UEBERGABE_R3R4_2026-12-11.md) | aktuell: Übergabe Orchestrator-Chat R3/R4 (Stand Lemma Z, Korang, Hauptsatz, nächste Schritte) |
 | [`UEBERGABE_R3R4_2026-12-13.md`](UEBERGABE_R3R4_2026-12-13.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14.md` (§0 und §3 gelten weiter): Übergabe R3/R4, Stand Z-T (Nr. 60–98) |
-| [`UEBERGABE_R3R4_2026-12-14.md`](UEBERGABE_R3R4_2026-12-14.md) | aktuell: Übergabe R3/R4, Linien Z-T, Lochschnitt, Starrheit (Nr. 99–126), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-13.md`) |
+| [`UEBERGABE_R3R4_2026-12-14.md`](UEBERGABE_R3R4_2026-12-14.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14b.md` (§0 gilt weiter): Übergabe R3/R4, Linien Z-T, Lochschnitt, Starrheit (Nr. 99–126) |
+| [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md) | aktuell: Übergabe R3/R4, Linien Z-T, Lochschnitt, Schubfach-Hierarchie, Packung/Kugel (Nr. 134–170), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-14.md`) |
 | [`phase1_dzoba_audit.md`](phase1_dzoba_audit.md) | abgeschlossen |
 
 ## `docs/phase8/`
@@ -134,3 +136,12 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`claude/R3_TQ_N0_MECHANISMUS_FABLE.md`](fernziel/claude/R3_TQ_N0_MECHANISMUS_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_ROBUST_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_ROBUST_FABLE.md) | abgeschlossen |
+
+## `docs/fernziel/` – Ablage und Abnahme R3/R4 (ab 14.12.2026)
+
+| Dokument | Status |
+|---|---|
+| [`fernziel/auftraege/`](fernziel/auftraege/README.md) | Ordner: alle Aufträge `AUFTRAG_*.md` (seit 14.12., vorher direkt in `docs/fernziel/`); Übersicht in `README.md` |
+| [`fernziel/auftraege/README.md`](fernziel/auftraege/README.md) | aktuell (eine Zeile je Auftrag: Datum, Empfänger, Ziel) |
+| [`fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md`](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) | abgeschlossen mit Nachtrag 38 (Urteile Nr. 58, 60–170) |
+| [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md) | aktuell (Fortsetzung ab Nachtrag 39; Zuordnung Nr. 1–170 → Nachtrag → Datei) |
