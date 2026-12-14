@@ -1,0 +1,7 @@
+# 2026-12-14T15:03:24Z defekt_cnf.py 16 4 --sb ; kissat --time=3600 cnf/erwsbP_q16_r4.cnf <drat binaer>
+# sha256 cnf: b1dc0b236445fe117638d2869e7fc5883bedaa1266bbd43018c33ce34fb651c4  p cnf 4096 188588
+s UNKNOWN
+c conflicts:                         25788107             7331.10 per second
+c decisions:                        117230353                4.55 per conflict
+c process-time:                        58m 38s            3517.63 seconds
+# kissat exit=0 wall=3600.012057023 s

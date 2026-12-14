@@ -1,0 +1,8 @@
+# 2026-12-14T15:00:38Z defekt_cnf.py 7 4 --lokal 1 ; kissat --time=3600 cnf/diagnose_lokal_q7_r4.cnf <drat binaer>
+# sha256 cnf: 4f0e309f7aa31d9df319251ae562439201f10cc3e5b0b5a5f549bbc6389df9ea  p cnf 343 1837
+s SATISFIABLE
+c conflicts:                               13              320.24 per second
+c decisions:                               23                1.77 per conflict
+c process-time:                                              0.04 seconds
+# kissat exit=10 wall=.053919754 s
+# zeuge: zeugen/diagnose_lokal_q7_r4.txt sha256 85c10efdbe11043b66383fc5930783f5069102a1a21f898ee5322484171626e1 punkte 204
