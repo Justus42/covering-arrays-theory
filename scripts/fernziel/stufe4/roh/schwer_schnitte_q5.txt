@@ -1,0 +1,11 @@
+# schwer.py schnitte q=5 |T|=991 s=366 (suche_T_q5.txt)
+  r=4: 375 Flachs, Verletzungen von HP (Flach, K): 223
+     K=2: max(|H_K| - M_K - e) = 0  bei e=2, |H_K|=14, M_K=12;  max sum_nu_K/e = 16.000 bei e=2  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+     K=3: max(|H_K| - M_K - e) = 5  bei e=13, |H_K|=35, M_K=17;  max sum_nu_K/e = 9.143 bei e=14  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+     K=4: max(|H_K| - M_K - e) = 10  bei e=15, |H_K|=37, M_K=12;  max sum_nu_K/e = 6.267 bei e=15  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+     K=5: max(|H_K| - M_K - e) = 0  bei e=0, |H_K|=0, M_K=0;  max sum_nu_K/e = 2.500 bei e=16  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+  r=5: 30 Flachs, Verletzungen von HP (Flach, K): 21
+     K=2: max(|H_K| - M_K - e) = -54  bei e=15, |H_K|=102, M_K=141;  max sum_nu_K/e = 20.800 bei e=15  (trivial <= 20*K/(K-1), Matching-Flach: r = 5)
+     K=3: max(|H_K| - M_K - e) = -3  bei e=15, |H_K|=21, M_K=9;  max sum_nu_K/e = 11.232 bei e=69  (trivial <= 20*K/(K-1), Matching-Flach: r = 5)
+     K=4: max(|H_K| - M_K - e) = 26  bei e=74, |H_K|=163, M_K=63;  max sum_nu_K/e = 6.676 bei e=74  (trivial <= 20*K/(K-1), Matching-Flach: r = 5)
+     K=5: max(|H_K| - M_K - e) = -15  bei e=15, |H_K|=0, M_K=0;  max sum_nu_K/e = 1.351 bei e=74  (trivial <= 20*K/(K-1), Matching-Flach: r = 5)

@@ -1,0 +1,5 @@
+# schwer.py schnitte q=4 |T|=88 s=24 (suche_T_q4.txt)
+  r=4: 20 Flachs, Verletzungen von HP (Flach, K): 0
+     K=2: max(|H_K| - M_K - e) = 0  bei e=0, |H_K|=0, M_K=0;  max sum_nu_K/e = 12.500 bei e=6  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+     K=3: max(|H_K| - M_K - e) = 0  bei e=0, |H_K|=0, M_K=0;  max sum_nu_K/e = 12.500 bei e=6  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)
+     K=4: max(|H_K| - M_K - e) = 0  bei e=0, |H_K|=0, M_K=0;  max sum_nu_K/e = 0.000 bei e=0  (trivial <= 12*K/(K-1), Matching-Flach: r = 4)

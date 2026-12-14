@@ -1,0 +1,8 @@
+# packung.py schnitte q=4 |T|=88 s=24 (suche_T_q4.txt)
+  r=3: Summe e=240 Summe vc=348 vc/e=1.450 (trivial <= 3); max vc_G/e_G=1.500 bei e=2, vc=3; alpha nicht OPTIMAL: 0
+     (e_G, vc_G): Anzahl = {(2, 3): 108, (8, 8): 3}
+  r=4: Summe e=120 Summe vc=240 vc/e=2.000 (trivial <= 6); max vc_G/e_G=2.000 bei e=8, vc=16; alpha nicht OPTIMAL: 0
+     (e_G, vc_G): Anzahl = {(6, 12): 12, (8, 16): 6}
+  r=5 (oberste Stufe): e=s=24 vc(T)=56 (OPTIMAL, vc >= 56) vc/s=2.333; Kugelpackung: vc >= s + b/(q+1) = 36.8; Satz 5': vc >= 2h/((q-1)(2q-1)) = 16.0; N>=2=432 <= vc*r(q+r-2)/2 = 980
+alle Zusicherungen bestanden
+exit=0

@@ -1,0 +1,4 @@
+stabil q=4 fertig (exit=0)
+kosten q=7 fertig
+stabil q=5 fertig (exit=0)
+ENDE

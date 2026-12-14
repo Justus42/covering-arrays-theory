@@ -1,0 +1,20 @@
+# kreuz_kosten.py q=5 modus=eine Zeitlimit je Zeile 40.0s; q-1=4, 3(q-1)/2=6, 2q-3=7
+eine (2, 2) | min e = 1 | OPTIMAL | untere Schranke 1 | u = [2] | sigma = 24 | sigma/e = 24.000
+eine (3, 3) | min e = 2 | OPTIMAL | untere Schranke 2 | u = [3] | sigma = 48 | sigma/e = 24.000
+eine (4, 4) | min e = 3 | OPTIMAL | untere Schranke 3 | u = [4] | sigma = 62 | sigma/e = 20.667
+eine (5, 5) | min e = 4 | OPTIMAL | untere Schranke 4 | u = [5] | sigma = 80 | sigma/e = 20.000
+# kreuz_kosten.py q=5 modus=kreuz Zeitlimit je Zeile 40.0s; q-1=4, 3(q-1)/2=6, 2q-3=7
+kreuz (2, 2) | min e = 1 | OPTIMAL | untere Schranke 1 | u = [2, 2] | sigma = 24 | sigma/e = 24.000
+kreuz (3, 3) | min e = 3 | OPTIMAL | untere Schranke 3 | u = [3, 3] | sigma = 59 | sigma/e = 19.667
+kreuz (4, 4) | min e = 5 | OPTIMAL | untere Schranke 5 | u = [4, 4] | sigma = 90 | sigma/e = 18.000
+kreuz (5, 5) | min e = 7 | OPTIMAL | untere Schranke 7 | u = [5, 5] | sigma = 118 | sigma/e = 16.857
+# kreuz_kosten.py q=5 modus=paar Zeitlimit je Zeile 40.0s; q-1=4, 3(q-1)/2=6, 2q-3=7
+paar (2, 2) | min e = 1 | OPTIMAL | untere Schranke 1 | u = [2, 2] | sigma = 24 | sigma/e = 24.000
+paar (3, 3) | min e = 3 | OPTIMAL | untere Schranke 3 | u = [3, 3] | sigma = 66 | sigma/e = 22.000
+paar (4, 4) | min e = 5 | OPTIMAL | untere Schranke 5 | u = [4, 4] | sigma = 100 | sigma/e = 20.000
+paar (5, 5) | min e = 7 | OPTIMAL | untere Schranke 7 | u = [5, 5] | sigma = 136 | sigma/e = 19.429
+# kreuz_kosten.py q=5 modus=stern Zeitlimit je Zeile 40.0s; q-1=4, 3(q-1)/2=6, 2q-3=7
+stern (2, 2) | min e = 1 | OPTIMAL | untere Schranke 1 | u = [2, 2, 2] | sigma = 24 | sigma/e = 24.000
+stern (3, 3) | min e = 4 | OPTIMAL | untere Schranke 4 | u = [3, 3, 3] | sigma = 79 | sigma/e = 19.750
+stern (4, 4) | min e = 7 | OPTIMAL | untere Schranke 7 | u = [4, 4, 4] | sigma = 120 | sigma/e = 17.143
+stern (5, 5) | min e = 10 | OPTIMAL | untere Schranke 10 | u = [5, 5, 5] | sigma = 144 | sigma/e = 14.400

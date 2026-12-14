@@ -1,0 +1,27 @@
+# packung.py datei q=5 r=4; Satz 5': sigma <= vc * 28
+suche_q5_r4_e12_mds.txt: e=12 sigma=290 N>=2=182 vc=22 (OPTIMAL, vc >= 22) vc/e=1.833 sigma/vc=13.182 sigma/e=24.167
+suche_q5_r4_e6_mds.txt: e=6 sigma=148 N>=2=80 vc=7 (OPTIMAL, vc >= 7) vc/e=1.167 sigma/vc=21.143 sigma/e=24.667
+suche_q5_r4_e9_mds.txt: e=9 sigma=224 N>=2=132 vc=15 (OPTIMAL, vc >= 15) vc/e=1.667 sigma/vc=14.933 sigma/e=24.889
+suche_q5_r4_e9_voll.txt: e=9 sigma=220 N>=2=116 vc=10 (OPTIMAL, vc >= 10) vc/e=1.111 sigma/vc=22.000 sigma/e=24.444
+alle Zusicherungen bestanden
+# packung.py datei q=7 r=4; Satz 5': sigma <= vc * 36
+suche_q7_r4_e12_mds.txt: e=12 sigma=340 N>=2=184 vc=16 (OPTIMAL, vc >= 16) vc/e=1.333 sigma/vc=21.250 sigma/e=28.333
+suche_q7_r4_e24_mds.txt: e=24 sigma=710 N>=2=418 vc=48 (OPTIMAL, vc >= 48) vc/e=2.000 sigma/vc=14.792 sigma/e=29.583
+suche_q7_r4_e24_voll.txt: e=24 sigma=702 N>=2=410 vc=47 (OPTIMAL, vc >= 47) vc/e=1.958 sigma/vc=14.936 sigma/e=29.250
+suche_q7_r4_e30_mds.txt: e=30 sigma=881 N>=2=568 vc=57 (OPTIMAL, vc >= 57) vc/e=1.900 sigma/vc=15.456 sigma/e=29.367
+suche_q7_r4_e30_voll.txt: e=30 sigma=920 N>=2=606 vc=56 (OPTIMAL, vc >= 56) vc/e=1.867 sigma/vc=16.429 sigma/e=30.667
+suche_q7_r4_e36_mds.txt: e=36 sigma=1032 N>=2=746 vc=61 (OPTIMAL, vc >= 61) vc/e=1.694 sigma/vc=16.918 sigma/e=28.667
+suche_q7_r4_e42_mds.txt: e=42 sigma=1008 N>=2=722 vc=67 (OPTIMAL, vc >= 67) vc/e=1.595 sigma/vc=15.045 sigma/e=24.000
+alle Zusicherungen bestanden
+# packung.py datei q=11 r=4; Satz 5': sigma <= vc * 52
+suche_q11_r4_e110_mds.txt: e=110 sigma=4400 N>=2=2814 vc=171 (OPTIMAL, vc >= 171) vc/e=1.555 sigma/vc=25.731 sigma/e=40.000
+suche_q11_r4_e60_mds.txt: e=60 sigma=2146 N>=2=1229 vc=116 (OPTIMAL, vc >= 116) vc/e=1.933 sigma/vc=18.500 sigma/e=35.767
+suche_q11_r4_e90_mds.txt: e=90 sigma=3722 N>=2=2420 vc=164 (OPTIMAL, vc >= 164) vc/e=1.822 sigma/vc=22.695 sigma/e=41.356
+suche_q11_r4_e90_voll.txt: e=90 sigma=3879 N>=2=2432 vc=158 (OPTIMAL, vc >= 158) vc/e=1.756 sigma/vc=24.551 sigma/e=43.100
+alle Zusicherungen bestanden
+# packung.py datei q=7 r=5; Satz 5': sigma <= vc * 75
+suche_q7_r5_e21_mds.txt: e=21 sigma=1292 N>=2=452 vc=21 (OPTIMAL, vc >= 21) vc/e=1.000 sigma/vc=61.524 sigma/e=61.524
+suche_q7_r5_e42_mds.txt: e=42 sigma=2595 N>=2=930 vc=42 (OPTIMAL, vc >= 42) vc/e=1.000 sigma/vc=61.786 sigma/e=61.786
+suche_q7_r5_e84_mds.txt: e=84 sigma=4979 N>=2=1844 vc=84 (OPTIMAL, vc >= 84) vc/e=1.000 sigma/vc=59.274 sigma/e=59.274
+alle Zusicherungen bestanden
+exit=0

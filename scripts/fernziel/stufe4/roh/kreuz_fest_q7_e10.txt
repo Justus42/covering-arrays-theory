@@ -1,0 +1,1 @@
+# q=7 volles Kreuz F_12 ∪ F_13 mit e=10, Zeitlimit 300.0s: UNKNOWN  (Zweige 38533054, 300.0s)

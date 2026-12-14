@@ -1,0 +1,20 @@
+suche q=5 r=4 e=12 start=mds seed=1: bester Zielwert=290 e=12 sigma=290 sigma/e=24.1667 angenommen=8579
+suche q=5 r=4 e=9 start=voll seed=1: bester Zielwert=220 e=9 sigma=220 sigma/e=24.4444 angenommen=41282
+suche q=5 r=4 e=9 start=mds seed=1: bester Zielwert=224 e=9 sigma=224 sigma/e=24.8889 angenommen=37693
+suche q=5 r=4 e=6 start=mds seed=1: bester Zielwert=148 e=6 sigma=148 sigma/e=24.6667 angenommen=147449
+suche q=7 r=4 e=30 start=mds seed=1: bester Zielwert=881 e=30 sigma=881 sigma/e=29.3667 angenommen=8827
+suche q=7 r=4 e=24 start=voll seed=1: bester Zielwert=702 e=24 sigma=702 sigma/e=29.2500 angenommen=3274
+suche q=7 r=4 e=24 start=mds seed=1: bester Zielwert=710 e=24 sigma=710 sigma/e=29.5833 angenommen=5531
+suche q=7 r=4 e=12 start=mds seed=1: bester Zielwert=340 e=12 sigma=340 sigma/e=28.3333 angenommen=43678
+suche q=7 r=4 e=36 start=mds seed=1: bester Zielwert=1032 e=36 sigma=1032 sigma/e=28.6667 angenommen=55595
+suche q=7 r=4 e=30 start=voll seed=1: bester Zielwert=920 e=30 sigma=920 sigma/e=30.6667 angenommen=7312
+suche q=7 r=4 e=42 start=mds seed=1: bester Zielwert=1008 e=42 sigma=1008 sigma/e=24.0000 angenommen=60210
+suche q=11 r=4 e=60 start=mds seed=1: bester Zielwert=2146 e=60 sigma=2146 sigma/e=35.7667 angenommen=3509
+suche q=11 r=4 e=110 start=mds seed=1: bester Zielwert=4400 e=110 sigma=4400 sigma/e=40.0000 angenommen=5413
+suche q=11 r=4 e=90 start=mds seed=1: bester Zielwert=3722 e=90 sigma=3722 sigma/e=41.3556 angenommen=3461
+suche q=11 r=4 e=90 start=voll seed=1: bester Zielwert=3879 e=90 sigma=3879 sigma/e=43.1000 angenommen=2823
+suche q=7 r=5 e=21 start=mds seed=1: bester Zielwert=1292 e=21 sigma=1292 sigma/e=61.5238 angenommen=33226
+suche q=7 r=5 e=42 start=mds seed=1: bester Zielwert=2595 e=42 sigma=2595 sigma/e=61.7857 angenommen=25193
+suche q=7 r=5 e=84 start=mds seed=1: bester Zielwert=4979 e=84 sigma=4979 sigma/e=59.2738 angenommen=19727
+tau_suche fertig
+t_schnitte q=4 fertig

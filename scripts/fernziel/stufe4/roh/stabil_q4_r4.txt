@@ -1,0 +1,13 @@
+# stabil.py q=4 r=4: 8 Transversalen (Aufzaehlung vollstaendig), davon additiv abgeschlossene Nebenklassen: 8
+# t | min e mit tau >= t | Status | untere Schranke | tau(S) | sigma | sigma/e | sigma/(e+tau) [Satz 5: <= 24]
+1 | 4 | OPTIMAL | 4 | 2 | 80 | 20.000 | 13.333
+2 | 4 | OPTIMAL | 4 | 2 | 80 | 20.000 | 13.333
+3 | 6 | FEASIBLE | 5 | 4 | 124 | 20.667 | 12.400
+4 | 6 | FEASIBLE | 5 | 4 | 120 | 20.000 | 12.000
+5 | 6 | FEASIBLE | 5 | 8 | 132 | 22.000 | 9.429
+6 | 6 | FEASIBLE | 5 | 6 | 120 | 20.000 | 10.000
+7 | 6 | FEASIBLE | 5 | 8 | 132 | 22.000 | 9.429
+8 | 6 | FEASIBLE | 5 | 8 | 132 | 22.000 | 9.429
+9 | 8 | FEASIBLE | 5 | 9 | 142 | 17.750 | 8.353
+10 | 8 | FEASIBLE | 6 | 10 | 160 | 20.000 | 8.889
+11 | - | INFEASIBLE

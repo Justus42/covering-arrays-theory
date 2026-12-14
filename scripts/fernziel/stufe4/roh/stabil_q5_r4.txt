@@ -1,0 +1,23 @@
+# stabil.py q=5 r=4: 30 Transversalen (Aufzaehlung vollstaendig), davon additiv abgeschlossene Nebenklassen: 30
+# t | min e mit tau >= t | Status | untere Schranke | tau(S) | sigma | sigma/e | sigma/(e+tau) [Satz 5: <= 28]
+1 | 5 | FEASIBLE | 3 | 1 | 111 | 22.200 | 18.500
+2 | 6 | FEASIBLE | 3 | 2 | 137 | 22.833 | 17.125
+3 | 6 | FEASIBLE | 3 | 5 | 128 | 21.333 | 11.636
+4 | 6 | FEASIBLE | 2 | 5 | 128 | 21.333 | 11.636
+5 | 6 | FEASIBLE | 2 | 5 | 128 | 21.333 | 11.636
+6 | 7 | FEASIBLE | 3 | 6 | 172 | 24.571 | 13.231
+7 | 8 | FEASIBLE | 2 | 7 | 177 | 22.125 | 11.800
+8 | 8 | FEASIBLE | 3 | 9 | 169 | 21.125 | 9.941
+9 | 8 | FEASIBLE | 2 | 10 | 179 | 22.375 | 9.944
+10 | 8 | FEASIBLE | 1 | 10 | 186 | 23.250 | 10.333
+11 | 8 | FEASIBLE | 1 | 12 | 194 | 24.250 | 9.700
+12 | 8 | FEASIBLE | 2 | 12 | 194 | 24.250 | 9.700
+13 | 9 | FEASIBLE | 2 | 13 | 221 | 24.556 | 10.045
+14 | 11 | FEASIBLE | 2 | 14 | 230 | 20.909 | 9.200
+15 | 12 | FEASIBLE | 3 | 15 | 262 | 21.833 | 9.704
+16 | 15 | FEASIBLE | 3 | 16 | 302 | 20.133 | 9.742
+17 | - | UNKNOWN
+18 | - | UNKNOWN
+19 | - | UNKNOWN
+20 | - | UNKNOWN
+21 | - | INFEASIBLE
