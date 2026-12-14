@@ -417,3 +417,22 @@ Registerrunde: PR #392 (Claude Code, Sonnet), Kurzabnahme ohne Beanstandung. STA
 | 131 | Schichtform (ZT-R-5) | B |
 | 132 | Satz FL in reparierter Fassung (Positivteil, Fall `e = q`) (ZT-R-6) | B |
 | 133 | Lemma U mit Reichweite (ZT-R-7) | B |
+
+## Nachtrag 26, 14.12. 11:50 (Kriterium B mit allen Kernen, Fable in Claude Code)
+
+Lieferung: [Kriterium B](claude/R3_TQ_KRITERIUM_B_FABLE.md), PR #395. Kurzabnahme durch Lesen der Ergebnistabelle und von §§5–6. Alles C, Gegenlese an ChatGPT.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 134 | Satz 1: Jede zulässige beobachtete Familie enthält eine kurze Schicht mit `s ≤ 3Cb/q²` und `≥ (q/2 − 36C)b` Löchern. KV-H ⇒ Kriterien A, B, (4); jedes Gegenmodell zu B enthält ein Gegenbeispiel zu KV-H | C |
+| 135 | Satz 2 (Leiter): Gemeinsame Zählbilanzen über `g` Schichten sind Summen der schichtweisen Bilanzen; der Schlupf `C/2` bleibt | C |
+| 136 | Satz 3: `max_o τ_o(R) ≤ Λ(R) ≤ max_o (m_o(c) + m_o(c′)) ≤ s_c + s_{c′}` | C |
+| 137 | Satz 4 (Kern und Naben): Die von Lemma N erzwungene Kollisionsmasse kann ganz außerhalb der Kerne liegen. Über Dreiecke erzwungen ist höchstens `Λ(R) ≥ (s_c + s_{c′})/(q−1)` | C |
+| 138 | Satz 5: Die Kerne ohne `μ` Punkte bilden einen Code der Länge `q+2` mit Mindestabstand 3, also `μ + (2q+1)d ≥ q^q − A_q(q+2, 3)` | C |
+| 139 | Lemma 5a: `A_q(q+2, 3) ≤ q^{q+1}/(q+1)` | C |
+| 140 | Nabenlage gemessen: An `CA(328;4,6,4)` und `CA(4250;5,7,5)` ist jeder Zweifarbkern exakt bipartit (`Λ(R) = 0`) | Messung (kleine `q`, kein Fenster) |
+| — | Vermutung K: `q^q − A_q(q+2,3) = ω(q^{q−1})` | offen |
+
+**Wichtigster Befund.** Kriterium B misst nur Kollisionen zwischen Kernpunkten. Die erzwungene Masse kann vollständig auf den Naben liegen, und an den echten Arrays für `q = 4, 5` tut sie das auch. In der jetzigen Form trägt die Lochschnitt-Linie über `Λ(R)` daher nicht.
+
+**Korrektur zum Abschlussbericht der Sitzung.** Dort hieß es, aus Vermutung K folge Lemma Z. Der Bericht selbst (§5, Ergebnistabelle) sagt richtig: K schließt nur die reine Nabenlage aus, nicht Lemma Z. Genauer: Aus K folgt mit Satz 5 `μ = ω(b)`, also eine unbeschränkt große Kollisionsmasse in den Kernen. Das ist genau der Hebel, der Kriterium B fehlt.
