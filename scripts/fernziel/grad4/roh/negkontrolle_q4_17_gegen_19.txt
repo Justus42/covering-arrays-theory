@@ -1,0 +1,11 @@
+q=4 mode=bin delta=17 maxw=None: 255 Paarklassen, 256 Zeilen je Block
+  Lokalisierung: 257 Zeilen (lokw=None)
+  1445 Momentbahnen (Groessen [1, 1, 5, 52, 1386]), 59 Gleichungen (0 wirkungslose weggelassen), PSD-Bloecke [257, 128, 128, 128, 128, 128, 257], Aufbau 99.4 s
+  SCS: 107902 Zeilen, 1445 Variablen, nnz 3000597, PSD [257, 128, 128, 128, 128, 128, 257]
+  status solved, t* = -0.00796469 (dual -0.00796468), 2700 Iter., 192.5 s
+q=4 mode=bin delta=19 maxw=None: 255 Paarklassen, 256 Zeilen je Block
+  Lokalisierung: 257 Zeilen (lokw=None)
+  1445 Momentbahnen (Groessen [1, 1, 5, 52, 1386]), 59 Gleichungen (0 wirkungslose weggelassen), PSD-Bloecke [257, 128, 128, 128, 128, 128, 257], Aufbau 98.1 s
+  Zertifikat: phi_0 = -1.068177e-02, Summe positiver Reste = 3.571e-01, max|phi_u| = 4.772e-02
+  EXAKT GEPRUEFT: NICHT zertifiziert; Schranke phi_0 + sum max(phi_u,0) = 3.463952e-01 (4.0 s)
+NEGATIVKONTROLLE BESTANDEN (Pruefung scheitert)

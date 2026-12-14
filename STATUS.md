@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-13. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-14. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` ab `q ≥ 48559` (Grenze 3,0108). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implikationen B, Aussagen offen). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): periodisch `F_q`-linear Rang 4–7 bewiesen (H, FT, Z7; B); rangunabhängig offen; Grad-2-SDP in `A_q` ≈ 2 × Nr. 78 ([Pseudo](docs/fernziel/claude/R3_TQ_PSEUDOLOESUNGEN_CLAUDECODE.md)); KV-L ([Übergabe](docs/UEBERGABE_R3R4_2026-12-13.md)). (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L, F; offen: Fenster, (R), nicht geradeneinfache Arrays.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` ab `q ≥ 48559` (Grenze 3,0108). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implikationen B, Aussagen offen). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): periodisch `F_q`-linear Rang 4–7 bewiesen (H, FT, Z7; B); rangunabh. offen; `A_q`: Grad 2 ≈ 2× Nr. 78, Grad 4 (0/1) `s_min(F₄)≥19` ([C](docs/fernziel/claude/R3_TQ_GRAD4_CLAUDECODE.md)); KV-L ([Übergabe](docs/UEBERGABE_R3R4_2026-12-13.md)). (ii) [Teilpermutationen](docs/ANSAETZE.md#teilpermutationen): Satz L, F; offen: Fenster, (R), nicht geradeneinfache Arrays.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen (2 durch `#150` entfallen) nur auf Nachfrage; `(6,27,25)`, Paket B, `v < q`: Ablage offen (ca-tools seit `#155` auf Zenodo).
 - `main` nur über PRs (seit 01.12. auch Codex)?

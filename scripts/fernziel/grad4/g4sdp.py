@@ -125,7 +125,7 @@ class Bau:
 
 
 class Modell:
-    def __init__(self, q, mode="bin", delta=0, maxw=None, log=print, norm_eq=False, lokw=None):
+    def __init__(self, q, mode="bin", delta=0, maxw=None, log=print, norm_eq=False, lokw=None, loksym=False):
         """mode: 'bin' (R), 'real' (P+), 'box' (P+ mit 0 <= x <= 1)."""
         self.q, self.mode = q, mode
         self.binary = mode == "bin"
@@ -215,16 +215,58 @@ class Modell:
         mj = np.where(J > 0, lokpts[np.maximum(J - 1, 0)], -1)
         ent = (I * dim + J)
 
+        dimL, entL = dim, ent
+        if loksym:
+            # Zeilen = Summen sum_{a in O} x_a ueber Bahnen O von Stab(l0) (Koordinatentausch, der {0, q}
+            # festlaesst, Skalare/Galois, Translation um v0): Gram-Matrix dieser Polynome, also psd-Bedingung
+            # auf dem invarianten Teilraum (gueltige Abschwaechung der vollen Lokalisierung).
+            gens = []
+            for (i, j) in [(0, q)] + [(i, i + 1) for i in range(1, q - 1)]:
+                P2 = L.P.copy(); P2[:, [i, j]] = P2[:, [j, i]]
+                gens.append(L.index(P2))
+            for mp in L.F.lin_maps():
+                gens.append(L.index(mp[L.P]))
+            l0_ = L.line0()
+            gens.append(L.padd[l0_[1]])
+            lab = np.arange(n)
+            while True:
+                old_lab = lab.copy()
+                for g in gens:
+                    lab = np.minimum(lab, lab[g])
+                    lab[g] = np.minimum(lab[g], lab)
+                lab = lab[lab]
+                if np.array_equal(lab, old_lab):
+                    break
+            assert lokw is None
+            _, olab = np.unique(lab, return_inverse=True)
+            nO = olab.max() + 1
+            red = np.concatenate([[0], olab + 1])          # Zeile i -> reduzierte Zeile
+            dimL = int(nO) + 1
+            entL = red[I] * dimL + red[J]
+            log(f"  Lokalisierung symmetrisiert: {dimL} Zeilen (Bahnen von Stab(l0))")
+
         def lok(name, terms):
             """terms: Liste (coef, Offsets) fuer g = sum coef x^Offsets."""
             rr, cc, vv = [], [], []
             for coef, offs in terms:
                 parts = [np.full((dim, dim), o) for o in offs] + [mi, mj]
                 T = tuples_union(parts, (dim, dim))
-                rr.append(ent.ravel())
-                cc.append(B.codes(T).ravel())
-                vv.append(np.full(dim * dim, float(coef)))
-            B.add("psd", name, dim, np.concatenate(rr), np.concatenate(cc), np.concatenate(vv))
+                c_ = B.codes(T).ravel()
+                r_ = entL.ravel()
+                if loksym:   # gleich verdichten (Speicher)
+                    o = np.lexsort((c_, r_))
+                    r_, c_ = r_[o], c_[o]
+                    new = np.ones(len(r_), dtype=bool)
+                    new[1:] = (r_[1:] != r_[:-1]) | (c_[1:] != c_[:-1])
+                    st = np.nonzero(new)[0]
+                    cnt = np.diff(np.append(st, len(r_)))
+                    r_, c_ = r_[st], c_[st]
+                    vv.append(cnt * float(coef))
+                else:
+                    vv.append(np.full(dim * dim, float(coef)))
+                rr.append(r_)
+                cc.append(c_)
+            B.add("psd", name, dimL, np.concatenate(rr), np.concatenate(cc), np.concatenate(vv))
 
         l0 = self.l0 = L.line0()
         lok("lok g (Gerade >= 1)", [(1, (s,)) for s in l0] + [(-1, ())])

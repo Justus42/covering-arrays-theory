@@ -1,0 +1,5 @@
+q=4 mode=bin delta=17.0 maxw=3: 90 Paarklassen, 91 Zeilen je Block
+  Lokalisierung: 92 Zeilen (lokw=3)
+  540 Momentbahnen (Groessen [1, 1, 5, 45, 488]), 4 Gleichungen (55 wirkungslose weggelassen), PSD-Bloecke [92, 59, 43, 47, 43, 47, 92], Aufbau 12.1 s
+  SCS: 14735 Zeilen, 540 Variablen, nnz 335180, PSD [92, 59, 43, 47, 43, 47, 92]
+  status solved, t* = 2.62344e-08 (dual 4.04617e-08), 28800 Iter., 148.8 s
