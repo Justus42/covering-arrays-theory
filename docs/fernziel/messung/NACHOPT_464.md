@@ -7,7 +7,7 @@
 > - **Eichung:** Dasselbe Verfahren kommt in diesem Bereich auch beim Colbourn-Array `CA(340; 4, 6, 4)` (CKRS) nicht auf 339 (bester Rest `unc = 1`). Ab Zufallsstart erreicht es 350 in 3 s, 340 aber nicht in 60 s. Die Wand der lokalen Suche liegt bei etwa 340, die 328 stammen aus Struktur.
 > - Nichts eingereicht, keine Meldung nach außen.
 
-- **Datum / Phase:** 10.12.2026, Fernziel (Messung Obergrenze `(4,6,4)`), Auftrag [`AUFTRAG_NACHOPT_464.md`](../AUFTRAG_NACHOPT_464.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/nachopt-464`, Basis `main @ 0ae3126`.
+- **Datum / Phase:** 10.12.2026, Fernziel (Messung Obergrenze `(4,6,4)`), Auftrag [`AUFTRAG_NACHOPT_464.md`](../auftraege/AUFTRAG_NACHOPT_464.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/nachopt-464`, Basis `main @ 0ae3126`.
 - **Lauf-ID:** `NACHOPT-464`. **Zielzelle:** `CA(N; 4, 6, 4)`, `N = 327, 326, …` (erreicht wurde keine Stufe).
 - **Modus / Algorithmus:** Nachoptimierung nach Nayeri–Colbourn–Konjevod: Zeile streichen (die mit den wenigsten allein gedeckten Tupeln, nach einer gescheiterten Stufe eine zufällige), dann Reparatur bei festem `N`. Vier Varianten der Reparatur, alle eigener Code:
   1. Tabu nach Nurmela ([`nopt.c`](../../../scripts/fernziel/nachopt464/nopt.c)): zufälliges ungedecktes Tupel, Kandidaten sind alle Zeilen, die in genau einer der `t` Spalten abweichen, bester nicht-tabu Zug (Tenure `L` je Eintrag, Aspiration), Gleichstand zufällig.

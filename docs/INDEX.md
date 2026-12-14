@@ -32,6 +32,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`REDUNDANZ_T3.md`](REDUNDANZ_T3.md) | aktuell |
 | [`RICHTUNGSMENGEN.md`](RICHTUNGSMENGEN.md) | aktuell |
 | [`RUN_LOG.md`](RUN_LOG.md) | aktuell |
+| [`RUN_LOG_ARCHIV_BIS_2026-12-12.md`](RUN_LOG_ARCHIV_BIS_2026-12-12.md) | abgeschlossen (Läufe 29.11.–12.12.2026, aus `RUN_LOG.md` verschoben am 14.12.) |
 | [`STAGING_PHASE7_37.md`](STAGING_PHASE7_37.md) | abgeschlossen (Paket #91) |
 | [`STAGING_REVIEW_PR34.md`](STAGING_REVIEW_PR34.md) | abgeschlossen |
 | [`T4_MINUS3Q2_ANALYSIS.md`](T4_MINUS3Q2_ANALYSIS.md) | abgeschlossen |
@@ -50,7 +51,8 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`UEBERGABE_OPUS_CHAT_2026-12-03.md`](UEBERGABE_OPUS_CHAT_2026-12-03.md) | aktuell: Übergabe Prüfer-/Orchestrator-Chat (Regeln, offene Fäden, Sonntagsliste) |
 | [`UEBERGABE_R3R4_2026-12-11.md`](UEBERGABE_R3R4_2026-12-11.md) | aktuell: Übergabe Orchestrator-Chat R3/R4 (Stand Lemma Z, Korang, Hauptsatz, nächste Schritte) |
 | [`UEBERGABE_R3R4_2026-12-13.md`](UEBERGABE_R3R4_2026-12-13.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14.md` (§0 und §3 gelten weiter): Übergabe R3/R4, Stand Z-T (Nr. 60–98) |
-| [`UEBERGABE_R3R4_2026-12-14.md`](UEBERGABE_R3R4_2026-12-14.md) | aktuell: Übergabe R3/R4, Linien Z-T, Lochschnitt, Starrheit (Nr. 99–126), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-13.md`) |
+| [`UEBERGABE_R3R4_2026-12-14.md`](UEBERGABE_R3R4_2026-12-14.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14b.md` (§0 gilt weiter): Übergabe R3/R4, Linien Z-T, Lochschnitt, Starrheit (Nr. 99–126) |
+| [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md) | aktuell: Übergabe R3/R4, Linien Z-T, Lochschnitt, Schubfach-Hierarchie, Packung/Kugel (Nr. 134–170), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-14.md`) |
 | [`phase1_dzoba_audit.md`](phase1_dzoba_audit.md) | abgeschlossen |
 
 ## `docs/phase8/`
@@ -100,23 +102,23 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 
 | Dokument | Status |
 |---|---|
-| [`AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md`](fernziel/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) | aktuell (Bestandsaufnahme R3/R4) |
-| [`AUFTRAG_CHATGPT_F3_KERN.md`](fernziel/AUFTRAG_CHATGPT_F3_KERN.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_F4A.md`](fernziel/AUFTRAG_CHATGPT_F4A.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md`](fernziel/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_KERN_DICHTE.md`](fernziel/AUFTRAG_CHATGPT_KERN_DICHTE.md) | abgeschlossen |
-| [`AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md`](fernziel/AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md) | abgeschlossen |
-| [`AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md`](fernziel/AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_GERADENEINFACH.md`](fernziel/AUFTRAG_FABLE_GERADENEINFACH.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_KERN_BELEGUNG.md`](fernziel/AUFTRAG_FABLE_KERN_BELEGUNG.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_N0_MECHANISMUS.md`](fernziel/AUFTRAG_FABLE_N0_MECHANISMUS.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_TEILPERM_GLOBAL.md`](fernziel/AUFTRAG_FABLE_TEILPERM_GLOBAL.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_TEILPERM_ROBUST.md`](fernziel/AUFTRAG_FABLE_TEILPERM_ROBUST.md) | abgeschlossen |
-| [`AUFTRAG_FABLE_UNTER_R.md`](fernziel/AUFTRAG_FABLE_UNTER_R.md) | überholt durch die [Messung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) (Entwurf, nicht abgeschickt) |
+| [`AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md`](fernziel/auftraege/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) | aktuell (Bestandsaufnahme R3/R4) |
+| [`AUFTRAG_CHATGPT_F3_KERN.md`](fernziel/auftraege/AUFTRAG_CHATGPT_F3_KERN.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_F4A.md`](fernziel/auftraege/AUFTRAG_CHATGPT_F4A.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_GERADENEINFACH.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_KERN_BELEGUNG.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_N0_MECHANISMUS.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md`](fernziel/auftraege/AUFTRAG_CHATGPT_GEGENLESE_TEILPERM_ROBUST.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_KERN_DICHTE.md`](fernziel/auftraege/AUFTRAG_CHATGPT_KERN_DICHTE.md) | abgeschlossen |
+| [`AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md`](fernziel/auftraege/AUFTRAG_CHATGPT_LEMMA_E_MESSUNG.md) | abgeschlossen |
+| [`AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md`](fernziel/auftraege/AUFTRAG_CODEX_EINPFLEGEN_TEILPERM.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_GERADENEINFACH.md`](fernziel/auftraege/AUFTRAG_FABLE_GERADENEINFACH.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_KERN_BELEGUNG.md`](fernziel/auftraege/AUFTRAG_FABLE_KERN_BELEGUNG.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_N0_MECHANISMUS.md`](fernziel/auftraege/AUFTRAG_FABLE_N0_MECHANISMUS.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_TEILPERM_GLOBAL.md`](fernziel/auftraege/AUFTRAG_FABLE_TEILPERM_GLOBAL.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_TEILPERM_ROBUST.md`](fernziel/auftraege/AUFTRAG_FABLE_TEILPERM_ROBUST.md) | abgeschlossen |
+| [`AUFTRAG_FABLE_UNTER_R.md`](fernziel/auftraege/AUFTRAG_FABLE_UNTER_R.md) | überholt durch die [Messung](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) (Entwurf, nicht abgeschickt) |
 | [`R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_TEILPERM_KETTE_CLAUDE.md) | aktuell (verbindliche Abnahme) |
 | [`R3_TQ_F3_KERN_CHATGPT.md`](fernziel/R3_TQ_F3_KERN_CHATGPT.md) | abgeschlossen (F3; Zweitprüfung offen) |
 | [`R3_TQ_F4A_CHATGPT.md`](fernziel/R3_TQ_F4A_CHATGPT.md) | abgeschlossen (F4-A; Zweitprüfung offen) |
@@ -134,3 +136,12 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`claude/R3_TQ_N0_MECHANISMUS_FABLE.md`](fernziel/claude/R3_TQ_N0_MECHANISMUS_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_ROBUST_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_ROBUST_FABLE.md) | abgeschlossen |
+
+## `docs/fernziel/` – Ablage und Abnahme R3/R4 (ab 14.12.2026)
+
+| Dokument | Status |
+|---|---|
+| [`fernziel/auftraege/`](fernziel/auftraege/README.md) | Ordner: alle Aufträge `AUFTRAG_*.md` (seit 14.12., vorher direkt in `docs/fernziel/`); Übersicht in `README.md` |
+| [`fernziel/auftraege/README.md`](fernziel/auftraege/README.md) | aktuell (eine Zeile je Auftrag: Datum, Empfänger, Ziel) |
+| [`fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md`](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) | abgeschlossen mit Nachtrag 38 (Urteile Nr. 58, 60–170) |
+| [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md) | aktuell (Fortsetzung ab Nachtrag 39; Zuordnung Nr. 1–170 → Nachtrag → Datei) |

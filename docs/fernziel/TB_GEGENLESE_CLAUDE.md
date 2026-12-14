@@ -1,6 +1,6 @@
 # Gegenlese Testballone TB-KERN und TB-SPEKTRAL (`docs/fernziel/TB_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026. Prüfer: Claude (Opus). Entwickler: ChatGPT (TB-KERN), Gemini (TB-SPEKTRAL). Auftrag: [`AUFTRAG_TESTBALLONE.md`](AUFTRAG_TESTBALLONE.md).
+- **Datum:** 04.12.2026. Prüfer: Claude (Opus). Entwickler: ChatGPT (TB-KERN), Gemini (TB-SPEKTRAL). Auftrag: [`AUFTRAG_TESTBALLONE.md`](auftraege/AUFTRAG_TESTBALLONE.md).
 - **Ergebnis:** TB-KERN (a) trägt, Belegart **B**; (b) Messung C, Stabilitätsweg geparkt. TB-SPEKTRAL negativ, kein Gewinn über R2-K.
 
 ## 1. TB-KERN ([`TB_KERN.md`](TB_KERN.md))

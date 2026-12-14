@@ -1,6 +1,6 @@
 # Abnahme: Auftrag G (Projektionsmengen-Kopplung M3P), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_PROJEKTION_CHATGPT.md`](R3_TQ_PROJEKTION_CHATGPT.md). Auftrag: [G](AUFTRAG_R3_TQ_PROJEKTION.md). Lesestand der Lieferung `65d6ed0`.
+- **Lieferung** (unverändert): [`R3_TQ_PROJEKTION_CHATGPT.md`](R3_TQ_PROJEKTION_CHATGPT.md). Auftrag: [G](auftraege/AUFTRAG_R3_TQ_PROJEKTION.md). Lesestand der Lieferung `65d6ed0`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_g_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_g_abnahme.py), Ausgabe [`ideen/r3r4_tq_g_abnahme.txt`](ideen/r3r4_tq_g_abnahme.txt). Die OOO-Bauart aus §2.2 ist neu implementiert. Der Code der Lieferung (§4.1) lief außerdem unverändert und gab den Rohoutput §4.2 zeichengleich wieder (2,5 s).
 

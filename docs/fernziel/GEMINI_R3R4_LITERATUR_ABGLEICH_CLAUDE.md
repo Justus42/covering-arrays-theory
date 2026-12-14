@@ -1,6 +1,6 @@
 # Abgleich des Gemini-Berichts P4 (`docs/fernziel/GEMINI_R3R4_LITERATUR_ABGLEICH_CLAUDE.md`)
 
-- **Datum:** 08.12.2026, Claude (Orchestrator R3/R4). Bericht: [`GEMINI_R3R4_LITERATUR_2026-12-08.pdf`](GEMINI_R3R4_LITERATUR_2026-12-08.pdf) (Gemini Deep Research, 22 Seiten), Auftrag: [`AUFTRAG_GEMINI_R3R4_LITERATUR.md`](AUFTRAG_GEMINI_R3R4_LITERATUR.md).
+- **Datum:** 08.12.2026, Claude (Orchestrator R3/R4). Bericht: [`GEMINI_R3R4_LITERATUR_2026-12-08.pdf`](GEMINI_R3R4_LITERATUR_2026-12-08.pdf) (Gemini Deep Research, 22 Seiten), Auftrag: [`AUFTRAG_GEMINI_R3R4_LITERATUR.md`](auftraege/AUFTRAG_GEMINI_R3R4_LITERATUR.md).
 - **Stand der Prüfung:** Bericht gelesen und gegen unsere Aussagen abgeglichen. **Keine Primärquelle selbst geöffnet** (ein Abruf von Jia 1996 scheiterte am Server). Alles Folgende ist „laut Gemini“, mit dem dort angegebenen Lesestand; vor Verwendung im Manuskript Primärprüfung.
 
 ## 1. Je Frage: Befund, Folge, Vorbehalt
@@ -13,7 +13,7 @@
 | 4 Polynommethode | Rédei, BBBS, Szőnyi, Szőnyi–Weiner zählen Schnittzahlen von Geraden als Nullstellenvielfachheiten; alle Anwendungen auf MDS-Codes brauchen lineare oder additive Struktur (Alderson–Bruen–Silverman 2007; Ball 2012; Ball–De Beule 2012; Ball–Gamboa–Lavrauw 2020). Für allgemeine nichtlineare Arrays der Stärke `t` mit `t + 2` Spalten nahe `t = q`: nichts gefunden. Kokkala–Krotov–Östergård 2015: bei `q = 8`, `t = 7`, `n = 9` gibt es drei nichtlineare perfekte MDS-Codes. | Bestätigt die Einschätzung zu C7 (Rédei–Stepanov): Die Brücke fehlt in der Literatur; die nichtlinearen Codes bei `q = 8` zeigen, dass Starrheit ohne gemeinsame Geometrie nicht zu erwarten ist. C7 bleibt Eingabe für P5 mit dem Zeugenfilter aus der Bewertung, Chance niedrig. | wie oben |
 
 ## 2. Nicht abgedeckt
-Vorarbeiten zu RS-RATIONAL und zur Klassengrenze (Augment OA, Ji–Li–Yin, Colbourn–Kéri–Rivas Soriano–Schlage-Puchta; rationale Funktionen und Kugelzerlegungen in der Codierungstheorie) waren nicht gefragt. Dafür: [`AUFTRAG_GEMINI_RS_VORARBEITEN.md`](AUFTRAG_GEMINI_RS_VORARBEITEN.md) (Entscheidung Justus 08.12., Nr. 4).
+Vorarbeiten zu RS-RATIONAL und zur Klassengrenze (Augment OA, Ji–Li–Yin, Colbourn–Kéri–Rivas Soriano–Schlage-Puchta; rationale Funktionen und Kugelzerlegungen in der Codierungstheorie) waren nicht gefragt. Dafür: [`AUFTRAG_GEMINI_RS_VORARBEITEN.md`](auftraege/AUFTRAG_GEMINI_RS_VORARBEITEN.md) (Entscheidung Justus 08.12., Nr. 4).
 
 ## 3. Korrekturen an eigenen Angaben
 - „Han–Kiselev“ in der Auftragsliste war falsch erinnert (Han–Offner).

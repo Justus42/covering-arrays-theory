@@ -1,6 +1,6 @@
 # Abnahme: Auftrag H-Nein (lokale Ankerfortpflanzung unter M3P), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_M3P_NEIN_CHATGPT.md`](R3_TQ_M3P_NEIN_CHATGPT.md). Auftrag: [H-Nein](AUFTRAG_R3_TQ_M3P_NEIN.md). Lesestand der Lieferung `a1184bd`.
+- **Lieferung** (unverändert): [`R3_TQ_M3P_NEIN_CHATGPT.md`](R3_TQ_M3P_NEIN_CHATGPT.md). Auftrag: [H-Nein](auftraege/AUFTRAG_R3_TQ_M3P_NEIN.md). Lesestand der Lieferung `a1184bd`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_h_nein_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_h_nein_abnahme.py), Ausgabe [`ideen/r3r4_tq_h_nein_abnahme.txt`](ideen/r3r4_tq_h_nein_abnahme.txt). Der Code der Lieferung (§4) lief unverändert; der Rohoutput ist zeichengleich.
 

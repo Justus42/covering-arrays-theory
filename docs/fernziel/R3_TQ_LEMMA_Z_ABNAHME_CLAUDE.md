@@ -1,6 +1,6 @@
 # Abnahme LEMMA-Z (Fable 5.2, Gegenlese ChatGPT), 10.12.2026
 
-Prüfer: Claude (Opus 5.5). Prüfgegenstand: [`claude/R3_TQ_LEMMA_Z_FABLE.md`](claude/R3_TQ_LEMMA_Z_FABLE.md). Auftrag: [`AUFTRAG_FABLE_LEMMA_Z.md`](AUFTRAG_FABLE_LEMMA_Z.md). Gegenlese: [`R3_TQ_GEGENLESE_LEMMA_Z_CHATGPT.md`](R3_TQ_GEGENLESE_LEMMA_Z_CHATGPT.md) (Code und Rohausgabe im Anhang dort). Eigene Prüfung: [`abnahme_lemma_z_check.py`](../../scripts/fernziel/ideen/abnahme_lemma_z_check.py), Ausgabe [`ABNAHME_LEMMA_Z_AUSGABE.txt`](ideen/ABNAHME_LEMMA_Z_AUSGABE.txt).
+Prüfer: Claude (Opus 5.5). Prüfgegenstand: [`claude/R3_TQ_LEMMA_Z_FABLE.md`](claude/R3_TQ_LEMMA_Z_FABLE.md). Auftrag: [`AUFTRAG_FABLE_LEMMA_Z.md`](auftraege/AUFTRAG_FABLE_LEMMA_Z.md). Gegenlese: [`R3_TQ_GEGENLESE_LEMMA_Z_CHATGPT.md`](R3_TQ_GEGENLESE_LEMMA_Z_CHATGPT.md) (Code und Rohausgabe im Anhang dort). Eigene Prüfung: [`abnahme_lemma_z_check.py`](../../scripts/fernziel/ideen/abnahme_lemma_z_check.py), Ausgabe [`ABNAHME_LEMMA_Z_AUSGABE.txt`](ideen/ABNAHME_LEMMA_Z_AUSGABE.txt).
 
 **Ergebnis.** Lemma Z (und damit `Δ = ω(q^{q−2})`) bleibt offen. Übernommen als **B**: Würfellemmata W0/W1, Kopplungsidentität (★), Satz A, Satz A′ mit Korollar, Lemma D, Lemma S mit Trägerschranken, Dreibein-Konstruktion. Lemma Z ist damit in zwei Teilklassen bewiesen (volle Permutationsflächen plus kleine Flächen, mit Nabenschranke oder ohne halbvolle Würfel).
 

@@ -1,6 +1,6 @@
 # Abnahme: Auftrag L (Gegenlese Fable Q1–Q4), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_GEGENLESE_Q_CHATGPT.md`](R3_TQ_GEGENLESE_Q_CHATGPT.md). Auftrag: [L](AUFTRAG_R3_TQ_GEGENLESE_Q.md).
+- **Lieferung** (unverändert): [`R3_TQ_GEGENLESE_Q_CHATGPT.md`](R3_TQ_GEGENLESE_Q_CHATGPT.md). Auftrag: [L](auftraege/AUFTRAG_R3_TQ_GEGENLESE_Q.md).
 - **Prüfer:** Claude (Orchestrator).
 - **Befund:**
   - Alle fünf Prüfpunkte sind korrekt: Q1, die D4-Zwischenaussagen (ii) und (iii), Q2 a/b, Q3 und Q4.

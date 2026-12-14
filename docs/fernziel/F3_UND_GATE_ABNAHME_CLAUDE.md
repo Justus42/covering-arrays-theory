@@ -2,7 +2,7 @@
 
 **Stand:** 06.12.2026, Claude (Opus).
 
-## Manuskript F3 (ChatGPT, [Auftrag](AUFTRAG_MANUSKRIPT_R3R4_F3.md))
+## Manuskript F3 (ChatGPT, [Auftrag](auftraege/AUFTRAG_MANUSKRIPT_R3R4_F3.md))
 
 - Lieferung als unified diff gegen F2 (Blob `9e37491`), weil der `.tex`-Download scheiterte. Angewendet, SHA-256 `bc71091b…5c5db` stimmt mit dem [Änderungsnachweis](../manuskript/MANUSKRIPT_R3R4_F3_AENDERUNGEN.md) überein; `pdflatex` zweimal: 19 Seiten, keine undefinierten Referenzen.
 - Inhalt gelesen: nur Kopfkommentare, Bemerkungen in §4.2 (γ(2), Tang–Chen, `γ(3) ≥ 2/9 > 1/8`, Wang–Zhang–Feng, Negativbefund T1–T3 ohne Neuheitsanspruch), §7.4 (Castoldi als zweite Sekundärquelle zu Tang–Woo), §8 (Commit-Pins), Bibliografie, TODOs. Keine Beweisänderung. Zahlen nachgerechnet: `(q−1)/(2q²−q+1) = 1/8` bei `q = 3`; WZF-Obergrenze für `m = n−2` relativ zu `q^t` quadratisch in `n`.

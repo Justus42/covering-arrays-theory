@@ -51,7 +51,7 @@ Stand: 09.12.2026, 15 Uhr. Verfasst von Claude (Opus) im Orchestrator-Chat R3/R4
 ## 3. Laufendes
 
 - **PR #315** (KORANG4-SUCHE, erster Durchgang) ist offen und noch nicht abgenommen. Gate 0 ist nur an der zu strengen Formulierung des Auftrags gescheitert; das Modell ist bestätigt. Laut Lieferung steht die Tabelle für `q = 4` bei 328. Das in der Abnahme gegen ca-tools `e788002` prüfen.
-- **Nachtrag** [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](fernziel/AUFTRAG_KORANG4_SUCHE_NACHTRAG.md): Er lockert Gate 0, enthält einen Warmstart-Lauf für die Lücke 28 bis 34, die Schwelle `q = 4` von 20 und danach die Suche. Er geht an Claude Code, sobald Justus diesen PR und #315 gemergt hat.
+- **Nachtrag** [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](fernziel/auftraege/AUFTRAG_KORANG4_SUCHE_NACHTRAG.md): Er lockert Gate 0, enthält einen Warmstart-Lauf für die Lücke 28 bis 34, die Schwelle `q = 4` von 20 und danach die Suche. Er geht an Claude Code, sobald Justus diesen PR und #315 gemergt hat.
 - Sonst ist kein Auftrag offen. Alle früheren Lieferungen sind abgenommen.
 
 ## 4. Erste Schritte im neuen Chat

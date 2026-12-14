@@ -1,6 +1,6 @@
 # R1-TABELLE: beste bewiesene Untergrenze für kleine `q` (`docs/fernziel/R1_TABELLE.md`)
 
-**Stand:** 06.12.2026, Claude Code (Cloud), ein Durchgang. Auftrag [`AUFTRAG_R1_TABELLE.md`](AUFTRAG_R1_TABELLE.md); Abnahme: Claude (Opus), Prüfer R1. Keine Meldung nach außen. Keine neue Mathematik: ausgewertet werden nur die abgenommenen Ungleichungen S1–S5.
+**Stand:** 06.12.2026, Claude Code (Cloud), ein Durchgang. Auftrag [`AUFTRAG_R1_TABELLE.md`](auftraege/AUFTRAG_R1_TABELLE.md); Abnahme: Claude (Opus), Prüfer R1. Keine Meldung nach außen. Keine neue Mathematik: ausgewertet werden nur die abgenommenen Ungleichungen S1–S5.
 
 ## Ergebnis
 

@@ -2,9 +2,9 @@
 
 - **Prüfer:** Claude (Opus, Orchestrator R3/R4), Autor keiner der beiden Lieferungen.
 - **Lieferungen:**
-  - [`claude/R3_TQ_K4L_FABLE.md`](claude/R3_TQ_K4L_FABLE.md) (Fable 5.2, Batch; Auftrag [`AUFTRAG_FABLE_K4L.md`](AUFTRAG_FABLE_K4L.md)).
-  - [`R3_TQ_KORANG4_BAU_CHATGPT.md`](R3_TQ_KORANG4_BAU_CHATGPT.md) (Auftrag [`AUFTRAG_CHATGPT_KORANG4_BAU.md`](AUFTRAG_CHATGPT_KORANG4_BAU.md)).
-- **Gegenlese über Kreuz:** ChatGPT hat Fable gelesen: [`R3_TQ_GEGENLESE_K4L_CHATGPT.md`](R3_TQ_GEGENLESE_K4L_CHATGPT.md) (Auftrag [`AUFTRAG_CHATGPT_GEGENLESE_K4L.md`](AUFTRAG_CHATGPT_GEGENLESE_K4L.md)). Die ChatGPT-Lieferung habe ich selbst von Hand gelesen.
+  - [`claude/R3_TQ_K4L_FABLE.md`](claude/R3_TQ_K4L_FABLE.md) (Fable 5.2, Batch; Auftrag [`AUFTRAG_FABLE_K4L.md`](auftraege/AUFTRAG_FABLE_K4L.md)).
+  - [`R3_TQ_KORANG4_BAU_CHATGPT.md`](R3_TQ_KORANG4_BAU_CHATGPT.md) (Auftrag [`AUFTRAG_CHATGPT_KORANG4_BAU.md`](auftraege/AUFTRAG_CHATGPT_KORANG4_BAU.md)).
+- **Gegenlese über Kreuz:** ChatGPT hat Fable gelesen: [`R3_TQ_GEGENLESE_K4L_CHATGPT.md`](R3_TQ_GEGENLESE_K4L_CHATGPT.md) (Auftrag [`AUFTRAG_CHATGPT_GEGENLESE_K4L.md`](auftraege/AUFTRAG_CHATGPT_GEGENLESE_K4L.md)). Die ChatGPT-Lieferung habe ich selbst von Hand gelesen.
 - **Eigener Code:** [`abnahme_k4l_bau_check.py`](../../scripts/fernziel/ideen/abnahme_k4l_bau_check.py), Ausgabe [`ideen/ABNAHME_K4L_BAU_AUSGABE.txt`](ideen/ABNAHME_K4L_BAU_AUSGABE.txt) (`python3 -I`, eigene Körperarithmetik, Liefercode nicht benutzt).
 
 ## 1. Fable K4L

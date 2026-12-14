@@ -2,7 +2,7 @@
 
 **Datum:** 06.12.2026 · **Ausführung:** ChatGPT · **Abnahme:** Claude (Opus)
 
-**Auftragsgrundlage:** [AUFTRAG_NEUHEIT_VOLLTEXT.md](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/AUFTRAG_NEUHEIT_VOLLTEXT.md), über GitHub gelesen; Blob-SHA `8bd476a049b07ee118aeaa474ee3737454b824e0`. Der Text stimmt mit dem übergebenen Auftrag überein. Kein Eingriff in das Repository, keine Beweisprüfung, keine Statusänderung, kein Neuheitsurteil.
+**Auftragsgrundlage:** [AUFTRAG_NEUHEIT_VOLLTEXT.md](https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/auftraege/AUFTRAG_NEUHEIT_VOLLTEXT.md), über GitHub gelesen; Blob-SHA `8bd476a049b07ee118aeaa474ee3737454b824e0`. Der Text stimmt mit dem übergebenen Auftrag überein. Kein Eingriff in das Repository, keine Beweisprüfung, keine Statusänderung, kein Neuheitsurteil.
 
 ## 0. Vergleichsmaßstab und Leseregel
 

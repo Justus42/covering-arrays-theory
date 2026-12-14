@@ -1,6 +1,6 @@
 # Abnahme: Kopplung schwerer Flächen (ChatGPT, 08.12.2026)
 
-- **Lieferung:** [`R3_TQ_KOPPLUNG_CHATGPT.md`](R3_TQ_KOPPLUNG_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_KOPPLUNG.md`](AUFTRAG_R3_TQ_KOPPLUNG.md).
+- **Lieferung:** [`R3_TQ_KOPPLUNG_CHATGPT.md`](R3_TQ_KOPPLUNG_CHATGPT.md), unverändert. Auftrag: [`AUFTRAG_R3_TQ_KOPPLUNG.md`](auftraege/AUFTRAG_R3_TQ_KOPPLUNG.md).
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft. Rechnung: Ausgabe [`ideen/r3r4_tq_kopplung.txt`](ideen/r3r4_tq_kopplung.txt). Der Code ist dort nicht abgelegt, sondern in der Sitzung gelaufen: Zählung je Orientierung an den ca-tools-Arrays `(4,6,4)` mit 340 Zeilen und `(5,7,5)` mit 4250.
 
 ## Zwei Fehler im Auftrag (Claude)

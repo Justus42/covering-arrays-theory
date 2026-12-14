@@ -1,6 +1,6 @@
 # Abnahme LEAN-SATZ-D Stufe 0 (`docs/fernziel/LEAN_SATZ_D_STUFE0_ABNAHME_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus). Gegenstand: `Justus42/open-conjecture-targets` PR #72 (Branch `claude/kind-wozniak-9bhgux`, Commit `c79e5ab`), `ziele/can-464/versuche/lean-satz-d-bauplan.md`, SHA-256 `2e7977e6…5713` (nachgerechnet). Auftrag [`AUFTRAG_LEAN_SATZ_D.md`](AUFTRAG_LEAN_SATZ_D.md).
+**Stand:** 07.12.2026, Claude (Opus). Gegenstand: `Justus42/open-conjecture-targets` PR #72 (Branch `claude/kind-wozniak-9bhgux`, Commit `c79e5ab`), `ziele/can-464/versuche/lean-satz-d-bauplan.md`, SHA-256 `2e7977e6…5713` (nachgerechnet). Auftrag [`AUFTRAG_LEAN_SATZ_D.md`](auftraege/AUFTRAG_LEAN_SATZ_D.md).
 
 **Urteil: Bauplan trägt, Stufe 1 freigeben (Option A).**
 

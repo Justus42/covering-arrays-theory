@@ -1,8 +1,8 @@
 # Abnahme: Fable MU-OQ (`μ(q) = o(q)`?) — 09.12.2026
 
 - **Prüfer:** Claude (Opus, Orchestrator R3/R4), nicht Autor.
-- **Lieferung:** [`claude/R3_TQ_MU_OQ_FABLE.md`](claude/R3_TQ_MU_OQ_FABLE.md) (Fable 5.2, Batch). Auftrag: [`AUFTRAG_FABLE_MU_OQ.md`](AUFTRAG_FABLE_MU_OQ.md).
-- **Gegenlese:** ChatGPT, [`R3_TQ_GEGENLESE_MU_OQ_CHATGPT.md`](R3_TQ_GEGENLESE_MU_OQ_CHATGPT.md) mit Code und Rohausgabe (Anhänge A, B; acht Zeugen direkt geprüft, Bögen in `PG(3,q)` bis `q = 9` erschöpfend). Auftrag: [`AUFTRAG_CHATGPT_GEGENLESE_MU_OQ.md`](AUFTRAG_CHATGPT_GEGENLESE_MU_OQ.md).
+- **Lieferung:** [`claude/R3_TQ_MU_OQ_FABLE.md`](claude/R3_TQ_MU_OQ_FABLE.md) (Fable 5.2, Batch). Auftrag: [`AUFTRAG_FABLE_MU_OQ.md`](auftraege/AUFTRAG_FABLE_MU_OQ.md).
+- **Gegenlese:** ChatGPT, [`R3_TQ_GEGENLESE_MU_OQ_CHATGPT.md`](R3_TQ_GEGENLESE_MU_OQ_CHATGPT.md) mit Code und Rohausgabe (Anhänge A, B; acht Zeugen direkt geprüft, Bögen in `PG(3,q)` bis `q = 9` erschöpfend). Auftrag: [`AUFTRAG_CHATGPT_GEGENLESE_MU_OQ.md`](auftraege/AUFTRAG_CHATGPT_GEGENLESE_MU_OQ.md).
 - **Eigene Prüfung:** Satz Ü Schritt 2 (Fall `m > q`), die Inzidenzbilanz für beliebige Arrays und die Zahlen 19 und 228 von Hand nachgerechnet; Bogenfreiheit `q ≤ 8` mit eigenem Code bereits in der [STERN-BAU-Abnahme](R3_TQ_STERN_BAU_ABNAHME_CLAUDE.md).
 
 ## Urteil

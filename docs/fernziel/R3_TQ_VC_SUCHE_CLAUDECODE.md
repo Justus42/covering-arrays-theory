@@ -1,6 +1,6 @@
 # Gegenmodell-Suche zur Packungs-Stabilität: `vc/e` über 2 in linearen Hüllen
 
-**Auftrag:** [`AUFTRAG_CLAUDECODE_VC_GEGENMODELL.md`](AUFTRAG_CLAUDECODE_VC_GEGENMODELL.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/vc-suche`. Code und unveränderte Rohausgaben: [`scripts/fernziel/vc_suche/`](../../scripts/fernziel/vc_suche/). Keine Bridge-Anfragen. Definitionen wie [Stufe 4](claude/R3_TQ_STUFE4_FABLE.md) §0: `L = {x ∈ F_q^r : Σx_i = 0}`, Überdeckung `S` trifft jede 2-Fläche, `e = |S| − q^{r−2}`, `vc(S) = |S| − α(S)`.
+**Auftrag:** [`AUFTRAG_CLAUDECODE_VC_GEGENMODELL.md`](auftraege/AUFTRAG_CLAUDECODE_VC_GEGENMODELL.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/vc-suche`. Code und unveränderte Rohausgaben: [`scripts/fernziel/vc_suche/`](../../scripts/fernziel/vc_suche/). Keine Bridge-Anfragen. Definitionen wie [Stufe 4](claude/R3_TQ_STUFE4_FABLE.md) §0: `L = {x ∈ F_q^r : Σx_i = 0}`, Überdeckung `S` trifft jede 2-Fläche, `e = |S| − q^{r−2}`, `vc(S) = |S| − α(S)`.
 
 **Status:** Rechnungen (lokale Suche, CP-SAT, unabhängiger Prüfer) und zwei kurze Handbeweise. Nicht gegengelesen.
 

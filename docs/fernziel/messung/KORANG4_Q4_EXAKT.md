@@ -6,7 +6,7 @@
 > - Punkt 1 (`q = 3`: FB1 optimal 11, FA optimal 12) und Punkt 3 (das 22er-`W` von FA ist zulässig) sind bestanden.
 > - Kein Treffer, kein Array erzeugt, nichts eingereicht.
 
-- **Datum / Phase:** 09.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_KORANG4_Q4_EXAKT.md`](../AUFTRAG_KORANG4_Q4_EXAKT.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-q4-exakt`, Basis `main @ 584134a`.
+- **Datum / Phase:** 09.12.2026, R3/R4, Korang-Leiter (`TQ-KORANG`). Auftrag: [`AUFTRAG_KORANG4_Q4_EXAKT.md`](../auftraege/AUFTRAG_KORANG4_Q4_EXAKT.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-q4-exakt`, Basis `main @ 584134a`.
 - **Lauf-ID:** `KORANG4-Q4-EXAKT`. **Zielzelle:** `CA(16·#W; 4, 6, 4)`, Frage `#W ≤ 20` (`N ≤ 320`, Tabelle 328, ca-tools @ `e788002`).
 - **Modus / Algorithmus:**
   - Modell wie in [`KORANG4_SUCHE.md`](KORANG4_SUCHE.md): `x_v ∈ {0,1}`, `v ∈ F_4^4`; je verschiedenem `U` und Nebenklasse eine Klausel `∨_{v ∈ F} x_v`; `x_0 = 1`.

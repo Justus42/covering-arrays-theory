@@ -27,7 +27,7 @@ Stand: Abend 10.12.2026. Verfasst von Claude (Opus 5.5) im Orchestrator-Chat R3/
 
 Werkzeuge W0/W1, Kopplungsidentität (★)/(★°), W2/W2′, Lemma K/K′, Satz I/I′. VIERWÜRFEL (ChatGPT) fand in `[q]⁴` keine lokale Hürde (`m = 2` maximal dicht möglich). Das Gradlemma `deg_i(G_p)·(m−1) ≤ q − 1` gilt global unter Typ 2 und liefert `k ≤ (q+2)(q−1)/(2(m−1))` in `𝔓_k`. C2 liefert `m ≤ (q+1)/2`; altes `m ≤ q/2` nur bis auf Randlage `m = (q+1)/2` bei ungeradem `q`.
 
-**Offen** bleiben (i) fast volle Flächen mit `δL ≥ 1` (lokaler Bruch, Konstruktion §1.5 FAST-VOLL), (ii) die Leere des Fensters, der Bereich unter (R) und nicht geradeneinfache Arrays, sowie (iii) die Schwelle `√q ≲ L < q/2` (hängt an `Σλ² ≤ max λ·Σλ`). In (ii) liegt der Engpass bei den Strukturtermen `Θ_part`, `Θ_D` in L\*. F1, F3 und F4-A sind B-r mit offener Zweitprüfung durch eine andere Modellfamilie. Lemma Bel ist S. Die [Messung an echten Arrays](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) für `q = 4, 5` führte von [UNTER-R](fernziel/AUFTRAG_FABLE_UNTER_R.md) (Entwurf, nicht abgeschickt) zu GERADENEINFACH.
+**Offen** bleiben (i) fast volle Flächen mit `δL ≥ 1` (lokaler Bruch, Konstruktion §1.5 FAST-VOLL), (ii) die Leere des Fensters, der Bereich unter (R) und nicht geradeneinfache Arrays, sowie (iii) die Schwelle `√q ≲ L < q/2` (hängt an `Σλ² ≤ max λ·Σλ`). In (ii) liegt der Engpass bei den Strukturtermen `Θ_part`, `Θ_D` in L\*. F1, F3 und F4-A sind B-r mit offener Zweitprüfung durch eine andere Modellfamilie. Lemma Bel ist S. Die [Messung an echten Arrays](fernziel/R3_TQ_LEMMA_E_MESSUNG_CHATGPT.md) für `q = 4, 5` führte von [UNTER-R](fernziel/auftraege/AUFTRAG_FABLE_UNTER_R.md) (Entwurf, nicht abgeschickt) zu GERADENEINFACH.
 
 ## 2. Korang-Leiter (`μ(q) = o(q)`?), ruht
 
@@ -45,7 +45,7 @@ Restmenge `M(Λ)`: Drei-Punkt-SDP exakt zertifiziert `M ≤ 11, 23, 32` (`q = 5,
 
 ## 5. Nächste Schritte (Vorschlag, Entscheidung Justus)
 
-1. [Bestandsaufnahme](fernziel/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) (ChatGPT) zu den offenen Fällen (i)–(iii) aus §1. Für (ii) an der Leere des Fensters aus Satz F und den Strukturtermen in L\* ansetzen. Zweitprüfungen für F1, F3 und F4-A vor einer Einreichung.
+1. [Bestandsaufnahme](fernziel/auftraege/AUFTRAG_CHATGPT_BESTANDSAUFNAHME.md) (ChatGPT) zu den offenen Fällen (i)–(iii) aus §1. Für (ii) an der Leere des Fensters aus Satz F und den Strukturtermen in L\* ansetzen. Zweitprüfungen für F1, F3 und F4-A vor einer Einreichung.
 2. Manuskript ab Sonntag: Abschnitte nach §3.
 3. Optional lokal: `m₃(3)`-Rest.
 

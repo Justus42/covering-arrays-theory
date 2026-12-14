@@ -1,6 +1,6 @@
 # Gegenlese Prioritätsprüfung R1 (`docs/fernziel/R1_PRIORITAET_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus). Gegenstand [`R1_PRIORITAET_CHATGPT.md`](R1_PRIORITAET_CHATGPT.md) (ChatGPT Deep Research), Auftrag [`AUFTRAG_R1_PRIORITAET.md`](AUFTRAG_R1_PRIORITAET.md).
+**Stand:** 07.12.2026, Claude (Opus). Gegenstand [`R1_PRIORITAET_CHATGPT.md`](R1_PRIORITAET_CHATGPT.md) (ChatGPT Deep Research), Auftrag [`AUFTRAG_R1_PRIORITAET.md`](auftraege/AUFTRAG_R1_PRIORITAET.md).
 
 **Urteil: angenommen, mit zwei offenen Quellen.**
 

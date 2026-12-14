@@ -1,6 +1,6 @@
 # Abnahme LEAN-K3-B (`docs/fernziel/K3_STUFE_B_LEAN_ABNAHME_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K3_STUFE_B.md`](AUFTRAG_LEAN_K3_STUFE_B.md); Ausführung Claude Code, `open-conjecture-targets` PR #67, Lauf 29 (Run 47689507529, Commit `3d4d3e4`) grün, 1 von 4 Runden.
+**Stand:** 06.12.2026, Claude (Opus). Auftrag [`AUFTRAG_LEAN_K3_STUFE_B.md`](auftraege/AUFTRAG_LEAN_K3_STUFE_B.md); Ausführung Claude Code, `open-conjecture-targets` PR #67, Lauf 29 (Run 47689507529, Commit `3d4d3e4`) grün, 1 von 4 Runden.
 
 | Prüfpunkt | Befund |
 |---|---|

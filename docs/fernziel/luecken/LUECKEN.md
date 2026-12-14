@@ -1,6 +1,6 @@
 # LUECKEN: Zellen mit kleinem Abstand zwischen Boden und bester Obergrenze (`docs/fernziel/luecken/LUECKEN.md`)
 
-**Stand:** 08.12.2026, Claude Code (Cloud), ein Durchgang nach [`AUFTRAG_LUECKEN.md`](../AUFTRAG_LUECKEN.md). Rechnung, Abgleich und Einordnung. Keine Suchläufe, keine SAT-Läufe, keine neuen Beweise, keine Meldung nach außen.
+**Stand:** 08.12.2026, Claude Code (Cloud), ein Durchgang nach [`AUFTRAG_LUECKEN.md`](../auftraege/AUFTRAG_LUECKEN.md). Rechnung, Abgleich und Einordnung. Keine Suchläufe, keine SAT-Läufe, keine neuen Beweise, keine Meldung nach außen.
 
 ## Ergebnis
 

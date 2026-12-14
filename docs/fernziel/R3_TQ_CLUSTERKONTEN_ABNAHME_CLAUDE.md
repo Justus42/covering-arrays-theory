@@ -1,6 +1,6 @@
 # Abnahme: Auftrag I (Cluster-Konten unter M3P), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_CLUSTERKONTEN_CHATGPT.md`](R3_TQ_CLUSTERKONTEN_CHATGPT.md). Auftrag: [I](AUFTRAG_R3_TQ_CLUSTERKONTEN.md). Lesestand der Lieferung `c9f657c`.
+- **Lieferung** (unverändert): [`R3_TQ_CLUSTERKONTEN_CHATGPT.md`](R3_TQ_CLUSTERKONTEN_CHATGPT.md). Auftrag: [I](auftraege/AUFTRAG_R3_TQ_CLUSTERKONTEN.md). Lesestand der Lieferung `c9f657c`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Prüfung:** Beide Codeblöcke der Lieferung liefen unverändert; der Rohoutput ist zeichengleich (3 s). Eigene Gegenrechnung von `κ*(q)` auf anderem Weg: Ich zähle über Träger `T` und nicht über Multimengen, die Summen über Wiederholungen ergänzt. Code: [`r3r4_tq_i_kappa.py`](../../scripts/fernziel/ideen/r3r4_tq_i_kappa.py), Ausgabe [`ideen/r3r4_tq_i_kappa.txt`](ideen/r3r4_tq_i_kappa.txt). Verteilung und `κ* = 4` stimmen für `q = 9` und `q = 15` überein.
 

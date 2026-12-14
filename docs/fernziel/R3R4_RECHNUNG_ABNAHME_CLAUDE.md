@@ -1,6 +1,6 @@
 # Abnahme R3R4-RECHNUNG (PR #247) (`docs/fernziel/R3R4_RECHNUNG_ABNAHME_CLAUDE.md`)
 
-- **Datum:** 08.12.2026. Abnehmer: Claude (Orchestrator R3/R4). Entwickler: Claude Code (Opus), Branch `claude/peaceful-einstein-2mlvu7`, Commit `03317c3`. Gegenstand: [`R3R4_RECHNUNG.md`](R3R4_RECHNUNG.md), Auftrag [`AUFTRAG_R3R4_RECHNUNG.md`](AUFTRAG_R3R4_RECHNUNG.md).
+- **Datum:** 08.12.2026. Abnehmer: Claude (Orchestrator R3/R4). Entwickler: Claude Code (Opus), Branch `claude/peaceful-einstein-2mlvu7`, Commit `03317c3`. Gegenstand: [`R3R4_RECHNUNG.md`](R3R4_RECHNUNG.md), Auftrag [`AUFTRAG_R3R4_RECHNUNG.md`](auftraege/AUFTRAG_R3R4_RECHNUNG.md).
 - **Verfahren:** Bericht gelesen; die drei tragenden Befunde mit eigenem Code nachgerechnet ([`r3r4_abnahme_247.py`](../../scripts/fernziel/ideen/r3r4_abnahme_247.py), Ausgabe [`ideen/r3r4_abnahme_247.txt`](ideen/r3r4_abnahme_247.txt), 2 s). Die DRAT-Beweise und die Gruppensuche selbst wurden nicht wiederholt.
 
 ## 1. Urteil: angenommen
@@ -33,7 +33,7 @@ K3 (Ramsey-Reduktion) und das Gruppenlemma sind von Claude formuliert und von Cl
 3. **Gruppen jenseits Ordnung 60, `q ≥ 8`** (heuristische Suche in `SL(2,5)`, `PSL(2,7)`, `AGL(1,q)` u. a.). Empfehlung: zurückstellen; die Frage, ob nicht abelsche Gruppen `q²/2` übertreffen können, gehört zuerst als Theoriefrage in P5.
 4. **P5 (Ideenauftrag `t = q`, alle `q`) jetzt starten**, mit den Befunden von heute als Eingabe (Klassengrenze 2, `p(3) = 5`, Literatur zu Polynommethode und Färbungen). Empfehlung: ja. Offen: in welchem Modell.
 
-**Entscheidung Justus (08.12.2026):** Nr. 1 ja ([`AUFTRAG_R3_K3_GEGENLESE.md`](AUFTRAG_R3_K3_GEGENLESE.md)); Nr. 2 nein; Nr. 3 zurückgestellt, als Theoriefrage in P5; Nr. 4 ja, Ausführung Claude Code ([`AUFTRAG_IDEEN_R3R4_FERN.md`](AUFTRAG_IDEEN_R3R4_FERN.md)).
+**Entscheidung Justus (08.12.2026):** Nr. 1 ja ([`AUFTRAG_R3_K3_GEGENLESE.md`](auftraege/AUFTRAG_R3_K3_GEGENLESE.md)); Nr. 2 nein; Nr. 3 zurückgestellt, als Theoriefrage in P5; Nr. 4 ja, Ausführung Claude Code ([`AUFTRAG_IDEEN_R3R4_FERN.md`](auftraege/AUFTRAG_IDEEN_R3R4_FERN.md)).
 
 ```
 HANDOVER

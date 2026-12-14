@@ -1,6 +1,6 @@
 # Abnahme R1-SATZ-C-SCHWELLE (`docs/fernziel/R1_SATZ_C_SCHWELLE_ABNAHME_CLAUDE.md`)
 
-**Stand:** 07.12.2026, Claude (Opus), Prüfer und Orchestrator R1. Gegenstand: PR #227 (Branch `claude/determined-keller-9itjo1`), Bericht [`R1_SATZ_C_SCHWELLE.md`](R1_SATZ_C_SCHWELLE.md), Auftrag [`AUFTRAG_R1_SATZ_C_SCHWELLE.md`](AUFTRAG_R1_SATZ_C_SCHWELLE.md).
+**Stand:** 07.12.2026, Claude (Opus), Prüfer und Orchestrator R1. Gegenstand: PR #227 (Branch `claude/determined-keller-9itjo1`), Bericht [`R1_SATZ_C_SCHWELLE.md`](R1_SATZ_C_SCHWELLE.md), Auftrag [`AUFTRAG_R1_SATZ_C_SCHWELLE.md`](auftraege/AUFTRAG_R1_SATZ_C_SCHWELLE.md).
 
 **Urteil: angenommen.** Die obere Schranke von Satz C, `d_𝓜(q) ≤ q⌈4√q⌉`, gilt für jedes ungerade `q ≥ 3`: für `q ≤ 10⁶+1` durch exakte Rechnung, darüber durch den analytischen Beweis im Manuskript. Die Belegart des endlichen Teils ist Rechnung mit drei Implementierungen; der Längen-unabhängige Teil (Zellmassen, Budgets) ist B.
 

@@ -1,7 +1,7 @@
 # Z-T robust: Ausreißer außerhalb der linearen Hülle (KV-L periodisch, Rang ≤ 7)
 
 - **Datum:** 13.12.2026
-- **Auftrag:** [`AUFTRAG_CLAUDECODE_ZT_ROBUST.md`](../AUFTRAG_CLAUDECODE_ZT_ROBUST.md)
+- **Auftrag:** [`AUFTRAG_CLAUDECODE_ZT_ROBUST.md`](../auftraege/AUFTRAG_CLAUDECODE_ZT_ROBUST.md)
 - **Bearbeitung:** Claude Code (Cloud-Sitzung), Branch `claude/zt-robust`
 - **Status:** eigener Beweisvorschlag. Gegenlese offen. Exakte Kontrollrechnung mit eigenem Code (§4).
 - **Lesebasis:**

@@ -1,6 +1,6 @@
 # LEAN-K3-MACHBARKEIT: Was kostet K3 in Lean? (`docs/fernziel/K3_LEAN_MACHBARKEIT.md`)
 
-- **Datum:** 06.12.2026, Claude Code. Auftrag [`AUFTRAG_LEAN_K3_MACHBARKEIT.md`](AUFTRAG_LEAN_K3_MACHBARKEIT.md), Stufe 0: nur Lesen. Kein Lean-Code, kein Beweisversuch, kein Prüfurteil über den Beweis hinaus der Befundliste (§5).
+- **Datum:** 06.12.2026, Claude Code. Auftrag [`AUFTRAG_LEAN_K3_MACHBARKEIT.md`](auftraege/AUFTRAG_LEAN_K3_MACHBARKEIT.md), Stufe 0: nur Lesen. Kein Lean-Code, kein Beweisversuch, kein Prüfurteil über den Beweis hinaus der Befundliste (§5).
 - **Gelesen:** [`R1_KOPPLUNG_SUPERLINEAR.md`](R1_KOPPLUNG_SUPERLINEAR.md) (ganz), [`R1_GEGENLESE_K_CLAUDE.md`](R1_GEGENLESE_K_CLAUDE.md), [`FERNZIEL.md`](FERNZIEL.md) Abschnitt R1; `open-conjecture-targets @ 0dbfcff`: `ziele/can-464/STATUS.md`, `lean/Can464/*.lean` (Umfang, Aufbau), Berichte `versuche/r5-02`, `r8-02` bis `r12-02`, `r16-02`, `lean-r3-ordnung.md`, `PROTOKOLL.md` §10. Mathlib-Namen nachgesehen in `mathlib4 @ 56a0058` (Tag `v4.35.0`, gleiche Version wie `lake-manifest.json` des Ziels).
 
 ## Ergebnis

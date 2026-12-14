@@ -1,6 +1,6 @@
 # IDEEN-FERN: Ideen, Zeugenfilter und Ausarbeitung zu R3/R4 (P5)
 
-**Datum:** 08.12.2026 · **Agent:** Claude Code · **Auftrag:** [`AUFTRAG_IDEEN_R3R4_FERN.md`](AUFTRAG_IDEEN_R3R4_FERN.md) · **Branch:** `claude/great-davinci-5qno3t`
+**Datum:** 08.12.2026 · **Agent:** Claude Code · **Auftrag:** [`AUFTRAG_IDEEN_R3R4_FERN.md`](auftraege/AUFTRAG_IDEEN_R3R4_FERN.md) · **Branch:** `claude/great-davinci-5qno3t`
 
 **Status:** alles **C** (eigene Rechnung oder eigener Beweis, von keinem fremden Modell gelesen) oder **D** (Heuristik); je Aussage vermerkt. Keine Neuheitsbehauptung, keine Literaturrecherche. Die Tafel [`FERNZIEL.md`](FERNZIEL.md) ist unverändert. Negativbefunde an kleinen Fällen gelten für diese Fälle.
 

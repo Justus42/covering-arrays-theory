@@ -1,6 +1,6 @@
 # UEBERGANG-TQ: Übergangszone `t = q`, `k = q + 2`
 
-- Datum 06.12.2026, ein Durchgang nach [`AUFTRAG_UEBERGANG_TQ.md`](AUFTRAG_UEBERGANG_TQ.md). Ausführung Claude Code; schwere Rechnungen an zwei Subagenten (Job R: Rang-Arrays, Job K: Kern-Fourier). Skripte unter `scripts/fernziel/uebergang/`, Ausgaben unter `docs/fernziel/uebergang/`.
+- Datum 06.12.2026, ein Durchgang nach [`AUFTRAG_UEBERGANG_TQ.md`](auftraege/AUFTRAG_UEBERGANG_TQ.md). Ausführung Claude Code; schwere Rechnungen an zwei Subagenten (Job R: Rang-Arrays, Job K: Kern-Fourier). Skripte unter `scripts/fernziel/uebergang/`, Ausgaben unter `docs/fernziel/uebergang/`.
 - **Ergebnis: kein tragfähiger Mechanismus**, weder (U) noch (O). Acht Ideen, keine besteht den Zeugenfilter. Ausgearbeitet wird keine; §3 enthält nur die Rechnungen, mit denen die Ideen ausscheiden (Status C, nicht gegengelesen).
 - Belegart: Herleitungen C; Rechnungen exakt (Bruchrechnung, vollständige Aufzählung) bzw. Stichprobe mit festem Seed; Rang-Arrays (`q = 3, 4, 5`) und ausgedünnte Rang-Arrays mit beiden Prüfern (`ca_verify`, `verify_independent.py`) bestanden, Negativkontrollen von beiden abgelehnt. Diese Arrays sind Zeugen, keine Kandidaten (alle über der Tabelle) und werden nicht in `results/` abgelegt. Keine Tabellensuche, kein SDP.
 

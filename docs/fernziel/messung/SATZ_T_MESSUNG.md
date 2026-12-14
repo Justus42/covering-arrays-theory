@@ -1,6 +1,6 @@
 # SATZ-T-MESSUNG: Satz T und M3-Konto an den besten Arrays der Diagonale (`docs/fernziel/messung/SATZ_T_MESSUNG.md`)
 
-- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`). Auftrag: [`AUFTRAG_SATZ_T_MESSUNG.md`](../AUFTRAG_SATZ_T_MESSUNG.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `ccr-bd88978a-pymo4c`, Basis `main @ 97e1266`.
+- **Datum / Phase:** 08.12.2026, R3/R4 (`t = q`, `k = q + 2`). Auftrag: [`AUFTRAG_SATZ_T_MESSUNG.md`](../auftraege/AUFTRAG_SATZ_T_MESSUNG.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `ccr-bd88978a-pymo4c`, Basis `main @ 97e1266`.
 - **Lauf-ID:** `SATZ-T-MESSUNG`. **Zielzellen:** `CA(340; 4, 6, 4)`, `CA(4250; 5, 7, 5)`, Kontrollfall `CA(33; 3, 5, 3)`.
 - **Modus:** Messung an vorhandenen Arrays. Keine Suche, keine neuen Beweise. Werkzeug: [`satz_t_messung.py`](../../../scripts/fernziel/messung/satz_t_messung.py) (eigener Code, nur `std`), Lauf über [`run_messung.sh`](../../../scripts/fernziel/messung/run_messung.sh). Keine Parameter außer `q`. Seed `20261208` nur für die Zufallsmengen in Gate 0.
 - **Hardware:** Intel Xeon @ 2,10 GHz, 4 Kerne (genutzt 1), 15 GiB; Python 3.13.18.

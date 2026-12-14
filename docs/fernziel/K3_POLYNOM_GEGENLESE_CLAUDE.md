@@ -1,6 +1,6 @@
 # Gegenlese K3-POLYNOM (ChatGPT) (`docs/fernziel/K3_POLYNOM_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug [`K3_POLYNOM_CHATGPT.md`](K3_POLYNOM_CHATGPT.md), Auftrag [`AUFTRAG_K3_POLYNOM.md`](AUFTRAG_K3_POLYNOM.md). Alle Schritte nachgerechnet.
+**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug [`K3_POLYNOM_CHATGPT.md`](K3_POLYNOM_CHATGPT.md), Auftrag [`AUFTRAG_K3_POLYNOM.md`](auftraege/AUFTRAG_K3_POLYNOM.md). Alle Schritte nachgerechnet.
 
 | Teil | Urteil |
 |---|---|

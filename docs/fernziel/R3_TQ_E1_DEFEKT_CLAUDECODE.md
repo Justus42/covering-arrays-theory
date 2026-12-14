@@ -1,6 +1,6 @@
 # Defektzentrum bei `e = 1`: der zweite Typ aus Lemma C existiert nicht (gerechnete `q`)
 
-**Auftrag:** [`AUFTRAG_CLAUDECODE_E1_DEFEKT.md`](AUFTRAG_CLAUDECODE_E1_DEFEKT.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/e1-defekt`. Code und unveränderte Rohausgaben: [`scripts/fernziel/e1_defekt/`](../../scripts/fernziel/e1_defekt/).
+**Auftrag:** [`AUFTRAG_CLAUDECODE_E1_DEFEKT.md`](auftraege/AUFTRAG_CLAUDECODE_E1_DEFEKT.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/e1-defekt`. Code und unveränderte Rohausgaben: [`scripts/fernziel/e1_defekt/`](../../scripts/fernziel/e1_defekt/).
 
 **Ergebnis.** In keinem der sieben Fälle `(5,4)`, `(7,4)`, `(7,5)`, `(8,4)`, `(9,4)`, `(7,6)`, `(8,5)` gibt es eine Überdeckung vom zweiten Typ. Jede Instanz ist UNSAT, und `drat-trim` hat jeden DRAT-Beweis mit `s VERIFIED` geprüft. Die Kontrollen verhalten sich wie verlangt: `q = 4` ist UNSAT, der erste Typ (`0 ∈ S`) ist in allen acht Kontrollfällen SAT, und jeder dieser Zeugen besteht die unabhängige Prüfung mit `vc = 1`. Einen Zeugen vom zweiten Typ gibt es nicht, also wurde auch kein `vc = C(r,2)` realisiert.
 

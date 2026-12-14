@@ -6,7 +6,7 @@
 > - **B (F0, `q = 5`):** Warmstart mit dem bekannten `W` (34) und 60 min ergibt den besten Wert **34** und die untere Schranke **28**. Die Lücke ist jetzt 28–34; die LP-Relaxation allein gibt 26.
 > - **Suche:** Kleinstes gefundenes `|W|` je `q`: 11 / 22 / 35 (34 aus B) / 74 / 94 / 588 bei `q = 3 / 4 / 5 / 7 / 8 / 9`. Nur `q = 3` ist optimal gelöst, alle anderen enden an der Zeitgrenze mit Gap.
 
-- **Datum / Phase:** 09.12.2026, R3/R4, Korang-Leiter. Nachtrag: [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](../AUFTRAG_KORANG4_SUCHE_NACHTRAG.md); Grundlage: [`AUFTRAG_KORANG4_SUCHE.md`](../AUFTRAG_KORANG4_SUCHE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-suche-run-elouqs`, Basis `main @ 7dc1880`.
+- **Datum / Phase:** 09.12.2026, R3/R4, Korang-Leiter. Nachtrag: [`AUFTRAG_KORANG4_SUCHE_NACHTRAG.md`](../auftraege/AUFTRAG_KORANG4_SUCHE_NACHTRAG.md); Grundlage: [`AUFTRAG_KORANG4_SUCHE.md`](../auftraege/AUFTRAG_KORANG4_SUCHE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-suche-run-elouqs`, Basis `main @ 7dc1880`.
 - **Lauf-ID:** `KORANG4-SUCHE-2`. **Zielzellen:** `CA(q^{q−2}·|W|; q, q+2, q)`, `q = 3, 4, 5, 7, 8, 9`.
 - **Modus / Algorithmus:**
   - Modell unverändert: dieselben Funktionen in `korang4_suche.py`, `korang4_gf.py` und `korang4_pruef.py`, ohne Diff seit `df5ad63` (#315).
@@ -188,7 +188,7 @@ python3 korang4_bericht.py out/korang4_2 out/korang4_2/korang4_ilp.csv
 > - Alle übrigen 41 Prüfungen von Gate 0 sind bestanden.
 > - Kein Rekordtreffer, kein Array erzeugt.
 
-- **Datum / Phase:** 09.12.2026, R3/R4 (`t = q`, `k = q + 2`), Korang-Leiter nach Satz K4 ([Abnahme](../R3_TQ_SPEKTRAL_KORANG_ABNAHME_CLAUDE.md)). Auftrag: [`AUFTRAG_KORANG4_SUCHE.md`](../AUFTRAG_KORANG4_SUCHE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-suche-run-elouqs`, Basis `main @ 4a06d65`.
+- **Datum / Phase:** 09.12.2026, R3/R4 (`t = q`, `k = q + 2`), Korang-Leiter nach Satz K4 ([Abnahme](../R3_TQ_SPEKTRAL_KORANG_ABNAHME_CLAUDE.md)). Auftrag: [`AUFTRAG_KORANG4_SUCHE.md`](../auftraege/AUFTRAG_KORANG4_SUCHE.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/korang4-suche-run-elouqs`, Basis `main @ 4a06d65`.
 - **Lauf-ID:** `KORANG4-SUCHE`. **Zielzellen:** `CA(q^{q−2}·|W|; q, q+2, q)` für `q = 3, 4, 5, 7, 8, 9`. Gerechnet wurde nur Gate 0, mit `q = 3` und `q = 5` (F0).
 - **Modus / Algorithmus:**
   - 0/1-ILP: eine Variable `x_w` je `w ∈ F_q^4`; je verschiedenem `U = ⟨λ_i, λ_j⟩` und je Nebenklasse `c + U` die Bedingung `Σ_{w ∈ c+U} x_w ≥ 1`; dazu `x_0 = 1`; minimiert wird `Σ x_w`.

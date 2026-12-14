@@ -1,6 +1,6 @@
 # BODEN-ABGLEICH: eigene Untergrenzen gegen ca-tools (`docs/fernziel/boden/BODEN_ABGLEICH.md`)
 
-**Stand:** 08.12.2026, Claude Code (Cloud), ein Durchgang nach [`AUFTRAG_BODEN_ABGLEICH.md`](../AUFTRAG_BODEN_ABGLEICH.md). Rechnung und Abgleich, **keine neuen Beweise**, keine Meldung nach außen.
+**Stand:** 08.12.2026, Claude Code (Cloud), ein Durchgang nach [`AUFTRAG_BODEN_ABGLEICH.md`](../auftraege/AUFTRAG_BODEN_ABGLEICH.md). Rechnung und Abgleich, **keine neuen Beweise**, keine Meldung nach außen.
 
 ## Ergebnis
 

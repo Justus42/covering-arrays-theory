@@ -1,6 +1,6 @@
 # Stern zu Kosten `q−1` in lateinischen Würfeln der Ordnung 6: existiert nicht
 
-**Auftrag:** [`AUFTRAG_STERN_Q6.md`](AUFTRAG_STERN_Q6.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/stern-q6`. Code und unveränderte Rohausgaben: [`scripts/fernziel/stern_q6/`](../../scripts/fernziel/stern_q6/).
+**Auftrag:** [`AUFTRAG_STERN_Q6.md`](auftraege/AUFTRAG_STERN_Q6.md), bearbeitet in Claude Code am 14.12.2026, Branch `claude/stern-q6`. Code und unveränderte Rohausgaben: [`scripts/fernziel/stern_q6/`](../../scripts/fernziel/stern_q6/).
 
 **Ergebnis (Teilfrage 1):** Es gibt **keinen** lateinischen Würfel der Ordnung `q = 6`, in dem ein 4-Flach einen Stern `F₁₂ ∪ F₁₃ ∪ F₁₄` enthält und nur den Überschuss `e_K = q−1 = 5` hat. Damit gilt das auch für jedes Kreuz: Nach Lemma K, Teil 1, erzwingt ein Kreuz mit `e_K = q−1` den Stern.
 

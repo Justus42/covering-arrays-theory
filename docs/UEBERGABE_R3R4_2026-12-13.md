@@ -1,6 +1,6 @@
 # Übergabe R3/R4 (`docs/UEBERGABE_R3R4_2026-12-13.md`)
 
-Stand: 13.12.2026. Übertragen von Claude Code nach [`fernziel/AUFTRAG_CLAUDECODE_REGISTER_12-13.md`](fernziel/AUFTRAG_CLAUDECODE_REGISTER_12-13.md). Reine Übertragung aus den Quellen, keine eigenen mathematischen Urteile.
+Stand: 13.12.2026. Übertragen von Claude Code nach [`fernziel/AUFTRAG_CLAUDECODE_REGISTER_12-13.md`](fernziel/auftraege/AUFTRAG_CLAUDECODE_REGISTER_12-13.md). Reine Übertragung aus den Quellen, keine eigenen mathematischen Urteile.
 
 - Nachfolger von [`UEBERGABE_R3R4_2026-12-11b.md`](UEBERGABE_R3R4_2026-12-11b.md). Dessen §0 gilt weiter (hier in §0 wiederholt und ergänzt), ebenso die dort genannten §0 der Übergaben vom 08.12., 09.12., 10.12. und 11.12. §1 Spiegelstrich „Offene Skizze Nr. 58“ und §2 vom 11.12. sind überholt (Nr. 58 leer, Nr. 60; Einpflegen Nr. 23–98 erledigt).
 - Alle Urteile Nr. 58, 60–98: [`fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md`](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) mit Nachtrag 1–12. Register: [`THEOREMS.md`](THEOREMS.md) §4, [`ANSAETZE.md`](ANSAETZE.md) `TQ-ZT`, [`fernziel/FERNZIEL.md`](fernziel/FERNZIEL.md) „Stabilitätssatz“.

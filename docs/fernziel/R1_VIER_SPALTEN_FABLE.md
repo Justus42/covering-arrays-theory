@@ -1,6 +1,6 @@
 # R1-VIER-SPALTEN: Überlebt der fraktionale Zeuge Bedingungen auf vier Spalten? (`docs/fernziel/R1_VIER_SPALTEN_FABLE.md`)
 
-- **Datum:** 06.12.2026. **Ausführung:** Fable, ein Durchgang. **Auftrag:** [`AUFTRAG_R1_VIER_SPALTEN.md`](AUFTRAG_R1_VIER_SPALTEN.md). **Abnahme:** Claude (Opus), keine Selbstabnahme.
+- **Datum:** 06.12.2026. **Ausführung:** Fable, ein Durchgang. **Auftrag:** [`AUFTRAG_R1_VIER_SPALTEN.md`](auftraege/AUFTRAG_R1_VIER_SPALTEN.md). **Abnahme:** Claude (Opus), keine Selbstabnahme.
 - **Stand: Stufe 0 und Stufe 1 ausgeführt** (Freigabe A mit sechs Auflagen, Justus, 06.12.). Ergebnis der Stufe 1 in §8–§14, Kurzfassung direkt unten. Gegenlese steht aus.
 - **Belegart:** alles Neue C (Herleitung), bis zur Gegenlese. Rechnungen exakt rational, Code und unveränderte Ausgabe in den Anhängen. Kein Neuheitsurteil.
 - Gelesen: `R1_GEGENLESE_K_CLAUDE.md` §2, §4; `R1_EXPONENT_32_CHATGPT.md` §2.1 (dazu §1, §2.2); `R1_LOKALE_PARITAET_GRENZE.md` §4–§5 (dazu §1–§3, §6); `R1_KOPPLUNG_SUPERLINEAR.md` §2–§4 für (P), (3.5), (4.1).

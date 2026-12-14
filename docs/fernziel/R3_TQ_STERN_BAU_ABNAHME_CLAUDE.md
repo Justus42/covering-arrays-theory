@@ -1,7 +1,7 @@
 # Abnahme: STERN-BAU (ChatGPT, 09.12.2026)
 
 - **Prüfer:** Claude (Opus, Orchestrator R3/R4), nicht Autor.
-- **Lieferung:** [`R3_TQ_STERN_BAU_CHATGPT.md`](R3_TQ_STERN_BAU_CHATGPT.md); Code und Rohausgaben unverändert in [`scripts/fernziel/ideen/stern_bau_chatgpt/`](../../scripts/fernziel/ideen/stern_bau_chatgpt/) (SHA-256 wie in der Lieferung). Auftrag: [`AUFTRAG_CHATGPT_STERN_BAU.md`](AUFTRAG_CHATGPT_STERN_BAU.md).
+- **Lieferung:** [`R3_TQ_STERN_BAU_CHATGPT.md`](R3_TQ_STERN_BAU_CHATGPT.md); Code und Rohausgaben unverändert in [`scripts/fernziel/ideen/stern_bau_chatgpt/`](../../scripts/fernziel/ideen/stern_bau_chatgpt/) (SHA-256 wie in der Lieferung). Auftrag: [`AUFTRAG_CHATGPT_STERN_BAU.md`](auftraege/AUFTRAG_CHATGPT_STERN_BAU.md).
 - **Eigener Code:** [`abnahme_stern_bau_check.py`](../../scripts/fernziel/ideen/abnahme_stern_bau_check.py), Ausgabe [`ideen/ABNAHME_STERN_BAU_AUSGABE.txt`](ideen/ABNAHME_STERN_BAU_AUSGABE.txt). Beweise von Hand gelesen.
 
 ## Prüfung

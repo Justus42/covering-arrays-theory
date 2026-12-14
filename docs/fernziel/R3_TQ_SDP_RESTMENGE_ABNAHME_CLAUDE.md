@@ -1,6 +1,6 @@
 # Abnahme SDP-RESTMENGE (Claude Code, PR #338), 10.12.2026
 
-Prüfer: Claude (Opus 5.5). Bericht: [`messung/SDP_RESTMENGE.md`](messung/SDP_RESTMENGE.md). Auftrag: [`AUFTRAG_SDP_RESTMENGE.md`](AUFTRAG_SDP_RESTMENGE.md). Eigene Prüfung: [`abnahme_sdp_restmenge_check.py`](../../scripts/fernziel/ideen/abnahme_sdp_restmenge_check.py), Ausgabe [`ABNAHME_SDP_RESTMENGE_AUSGABE.txt`](ideen/ABNAHME_SDP_RESTMENGE_AUSGABE.txt).
+Prüfer: Claude (Opus 5.5). Bericht: [`messung/SDP_RESTMENGE.md`](messung/SDP_RESTMENGE.md). Auftrag: [`AUFTRAG_SDP_RESTMENGE.md`](auftraege/AUFTRAG_SDP_RESTMENGE.md). Eigene Prüfung: [`abnahme_sdp_restmenge_check.py`](../../scripts/fernziel/ideen/abnahme_sdp_restmenge_check.py), Ausgabe [`ABNAHME_SDP_RESTMENGE_AUSGABE.txt`](ideen/ABNAHME_SDP_RESTMENGE_AUSGABE.txt).
 
 **Ergebnis.** Die Drei-Punkt-SDP sieht deutlich mehr als die Delsarte-LP; nach der Entscheidungsregel „trägt“ sie. Übernahme als **numerisch** (Werte) bzw. **C+** (Zertifikate mit Rundungsschranke, nicht exakt rational, nicht gegengelesen).
 

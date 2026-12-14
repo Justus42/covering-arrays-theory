@@ -1,6 +1,6 @@
 # Abnahme: Aufträge C (Iteration, Ordnung) und D (Konstante optimieren), ChatGPT 08.12.2026
 
-- **Lieferungen** (unverändert): [`R3_TQ_ITERATION_CHATGPT.md`](R3_TQ_ITERATION_CHATGPT.md) (C) und [`R3_TQ_KONSTANTE_OPT_CHATGPT.md`](R3_TQ_KONSTANTE_OPT_CHATGPT.md) (D). Aufträge: [C](AUFTRAG_R3_TQ_ITERATION.md), [D](AUFTRAG_R3_TQ_KONSTANTE_OPT.md). Beide lesen `main @ 3d620c1`.
+- **Lieferungen** (unverändert): [`R3_TQ_ITERATION_CHATGPT.md`](R3_TQ_ITERATION_CHATGPT.md) (C) und [`R3_TQ_KONSTANTE_OPT_CHATGPT.md`](R3_TQ_KONSTANTE_OPT_CHATGPT.md) (D). Aufträge: [C](auftraege/AUFTRAG_R3_TQ_ITERATION.md), [D](auftraege/AUFTRAG_R3_TQ_KONSTANTE_OPT.md). Beide lesen `main @ 3d620c1`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_cd_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_cd_abnahme.py), Ausgabe [`ideen/r3r4_tq_cd_abnahme.txt`](ideen/r3r4_tq_cd_abnahme.txt), 8 s, Seed 20261208. Die Profile und das Konto aus C sind nach dem Text neu implementiert; der beigelegte Code wurde nicht ausgeführt.
 - **Parallel:** Fable bearbeitet Auftrag C unabhängig (Batch `claude:msgbatch_01Tk8wHyXdP4u8Q85HKmniWc`). Die Antwort wird gesondert abgenommen.

@@ -1,6 +1,6 @@
 # Gegenlese K3D: Kopplung über 3D-Unterflächen (`docs/fernziel/K3D_GEGENLESE_CLAUDE.md`)
 
-- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`K3D_KOPPLUNG.md`](K3D_KOPPLUNG.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_KOPPLUNG_3D.md`](AUFTRAG_KOPPLUNG_3D.md)).
+- **Datum:** 04.12.2026, Claude (Opus). Gegenstand: [`K3D_KOPPLUNG.md`](K3D_KOPPLUNG.md) (ChatGPT, 04.12., zum Auftrag [`AUFTRAG_KOPPLUNG_3D.md`](auftraege/AUFTRAG_KOPPLUNG_3D.md)).
 - **Ergebnis:** Kein Fehler gefunden. (L1), (L2), (L3), (K3D-1), (K3D-fin), (K3D-2), (K3D-3) tragen, **Belegart B** (für `q ≥ 3`). Die S0-Werte sind gerechnet: Zeugen und ganzzahlige Gradprofil-Schranken geprüft; die mit „MILP-Optimum“ markierten Werte bleiben Solver-Befunde ohne Zertifikat. Die Korrektur an Auftrag §2.2 ist richtig. Kein Neuheitsurteil.
 
 ## 1. Geprüfte Schritte

@@ -63,7 +63,7 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 
 **Lesart.** Der Stabilitätssatz sagt „kleine Diskrepanz ⇒ fast perfekt“. Wir haben „kleine Kardinalität“, nicht „kleine Diskrepanz“. Die Brücke von der Kardinalität zur Diskrepanz ist genau KV-H in anderer Gestalt. Das ist der vierte Weg, der an einer exakten Umformung statt an einer Ungleichung endet.
 
-**Abbruchkriterium §4.4:** zur Hälfte erfüllt. Der Stabilitätsangriff ist gescheitert. KV-H als Hebel ist dagegen **nicht** durch ein Gegenmodell widerlegt (Rang 4 ausgeschlossen, Teilwürfel-Familie verschwindet nach Minimierung). Entscheidend ist jetzt die Gegenmodellfrage für minimale `T`: [Auftrag](AUFTRAG_CHATGPT_KVH_GEGENMODELL.md). Findet sich ein Gegenmodell, wird geparkt. Findet sich keins und zeigen die exakten Kleinfälle `h ≪ q³s`, bleibt KV-H die präzise Abschlussvermutung.
+**Abbruchkriterium §4.4:** zur Hälfte erfüllt. Der Stabilitätsangriff ist gescheitert. KV-H als Hebel ist dagegen **nicht** durch ein Gegenmodell widerlegt (Rang 4 ausgeschlossen, Teilwürfel-Familie verschwindet nach Minimierung). Entscheidend ist jetzt die Gegenmodellfrage für minimale `T`: [Auftrag](auftraege/AUFTRAG_CHATGPT_KVH_GEGENMODELL.md). Findet sich ein Gegenmodell, wird geparkt. Findet sich keins und zeigen die exakten Kleinfälle `h ≪ q³s`, bleibt KV-H die präzise Abschlussvermutung.
 
 ## 7. Nachtrag 11.12. 09:40 (nach KV-H-Gegenmodell)
 
@@ -74,7 +74,7 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 | 43 | Für jede Ersetzung `(C \ R) ∪ A` eines perfekten Codes gilt `h ≤ q²|R|`; ein Gegenmodell braucht also `|R| ≥ c·q·s` (fast größenneutrale Reparatur) | Gegenmodell §2.4 | Claude (Löcher nur in den disjunkten Bällen der entfernten Codepunkte, Ballgröße `q²`) | B |
 | 44 | `q = 4`-MILP in 12 s ohne Ergebnis | Gegenmodell §1.3 | — | keine Aussage |
 
-**Stand Abbruchkriterium §4.4:** Ein Gegenmodell wurde nicht gefunden, und alle Befunde (Rang 4, Teilwürfel, Schnitt-Reparatur, `q = 3`) liegen weit unter `q³s`. KV-H ist damit eine gut gestützte, offene Abschlussvermutung. Der Stabilitätsangriff (Tiling) ist gescheitert. Letzter Beweisversuch mit neuem Werkzeug: blockverfeinerte Delsarte-Positivität ([Auftrag](AUFTRAG_CHATGPT_SPLIT_LP.md)). Bringt er keinen Gewinn, wird geparkt.
+**Stand Abbruchkriterium §4.4:** Ein Gegenmodell wurde nicht gefunden, und alle Befunde (Rang 4, Teilwürfel, Schnitt-Reparatur, `q = 3`) liegen weit unter `q³s`. KV-H ist damit eine gut gestützte, offene Abschlussvermutung. Der Stabilitätsangriff (Tiling) ist gescheitert. Letzter Beweisversuch mit neuem Werkzeug: blockverfeinerte Delsarte-Positivität ([Auftrag](auftraege/AUFTRAG_CHATGPT_SPLIT_LP.md)). Bringt er keinen Gewinn, wird geparkt.
 
 ## 8. Nachtrag 11.12. 09:50 (Dot zum Split-LP; Wege 2 und 3)
 
@@ -85,8 +85,8 @@ Hall-Transport, Delsarte/Gram und Mehrwürfel-Kanten sind unabhängig voneinande
 Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vorab als „kein Gewinn“.
 
 **Folgerung:** Jeder Beweis von KV-H muss die Minimalität wesentlich benutzen. Distanz- und Momentenschranken für beliebige `T` reichen nicht. Danach parallel:
-- **Weg 2 (Fable):** `Q = o(qb)` für minimale `T` ⇒ KV-H über Lemma N. [Auftrag](AUFTRAG_FABLE_KVQ_MIN.md)
-- **Weg 3 (ChatGPT):** Nähe zu einem MDS-Code, gemessen an fehlenden Codepunkten `|C \ T|` (nicht `|T Δ C|`). Wegen `h ≤ q²|C \ T|` genügt `|C \ T| = o(b/q)`. [Auftrag](AUFTRAG_CHATGPT_MDS_NAEHE.md)
+- **Weg 2 (Fable):** `Q = o(qb)` für minimale `T` ⇒ KV-H über Lemma N. [Auftrag](auftraege/AUFTRAG_FABLE_KVQ_MIN.md)
+- **Weg 3 (ChatGPT):** Nähe zu einem MDS-Code, gemessen an fehlenden Codepunkten `|C \ T|` (nicht `|T Δ C|`). Wegen `h ≤ q²|C \ T|` genügt `|C \ T| = o(b/q)`. [Auftrag](auftraege/AUFTRAG_CHATGPT_MDS_NAEHE.md)
 
 ## 9. Nachtrag 11.12. 09:55 (Split-LP, MDS-Nähe)
 
@@ -124,7 +124,7 @@ Der laufende Split-LP-Auftrag wird nicht abgebrochen, sein Ergebnis gilt aber vo
 
 **Lesart.** Weg 4 endet wie die Wege 1–3 an einer exakten Identität. Nimmt man alle Farben zusammen, ist man wieder bei `S` und K3′. Neu und brauchbar ist die Vermutungskette. KV-L ist schwächer als KV-H, betrifft ein einzelnes Objekt (eine Farbklasse in einem fast lateinischen Hyperwürfel) und benutzt genau die Zusatzinformation der Mehrfarbigkeit. Nr. 58 deutet an, dass die Kosten in der lateinischen Hülle sogar von der Ordnung `b` statt `b/q²` sein könnten.
 
-**Entscheidung (Empfehlung Claude): parken.** Abschlussvermutungen fürs Manuskript: KV-H und, schwächer, KV-L. Optionale kostenlose Abrundung über ChatGPT: Gegenlese der Lemmata F, W1, W2 und der Kette ([Auftrag](AUFTRAG_CHATGPT_GEGENLESE_WEG4.md)); Z-T exakt für `q = 3, 4` ([Auftrag](AUFTRAG_CHATGPT_ZT_EXAKT.md)).
+**Entscheidung (Empfehlung Claude): parken.** Abschlussvermutungen fürs Manuskript: KV-H und, schwächer, KV-L. Optionale kostenlose Abrundung über ChatGPT: Gegenlese der Lemmata F, W1, W2 und der Kette ([Auftrag](auftraege/AUFTRAG_CHATGPT_GEGENLESE_WEG4.md)); Z-T exakt für `q = 3, 4` ([Auftrag](auftraege/AUFTRAG_CHATGPT_ZT_EXAKT.md)).
 
 ## 12. Nachtrag 11.12. 10:50 (Gegenlese Weg 4, Z-T exakt)
 

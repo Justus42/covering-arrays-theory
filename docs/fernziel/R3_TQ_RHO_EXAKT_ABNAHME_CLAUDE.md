@@ -1,6 +1,6 @@
 # Abnahme: A3 (`ρ_q` exakt, `q = 4/5/6`), Claude Code 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_RHO_EXAKT.md`](R3_TQ_RHO_EXAKT.md), Werkzeuge `scripts/fernziel/rho_exakt/`, PR #274 (Commit `e49273b`). Auftrag: [A3](AUFTRAG_R3_TQ_RHO_EXAKT.md).
+- **Lieferung** (unverändert): [`R3_TQ_RHO_EXAKT.md`](R3_TQ_RHO_EXAKT.md), Werkzeuge `scripts/fernziel/rho_exakt/`, PR #274 (Commit `e49273b`). Auftrag: [A3](auftraege/AUFTRAG_R3_TQ_RHO_EXAKT.md).
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`rho_unabh.c`](../../scripts/fernziel/ideen/rho_unabh.c), unabhängig geschrieben. Er übernimmt nur R1 und die Wahl der Achse mit kleinstem `Z_c`, beide von Hand nachgerechnet. Die Wertsymmetrie ist eigen begründet: Ebene 0 wird über eine volle Bahnnormalform (`kanon`) gewählt. **R3b wird nicht benutzt.** Ausgaben: [`rho_unabh_q5.txt`](ideen/rho_unabh_q5.txt), [`rho_unabh_q4_schwelle32.txt`](ideen/rho_unabh_q4_schwelle32.txt), [`rho_unabh_q5_schwelle2120.txt`](ideen/rho_unabh_q5_schwelle2120.txt).
 

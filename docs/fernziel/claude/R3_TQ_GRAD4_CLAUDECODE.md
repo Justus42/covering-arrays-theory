@@ -1,7 +1,7 @@
 # Grad-4-Relaxation in der vollen Lage `A_q`
 
 - **Datum:** 14.12.2026
-- **Auftrag:** [`AUFTRAG_CLAUDECODE_GRAD4.md`](../AUFTRAG_CLAUDECODE_GRAD4.md)
+- **Auftrag:** [`AUFTRAG_CLAUDECODE_GRAD4.md`](../auftraege/AUFTRAG_CLAUDECODE_GRAD4.md)
 - **Bearbeitung:** Claude Code (Cloud-Sitzung), Branch `claude/grad4`
 - **Status:**
   - Eigene Rechnung mit eigenem Code; keine Bridge-Anfrage.

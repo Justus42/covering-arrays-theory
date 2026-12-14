@@ -1,6 +1,6 @@
 # Gegenlese R1-ELEGANZ und R1-REICHWEITE (`docs/fernziel/R1_ELEGANZ_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Gegenstand: [`R1_ELEGANZ_CHATGPT.md`](R1_ELEGANZ_CHATGPT.md) (SHA-256 `c18eab2e…86977`) und [`../manuskript/R1_K4_BEWEIS.tex`](../manuskript/R1_K4_BEWEIS.tex) (SHA-256 `32267855…13f26`), Aufträge [`AUFTRAG_R1_ELEGANZ.md`](AUFTRAG_R1_ELEGANZ.md), [`AUFTRAG_R1_REICHWEITE.md`](AUFTRAG_R1_REICHWEITE.md). Der HANDOVER nennt Prüfsummen „in den Dateiköpfen“; dort stehen keine. Die obigen Summen sind die der eingegangenen Dateien.
+**Stand:** 06.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Gegenstand: [`R1_ELEGANZ_CHATGPT.md`](R1_ELEGANZ_CHATGPT.md) (SHA-256 `c18eab2e…86977`) und [`../manuskript/R1_K4_BEWEIS.tex`](../manuskript/R1_K4_BEWEIS.tex) (SHA-256 `32267855…13f26`), Aufträge [`AUFTRAG_R1_ELEGANZ.md`](auftraege/AUFTRAG_R1_ELEGANZ.md), [`AUFTRAG_R1_REICHWEITE.md`](auftraege/AUFTRAG_R1_REICHWEITE.md). Der HANDOVER nennt Prüfsummen „in den Dateiköpfen“; dort stehen keine. Die obigen Summen sind die der eingegangenen Dateien.
 
 | Schritt | Urteil |
 |---|---|
@@ -19,7 +19,7 @@
 | Korollar `Δ(t,k,q) > q^{t−3/2}/3`, `k ≥ q+t−1`, ungerades `q ≥ 101` | trägt (Faserzerlegung, strikte Summe) |
 | Reichweite 3: R2, R4 nicht erreicht; RS-Gegenbeispiel `OA(q³; 3, q+1, q)` | trägt |
 
-**Korrektur an meinem Auftrag (REICHWEITE Punkt 2):** Ich hatte geschrieben, OA-Nichtexistenz bei `k = q + t − 1` sei für nicht prime `q` nur Vermutung. Nach meiner Kenntnis gibt Bush (1952) für ungerades `q` und `3 ≤ t ≤ q` schon `k ≤ q + t − 2` bei Index 1 (Original ungelesen; Prüfpunkt für [`AUFTRAG_R1_NEUHEIT.md`](AUFTRAG_R1_NEUHEIT.md)). Die Nichtexistenz auf dieser Diagonale ist dann klassisch; die Bemerkung in R1_ELEGANZ §4.2 (folgt auch aus (4.1) bei `d = 0`) ist richtig, aber kein neuer Befund.
+**Korrektur an meinem Auftrag (REICHWEITE Punkt 2):** Ich hatte geschrieben, OA-Nichtexistenz bei `k = q + t − 1` sei für nicht prime `q` nur Vermutung. Nach meiner Kenntnis gibt Bush (1952) für ungerades `q` und `3 ≤ t ≤ q` schon `k ≤ q + t − 2` bei Index 1 (Original ungelesen; Prüfpunkt für [`AUFTRAG_R1_NEUHEIT.md`](auftraege/AUFTRAG_R1_NEUHEIT.md)). Die Nichtexistenz auf dieser Diagonale ist dann klassisch; die Bemerkung in R1_ELEGANZ §4.2 (folgt auch aus (4.1) bei `d = 0`) ist richtig, aber kein neuer Befund.
 
 **Urteil:** Beweis von K4-fin, K4 und Korollar im Manuskriptabschnitt **B**; K4-fin und (M7) bleiben A über Lean. Neu B: Schwelle `q ≥ 81`, Korollar `q^{t−3/2}/3`. Varianten (a), (c) als Darstellung angenommen. Nicht geprüft: Satz in einem Gesamtmanuskript, Seitenzahl.
 

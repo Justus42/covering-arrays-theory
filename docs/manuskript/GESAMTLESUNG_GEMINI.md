@@ -1,6 +1,6 @@
 # Gesamtlesung R1-Manuskript durch Gemini (`docs/manuskript/GESAMTLESUNG_GEMINI.md`)
 
-**Stand:** 07.12.2026. Auftrag [`AUFTRAG_R1_GESAMTLESUNG.md`](../fernziel/AUFTRAG_R1_GESAMTLESUNG.md); Gegenstand PDF am Stand von PR #228 (11 Seiten). Geminis Antworten unverändert, darunter je Schritt die Gegenlese von Claude.
+**Stand:** 07.12.2026. Auftrag [`AUFTRAG_R1_GESAMTLESUNG.md`](../fernziel/auftraege/AUFTRAG_R1_GESAMTLESUNG.md); Gegenstand PDF am Stand von PR #228 (11 Seiten). Geminis Antworten unverändert, darunter je Schritt die Gegenlese von Claude.
 
 ## Schritt 1 (Zusammenfassung, Liste der Hauptaussagen)
 

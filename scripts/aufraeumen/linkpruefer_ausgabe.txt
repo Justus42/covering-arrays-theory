@@ -1,0 +1,4 @@
+AUSNAHME docs/fernziel/messung/KORANG4_SUCHE.md: 2 (Log nie im Repo)
+AUSNAHME docs/history/RUN_LOG_bis_2026-11-29.md: 128 (eingefroren, SHA-256 in docs/history/README.md)
+AUSNAHME docs/history/STATUS_bis_2026-11-29.md: 106 (eingefroren, SHA-256 in docs/history/README.md)
+Dateien: 717, relative Links: 3566, ausgenommen: 236, tote relative Links: 0

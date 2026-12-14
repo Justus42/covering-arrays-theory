@@ -1,6 +1,6 @@
 # Gegenlese R1-G „Private Tripel“ (`docs/fernziel/R1_G_GEGENLESE_CLAUDE.md`)
 
-**Stand:** 05.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug: [`R1_G_PRIVATE_TRIPEL.md`](R1_G_PRIVATE_TRIPEL.md), Auftrag [`AUFTRAG_R1G_PRIVATE_TRIPEL.md`](AUFTRAG_R1G_PRIVATE_TRIPEL.md). Kein Neuheitsanspruch.
+**Stand:** 05.12.2026, Claude (Opus), Prüfer; Entwickler ChatGPT. Bezug: [`R1_G_PRIVATE_TRIPEL.md`](R1_G_PRIVATE_TRIPEL.md), Auftrag [`AUFTRAG_R1G_PRIVATE_TRIPEL.md`](auftraege/AUFTRAG_R1G_PRIVATE_TRIPEL.md). Kein Neuheitsanspruch.
 
 | Teil | Urteil | Belegart |
 |---|---|---|

@@ -5,7 +5,7 @@
 > - **Teil B (`CAN(2,8,4)`):** Gate 0 ist bestanden. Der Wert ist in der Literatur nicht bekannt, und die Positivkontrolle `CAN(2,6,4) = 19` ist in 20 s reproduziert. Der Lauf `CA(21;2,8,4)?` erreicht die Zeitgrenze, **`CAN(2,8,4)` bleibt offen (`21` oder `22`).** 0 von 21 Fällen sind entschieden: alle 21 nach je 900 s `UNKNOWN`, 4 Fälle zusätzlich je 55–60 min ohne Ergebnis. Kein `SAT`, also kein Array. Die Kodierung beweist schon den bekannten Boden `CAN(2,7,4) ≥ 21` nicht in 1000 s je Fall.
 > - Nichts eingereicht, keine Meldung nach außen.
 
-- **Datum / Phase:** 10.12.2026, Fernziel (Exaktläufe), Auftrag [`AUFTRAG_EXAKT_KLEIN.md`](../AUFTRAG_EXAKT_KLEIN.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/practical-hopper-7b0nfd`, Basis `main @ 6820729`.
+- **Datum / Phase:** 10.12.2026, Fernziel (Exaktläufe), Auftrag [`AUFTRAG_EXAKT_KLEIN.md`](../auftraege/AUFTRAG_EXAKT_KLEIN.md). Ausführung: Claude Code (Cloud), eine Sitzung, Branch `claude/practical-hopper-7b0nfd`, Basis `main @ 6820729`.
 - **Lauf-IDs:** `EXAKT-KLEIN-A` (Teil A), `EXAKT-KLEIN-B` (Teil B).
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, 15 GiB, höchstens 4 Rechenprozesse gleichzeitig (drat-trim zusätzlich, siehe unten). Ein Container-Neustart um 06:05 UTC brach die laufenden Prozesse ab (§A.3).
 - **Werkzeuge:** CaDiCaL **3.1.0** (Tag `rel-3.1.0`, `6b3d70b9`, aus den Quellen gebaut, `--seed=1`, dieselbe Version wie in M3-Q3-M42); `drat-trim` (`marijnheule/drat-trim` @ `2e3b2dc0`, Standardmodus); Python 3.13.18. `moves/sec` entfällt bei SAT.

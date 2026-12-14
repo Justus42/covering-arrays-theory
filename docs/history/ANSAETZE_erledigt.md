@@ -6,7 +6,7 @@ Stand der ersten Auslagerung: 01.12.2026.
 
 | ID | Ansatz | Status | Grund oder Stand | Belegart | Fundstelle | Wiederaufnahme wenn |
 |---|---|---|---|---|---|---|
-| PGL-CCL | `PGL(2, q)` + binäre CCL-Startmatrizen, `t = 3`, `v = 10..20`. | erledigt | 13 Arrays (23 Zellen) bei ca-tools #88 gemergt. | dual-verifiziert, Bot 13/13 | [README](../README.md) §2; [LIT PGL_CCL](../LITERATURE_CHECK_PGL_CCL.md) | — |
+| PGL-CCL | `PGL(2, q)` + binäre CCL-Startmatrizen, `t = 3`, `v = 10..20`. | erledigt | 13 Arrays (23 Zellen) bei ca-tools #88 gemergt. | dual-verifiziert, Bot 13/13 | [README](../../README.md) §2; [LIT PGL_CCL](../LITERATURE_CHECK_PGL_CCL.md) | — |
 | GTQV | `CAN(t, q+2, v) <= q^t + C(v,2) q^(t-2)` (Phase 6A). | erledigt | Durch Bauart §14 (Phase 7) verbessert; 6 Arrays in ca-tools #91. | Argument + dual-verifiziert | [GENERAL_TQV_PROOF](../GENERAL_TQV_PROOF.md) | — |
 | LIFT-M(R) | Reduktion auf Stärke 2: `M(R)` und Lift `L_t(R)` (Aussage A), CP-SAT-Listen, Bauart §14 für `v < q`. | erledigt | 37 Arrays bei ca-tools #91 gemergt. | Argument (Sol gelesen) + dual-verifiziert | [PHASE7_T2_REDUCTION](../PHASE7_T2_REDUCTION.md); [THEOREMS](../THEOREMS.md) §1 | — |
 | P8-KLASSEN | Klassen ohne volle Gerade, Rédei, Baer v3, Spur-Hybrid `q = 16`: 30 Zellen `<= 50 MiB`. | erledigt | Pakete 1–3 gemergt (#101, #111, #113); Tabelle `758e276` = unser `N` laut Notiz. | dual-verifiziert, Drittprüfung 30/30 | [EINREICHUNG_PKG1](../phase8/EINREICHUNG_PKG1.md)–[3](../phase8/EINREICHUNG_PKG3.md); Tabellenstand nur Übergabenotiz 30.11. | — |

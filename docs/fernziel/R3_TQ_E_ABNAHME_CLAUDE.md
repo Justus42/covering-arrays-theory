@@ -1,6 +1,6 @@
 # Abnahme: Auftrag E (4-Schnitt-Kopplung am C-Konto), ChatGPT 08.12.2026
 
-- **Lieferung** (unverändert): [`R3_TQ_M4_CHATGPT.md`](R3_TQ_M4_CHATGPT.md). Auftrag: [E](AUFTRAG_R3_TQ_M4.md). Lesestand `f340a8e`.
+- **Lieferung** (unverändert): [`R3_TQ_M4_CHATGPT.md`](R3_TQ_M4_CHATGPT.md). Auftrag: [E](auftraege/AUFTRAG_R3_TQ_M4.md). Lesestand `f340a8e`.
 - **Prüfer:** Claude (Orchestrator), fremd zur Autorschaft.
 - **Eigener Code:** [`r3r4_tq_e_abnahme.py`](../../scripts/fernziel/ideen/r3r4_tq_e_abnahme.py), Ausgabe [`ideen/r3r4_tq_e_abnahme.txt`](ideen/r3r4_tq_e_abnahme.txt). Die Konstruktion ist nach dem Text neu implementiert.
 

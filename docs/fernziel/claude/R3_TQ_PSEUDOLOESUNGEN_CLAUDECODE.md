@@ -1,7 +1,7 @@
 # Pseudolösungen in der vollen Lage `A_q`: zweites Moment gegen echte blockierende Mengen
 
 - **Datum:** 13.12.2026
-- **Auftrag:** [`AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md`](../AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md)
+- **Auftrag:** [`AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md`](../auftraege/AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md)
 - **Bearbeitung:** Claude Code (Cloud-Sitzung), Branch `claude/pseudoloesungen`
 - **Status:** eigene Rechnung mit eigenem Code. Untere Schranken sind exakt rational zertifiziert, Konstruktionen exakt geprüft, die Handrechnungen (§4) sind nicht gegengelesen. Keine Bridge-Anfrage.
 - **Lesebasis:** [Z-T rangunabhängig](R3_TQ_ZT_RANGUNABHAENGIG_FABLE.md) §§1–3 und §6, [Abnahme Z-T](../R3_TQ_ZT_ABNAHME_CLAUDE.md) Nachtrag 4 (Nr. 78) und 6 und 13, [Tomographie](../R3_TQ_MOONSHOT_TOMOGRAPHIE_CHATGPT.md) §1, [Rang 7 Struktur](R3_TQ_RANG7_STRUKTUR_FABLE.md) §§0–2, `THEOREMS.md` Nr. 61b, 66, 70, 71b, 78a.

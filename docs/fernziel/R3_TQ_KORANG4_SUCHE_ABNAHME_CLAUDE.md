@@ -1,7 +1,7 @@
 # Abnahme: KORANG4-SUCHE, erster Durchgang (Claude Code, PR #315) — 09.12.2026
 
 - **Prüfer:** Claude (Opus, Orchestrator R3/R4), nicht Autor.
-- **Lieferung:** [`messung/KORANG4_SUCHE.md`](messung/KORANG4_SUCHE.md), Auftrag [`AUFTRAG_KORANG4_SUCHE.md`](AUFTRAG_KORANG4_SUCHE.md). PR #315 ist bereits gemergt (09.12., 14:03 UTC); diese Abnahme kommt nach.
+- **Lieferung:** [`messung/KORANG4_SUCHE.md`](messung/KORANG4_SUCHE.md), Auftrag [`AUFTRAG_KORANG4_SUCHE.md`](auftraege/AUFTRAG_KORANG4_SUCHE.md). PR #315 ist bereits gemergt (09.12., 14:03 UTC); diese Abnahme kommt nach.
 - **Prüfung:** eigener Code, ohne den Liefercode zu benutzen: [`abnahme_korang4_check.py`](../../scripts/fernziel/ideen/abnahme_korang4_check.py), Ausgabe [`ideen/ABNAHME_KORANG4_AUSGABE.txt`](ideen/ABNAHME_KORANG4_AUSGABE.txt). Gestartet mit `python3 -I` über das Rechenwerkzeug, scipy 1.18.1. Array: ca-tools @ `0030f9b`, `table/arrays/CA_4250_5_7_5.txt`, SHA-256 `0fb696c8…505ec`. Tabelle: ca-tools @ `e788002`.
 
 ## Urteilstabelle
