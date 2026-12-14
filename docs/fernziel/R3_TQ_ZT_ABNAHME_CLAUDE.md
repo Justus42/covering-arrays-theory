@@ -573,3 +573,20 @@ Lieferung: [Gegenlese Stufe 4](R3_TQ_GEGENLESE_STUFE4_CHATGPT.md). Prüfcode von
 | 160 | Satz L (Lift `r → r+m`) erhält `vc/e` nach unten, unter einer starken Zusatzbedingung | C |
 
 **Lesart.** Lemma C macht die Frage bei `e = 1` zu einer reinen Existenzfrage. Gibt es in einer linearen Hülle eine Überdeckung vom zweiten Typ, so ist `vc/e = C(r,2)`. Gibt es sie für wachsendes `r`, ist die Packungs-Stabilität mit `C = o(r)` punktweise widerlegt und der Weg über Nr. 153 in dieser Form zu. Bisher bekannt: höchstens 29/11 (Nr. 156).
+
+## Nachtrag 36, 14.12. 17:05 (Packungs-Stabilität, Fable in Claude Code)
+
+Lieferung: [Packung](claude/R3_TQ_PACKUNG_FABLE.md), PR #411, hier mit `main` zusammengeführt. Kurzabnahme durch Lesen der Ergebnistabelle. Alles C bzw. Messung, Gegenlese an ChatGPT.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 161 | Lemma Q (Quotientenmodell): `S(C) = L ∩ ψ⁻¹(C)`; Überdeckung ⇔ `C` trifft jede Gerade mit Richtung `u_i − u_j`; `e = q^{r−3}(|C| − q)` | C |
+| 162 | Satz S (Sternmodell): `vc/e ≥ t − (t−1)/m`; Kegelstellung `t = r`: Gleichheit | C |
+| 163 | **Satz H (Hyperoval-Stern):** `q = q₀²`, `q₀` gerade, `r = q₀ + 2` ⇒ `vc/e = r − 1 − 2/(r−3)`. **Die Packungs-Stabilität `vc ≤ C·e` mit `C = o(r)` ist damit punktweise widerlegt.** | C + Messung (volle Hülle exakt für `q₀ = 4`) |
+| 164 | Satz S′ (Kegelsterne für jedes gerade `r`, Chebotarev) und Satz G/G′ (perfekte Pflasterungen, `vc = (r−1)e`) | C bzw. Skizze |
+| 165 | Gemessen: `r = 4`: `vc/e` bis `31/7` (`q = 29`); Sterninstanzen bis `r = 10` | Messung |
+| 166 | In allen Modellen `N_{≥2}/e ≤ r(q+r−2)/2`, auch dort, wo `vc/e ≈ r` | C + Messung |
+| 167 | Satz 6 (`N_{≥2}` über Flächenfamilien); **Folgerung K:** `Σ_G N_{≥2}(G) ≤ ν Σ_G e_G` ⇒ `s ≥ (q−1)b/(1 + ν q(q−1)/(r(r−1)))`; Z-T ⇐ `ν = o(r²q)`; trivial `ν ≤ q·C(r,2)` | C |
+| — | Kugel-Stabilität `N_{≥2}(S) ≤ C·r·q·e(S)` (`r ≥ 4`) | offen, kein Gegenmodell, Gleichheit `r(q+r−2)/2` in Satz H |
+
+**Lesart.** `vc` war der falsche Stellvertreter. Gerade die Gegenmodelle zu `vc ≤ C·e` halten die eigentlich gebrauchte Größe `N_{≥2}` auf `≈ rq/2` pro Überschusseinheit. Die neue Bruchstelle ist die Kugel-Stabilität. Bis auf den Faktor `r−2` aus (I3) ist das die ursprüngliche Matching-Vermutung `ρ_r = O(r²q)` in direkter Form, jetzt aber mit Belegen aus allen bekannten Extremmodellen. Der Auftrag „e=1-Defekt“ (Lemma C) verliert dadurch an Gewicht: Er betrifft `vc`, und für `N_{≥2}` ist `e = 1` harmlos (`N_{≥2} ≤ r(r−1)`).
