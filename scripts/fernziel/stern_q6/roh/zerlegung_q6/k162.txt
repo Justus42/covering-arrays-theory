@@ -1,0 +1,149 @@
+# 2026-12-14T12:24:14Z Klasse 162 Lam=1245321345435125423135124: kissat --time=1800 cnf/zq6/k162.cnf --no-binary cnf/zq6/k162.drat
+# sha256 cnf: ed93573b8d3fd9d75ec60fd5f58fa9e6cf66c3c7d7e43e34a6420d82998e068d
+c ---- [ banner ] ------------------------------------------------------------
+c
+c Kissat SAT Solver
+c 
+c Copyright (c) 2021-2024 Armin Biere University of Freiburg
+c Copyright (c) 2019-2021 Armin Biere Johannes Kepler University Linz
+c 
+c Version 4.0.4 8af8e56f174b778aef3aa45af9f739b2a5f492c2
+c gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 -W -Wall -O3 -DNDEBUG
+c Mon Dec 14 12:16:04 UTC 2026 Linux vm 6.18.44-fc-v1607 x86_64
+c
+c ---- [ proving ] -----------------------------------------------------------
+c
+c opened and writing proof to DRAT file:
+c
+c   cnf/zq6/k162.drat
+c
+c ---- [ parsing ] -----------------------------------------------------------
+c
+c opened and reading DIMACS file:
+c
+c   cnf/zq6/k162.cnf
+c
+c parsed 'p cnf 2933 19139' header
+c closing input after reading 317510 bytes (310 KB)
+c finished parsing after 0.00 seconds
+c
+c ---- [ solving ] -----------------------------------------------------------
+c
+c seconds switched rate     size/glue tier1  binary        remaining
+c        MB reductions conflicts size  tier2    irredundant
+c         level restarts redundant glue  trail        variables
+c
+c *  0.00  4 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 15647 2405 1215 41%
+c (  0.00  4 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 15647 2405 1215 41%
+c .  0.00  5 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 9780 875 1215 41%
+c c  0.01  5 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 9780 875 1065 36%
+c d  0.01  5 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 9480 875 1065 36%
+c f  0.05  5 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 7980 875 1685 57%
+c )  0.05  5 0 0 0  0 0   0   0 0.0 0 0 0 0 0% 7980 875 1685 57%
+c {  0.05  5 0 0 0  0 0   0   0 0.0 0 0 2 6 0% 7980 875 1685 57%
+c i  0.05  5 16 0 0  5 2 182 144 1.6 7 5 2 6 18% 7984 875 1684 57%
+c i  0.05  5 16 0 0  5 2 215 165 1.6 7 4 2 6 18% 7986 875 1683 57%
+c i  0.05  5 13 0 0  8 2 461 374 1.7 7 4 2 6 18% 7993 875 1682 57%
+c i  0.05  5 14 0 0 14 2 508 415 1.7 7 4 3 6 18% 7993 875 1681 57%
+c i  0.05  5 14 0 0 34 3 563 454 1.7 7 4 3 6 17% 7996 875 1680 57%
+c i  0.05  6 14 0 0 43 3 696 543 1.7 7 4 3 6 17% 8006 875 1679 57%
+c i  0.05  6 14 0 0 43 3 708 549 1.7 7 4 3 6 17% 8007 875 1678 57%
+c i  0.05  6 14 0 0 44 3 788 609 1.6 7 4 3 6 17% 8011 875 1677 57%
+c i  0.06  6 13 0 0 44 3 886 686 1.7 7 4 3 6 17% 8014 875 1676 57%
+c -  0.06  6 13 0 1 61 3 1001 630 1.6 7 4 3 6 16% 7892 875 1676 57%
+c }  0.06  6 13 1 1 61 3 1001 630 1.6 7 4 3 6 16% 7892 875 1676 57%
+c [  0.06  6 0 1 1 61 0 1001 630 0.0 0 0 2 6 0% 7892 875 1676 57%
+c
+c seconds switched rate      size/glue tier1  binary      remaining
+c        MB reductions conflicts  size  tier2   irredundant
+c         level restarts redundant  glue  trail      variables
+c
+c B  0.06  6 0 1 1 61 0 1001 630 0.0 0 0 2 6 0% 7892 875 1676 57%
+c i  0.06  6 26 1 1 61 6 1007 635 1.7 7 4 2 6 28% 7892 875 1675 57%
+c i  0.07  6 8 1 1 61 1 1674 1166 1.9 8 4 2 5 17% 7904 875 1651 56%
+c ]  0.07  6 8 2 1 61 1 1694 1176 1.9 8 4 2 5 17% 7909 875 1651 56%
+c {  0.07  6 13 2 1 61 3 1694 1176 1.6 7 4 3 6 16% 7909 875 1651 56%
+c i  0.07  6 12 2 1 61 3 1732 1191 1.6 7 4 3 6 17% 7918 875 1626 55%
+c i  0.07  6 12 2 1 61 3 1738 1192 1.6 7 4 3 6 16% 7920 875 1625 55%
+c i  0.07  6 12 2 1 61 3 1751 1197 1.6 7 4 3 6 16% 7922 875 1624 55%
+c i  0.07  6 12 2 1 61 3 1752 1197 1.6 7 4 3 6 16% 7922 875 1623 55%
+c i  0.07  6 12 2 1 61 3 1766 1200 1.7 7 4 3 6 16% 7926 875 1622 55%
+c i  0.07  6 12 2 1 61 3 1772 1202 1.7 7 4 3 6 16% 7927 875 1621 55%
+c i  0.07  6 12 2 1 61 3 1774 1202 1.7 7 4 3 6 16% 7928 875 1620 55%
+c i  0.07  6 12 2 1 61 3 1782 1204 1.7 7 4 3 6 16% 7931 875 1619 55%
+c i  0.07  6 12 2 1 61 3 1783 1204 1.7 7 4 3 6 16% 7931 875 1618 55%
+c i  0.07  6 12 2 1 61 3 1784 1204 1.7 7 4 3 6 16% 7931 875 1617 55%
+c i  0.07  6 12 2 1 61 3 1792 1208 1.7 7 4 3 6 16% 7933 875 1616 55%
+c i  0.07  6 12 2 1 61 3 1793 1208 1.7 7 4 3 6 16% 7933 875 1614 55%
+c i  0.07  6 12 2 1 61 3 1796 1209 1.7 7 4 3 6 16% 7934 875 1613 55%
+c i  0.07  6 12 2 1 61 3 1797 1209 1.7 7 4 3 6 16% 7934 875 1512 52%
+c i  0.07  6 12 2 1 61 3 1798 1209 1.7 7 4 3 6 16% 7934 875 1484 51%
+c
+c seconds  switched rate       size/glue tier1   binary      remaining
+c        MB reductions conflicts    size  tier2    irredundant
+c         level restarts  redundant   glue   trail      variables
+c
+c }  0.07  6 12 2 1 61 3 1800 1209 1.7 7 4 3 6 16% 7934 875 1384 47%
+c 0  0.07  6 12 2 1 61 3 1800 1209 1.7 7 4 3 6 16% 7934 875 1384 47%
+c
+c ---- [ result ] ------------------------------------------------------------
+c
+s UNSATISFIABLE
+c
+c ---- [ profiling ] ---------------------------------------------------------
+c
+c           0.04   64.34 %  preprocess
+c           0.04   62.69 %  probe
+c           0.03   49.48 %  sweep
+c           0.02   29.24 %  search
+c           0.01   16.86 %  focused
+c           0.01   12.36 %  stable
+c           0.01    7.90 %  factor
+c           0.00    5.25 %  parse
+c           0.00    4.16 %  congruence
+c           0.00    0.81 %  substitute
+c           0.00    0.56 %  lucky
+c           0.00    0.49 %  reduce
+c           0.00    0.31 %  backbone
+c           0.00    0.00 %  simplify
+c =============================================
+c           0.07  100.00 %  total
+c
+c ---- [ statistics ] --------------------------------------------------------
+c
+c conflicts:                             1800            26257.44 per second
+c congruent:                              150                5 %  variables
+c decisions:                             3799                2.11 per conflict
+c factored:                               620               21 %  variables
+c iterations:                              27                1 %  variables
+c propagations:                        177058          2582828    per second
+c reductions:                               1             1800    interval
+c rephased:                                 1             1800    interval
+c restarts:                                61               30    interval
+c substituted:                            150                5 %  variables
+c switched:                                 2              900    interval
+c
+c ---- [ glue usage ] --------------------------------------------------------
+c
+c focused glue 3 used 511 clauses 25.05% accumulated 70.15% tier1
+c focused glue 4 used 272 clauses 13.33% accumulated 83.48%
+c focused glue 5 used 134 clauses  6.57% accumulated 90.05% tier2
+c
+c stable glue 2 used 745 clauses 32.60% accumulated 57.51% tier1
+c stable glue 3 used 445 clauses 19.47% accumulated 76.98%
+c stable glue 4 used 208 clauses  9.10% accumulated 86.08%
+c stable glue 5 used 130 clauses  5.69% accumulated 91.77% tier2
+c
+c ---- [ resources ] ---------------------------------------------------------
+c
+c maximum-resident-set-size:          5992448 bytes          6 MB
+c process-time:                                              0.07 seconds
+c
+c ---- [ shutting down ] -----------------------------------------------------
+c
+c exit 20
+# exit=20 wall=.071429588 s
+# drat sha256: 6316af7b74a36ebdd98e94aeeabbdaa766f652d0252007eb101bad7b928e1cf2 bytes: 450595
+# drat-trim: s VERIFIED
+# drat-trim: verification time: 0.154 seconds
+# drat-trim wall=.161709266 s

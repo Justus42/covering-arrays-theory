@@ -1,0 +1,5 @@
+# q=4 n=3 Quadrate=12 Klassen=3
+123231312 9
+132321213 1
+213132321 2
+# Probe: Summe der Bahnlaengen = 12 = Zahl der Quadrate

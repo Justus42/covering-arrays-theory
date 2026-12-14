@@ -1,0 +1,2 @@
+# exit=20 UNSAT, 10 SAT, 0 unbekannt
+    283 exit=20
