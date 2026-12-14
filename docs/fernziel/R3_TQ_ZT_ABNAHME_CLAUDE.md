@@ -602,3 +602,15 @@ Lieferung: [e=1-Defekt](R3_TQ_E1_DEFEKT_CLAUDECODE.md), PR #413, hier zusammenge
 | 170 | Folgerung aus 168 und 169: Für `q ∈ {4, 5, 7, 8, 9, 11}` und jedes `r ≥ 4` ist bei `e = 1` stets `vc = 1` | C (hängt an 169) |
 
 **Einordnung.** Nach Nachtrag 36 ist `vc` nicht mehr die Bruchstelle. Die Ergebnisse runden Lemma C ab, tragen aber zu Z-T nichts bei. Ich empfehle keine weiteren Läufe (`q = 13, 16`) und vorerst keine eigene Gegenlese von §3. Beides kann in eine spätere Sammel-Gegenlese gehen.
+
+## Nachtrag 38, 14.12. 19:05 (Gegenlese Packung, ChatGPT)
+
+Lieferung: [Gegenlese Packung](R3_TQ_GEGENLESE_PACKUNG_CHATGPT.md). Die unabhängige GF(16)-Rechnung (volle Hülle `q = 16`, `r = 6`, ohne Löser, mit Zertifikaten für `α` von beiden Seiten) habe ich neu ausgeführt; die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 161 | Lemma Q (a)–(e) | **B** |
+| 163 | Satz H: Hyperoval-Stern, Überdeckung, `vc = (q₀²−3)q^{r−3}`, `e = (q₀−1)q^{r−3}`, `N_{≥2} ≤ e·r(q+r−2)/2`; **punktweise Packungs-Stabilität mit `C = o(r)` widerlegt** | **B** (+ unabhängige Messung `q₀ = 4`) |
+| 167 | Satz 6 (auch in nichtlinearen Hüllen); Folgerung K: `Σ_G N_{≥2} ≤ νΣ_G e_G` ⇒ `s ≥ (q−1)b/(1+νq(q−1)/(r(r−1)))`; Z-T ⇐ `ν = o(r²q)` uniform; triviale Wahl `ν = q·C(r,2)` gibt nur `(2−o(1))b/q²` | **B** |
+
+Präzisierung: Die Widerlegung betrifft die punktweise Stabilität. Gegen eine gemittelte Stabilität über die Schnitte eines globalen `T` und gegen einen Ansatz speziell bei `r = q` sagt sie nichts.
