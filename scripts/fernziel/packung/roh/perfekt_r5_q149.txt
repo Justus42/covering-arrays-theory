@@ -1,0 +1,1 @@
+ENDE q=149 r=5 gefunden=0 knoten=4195685073 primitiv=2

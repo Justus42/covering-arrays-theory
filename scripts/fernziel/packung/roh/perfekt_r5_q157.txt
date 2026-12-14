@@ -1,0 +1,2 @@
+P 157 5: 1 0 0 1 2 135 40 72 61 121
+ENDE q=157 r=5 gefunden=1 knoten=105790619 primitiv=5

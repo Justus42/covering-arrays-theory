@@ -1,0 +1,25 @@
+# Doppelbahn r=6: Primzahlen q = 1 mod 15, 5 <= q <= 1300
+q=31: 0 Treffer, 900 Tests
+q=61: 0 Treffer, 3600 Tests
+q=151: 0 Treffer, 22500 Tests
+q=181: 0 Treffer, 32400 Tests
+q=211: 0 Treffer, 44100 Tests
+q=241: 0 Treffer, 57600 Tests
+q=271: 0 Treffer, 72900 Tests
+q=331: 0 Treffer, 108900 Tests
+q=421: 0 Treffer, 176400 Tests
+q=541: 0 Treffer, 291600 Tests
+q=571: 0 Treffer, 324900 Tests
+q=601: 0 Treffer, 360000 Tests
+q=631: 0 Treffer, 396900 Tests
+q=661: 0 Treffer, 435600 Tests
+q=691: 0 Treffer, 476100 Tests
+q=751: 0 Treffer, 562500 Tests
+q=811: 0 Treffer, 656100 Tests
+q=991: 0 Treffer, 980100 Tests
+q=1021: 0 Treffer, 1040400 Tests
+q=1051: 0 Treffer, 1102500 Tests
+q=1171: 0 Treffer, 1368900 Tests
+q=1201: 0 Treffer, 1440000 Tests
+q=1231: 0 Treffer, 1512900 Tests
+q=1291: 0 Treffer, 1664100 Tests

@@ -1,0 +1,21 @@
+ENDE q=7 r=4 gefunden=0 knoten=128 primitiv=3
+ENDE q=13 r=4 gefunden=0 knoten=2590 primitiv=2
+ENDE q=19 r=4 gefunden=0 knoten=13480 primitiv=2
+P 31 4: 1 0 0 1 2 19 11 3
+ENDE q=31 r=4 gefunden=12 knoten=108864 primitiv=3
+P 37 4: 1 0 0 1 2 28 7 18
+ENDE q=37 r=4 gefunden=48 knoten=227468 primitiv=2
+P 43 4: 1 0 0 1 2 7 7 39
+ENDE q=43 r=4 gefunden=108 knoten=432476 primitiv=3
+P 61 4: 1 0 0 1 2 4 3 14
+ENDE q=61 r=4 gefunden=396 knoten=1814988 primitiv=2
+P 67 4: 1 0 0 1 2 4 31 3
+ENDE q=67 r=4 gefunden=636 knoten=2642004 primitiv=2
+P 73 4: 1 0 0 1 2 12 7 30
+ENDE q=73 r=4 gefunden=840 knoten=3831128 primitiv=5
+P 79 4: 1 0 0 1 2 2 6 38
+ENDE q=79 r=4 gefunden=1452 knoten=5329680 primitiv=3
+P 97 4: 1 0 0 1 2 5 44 49
+ENDE q=97 r=4 gefunden=3180 knoten=12219522 primitiv=5
+P 103 4: 1 0 0 1 2 2 30 92
+ENDE q=103 r=4 gefunden=4356 knoten=15500992 primitiv=5

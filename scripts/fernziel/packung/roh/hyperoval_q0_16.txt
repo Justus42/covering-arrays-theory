@@ -1,0 +1,4 @@
+q0=16 q=256 r=18 |E|=16 |U|=17 |C|=271 (Soll q+q0-1=271) Richtungen=18
+Geradenbelegungen ueber alle 18 Richtungen: {1: 4590, 16: 18} -> jede Gerade getroffen
+eps=|C|-q=15  Konfliktkanten in C=2160 (Soll (q0+2) C(q0,2)=2160)  vc(Gamma_C)=253 (OPTIMAL), Soll q0^2-3=253, vc/eps=16.8667, r-1-2/(r-3)=16.8667
+Laufzeit 64.9 s

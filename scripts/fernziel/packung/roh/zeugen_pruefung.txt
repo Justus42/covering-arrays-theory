@@ -1,0 +1,9 @@
+zeugen/stern_q7_r4_t4.txt: q=7 r=4 |S|=63 e=14 behauptetes vc=35
+zeugen/stern_q7_r4_t3.txt: q=7 r=4 |S|=70 e=21 behauptetes vc=49
+zeugen/stern_q11_r4_t3.txt: q=11 r=4 |S|=176 e=55 behauptetes vc=143
+zeugen/stern_q13_r4_t4.txt: q=13 r=4 |S|=221 e=52 behauptetes vc=169
+zeugen/stern_q29_r4_t5.txt: q=29 r=4 |S|=1044 e=203 behauptetes vc=899
+zeugen/stern_q7_r4_t4.txt: q=7 r=4 |S|=63 e=14 Ueberdeckung=ja Konfliktkanten=126 vc=35 vc/e=2.5000; Packung der Groesse 28 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/stern_q7_r4_t3.txt: q=7 r=4 |S|=70 e=21 Ueberdeckung=ja Konfliktkanten=231 vc=49 vc/e=2.3333; Packung der Groesse 21 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt

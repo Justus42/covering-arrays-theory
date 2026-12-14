@@ -1,0 +1,5 @@
+# Bahnmuster r=5: Primzahlen q = 1 mod 20, q <= 20000
+TREFFER q=9901 r=5 s=2 lambda=7611 P=1 1 7611 6471 6471 2512 3207 7611 2512 3207
+TREFFER q=9901 r=5 s=3 lambda=7611 P=1 1 7611 3207 6471 7611 3207 2512 2512 6471
+TREFFER q=19541 r=5 s=2 lambda=9781 P=1 1 9781 14766 14766 15819 18256 9781 15819 18256
+# ENDE r=5: 3 Treffer, 823 Tests (q, s), 281 Primzahlen im Bereich, Exponenten s in [2, 3, 4]

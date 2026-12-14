@@ -1,0 +1,84 @@
+q=5 r=3 P=[(1, 0), (0, 1), (4, 4)]
+Bedingung (M): True
+|C| = 7, blockiert alle Richtungen: True, Homothetien z - delta*P in C: 2
+  name = 
+  q = 5
+  r = 3
+  S = 7
+  ueberdeckung = True
+  u_hist = {0: 0, 1: 9, 2: 6}
+  e = 2
+  cliquen = 2
+  matching = 0
+  vc_cliquenschranke = 4
+  alpha = 3
+  alpha_ob = 3
+  status = OPTIMAL
+  vc = 4
+  vc_unten = 4
+  N = {1: 66, 2: 6, 3: 2}
+  N_ge2 = 8
+  sigma = 6
+  sigma_direkt = 6
+  g_r = 9.0
+  vc/e = 2.0
+  vc_unten/e = 2.0
+  sigma/e = 3.0
+  sigma/(vc g_r) = 0.1667
+Laufzeit 0.7 s
+q=7 r=3 P=[(1, 0), (0, 1), (6, 6)]
+Bedingung (M): True
+|C| = 10, blockiert alle Richtungen: True, Homothetien z - delta*P in C: 3
+  name = 
+  q = 7
+  r = 3
+  S = 10
+  ueberdeckung = True
+  u_hist = {0: 0, 1: 12, 2: 9}
+  e = 3
+  cliquen = 3
+  matching = 0
+  vc_cliquenschranke = 6
+  alpha = 4
+  alpha_ob = 4
+  status = OPTIMAL
+  vc = 6
+  vc_unten = 6
+  N = {1: 153, 2: 9, 3: 3}
+  N_ge2 = 12
+  sigma = 9
+  sigma_direkt = 9
+  g_r = 12.0
+  vc/e = 2.0
+  vc_unten/e = 2.0
+  sigma/e = 3.0
+  sigma/(vc g_r) = 0.125
+Laufzeit 0.6 s
+q=13 r=3 P=[(1, 0), (0, 1), (2, 5)]
+Bedingung (M): True
+|C| = 19, blockiert alle Richtungen: True, Homothetien z - delta*P in C: 6
+  name = 
+  q = 13
+  r = 3
+  S = 19
+  ueberdeckung = True
+  u_hist = {0: 0, 1: 21, 2: 18}
+  e = 6
+  cliquen = 6
+  matching = 0
+  vc_cliquenschranke = 12
+  alpha = 7
+  alpha_ob = 7
+  status = OPTIMAL
+  vc = 12
+  vc_unten = 12
+  N = {1: 630, 2: 18, 3: 6}
+  N_ge2 = 24
+  sigma = 18
+  sigma_direkt = 18
+  g_r = 21.0
+  vc/e = 2.0
+  vc_unten/e = 2.0
+  sigma/e = 3.0
+  sigma/(vc g_r) = 0.0714
+Laufzeit 0.9 s

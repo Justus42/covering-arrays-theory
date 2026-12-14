@@ -1,0 +1,6 @@
+q=29 r=5 n=0 |C|=36 |L|=707281 |S|=30276 e=5887
+u_F-Histogramm (alle Typen): 1:235480 7+:8410  max u_F=8  Ueberdeckung=ja
+Konfliktkanten=235480  Gradhistogramm: 7:23548 42:5887 63:841
+N_k: 1:3414460 2:364994 3:23548 4:5887
+N_ge2=394429  sum(r-k)N_k=1147965  volle Cliquen N_r=0
+kein reines Cliquenmodell (ok=1 maxu=8): vc >= 0 (Cliquen), e=5887, N_ge2/e=67.0000

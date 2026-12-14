@@ -1,0 +1,12 @@
+START 2026-12-14 15:21:08, 4 Kerne, cc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Python 3.13.18
+15:21:09 START hyperoval_q0_16: python3 hyperoval.py 16
+15:21:09 START hyperoval_q0_2_4_8: python3 hyperoval.py 2; python3 hyperoval.py 4; python3 hyperoval.py 8
+15:21:09 START kegel_r9_mehr: for q in 81 89 97; do python3 stern.py kegel $q 9 1 0; done
+15:21:09 START kegel_r10: for q in 19 37 64 73; do python3 stern.py kegel $q 10 1 0; done
+15:21:11 ENDE  hyperoval_q0_2_4_8: Status 0
+15:21:11 START hyperoval_q0_4_huelle: python3 hyperoval.py 4 1
+15:22:03 ENDE  kegel_r10: Status 0
+15:22:09 ENDE  kegel_r9_mehr: Status 0
+15:22:14 ENDE  hyperoval_q0_16: Status 0
+15:23:13 ENDE  hyperoval_q0_4_huelle: Status 0
+ENDE 2026-12-14 15:23:13

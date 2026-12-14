@@ -1,0 +1,11 @@
+# Kegelsuche q=19 r=10: 564289 Knoten, Suche vollstaendig
+# Sternmodell q=19 r=10 Index n=9, t=10 Segmente der Laenge m=2: 0 Loesung(en), 0.4 s
+# Kegelsuche q=37 r=10: 5937283 Knoten, Suche vollstaendig
+# Sternmodell q=37 r=10 Index n=9, t=10 Segmente der Laenge m=4: 0 Loesung(en), 3.9 s
+# Kegelsuche q=64 r=10: 52727 Knoten, Suche nach Treffer beendet
+# Sternmodell q=64 r=10 Index n=9, t=10 Segmente der Laenge m=7: 1 Loesung(en), 0.7 s
+P=[(1, 0), (0, 0), (0, 1), (0, 3), (0, 5), (0, 9), (0, 14), (0, 16), (0, 32), (0, 57)] W=[(0, 2), (1, 0), (4, 4), (16, 48), (33, 6), (39, 56), (8, 17), (32, 47), (35, 62), (2, 19)]
+  |C|=71 eps=|C|-q=7 blockiert=True Kanten=280 vc(Gamma_C)=61 (OPTIMAL) Cliquenschranke t(m-1)+1=61 vc/eps=8.7143
+  Ebene: #(z,delta) mit k>=2: 1680, N_>=2/e = 240.0000, r(q+r-2)/2 = 360.0, volle Homothetien: 0
+# Kegelsuche q=73 r=10: 82163939 Knoten, Suche vollstaendig
+# Sternmodell q=73 r=10 Index n=9, t=10 Segmente der Laenge m=8: 0 Loesung(en), 48.3 s

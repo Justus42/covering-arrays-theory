@@ -1,0 +1,12 @@
+# Sternmodell q=5 r=4 Index n=2, t=3 Segmente der Laenge m=2: 0 Loesung(en), 0.0 s
+# Sternmodell q=11 r=4 Index n=5, t=6 Segmente der Laenge m=2: 0 Loesung(en), 0.7 s
+# Sternmodell q=13 r=4 Index n=4, t=5 Segmente der Laenge m=3: 0 Loesung(en), 0.4 s
+# Sternmodell q=17 r=4 Index n=4, t=5 Segmente der Laenge m=4: 0 Loesung(en), 1.2 s
+# Sternmodell q=25 r=4 Index n=4, t=5 Segmente der Laenge m=6: 0 Loesung(en), 2.2 s
+# Sternmodell q=16 r=4 Index n=5, t=6 Segmente der Laenge m=3: 0 Loesung(en), 1.9 s
+# Sternmodell q=31 r=4 Index n=5, t=6 Segmente der Laenge m=6: 0 Loesung(en), 11.2 s
+# Sternmodell q=41 r=4 Index n=5, t=6 Segmente der Laenge m=8: 0 Loesung(en), 32.7 s
+# Sternmodell q=25 r=4 Index n=3, t=4 Segmente der Laenge m=8: 1 Loesung(en), 0.0 s
+P=[(0, 0), (1, 0), (0, 1), (0, 5)] W=[(0, 1), (7, 0), (18, 12), (1, 20)]
+  |C|=33 eps=|C|-q=8 blockiert=True Kanten=144 vc(Gamma_C)=29 (OPTIMAL) Cliquenschranke t(m-1)+1=29 vc/eps=3.6250
+  Ebene: #(z,delta) mit k>=2: 384, N_>=2/e = 48.0000, r(q+r-2)/2 = 54.0, volle Homothetien: 0

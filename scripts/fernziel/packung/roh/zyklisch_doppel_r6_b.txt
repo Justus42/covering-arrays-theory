@@ -1,0 +1,7 @@
+# Doppelbahn r=6: Primzahlen q = 1 mod 15, 1301 <= q <= 1800
+q=1321: 0 Treffer, 1742400 Tests
+q=1381: 0 Treffer, 1904400 Tests
+q=1471: 0 Treffer, 2160900 Tests
+q=1531: 0 Treffer, 2340900 Tests
+q=1621: 0 Treffer, 2624400 Tests
+q=1741: 0 Treffer, 3027600 Tests
