@@ -1,0 +1,32 @@
+Datei ../nachopt464/out/CA_328_4_6_4_start_c0.txt  q=4  N=328  CA(Staerke q)=True
+Spalte 0: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+Spalte 1: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+Spalte 2: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+Spalte 3: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+Spalte 4: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+Spalte 5: d=72 s=[18, 18, 18, 18] r=[65, 64, 64, 65] |P|=70
+  Satz4 Gamma(T_c)=[394, 416, 416, 416] Gamma(X_c)=[0, 0, 0, 0] Schwelle (q-1)b=192
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -1248, 293, 394, 720) (2, -1056, 473, 810, 1440) (3, -864, 581, 1226, 2160) (4, -672, 713, 1642, 2880)
+  Satz3 Paare=6 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(34, 36), (2, 6), (0, 0), (0, 0), (0, 0), (36, 36)]
+  Satz5 mu=0 Code=70 Kugelschranke=215 Lemma5a=204 B-Lemma5a=52 mu+(2q+1)d=648
+ALLE PRUEFUNGEN BESTANDEN
