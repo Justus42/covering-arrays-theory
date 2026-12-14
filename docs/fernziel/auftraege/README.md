@@ -64,7 +64,7 @@ Eine Zeile je Auftrag (202 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_
 | [`AUFTRAG_CHATGPT_VIERWUERFEL.md`](AUFTRAG_CHATGPT_VIERWUERFEL.md) | 10.12.2026 (git) | ChatGPT | VIERWÜRFEL — gibt es eine lokale Hürde für Teilpermutations-Arrays (`𝔓_k`) in `[q]⁴`? |
 | [`AUFTRAG_CHATGPT_ZT_EXAKT.md`](AUFTRAG_CHATGPT_ZT_EXAKT.md) | 11.12.2026 (git) | ChatGPT | Z-T exakt für kleine q |
 | [`AUFTRAG_CHATGPT_ZT_STOERUNG.md`](AUFTRAG_CHATGPT_ZT_STOERUNG.md) | 11.12.2026 (git) | ChatGPT | Z-T unter Störung (Pilot) |
-| [`AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md`](AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md) | — | Claude Code | Aufräumrunde und Register Nr. 134–170 |
+| [`AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md`](AUFTRAG_CLAUDECODE_AUFRAEUMEN_12-14.md) | 14.12.2026 (git) | Claude Code | Aufräumrunde und Register Nr. 134–170 |
 | [`AUFTRAG_CLAUDECODE_E1_DEFEKT.md`](AUFTRAG_CLAUDECODE_E1_DEFEKT.md) | 14.12.2026 (git) | Claude Code | Defektzentrum bei `e = 1` |
 | [`AUFTRAG_CLAUDECODE_GRAD4.md`](AUFTRAG_CLAUDECODE_GRAD4.md) | 14.12.2026 (git) | Claude Code | Grad-4-Relaxation in `A_q` |
 | [`AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md`](AUFTRAG_CLAUDECODE_PSEUDOLOESUNGEN.md) | 13.12.2026 (git) | Claude Code | Pseudolösungen in der vollen Lage `A_q` |
