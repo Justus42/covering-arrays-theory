@@ -1,0 +1,97 @@
+# Einmaliges Aufräumen alter PR-Branches (wird danach wieder entfernt).
+#
+# Gelöscht wird ein Branch NUR, wenn alles zutrifft:
+#   - er ist nicht der Standard-Branch und nicht geschützt,
+#   - kein offener PR kommt von ihm oder zielt auf ihn,
+#   - es gibt einen geschlossenen/gemergten PR aus diesem Repo, dessen Kopf
+#     genau dem aktuellen Stand (Commit) des Branches entspricht.
+# Damit geht nichts verloren: Der Stand bleibt über den PR erhalten, und
+# GitHub bietet auf jeder PR-Seite "Restore branch" zum Wiederherstellen.
+#
+# Ohne Eingabe läuft nur ein Probelauf (Liste, keine Löschung).
+name: Einmalig - alte PR-Branches aufraeumen
+
+on:
+  workflow_dispatch:
+    inputs:
+      wirklich_loeschen:
+        description: 'Leer lassen = Probelauf (nur Liste). Genau "ja" eintragen = wirklich loeschen.'
+        required: false
+        default: ''
+
+permissions:
+  contents: write
+  pull-requests: read
+
+concurrency: branch-aufraeumen
+
+jobs:
+  aufraeumen:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Branches pruefen und ggf. loeschen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          LOESCHEN: ${{ inputs.wirklich_loeschen }}
+        run: |
+          set -euo pipefail
+          DEFAULT=$(gh api "repos/$REPO" --jq .default_branch)
+
+          # Alle Branches: Name, Commit, geschuetzt
+          gh api --paginate "repos/$REPO/branches?per_page=100" \
+            --jq '.[] | [.name, .commit.sha, (.protected|tostring)] | @tsv' > branches.tsv
+          # Alle PRs: Status, Kopf-Branch, Kopf-Commit, Nummer, Kopf-Repo, Ziel-Branch
+          gh api --paginate "repos/$REPO/pulls?state=all&per_page=100" \
+            --jq '.[] | [.state, .head.ref, .head.sha, (.number|tostring), (.head.repo.full_name // "-"), .base.ref] | @tsv' > prs.tsv
+
+          # Offene PRs: Kopf- und Ziel-Branches bleiben unangetastet
+          awk -F'\t' '$1=="open"{print $2; print $6}' prs.tsv | sort -u > offen.txt
+
+          : > loeschen.txt; : > behalten.txt
+          while IFS=$'\t' read -r name sha prot; do
+            grund=""
+            if [ "$name" = "$DEFAULT" ]; then grund="Standard-Branch"
+            elif [ "$prot" = "true" ]; then grund="geschuetzt"
+            elif grep -qxF -- "$name" offen.txt; then grund="offener PR"
+            else
+              pr=$(awk -F'\t' -v n="$name" -v s="$sha" -v r="$REPO" \
+                '$1=="closed" && $2==n && $3==s && $5==r {print $4; exit}' prs.tsv)
+              if [ -z "$pr" ]; then grund="Stand entspricht keinem geschlossenen PR"; fi
+            fi
+            if [ -n "$grund" ]; then
+              printf '%s\t%s\n' "$name" "$grund" >> behalten.txt
+            else
+              printf '%s\t#%s\n' "$name" "$pr" >> loeschen.txt
+            fi
+          done < branches.tsv
+
+          n_del=$(wc -l < loeschen.txt); n_keep=$(wc -l < behalten.txt)
+          {
+            echo "## Branch-Aufraeumen"
+            if [ "$LOESCHEN" = "ja" ]; then echo "**Modus: LOESCHEN**"; else echo "**Modus: Probelauf (nichts geloescht)**"; fi
+            echo
+            echo "- loeschbar: $n_del"
+            echo "- bleiben: $n_keep"
+            echo
+            echo "### Bleiben"
+            echo '```'; cat behalten.txt; echo '```'
+            echo "### Loeschbar (Branch, zugehoeriger PR)"
+            echo '```'; cat loeschen.txt; echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "$LOESCHEN" != "ja" ]; then
+            echo "Probelauf: $n_del loeschbar, $n_keep bleiben. Nichts geloescht."
+            exit 0
+          fi
+
+          ok=0; fehler=0
+          while IFS=$'\t' read -r name pr; do
+            enc=$(jq -rn --arg s "$name" '$s|@uri' | sed 's/%2F/\//g')
+            if gh api -X DELETE "repos/$REPO/git/refs/heads/$enc" >/dev/null 2>&1; then
+              ok=$((ok+1))
+            else
+              fehler=$((fehler+1)); echo "Fehler bei: $name"
+            fi
+          done < loeschen.txt
+          echo "Geloescht: $ok, Fehler: $fehler" | tee -a "$GITHUB_STEP_SUMMARY"
