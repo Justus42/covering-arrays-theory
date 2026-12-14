@@ -506,3 +506,21 @@ Lieferung: [Stern q=6](R3_TQ_STERN_Q6.md), PR #402. Kurzabnahme durch Lesen des 
 | — | Lemma K für alle lateinischen Würfel (`q ≥ 7`) | offen |
 
 **Folge:** Das Kreuz kostet im 4-Flach mindestens `q` in jeder Gruppenhülle (Lemma K, C) und in jedem lateinischen Würfel der Ordnung `q ≤ 6`. Die DRAT-Dateien liegen nicht im Repo, nur ihre SHA-256; sie lassen sich deterministisch neu erzeugen.
+
+## Nachtrag 32, 14.12. 14:20 (Gegenlese Stern `q = 6`, ChatGPT)
+
+Lieferung: [Gegenlese Stern q=6](R3_TQ_GEGENLESE_STERN_Q6_CHATGPT.md). Bestätigt sind:
+- Umformung (K) ⇔ „jede andere Gerade einer Richtung trägt genau einen Punkt“,
+- Normierung durch unabhängige Bijektionen,
+- Lemma K, Teil 1, ohne Gruppenannahme,
+- die CNF `voll` in beiden Richtungen: keine fehlende, keine zu starke Nebenbedingung.
+
+Kontrollen mit Z3:
+- `q = 4, 5` voll: UNSAT.
+- `q = 5` `--nur-W`: SAT, Zeuge gegen die Definition geprüft.
+
+Den SHA-256 der `q = 6`-CNF habe ich selbst neu erzeugt: `cf331eab…649461`. Er ist identisch mit dem im DRAT-Protokoll.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 149 | Kein lateinischer Würfel der Ordnung 6 enthält ein 4-Flach mit Kreuz und `e_K = 5`; also `e_K ≥ 6` | **B** (Rechnung mit dokumentiert geprüftem DRAT-Zertifikat, gegengelesene Kodierung). Vermerk: Der DRAT-Beweis ist nicht archiviert, aber deterministisch reproduzierbar. |
