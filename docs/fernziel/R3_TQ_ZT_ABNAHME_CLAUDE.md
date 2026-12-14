@@ -541,3 +541,16 @@ Lieferung: [Stufe 4](claude/R3_TQ_STUFE4_FABLE.md), PR #405, hier mit `main` zus
 | — | Packungs-Stabilität `vc ≤ C·e` mit absoluter Konstante für `r ≥ 4` | Vermutung |
 
 **Lesart.** Die Bruchstelle ist jetzt ein einzelnes, sauberes Stabilitätsproblem: **Wie weit ist eine Überdeckung mit Überschuss `e` von der größten in ihr enthaltenen Packung entfernt?** Hielte `vc ≤ C·e` mit absoluter Konstante bis `r = q`, folgte sogar `s ≥ c·b/q`, weit mehr als Z-T. Die Messungen (`vc/e ≤ 2`) sprechen dafür, beweisen aber nichts. Ein Gegenmodell bräuchte `vc/e ≳ r`.
+
+## Nachtrag 34, 14.12. 15:20 (Gegenlese Stufe 4, ChatGPT)
+
+Lieferung: [Gegenlese Stufe 4](R3_TQ_GEGENLESE_STUFE4_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 150 | Kugelbild, (I1)–(I4), `σ_r ≤ (r−2)N_{≥2}`. **Präzisierung:** Packungen sind genau die Teilmengen mit paarweisem Abstand ≥ 3; Transversalen sind genau die Packungen der Größe `q^{r−2}`, unter den Überdeckungen also die Mengen mit `k(a) ≤ 1`. Die Kurzform „Transversale = Abstand-3-Codes“ ist ohne Größenbedingung falsch | **B** |
+| 151 | Satz 5 in jeder lateinischen Hülle (`vc` = minimale Knotenüberdeckung des Konfliktgraphen); `e ≤ vc ≤ min{e+τ, C(r,2)e}` für Überdeckungen | **B** |
+| 152 | Folgerung 5.1 auf der Transversalklasse; Schärfe `ρ_q^{trans} = q(q−1)(q−2)` in linearen Hüllen über `F_q`; Matching-Untergrenze auch für `r = 3` | **B** mit dieser Reichweite |
+| 153 | Folgerung 5.2 (gewichtete Summe, nicht punktweise); Z-T ⇐ `Σvc_G = o(r)·Σe_G` **uniform**; oberste Stufe: `α(T) ≤ b − b/(q+1)`, also `vc(T) ≥ s + b/(q+1)`, und `vc(T) ≤ Cs` ⇒ `s ≥ b/((C−1)(q+1))` | **B** |
+
+**Wichtige Folgerung aus Nr. 153 (oberste Stufe).** Auf der Stufe `r = q+1` gibt es keine Transversale. Es gilt `vc(T) ≥ s + b/(q+1)`. Im Fenster `s = Cb/q²` ist dort also `vc/s ≳ q/C`. Packungs-Stabilität mit beschränktem `C` kann auf der obersten Stufe nur gelten, wenn Z-T schon gilt. Der Hebel liegt deshalb auf Stufen `r ≤ q`, wo lineare Hüllen Transversalen haben. Gemessen ist dort `vc/e ≤ 2` (Nr. 156). Bei `r = q` gäbe eine absolute Konstante sogar `s ≥ c·b/q`.
