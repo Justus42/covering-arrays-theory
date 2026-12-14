@@ -100,6 +100,16 @@ class Bau:
             assert it[4].dtype == np.uint64
             bad = [c for c in np.unique(it[4]).tolist() if c not in self.reps and c != 0]
             assert not bad, (it[1], bad[:3])
+        # Gleichungen mit Bahnen, die sonst nirgends vorkommen, sind wirkungslos (freie Variable): weglassen
+        used = np.unique(np.concatenate([it[4] for it in self.items if it[0] != "eq"] +
+                                        [np.array([0], dtype=np.uint64)]))
+        keep, self.dropped_eq = [], 0
+        for it in self.items:
+            if it[0] == "eq" and not np.all(np.isin(it[4], used)):
+                self.dropped_eq += 1
+                continue
+            keep.append(it)
+        self.items = keep
         allc = np.concatenate([it[4] for it in self.items] + [np.array([0], dtype=np.uint64)])
         self.ucodes = np.unique(allc)
         self.U = len(self.ucodes)
@@ -305,5 +315,5 @@ class Modell:
         self.sizes = (self.ucodes >> np.uint64(58)).astype(np.int64)
         B.reps.setdefault(0, np.array([-1, -1, -1, -1]))
         self.reps = np.array([B.reps[int(c)] for c in self.ucodes])
-        log(f"  {self.U} Momentbahnen (Groessen {np.bincount(self.sizes).tolist()}), {neq} Gleichungen, "
+        log(f"  {self.U} Momentbahnen (Groessen {np.bincount(self.sizes).tolist()}), {neq - B.dropped_eq} Gleichungen ({B.dropped_eq} wirkungslose weggelassen), "
             f"PSD-Bloecke {[it[2] for it in self.items if it[0] == 'psd']}, Aufbau {time.time() - t0:.1f} s")
