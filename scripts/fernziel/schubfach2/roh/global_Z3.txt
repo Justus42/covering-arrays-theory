@@ -1,0 +1,9 @@
+# Huelle Z, q=3, r=4, |L|=27
+T = L: q=3 |T|=27 s=18 Loecher=0 Kollisionen=0 Summe_bedient=0 (q+1)hL=0 max bedient/e=0.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={6: 12}
+gierig seed=0: q=3 |T|=15 s=6 Loecher=12 Kollisionen=120 Summe_bedient=120 (q+1)hL=48 max bedient/e=5.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={2: 12}
+gierig seed=1: q=3 |T|=15 s=6 Loecher=12 Kollisionen=100 Summe_bedient=96 (q+1)hL=48 max bedient/e=6.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={1: 4, 2: 6, 4: 2}
+gierig seed=2: q=3 |T|=15 s=6 Loecher=12 Kollisionen=116 Summe_bedient=104 (q+1)hL=48 max bedient/e=5.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={2: 12}
+gierig seed=3: q=3 |T|=15 s=6 Loecher=12 Kollisionen=114 Summe_bedient=105 (q+1)hL=48 max bedient/e=5.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={0: 1, 2: 9, 3: 2}
+gierig seed=4: q=3 |T|=14 s=5 Loecher=13 Kollisionen=86 Summe_bedient=86 (q+1)hL=52 max bedient/e=6.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={0: 2, 1: 2, 2: 6, 3: 2}
+CP-SAT OPTIMAL (untere Schranke |T| >= 13): q=3 |T|=13 s=4 Loecher=14 Kollisionen=80 Summe_bedient=80 (q+1)hL=56 max bedient/e=5.000 Nr.121=1.800 Stufe3=2.073 e_G-Histogramm={0: 4, 2: 8}
+ALLE ZUSICHERUNGEN BESTANDEN
