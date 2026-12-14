@@ -386,3 +386,18 @@ Lieferung: [Starrheit](claude/R3_TQ_STARRHEIT_FABLE.md). Erstlauf `claude:msgbat
 | 126 | Spektren aus Unterraummischungen ⇒ `δ ≥ A/q` | C |
 
 **Lesart.** Der wichtigste Befund ist strategisch. Die Unmöglichkeit steckt erst in `Θ(q)` Schichten gemeinsam. Argumente über ein einzelnes Schichtpaar (K2, ein einzelnes `R` in Kriterium B) sind daher fraglich. Kriterium B mit `q/10` disjunkten Kernen ist davon nicht betroffen. Weiter müsste ein Schubfach zweiter Ordnung den Schlupf `C/2` aus Nr. 120 schließen.
+
+## Nachtrag 24, 14.12. 07:35 (Gegenlese Starrheit, ChatGPT)
+
+Lieferung: [Gegenlese Starrheit](R3_TQ_GEGENLESE_STARRHEIT_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 120 | Schubfachbilanz `M₂ ≥ (q−1)b + ((q+1)(q−2)/2)s`. Unabhängiger Beweis der Folgerung aus Lemma N (Nr. 33) mit `h ≥ (q−1)b − s`, keine Verstärkung von Nr. 33 | **B** |
+| 121 | `s ≥ 2(q−1)b/(q³−q²+2)` für jede lateinische Hülle, ohne Körper. Neu gegenüber dem Registerstand (`s > 0`), war aber unmittelbar aus Lemma N ableitbar. **Korrektur:** Der Faktor über Nr. 78 ist `q(q²−1)/(q³−q²+2)`, nicht `1 + 1/q` (`q = 4`: 6/5) | **B** |
+| 122 | Multiplizitätskalkül `ū ≥ (2q/(q+1))(1 + m/C)`. Gilt für `s > 0` auch ohne Mindestabstand 2. Erzwingt schwere Flächen bei `m = Θ(q)`; bei kleinem `m` erzwingt die Schranke allein nichts, schließt aber auch nichts aus. „Drei oder vier Punkte reichen“ ist keine Konstruktion | **B** mit dieser Reichweite |
+| 123 | **Universeller Ausschluss** von K2(C′) für jedes feste `C′` ⇒ Lemma Z (`C′ = 24C` genügt) | **B** (Implikation) |
+| 123a | Lochgeraden-Lemma; `t ≥ (b+s)/q − s`; im perfekten Obercode `t ≥ 2(b+s)/(q+1) − s` (unter `d_min(X) ≥ 3`) | **B** |
+| — | „Die Unmöglichkeit steckt erst in `Θ(q)` Schichten gemeinsam“ | **Einschätzung**, nicht bewiesen |
+
+**Korrektur zu Nachtrag 23, Lesart:** Die strategische Aussage ist eine Einschätzung. Bewiesen ist nur, dass die Schubfachbilanz bei wenigen Schichten keine schweren Flächen erzwingt.
