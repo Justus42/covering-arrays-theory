@@ -1,0 +1,6 @@
++ python3 stufe_r.py phi Z 3 4 4 10 30
++ python3 stufe_r.py phi E 4 4 1 8 45
++ python3 stufe_r.py phi Z 5 4 1 8 45
++ python3 global_check.py E 4 3 opt 60
++ python3 global_check.py Z 4 3 opt 60
++ python3 stern_nichtlinear.py 6 300

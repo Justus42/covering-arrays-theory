@@ -1,0 +1,8 @@
+q=5 r=4 t=1: e=4 (Soll 4) bedient=80 (Soll >= 32) Loecher=96 bedient/e=20.000 t(r-2)(q-1)=8 trivial=60 => Stufe r beweist hoechstens s >= 5.660 b/q^2 (2(r-1)=6)
+q=5 r=4 t=2: e=20 (Soll 20) bedient=320 (Soll >= 320) Loecher=80 bedient/e=16.000 t(r-2)(q-1)=16 trivial=60 => Stufe r beweist hoechstens s >= 6.977 b/q^2 (2(r-1)=6)
+q=7 r=4 t=1: e=6 (Soll 6) bedient=144 (Soll >= 72) Loecher=288 bedient/e=24.000 t(r-2)(q-1)=12 trivial=84 => Stufe r beweist hoechstens s >= 6.837 b/q^2 (2(r-1)=6)
+q=7 r=4 t=2: e=42 (Soll 42) bedient=1008 (Soll >= 1008) Loecher=252 bedient/e=24.000 t(r-2)(q-1)=24 trivial=84 => Stufe r beweist hoechstens s >= 6.837 b/q^2 (2(r-1)=6)
+q=11 r=4 t=2: e=110 (Soll 110) bedient=4400 (Soll >= 4400) Loecher=1100 bedient/e=40.000 t(r-2)(q-1)=40 trivial=132 => Stufe r beweist hoechstens s >= 6.564 b/q^2 (2(r-1)=6)
+q=13 r=4 t=2: e=156 (Soll 156) bedient=7488 (Soll >= 7488) Loecher=1872 bedient/e=48.000 t(r-2)(q-1)=48 trivial=156 => Stufe r beweist hoechstens s >= 6.479 b/q^2 (2(r-1)=6)
+q=7 r=6 t=3: e=294 (Soll 294) bedient=21168 (Soll >= 21168) Loecher=14112 bedient/e=72.000 t(r-2)(q-1)=72 trivial=420 => Stufe r beweist hoechstens s >= 11.221 b/q^2 (2(r-1)=10)
+q=11 r=6 t=2: e=110 (Soll 110) bedient=13200 (Soll >= 8800) Loecher=146300 bedient/e=120.000 t(r-2)(q-1)=80 trivial=660 => Stufe r beweist hoechstens s >= 10.901 b/q^2 (2(r-1)=10)

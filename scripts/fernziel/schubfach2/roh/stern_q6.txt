@@ -1,0 +1,1 @@
+q=6 linear=False Zeitlimit=300.0s Status=UNKNOWN

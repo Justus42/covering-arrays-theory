@@ -1,0 +1,6 @@
+q=3 r=3: 6 Zusatzpunkte geprueft, e=1, bedient=[6] (Soll r(r-1)(r-2)=6), trivial=9
+q=5 r=3: 20 Zusatzpunkte geprueft, e=1, bedient=[6] (Soll r(r-1)(r-2)=6), trivial=15
+q=5 r=4: 50 Zusatzpunkte geprueft, e=1, bedient=[24] (Soll r(r-1)(r-2)=24), trivial=60
+q=5 r=5: 50 Zusatzpunkte geprueft, e=1, bedient=[60] (Soll r(r-1)(r-2)=60), trivial=150
+q=7 r=4: 50 Zusatzpunkte geprueft, e=1, bedient=[24] (Soll r(r-1)(r-2)=24), trivial=84
+q=7 r=5: 50 Zusatzpunkte geprueft, e=1, bedient=[60] (Soll r(r-1)(r-2)=60), trivial=210
