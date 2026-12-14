@@ -436,3 +436,30 @@ Lieferung: [Kriterium B](claude/R3_TQ_KRITERIUM_B_FABLE.md), PR #395. Kurzabnahm
 **Wichtigster Befund.** Kriterium B misst nur Kollisionen zwischen Kernpunkten. Die erzwungene Masse kann vollständig auf den Naben liegen, und an den echten Arrays für `q = 4, 5` tut sie das auch. In der jetzigen Form trägt die Lochschnitt-Linie über `Λ(R)` daher nicht.
 
 **Korrektur zum Abschlussbericht der Sitzung.** Dort hieß es, aus Vermutung K folge Lemma Z. Der Bericht selbst (§5, Ergebnistabelle) sagt richtig: K schließt nur die reine Nabenlage aus, nicht Lemma Z. Genauer: Aus K folgt mit Satz 5 `μ = ω(b)`, also eine unbeschränkt große Kollisionsmasse in den Kernen. Das ist genau der Hebel, der Kriterium B fehlt.
+
+## Nachtrag 27, 14.12. 12:00 (Vermutung K widerlegt, ChatGPT)
+
+Lieferung: [Vermutung K](R3_TQ_VERMUTUNG_K_CHATGPT.md). Gegenlese durch mich (Kreuzmodell), Beweis vollständig nachvollzogen.
+
+**Konstruktion.** Sei `Q` eine Primzahlpotenz, `q = Q − 1` und `n = Q + 1 = q + 2`. `H` ist die Prüfabbildung des Hamming-Codes `[Q+1, Q−1, 3]_Q`. Ihre `Q²` Fasern zerlegen `(F_Q*)^n`, und jede Faser hat Mindestabstand 3, weil Differenzen im Kern liegen. Also gilt `A_q(q+2,3) ≥ ⌈q^{q+2}/(q+1)²⌉` und damit `q^q − A_q(q+2,3) < 2q^{q−1}`. Gegenprobe: `q = 4` (`Q = 5`) liefert genau 164, die bekannte untere Schranke für `A_4(6,3)` (Brouwer, obere Schranke 176).
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 141 | Vermutung K ist falsch für die unendliche Folge `q = Q − 1` (z. B. `q = 2^r − 1`). Auf ihr ist `q^q − A_q(q+2,3) = Θ(q^{q−1})` (mit Lemma 5a) | **B** |
+| — | K eingeschränkt auf Primzahlpotenzen `q` | offen. Die Folge enthält nur einzelne Primzahlpotenzen, etwa `q = 4, 7, 8, 16`; ob unendlich viele, hängt an Mersenne- und Fermat-Primzahlen |
+
+**Folge für die Lochschnitt-Linie.** Satz 5 (Nr. 138) liefert über reine Codeschranken nur Konstanten. Damit fehlen der Linie beide Hebel: `Λ(R)` sieht die Naben nicht (Nr. 137, 140), und K trägt nicht. Weiter geht es nur mit der zusätzlichen Überdeckungsstruktur echter CA-Kerne, also mit den Naben selbst.
+
+## Nachtrag 28, 14.12. 12:05 (Gegenlese Kriterium B, ChatGPT)
+
+Lieferung: [Gegenlese Kriterium B](R3_TQ_GEGENLESE_KRITERIUM_B_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 138 | Satz 5: Die Kerne ohne `μ` Punkte bilden einen Code der Länge `q+2` mit Mindestabstand 3; `A_q(q+2,3) ≥ B − (2q+1)d − μ`. Gilt ohne Körper | **B** |
+| 139 | Lemma 5a: `A_q(q+2,3) ≤ q^{q+1}/(q+1)` für jedes ganze `q ≥ 2` | **B** |
+| 137 | Satz 4 (a–d), Ersatztext: exakte Zerlegung in Kern und Naben (nach Geradenpaaren); `Λ(R) ≥ max_o τ_o(R) ≥ L` mit `L = [Γ(X_c)+Γ(X_c′) − 2k′(s_c+s_c′)]/[q(q−1)k′] ≤ (s_c+s_c′)/(q−1)`. Reine Nabenlage an echten kleinen Arrays belegt, nicht im asymptotischen Fenster | **B** in dieser Fassung |
+| 137′ | Wörtliche Lesart `Λ(R) ≥ (s_c+s_c′)/(q−1)` als allgemeine Schranke | **falsch** (Gegenbeispiel `q = 4`, zwei Zentren; auch `CA(328)`) |
+| 134 | Satz 1 | plausibel (Kurzprüfung), bleibt C |
+
+**Korrektur zu Nachtrag 26:** Die Zeile zu Nr. 137 gibt die Decke falsch wieder. Gedeckelt ist nur der Schätzwert `L`, nicht `Λ`. Ersatztext wie oben.
