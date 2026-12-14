@@ -1,0 +1,8 @@
+# 2026-12-14T14:59:58Z defekt_cnf.py 8 4 --typ 1 ; kissat --time=3600 cnf/kontrolle_typ1_q8_r4.cnf <drat binaer>
+# sha256 cnf: 47e4814e14cc9ba7d9bf37d10180f14cde4f07508f8556e919f431810ed5e72f  p cnf 512 11347
+s SATISFIABLE
+c conflicts:                                3               60.14 per second
+c decisions:                              131               43.67 per conflict
+c process-time:                                              0.05 seconds
+# kissat exit=10 wall=.055674025 s
+# zeuge: zeugen/kontrolle_typ1_q8_r4.txt sha256 1c781e65571f315e2b95f5827d3e16372a729a20f9e7518c498829d46e06e126 punkte 65

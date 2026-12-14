@@ -590,3 +590,15 @@ Lieferung: [Packung](claude/R3_TQ_PACKUNG_FABLE.md), PR #411, hier mit `main` zu
 | — | Kugel-Stabilität `N_{≥2}(S) ≤ C·r·q·e(S)` (`r ≥ 4`) | offen, kein Gegenmodell, Gleichheit `r(q+r−2)/2` in Satz H |
 
 **Lesart.** `vc` war der falsche Stellvertreter. Gerade die Gegenmodelle zu `vc ≤ C·e` halten die eigentlich gebrauchte Größe `N_{≥2}` auf `≈ rq/2` pro Überschusseinheit. Die neue Bruchstelle ist die Kugel-Stabilität. Bis auf den Faktor `r−2` aus (I3) ist das die ursprüngliche Matching-Vermutung `ρ_r = O(r²q)` in direkter Form, jetzt aber mit Belegen aus allen bekannten Extremmodellen. Der Auftrag „e=1-Defekt“ (Lemma C) verliert dadurch an Gewicht: Er betrifft `vc`, und für `N_{≥2}` ist `e = 1` harmlos (`N_{≥2} ≤ r(r−1)`).
+
+## Nachtrag 37, 14.12. 18:35 (Defektzentrum bei `e = 1`, Claude Code)
+
+Lieferung: [e=1-Defekt](R3_TQ_E1_DEFEKT_CLAUDECODE.md), PR #413, hier zusammengeführt. Kurzabnahme durch Lesen des Abschlussberichts.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 168 | Der zweite Typ aus Lemma C (`c ∉ S`, `e = 1`) existiert nicht für `(q, r) ∈ {(5,4), (7,4), (7,5), (8,4), (9,4), (7,6), (8,5)}` und für `(11, 4)`. Kontrollen: `q = 4` UNSAT; erster Typ 8/8 SAT, Zeugen unabhängig geprüft (`vc = 1`) | Rechnung mit geprüftem DRAT-Beweis (Kodierung nicht gegengelesen) |
+| 169 | Hyperebenen-Reduktion: zweiter Typ für `(q, r)` ⇒ für `(q, r−1)`; Wertebedingung `q ≥ 2r − 1` | C |
+| 170 | Folgerung aus 168 und 169: Für `q ∈ {4, 5, 7, 8, 9, 11}` und jedes `r ≥ 4` ist bei `e = 1` stets `vc = 1` | C (hängt an 169) |
+
+**Einordnung.** Nach Nachtrag 36 ist `vc` nicht mehr die Bruchstelle. Die Ergebnisse runden Lemma C ab, tragen aber zu Z-T nichts bei. Ich empfehle keine weiteren Läufe (`q = 13, 16`) und vorerst keine eigene Gegenlese von §3. Beides kann in eine spätere Sammel-Gegenlese gehen.

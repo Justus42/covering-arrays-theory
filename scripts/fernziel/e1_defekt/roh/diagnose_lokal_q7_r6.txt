@@ -1,0 +1,11 @@
+# 2026-12-14T15:00:39Z defekt_cnf.py 7 6 --lokal 3 ; kissat --time=3600 cnf/diagnose_lokal_q7_r6.cnf <drat binaer>
+# sha256 cnf: 38097a8fc0fb2012507d82011c7b347592401fad62ced53be16f012d3027948a  p cnf 16807 8551
+s UNSATISFIABLE
+c conflicts:                               98             1769.14 per second
+c decisions:                              118                1.20 per conflict
+c process-time:                                              0.05 seconds
+# kissat exit=20 wall=.059353143 s
+# drat bytes: 86328 sha256: ce91db7122405a3070076793577d17953ae14f1e5b23b95b14216562513f1688
+# drat-trim: s VERIFIED
+# drat-trim: verification time: 0.107 seconds
+# drat-trim wall=.116512931 s
