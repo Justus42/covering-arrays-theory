@@ -8,7 +8,7 @@ Zusätzlich gibt es zwei kurze Handargumente (§3). Sie stammen aus dieser Bearb
 - **Hyperebenen-Reduktion:** Gibt es den zweiten Typ für `(q, r)`, dann auch für `(q, r−1)`. Daraus folgt: UNSAT für `r = 4` gibt UNSAT für alle `r ≥ 4` bei gleichem `q`.
 - **Wertebedingung:** Der zweite Typ verlangt `q ≥ 2r − 1`. Das erledigt `(5,4)`, `(7,5)`, `(8,5)` und `(7,6)` schon von Hand und verschärft den Zusatz zu Lemma C (`q ≥ 5`) für `r = 4` auf `q ≥ 7`.
 
-Zusammen mit der Rechnung für `r = 4` gilt dann: **Für `q ∈ {4, 5, 7, 8, 9}` gibt es den zweiten Typ für kein `r ≥ 4`.** Bei `e = 1` ist also in diesen linearen Hüllen stets `vc = 1` (Lemma C). Für die Erweiterung auf `q = 11, 13, 16` siehe §2.3.
+Zusammen mit der Rechnung für `r = 4` gilt dann: **Für `q ∈ {4, 5, 7, 8, 9}` gibt es den zweiten Typ für kein `r ≥ 4`.** Bei `e = 1` ist also in diesen linearen Hüllen (`4 ≤ r ≤ q`) stets `vc = 1` (Lemma C). Mit Symmetriebrechung gilt dasselbe auch für `q = 11` (DRAT geprüft, §2.3); `q = 13, 16` blieben nach 1 h `UNKNOWN`.
 
 ## 1. Tabelle
 
@@ -60,7 +60,13 @@ Ergebnisse:
 
 Wegen der Reduktion (§3.1) genügt `r = 4`. Gerechnet wurde mit `--sb`, Zeitlimit je 3 600 s (`roh/erw_sb_q*_r4.txt`).
 
-ERWEITERUNG_PLATZHALTER
+| `q` | Ergebnis | Kissat | drat-trim | Rohausgabe |
+|---|---|---|---|---|
+| 11 | **UNSAT** | 2 283 s | DRAT 1 125 710 514 B (SHA-256 `ec6780f0…17f46e59`), `s VERIFIED` nach 3 776 s | `roh/erwsbP_q11_r4.txt` |
+| 13 | `UNKNOWN` (Zeitlimit) | 3 600 s | — | `roh/erwsbP_q13_r4.txt` |
+| 16 | `UNKNOWN` (Zeitlimit) | 3 600 s | — | `roh/erwsbP_q16_r4.txt` |
+
+Ohne Symmetriebrechung blieb `q = 11` nach 1 800 s `UNKNOWN` (`roh/erw_q11_r4.txt`). Der Beleg für `q = 11` braucht also zusätzlich die Begründung von `--sb` (§2.1). Für `q = 13, 16` gibt es keinen Befund.
 
 ### 2.4 Diagnosen
 
@@ -109,15 +115,17 @@ Das verschärft den Zusatz zu Lemma C (dort `q ≥ 5`) für `r = 4` auf `q ≥ 7
 | Hyperebenen-Reduktion §3.1 | C (Argument, ungegengelesen) + Klausel-Probe |
 | Wertebedingung `q ≥ 2r − 1` §3.2 | C (Argument, ungegengelesen) + Diagnose `--lokal` |
 | Für `q ∈ {4, 5, 7, 8, 9}` kein zweiter Typ für jedes `r ≥ 4`, also `vc = 1` bei `e = 1` (Lemma C) | Rechnung mit Zertifikat (`r = 4`) + §3.1 |
+| dasselbe für `q = 11` | Rechnung mit Zertifikat (`r = 4`, mit `--sb`) + §2.1 (`--sb`) + §3.1 |
+| `q = 13, 16` | nicht gelaufen bis Ende (Zeitlimit), kein Befund |
 
-**Lesart zu Nr. 157.** Für die gerechneten `q` ist bei `e = 1` stets `vc = 1`. Die Packungs-Stabilität wird von Lemma C dort also nicht widerlegt, und `vc/e = C(r,2)` wird bei `e = 1` nicht realisiert.
+**Lesart zu Nr. 157.** Für `q ∈ {4, 5, 7, 8, 9, 11}` ist bei `e = 1` stets `vc = 1`. Die Packungs-Stabilität wird von Lemma C dort also nicht widerlegt, und `vc/e = C(r,2)` wird bei `e = 1` nicht realisiert.
 
 ## 5. Budget und Hardware
 
 - Cloud-Container, Intel Xeon 2,1 GHz, 4 Threads, bis zu vier Kissat-Läufe gleichzeitig. `moves/sec` entfällt (SAT, keine lokale Suche).
 - `alle.sh` ohne Erweiterung (Kontrollen, 7 Hauptfälle, Gegenprobe `--sb`, Diagnosen, Reduktionsprobe): 42 s Wandzeit.
-- Erweiterung §2.3: ERW_ZEIT_PLATZHALTER.
-- Gesamt unter dem Budget von 2 h. Kein Seed nötig (Kissat ist deterministisch).
+- Erweiterung §2.3: vier Kissat-Läufe parallel (`q = 11` ohne `--sb` 1 800 s; mit `--sb` 2 283 s, 3 600 s, 3 600 s), danach `drat-trim` 3 776 s.
+- Wandzeit gesamt 14:55–16:44 UTC (etwa 1 h 50 min), also innerhalb von 2 h. Die Prozessorzeit lag wegen der parallelen Erweiterung bei etwa 4,2 h; die sieben Auftragsfälle selbst brauchten unter 1 min. Kein Seed nötig (Kissat ist deterministisch).
 
 ## 6. Reproduktion
 
@@ -126,7 +134,7 @@ cd scripts/fernziel/e1_defekt
 # Kissat 4.0.4 (@ 8af8e56) und drat-trim (@ 2e3b2dc) bauen, Pfade setzen:
 export KISSAT=/pfad/kissat DRATTRIM=/pfad/drat-trim
 ./alle.sh                 # Kontrollen, 7 Hauptfaelle, --sb, Diagnosen, Reduktionsprobe (~1 min)
-ERW=1 ./alle.sh           # zusaetzlich r = 4 fuer q = 11, 13, 16
+ERW=1 ./alle.sh           # zusaetzlich r = 4 fuer q = 11, 13, 16 (je bis 1 h, q = 11 drat-trim ~1 h)
 python3 pruefe_zeuge.py zeugen/kontrolle_typ1_q7_r6.txt 7 6 --typ 1
 ```
 

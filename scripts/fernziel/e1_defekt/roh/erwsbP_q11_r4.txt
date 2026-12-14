@@ -6,3 +6,6 @@ c decisions:                         18444309                1.85 per conflict
 c process-time:                         37m 9s            2228.66 seconds
 # kissat exit=20 wall=2282.677018756 s
 # drat bytes: 1125710514 sha256: ec6780f02e282942ce39b5b6d6f374383c3fe6f3963b5385fcfdf28217f46e59
+# drat-trim: s VERIFIED
+# drat-trim: verification time: 3776.382 seconds
+# drat-trim wall=3776.450799798 s
