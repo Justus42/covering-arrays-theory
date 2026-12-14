@@ -353,3 +353,36 @@ Lieferung: [Gegenlese Pseudolösungen](R3_TQ_GEGENLESE_PSEUDO_CHATGPT.md). Vier 
 **Lesart.** Die wirksame Zutat ist die Zweiwertigkeit, nicht das höhere Moment. Das passt zur Kreuzung (Nr. 102a) und zu Codex' Kernen. Ein Beweisweg für den vollen Rang sollte also mit der 0/1-Struktur arbeiten und nicht mit Spektralmomenten allein.
 
 **Fable-Batch Starrheit** (`claude:msgbatch_01Q4nc3mxqCumk8xrxSBhHmS`): Das Denken lief bis zur Grenze von 128.000 Tokens, es kam kein Text (~2,91 $). Fortsetzung offen.
+
+## Nachtrag 22, 14.12. 07:10 (Gegenlese Grad 4, ChatGPT; Replay)
+
+Lieferung: [Gegenlese Grad 4](R3_TQ_GEGENLESE_GRAD4_CHATGPT.md). Die Relaxation, die Schlussregel `φ_0 + Σ max(φ_u,0) < 0` (mit `0 ≤ y_u ≤ 1` für Bahnmittel von 0/1-Lösungen) und die Exaktheit von `cert.py` sind korrekt. Zur Exaktheit gehört eine Absolutbetragsschranke für alle Float64-Zwischensummen (`< 2⁴⁵`). ChatGPT konnte SCS nicht installieren und hat deshalb nicht neu gerechnet.
+
+**Replay (Claude):** Ich habe `cert.py 4 18` mit SCS 3.3.2 neu ausgeführt. Das Ergebnis ist gleich: `EXAKT GEPRUEFT: unzulaessig`, Bilanz `−1,990598·10⁻³`. Rohausgabe: `scripts/fernziel/grad4/roh/replay_cert_q4_bin_d18_claude.txt`. Für `δ = 15, 16, 17` gibt es nur die archivierten Läufe.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 118 | `q = 4`: `δ ≥ 19` für echte `W` in `A_4`, also `F₄`-Hülle `19 ≤ s_min ≤ 24` | **B** (Vermerk: Replay nur für `δ = 18`, `δ = 15–17` archiviert) |
+| 119 | Ohne Zweiwertigkeit kaum Gewinn; „δ = 15 zulässig“ heißt „numerisch mit Zulässigkeit vereinbar“ | Messung |
+| — | „Die Zweiwertigkeit ist die wirksame Zutat“ | Arbeitshypothese |
+
+**Präzisierungen** (für eine spätere Fassung des Berichts):
+- Die Gruppe enthält `ΓL(1,q) = F_q* ⋊ Gal` als Semidirektprodukt.
+- Das Bin-Programm enthält das Grad-2-LP nicht automatisch. Nr. 114 wird separat benutzt.
+- Archiviert werden sollten künftig die ganzzahligen Faktoren `L, λ, μ`.
+
+## Nachtrag 23, 14.12. 07:10 (Fable: gemeinsamer Kern)
+
+Lieferung: [Starrheit](claude/R3_TQ_STARRHEIT_FABLE.md). Erstlauf `claude:msgbatch_01Q4nc3mxqCumk8xrxSBhHmS` ohne Text (~2,91 $), Fortsetzung `claude:msgbatch_01Rptf9gLtxCjWnKp6MkRnNF` (~1,18 $). Ziel nicht erreicht, kein Gegenmodell. Gelesen vollständig.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 120 | Schubfach am Loch ⇒ `M₂ ≥ (q−1)b + ((q+1)(q−2)/2)s` für `T` in **jeder** lateinischen Hülle; nach Fables Lesart Lemma N (Nr. 33) mit `h ≥ (q−1)b − s` | C (Abgleich mit Lemma N offen) |
+| 121 | Folgerung `s ≥ 2(q−1)b/(q³−q²+2)` für jede lateinische Hülle, auch nichtlinear und ohne Körper. Bisher stand dort nur `s > 0` (Nachtrag 6) | C |
+| 122 | Multiplizitätskalkül `ū ≥ 2q/(q+1) + 2h/(q(q+1)s)`: Bei `m` verborgenen Schichten sind Flächen mit Vielfachheit `≈ 2 + 2m/C` erzwungen, schwere Flächen erst bei `m = Θ(q)` | C |
+| 123 | Zwei-Schichten-Kern K2 ⇒ Lemma Z (aus #383); K2 selbst nach Fable riskant | C |
+| 124 | Projektionsidentität `|π_o(Z)| = |Z| − s`; Shearer in `r`-Würfeln (ohne Ertrag) | C |
+| 125 | Volle Teilflachs sättigen alle Richtungen: Lokales Zählen schwerer Flächen trägt nicht | C (Modell) |
+| 126 | Spektren aus Unterraummischungen ⇒ `δ ≥ A/q` | C |
+
+**Lesart.** Der wichtigste Befund ist strategisch. Die Unmöglichkeit steckt erst in `Θ(q)` Schichten gemeinsam. Argumente über ein einzelnes Schichtpaar (K2, ein einzelnes `R` in Kriterium B) sind daher fraglich. Kriterium B mit `q/10` disjunkten Kernen ist davon nicht betroffen. Weiter müsste ein Schubfach zweiter Ordnung den Schlupf `C/2` aus Nr. 120 schließen.
