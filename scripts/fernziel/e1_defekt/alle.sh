@@ -23,5 +23,5 @@ for qr in "5 4" "7 4" "8 4" "9 4" "7 5" "8 5" "7 6" "9 5"; do set -- $qr; L diag
 for qr in "5 5" "7 5" "8 5" "9 5" "7 6"; do set -- $qr; python3 reduktion.py $1 $2; done > roh/reduktion.txt
 # Erweiterung r = 4 auf groessere q (mit Symmetriebrechung), nur mit ERW=1
 if [ "${ERW:-0}" = 1 ]; then
-  for q in 11 13 16; do ZEIT=3600 ./loese.sh erw_sb_q${q}_r4 $q 4 --sb; done
+  for q in 11 13 16; do ZEIT=3600 ./loese.sh erwsbP_q${q}_r4 $q 4 --sb; done
 fi
