@@ -2,3 +2,4 @@ q=4 mode=box delta=16.0 maxw=None: 255 Paarklassen, 257 Zeilen je Block
   Lokalisierung: 257 Zeilen (lokw=None)
   1572 Momentbahnen (Groessen [1, 1, 6, 58, 1506]), 66 Gleichungen (0 wirkungslose weggelassen), PSD-Bloecke [258, 129, 129, 129, 129, 129, 257, 257, 257, 257, 2, 1, 1, 1, 1, 1], Aufbau 98.7 s
   SCS: 208791 Zeilen, 1572 Variablen, nnz 3269248, PSD [258, 129, 129, 129, 129, 129, 257, 257, 257, 257, 2, 1, 1, 1, 1, 1]
+  status solved, t* = -0.00735818 (dual -0.00735818), 1675 Iter., 209.9 s

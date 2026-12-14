@@ -33,7 +33,7 @@ Weitere Messungen (numerisch, SCS, ohne Zertifikat):
 | `q` | Grad 2 P+ | Grad 4 P+ (reell) | Grad 4 P+ mit `0 ≤ x ≤ 1` | Grad 4 R |
 |---|---|---|---|---|
 | 3 | 3,1289 | 3,2042 | 3,4105 | 3,4937 |
-| 4 | 14,8204 | `δ = 15` zulässig, also ≤ 15 | `δ = 15` unzulässig (`t* = −0,015`); `δ = 16`, `17` siehe §3 | `(18, 19]` |
+| 4 | 14,8204 | `δ = 15` zulässig, also ≤ 15 | `δ = 15, 16` unzulässig (`t* = −0,015`, `−0,0074`); `δ = 17` ohne Ergebnis | `(18, 19]` |
 
 Für `q = 3` sind die Werte die unteren Enden der Bisektionsintervalle (`roh/scan_q3_*.txt`).
 
@@ -50,7 +50,7 @@ Für `q = 3` sind die Werte die unteren Enden der Bisektionsintervalle (`roh/sca
   - Lokalisierung nur bis Gewicht 3, oder nur auf dem `Stab(ℓ₀)`-invarianten Teilraum, verliert den Gewinn ganz.
 - **Ohne Zweiwertigkeit** (Fassung P+, reell, Norm `≥ S(δ)`):
   - Grad 4 liegt bei `q = 3` nur 2,4 % über Grad 2 (3,2042 gegen 3,1289), bei `q = 4` unter 1,2 % (`δ = 15` zulässig).
-  - Die **Punktschranken** `0 ≤ x ≤ 1` auf Stufe 4 bringen den größten Teil des Gewinns zurück: bei `q = 3` 3,41 von 3,49, bei `q = 4` ist `δ = 15` ausgeschlossen.
+  - Die **Punktschranken** `0 ≤ x ≤ 1` auf Stufe 4 bringen den größten Teil des Gewinns zurück: bei `q = 3` 3,41 von 3,49, bei `q = 4` sind `δ = 15, 16` ausgeschlossen (R: bis 18).
 - **Lesart für Z-T.** Die Bilanz ist gemischt.
   - Grad 4 mit Zweiwertigkeit trägt bei `q = 4` den Faktor `19/6,4 ≈ 3,0` über Nr. 78, also `19/(A/q²) = 4,75` in Fensterskala (Grad 2: 3,3).
   - Reine vierte Momente der Pseudolösungs-Eigenschaften (P+) bleiben beim Grad-2-Wert. Das stützt die Lesart von Nachtrag 19: Die Zweiwertigkeit ist die wirksame Zutat, nicht das Moment allein.
@@ -139,7 +139,7 @@ Paarzeilen und Lokalisierung bis Gewicht 2 sind schon bei `δ = 16` zulässig (`
 
 **Fassungen ohne 0/1** (`q = 4`):
 - P+ reell ist bei `δ = 15` zulässig (`t* = 1,4·10⁻⁶`) und bei `δ = 17` numerisch auf dem Rand (`t* = −7·10⁻⁷`). Vierte Momente der Pseudolösungs-Eigenschaften allein bringen also höchstens `15 − 14,82`.
-- P+ mit Punktschranken ist bei `δ = 15` klar unzulässig (`t* = −0,0153`). Die Läufe `δ = 16, 17` stehen in `roh/lauf_q4_box_d16.txt` und `d17.txt`; Stand beim Schreiben in §7.
+- P+ mit Punktschranken ist bei `δ = 15` und `δ = 16` klar unzulässig (`t* = −0,0153` bzw. `−0,0074`, `roh/lauf_q4_box_d15.txt`, `d16.txt`). Der Lauf `δ = 17` kam nach etwa 2 h nicht zum Ende (Randnähe, SCS konvergiert langsam) und wurde abgebrochen; `roh/lauf_q4_box_d17.txt` endet daher ohne Statuszeile.
 - Für echte `W` ist R ohnehin stärker. Die Box-Fassung zeigt nur, dass `0 ≤ 1_W ≤ 1` mit der Norm den Hauptteil der Zweiwertigkeit liefert.
 
 ## 4. `q = 3`
@@ -191,7 +191,7 @@ Paarzeilen und Lokalisierung bis Gewicht 2 sind schon bei `δ = 16` zulässig (`
   - `q = 3`: Sekunden je Lauf.
   - `q = 4`: Aufbau 95–125 s, Lösung 0,5–20 min je Lauf.
   - Zertifikate: 1–4,5 min plus 3 s exakte Prüfung.
-  - Box `δ = 17`: über 2 h ohne Abschluss beim Schreiben.
+  - Box `δ = 17`: nach etwa 2 h abgebrochen, ohne Ergebnis.
   - Gesamt etwa 4 h Rechenzeit.
 - **Durchsatz:** entfällt (keine Zug-Suche).
 - **Bestwert:** `δ_echt(A_4) ≥ 19` (vorher 15).
