@@ -1,0 +1,9 @@
+q=3 m=2 bin=True: UF 3, Codes 3, konsistent True
+q=3 m=2 bin=False: UF 4, Codes 4, konsistent True
+q=3 m=3 bin=True: UF 10, Codes 10, konsistent True
+q=3 m=3 bin=False: UF 14, Codes 14, konsistent True
+q=3 m=4 bin=True: UF 34, Codes 34, konsistent True
+q=3 m=4 bin=False: UF 58, Codes 58, konsistent True
+q=4 m=2 bin=True: UF 5, Codes 5, konsistent True
+q=4 m=2 bin=False: UF 6, Codes 6, konsistent True
+ALLE OK
