@@ -1,0 +1,37 @@
+Datei ../../../results/phase7/CA_4250_5_7_5.txt  q=5  N=4250  CA(Staerke q)=True
+Spalte 0: d=1125 s=[225, 225, 225, 225, 225] r=[850, 850, 850, 850, 850] |P|=0
+  Satz4 Gamma(T_c)=[8400, 8400, 8400, 8400, 8400] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 5575, 8400, 16875) (2, -28750, 9125, 16800, 33750) (3, -26250, 11075, 25200, 50625) (4, -23750, 11750, 33600, 67500) (5, -21250, 11375, 42000, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (450, 450)]
+  Satz5 mu=0 Code=0 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+Spalte 1: d=1125 s=[225, 225, 225, 225, 225] r=[825, 825, 825, 825, 825] |P|=125
+  Satz4 Gamma(T_c)=[8400, 8400, 8400, 8400, 8400] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 5575, 8400, 16875) (2, -28750, 9075, 16800, 33750) (3, -26250, 10950, 25200, 50625) (4, -23750, 11650, 33600, 67500) (5, -21250, 11375, 42000, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(50, 50), (1, 1), (0, 0), (0, 0), (0, 0), (450, 450)]
+  Satz5 mu=0 Code=125 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+Spalte 2: d=1125 s=[225, 225, 225, 225, 225] r=[800, 800, 800, 800, 800] |P|=250
+  Satz4 Gamma(T_c)=[8350, 8350, 8350, 8350, 8350] Gamma(X_c)=[50, 50, 50, 50, 50] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 5525, 8350, 16875) (2, -28750, 8950, 16700, 33750) (3, -26250, 10825, 25050, 50625) (4, -23750, 11550, 33400, 67500) (5, -21250, 11375, 41750, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(100, 100), (1, 1), (50, 50), (50, 50), (0, 0), (450, 450)]
+  Satz5 mu=250 Code=0 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12625
+Spalte 3: d=1125 s=[225, 225, 225, 225, 225] r=[825, 825, 825, 825, 825] |P|=125
+  Satz4 Gamma(T_c)=[8300, 8300, 8300, 8300, 8300] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 5475, 8300, 16875) (2, -28750, 8850, 16600, 33750) (3, -26250, 10750, 24900, 50625) (4, -23750, 11550, 33200, 67500) (5, -21250, 11375, 41500, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(50, 50), (1, 1), (0, 0), (0, 0), (0, 0), (450, 450)]
+  Satz5 mu=0 Code=125 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+Spalte 4: d=1125 s=[225, 225, 225, 225, 225] r=[825, 825, 825, 825, 825] |P|=125
+  Satz4 Gamma(T_c)=[8500, 8500, 8500, 8500, 8500] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 5675, 8500, 16875) (2, -28750, 9375, 17000, 33750) (3, -26250, 11350, 25500, 50625) (4, -23750, 11850, 34000, 67500) (5, -21250, 11375, 42500, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(50, 50), (1, 1), (0, 0), (0, 0), (0, 0), (450, 450)]
+  Satz5 mu=0 Code=125 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+Spalte 5: d=1125 s=[375, 250, 125, 0, 375] r=[1000, 875, 750, 625, 1000] |P|=0
+  Satz4 Gamma(T_c)=[15750, 10250, 3750, 0, 14500] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 10250, 15750, 28125) (2, -28750, 16250, 26000, 46875) (3, -26250, 15125, 29750, 56250) (4, -23750, 9375, 29750, 56250) (5, -21250, 11375, 44250, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(0, 0), (0, 0), (0, 0), (0, 0), (0, 0), (125, 750)]
+  Satz5 mu=0 Code=0 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+Spalte 6: d=1125 s=[250, 250, 250, 250, 125] r=[750, 750, 750, 750, 625] |P|=625
+  Satz4 Gamma(T_c)=[7750, 10250, 10250, 10250, 3750] Gamma(X_c)=[0, 0, 0, 0, 0] Schwelle (q-1)b=2500
+  Satz2 (g, untere Schranke, Summe(o-g)+ ausserhalb A, Gamma_G, q*k'*s_G): (1, -31250, 6625, 7750, 18750) (2, -28750, 10500, 18000, 37500) (3, -26250, 13375, 28250, 56250) (4, -23750, 15250, 38500, 75000) (5, -21250, 11375, 42250, 84375)
+  Satz3 Paare=10 Spannweiten (|R|, Komponenten, gleichfarbige Kanten, davon auf ungeradem Kreis, max tau_o, s_c+s_c'): [(250, 250), (1, 1), (0, 0), (0, 0), (0, 0), (375, 500)]
+  Satz5 mu=0 Code=625 Kugelschranke=2693 Lemma5a=2604 B-Lemma5a=521 mu+(2q+1)d=12375
+ALLE PRUEFUNGEN BESTANDEN
