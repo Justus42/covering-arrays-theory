@@ -495,3 +495,14 @@ Lieferung: [Gegenlese Schubfach 2](R3_TQ_GEGENLESE_SCHUBFACH2_CHATGPT.md). Das C
 | — | §2.3 „Höchstens zwei Drittel des Budgets auf vollen Flächen“ als allgemeine Aussage | **falsch**, nur für das Kreuz; streichen |
 
 Nr. 147, 148 bleiben C bzw. Messung.
+
+## Nachtrag 31, 14.12. 14:15 (Stern `q = 6`, Claude Code)
+
+Lieferung: [Stern q=6](R3_TQ_STERN_Q6.md), PR #402. Kurzabnahme durch Lesen des Abschlussberichts. Die DRAT-Prüfungen habe ich nicht wiederholt: 1,4 GB Beweis, etwa 25 min.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 149 | Es gibt keinen lateinischen Würfel der Ordnung 6, in dem ein 4-Flach mit Kreuz nur den Überschuss `e_K = q−1` hat. Drei Kodierungen (Kissat), alle UNSAT. Das volle Modell braucht nur die Umformungen §2a, b und ist mit `drat-trim` `s VERIFIED` geprüft. Kontrollen für `q = 3, 4, 5` und die Positivkontrollen ohne Fortsetzung stimmen mit Schubfach 2 überein | C (Rechnung mit geprüftem DRAT-Beweis); B nach Gegenlese von §2a, b und der Kodierung |
+| — | Lemma K für alle lateinischen Würfel (`q ≥ 7`) | offen |
+
+**Folge:** Das Kreuz kostet im 4-Flach mindestens `q` in jeder Gruppenhülle (Lemma K, C) und in jedem lateinischen Würfel der Ordnung `q ≤ 6`. Die DRAT-Dateien liegen nicht im Repo, nur ihre SHA-256; sie lassen sich deterministisch neu erzeugen.

@@ -1,0 +1,8 @@
+# 2026-12-14T12:26:27Z kissat --time=7200 cnf/kern_q6.cnf <proof.drat (binaer)>
+# sha256 cnf: 1bca1c802baabc1d03b43e97009dbb72ccfe53b35dd8a83e75a4e900ee769475
+s UNSATISFIABLE
+# kissat exit=20 wall=372.895982649 s
+# drat bytes: 626067922 sha256: 9201617f49b3da159692b743207c3ecba46a3b28ee363130150bc8273c6602cc
+# drat-trim: s VERIFIED
+# drat-trim: verification time: 542.903 seconds
+# drat-trim wall=542.940658013 s
