@@ -1,0 +1,4 @@
+# sa_lauf.py q=5 r=5 schritte=10000000 T=2->0.2 seeds=1..1 start=zuf SA_W=4
+e=40 seed=1: nu_g=41 (untere Schranke vc); vc=41 (OPTIMAL, vc>=41) vc/e=1.025  [53.8 s]
+e=60 seed=1: nu_g=64 (untere Schranke vc); vc=64 (OPTIMAL, vc>=64) vc/e=1.067  [81.7 s]
+# ABGEBROCHEN nach Zeitbudget (Auftrag: etwa 2 h)

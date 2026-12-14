@@ -1,0 +1,1 @@
+S: q=7 r=4 e=16 vc=19 (OPTIMAL); Doppellift t=1500,2400: r=6 e'=784 vc'=931 (OPTIMAL, vc' >= 931; Satz L >= 931) vc'/e'=1.1875 [0 s]

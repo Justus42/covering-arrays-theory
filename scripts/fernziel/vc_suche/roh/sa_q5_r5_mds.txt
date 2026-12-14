@@ -1,0 +1,5 @@
+# sa_lauf.py q=5 r=5 schritte=10000000 T=2->0.2 seeds=1..2 start=mds
+e=10 seed=1: nu_g=11 (untere Schranke vc); vc=11 (OPTIMAL, vc>=11) vc/e=1.100  [15.0 s]
+e=10 seed=2: nu_g=10 (untere Schranke vc); vc=10 (OPTIMAL, vc>=10) vc/e=1.000  [15.1 s]
+e=20 seed=1: nu_g=21 (untere Schranke vc); vc=21 (OPTIMAL, vc>=21) vc/e=1.050  [27.4 s]
+e=20 seed=2: nu_g=21 (untere Schranke vc); vc=21 (OPTIMAL, vc>=21) vc/e=1.050  [27.0 s]

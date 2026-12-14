@@ -1,0 +1,31 @@
+# disjunkt.py q=4 r=3 e=1 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# disjunkt.py q=4 r=3 e=2 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# disjunkt.py q=4 r=3 e=3 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# disjunkt.py q=5 r=3 e=1 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=1 vc=3 (alpha OPTIMAL, vc >= 3) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q5_r3_e1_alle.txt
+# disjunkt.py q=5 r=3 e=2 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# disjunkt.py q=5 r=3 e=3 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.0 s
+# disjunkt.py q=7 r=3 e=1 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=1 vc=3 (alpha OPTIMAL, vc >= 3) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q7_r3_e1_alle.txt
+# disjunkt.py q=7 r=3 e=2 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=2 vc=6 (alpha OPTIMAL, vc >= 6) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q7_r3_e2_alle.txt
+# disjunkt.py q=7 r=3 e=3 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=8 r=3 e=1 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=1 vc=3 (alpha OPTIMAL, vc >= 3) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q8_r3_e1_alle.txt
+# disjunkt.py q=8 r=3 e=2 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=2 vc=6 (alpha OPTIMAL, vc >= 6) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q8_r3_e2_alle.txt
+# disjunkt.py q=8 r=3 e=3 W=alle (|W|=3) zeit=20.0 arbeiter=4: INFEASIBLE nach 0.1 s
+# disjunkt.py q=9 r=3 e=1 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=1 vc=3 (alpha OPTIMAL, vc >= 3) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q9_r3_e1_alle.txt
+# disjunkt.py q=9 r=3 e=2 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.0 s
+e=2 vc=6 (alpha OPTIMAL, vc >= 6) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q9_r3_e2_alle.txt
+# disjunkt.py q=9 r=3 e=3 W=alle (|W|=3) zeit=20.0 arbeiter=4: OPTIMAL nach 0.1 s
+e=3 vc=9 (alpha OPTIMAL, vc >= 9) vc/e=3.000 (Struktur garantiert >= 3)
+Zeuge: zeugen/disjunkt_q9_r3_e3_alle.txt

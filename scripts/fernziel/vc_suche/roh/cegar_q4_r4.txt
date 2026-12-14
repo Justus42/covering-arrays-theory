@@ -1,0 +1,4 @@
+# cegar.py, Ausgabe aus der Sitzung uebernommen (Lauf per timeout abgebrochen nach e=3)
+cegar.py q=4 r=4 e=1 V=3: INFEASIBLE nach 9 Runden, 8 Schnitte, 21.5 s; also max vc <= 2
+cegar.py q=4 r=4 e=2 V=5: INFEASIBLE nach 9 Runden, 8 Schnitte, 80.4 s; also max vc <= 4
+cegar.py q=4 r=4 e=3 V=7: ZEIT nach 9 Runden, 8 Schnitte, 120.0 s

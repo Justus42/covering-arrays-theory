@@ -1,0 +1,4 @@
+roh/struktur_q7_r4_lift_1230.txt: 294 Flaechen, 196 Zusatzbloecke
+# lift_lauf.py q=7 r=4 -> r+m=5 t=1230 schritte=10000000 T=2->0.2 seeds=1..3 SA_W=4 zeit_alpha=600.0
+e=12 seed=1: nu_g=13 (untere Schranke vc); vc=13 (OPTIMAL) vc/e=1.083 [15.8 s] | Lift r=5: Ueberdeckung=ja
+e=12 seed=2: nu_g=13 (untere Schranke vc); vc=13 (OPTIMAL) vc/e=1.083 [14.9 s] | Lift r=5: Ueberdeckung=ja
