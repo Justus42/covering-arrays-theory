@@ -1,0 +1,5 @@
+# Clusterkosten, Huelle Z, q=7, r=4, q-1=6, Zeitlimit 100.0s
+# Cluster | Punkte | min e | Status | untere Schranke | bedient | je_Spitze | (r-1)(r-2)(q-1)^2
+Einzelflaeche 12 | 7 | 6 | OPTIMAL | 6 | 144 | [24, 24, 48, 48] | 216
+Kreuz 12+13 | 13 | 11 | FEASIBLE | 5 | 238 | [43, 53, 53, 89] | 216
+Stern 12+13+14 | 19 | 15 | FEASIBLE | 8 | 378 | [63, 104, 103, 108] | 216

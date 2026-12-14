@@ -1,0 +1,11 @@
+# Stufe 3, Quadrat Z, q=6, Zeitlimit je e: 60.0s
+# e  Phi(e)  Status  Phi/e  bewiesen  (2q+2)e  je_Spitze  Kollisionen  Paare
+1 6 OPTIMAL 6.000 10 14 [2, 2, 2] 6 3
+2 16 OPTIMAL 8.000 22 28 [6, 6, 4] 16 8
+3 33 FEASIBLE 11.000 36 42 [11, 11, 11] 33 18
+4 41 FEASIBLE 10.250 52 56 [17, 17, 7] 41 25
+5 55 FEASIBLE 11.000 70 70 [25, 5, 25] 55 35
+6 55 FEASIBLE 9.167 72 84 [24, 24, 7] 57 39
+7 57 FEASIBLE 8.143 69 98 [23, 11, 23] 61 44
+8 59 FEASIBLE 7.375 66 112 [15, 22, 22] 67 50
+# rho_3 = max Phi/e = 11 = 11.0000; 2q = 12, 3q = 18

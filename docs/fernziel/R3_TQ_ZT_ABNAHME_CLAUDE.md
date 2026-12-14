@@ -463,3 +463,20 @@ Lieferung: [Gegenlese Kriterium B](R3_TQ_GEGENLESE_KRITERIUM_B_CHATGPT.md). Prü
 | 134 | Satz 1 | plausibel (Kurzprüfung), bleibt C |
 
 **Korrektur zu Nachtrag 26:** Die Zeile zu Nr. 137 gibt die Decke falsch wieder. Gedeckelt ist nur der Schätzwert `L`, nicht `Λ`. Ersatztext wie oben.
+
+## Nachtrag 29, 14.12. 12:55 (Schubfach zweiter Ordnung, Fable in Claude Code)
+
+Lieferung: [Schubfach 2](claude/R3_TQ_SCHUBFACH2_FABLE.md), PR #399. Den PR habe ich wegen eines RUN_LOG-Konflikts hier mit `main` zusammengeführt. Kurzabnahme durch Lesen der Ergebnistabelle. Alles C bzw. Messung, Gegenlese an ChatGPT.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 142 | Lokalisierung: Jede Kollision liegt in einem 3-Flach; transversale 3-Flachs sind kollisionsfrei; `Σ_G e_G = s` je 3-Typ | C |
+| 143 | Satz 1: `2q−1 ≤ ρ₃(q) ≤ min{(q+√(13q²+36))/2, 2q+2+√(54q)}` für jedes lateinische Quadrat | C |
+| 144 | Satz 2: `s ≥ 6(q−1)b/(ρ₃·q(q−1)+6)`, also `s ≥ (3 − O(q^{−1/2}))·b/q²` für **jede** lateinische Hülle (vorher Nr. 121: Konstante 2) | C |
+| 145 | `ρ₃(3) = 6`, `ρ₃(4) = 15/2`, `ρ₃(5) = 9`; jede lateinische Hülle: `s ≥ 3, 12, 81` (`q = 3, 4, 5`) | C + Messung (CP-SAT ohne Zertifikat) |
+| 146 | Satz 3 (Hierarchie in `r`), Kriterium: Z-T ⇐ `ρ_r(q) = o(r³q)` für ein `r(q) → ∞`; Z-T ⇔ `ρ_{q+1}(q) = o(q⁴)` | C |
+| 147 | Satz 4 und Lemma P (Grenzen fester Stufen in linearen Hüllen): Stufe `r` beweist höchstens `s ≥ 2(r−1)b/(q(q−1))`; keine Stufe `r ≤ q` mit einer Überdeckung ohne Überschuss mehr als `b/q` | C + Messung |
+| 148 | Lemma K: Kreuz im 4-Flach mit `e_K = q−1` ist in Gruppenhüllen unmöglich; gerechnet kostet es `2q−3` (`q = 4, 5`) | C + Messung |
+| — | Matching-Vermutung `ρ_r = O(r²q)` in linearen Hüllen (gäbe `s ≥ c·b/q`) | Vermutung |
+
+**Lesart.** Der Schlupf `C/2` schließt sich um den Faktor 3/2, nicht ganz: Im lateinischen Quadrat können zwei der drei Richtungen zugleich voll sein (Kreuz). Neu und tragfähig ist die Hierarchie über `r` Koordinaten. Jede feste Stufe gibt nur eine Konstante, aber Z-T ist gleichwertig zu einer Wachstumsschranke für `ρ_r`. Die nächste Bruchstelle ist eine robuste Fassung von Lemma K bei `r = 4`.

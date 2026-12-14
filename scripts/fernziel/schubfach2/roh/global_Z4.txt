@@ -1,0 +1,7 @@
+# Huelle Z, q=4, r=5, |L|=256
+T = L: q=4 |T|=256 s=192 Loecher=0 Kollisionen=0 Summe_bedient=0 (q+1)hL=0 max bedient/e=0.000 Nr.121=7.680 Stufe3=9.311 e_G-Histogramm={12: 160}
+gierig seed=0: q=4 |T|=123 s=59 Loecher=133 Kollisionen=2943 Summe_bedient=2523 (q+1)hL=665 max bedient/e=6.500 Nr.121=7.680 Stufe3=9.311 e_G-Histogramm={1: 3, 2: 29, 3: 47, 4: 44, 5: 19, 6: 11, 7: 5, 8: 2}
+gierig seed=1: q=4 |T|=121 s=57 Loecher=135 Kollisionen=2874 Summe_bedient=2474 (q+1)hL=675 max bedient/e=7.500 Nr.121=7.680 Stufe3=9.311 e_G-Histogramm={1: 4, 2: 35, 3: 44, 4: 43, 5: 22, 6: 5, 7: 5, 8: 1, 9: 1}
+gierig seed=2: q=4 |T|=119 s=55 Loecher=137 Kollisionen=2838 Summe_bedient=2467 (q+1)hL=685 max bedient/e=7.500 Nr.121=7.680 Stufe3=9.311 e_G-Histogramm={1: 4, 2: 33, 3: 48, 4: 44, 5: 26, 6: 5}
+CP-SAT FEASIBLE (untere Schranke |T| >= 65): q=4 |T|=101 s=37 Loecher=155 Kollisionen=2247 Summe_bedient=2139 (q+1)hL=775 max bedient/e=7.500 Nr.121=7.680 Stufe3=9.311 e_G-Histogramm={1: 25, 2: 74, 3: 49, 4: 10, 5: 2}
+ALLE ZUSICHERUNGEN BESTANDEN
