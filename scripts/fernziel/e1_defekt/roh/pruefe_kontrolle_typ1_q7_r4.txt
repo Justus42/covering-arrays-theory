@@ -1,0 +1,2 @@
+q=7 r=4 typ=1 |S|=50 Konfliktkanten=6 groesste Komponente=7 alpha=49 vc=1
+OK

@@ -1,0 +1,8 @@
+# 2026-12-14T15:04:03Z defekt_cnf.py 9 5 --lokal 2 ; kissat --time=600 cnf/diagnose_lokal_q9_r5.cnf <drat binaer>
+# sha256 cnf: f25995f5bb068d4c8181611233da544b6c9aad89c87b70836a28a6d1f3566860  p cnf 6561 9811
+s SATISFIABLE
+c conflicts:                               53             1277.97 per second
+c decisions:                              119                2.25 per conflict
+c process-time:                                              0.04 seconds
+# kissat exit=10 wall=.044620047 s
+# zeuge: zeugen/diagnose_lokal_q9_r5.txt sha256 3d32b9d93fd186c120b19944159a63ba451e4abd0e314fa5deda53e2ab7e1a4c punkte 5976

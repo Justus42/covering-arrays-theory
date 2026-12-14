@@ -1,0 +1,11 @@
+# 2026-12-14T15:00:35Z defekt_cnf.py 8 5 --sb ; kissat --time=3600 cnf/typ2sb_q8_r5.cnf <drat binaer>
+# sha256 cnf: e170444946206b6bec34642b168b475b7d90ba47932c8724134e9b3a89725ca0  p cnf 4096 148832
+s UNSATISFIABLE
+c conflicts:                              415             1174.86 per second
+c decisions:                              649                1.56 per conflict
+c process-time:                                              0.35 seconds
+# kissat exit=20 wall=.362475890 s
+# drat bytes: 1451852 sha256: e09c88802472dc3bd90760f7b62cfb637b7e834f5776fa553af2bb9586468643
+# drat-trim: s VERIFIED
+# drat-trim: verification time: 1.415 seconds
+# drat-trim wall=1.423737963 s

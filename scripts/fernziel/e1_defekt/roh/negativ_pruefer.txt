@@ -1,0 +1,5 @@
+weniger: exit=1 FEHLER:   |S| = 49 statt 50 
+verschoben: exit=1 FEHLER:   Typ (0, 2): 48 von 49 Flaechen belegt 
+ohne0: exit=1 FEHLER:   doppelte Punkte 
+nichtL: exit=1 FEHLER:   nicht in L: (1, 1, 4, 2) 
+typ1-Zeuge als Typ 2: exit=1 FEHLER:   Lage von 0 falsch 

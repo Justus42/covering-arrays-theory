@@ -1,0 +1,5 @@
+q=5: 1675 Klauseln von r=4, abgebildet in CNF r=5 (13791 Klauseln): fehlend 0
+q=7: 6589 Klauseln von r=4, abgebildet in CNF r=5 (75661 Klauseln): fehlend 0
+q=8: 11347 Klauseln von r=4, abgebildet in CNF r=5 (148831 Klauseln): fehlend 0
+q=9: 18319 Klauseln von r=4, abgebildet in CNF r=5 (270291 Klauseln): fehlend 0
+q=7: 75661 Klauseln von r=5, abgebildet in CNF r=6 (792631 Klauseln): fehlend 0

@@ -1,0 +1,8 @@
+# 2026-12-14T15:00:37Z defekt_cnf.py 7 3  ; kissat --time=3600 cnf/diagnose_r3_q7.cnf <drat binaer>
+# sha256 cnf: 77decf01c451b97de8552975d9c10fb33e02078ef9c6582ba5870ba4c1825963  p cnf 49 523
+s SATISFIABLE
+c conflicts:                                0                0.00 per second
+c decisions:                                0                0.00 per conflict
+c process-time:                                              0.00 seconds
+# kissat exit=10 wall=.005173508 s
+# zeuge: zeugen/diagnose_r3_q7.txt sha256 85d7368453abdea4ba8d3ad2661759e9a5ba61a055d8b8d8be2fcd8d384c6c78 punkte 8
