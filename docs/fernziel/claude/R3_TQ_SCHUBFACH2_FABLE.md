@@ -7,7 +7,7 @@
 **Kernbefunde:**
 - **Die gesuchte Kopplung sitzt im 3-Flach.** Eine Kollision mit Spitze `m` und Basis `{j, j′}` liegt ganz im 3-Flach `G` vom Typ `{m, j, j′}`. `L ∩ G` ist ein lateinisches Quadrat, `T ∩ G` überdeckt Zeilen, Spalten und Symbole. Die drei Dreiecke auf demselben Tripel (jede der drei Koordinaten als Spitze) zehren von **einer** Zahl `e_G = |T ∩ G| − q`. Die Bilanz Nr. 120 gibt jedem der drei das volle Budget.
 - **Das schließt den Schlupf nur um den Faktor 3/2.** Im 3-Flach können zwei der drei Richtungen gleichzeitig satt sein (Kreuz), nie alle drei. Daraus folgt für **jede** lateinische Hülle `s ≥ (3 − o(1))·b/q²` statt `(2 − o(1))·b/q²`. Mehr gibt die Zählung auf drei Koordinaten nicht her.
-- **Dieselbe Zählung auf `r` Koordinaten ist eine Hierarchie.** Stufe 3 ist der Satz oben, Stufe `q+1` ist Z-T selbst. Jede feste Stufe `r` beweist in linearen Hüllen höchstens `s ≥ 2(r−1)·b/(q(q−1))`. Das Hindernis ist explizit: ein MDS-Code plus ein volles Matching-Flach. Kollisionszählungen auf beschränkt vielen Koordinaten reichen also nicht; `r` muss mit `q` wachsen.
+- **Dieselbe Zählung auf `r` Koordinaten ist eine Hierarchie.** Stufe 3 ist der Satz oben, Stufe `q+1` ist Z-T selbst. Jede feste Stufe `r` beweist in linearen Hüllen höchstens `s ≥ 2(r−1)·b/(q(q−1))`, und keine Stufe `r ≤ q` mehr als `b/q`. Die Hindernisse sind explizit: ein MDS-Code plus ein volles Matching-Flach, und ein MDS-Code plus ein einzelner Punkt. Kollisionszählungen auf beschränkt vielen Koordinaten reichen also nicht; `r` muss mit `q` wachsen.
 - **Ab Stufe 4 wird das Kreuz teuer.** In einem 4-Flach einer Gruppenhülle kostet ein Kreuz mehr als `q−1` (Beweis). Gerechnet sind es `2q−3` (`q = 4, 5`), also fast so viel wie zwei getrennte Flächen. Die Kostenteilung, von der Stufe 3 lebt, verschwindet eine Dimension höher. Eine robuste Fassung davon fehlt; dort ist die Bruchstelle.
 
 | Aussage | Ergebnis | Belegart (Vorschlag) | Stelle |
@@ -19,10 +19,11 @@
 | Exakte Werte `ρ₃(3) = 6`, `ρ₃(4) = 15/2`, `ρ₃(5) = 9` (alle Isotopieklassen); daraus jede lateinische Hülle: `s ≥ 3` (`q = 3`), `s ≥ 12` (`q = 4`), `s ≥ 81` (`q = 5`) | gerechnet (CP-SAT, optimal) + Satz 2 | C + Messung | §2.4 |
 | Satz 3 (Hierarchie): `s ≥ (q−1)b/(1 + ρ_r·q(q−1)/(r(r−1)(r−2)))`; monoton in `r`; triviales `ρ_r` gibt auf jeder Stufe genau Nr. 121; Stufe `q+1` ist exakt | bewiesen | C | §3 |
 | Satz 4 (Grenze fester Stufe): lineare Hülle, `r ≤ q`: `ρ_r ≥ ⌊r/2⌋(r−2)(q−1)`, also beweist Stufe `r` höchstens `s ≥ 2(r−1)b/(q(q−1))` (`r` gerade) | bewiesen (Konstruktion), nachgerechnet | C + Messung | §4 |
+| Lemma P (Decke): `ρ_r ≥ r(r−1)(r−2)`, sobald ein `r`-Flach eine Überdeckung mit `e = 0` hat (lineare Hülle, `r ≤ q`); keine solche Stufe beweist mehr als `s ≥ b/q` | bewiesen, nachgezählt | C + Messung | §4 |
 | Lemma K: 4-Flach mit Kreuz und `e_K = q−1` ⇒ Stern und lateinisches Quadrat der Ordnung `q−1` mit drei Regenbogenbedingungen; in Gruppenhüllen unmöglich | bewiesen | C | §5 |
 | Kreuz im 4-Flach kostet `2q−3` (Hüllen `F₄`, `Z₅`); Stern zu Kosten `q−1` existiert in **keinem** lateinischen Würfel der Ordnung 4 oder 5 | gerechnet (CP-SAT, optimal bzw. unlösbar) | Messung | §5 |
 | Kriterium: Z-T ⇐ `ρ_r(q) = o(r³q)` für ein `r = r(q) → ∞`; Z-T ⇔ `ρ_{q+1}(q) = o(q⁴)` | bewiesen (Umformulierung) | C | §3, §6 |
-| „In linearen Hüllen ist `ρ_r = O(r²q)`“ (Matching-Vermutung; gäbe `s ≥ c·b/q`) | nicht bewiesen; `r = 3` bewiesen, `r = 4` nur kleine `q` gerechnet | Vermutung | §6 |
+| „In linearen Hüllen ist `ρ_r = O(r²q)`“ (Matching-Vermutung; gäbe `s ≥ c·b/q`) | nicht bewiesen; nur `r = 3` (Satz 1) | Vermutung | §6 |
 
 ## 0. Bezeichnungen
 
@@ -98,11 +99,21 @@ Division durch `q+1` und Auflösen nach `s`. □
 
 ### 2.4 Exakte Werte für kleine `q`
 
-`Φ_q(e) = max σ₃` bei Überschuss `e`, gerechnet mit CP-SAT je Isotopieklasse (`q = 3`: 1 Klasse, `q = 4`: 2, `q = 5`: 2). Rohausgaben `roh/stufe3_*.txt`.
+`Φ(e) = max σ₃` bei Überschuss `e` in einem festen lateinischen Quadrat, gerechnet mit CP-SAT. Für `q = 3, 4, 5` sind alle Isotopieklassen dabei (1, 2, 2 Klassen; `N₅` enthält ein Interkalat, `Z₅` keines). Rohausgaben `roh/stufe3_*.txt`.
 
-STUFE3_TABELLE
+| Quadrat | `e=1` | 2 | 3 | 4 | 5 | 6 | 7 | 8 | `max Φ/e` |
+|---|---|---|---|---|---|---|---|---|---|
+| `Z₃` | 6 | 10 | 9 | 6 | 3 | | | | 6 (`e = 1`) |
+| `Z₄` | 6 | 15 | 21 | 24 | 21 | 18 | 15 | 12 | 15/2 (`e = 2`) |
+| `Z₂²` | 6 | 15 | 21 | 24 | 21 | 18 | 15 | 12 | 15/2 (`e = 2`) |
+| `Z₅` | 6 | 18 | 26 | 36 | ≥ 36 | ≥ 37 | 39 | 36 | 9 (`e = 2, 4`) |
+| `N₅` (nicht zyklisch) | 6 | 18 | 26 | 36 | ≥ 36 | 39 | 39 | 36 | 9 (`e = 2, 4`) |
+| `Z₆` | 6 | 16 | ≥ 33 | ≥ 41 | ≥ 55 | ≥ 55 | ≥ 57 | ≥ 59 | ≥ 11 (`e = 3, 5`) |
 
-- `ρ₃(4) = 15/2` wird bei `e = 2` angenommen, nicht am Kreuz (`e = 3`, Verhältnis 7). Die Konfiguration ist der Dreierstern: je drei Zellen in einer Zeile, einer Spalte und einer Symbolklasse. Für `e ≤ (q−1)/2` gibt er `3e(e+1)`. Ab `q = 5` gewinnt das Kreuz oder liegt gleichauf.
+- Einträge ohne „≥“ sind `OPTIMAL` oder gleich der Schranke aus Satz 1; „≥“ heißt Zeitlimit (`FEASIBLE`). Für `q = 3, 4` sind alle `e` bis `q²−q−1` gerechnet (Rohausgabe). Jeder gefundene Wert erfüllt Satz 1 (Zusicherung im Skript).
+- `ρ₃(3) = 6`, `ρ₃(4) = 15/2`, `ρ₃(5) = 9` sind damit exakt: Für `q = 5` sind `e ≤ 4` optimal gelöst, und für `e ≥ 5` gibt Schritt 4 von Satz 1 `Φ/e ≤ 3(20−e)/e ≤ 9`. Ordnung 6 hat mehr Isotopieklassen als die eine gerechnete, und die Werte ab `e = 3` sind nur untere Schranken; `ρ₃(6)` ist offen (`≥ 11 = 2q−1`).
+- **Zweites Extremal: der Stern.** Je eine Zeile, Spalte und Symbolklasse mit `e+1` Zellen von `S`. Gehen die drei Linien durch eine gemeinsame Zelle (möglich für `e ≤ (q−1)/2`), so erlaubt die Paarschranke `3e(e+1)`; erreicht bei `q = 5, e = 2` (18), nicht in `Z₆` bei `e = 2` (16 statt 18: die übrigen Zellen müssen die restlichen Linien treffen, das hängt vom Quadrat ab). Für `e = q/2` schneiden sich die drei Linien paarweise in `S`, und je Spitze fällt ein Paar aus: `3e(e+1) − 3`; das sind 15 bei `q = 4` und 33 bei `q = 6`.
+- Stern gegen Kreuz: `q = 4` Stern (`15/2 > 7`), `q = 5` gleich (9), `q = 6` gleich (11, soweit gerechnet), ab `q = 7` liegt der Stern darunter (höchstens `3(e+1)` mit `e ≤ q/2`).
 - Eingesetzt in Satz 2 (Rohausgabe `roh/schranken.txt`):
 
 | `q` | `b` | Nr. 121 | Satz 2 mit Satz 1 | Satz 2 mit exaktem `ρ₃` | Obergrenze der Stufe 3 (`ρ₃ ≥ 2q−1`) |
@@ -164,10 +175,16 @@ beweisen. Für `r = 4` ist das `≈ 6b/q²`, für `r = 6` `≈ 10b/q²`.
 **Was das zeigt.**
 - Eine Kollisionszählung, die nur beschränkt viele Koordinaten gleichzeitig ansieht, liefert eine Konstante und kein `ω`. Das Gegenmodell ist kein exotisches Objekt, sondern ein MDS-Code mit einem eingesetzten Produkt voller Geraden.
 - Der Mechanismus: Im Flach `P` teilen sich `t·q^{t−1}` volle Geraden in `t` disjunkten Richtungen die Kosten `q^{t−1}(q−1)`. Jede Gerade kostet nur `(q−1)/t` statt `q−1`. Richtungen mit gemeinsamer Koordinate teilen dagegen nicht (§5), und volle Teilflachs sind redundant (Nr. 125).
-- Auf Stufe `q+1` gibt es `S₀` nicht (kein `g` mit `q+1` verschiedenen Werten). Dort ist das Modell also kein Gegenbeispiel zu Z-T.
-- Für `q ≫ r²` ist die Schranke `t(r−2)(q−1)` die ganze Bedienung des Clusters. Bei kleinem `q` kommen Bedienungen durch die Flächen mit `E = 1` hinzu (Paare aus einem Punkt von `P` und einem von `S₀`); sie zählen je Paar so viel wie ein Paar in einer vollen Fläche, sind je Budgeteinheit aber um den Faktor `q/2` schlechter.
+- Auf Stufe `q+1` gibt es kein `S₀`: Das wäre ein `T` mit `s = 0`, und Nr. 121 schließt das aus (linear: kein `g` mit `q+1` verschiedenen Werten). Dort ist das Modell also kein Gegenbeispiel zu Z-T.
+- Satz 4 zählt nur die Bedienung durch die vollen Geraden. Hinzu kommen Bedienungen durch Flächen mit `E = 1` (Paare aus einem Punkt von `P` und einem von `S₀`). Das ist der Mechanismus von Lemma P unten; er ist in der Tabelle für `t = 1` und für `(q, r, t) = (11, 6, 2)` sichtbar.
 
-Nachgerechnet ohne Solver (`cluster_auswertung.py`, Rohausgabe `roh/cluster_auswertung.txt`):
+**Lemma P (Punktmodell).** Sei `G` ein `r`-Flach und `S₀ ⊆ L_G` treffe jede 2-Fläche von `G` genau einmal (`e = 0`). Für jeden Punkt `z ∈ L_G∖S₀` hat `S = S₀ ∪ {z}` den Überschuss 1 und `σ_r(S) = r(r−1)(r−2)`. Also `ρ_r ≥ r(r−1)(r−2)`, sobald es ein solches `S₀` gibt; in linearen Hüllen ist das für `r ≤ q` der Fall.
+
+*Beweis.* Für jede Orientierung `{j, j′}` enthält die Fläche durch `z` genau einen Punkt `w ∈ S₀`; `z` und `w` unterscheiden sich genau in `j` und `j′`. Sei `m ∉ {j, j′}` und `p` der Punkt von `L_G`, der mit `z` außerhalb `{j, m}` übereinstimmt und den `j`-Wert von `w` hat. Dann liegt `z` in `F_{mj}(p)` und `w` in `F_{mj′}(p)`, und `z_m = w_m`. `p` ist ein Loch: `p ≠ z`, und `p ∉ S₀`, weil `F_{mj′}(p)` schon `w ∈ S₀` enthält. Also ist `(p, m)` bedient. Aus `(p, m)` liest man `j` ab (die zweite Koordinate, in der `p` von `z` abweicht) und dann `j′`: Hätten die `S₀`-Punkte `w, w″` zu `j′ ≠ j″` denselben `j`-Wert, so lägen beide in einer Fläche der Orientierung `{j′, j″}`. Das gibt `r(r−1)(r−2)` verschiedene bediente Paare. Mehr gibt es nicht: Jede Kollision braucht zwei `S`-Punkte in einer Fläche, also das Paar `{z, w}` einer der `C(r, 2)` Flächen durch `z`, und jedes Paar bedient je Spitze höchstens zwei Löcher (§3). □
+
+**Folge (Decke bei `b/q`).** Mit `ρ_r ≥ r(r−1)(r−2)` gibt Satz 3 höchstens `s ≥ (q−1)b/(1 + q(q−1)) < b/q`. In linearen Hüllen beweist also keine Stufe `r ≤ q` mehr als `b/q`, und Stufe `r` höchstens `min{2(r−1)/(q(q−1)), 1/q}·b`. Für `q ≤ 7` und `r = 4` ist das Punktmodell das stärkere Hindernis (`24 ≥ 4(q−1)`). Nachgezählt in `punkt_auswertung.py` (`roh/punkt_auswertung.txt`): `(q, r) = (3,3), (5,3), (5,4), (5,5), (7,4), (7,5)`, je bis zu 50 Zusatzpunkte, immer genau `r(r−1)(r−2)`.
+
+Satz 4 nachgerechnet ohne Solver (`cluster_auswertung.py`, Rohausgabe `roh/cluster_auswertung.txt`):
 
 | `q` | `r` | `t` | `e` | bedient | `t(r−2)q^{t−1}(q−1)²` | bedient/`e` | trivial `q·r(r−1)(r−2)/2` | Stufe `r` beweist höchstens `s·q²/b ≤` |
 |---|---|---|---|---|---|---|---|---|
@@ -180,7 +197,7 @@ Nachgerechnet ohne Solver (`cluster_auswertung.py`, Rohausgabe `roh/cluster_ausw
 | 7 | 6 | 3 | 294 | 21 168 | 21 168 | 72 | 420 | 11,22 |
 | 11 | 6 | 2 | 110 | 13 200 | 8 800 | 120 | 660 | 10,90 |
 
-Für `t = 1` und für `(11, 6, 2)` liegt die Bedienung über der Formel aus Satz 4; das sind die Flächen mit `E = 1`. Die letzte Spalte setzt die gezählte Bedienung in Satz 3 ein.
+Für `t = 1` und für `(11, 6, 2)` liegt die Bedienung über der Formel aus Satz 4; das sind die Flächen mit `E = 1` (Lemma P). Die letzte Spalte setzt die gezählte Bedienung in Satz 3 ein.
 
 ## 5. Stufe 4: Das Kreuz verliert seine Kostenteilung
 
@@ -231,11 +248,17 @@ Alle Werte für `q = 4, 5` sind `OPTIMAL`. Der Lauf für `q = 7` wurde nach drei
 **Nichtlineare Würfel** (`stern_nichtlinear.py`, `stern_kern.py`). Lemma K lässt außerhalb der Gruppenhüllen offen, ob ein Stern zu Kosten `q−1` existiert. Gerechnet:
 - Die kombinatorische Bedingung aus Lemma K ohne die lateinische Fortsetzung (ein `Λ` mit den drei Regenbogenbedingungen) ist für `q = 3, 4` unlösbar und für `q = 5, 6, 7, 8` lösbar.
 - Mit der Fortsetzung zu einem lateinischen Würfel (`λ` als Unbekannte) ist das Problem für `q = 4` und `q = 5` unlösbar. Es gibt also keinen lateinischen Würfel der Ordnung 4 oder 5, in dem ein Kreuz im 4-Flach nur `q−1` kostet.
-- STERN6_ZEILE
+- Für `q = 6` bleibt es offen: 300 s ohne Ergebnis (`UNKNOWN`, `roh/stern_q6.txt`).
 
 **Maximale Bedienung im 4-Flach** (`stufe_r.py phi`, Rohausgaben `roh/phi_*.txt`):
 
-PHI4_TABELLE
+| Flach | `e=1` | 2 | 3 | 4 | 5 | 6 | 7 | 8 | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| `F₄`-Hülle, `r = 4` | 24 | 48 | 72 | 96 | 108 | 132 | 156 | 160 | alle `FEASIBLE`, obere Löserschranke ≈ 178 |
+| `Z₅`-Hülle, `r = 4` | 24 | 48 | 72 | 96 | 120 | 144 | 172 | 196 | alle `FEASIBLE`, obere Löserschranke ≈ 394 |
+
+- Die Werte sind nur untere Schranken für `Φ₄(e)`. Bis `e = 4` bzw. `6` sind es genau `24·e`: unabhängige Zusatzpunkte nach Lemma P. Danach liegt `Z₅` leicht darüber (`172/7 ≈ 24,6`). Die Matching-Ebene (`e = q(q−1)`) liegt mit `16` (`q = 5`) und `12` (`q = 4`) je Budgeteinheit darunter; sie überholt das Punktmodell erst ab `q > 7`.
+- `Z₃`, `r = 4` ist die volle Hülle (`r = q+1`). Dort ist `Φ₄(e) = 4(18−e)` für `e = 4, …, 10`, alle `OPTIMAL` (`roh/phi_Z3_r4.txt`): Jedes Paar ist bedient, wie Nr. 120 sagt. `ρ₄ = 14` bei `e = 4`, und Satz 3 gibt `18/(1 + 14·6/24) = 4 = s_min`. Das ist die Aussage „Stufe `q+1` ist exakt“ in Zahlen.
 
 ## 6. Bruchstelle, und was ich als Nächstes versuchen würde
 
@@ -246,22 +269,22 @@ PHI4_TABELLE
 Lemma K ist die exakte Fassung (`e_K ≠ q−1`), die Rechnung legt `c ≈ 1` nahe. Mein Beweis von Lemma K benutzt Exaktheit in jeder Zeile (genau ein Punkt je Gerade) und überträgt sich nicht.
 
 **Warum ich die Hierarchie trotzdem für den richtigen Rahmen halte.**
-- Sie trennt, was die Kollisionszählung prinzipiell kann, von dem, was noch fehlt. Stufe 3 ist erledigt (Faktor `3/2`), jede feste Stufe ist begrenzt (Satz 4), Stufe `q+1` ist Z-T.
-- Die bekannten Bausteine sortieren sich ein: Volle Teilflachs (Nr. 125) sind redundant, weil ihre Bedienungen zusammenfallen. Das Kreuz (Nr. 102a, Starrheit §4) ist das Extremal der Stufe 3 und ab Stufe 4 teuer. Matching-Flachs sind das beste, was ich für `r ≥ 4` in linearen Hüllen kenne.
-- **Matching-Vermutung:** In linearen Hüllen ist `ρ_r(q) ≤ c·r²·q` für `r ≤ q`. Das gäbe mit Satz 3 `s ≥ c′·r·b/q²` für jedes `r ≤ q`, also `s ≥ c′·b/q`, weit mehr als Z-T. Zum Vergleich: `q = 3`: `s_min = 4`, `b/q = 3`; `q = 4`: `19 ≤ s_min ≤ 24`, `b/q = 16`. Das passt, ist aber kein Beleg.
+- Sie trennt, was die Kollisionszählung prinzipiell kann, von dem, was noch fehlt. Stufe 3 ist erledigt (Faktor `3/2`), jede feste Stufe ist begrenzt (Satz 4), jede Stufe `r ≤ q` durch `b/q` (Lemma P), Stufe `q+1` ist Z-T.
+- Die bekannten Bausteine sortieren sich ein: Volle Teilflachs (Nr. 125) sind redundant, weil ihre Bedienungen zusammenfallen. Das Kreuz (Nr. 102a, Starrheit §4) ist auf Stufe 3 bis auf `O(√q)` extremal (Satz 1) und ab Stufe 4 teuer. Matching-Flachs und einzelne Zusatzpunkte sind das beste, was ich für `r ≥ 4` in linearen Hüllen kenne.
+- **Matching-Vermutung:** In linearen Hüllen ist `ρ_r(q) ≤ c·r²·q` für `r ≤ q`. Wegen Lemma P und Satz 4 ist das die bestmögliche Form (`ρ_r ≥ max{r(r−1)(r−2), ⌊r/2⌋(r−2)(q−1)}`). Das gäbe mit Satz 3 `s ≥ c′·r·b/q²` für jedes `r ≤ q`, also `s ≥ c′·b/q`, weit mehr als Z-T und bis auf die Konstante die Decke aus Lemma P. Zum Vergleich: `q = 3`: `s_min = 4`, `b/q = 3`; `q = 4`: `19 ≤ s_min ≤ 24`, `b/q = 16`. Das passt, ist aber kein Beleg.
 
 **Nächste Schritte, nach erwartetem Ertrag:**
 1. **Stufe 4 in linearen Hüllen entscheiden:** `ρ₄^{lin}(q) = (4+o(1))q`? Das wäre `s ≥ 6b/q²` für `A_q` und der erste Schritt, in dem die Konstante mit `r` wächst. Der Weg führt über die robuste Kostenadditivität oben. Im W-Bild ist das eine Aussage über Mengen in `[q]³`, die jede Gerade treffen und zwei fast volle Geraden durch einen Punkt enthalten.
 2. **Induktion `r → r+1`** über das W-Bild: Eine Koordinate wird zur Farbe, das `r`-Flach zu einem gefärbten `(r−1)`-Würfel. Die Aussage von Stufe `r−1` gilt in jeder Farbklasse. Gesucht ist der Zusatzgewinn aus der Bedingung, dass `W` alle Geraden trifft.
-3. **Stern in nichtlinearen Würfeln ab `q = 6`** entscheiden. Existiert er zu Kosten `q−1`, so ist `ρ₄ ≥ 6(q−1)` für allgemeine Hüllen, und nichtlineare Hüllen verhalten sich ab Stufe 4 anders als lineare.
-4. **Gegenlese** von Satz 1 (Schritte 3 und 5), Satz 4 (Verschiedenheit der bedienten Paare) und Lemma K.
+3. **Stern in nichtlinearen Würfeln ab `q = 6`** entscheiden. Existiert er zu Kosten `q−1`, so wäre `ρ₄` für allgemeine Hüllen etwa `6q` statt `4q` (drei volle Flächen, je zwei Spitzen, zum Preis einer), und nichtlineare Hüllen verhielten sich ab Stufe 4 anders als lineare.
+4. **Gegenlese** von Satz 1 (Schritte 3 und 5), Satz 4 (Verschiedenheit der bedienten Paare), Lemma P und Lemma K.
 
 ## 7. Rechnungen
 
 - **Datum/Phase:** 14.12.2026, R3/R4, Lauf-ID `SCHUBFACH2`. Kein Array, keine Zielzelle `CA(N; t, k, v)`; Gegenstand sind `T` in lateinischen Hüllen und lokale Flachs.
 - **Hardware:** Cloud-Container, 4 Threads. **Löser:** OR-Tools CP-SAT 9.15, `random_seed = 1`, 4 Worker (Ergebnisse mit Status `FEASIBLE` können bei Wiederholung abweichen; `OPTIMAL` und `INFEASIBLE` nicht).
-- **Zeitbudget:** je Aufruf 30–600 s Limit, alle Läufe zusammen etwa ZEIT_GESAMT. Durchsatz (`moves/sec`) entfällt.
-- **Belegart:** Sätze 1–4 und Lemma K sind Handbeweise (Vorschlag C). Die Rechnungen sind Messungen; wo der Löser `OPTIMAL` oder `INFEASIBLE` meldet, ist das eine Löseraussage ohne Zertifikat. Jede vom Löser gefundene Menge wird mit einem getrennten Zähler (`Flach.auswertung`) nachgezählt.
+- **Zeitbudget:** je Aufruf 30–600 s Limit, alle Läufe zusammen etwa eine Stunde. Durchsatz (`moves/sec`) entfällt.
+- **Belegart:** Sätze 1–4, Lemma P und Lemma K sind Handbeweise (Vorschlag C). Die Rechnungen sind Messungen; wo der Löser `OPTIMAL` oder `INFEASIBLE` meldet, ist das eine Löseraussage ohne Zertifikat. Jede vom Löser gefundene Menge wird mit einem getrennten Zähler (`Flach.auswertung`) nachgezählt.
 
 | Skript | Zweck | Rohausgabe |
 |---|---|---|
@@ -271,9 +294,20 @@ Lemma K ist die exakte Fassung (`e_K ≠ q−1`), die Rechnung legt `c ≈ 1` na
 | `global_check.py` | Lemma 1–3, Satz 1 und Satz 2 an echten `T` in der vollen Hülle | `roh/global_*.txt` |
 | `cluster_auswertung.py` | Satz 4 nachgezählt | `roh/cluster_auswertung.txt` |
 | `stufe_r.py` | Clusterkosten und `Φ_r(e)` im 4-Flach | `roh/kosten_*.txt`, `roh/phi_*.txt` |
+| `punkt_auswertung.py` | Lemma P nachgezählt | `roh/punkt_auswertung.txt` |
 | `stern_nichtlinear.py`, `stern_kern.py` | Stern zu Kosten `q−1` in beliebigen lateinischen Würfeln | `roh/stern_*.txt` |
-| `lauf.sh` | Reihenfolge der längeren Läufe | `roh/lauf.log` |
+| `lauf.sh`, `lauf2.sh` | Reihenfolge der längeren Läufe (erster Block von Hand gekürzt, siehe Kommentar) | `roh/lauf1_protokoll.txt`, `roh/lauf2_protokoll.txt` |
 
 **Kontrolle an echten `T`** (`global_check.py`; Zusicherungen (1)–(6) im Kopf des Skripts):
 
-GLOBAL_TABELLE
+| Hülle | `T` | `s` | Löcher | `Σ_G σ₃(G)` | `(q+1)·h_L` | `max σ₃/e_G` | `e_G`-Histogramm (je 3-Flach) |
+|---|---|---|---|---|---|---|---|
+| `Z₃` | CP-SAT, `OPTIMAL` | 4 | 14 | 80 | 56 | 5 | `0: 4, 2: 8` |
+| `Z₃` | gierig, 5 Startwerte | 5–6 | 12–13 | 86–120 | 48–52 | 5–6 | – |
+| `F₄` | CP-SAT, 60 s, `FEASIBLE` | 24 | 168 | 1 800 | 840 | 15/2 | `0: 40, 2: 120` |
+| `F₄` | gierig, 3 Startwerte | 52–55 | 137–140 | 2 414–2 513 | 685–700 | 15/2 | – |
+| `Z₄` | CP-SAT, 60 s, `FEASIBLE` | 37 | 155 | 2 139 | 775 | 15/2 | `1: 25, 2: 74, 3: 49, 4: 10, 5: 2` |
+| `Z₄` | gierig, 3 Startwerte | 55–59 | 133–137 | 2 467–2 523 | 665–685 | 13/2–15/2 | – |
+
+- Alle Zusicherungen bestanden (`roh/global_Z3.txt`, `roh/global_E4.txt`, `roh/global_Z4.txt`). Hülle `Z₄` heißt hier `{Σ x_i = 0}` über `Z₄`.
+- **Wo Stufe 3 verliert.** Im `T` mit `s = 24` der `F₄`-Hülle (das ist die bekannte obere Schranke) hat jedes nicht transversale 3-Flach `e_G = 2` und `σ₃ = 15`, also genau `ρ₃(4)`. Die lokale Schranke ist dort überall scharf. Der Verlust liegt ganz in der Mehrfachbedienung: `Σ σ₃ = 1 800` gegen `(q+1)h_L = 840`. Jedes Paar `(p, m)` ist im Mittel in 2,1 der 6 Flachs durch `p` mit `m` im Typ bedient. Satz 2 rechnet mit einem.

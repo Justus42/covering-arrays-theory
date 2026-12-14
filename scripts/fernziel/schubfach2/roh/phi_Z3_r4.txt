@@ -1,0 +1,11 @@
+# Phi_r(e), Huelle Z, q=3, r=4, Zeitlimit je e 30.0s
+# trivial rho <= q r(r-1)(r-2)/2 = 36; Stern (r-1)(r-2)(q-1) = 12
+# e  bedient  Status  obere_Schranke  bedient/e  je_Spitze  Kollisionen  umax
+4 56 OPTIMAL 56 14.000 [14, 14, 14, 14] 80 3
+5 52 OPTIMAL 52 10.400 [13, 13, 13, 13] 104 3
+6 48 OPTIMAL 48 8.000 [12, 12, 12, 12] 103 3
+7 44 OPTIMAL 44 6.286 [11, 11, 11, 11] 114 3
+8 40 OPTIMAL 40 5.000 [10, 10, 10, 10] 129 3
+9 36 OPTIMAL 36 4.000 [9, 9, 9, 9] 122 3
+10 32 OPTIMAL 32 3.200 [8, 8, 8, 8] 110 3
+# max bedient/e im Bereich = 14 = 14.0000

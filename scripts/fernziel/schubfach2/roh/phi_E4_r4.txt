@@ -1,0 +1,12 @@
+# Phi_r(e), Huelle E, q=4, r=4, Zeitlimit je e 45.0s
+# trivial rho <= q r(r-1)(r-2)/2 = 48; Stern (r-1)(r-2)(q-1) = 18
+# e  bedient  Status  obere_Schranke  bedient/e  je_Spitze  Kollisionen  umax
+1 24 FEASIBLE 178 24.000 [6, 6, 6, 6] 24 2
+2 48 FEASIBLE 178 24.000 [12, 12, 12, 12] 48 2
+3 72 FEASIBLE 179 24.000 [18, 18, 18, 18] 72 2
+4 96 FEASIBLE 177 24.000 [24, 24, 24, 24] 96 2
+5 108 FEASIBLE 178 21.600 [27, 27, 27, 27] 120 2
+6 132 FEASIBLE 178 22.000 [33, 33, 33, 33] 180 3
+7 156 FEASIBLE 178 22.286 [39, 39, 39, 39] 204 3
+8 160 FEASIBLE 178 20.000 [40, 40, 40, 40] 224 3
+# max bedient/e im Bereich = 24 = 24.0000

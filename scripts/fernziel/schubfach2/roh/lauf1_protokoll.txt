@@ -1,0 +1,8 @@
++ python3 stern_nichtlinear.py 4 120 --linear
++ python3 stern_nichtlinear.py 4 300
++ python3 stern_nichtlinear.py 5 120 --linear
++ python3 stern_nichtlinear.py 5 600
++ python3 stufe3.py Z 5 60 10
++ python3 stufe3.py N5 5 60 10
++ python3 stufe3.py Z 6 60 8
++ python3 stufe3.py N6 6 60 8
