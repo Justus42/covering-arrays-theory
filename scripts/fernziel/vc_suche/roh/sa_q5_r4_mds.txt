@@ -1,0 +1,9 @@
+# sa_lauf.py q=5 r=4 schritte=5000000 T=2->0.2 seeds=1..2 start=mds
+e=6 seed=1: nu_g=8 (untere Schranke vc); vc=8 (OPTIMAL, vc>=8) vc/e=1.333  [4.9 s]
+e=6 seed=2: nu_g=7 (untere Schranke vc); vc=7 (OPTIMAL, vc>=7) vc/e=1.167  [4.4 s]
+e=8 seed=1: nu_g=15 (untere Schranke vc); vc=15 (OPTIMAL, vc>=15) vc/e=1.875  [6.0 s]
+e=8 seed=2: nu_g=16 (untere Schranke vc); vc=16 (OPTIMAL, vc>=16) vc/e=2.000  [6.1 s]
+e=10 seed=1: nu_g=17 (untere Schranke vc); vc=18 (OPTIMAL, vc>=18) vc/e=1.800  [7.4 s]
+e=10 seed=2: nu_g=17 (untere Schranke vc); vc=18 (OPTIMAL, vc>=18) vc/e=1.800  [7.6 s]
+e=12 seed=1: nu_g=18 (untere Schranke vc); vc=20 (OPTIMAL, vc>=20) vc/e=1.667  [8.3 s]
+e=12 seed=2: nu_g=18 (untere Schranke vc); vc=19 (OPTIMAL, vc>=19) vc/e=1.583  [9.0 s]

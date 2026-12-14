@@ -1,0 +1,17 @@
+# sa_lauf.py q=7 r=4 schritte=10000000 T=2->0.2 seeds=1..2 start=mds
+e=8 seed=1: nu_g=10 (untere Schranke vc); vc=10 (OPTIMAL, vc>=10) vc/e=1.250  [11.9 s]
+e=8 seed=2: nu_g=10 (untere Schranke vc); vc=10 (OPTIMAL, vc>=10) vc/e=1.250  [12.8 s]
+e=12 seed=1: nu_g=25 (untere Schranke vc); vc=25 (OPTIMAL, vc>=25) vc/e=2.083  [16.9 s]
+  Zeuge: zeugen/sa_q7_r4_e12_s1_mds.txt
+e=12 seed=2: nu_g=26 (untere Schranke vc); vc=26 (OPTIMAL, vc>=26) vc/e=2.167  [17.1 s]
+  Zeuge: zeugen/sa_q7_r4_e12_s2_mds.txt
+e=16 seed=1: nu_g=31 (untere Schranke vc); vc=35 (OPTIMAL, vc>=35) vc/e=2.188  [22.9 s]
+  Zeuge: zeugen/sa_q7_r4_e16_s1_mds.txt
+e=16 seed=2: nu_g=31 (untere Schranke vc); vc=33 (OPTIMAL, vc>=33) vc/e=2.062  [25.3 s]
+  Zeuge: zeugen/sa_q7_r4_e16_s2_mds.txt
+e=20 seed=1: nu_g=34 (untere Schranke vc); vc=38 (OPTIMAL, vc>=38) vc/e=1.900  [26.5 s]
+e=20 seed=2: nu_g=34 (untere Schranke vc); vc=39 (OPTIMAL, vc>=39) vc/e=1.950  [26.8 s]
+e=24 seed=1: nu_g=36 (untere Schranke vc); vc=42 (OPTIMAL, vc>=42) vc/e=1.750  [27.1 s]
+e=24 seed=2: nu_g=36 (untere Schranke vc); vc=45 (OPTIMAL, vc>=45) vc/e=1.875  [28.3 s]
+e=30 seed=1: nu_g=39 (untere Schranke vc); vc=49 (OPTIMAL, vc>=49) vc/e=1.633  [32.2 s]
+e=30 seed=2: nu_g=39 (untere Schranke vc); vc=49 (OPTIMAL, vc>=49) vc/e=1.633  [32.0 s]

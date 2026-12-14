@@ -1,0 +1,17 @@
+== Positiv: zeugen/sa_q7_r4_e16_s1_mds.txt, behauptet vc=35
+zeugen/sa_q7_r4_e16_s1_mds.txt: q=7 r=4 |S|=65 e=16 Ueberdeckung=ja Konfliktkanten=106 vc=35 vc/e=2.1875; Packung der Groesse 30 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+exit 0
+== Negativ 1: letzte Zeile gestrichen (Ueberdeckung muss scheitern)
+exit 1
+AssertionError: ('Flaeche unbedeckt', 0, 1)
+== Negativ 2: falsches vc=36 behauptet
+exit 1
+AssertionError: vc weicht ab
+== Negativ 3: Punkt ausserhalb von L
+exit 1
+AssertionError: ('nicht in L', (2, 0, 6, 1))
+== Positiv 2: Transversale {sum i x_i = 0} plus ein Punkt, q=7 r=4 (vc=1 erwartet)
+/tmp/tmp.wUI9H3oDkk/p2.txt: q=7 r=4 |S|=50 e=1 Ueberdeckung=ja Konfliktkanten=6 vc=1 vc/e=1.0000; Packung der Groesse 49 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+exit 0

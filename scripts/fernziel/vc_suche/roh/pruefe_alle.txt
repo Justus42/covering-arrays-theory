@@ -1,0 +1,50 @@
+zeugen/disjunkt_q5_r3_e1_alle.txt: q=5 r=3 |S|=6 e=1 Ueberdeckung=ja Konfliktkanten=3 vc=3 vc/e=3.0000; Packung der Groesse 3 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q7_r3_e1_alle.txt: q=7 r=3 |S|=8 e=1 Ueberdeckung=ja Konfliktkanten=3 vc=3 vc/e=3.0000; Packung der Groesse 5 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q7_r3_e2_alle.txt: q=7 r=3 |S|=9 e=2 Ueberdeckung=ja Konfliktkanten=9 vc=6 vc/e=3.0000; Packung der Groesse 3 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q8_r3_e1_alle.txt: q=8 r=3 |S|=9 e=1 Ueberdeckung=ja Konfliktkanten=3 vc=3 vc/e=3.0000; Packung der Groesse 6 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q8_r3_e2_alle.txt: q=8 r=3 |S|=10 e=2 Ueberdeckung=ja Konfliktkanten=9 vc=6 vc/e=3.0000; Packung der Groesse 4 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q9_r3_e1_alle.txt: q=9 r=3 |S|=10 e=1 Ueberdeckung=ja Konfliktkanten=3 vc=3 vc/e=3.0000; Packung der Groesse 7 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q9_r3_e2_alle.txt: q=9 r=3 |S|=11 e=2 Ueberdeckung=ja Konfliktkanten=7 vc=6 vc/e=3.0000; Packung der Groesse 5 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/disjunkt_q9_r3_e3_alle.txt: q=9 r=3 |S|=12 e=3 Ueberdeckung=ja Konfliktkanten=18 vc=9 vc/e=3.0000; Packung der Groesse 3 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/lift_q7_e16_s1_r4_doppel.txt: q=7 r=4 |S|=65 e=16 Ueberdeckung=ja Konfliktkanten=110 vc=19 vc/e=1.1875; Packung der Groesse 46 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/lift_q7_e16_s1_r6.txt: q=7 r=6 |S|=3185 e=784 Ueberdeckung=ja Konfliktkanten=13818 vc=931 vc/e=1.1875; Packung der Groesse 2254 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/lift_q7_e16_s2_r4.txt: q=7 r=4 |S|=65 e=16 Ueberdeckung=ja Konfliktkanten=108 vc=25 vc/e=1.5625; Packung der Groesse 40 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/lift_q7_e16_s2_r5.txt: q=7 r=5 |S|=455 e=112 Ueberdeckung=ja Konfliktkanten=1260 vc=175 vc/e=1.5625; Packung der Groesse 280 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q4_r4_e8_s1_zuf.txt: q=4 r=4 |S|=24 e=8 Ueberdeckung=ja Konfliktkanten=66 vc=16 vc/e=2.0000; Packung der Groesse 8 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q5_r4_e8_s2_mds.txt: q=5 r=4 |S|=33 e=8 Ueberdeckung=ja Konfliktkanten=56 vc=16 vc/e=2.0000; Packung der Groesse 17 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e10_s1_mds.txt: q=7 r=4 |S|=59 e=10 Ueberdeckung=ja Konfliktkanten=62 vc=21 vc/e=2.1000; Packung der Groesse 38 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e10_s2_mds.txt: q=7 r=4 |S|=59 e=10 Ueberdeckung=ja Konfliktkanten=69 vc=21 vc/e=2.1000; Packung der Groesse 38 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e11_s1_mds.txt: q=7 r=4 |S|=60 e=11 Ueberdeckung=ja Konfliktkanten=75 vc=25 vc/e=2.2727; Packung der Groesse 35 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e11_s2_mds.txt: q=7 r=4 |S|=60 e=11 Ueberdeckung=ja Konfliktkanten=67 vc=29 vc/e=2.6364; Packung der Groesse 31 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e11_s3_mds.txt: q=7 r=4 |S|=60 e=11 Ueberdeckung=ja Konfliktkanten=71 vc=26 vc/e=2.3636; Packung der Groesse 34 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e11_s4_mds.txt: q=7 r=4 |S|=60 e=11 Ueberdeckung=ja Konfliktkanten=70 vc=24 vc/e=2.1818; Packung der Groesse 36 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e12_s1_mds.txt: q=7 r=4 |S|=61 e=12 Ueberdeckung=ja Konfliktkanten=80 vc=25 vc/e=2.0833; Packung der Groesse 36 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e12_s2_mds.txt: q=7 r=4 |S|=61 e=12 Ueberdeckung=ja Konfliktkanten=77 vc=26 vc/e=2.1667; Packung der Groesse 35 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e13_s1_mds.txt: q=7 r=4 |S|=62 e=13 Ueberdeckung=ja Konfliktkanten=85 vc=30 vc/e=2.3077; Packung der Groesse 32 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e16_s1_mds.txt: q=7 r=4 |S|=65 e=16 Ueberdeckung=ja Konfliktkanten=106 vc=35 vc/e=2.1875; Packung der Groesse 30 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
+zeugen/sa_q7_r4_e16_s2_mds.txt: q=7 r=4 |S|=65 e=16 Ueberdeckung=ja Konfliktkanten=105 vc=33 vc/e=2.0625; Packung der Groesse 32 = |S|-vc nachgeprueft (Abstand >= 3)
+  behauptetes vc bestaetigt
