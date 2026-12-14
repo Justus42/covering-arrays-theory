@@ -480,3 +480,18 @@ Lieferung: [Schubfach 2](claude/R3_TQ_SCHUBFACH2_FABLE.md), PR #399. Den PR habe
 | — | Matching-Vermutung `ρ_r = O(r²q)` in linearen Hüllen (gäbe `s ≥ c·b/q`) | Vermutung |
 
 **Lesart.** Der Schlupf `C/2` schließt sich um den Faktor 3/2, nicht ganz: Im lateinischen Quadrat können zwei der drei Richtungen zugleich voll sein (Kreuz). Neu und tragfähig ist die Hierarchie über `r` Koordinaten. Jede feste Stufe gibt nur eine Konstante, aber Z-T ist gleichwertig zu einer Wachstumsschranke für `ρ_r`. Die nächste Bruchstelle ist eine robuste Fassung von Lemma K bei `r = 4`.
+
+## Nachtrag 30, 14.12. 13:25 (Gegenlese Schubfach 2, ChatGPT)
+
+Lieferung: [Gegenlese Schubfach 2](R3_TQ_GEGENLESE_SCHUBFACH2_CHATGPT.md). Das C++-Programm (vollständige Enumeration aller Isotopieklassen, `q ≤ 5`) habe ich neu übersetzt und ausgeführt, die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 142 | Lokalisierung, Kollisionsfreiheit bei `e_G = 0` (jedes `r`), Budget `Σ_G e_G = s` je Typ | **B** |
+| 143 | Satz 1: Schranken für `ρ₃(q)`, Kreuz-Untergrenze `2q−1` (in jedem lateinischen Quadrat) | **B** |
+| 144 | Satz 2: `s ≥ 6(q−1)b/(ρ₃q(q−1)+6)`, also `s ≥ (3 − O(q^{−1/2}))b/q²` und `s ≥ 2,3·b/q²` ab `q = 4`, für **jede** lateinische Hülle, jedes ganze `q ≥ 3` | **B** |
+| 145 | `ρ₃(3) = 6`, `ρ₃(4) = 15/2`, `ρ₃(5) = 9`; jede lateinische Hülle `s ≥ 3, 12, 81` | **B + Code** (unabhängige vollständige Enumeration mit Restargument) |
+| 146 | Satz 3 (Hierarchie), Monotonie der normierten Größe `ρ_r/(r(r−1)(r−2))`, Exaktheit der letzten Stufe; **Z-T (uniform über alle lateinischen Hüllen) ⇔ `ρ_{q+1}(q) = o(q⁴)`**; hinreichend: `ρ_r(q) = o(r³q)` für ein `r(q)` | **B** |
+| — | §2.3 „Höchstens zwei Drittel des Budgets auf vollen Flächen“ als allgemeine Aussage | **falsch**, nur für das Kreuz; streichen |
+
+Nr. 147, 148 bleiben C bzw. Messung.
