@@ -401,3 +401,19 @@ Lieferung: [Gegenlese Starrheit](R3_TQ_GEGENLESE_STARRHEIT_CHATGPT.md). Prüfcod
 | — | „Die Unmöglichkeit steckt erst in `Θ(q)` Schichten gemeinsam“ | **Einschätzung**, nicht bewiesen |
 
 **Korrektur zu Nachtrag 23, Lesart:** Die strategische Aussage ist eine Einschätzung. Bewiesen ist nur, dass die Schubfachbilanz bei wenigen Schichten keine schweren Flächen erzwingt.
+
+## Nachtrag 25, 14.12. 10:20 (Registerrunde 12-14, Nummern für Z-T robust)
+
+Registerrunde: PR #392 (Claude Code, Sonnet), Kurzabnahme ohne Beanstandung. STATUS hat 3919 Zeichen. Bei den sieben gemeldeten Quellenwidersprüchen hat jeweils der spätere Nachtrag gegolten, das ist korrekt. Die historische RUN_LOG-Zeile `ZT-PSEUDO` (13,20) bleibt unverändert, maßgeblich ist Nachtrag 20.
+
+**Nummern für Z-T robust** (Nachträge 15, 17; Belegarten dort):
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 127 | Lemma T, Satz P mit Klassenform, Lemma A/B, `m`-Identität (ZT-R-1) | B |
+| 128 | Satz R, Korollar R5 (ZT-R-2) | B |
+| 129 | KV-L periodisch-linear, Rang ≤ 6, `C₁ < 2` (ZT-R-3) | B |
+| 130 | Rang 7, `C₀ ≤ 0,131525` bei `C = 7C₀` (ZT-R-4) | B |
+| 131 | Schichtform (ZT-R-5) | B |
+| 132 | Satz FL in reparierter Fassung (Positivteil, Fall `e = q`) (ZT-R-6) | B |
+| 133 | Lemma U mit Reichweite (ZT-R-7) | B |
