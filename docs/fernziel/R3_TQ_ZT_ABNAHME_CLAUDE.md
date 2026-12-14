@@ -449,3 +449,17 @@ Lieferung: [Vermutung K](R3_TQ_VERMUTUNG_K_CHATGPT.md). Gegenlese durch mich (Kr
 | — | K eingeschränkt auf Primzahlpotenzen `q` | offen. Die Folge enthält nur einzelne Primzahlpotenzen, etwa `q = 4, 7, 8, 16`; ob unendlich viele, hängt an Mersenne- und Fermat-Primzahlen |
 
 **Folge für die Lochschnitt-Linie.** Satz 5 (Nr. 138) liefert über reine Codeschranken nur Konstanten. Damit fehlen der Linie beide Hebel: `Λ(R)` sieht die Naben nicht (Nr. 137, 140), und K trägt nicht. Weiter geht es nur mit der zusätzlichen Überdeckungsstruktur echter CA-Kerne, also mit den Naben selbst.
+
+## Nachtrag 28, 14.12. 12:05 (Gegenlese Kriterium B, ChatGPT)
+
+Lieferung: [Gegenlese Kriterium B](R3_TQ_GEGENLESE_KRITERIUM_B_CHATGPT.md). Prüfcode von mir neu ausgeführt, die Rohausgabe ist identisch.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 138 | Satz 5: Die Kerne ohne `μ` Punkte bilden einen Code der Länge `q+2` mit Mindestabstand 3; `A_q(q+2,3) ≥ B − (2q+1)d − μ`. Gilt ohne Körper | **B** |
+| 139 | Lemma 5a: `A_q(q+2,3) ≤ q^{q+1}/(q+1)` für jedes ganze `q ≥ 2` | **B** |
+| 137 | Satz 4 (a–d), Ersatztext: exakte Zerlegung in Kern und Naben (nach Geradenpaaren); `Λ(R) ≥ max_o τ_o(R) ≥ L` mit `L = [Γ(X_c)+Γ(X_c′) − 2k′(s_c+s_c′)]/[q(q−1)k′] ≤ (s_c+s_c′)/(q−1)`. Reine Nabenlage an echten kleinen Arrays belegt, nicht im asymptotischen Fenster | **B** in dieser Fassung |
+| 137′ | Wörtliche Lesart `Λ(R) ≥ (s_c+s_c′)/(q−1)` als allgemeine Schranke | **falsch** (Gegenbeispiel `q = 4`, zwei Zentren; auch `CA(328)`) |
+| 134 | Satz 1 | plausibel (Kurzprüfung), bleibt C |
+
+**Korrektur zu Nachtrag 26:** Die Zeile zu Nr. 137 gibt die Decke falsch wieder. Gedeckelt ist nur der Schätzwert `L`, nicht `Λ`. Ersatztext wie oben.
