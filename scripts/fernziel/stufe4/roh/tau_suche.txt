@@ -1,0 +1,126 @@
+# Ausduennen: 0 Versuche bis e=110
+# q=11 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=110
+# bester Zielwert=4400 e=110 sigma=4400 sigma/e=40.0000 angenommen=5413
+suche_q11_r4_e110_mds.txt q=11 r=4 e=110 sigma=4400 sigma/e=40.0000
+   N_k={0: 7324, 1: 3172, 2: 2374, 3: 440}  u-Histogramm={1: 417, 2: 171, 3: 85, 4: 26, 5: 4, 6: 1, 11: 22}
+   tau=92 (untere Loeserschranke 52, FEASIBLE)  Satz 5: sigma <= (e+tau)*52 = 10504  sigma/(e+tau)=21.7822
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=60
+# q=11 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=60
+# bester Zielwert=2146 e=60 sigma=2146 sigma/e=35.7667 angenommen=3509
+suche_q11_r4_e60_mds.txt q=11 r=4 e=60 sigma=2146 sigma/e=35.7667
+   N_k={0: 7338, 1: 4743, 2: 1191, 3: 37, 4: 1}  u-Histogramm={1: 517, 2: 130, 3: 43, 4: 19, 5: 7, 6: 6, 7: 1, 8: 1, 9: 2}
+   tau=91 (untere Loeserschranke 46, FEASIBLE)  Satz 5: sigma <= (e+tau)*52 = 7852  sigma/(e+tau)=14.2119
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=90
+# q=11 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=90
+# bester Zielwert=3722 e=90 sigma=3722 sigma/e=41.3556 angenommen=3461
+suche_q11_r4_e90_mds.txt q=11 r=4 e=90 sigma=3722 sigma/e=41.3556
+   N_k={0: 7513, 1: 3377, 2: 2197, 3: 223}  u-Histogramm={1: 492, 2: 142, 3: 32, 4: 10, 5: 11, 6: 6, 7: 15, 8: 8, 9: 6, 10: 4}
+   tau=94 (untere Loeserschranke 72, FEASIBLE)  Satz 5: sigma <= (e+tau)*52 = 9568  sigma/(e+tau)=20.2283
+   Zaehler der Suche bestaetigt
+# Ausduennen: 4298 Versuche bis e=90
+# q=11 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=voll e_fest=90
+# bester Zielwert=3879 e=90 sigma=3879 sigma/e=43.1000 angenommen=2823
+suche_q11_r4_e90_voll.txt q=11 r=4 e=90 sigma=3879 sigma/e=43.1000
+   N_k={0: 7487, 1: 3391, 2: 2247, 3: 185}  u-Histogramm={1: 482, 2: 134, 3: 56, 4: 17, 5: 12, 6: 3, 8: 3, 9: 13, 10: 5, 11: 1}
+   tau=94 (untere Loeserschranke 63, FEASIBLE)  Satz 5: sigma <= (e+tau)*52 = 9568  sigma/(e+tau)=21.0815
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=12
+# q=5 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=12
+# bester Zielwert=290 e=12 sigma=290 sigma/e=24.1667 angenommen=8579
+suche_q5_r4_e12_mds.txt q=5 r=4 e=12 sigma=290 sigma/e=24.1667
+   N_k={0: 100, 1: 218, 2: 172, 3: 10}  u-Histogramm={1: 102, 2: 29, 3: 14, 4: 5}
+   tau=12 (untere Loeserschranke 12, OPTIMAL)  Satz 5: sigma <= (e+tau)*28 = 672  sigma/(e+tau)=12.0833
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=6
+# q=5 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=6
+# bester Zielwert=148 e=6 sigma=148 sigma/e=24.6667 angenommen=147449
+suche_q5_r4_e6_mds.txt q=5 r=4 e=6 sigma=148 sigma/e=24.6667
+   N_k={0: 84, 1: 336, 2: 80}  u-Histogramm={1: 118, 2: 28, 3: 4}
+   tau=1 (untere Loeserschranke 1, OPTIMAL)  Satz 5: sigma <= (e+tau)*28 = 196  sigma/(e+tau)=21.1429
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=9
+# q=5 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=9
+# bester Zielwert=224 e=9 sigma=224 sigma/e=24.8889 angenommen=37693
+suche_q5_r4_e9_mds.txt q=5 r=4 e=9 sigma=224 sigma/e=24.8889
+   N_k={0: 100, 1: 268, 2: 120, 3: 12}  u-Histogramm={1: 117, 2: 14, 3: 18, 5: 1}
+   tau=6 (untere Loeserschranke 6, OPTIMAL)  Satz 5: sigma <= (e+tau)*28 = 420  sigma/(e+tau)=14.9333
+   Zaehler der Suche bestaetigt
+# Ausduennen: 8174 Versuche bis e=9
+# q=5 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=voll e_fest=9
+# bester Zielwert=220 e=9 sigma=220 sigma/e=24.4444 angenommen=41282
+suche_q5_r4_e9_voll.txt q=5 r=4 e=9 sigma=220 sigma/e=24.4444
+   N_k={0: 72, 1: 312, 2: 116}  u-Histogramm={1: 100, 2: 46, 3: 4}
+   tau=1 (untere Loeserschranke 1, OPTIMAL)  Satz 5: sigma <= (e+tau)*28 = 280  sigma/(e+tau)=22.0000
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=12
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=12
+# bester Zielwert=340 e=12 sigma=340 sigma/e=28.3333 angenommen=43678
+suche_q7_r4_e12_mds.txt q=7 r=4 e=12 sigma=340 sigma/e=28.3333
+   N_k={0: 780, 1: 1094, 2: 182, 3: 2}  u-Histogramm={1: 241, 2: 37, 3: 13, 4: 3}
+   tau=4 (untere Loeserschranke 4, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 576  sigma/(e+tau)=21.2500
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=24
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=24
+# bester Zielwert=710 e=24 sigma=710 sigma/e=29.5833 angenommen=5531
+suche_q7_r4_e24_mds.txt q=7 r=4 e=24 sigma=710 sigma/e=29.5833
+   N_k={0: 736, 1: 904, 2: 406, 3: 12}  u-Histogramm={1: 207, 2: 48, 3: 23, 4: 14, 5: 2}
+   tau=27 (untere Loeserschranke 27, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 1836  sigma/(e+tau)=13.9216
+   Zaehler der Suche bestaetigt
+# Ausduennen: 8668 Versuche bis e=24
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=voll e_fest=24
+# bester Zielwert=702 e=24 sigma=702 sigma/e=29.2500 angenommen=3274
+suche_q7_r4_e24_voll.txt q=7 r=4 e=24 sigma=702 sigma/e=29.2500
+   N_k={0: 738, 1: 910, 2: 388, 3: 22}  u-Histogramm={1: 204, 2: 59, 3: 14, 4: 11, 5: 6}
+   tau=30 (untere Loeserschranke 30, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 1944  sigma/(e+tau)=13.0000
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=30
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=30
+# bester Zielwert=881 e=30 sigma=881 sigma/e=29.3667 angenommen=8827
+suche_q7_r4_e30_mds.txt q=7 r=4 e=30 sigma=881 sigma/e=29.3667
+   N_k={0: 776, 1: 714, 2: 522, 3: 46}  u-Histogramm={1: 203, 2: 47, 3: 12, 4: 22, 5: 7, 6: 3}
+   tau=30 (untere Loeserschranke 30, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 2160  sigma/(e+tau)=14.6833
+   Zaehler der Suche bestaetigt
+# Ausduennen: 4816 Versuche bis e=30
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=voll e_fest=30
+# bester Zielwert=920 e=30 sigma=920 sigma/e=30.6667 angenommen=7312
+suche_q7_r4_e30_voll.txt q=7 r=4 e=30 sigma=920 sigma/e=30.6667
+   N_k={0: 804, 1: 648, 2: 570, 3: 36}  u-Histogramm={1: 208, 2: 41, 3: 12, 4: 17, 5: 16}
+   tau=30 (untere Loeserschranke 30, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 2160  sigma/(e+tau)=15.3333
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=36
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=36
+# bester Zielwert=1032 e=36 sigma=1032 sigma/e=28.6667 angenommen=55595
+suche_q7_r4_e36_mds.txt q=7 r=4 e=36 sigma=1032 sigma/e=28.6667
+   N_k={0: 834, 1: 478, 2: 676, 3: 70}  u-Histogramm={1: 190, 2: 58, 3: 15, 4: 10, 5: 7, 6: 14}
+   tau=31 (untere Loeserschranke 31, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 2412  sigma/(e+tau)=15.4030
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=42
+# q=7 r=4 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=42
+# bester Zielwert=1008 e=42 sigma=1008 sigma/e=24.0000 angenommen=60210
+suche_q7_r4_e42_mds.txt q=7 r=4 e=42 sigma=1008 sigma/e=24.0000
+   N_k={0: 764, 1: 572, 2: 554, 3: 168}  u-Histogramm={1: 165, 2: 74, 3: 31, 4: 8, 5: 2, 7: 14}
+   tau=29 (untere Loeserschranke 29, OPTIMAL)  Satz 5: sigma <= (e+tau)*36 = 2556  sigma/(e+tau)=14.1972
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=21
+# q=7 r=5 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=21
+# bester Zielwert=1292 e=21 sigma=1292 sigma/e=61.5238 angenommen=33226
+suche_q7_r5_e21_mds.txt q=7 r=5 e=21 sigma=1292 sigma/e=61.5238
+   N_k={0: 3938, 1: 10016, 2: 452}  u-Histogramm={1: 3236, 2: 178, 3: 16}
+   tau=0 (untere Loeserschranke 0, OPTIMAL)  Satz 5: sigma <= (e+tau)*75 = 1575  sigma/(e+tau)=61.5238
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=42
+# q=7 r=5 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=42
+# bester Zielwert=2595 e=42 sigma=2595 sigma/e=61.7857 angenommen=25193
+suche_q7_r5_e42_mds.txt q=7 r=5 e=42 sigma=2595 sigma/e=61.7857
+   N_k={0: 3786, 1: 9690, 2: 930}  u-Histogramm={1: 3046, 2: 357, 3: 18, 4: 9}
+   tau=0 (untere Loeserschranke 0, OPTIMAL)  Satz 5: sigma <= (e+tau)*75 = 3150  sigma/(e+tau)=61.7857
+   Zaehler der Suche bestaetigt
+# Ausduennen: 0 Versuche bis e=84
+# q=7 r=5 lambda=0 schritte=30000000 seed=1 T0=3 T1=0.3 start=mds e_fest=84
+# bester Zielwert=4979 e=84 sigma=4979 sigma/e=59.2738 angenommen=19727
+suche_q7_r5_e84_mds.txt q=7 r=5 e=84 sigma=4979 sigma/e=59.2738
+   N_k={0: 3448, 1: 9114, 2: 1836, 3: 8}  u-Histogramm={1: 2663, 2: 710, 3: 42, 4: 14, 5: 1}
+   tau=0 (untere Loeserschranke 0, OPTIMAL)  Satz 5: sigma <= (e+tau)*75 = 6300  sigma/(e+tau)=59.2738
+   Zaehler der Suche bestaetigt

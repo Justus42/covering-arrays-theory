@@ -524,3 +524,20 @@ Den SHA-256 der `q = 6`-CNF habe ich selbst neu erzeugt: `cf331eab…649461`. Er
 | Nr. | Aussage | Belegart |
 |---|---|---|
 | 149 | Kein lateinischer Würfel der Ordnung 6 enthält ein 4-Flach mit Kreuz und `e_K = 5`; also `e_K ≥ 6` | **B** (Rechnung mit dokumentiert geprüftem DRAT-Zertifikat, gegengelesene Kodierung). Vermerk: Der DRAT-Beweis ist nicht archiviert, aber deterministisch reproduzierbar. |
+
+## Nachtrag 33, 14.12. 15:05 (Stufe 4, Fable in Claude Code)
+
+Lieferung: [Stufe 4](claude/R3_TQ_STUFE4_FABLE.md), PR #405, hier mit `main` zusammengeführt. Kurzabnahme durch Lesen der Ergebnistabelle. Alles C bzw. Messung, Gegenlese an ChatGPT.
+
+| Nr. | Aussage | Belegart |
+|---|---|---|
+| 150 | Kugelbild: `(p, m)` bedient ⇔ ein Punkt `a ≠ p` auf der Achsengeraden hat mindestens zwei `S`-Nachbarn. Transversale sind genau die Abstand-3-Codes in `L`; `σ_r ≤ (r−2)N_{≥2}` | C |
+| 151 | Satz 5: `σ_r(S) ≤ vc(S)·r(r−2)(q+r−2)/2` in jeder lateinischen Hülle; `e ≤ vc ≤ min{e+τ, C(r,2)e}` | C |
+| 152 | Folgerung 5.1 (Matching-Vermutung auf der Transversalklasse): `ρ_r^{trans} ≤ r(r−2)(q+r−2)/2`, scharf bei `r = q` | C |
+| 153 | Folgerung 5.2 und Kriterium: `Σvc_G ≤ C·Σe_G` ⇒ `s ≥ (q−1)b/(1 + C·q(q−1)(q+r−2)/(2(r−1)))`; Z-T ⇐ `C = o(r)` für ein `r(q) → ∞`; oberste Stufe: Z-T ⇐ `vc(T) = o(q)·s` | C |
+| 154 | Lemma K′: volles Kreuz im 4-Flach einer abelschen Gruppenhülle kostet `≥ (3/2)(q−1)` | C |
+| 155 | Lemma 6 (schwere Flächen); Vermutung `|H_K| ≤ e + M_K` widerlegt (`q = 5`) | C / Messung |
+| 156 | Gemessen: `vc/e ≤ 2` in allen gerechneten `r`-Flachs (`4 ≤ r ≤ q`, `q ≤ 11`); Teilkreuze kosten `2u−3` (`q = 5`, optimal) | Messung |
+| — | Packungs-Stabilität `vc ≤ C·e` mit absoluter Konstante für `r ≥ 4` | Vermutung |
+
+**Lesart.** Die Bruchstelle ist jetzt ein einzelnes, sauberes Stabilitätsproblem: **Wie weit ist eine Überdeckung mit Überschuss `e` von der größten in ihr enthaltenen Packung entfernt?** Hielte `vc ≤ C·e` mit absoluter Konstante bis `r = q`, folgte sogar `s ≥ c·b/q`, weit mehr als Z-T. Die Messungen (`vc/e ≤ 2`) sprechen dafür, beweisen aber nichts. Ein Gegenmodell bräuchte `vc/e ≳ r`.

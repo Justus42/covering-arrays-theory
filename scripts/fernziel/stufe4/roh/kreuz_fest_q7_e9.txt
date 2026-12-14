@@ -1,0 +1,1 @@
+# q=7 volles Kreuz F_12 ∪ F_13 mit e=9, Zeitlimit 300.0s: INFEASIBLE  (Zweige 660, 0.3s)

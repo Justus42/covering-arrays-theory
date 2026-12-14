@@ -1,0 +1,15 @@
+# t_schnitte.py q=4, volle Huelle |L|=256, b=64, CP-SAT 60.0s, tau je Flach 30.0s
+CP-SAT FEASIBLE (|T| >= 64): q=4 |T|=88 s=24  s*q^2/b=6.000  s*q/b=1.500
+   r=4: Flachs=20  Summe e=120  Summe sigma=2376  Summe tau=144  tau/e=1.200  sigma/e=19.800  sigma/(e+tau)=9.000  max sigma_G/e_G=22.000  Satz-5-Grenze je Punkt 24  tau nicht OPTIMAL: 0
+      (e_G, tau_G): Anzahl = {(0, 0): 2, (6, 8): 12, (8, 8): 6}
+# suche_T_q4.txt | bester Zielwert=-23160 e=24 sigma=840 sigma/e=35.0000 angenommen=3630041
+Suche suche_T_q4.txt: q=4 |T|=88 s=24  s*q^2/b=6.000  s*q/b=1.500
+   r=4: Flachs=20  Summe e=120  Summe sigma=2304  Summe tau=120  tau/e=1.000  sigma/e=19.200  sigma/(e+tau)=9.600  max sigma_G/e_G=21.500  Satz-5-Grenze je Punkt 24  tau nicht OPTIMAL: 0
+      (e_G, tau_G): Anzahl = {(0, 0): 2, (6, 6): 12, (8, 8): 6}
+gierig seed=0: q=4 |T|=119 s=55  s*q^2/b=13.750  s*q/b=3.438
+   r=4: Flachs=20  Summe e=275  Summe sigma=2620  Summe tau=102  tau/e=0.371  sigma/e=9.527  sigma/(e+tau)=6.950  max sigma_G/e_G=12.364  Satz-5-Grenze je Punkt 24  tau nicht OPTIMAL: 0
+      (e_G, tau_G): Anzahl = {(11, 7): 1, (12, 2): 1, (12, 3): 1, (12, 5): 1, (12, 6): 2, (13, 4): 1, (13, 6): 3, (14, 6): 2, (14, 7): 1, (15, 1): 1, (15, 4): 1, (15, 6): 1, (15, 7): 1, (16, 4): 1, (16, 5): 1, (18, 5): 1}
+gierig seed=1: q=4 |T|=116 s=52  s*q^2/b=13.000  s*q/b=3.250
+   r=4: Flachs=20  Summe e=260  Summe sigma=2603  Summe tau=94  tau/e=0.362  sigma/e=10.012  sigma/(e+tau)=7.353  max sigma_G/e_G=14.889  Satz-5-Grenze je Punkt 24  tau nicht OPTIMAL: 0
+      (e_G, tau_G): Anzahl = {(9, 4): 1, (10, 2): 1, (11, 2): 1, (11, 5): 2, (12, 5): 1, (13, 4): 1, (13, 5): 2, (13, 6): 1, (13, 7): 1, (14, 2): 1, (14, 5): 2, (14, 6): 2, (15, 4): 1, (15, 5): 1, (15, 6): 1, (16, 5): 1}
+alle Zusicherungen bestanden

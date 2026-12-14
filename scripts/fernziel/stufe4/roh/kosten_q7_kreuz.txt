@@ -1,0 +1,6 @@
+# kreuz_kosten.py q=7 modus=kreuz Zeitlimit je Zeile 150.0s; q-1=6, 3(q-1)/2=9, 2q-3=11
+kreuz (3, 3) | min e = 3 | FEASIBLE | untere Schranke 0 | u = [3, 3] | sigma = 70 | sigma/e = 23.333
+kreuz (4, 4) | min e = 5 | FEASIBLE | untere Schranke 0 | u = [4, 4] | sigma = 113 | sigma/e = 22.600
+kreuz (5, 5) | min e = 7 | FEASIBLE | untere Schranke 2 | u = [5, 5] | sigma = 156 | sigma/e = 22.286
+kreuz (6, 6) | min e = 9 | FEASIBLE | untere Schranke 6 | u = [6, 6] | sigma = 192 | sigma/e = 21.333
+kreuz (7, 7) | min e = 11 | FEASIBLE | untere Schranke 7 | u = [7, 7] | sigma = 238 | sigma/e = 21.636
