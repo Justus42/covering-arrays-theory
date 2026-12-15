@@ -1,0 +1,11 @@
+m=1 masks=16 orbits=1
+m=2 masks=120 orbits=3
+m=3 masks=560 orbits=6
+m=4 masks=1820 orbits=16
+m=5 masks=4368 orbits=21
+m=6 masks=8008 orbits=39
+k=1 count=540 min=30 soll=20 OK witness=9223373136366665746
+k=2 count=15849 min=40 soll=40 OK witness=1152921538966651172
+k=3 count=249172 min=60 soll=60 OK witness=1125908496847432
+k=4 count=3220509 min=91 soll=80 OK witness=562954248458540
+k=5 count=12808552 min=112 soll=100 OK witness=281479271747870
