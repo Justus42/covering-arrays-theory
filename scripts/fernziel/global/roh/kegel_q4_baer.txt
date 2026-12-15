@@ -1,0 +1,5 @@
+q=4 art=baer |B|=7 |D(P)|=7 |C|=22 m=6 sigma=6 s/b=0.3750 geprueft=ja sha256(P,C)=caaa86887d9fe189
+  u-Profil der D-Geraden (u: Anzahl): {1: 91, 3: 21}
+P [(0, 0, 0), (2, 0, 3), (0, 1, 2), (2, 1, 1), (1, 2, 0)]
+B [(0, 0, 1), (0, 1, 0), (0, 1, 1), (1, 0, 0), (1, 0, 1), (1, 1, 0), (1, 1, 1)]
+  gehoben: |T|=88 b=64 s=24 2-Flaechen=640 alle getroffen

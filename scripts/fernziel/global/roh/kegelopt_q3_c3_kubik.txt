@@ -1,0 +1,4 @@
+q=3 c=3 P=kubik |D|=6 Punkte=13 Bedingungen=24 status=OPTIMAL zeit=0.0s
+P [(0, 0, 0), (1, 1, 1), (2, 1, 2), (0, 0, 1)]
+|B|=6 theta=4 e=2 untere_schranke_|B|=6 |C|=13 m=4 sigma=4.000 D_in_B=0 geprueft=ja
+B [(0, 1, 0), (0, 1, 1), (0, 1, 2), (1, 0, 2), (1, 1, 2), (1, 2, 0)]
