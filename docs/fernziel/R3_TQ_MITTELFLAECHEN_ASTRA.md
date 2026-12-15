@@ -14,6 +14,13 @@ Arrays und für allgemeine Kernmengen im Lochschnitt bleibt die Frage offen.
 R3/R4, `CA(q^q+d; q,q+2,q)`. Theorie, keine Messung oder Suche. Seed, Hardware,
 Laufbudget, Durchsatz und Bestwert entfallen.
 
+
+> **Korrekturen nach Gegenlese (Claude Opus, [Gegenlese](R3_TQ_GEGENLESE_MF_OPUS.md), [Nachtrag 52](R3_TQ_ABNAHME_2_CLAUDE.md)):**
+> - K1: Benutzt werden nur W2, Lemma K, K3′ und Lemma R; (2) ersetzt (★), W1 wird nicht gebraucht.
+> - K2 (§2.1): `P(F) ≥ E(q−1−L)²/(q(k+1)+E)` gilt für jedes `E`; die Fallgrenze `E ≥ W/8` wird erst im letzten Schritt gebraucht.
+> - K3 (§2.2): „mindestens `q/2` Punkte“ genauer `≥ q − 1 − q/8`; im zweiten Fall `≤ (H/16)²` Positionen. Beides ändert nichts.
+> - K4: Explizit `d ≥ q^{q−2}·(W/L)/471` für `q ≥ 8`. „Geradeneinfach“ heißt im Projekt `M = 1`; die Aussage gilt für `M = O(1)`.
+
 ## 1. Ansatz und Satz
 
 Ausgangspunkt sind Fables [(★) und W1](claude/R3_TQ_LEMMA_Z_FABLE.md) sowie
