@@ -1,0 +1,1 @@
+identity: seed 20261215, 3000 random hole-free sets (|S| = 5..40), identity failures 0, min L21 0
