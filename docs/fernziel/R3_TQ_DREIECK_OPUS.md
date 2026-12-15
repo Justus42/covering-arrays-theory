@@ -51,9 +51,9 @@ Das ist der Idealfall aus Kugel §6.1 (Punkte 1–3) mit `θ = w/q`.
 
 **Lemma D2 (3-Flach).** Sei `G` ein 3-Flach mit den Typen `ij`, `il`, `jl` und `e_G = |S ∩ G| − q`.
 - Jeder der drei Typen hat in `G` genau `n(G) = e_G/(w−1)` schwere Flächen.
-- Die Punktmengen der schweren Flächen verschiedener Typen in `G` sind disjunkt.
+- Die belegten Punktmengen `F ∩ S` der schweren Flächen verschiedener Typen in `G` sind disjunkt (nicht die geometrischen Flächen selbst).
 - Es gilt `3n(G)·w ≤ q + n(G)(w−1)`, also `n(G)(2w + 1) ≤ q`.
-- Insbesondere ist `w ≤ (q−1)/2`.
+- Insbesondere ist `w ≤ (q−1)/2`; dafür wählt man `G` durch eine schwere Fläche, also `n(G) ≥ 1` (ein beliebiges `G` kann `n(G) = 0` haben). *(Präzisierungen nach Gegenlese, Nachtrag 42.)*
 
 *Beweis.*
 - Die Flächen eines Typs in `G` zerlegen `G`, also hat jeder der drei Typen den Überschuss `e_G` in `G`, und jede Fläche trägt `0` oder `w − 1`.
@@ -229,7 +229,8 @@ also der Anteil des Flächenüberschusses von `T` auf Flächen mit mehr als `h` 
   - Folgerung K mit `ν = C(r,2)(h + qφ_h)` gibt die zweite; `r(r−1)` kürzt sich.
 - (b) Jeder Schnitt `G`, der eine Fläche mit `u_F > h` enthält, hat `e_G ≥ u_F − 1 ≥ h`. Also gilt `Σ_{G: e_G ≥ h} e_G ≥ C(r,2)^{−1}·Σ_G Σ_{F⊆G, u_F>h}(u_F−1) = φ_h·Σ_G e_G`.
 - (c) Folgt aus (a): Der Nenner ist `o(q)·q²`.
-- Zum Gegenbeispiel: Gilt `φ_{εq} → 0` für jedes feste `ε`, so wählt man `ε(q) → 0` langsam und erhält (c). □
+- Diagonalwahl (nach Gegenlese, Nachtrag 42): Gelte für jedes feste `ε > 0` gleichmäßig über die betrachteten `T`, dass `φ_{εq}(T) → 0`. Wähle eine streng wachsende Folge `Q_j ≥ j²` mit `φ_{q/j}(T) ≤ 1/j` für `q ≥ Q_j`. Für `Q_j ≤ q < Q_{j+1}` setze `h(q) = ⌊q/j⌋`; wegen der Ganzzahligkeit von `u_F` ist `φ_{h(q)} = φ_{q/j}`. Also `h = o(q)` und `φ_h → 0` gleichmäßig, und (c) greift.
+- Quantitative Umkehrung: Aus `s ≤ Cb/q²` (`C ≥ 1` fest) folgt mit (a) `φ_h ≥ 2/C − h/q − 2/(q²(q−1))`; mit `h = ⌊q/(2C)⌋` also `φ_{q/(2C)} ≥ 1/C` für große `q`. Ein Gegenbeispiel braucht einen festen schweren Anteil. (`s = 0` ist durch Folgerung K mit `ν = 0` ausgeschlossen.) □
 
 **Was das bedeutet.**
 - Die Konzentrationsfrage aus Nachtrag 40 ist damit eine Frage über die 2-Flächen von `T` allein: Kann `T` mit `s ~ Cb/q²` einen festen Anteil seines Überschusses auf Flächen mit `u_F > εq` legen?
