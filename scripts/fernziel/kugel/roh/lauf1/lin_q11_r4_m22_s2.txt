@@ -1,0 +1,2 @@
+# quot q=11 c=3 r=4 P=[(1, 0, 0), (0, 1, 0), (0, 0, 1), (0, 0, 0)] Richtungen=6 mu=[1, 1, 1, 1, 1, 1]
+KEINE Ueberdeckung gefunden (m=22)
