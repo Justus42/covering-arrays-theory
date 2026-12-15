@@ -6,7 +6,7 @@ Stand: 14.12.2026. Angelegt von Claude Code nach [`auftraege/AUFTRAG_CLAUDECODE_
 - Bei Widerspruch gilt wie bisher der spätere Nachtrag.
 - Register: [`../THEOREMS.md`](../THEOREMS.md) §4, [`../ANSAETZE.md`](../ANSAETZE.md). Übergabe: [`../UEBERGABE_R3R4_2026-12-14b.md`](../UEBERGABE_R3R4_2026-12-14b.md).
 
-## Zuordnung Nr. → Nachtrag → Datei (Nr. 1–170)
+## Zuordnung Nr. → Nachtrag → Datei (Nr. 1–170; ab Nr. 171 in den Nachträgen unten)
 
 Erzeugt mit [`scripts/aufraeumen/nummern_tabelle.py`](../../scripts/aufraeumen/nummern_tabelle.py) aus den Urteilstabellen der drei Dateien (erste Spalte mit Nummer) und aus Aufzählungspunkten der Form „**Nr. X“. Genannt ist jeder Abschnitt, in dem die Nummer ein Urteil trägt; der erste ist die Erstnennung, der letzte ist maßgeblich. Alle Nummern 1–170 sind belegt. Unternummern (`61a`, `137′` usw.) stehen in eigenen Zeilen.
 
@@ -199,3 +199,21 @@ Hinweise:
 | 169 | Nachtrag 37 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
 | 170 | Nachtrag 37 | [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) |
 
+
+## Nachtrag 39 – Kurzabnahme Kugel-Stabilität (Opus, #420), 15.12.2026
+
+Lieferung: [`R3_TQ_KUGEL_OPUS.md`](R3_TQ_KUGEL_OPUS.md), Code unter `scripts/fernziel/kugel/`. Gelesen: Ergebnisteil, §0–2 vollständig, §2.4, §5–7 überflogen. Nachzählung von mir: [`satz_m_nachzaehlung.py`](../../scripts/fernziel/kugel_abnahme/satz_m_nachzaehlung.py), eigener Code ohne gemeinsame Module, direkt in `[q]^r` (Überdeckung aller 2-Flächen, `e`, `N_{≥2}` über alle `a ∉ L`): `(q, r)` = (5,4), (7,4), (5,6), (7,6) geben exakt `e = q^{r−3}(q−1)` und `N_{≥2}/e = 16, 24, 21, 33 = rq − r²/4`.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 171 | **Satz M** (Matching-Paar): gerades `r ≤ 2q`, Überdeckung mit `e = q^{r−3}(q−1)`, `N_{≥2}/e = rq − r²/4`; `N_1 = 0` | C + unabhängige Nachzählung | Beweis über Lemma Q (c) mit `c = 2` geprüft: `k(z,δ) = |A_α ∪ B_β|`, Zählung `q² − (q − r/2)²` stimmt. Kandidat für B nach Gegenlese |
+| 172 | Satz M schlägt `r(q+r−2)/2` (Satz H, alle Packungsmodelle) genau für `q > 3r/2 − 2`; Fables Frage „`2(q+2)` maximal im 4-Flach?“ verneint (`q ≥ 5` durch Satz M, `q = 4` durch Suchzeugen 14 > 12) | C / Messung | |
+| 173 | Folge: Bei festem `r` ist Folgerung K (Nr. 167) punktweise nicht anwendbar (`ν = Θ(q)` statt `o(q)`). Weiter offen: `r = r(q) → ∞` oder die gemittelte Form (Überschuss nicht auf Schnitte mit `e_G ≥ εq` konzentriert, §7) | C | Kein Gegenmodell zur Kugel-Stabilität selbst: `C ≥ 1 − r/(4q)` |
+| 174 | Satz M′ (beliebige Zerlegungen), Satz E (Ebenenmodelle allgemeiner Lage `≤ 2rq`), triviale Regime `e ≲ q/r` und `e ≳ q^{r−2}` | C | nicht im Einzelnen geprüft |
+| 175 | Achsenformel: Achsen-Stabilität mit `C′` ⇒ Kugel-Stabilität mit `C = C′/2`; Lemma R (rein schwere Designs existieren in keiner lateinischen Hülle) | C | nicht im Einzelnen geprüft |
+| 176 | SA-Suche, 204 Läufe: kein Wert über `rq`; Satz M nicht exakt maximal (`q = 8`, `r = 4`: 28,07); ab `r = 6` findet die Suche Satz M nicht und ist dort kein Beleg | Messung | `sa.c`-Fehler gefunden und behoben, Lauf 3 wiederholt |
+| 177 | Offene Frage: „Dreiecks-Designs“ für `r ≥ 6` (≫ `r` schwere Typen, kleiner Überschuss, keine gemeinsamen Zentren) wären das einzige erkannte Gegenmodell-Muster (§6.3) | Frage | |
+
+**Einordnung.** Saubere, ehrliche Lieferung: Gegenmodell-Suche und Teilbeweise sind getrennt, die Schwäche der Suche ab `r = 6` ist offen benannt. Der wichtigste Ertrag ist nicht die Höchstmarke, sondern Nr. 173: Die Schubfach-Linie braucht wachsendes `r` oder eine Verteilungsaussage über `T`. Satz M liegt mit `e ≈ q^{r−2}` am Rand des großen Regimes; ob das Z-T-Fenster (`s ~ Cb/q²`) solche Schnitte überhaupt in großer Zahl erzwingt, ist die eigentliche Frage der gemittelten Form.
+
+**Nächster Schritt.** Gegenlese Satz M, Lemma Q (c), §3, §7 durch ChatGPT (Modellwechsel). Danach Dreiecks-Designs für `r = 6` (bauen oder lokal ausschließen) vor dem Beweisversuch für Achsen-Stabilität: Ein Gegenmodell würde die Linie in der punktweisen Form entscheiden, ein lokaler Ausschluss (die Bedingung `θ < 1/2` aus 3-Flachs, bisher Skizze) wäre ein Baustein für den Beweis.
