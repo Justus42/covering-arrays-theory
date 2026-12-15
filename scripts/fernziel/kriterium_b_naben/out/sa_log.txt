@@ -1,0 +1,6 @@
+q=3 N=33 seed=1 moves=400000 cost=0
+q=3 N=34 seed=1 moves=400000 cost=0
+q=3 N=36 seed=1 moves=400000 cost=0
+q=3 N=40 seed=1 moves=400000 cost=0
+q=4 N=380 seed=1 moves=3000000 cost=0
+q=4 N=420 seed=1 moves=3000000 cost=0

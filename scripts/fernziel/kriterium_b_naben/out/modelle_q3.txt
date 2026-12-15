@@ -1,0 +1,56 @@
+Datei modelle/CA_33_3_5_3_s1.txt  q=3  n=5  N=33  B=27  d=6  d/q^(q-2)=2
+N1  Kern = {x: col nicht in K*(x)} fuer alle 5 Spalten: ok
+N1' Summe_x a(x) = 120 <= (q+2)(2q+2)d = 240;  Abstand-1-Zeilen: 0
+    Verteilung a(x): [(0, 3), (4, 30)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 30 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -40.0
+N3  Pi = 120 >= 120 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 180
+    Summe_col Summe_c Gamma_col(T_c) = 360 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 120/120 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 120/120 = 1.0000
+    Ueberschussflaechen: 60; mittleres e(x): Naben-Zeilen 4.00, uebrige 0.00
+    volle Flaechen (u = q, Permutation): 0, davon nur aus Zeilen mit a = n: 0
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 4, 4), (0, 4, 4), (0, 4, 4), (0, 4, 4), (0, 4, 4)]
+PASS
+Datei modelle/CA_34_3_5_3_s1.txt  q=3  n=5  N=34  B=27  d=7  d/q^(q-2)=7/3
+N1  Kern = {x: col nicht in K*(x)} fuer alle 5 Spalten: ok
+N1' Summe_x a(x) = 131 <= (q+2)(2q+2)d = 280;  Abstand-1-Zeilen: 3
+    Verteilung a(x): [(0, 2), (2, 1), (4, 26), (5, 5)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 31 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -39.3
+N3  Pi = 127 >= 125 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 210
+    Summe_col Summe_c Gamma_col(T_c) = 381 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 127/127 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 125/127 = 0.9843
+    Ueberschussflaechen: 67; mittleres e(x): Naben-Zeilen 4.39, uebrige 0.33
+    volle Flaechen (u = q, Permutation): 0, davon nur aus Zeilen mit a = n: 0
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 5, 5), (0, 5, 5), (0, 5, 5), (0, 5, 5), (0, 5, 5)]
+PASS
+Datei modelle/CA_36_3_5_3_s1.txt  q=3  n=5  N=36  B=27  d=9  d/q^(q-2)=3
+N1  Kern = {x: col nicht in K*(x)} fuer alle 5 Spalten: ok
+N1' Summe_x a(x) = 161 <= (q+2)(2q+2)d = 360;  Abstand-1-Zeilen: 2
+    Verteilung a(x): [(0, 2), (2, 1), (3, 2), (4, 2), (5, 29)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 33 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -7.3
+N3  Pi = 192 >= 150 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 270
+    Summe_col Summe_c Gamma_col(T_c) = 576 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 192/192 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 190/192 = 0.9896
+    Ueberschussflaechen: 78; mittleres e(x): Naben-Zeilen 5.06, uebrige 0.33
+    volle Flaechen (u = q, Permutation): 8, davon nur aus Zeilen mit a = n: 8
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 7, 9), (0, 6, 7), (0, 7, 9), (0, 6, 7), (0, 5, 6)]
+PASS
+Datei modelle/CA_40_3_5_3_s1.txt  q=3  n=5  N=40  B=27  d=13  d/q^(q-2)=13/3
+N1  Kern = {x: col nicht in K*(x)} fuer alle 5 Spalten: ok
+N1' Summe_x a(x) = 196 <= (q+2)(2q+2)d = 520;  Abstand-1-Zeilen: 7
+    Verteilung a(x): [(4, 4), (5, 36)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 40 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -11.3
+N3  Pi = 238 >= 185 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 390
+    Summe_col Summe_c Gamma_col(T_c) = 714 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 238/238 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 238/238 = 1.0000
+    Ueberschussflaechen: 122; mittleres e(x): Naben-Zeilen 6.30, uebrige 0.00
+    volle Flaechen (u = q, Permutation): 2, davon nur aus Zeilen mit a = n: 2
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 8, 9), (0, 9, 9), (0, 8, 10), (0, 9, 10), (0, 9, 10)]
+PASS
