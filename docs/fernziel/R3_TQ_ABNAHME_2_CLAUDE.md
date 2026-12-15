@@ -272,3 +272,13 @@ Lieferung: [`R3_TQ_KONZENTRATION_OPUS.md`](R3_TQ_KONZENTRATION_OPUS.md), Code un
 **Korrektur meiner Einordnung.** In Nachtrag 41 nannte ich Satz K′ „die richtige Form der Bruchstelle“, in Nachtrag 42 die Umkehrung eine Aussage „über die Reichweite der Technik“. Das war zu optimistisch formuliert: Weil jedes `T` im Fenster nach 185 eine Konzentration trägt, ist „keine Konzentration im Fenster“ nur eine Umformulierung von Z-T. Gewonnen ist **Strukturwissen über mögliche Gegenbeispiele**: Sie müssen ihren Flächenüberschuss überwiegend auf Flächen der Größe `Θ(q)` legen (185) und dürfen keine große Symmetrie haben (187); algebraische Quotienten mit `c ≤ 3` scheiden aus.
 
 **Stand der Schubfach-Linie.** Alle lokalen Wege (festes `r`, 3-Flach-Doppelzählung, Vermutung P) sind entweder widerlegt oder geben nur konstante Faktoren. Der verbleibende Kern ist eine globale Ungleichung zwischen `ū` und `σ` für alle Überdeckungen, bzw. (P1)+(P2). Das ist der Punkt, an dem eine neue Idee nötig ist.
+
+## Nachtrag 44 – Gegenlese Konzentration (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_KONZENTRATION_CHATGPT.md`](R3_TQ_GEGENLESE_KONZENTRATION_CHATGPT.md), Lesestand `8a30b7c`, analytisch; Literaturbaustein Brouwer–Schrijver (JCTA 24, 1978) bestätigt.
+
+- **Nr. 185 (Lemma U) → B**, Präzisierung eingetragen (`h` ganzzahlig, `s > 0`). Die Lochbilanz trägt auch in nichtlinearen Hüllen.
+- **Nr. 186 (Einordnung) → B.** Die Konzentrationsfrage im Fenster ist eine Umformulierung von Z-T.
+- **Nr. 187 (Satz S, Quotienten) → B.** „Flächenfrei“ heißt: triviale Stabilisatoren der Flächen; für Quotienten bewiesen. Korrekturen eingetragen: in S1 Ungleichung statt Gleichheit; `c = 3` verschärft auf `σ(σ+1) ≥ 2q`.
+- **Nr. 189 (Vermutung P widerlegt) → B**, für jede Primzahlpotenz `q ≥ 4`; Nr. 184 damit widerlegt.
+- Nr. 188 (Lemma V) und (P1), (P2) waren nicht Gegenstand; bleiben C bzw. offen.
