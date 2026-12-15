@@ -217,3 +217,14 @@ Lieferung: [`R3_TQ_KUGEL_OPUS.md`](R3_TQ_KUGEL_OPUS.md), Code unter `scripts/fer
 **Einordnung.** Saubere, ehrliche Lieferung: Gegenmodell-Suche und Teilbeweise sind getrennt, die Schwäche der Suche ab `r = 6` ist offen benannt. Der wichtigste Ertrag ist nicht die Höchstmarke, sondern Nr. 173: Die Schubfach-Linie braucht wachsendes `r` oder eine Verteilungsaussage über `T`. Satz M liegt mit `e ≈ q^{r−2}` am Rand des großen Regimes; ob das Z-T-Fenster (`s ~ Cb/q²`) solche Schnitte überhaupt in großer Zahl erzwingt, ist die eigentliche Frage der gemittelten Form.
 
 **Nächster Schritt.** Gegenlese Satz M, Lemma Q (c), §3, §7 durch ChatGPT (Modellwechsel). Danach Dreiecks-Designs für `r = 6` (bauen oder lokal ausschließen) vor dem Beweisversuch für Achsen-Stabilität: Ein Gegenmodell würde die Linie in der punktweisen Form entscheiden, ein lokaler Ausschluss (die Bedingung `θ < 1/2` aus 3-Flachs, bisher Skizze) wäre ein Baustein für den Beweis.
+
+## Nachtrag 40 – Gegenlese Kugel-Stabilität (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_KUGEL_CHATGPT.md`](R3_TQ_GEGENLESE_KUGEL_CHATGPT.md), Lesestand `58eaaf2`. Analytisch, ohne Programmlauf; zusammen mit meiner Nachzählung (Nachtrag 39) sind Beweis und Rechnung unabhängig gestützt.
+
+- **Nr. 171 → B.** Satz M einschließlich der vollen Verteilung `N_0 … N_4` hält; Kontrollsumme `q²` je `(α, β)`-Ebene stimmt. Gültigkeitsbereich präzisiert auf gerades `4 ≤ r ≤ 2q` (in der Lieferung geändert).
+- **Lemma Q (c), beliebiges `c`:** hält mit Textkorrektur. „`B(a)` ist die Urbildmenge der Kopie“ war zu stark; richtig ist, dass `ψ` die Kugel bijektiv auf `z − δP` abbildet und die Paare `(z, δ)` je `q^{r−1−c}` äußere Zentren haben. Zählformel unverändert. Korrektur in der Lieferung eingetragen; geht in Nr. 171 auf.
+- **Nr. 173 → B als bedingte Implikation.** Die Gegenlese gibt einen kurzen vollständigen Beweis über die Paarschranke `N_{≥2}(G) ≤ C(r,2)·min(q, e_G+1)·e_G`: `ν/q ≤ C(r,2)(ε + 1/q + f_ε(q))` mit `f_ε` = Überschussanteil auf Schnitten mit `e_G ≥ εq`. Von mir nachgerechnet: Die Schranke folgt aus `Σ_F (u_F − 1) = e_G` je Typ und `u_F ≤ min(q, e_G + 1)`. Die punktweise Barriere bei festem `r` (Satz M) ist B.
+- **Abgrenzung (aus der Gegenlese, übernommen):** Entscheidend ist der Anteil am *Überschuss*, nicht an der Zahl der Schnitte; `e_G = O(1)` im Mittel reicht nicht.
+
+**Stand der Schubfach-Linie.** Bei festem `r` ist Z-T jetzt auf eine reine Konzentrationsfrage zurückgeführt (Nr. 173): Liegt in einem `T` im Fenster `s ~ Cb/q²` ein fester Anteil des Überschusses auf Schnitten mit `e_G ≥ εq`? Das ist eine Frage über `T`, nicht mehr über einzelne Überdeckungen, und damit ein anderer Angriffspunkt als die Kugel-Stabilität. Die Dreiecks-Designs (Nr. 177) bleiben für die punktweise Form bei wachsendem `r` relevant.
