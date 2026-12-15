@@ -4,6 +4,15 @@ Außerhalb der Stufen, noch nicht gegengelesen.
 
 **Datum / Phase:** 15.12.2026, R3/R4 (`t = q`, `k = q + 2`). **Lauf-ID:** `KOPPLUNG-575`. **Ausführung:** Claude Code (Opus), Branch `claude/intelligent-goldberg-bj3pra`, Basis `main @ 8928a00`. **Zielzelle:** `CA(N; 5, 7, 5)`. **Vorlage:** Methode aus [`R3_TQ_KOPPLUNG_464_CHATGPT.md`](R3_TQ_KOPPLUNG_464_CHATGPT.md) §3–5, §7 (Form (Kq)), Abnahme [Nachtrag 56](R3_TQ_ABNAHME_2_CLAUDE.md), Nachrechnung [`j4_unabhaengig.c`](../../scripts/fernziel/kopplung464_abnahme/j4_unabhaengig.c).
 
+**Laufdaten (AGENTS §2).**
+- **Modus:** exakte Aufzählung (C, `std`-only) plus Handbeweis. Kein Zufall außer dem festen Seed 20261215 der Identitätsprobe und dem Seed 575 der Kontrollzeilen.
+- **Parameter:** `c = 5`, `α = 15/7`, `β = 5/3` (Varianten `3/2`, `19/10`), `k ≤ 7`.
+- **Hardware:** Intel Xeon, 4 Kerne, gcc 13 `-O2`, Python 3.
+- **Laufzeit:** Hauptlauf 4,7 s (31,5 Mio. Mengen, ≈ 6,7·10⁶ Mengen/s); Minima-Lauf 66 s; zweite Implementierung `k ≤ 4` 2 min 45 s, `k = 5` 4 × 6 min parallel; Kontrollen < 1 min. Wiederholung aller `enum575`-Läufe byte-gleich.
+- **Sitzung:** unter 3 h (Abbruchregel eingehalten).
+- **Bestwert:** `min (K5)-Slack = 0` (bei `S_2`); `d ≥ 305`.
+- **Belegart:** Rechnung exakt (vollständige Aufzählung mit begründeten Reduktionen) plus Beweis. Status C bis zur Gegenlese.
+
 ## 0. Ergebnis
 
 $$\boxed{\operatorname{CAN}(5,7,5)\ \ge\ 3430}$$
@@ -106,8 +115,8 @@ Die Werte für `enum575` stammen aus dem Lauf mit Schwelle `c = 7` und `k ≤ 7`
 | `enum575 4 7 1 8 5 5` (`q = 4`, Abgleich J4) | 1 336 041 | Minima ×12: 30/40/60/91/112, **gleich J4** | 0,1 s |
 | `enum575 4 4 1` (`q = 4`, `c = 4`) | 56 760 | 0 | < 1 s |
 | `bf575 4 5` (`q = 4`) | `k ≤ 5` | Minima `F/6`: 30/40/60/91/112, **gleich J4** | 6 s |
-| `bf575 5 4` (`q = 5`) | 61 765 904 (`k ≤ 4`) | Minima 378/504/630/864 | ≈ 4 min |
-| `bf575 5 5 5 p 4`, `p = 0…3` | siehe §6.2 | | |
+| `bf575 5 4` (`q = 5`) | 61 766 104 (`k ≤ 4`) | Minima 378/504/630/864 | 2 min 45 s |
+| `bf575 5 5 5 p 4`, `p = 0…3` (`k = 5`) | 622 849 438 | Minimum 1236 | 4 × 6 min (parallel) |
 
 Hardware: Intel Xeon (4 Kerne), `cc -O2` (gcc 13), Python 3. Deterministisch, ohne Zufall; der Zufall in `ctrl575.py identity` läuft mit festem Seed.
 
@@ -141,6 +150,8 @@ Paarform wie (Paar) der Vorlage: Jede 2-Fläche hat 5 Erweiterungsschnitte, also
 
 ### 6.1 Positivkontrolle `CA(4250; 5, 7, 5)`
 
+Gates: `sha256sum -c verifiers/SHA256SUMS` 3/3 OK, `python3 verifiers/test_verifiers.py` 23/23, `git diff main -- verifiers/` leer. Auf dem Kontrollarray geben `./verifiers/ca_verify … 5 5` und `verify_independent.py … -n 4250 -k 7` jeweils `VERIFIED` mit Exit 0.
+
 Datei: `results/phase7/CA_4250_5_7_5.txt`, SHA-256 `0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec`. Vollständige Zählung mit `ctrl575.py` (Standardbibliothek): 21 Fünferprojektionen voll (je 3125 Tupel), 21 875 Schnitte, 656 250 Schnittpaare.
 
 | Größe | `CA(4250)` | `+3 Zeilen` (`N = 4253`, `R > 0`) |
@@ -166,11 +177,7 @@ Das 4250er-Array ist geradeneinfach (`R = 0`). Deshalb gibt es die zweite Kontro
 
 ### 6.2 Zweite Implementierung bei `k = 5`
 
-Ergebnis der vier Teilläufe (`out/bf_q5_k5_part*.txt`): siehe §6.3, ausgefüllt nach Ende der Läufe.
-
-### 6.3 Nachtrag `bf575` `k = 5`
-
-(wird nach Laufende eingetragen)
+`bf575 5 5 5 p 4` lief in vier Teilen, aufgeteilt nach dem Paar `(P_1, P_2)`, parallel in je rund 6 min 15 s. Die Teile zählen 155 907 887 + 157 091 862 + 154 919 921 + 154 929 768 = **622 849 438** lochfreie reduzierte Mengen. Die Minima von `F` sind 1236 / 1236 / 1278 / 1236, das Gesamtminimum also **1236**. Das ergibt `21Z + 45T − 35r = 618`, genau wie bei `enum575` (Lauf `c = 7`). Damit sind `k = 1…5` von zwei unabhängig geschriebenen Programmen abgedeckt. `k = 6, 7` hat nur `enum575` (Reserve 132 bzw. 129).
 
 ## 7. Reproduktion
 
@@ -191,3 +198,23 @@ Die Bilanz allein: `python3 bilanz575.py`. Der LP-Scan darin ist optional (scipy
 - **Gegenlese:** Die Reduktion E2 (Vorzeichen von `Gf`, Wahl der Achse mit kleinstem `W`) und E3 (R3b mit Stabilisator) sind Argumente. Sie sind an `q = 4` (alle Minima gleich J4) und `q = 5` (`k ≤ 5` gleich der symmetriereduzierten Direktzählung) gegengeprüft.
 - **Literatur:** Für `CAN(5,7,5)` habe ich keinen Abgleich gemacht. Der ca-tools-Boden war 3126 (BODEN_ABGLEICH, `ea7b0e2`). Vor externer Verwendung ist ein Abgleich nötig.
 - **`q = 6`:** Dieselbe Bilanz ergäbe bei `c = 6` die Schranke `71d ≥ 233280`, also `d ≥ 3286` und `CAN(6,8,6) ≥ 49942` (bisher 49410). Sie braucht die Aufzählung bei `q = 6` mit `β = 12/7`, `k ≤ 9`; **nicht gerechnet**. Das ist nur eine Vorhersage.
+
+## HANDOVER
+
+```
+HANDOVER
+run: KOPPLUNG-575 (15.12.2026)
+branch: claude/intelligent-goldberg-bj3pra (Basis main @ 8928a00)
+commit: siehe PR (letzter Commit des Branches)
+target: CAN(5,7,5) untere Schranke ueber (Kq), q = 5
+live_record: intern >= 3372 (M6, rho_5 = 1); Obergrenze 4250 (results/phase7); ca-tools-Boden 3126 @ ea7b0e2 (nicht neu abgeglichen)
+result: (K5) 21Z+45T-35r >= 105k fuer alle lochfreien Dreischnitte; c = 5 maximal (S_2); 41d >= 12500, d >= 305, CAN(5,7,5) >= 3430
+method_limit: 3430 ist Maximum jeder lokalen linearen Ungleichung + exakter Bilanz (Punkt P(12500/41), bilanz575.py)
+run_log (letzte 3): UEBER-A-GEGENLESE-ABNAHME | KOPPLUNG-464 | KOPPLUNG-575
+gate_status: verifiers sha256sum -c 3/3, test_verifiers 23/23, git diff main -- verifiers/ leer; ca_verify + verify_independent auf CA_4250 Exit 0
+files: 15 Skripte/Ausgaben unter scripts/fernziel/kopplung575/ + 1 Bericht neu (19 Ausgabedateien + SHA256SUMS) / geaendert: STATUS.md, docs/ANSAETZE.md, docs/RUN_LOG.md / geschuetzte Pfade: leer
+deviations: THEOREMS.md nicht geaendert (Auftrag; RULES §6 verlangt sonst die Zeile); k = 6, 7 nur mit einem Programm (enum575), zweites Programm bis k = 5; kein Literaturabgleich; LP-Scan float (optional, kein Beweisteil); STATUS.md: Links bei #101/#111/#113/#142 entfernt (Zeichengrenze). Budget: Sitzung < 3 h, Erstlaeufe ~12 min CPU-Wand, Repro enum byte-gleich (~1,5 min)
+unverified: Reduktionen E2/E3 (Argument, §3.1; gegengeprueft an q = 4 gegen J4 und q = 5 k <= 5 gegen bf575); Handbeweis §1-4 und Optimalitaetsargument §5 ohne Gegenlese (C); q = 6-Vorhersage 49942 nicht gerechnet
+repro: cd scripts/fernziel/kopplung575 && ./run.sh   (Hauptlauf: ./build/enum575 5 5 1; enum575.c c5be9dff..., out/enum_q5_c5.txt 6c988b3d..., volle Liste out/SHA256SUMS)
+decision_question: (a) Gegenlese (ChatGPT) von §1-5 und E1-E3, danach Registerzeile CAN(5,7,5) >= 3430 (Formel 41d >= 12500, Vorhersage 3430, bisher 3372, Tabelle 3126); (b) q = 6 rechnen: Formel 71d >= 233280, Vorhersage CAN(6,8,6) >= 49942, bisher 49410, Tabelle 47952; Aufzaehlung k <= 9 (RHO_EXAKT brauchte 20 min auf 4 Kernen ohne r-Term)
+```
