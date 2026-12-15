@@ -336,3 +336,20 @@ Lieferung: [`R3_TQ_ZWEITPRUEFUNG_F_SONNET.md`](R3_TQ_ZWEITPRUEFUNG_F_SONNET.md).
 - Quellenhinweis: Fables Frage (b) nennt ein `CA(33; 3, 5, 3)` aus ca-tools, das es dort nicht gibt; geprüft wurden alle sechs Projektionen des `CA(33; 3, 6, 3)`.
 
 Damit sind alle B-r-Einträge der Teilpermutations-Linie von einer zweiten Modellfamilie bestätigt.
+
+## Nachtrag 49 – Kurzabnahme Kriterium B mit Naben (Opus, #437), 15.12.2026
+
+Lieferung: [`R3_TQ_KRITERIUM_B_NABEN_OPUS.md`](R3_TQ_KRITERIUM_B_NABEN_OPUS.md). Gelesen: Ergebnis, Einordnung (§ „Wohin das führt“, „Einschätzung“), Aussagetabelle.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 202 | N1, N2: Ob eine Zeile Kern oder Nabe ist, hängt von der fixierten Spalte ab, exakt angebbar; im Fenster ist eine typische Zeile nur für etwa `2C` der `q+2` Spalten Nabe | C | die Nabenlage aus Satz 4 (Nr. 137) ist ein Effekt der gewählten Spalte |
+| 203 | N3 (Nabenpreis): Über alle Spalten gemittelt liegt ein fester Anteil der von Lemma N erzwungenen Masse auf Kernen, außer auf höchstens `4(q+1)d/θ` Nabenzeilen (Anteil `O(C/q)`), die dann jede in `Ω(q)` Überschussflächen liegen | C | Kandidat für B |
+| 204 | N4 (Kriterium F): Färbungsbedingung (doppelt belegte Flächen je Orientierung bei bester Zweifärbung) statt Kreispackung `Λ`; schwächer als B, ergibt Lemma Z | C | |
+| 205 | N5: Kreis- und Färbungsformen zählen markierte Flächen, Lemma N erzwingt Masse; eine schwere Fläche trägt viel Masse, aber eine Marke – es fehlt der Faktor `q − 1` (Satz 4(d)), mit oder ohne Naben. Mit vollen Schichten in der Klasse sagt die Färbungsbedingung nichts; Rest ist die KV-H-Frage | C | erklärt, warum jede rein masse-basierte Fassung scheitert |
+| 206 | N6 (Kriterium B_N): nabenbewusste Fassung ⇒ Lemma Z; scheitert genau an schweren Kernflächen der Größe `≳ √q` im Lochschnitt | C (Implikation) | |
+| 207 | Messung an `CA(328;4,6,4)`, `CA(4250;5,7,5)` und sechs kleinen Arrays (`q = 3, 4`): jede Zeile für alle Spalten Kern oder für fast alle Nabe; Kernmasse fast überall null – alle weit außerhalb des Fensters, N3 dort leer | Messung | kleine `q` zeigen den relevanten Fall nicht |
+
+**Einordnung.** Echter Fortschritt an einer Stelle: Die Naben sind kein grundsätzliches Hindernis mehr, sie lassen sich über den Spaltenwechsel erfassen (202, 203). Danach landet die Lochschnitt-Linie auf derselben offenen Frage wie Klasse (a) und Lemma R: schwere Flächen der Größe `√q ≲ L < q/2` (Korollar Z(a) erledigt `L² = o(q)`, Satz A′ volle Flächen). Auch die geparkte Schubfach-Linie scheiterte an Überschuss auf großen Flächen (Nr. 185). **Das Intervall `√q ≲ L < q/2` ist damit der gemeinsame Knoten mehrerer Linien** und das lohnendste nächste Ziel.
+
+**Nächster Schritt.** Gegenlese N1–N3 und N6 (Implikation) durch ChatGPT; parallel ein offener Forschungsauftrag zum Intervall `√q ≲ L < q/2`.
