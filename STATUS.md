@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-15. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-15. Max. 4.000 Zeichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
 
 ## Außen
 
@@ -10,7 +10,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 1. Phase 8: [Rest](docs/p8rest/P8_REST_VORPRUEFUNG.md). Externe Arrays (`#145`, `#162`) auf [Zenodo](https://doi.org/10.5281/zenodo.24857967).
 2. `M_3(R_3)`, `k = q + 3`: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). Gegenlese/Lean/Lit. offen. IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B, Tafel #183), ZP bedingt (C).
+3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B, Tafel #183), ZP bedingt (C).
 
 ## Gates
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (Bilanz B: [Register](docs/ANSAETZE.md)). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Kern: Flächen `≳√q` (C); K2 offen. Klasse (a): MF (B), MF2 LU=o(q), M=O(1) bis L=o(q) (C; [Gegenlese](docs/fernziel/R3_TQ_GEGENLESE_MF2_OPUS.md) hält, Empf. B). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (Bilanz B: [Register](docs/ANSAETZE.md)). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Hindernis: Flächen `Θ(q)` (Nr. 211, B); K2 offen. MF/MF2 (B). [Über (a)](docs/fernziel/R3_TQ_UEBER_KLASSE_A_ASTRA.md) (C): Fenster M=1 braucht Masse bei αq≤m≤q−c√q. (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?

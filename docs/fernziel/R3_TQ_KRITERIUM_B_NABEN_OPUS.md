@@ -9,7 +9,7 @@
 > - N1/N2: Bewiesen ist eine obere Schranke für den Mittelwert („im Mittel höchstens `2C + o(1)` Spalten Nabe“), keine Konzentration um `2C`.
 > - N3: Punktweise gilt sogar `a(x) ≤ 2e(x)`, also liegt jede Zeile von `H_θ` in mehr als `θ(q+2)/4` Überschussflächen. Die in §3 genannten `Ω(q²)` anderen Zeilen je Nabe sind nur als Paarinzidenzen mit Vielfachheit nachgewiesen.
 > - N6(a): (M) muss eine zulässige Farbe unter den *verborgenen* Farben einer geeigneten beobachteten Familie liefern; die beiden numerischen Zulässigkeitsschranken allein genügen nicht.
-> - N6(b): Schwere Kernflächen sind notwendig, nicht hinreichend für das Scheitern von `F_M`. Mit der vollen Definition von `𝓡` verschärft die Gegenlese die Schwelle auf `L = μq/(33C)`: mindestens die Hälfte der Masse liegt dann auf Kernflächen linearer Besetzung (C, ungeprüft).
+> - N6(b): Schwere Kernflächen sind notwendig, nicht hinreichend für das Scheitern von `F_M`. Mit der dritten Klassenbedingung aus #383 verschärft die Gegenlese die Schwelle linear: Für `q ≥ 32` liegt mindestens die Hälfte der Masse auf Flächen mit mehr als `μq/(33C)` Punkten **einer Farbe** (in der Anwendung `R = X_c ∪ X_{c′}`: Kernflächen). B nach [Gegenlese Nr. 211](R3_TQ_GEGENLESE_NR211_OPUS.md), Nachtrag 55.
 
 ## Ergebnistabelle
 

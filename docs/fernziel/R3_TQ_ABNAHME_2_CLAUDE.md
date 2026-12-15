@@ -412,3 +412,18 @@ Gegenlese: [`R3_TQ_GEGENLESE_MF2_OPUS.md`](R3_TQ_GEGENLESE_MF2_OPUS.md), Handpr�
 - Textkorrekturen K1–K5 als Kasten in der Lieferung. Wichtig K5: MF2 *ergänzt* MF; als Aussage über Lemma Z ist Nr. 209 in Nr. 208 ∪ Nr. 212 enthalten.
 
 **Stand Klasse (a), B:** Lemma Z gilt für `L = o(q^{2/3})` oder `LU = o(q)`; für geradeneinfache Arrays (`M = O(1)`) also bis `L = o(q)`. Offen: `q^{2/3} ≲ L < q/2` bei großem `U` (dort zeigt Nr. 213 die lokale Grenze der Lastteilung), sowie lineares `L`. Mit Nr. 211 (Lochschnitt, C) und Lemma R treffen sich die Linien bei Flächen linearer Größe.
+
+## Nachtrag 55 – Gegenlese Nr. 211 (Opus, #447) und Kurzabnahme „Über Klasse (a)“ (Codex/Astra, #448), 15.12.2026
+
+**Nr. 211 → B.** Gegenlese: [`R3_TQ_GEGENLESE_NR211_OPUS.md`](R3_TQ_GEGENLESE_NR211_OPUS.md), mit exakter Kontrollrechnung. Ungleichung, Summation, Wahl von `L` und Faktor ½ halten; `q ≥ 32` ist für die Konstante 33 scharf; benutzt wird nur die dritte Klassenbedingung aus #383. Korrektur meiner Formulierung in Nachtrag 51: nicht „Besetzung `≥ μq/(33C)`“, sondern **mehr als `μq/(33C)` Punkte einer Farbe**; „Kernflächen“ nur in der Anwendung `R = X_c ∪ X_{c′}`. Zusatz (iii): Die schweren Flächen haben weniger als `q/2 + 1` Punkte einer Farbe, liegen also bei `Θ(q)` unterhalb `q/2`. Weiterhin nur notwendige Bedingung für das Scheitern von `F_M`.
+
+**Kurzabnahme #448.** Lieferung: [`R3_TQ_UEBER_KLASSE_A_ASTRA.md`](R3_TQ_UEBER_KLASSE_A_ASTRA.md), Skript `scripts/fernziel/ueber_klasse_a/check.py`. Modell laut Bericht Codex (GPT-6, Projektname Astra). Gelesen: Ergebnis, §1, offene Punkte.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 215 | Satz I–III (Lastteilung ohne Klasse (a)): Familie `H` fast voller Flächen (`min(a,b) ≥ q − h`, `h = o(q)`), Restflächen mit Kennzahl `T`, Mittel `U` wie in MF2 | C | entscheidender Fall: Projektion auf genau eine belegte Gerade – verrechnen oder empfangende Fläche ist klein |
+| 216 | **Fensterfolgerung:** Für geradeneinfache Arrays mit `d ≤ Cq^{q−2}` liegt für jedes feste `0 < c < 1` ein fester Anteil des Überschusses auf Teilpermutationen mit `αq ≤ m ≤ q − c√q`; Lemma Z, wenn alle Flächen `≤ L = o(q)` oder `≥ q − c√q` Punkte haben (Ausnahmen mit `o(Jd)` Überschuss erlaubt) | C | erste Aussage über echte Arrays jenseits von Klasse (a): fast volle statt voller Flächen |
+| 217 | Speicher: bei beschränkter Geradenbesetzung und `O(√q)` fehlenden Werten bleibt nur das Rechteck der beidseitig fehlenden Werte für fast alle Zusatzpunkte (§4) | C lokal, global offen | |
+| 218 | Messung an kleinen Mengen (`q = 11`, Parabel- und MF2-Beispiele) | Messung | keine Aussage über Folgen im Fenster |
+
+**Einordnung.** Der Schritt über Klasse (a) hinaus gelingt für geradeneinfache Arrays: Statt voller Flächen genügen fast volle (`≥ q − c√q`). Damit ist das Hindernis für geradeneinfache Arrays im Fenster auf **lineare Teilpermutationen mit mindestens etwa `√q` Lücken** eingegrenzt – dieselbe Größenordnung `Θ(q)` wie im Lochschnitt (Nr. 211). Gegenlese von Satz I–III durch Claude Opus als Nächstes.
