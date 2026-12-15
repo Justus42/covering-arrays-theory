@@ -427,3 +427,20 @@ Gegenlese: [`R3_TQ_GEGENLESE_MF2_OPUS.md`](R3_TQ_GEGENLESE_MF2_OPUS.md), Handpr�
 | 218 | Messung an kleinen Mengen (`q = 11`, Parabel- und MF2-Beispiele) | Messung | keine Aussage über Folgen im Fenster |
 
 **Einordnung.** Der Schritt über Klasse (a) hinaus gelingt für geradeneinfache Arrays: Statt voller Flächen genügen fast volle (`≥ q − c√q`). Damit ist das Hindernis für geradeneinfache Arrays im Fenster auf **lineare Teilpermutationen mit mindestens etwa `√q` Lücken** eingegrenzt – dieselbe Größenordnung `Θ(q)` wie im Lochschnitt (Nr. 211). Gegenlese von Satz I–III durch Claude Opus als Nächstes.
+
+## Nachtrag 56 – Gegenlese „Über Klasse (a)“ (Opus, #450) und Moonshot `CAN(4,6,4) ≥ 293` (ChatGPT), 15.12.2026
+
+**Über Klasse (a) → B.** Gegenlese: [`R3_TQ_GEGENLESE_UEBER_A_OPUS.md`](R3_TQ_GEGENLESE_UEBER_A_OPUS.md), mit eigener Rechenkontrolle bei `q = 4, 5` an 12 Mengen (8 nichtlinear), Negativkontrolle greift. Nr. 215 (Satz I–III) und Nr. 216 (Fensterfolgerung; `α, β` nicht explizit) → B, Nr. 217 → B lokal (bedingt durch `TM = o(q)`), Nr. 218 Messung. Wichtig aus der Gegenlese: Die Lemma-Z-Folgerung folgt direkt aus Satz I, ohne Fenster; `c < 1` ist für das Rechteckargument scharf. Korrekturen K1–K8 stehen in der Gegenlese; ich übernehme die Registerfassung von dort, die Lieferung bleibt unverändert.
+
+**Moonshot `CAN(4,6,4) ≥ 293`.** Lieferung: [`R3_TQ_KOPPLUNG_464_CHATGPT.md`](R3_TQ_KOPPLUNG_464_CHATGPT.md) (ChatGPT, von Justus hochgeladen, unverändert abgelegt). Meine Prüfung als zweite Modellfamilie:
+
+- **Algebra von Hand nachgerechnet:** lokale Identität (I) und (I′) einschließlich `X_C = V_2 + 3V_3 = Σ(ab − m)` und `Z_C = 12k_C − X_C`; damit (J4) für `k_C ≥ 6` und `k_C = 0`. Global: `Σk_C = 20d` (20 Dreischnitt-Orientierungen), `ΣZ_C = 4Z`, `Σr_C = 10R`, `ΣT_C = Σ C(t,3) ≤ 2G` (`t ≤ 6`), `X = 60d − Z`, `Σt = 18N − 4R`, daraus `41d = 768 + Z + G − 4R + H_0` und `d ≥ ⌈768/21⌉ = 37`. Kein Fehler gefunden.
+- **Endliche Restprüfung unabhängig reproduziert** ([`j4_unabhaengig.c`](../../scripts/fernziel/kopplung464_abnahme/j4_unabhaengig.c), eigener Code: Bahnen der ersten Ebene per Union-Find statt kanonischem Minimum, eigene Berechnung von `Z, T, r`): exakt dieselben Anzahlen (540 / 15 849 / 249 172 / 3 220 509 / 12 808 552) und Minima (30, 40, 60, 91, 112), alle `≥ 20k`. Laufzeit 8 s. SHA-256 in `SHA256SUMS`.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 219 | `CAN(4,6,4) ≥ 293` für beliebige Arrays (bisher intern 285, Obergrenze 328) | **B** | Verbesserung um 8 Zeilen; benutzt `ρ_4 = 1` nicht |
+| 220 | Allgemeine Zielform (Kq) und Bilanz `[q·C(q+2,2) − (q²+q−1)]d = (q−1)q^q + Z + G − qR + H_0` | C | Koeffizienten durch die Überlappungsvielfachheit bestimmt |
+| 221 | Barriere: Der Dreischnitt `S₂` (`r_C = T_C = 0`, `Z_C = qk_C`) begrenzt jede rein lokale Grundlast auf `q` je Überschuss; Lemma Z braucht kompatibilitätsabhängige Last über mehrere Schnitte | C | ehrliche Grenze der Methode |
+
+**Einordnung.** Der erste konkrete Fortschritt an einer echten Zelle aus der Theorie-Linie, und methodisch sauber: Grundlast und Wiederholungspreis werden *gemeinsam* lokal optimiert und erst dann mit exakten Vielfachheiten summiert. Für Lemma Z selbst trägt das nach Nr. 221 nicht (nur Größenordnung `q^{q−2}`), für konkrete kleine Zellen aber sehr wohl – der Ansatz (Kq) dürfte auch `q = 5` (bisher 3372) verbessern. **Vor jeder externen Verwendung:** Literaturabgleich (ist für `CAN(4,6,4)` irgendwo eine bessere Untergrenze veröffentlicht? Eine kurze Suche fand keine, die Prüfung war aber nicht erschöpfend) und eine zweite unabhängige Gegenlese.

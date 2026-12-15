@@ -1,0 +1,17 @@
+q4-CA328: q=4 h=1 M=3 |S|=328 d=72 R=1080 T=1.000 U=1.000 Lrest=2 |H|=240 E>0:240 Paare=0 N0/N1/N2=0/0/0 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=528.0/2TR=2160.0 K=0 A=8
+q4-CA328: q=4 h=2 M=3 |S|=328 d=72 R=1080 T=1.000 U=1.000 Lrest=1 |H|=438 E>0:306 Paare=0 N0/N1/N2=0/0/0 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=0.0/2TR=2160.0 K=4 A=8
+q4-greedy0: q=4 h=2 M=4 |S|=516 d=260 R=3900 T=1.000 U=1.000 Lrest=4 |H|=2149 E>0:435 Paare=9 N0/N1/N2=19/0/11 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=1105.0/2TR=7800.0 K=4 A=6
+q4-greedy1: q=4 h=2 M=3 |S|=530 d=274 R=4110 T=1.000 U=1.000 Lrest=3 |H|=2194 E>0:377 Paare=4 N0/N1/N2=11/0/4 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=1145.0/2TR=8220.0 K=4 A=6
+q4-greedy2: q=4 h=2 M=3 |S|=523 d=267 R=4005 T=1.000 U=1.000 Lrest=3 |H|=2135 E>0:473 Paare=14 N0/N1/N2=36/0/16 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=1317.0/2TR=8010.0 K=4 A=6
+q4-CA328-stoer0: q=4 h=1 M=3 |S|=375 d=119 R=1785 T=1.000 U=1.000 Lrest=3 |H|=266 E>0:263 Paare=70 N0/N1/N2=30/93/103 geteilt=21 n>b:86 n<=b:4 (davon m_G>(2h+1)M:0) SumP=1803.0/2TR=3570.0 K=3 A=8
+q4-CA328-stoer1: q=4 h=1 M=3 |S|=368 d=112 R=1680 T=1.000 U=1.000 Lrest=4 |H|=252 E>0:251 Paare=49 N0/N1/N2=24/70/79 geteilt=25 n>b:57 n<=b:9 (davon m_G>(2h+1)M:0) SumP=1609.0/2TR=3360.0 K=2 A=8
+q5-lin-diag0: q=5 h=1 M=1 |S|=7500 d=4375 R=91875 T=1.755 U=1.000 Lrest=3 |H|=7500 E>0:7500 Paare=6875 N0/N1/N2=0/7500/42500 geteilt=0 n>b:0 n<=b:7500 (davon m_G>(2h+1)M:0) SumP=264375.0/2TR=322500.0 K=1 A=6
+q5-lin-diag0-stoer0: q=5 h=1 M=2 |S|=6282 d=3157 R=66297 T=1.724 U=1.000 Lrest=4 |H|=5846 E>0:5828 Paare=9379 N0/N1/N2=21/13485/38030 geteilt=43 n>b:5465 n<=b:8011 (davon m_G>(2h+1)M:0) SumP=155011.0/2TR=228537.0 K=1 A=8
+q5-lin-diag0-stoer1: q=5 h=1 M=2 |S|=6301 d=3176 R=66696 T=1.741 U=1.000 Lrest=4 |H|=5758 E>0:5743 Paare=9425 N0/N1/N2=75/13578/38536 geteilt=111 n>b:5420 n<=b:8133 (davon m_G>(2h+1)M:0) SumP=154536.0/2TR=232289.0 K=1 A=9
+q5-lin-diag1: q=5 h=1 M=1 |S|=7500 d=4375 R=91875 T=1.673 U=1.000 Lrest=3 |H|=8125 E>0:8125 Paare=3750 N0/N1/N2=0/2500/24375 geteilt=0 n>b:0 n<=b:2500 (davon m_G>(2h+1)M:0) SumP=230625.0/2TR=307500.0 K=1 A=6
+q5-lin-M: q=5 h=1 M=5 |S|=7500 d=4375 R=91875 T=1.857 U=1.000 Lrest=5 |H|=5000 E>0:5000 Paare=10000 N0/N1/N2=0/0/102500 geteilt=5000 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=188125.0/2TR=341250.0 K=1 A=3
+q5-lin-3: q=5 h=1 M=1 |S|=8750 d=5625 R=118125 T=1.598 U=1.000 Lrest=3 |H|=13125 E>0:13125 Paare=0 N0/N1/N2=0/0/0 geteilt=0 n>b:0 n<=b:0 (davon m_G>(2h+1)M:0) SumP=256250.0/2TR=377500.0 K=1 A=10
+star s=3 q=10: v(F)=42 = (q-s)(q-s-1), P(F)=0, N1=N2=0, h^2M=9=q-1
+star s=4 q=17: v(F)=156 = (q-s)(q-s-1), P(F)=0, N1=N2=0, h^2M=16=q-1
+star s=5 q=26: v(F)=420 = (q-s)(q-s-1), P(F)=0, N1=N2=0, h^2M=25=q-1
+ALL CHECKS PASSED
