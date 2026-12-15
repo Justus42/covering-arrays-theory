@@ -255,7 +255,7 @@ Alles unter [`scripts/fernziel/kugel/`](../../scripts/fernziel/kugel/), Python 3
 | `tabelle.py` | Zusammenfassung der SA-Ausgaben |
 | `lauf1.sh`, `lauf2.sh`, `lauf3.sh` | die drei Suchläufe |
 
-Hardware: Cloud-Container, Intel Xeon @ 2,10 GHz, 4 Kerne, 15 GB RAM; je Lauf 4 (Lauf 3: 2) Prozesse parallel. Durchsatz `sa.c`: 0,7 bis 2,8 Mio. Tauschzüge/s je Prozess (100 Mio. Züge in 36 bis 135 s bei `r = 4` bis `6`, Quotienten `r = 6, 8` LAUF2DURCHSATZ).
+Hardware: Cloud-Container, Intel Xeon @ 2,10 GHz, 4 Kerne, 15 GB RAM; je Lauf 4 (Lauf 3: 2) Prozesse parallel. Durchsatz `sa.c`: 0,7 bis 2,8 Mio. Tauschzüge/s je Prozess (100 Mio. Züge in 36 bis 135 s bei `r = 4` bis `6`, Quotienten `r = 6, 8` 0,35 bis 1,4 Mio. Züge/s (100 Mio. Züge in 73 bis 284 s)).
 
 ### 9.2 Lauf 1 (`KUGEL-LAUF1`): volle Hüllen, Zufallsstart
 
@@ -293,7 +293,26 @@ Befund: Für `r = 4` und `q ≥ 5` erreicht die Suche den Wert aus Satz M bis au
 
 ### 9.5 Lauf 2 (`KUGEL-LAUF2`): Quotienten `r = 6, 8`
 
-LAUF2
+- Datum 15.12.2026, 08:14:57–08:49:01 (Wand 34:04 min, 8 118 Prozess-s). Protokoll `roh/lauf2/protokoll.txt`.
+- Instanzen `gen.py quot q c r P 1` für `(q, c, r)` = (8,3,6), (11,3,6), (11,3,8), (13,3,8), (7,4,6), (8,4,8), je `P = gen` (zufällig, alle `C(r,2)` Richtungen verschieden) und `P = match` (erste zwei Koordinaten Matching-Paar wie Satz M, weitere zufällig). Die `match`-Instanzen enthalten Satz M (`C` = zwei Koordinatenebenen, `m = q^{c−2}(q−1)`).
+- `m ∈ {bq/4, bq/2, b(q−1), 3b(q−1)/2}` mit `b = q^{c−2}`; Seed 1; 10⁸ Züge; `T₀ = rq/2`, `T₁ = 0,05`, `W = 3rq`. 48 Läufe. Die Spalte „Satz M / M′“ ist nur Bezugsgröße; nur die `match`-Instanzen enthalten diese Menge.
+
+| Instanz | `q` | `r` | bestes `N_{≥2}/e` | bei `m` | je `m` (max über Seeds) | Satz M / M′ | `r(q+r−2)/2` | `q·C(r,2)` |
+|---|---|---|---|---|---|---|---|---|
+| gen_q11_c3_r6 | 11 | 6 | 36.33 | 110 | 110: 36.33, 165: 35.82; ohne Überdeckung: m = 30, 60 | 57 | 45 | 165 |
+| gen_q11_c3_r8 | 11 | 8 | 59.70 | 60 | 30: 59.67, 60: 59.70, 110: 55.69, 165: 52.01 | 72 | 68 | 308 |
+| gen_q13_c3_r8 | 13 | 8 | 61.80 | 84 | 42: 61.62, 84: 61.80, 234: 56.83; ohne Überdeckung: m = 156 | 88 | 76 | 364 |
+| gen_q7_c4_r6 | 7 | 6 | 32.89 | 85 | 85: 32.89, 171: 31.67, 294: 30.44, 441: 26.55 | 33 | 33 | 105 |
+| gen_q8_c3_r6 | 8 | 6 | 35.14 | 56 | 32: 32.00, 56: 35.14, 84: 30.48; ohne Überdeckung: m = 16 | 39 | 36 | 120 |
+| gen_q8_c4_r8 | 8 | 8 | 42.67 | 672 | 672: 42.67; ohne Überdeckung: m = 128, 256, 448 | 48 | 56 | 224 |
+| match_q11_c3_r6 | 11 | 6 | 39.76 | 110 | 110: 39.76, 165: 35.82; ohne Überdeckung: m = 30, 60 | 57 | 45 | 165 |
+| match_q11_c3_r8 | 11 | 8 | 60.27 | 30 | 30: 60.27, 60: 58.50, 110: 51.00, 165: 51.88 | 72 | 68 | 308 |
+| match_q13_c3_r8 | 13 | 8 | 62.92 | 84 | 42: 61.83, 84: 62.92, 234: 56.56; ohne Überdeckung: m = 156 | 88 | 76 | 364 |
+| match_q7_c4_r6 | 7 | 6 | 32.89 | 85 | 85: 32.89, 294: 29.05, 441: 26.35; ohne Überdeckung: m = 171 | 33 | 33 | 105 |
+| match_q8_c3_r6 | 8 | 6 | 32.50 | 16 | 16: 32.50, 32: 32.06, 56: 31.09, 84: 30.29 | 39 | 36 | 120 |
+| match_q8_c4_r8 | 8 | 8 | 37.76 | 672 | 672: 37.76; ohne Überdeckung: m = 128, 256, 448 | 48 | 56 | 224 |
+
+Befund: Kein Wert über `r(q+r−2)/2`, alle `≤ 0,7·rq`. In den `match`-Instanzen findet SA Satz M **nicht** (`(11,3,6)`: 39,76 gegen 57 bei `m = 110`; `(8,3,6)`: 32,50 gegen 39). Die Zufallssuche ist in Quotienten mit `r = 6, 8` damit ebenso schwach wie in der vollen Hülle mit `r = 6`. Lauf 2 ist kein Beleg gegen Dreiecks-Designs.
 
 ### 9.6 Abweichungen
 
@@ -301,7 +320,8 @@ LAUF2
 - `sa.c` übernahm den Startzustand nicht als Bestwert. Bei Start in einer Überdeckung (Lauf 3) meldete es deshalb „KEINE Überdeckung“. Korrigiert (eine Zeile, keine Zufallszahl), Lauf 3 wiederholt. Für Läufe mit Zufallsstart (Lauf 1, 2) ändert sich nur etwas, wenn der Zufallsstart schon eine Überdeckung ist, und dann nur nach oben. Probe: `lin_q5_r4 m=5 s=1` und `lat_q5_r4 m=10 s=1` aus Lauf 1 mit dem korrigierten Code neu gerechnet, Ausgaben byte-gleich (`cmp`).
 - Die automatische Verkettung „Lauf 2 nach Lauf 1“ (`pgrep -f lauf1.sh`) fand ihre eigene Befehlszeile und wartete endlos; Lauf 2 wurde von Hand um 08:14:57 gestartet.
 - `gen.py … gen` lief bei unerfüllbarer Richtungsbedingung (`C(r,2) > (q^c−1)/(q−1)`) endlos; jetzt Abbruch mit Meldung.
-- Budget: etwa 1,5 h Wand, davon Lauf 1 0,54 h, Lauf 2 LAUF2WAND, Lauf 3 0,05 h, Prüfungen und Einzelzeugen etwa 0,2 h; Vorversuche der ersten Sitzungshälfte (q = 4 bis 9, je unter 2 min) nicht protokolliert.
+- `docs/THEOREMS.md` nicht geändert: Alle neuen Aussagen sind Belegart C oder Messung; das Register führt nur B, die Nummern vergibt die Abnahme (wie bei der Packungsarbeit).
+- Budget: etwa 1,5 h Wand (4,5 Prozess-h: 7 761 + 8 118 + 309 s), davon Lauf 1 0,54 h, Lauf 2 0,57 h, Lauf 3 0,05 h, Prüfungen und Einzelzeugen etwa 0,2 h; Vorversuche der ersten Sitzungshälfte (q = 4 bis 9, je unter 2 min) nicht protokolliert.
 
 ## 10. Reproduktion
 
@@ -313,10 +333,12 @@ python3 satz_m_strich.py 30 1           # Satz M′, 35/35
 ./pruefe_hebe.sh                        # Lemma Q, 6/6 UEBEREINSTIMMUNG in roh/hebe.txt
 python3 pruefe_e.py 60 1                # Satz E, 60/60 OK
 python3 minus.py 8 4                    # Satz M minus Punkte
-./lauf1.sh; ./lauf2.sh; ./lauf3.sh      # Suchläufe (33 min, LAUF2WAND, 3 min)
+./lauf1.sh; ./lauf2.sh; ./lauf3.sh      # Suchläufe (33 min, 34 min, 3 min)
 python3 tabelle.py roh/lauf1            # Tabelle §9.2
 python3 achse.py 9 4 roh/lauf1/lin_q9_r4_*_s*.txt
 gcc -O2 -o sa sa.c -lm && python3 gen.py quot 8 3 4 simplex > i.txt && ./sa 55 100000000 1 16 0.05 96 < i.txt   # q = 8-Zeuge, etwa 60 s
 ```
 
-SHA-256 der Rohausgaben: `roh/SHA256SUMS` (Prüfung mit `sha256sum -c roh/SHA256SUMS`).
+Hauptergebnis (Satz M, deterministisch): `python3 zaehle.py matching 7 4 | sha256sum` gibt `971ad5087a2aea6c655fed4de63deb4c50131e0ced98bba0906446cfeae76ec5`, `python3 zaehle.py matching 7 6 | sha256sum` gibt `9b8a7335b240f19242d737be6111df5633ca6d30547e8b3a2d225572fe8c159f` (`N_{≥2}/e = 24` bzw. `33`).
+
+SHA-256 aller Rohausgaben: `roh/SHA256SUMS` (221 Dateien; Prüfung im Verzeichnis `roh/` mit `sha256sum -c SHA256SUMS`). `roh/satz_m.txt` enthält Laufzeiten und ist deshalb nicht bytegleich reproduzierbar; die SA-Ausgaben sind es (feste Seeds, Probe in §9.6).
