@@ -1,0 +1,3 @@
+PAIR k=7 q=140 m=42 D0=420175 H1=k*q^q/D0
+PAIR k=7 q=7196 m=2100 D0=54394191607 H1=k*q^q/D0
+SUMMARY k=7 qmax=100000 window_pairs_before_divisibility=1785528613 survivors=2 method_mismatch_q<2000=0

@@ -1,0 +1,14 @@
+words 00022 00110 00201 01011 01120 01200 01212 02000 02102 02111 02221 10011 10100 10121 10202 11002 11020 11112 11221 12001 12122 12210 20000 20112 20211 20220 21010 21101 21222 22012 22021 22120 22202
+   N 33
+   line_viol 0
+   holes 0
+   three_point_faces 0
+   cell_viol 0
+   face_sizes {1: 210, 2: 60}
+   Hprime_per_orientation [6]
+   H 60
+   types_empty {1: 90, 2: 120}
+   cube_sizes {3: 30, 4: 60}
+   cross_cubes(tau,o,size) {(0, 2, 4): 60}
+   kernels(Hprime_per_dir,deg_hist,Q1,Q2) [([6, 6, 6, 6], {0: 45, 2: 36}, True, True), ([6, 6, 6, 6], {0: 45, 2: 36}, True, True), ([6, 6, 6, 6], {0: 45, 2: 36}, True, True), ([6, 6, 6, 6], {0: 45, 2: 36}, True, True), ([6, 6, 6, 6], {0: 45, 2: 36}, True, True)]
+   in_class True

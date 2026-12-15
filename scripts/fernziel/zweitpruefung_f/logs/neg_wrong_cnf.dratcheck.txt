@@ -1,0 +1,109 @@
+c parsing input formula with 264 variables and 1629 clauses
+c WARNING: deleted clause on proof line 1630 does not occur: [0] -110 115 0
+c WARNING: deleted clause on proof line 1631 does not occur: [0] -110 -2 116 0
+c WARNING: deleted clause on proof line 1632 does not occur: [0] -111 116 0
+c WARNING: deleted clause on proof line 1633 does not occur: [0] -111 -2 117 0
+c WARNING: deleted clause on proof line 1634 does not occur: [0] -112 117 0
+c WARNING: deleted clause on proof line 1635 does not occur: [0] -112 -2 118 0
+c WARNING: deleted clause on proof line 1636 does not occur: [0] -113 118 0
+c WARNING: deleted clause on proof line 1637 does not occur: [0] -113 -2 0
+c WARNING: deleted clause on proof line 1682 does not occur: [0] -2 114 0
+c WARNING: deleted clause on proof line 1687 does not occur: [0] -3 119 0
+c WARNING: deleted clause on proof line 1688 does not occur: [0] -118 -3 0
+c WARNING: deleted clause on proof line 1694 does not occur: [0] -4 124 0
+c WARNING: deleted clause on proof line 1695 does not occur: [0] -123 -4 0
+c WARNING: deleted clause on proof line 1696 does not occur: [0] -5 129 0
+c WARNING: deleted clause on proof line 1697 does not occur: [0] -6 134 0
+c WARNING: deleted clause on proof line 1702 does not occur: [0] -7 139 0
+c WARNING: deleted clause on proof line 1703 does not occur: [0] -138 -7 0
+c WARNING: deleted clause on proof line 1704 does not occur: [0] -8 144 0
+c WARNING: deleted clause on proof line 1705 does not occur: [0] -9 149 0
+c WARNING: deleted clause on proof line 1711 does not occur: [0] -10 154 0
+c WARNING: deleted clause on proof line 1712 does not occur: [0] -153 -10 0
+c WARNING: deleted clause on proof line 1713 does not occur: [0] -11 159 0
+c WARNING: deleted clause on proof line 1714 does not occur: [0] -12 164 0
+c WARNING: deleted clause on proof line 1715 does not occur: [0] -13 169 0
+c WARNING: deleted clause on proof line 1716 does not occur: [0] -14 174 0
+c WARNING: deleted clause on proof line 1717 does not occur: [0] -15 179 0
+c WARNING: deleted clause on proof line 1718 does not occur: [0] -16 184 0
+c WARNING: deleted clause on proof line 1719 does not occur: [0] -17 189 0
+c WARNING: deleted clause on proof line 1720 does not occur: [0] -18 194 0
+c WARNING: deleted clause on proof line 1725 does not occur: [0] -19 199 0
+c WARNING: deleted clause on proof line 1726 does not occur: [0] -198 -19 0
+c WARNING: deleted clause on proof line 1727 does not occur: [0] -20 204 0
+c WARNING: deleted clause on proof line 1728 does not occur: [0] -21 209 0
+c WARNING: deleted clause on proof line 1729 does not occur: [0] -22 214 0
+c WARNING: deleted clause on proof line 1730 does not occur: [0] -23 219 0
+c WARNING: deleted clause on proof line 1731 does not occur: [0] -24 224 0
+c WARNING: deleted clause on proof line 1732 does not occur: [0] -25 229 0
+c WARNING: deleted clause on proof line 1733 does not occur: [0] -26 234 0
+c WARNING: deleted clause on proof line 1734 does not occur: [0] -109 114 0
+c WARNING: deleted clause on proof line 1735 does not occur: [0] -114 119 0
+c WARNING: deleted clause on proof line 1736 does not occur: [0] -119 124 0
+c WARNING: deleted clause on proof line 1737 does not occur: [0] -124 129 0
+c WARNING: deleted clause on proof line 1738 does not occur: [0] -129 134 0
+c WARNING: deleted clause on proof line 1739 does not occur: [0] -134 139 0
+c WARNING: deleted clause on proof line 1740 does not occur: [0] -139 144 0
+c WARNING: deleted clause on proof line 1741 does not occur: [0] -144 149 0
+c WARNING: deleted clause on proof line 1742 does not occur: [0] -149 154 0
+c WARNING: deleted clause on proof line 1743 does not occur: [0] -154 159 0
+c WARNING: deleted clause on proof line 1744 does not occur: [0] -159 164 0
+c WARNING: deleted clause on proof line 1745 does not occur: [0] -164 169 0
+c WARNING: deleted clause on proof line 1746 does not occur: [0] -169 174 0
+c WARNING: deleted clause on proof line 1747 does not occur: [0] -174 179 0
+c WARNING: deleted clause on proof line 1748 does not occur: [0] -179 184 0
+c WARNING: deleted clause on proof line 1749 does not occur: [0] -184 189 0
+c WARNING: deleted clause on proof line 1750 does not occur: [0] -189 194 0
+c WARNING: deleted clause on proof line 1751 does not occur: [0] -194 199 0
+c WARNING: deleted clause on proof line 1752 does not occur: [0] -199 204 0
+c WARNING: deleted clause on proof line 1753 does not occur: [0] -204 209 0
+c WARNING: deleted clause on proof line 1754 does not occur: [0] -209 214 0
+c WARNING: deleted clause on proof line 1755 does not occur: [0] -214 219 0
+c WARNING: deleted clause on proof line 1756 does not occur: [0] -219 224 0
+c WARNING: deleted clause on proof line 1757 does not occur: [0] -224 229 0
+c WARNING: deleted clause on proof line 1758 does not occur: [0] -229 234 0
+c WARNING: deleted clause on proof line 2083 does not occur: [0] -109 -2 115 0
+c WARNING: deleted clause on proof line 2084 does not occur: [0] -114 -3 120 0
+c WARNING: deleted clause on proof line 2085 does not occur: [0] -115 -3 121 0
+c WARNING: deleted clause on proof line 2086 does not occur: [0] -116 -3 122 0
+c WARNING: deleted clause on proof line 2087 does not occur: [0] -117 -3 123 0
+c WARNING: deleted clause on proof line 2088 does not occur: [0] -119 -4 125 0
+c WARNING: deleted clause on proof line 2089 does not occur: [0] -120 -4 126 0
+c WARNING: deleted clause on proof line 2090 does not occur: [0] -121 -4 127 0
+c WARNING: deleted clause on proof line 2091 does not occur: [0] -122 -4 128 0
+c WARNING: deleted clause on proof line 2093 does not occur: [0] -124 -5 130 0
+c WARNING: deleted clause on proof line 2095 does not occur: [0] -129 -6 135 0
+c WARNING: deleted clause on proof line 2096 does not occur: [0] -134 -7 140 0
+c WARNING: deleted clause on proof line 2097 does not occur: [0] -135 -7 141 0
+c WARNING: deleted clause on proof line 2098 does not occur: [0] -136 -7 142 0
+c WARNING: deleted clause on proof line 2099 does not occur: [0] -137 -7 143 0
+c WARNING: deleted clause on proof line 2101 does not occur: [0] -139 -8 145 0
+c WARNING: deleted clause on proof line 2103 does not occur: [0] -144 -9 150 0
+c WARNING: deleted clause on proof line 2104 does not occur: [0] -149 -10 155 0
+c WARNING: deleted clause on proof line 2105 does not occur: [0] -150 -10 156 0
+c WARNING: deleted clause on proof line 2106 does not occur: [0] -151 -10 157 0
+c WARNING: deleted clause on proof line 2107 does not occur: [0] -152 -10 158 0
+c WARNING: deleted clause on proof line 2109 does not occur: [0] -154 -11 160 0
+c WARNING: deleted clause on proof line 2111 does not occur: [0] -159 -12 165 0
+c WARNING: deleted clause on proof line 2113 does not occur: [0] -164 -13 170 0
+c WARNING: deleted clause on proof line 2115 does not occur: [0] -169 -14 175 0
+c WARNING: deleted clause on proof line 2117 does not occur: [0] -174 -15 180 0
+c WARNING: deleted clause on proof line 2119 does not occur: [0] -179 -16 185 0
+c WARNING: deleted clause on proof line 2121 does not occur: [0] -184 -17 190 0
+c WARNING: deleted clause on proof line 2123 does not occur: [0] -189 -18 195 0
+c WARNING: deleted clause on proof line 2124 does not occur: [0] -194 -19 200 0
+c WARNING: deleted clause on proof line 2125 does not occur: [0] -195 -19 201 0
+c WARNING: deleted clause on proof line 2126 does not occur: [0] -196 -19 202 0
+c WARNING: deleted clause on proof line 2127 does not occur: [0] -197 -19 203 0
+c WARNING: deleted clause on proof line 2129 does not occur: [0] -199 -20 205 0
+c WARNING: deleted clause on proof line 2131 does not occur: [0] -204 -21 210 0
+c WARNING: deleted clause on proof line 2133 does not occur: [0] -209 -22 215 0
+c WARNING: deleted clause on proof line 2135 does not occur: [0] -214 -23 220 0
+c WARNING: deleted clause on proof line 2137 does not occur: [0] -219 -24 225 0
+c WARNING: deleted clause on proof line 2139 does not occur: [0] -224 -25 230 0
+c WARNING: deleted clause on proof line 2141 does not occur: [0] -229 -26 235 0
+c finished parsing
+c conflict claimed, but not detected
+
+s NOT VERIFIED
+c verification time: 0.058 seconds

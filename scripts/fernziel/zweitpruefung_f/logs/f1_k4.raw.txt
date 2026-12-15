@@ -1,0 +1,2 @@
+PAIR k=4 q=30 m=13 D0=6400 H1=k*q^q/D0
+SUMMARY k=4 qmax=100000 window_pairs_before_divisibility=1249825023 survivors=1 method_mismatch_q<2000=0

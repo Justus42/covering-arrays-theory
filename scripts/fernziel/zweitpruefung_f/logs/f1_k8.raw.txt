@@ -1,0 +1,4 @@
+PAIR k=8 q=3 m=2 D0=12 H1=k*q^q/D0
+PAIR k=8 q=9 m=5 D0=243 H1=k*q^q/D0
+PAIR k=8 q=15 m=5 D0=648 H1=k*q^q/D0
+SUMMARY k=8 qmax=100000 window_pairs_before_divisibility=1874812547 survivors=3 method_mismatch_q<2000=0
