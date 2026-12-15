@@ -300,3 +300,12 @@ Lieferung: [`claude/R3_TQ_GLOBAL_FABLE.md`](claude/R3_TQ_GLOBAL_FABLE.md). Geles
 **Einordnung.** Fable hat Z-T nicht entschieden und das klar gesagt. Der Ertrag ist Aufräumarbeit mit Gewicht: Die Schubfach-Linie war für Quotienten hinter dem Stand der alten Z-T-Linie zurück (Nr. 191; das hätte in Nachtrag 43 und in den Gegenlesen auffallen müssen, auch mir), und die Messwerte der Konzentrationsrunde sind bekannte Kegel. Neu sind die Rang-4-Schranken der kurzen Hülle (193) und `s_min(5) ≤ 292` (195). Die Lücke ist jetzt als Blockiermengen-Frage formuliert (197): ein Analogon zu `u_max ≤ e + 1` für nicht-periodische `T`.
 
 **Lehre für die Aufträge:** Vor neuen Quotienten- oder Periodizitätsaussagen das Register der alten Z-T-Linie (Nr. 60–98, Korang-Leiter) abgleichen lassen.
+
+## Nachtrag 46 – Gegenlese Global (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_GLOBAL_CHATGPT.md`](R3_TQ_GEGENLESE_GLOBAL_CHATGPT.md), Lesestand `f1599df`, analytisch, mit den Originalherleitungen H, FT, Z7 und der Z7-Gegenlese.
+
+- **Nr. 191 (E1) → B**, mit Textkorrektur: Ausschluss gilt für jede feste Fensterkonstante und große `q`; Untergrenzen je Dimension `c = 2 … 6` ausgeschrieben (Nr. 60 für `c = 2` ergänzt, für `c = 3` direkt `σ ≥ q` aus Nr. 61a).
+- **Nr. 192 (G1) und Nr. 193 (F1) → B.** F1 für ungerade `q` ergänzt (disjunkte Platzierung, explizites `P` für `q = 3`); damit rein analytisch belegt.
+- **Nr. 196 (G3) → B**, Induktionsschritt (Cliquentransport) präzisiert. G4 bleibt C.
+- Korrekturen als Kasten am Anfang der Lieferung eingetragen; Registerzeile Nr. 187 angepasst.

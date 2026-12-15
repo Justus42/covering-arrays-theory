@@ -4,6 +4,11 @@
 
 Bezeichnungen wie in [Konzentration](../R3_TQ_KONZENTRATION_OPUS.md) §0: `n = q+1`, `b = q^{q−1}`, `L = {Σ y_i = 0} ⊂ F_q^{q+1}`, `T ⊆ L` trifft jede 2-Fläche, `|T| = b + s`, `σ = s·q²/b`, Fenster `σ ≤ C`. Quotientenmodell: `P = (v_1,…,v_{q+1})` in `F_q^c`, `ψ(y) = Σ y_i v_i`, `T = ψ^{-1}(C)`, `D(P)` = Richtungen `v_i − v_j`, `|C| = q^{c−1} + m`, `σ = m·q^{3−c}`.
 
+> **Korrekturen nach Gegenlese (ChatGPT, [Nachtrag 46](../R3_TQ_ABNAHME_2_CLAUDE.md)):**
+> - E1: „nie im Fenster“ heißt: für jede feste Fensterkonstante `C₀` und alle hinreichend großen `q` ausgeschlossen. Untergrenzen je Dimension: `c = 2`: `σ ≥ q(q−1)` (Nr. 60); `c = 3`: `σ ≥ q` (Nr. 61a, stärker als Satz S); `c = 4`: `σ ≥ (1−o(1))q^{2/3}`, `c = 5`: `σ ≥ (1−o(1))q^{1/3}` (Nr. 71a); `c = 6`: `σ > C₀` für `q ≥ q₀(C₀)` (Nr. 96); `c = 1` unmöglich. `T = ψ⁻¹(C)` meint stets das Urbild in `L`; „Rang `c+1`“ ist der Rang der Darstellung, nicht notwendig der minimale Periodizitätsrang.
+> - F1, ungerades `q`: Zwei Paare mit vorgeschriebenen Differenzen lassen sich disjunkt platzieren (höchstens vier Translationen des zweiten Paares verboten). Für `q = 3` explizit `P = {(0,0,0), (1,1,1), (2,2,0), (1,2,2)}`; damit ist F1 für alle ungeraden `q ≥ 3` analytisch belegt.
+> - G3, Schritt 2: Transport einer Clique `B` entlang einer Kantenrichtung `ab` erhält die vollen Dreiecke `abc`; durch sukzessive Verschiebung folgt `x + W_B ⊆ T`, und Maximalität überträgt sich (Schritt 3).
+
 ## 0. Ergebnis
 
 1. **Z-T ist weder bewiesen noch widerlegt.** Eine Ungleichung, die `ū` gegen `σ` drückt, habe ich nicht. (P1)/(P2) sind offen. Ein Gegenmodell im Fenster habe ich nicht.
