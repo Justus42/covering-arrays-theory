@@ -1,0 +1,4 @@
+11:38:09 start voll 5 (Hinweis quot_q5_c3_kubik)
+11:53:10 ende  voll 5: |C|=925 m=300 untere_schranke_cpsat=503 sigma=12.000
+11:53:10 start 7 4 zufall:1
+11:58:11 ende  7 4 zufall:1: |C|=619 m=276 untere_schranke_cpsat=234 sigma=q^(3-c)*m=39.429

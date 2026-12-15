@@ -1,0 +1,28 @@
+10:41:20 start 3 3 kubik
+10:41:20 ende  3 3 kubik: |C|=13 m=4 untere_schranke_cpsat=13 sigma=q^(3-c)*m=4.000
+10:41:20 start 4 3 kubik
+10:42:09 ende  4 3 kubik: |C|=22 m=6 untere_schranke_cpsat=22 sigma=q^(3-c)*m=6.000
+10:42:09 start 4 3 zufall:1
+10:42:14 ende  4 3 zufall:1: |C|=22 m=6 untere_schranke_cpsat=22 sigma=q^(3-c)*m=6.000
+10:42:14 start 5 3 kubik
+10:47:15 ende  5 3 kubik: |C|=37 m=12 untere_schranke_cpsat=27 sigma=q^(3-c)*m=12.000
+10:47:15 start 5 3 zufall:1
+10:52:15 ende  5 3 zufall:1: |C|=37 m=12 untere_schranke_cpsat=28 sigma=q^(3-c)*m=12.000
+10:52:15 start 7 3 kubik
+10:57:16 ende  7 3 kubik: |C|=86 m=37 untere_schranke_cpsat=37 sigma=q^(3-c)*m=37.000
+10:57:16 start 7 3 zufall:1
+11:02:17 ende  7 3 zufall:1: |C|=73 m=24 untere_schranke_cpsat=38 sigma=q^(3-c)*m=24.000
+11:02:17 start 8 3 zufall:1
+11:07:17 ende  8 3 zufall:1: |C|=92 m=28 untere_schranke_cpsat=44 sigma=q^(3-c)*m=28.000
+11:07:17 start 9 3 zufall:1
+11:12:18 ende  9 3 zufall:1: |C|=151 m=70 untere_schranke_cpsat=52 sigma=q^(3-c)*m=70.000
+11:12:18 start 4 4 kubik
+11:17:18 ende  4 4 kubik: |C|=88 m=24 untere_schranke_cpsat=64 sigma=q^(3-c)*m=6.000
+11:17:18 start 4 4 zufall:1
+11:22:18 ende  4 4 zufall:1: |C|=88 m=24 untere_schranke_cpsat=65 sigma=q^(3-c)*m=6.000
+11:22:18 start 5 4 kubik
+11:27:19 ende  5 4 kubik: |C|=185 m=60 untere_schranke_cpsat=103 sigma=q^(3-c)*m=12.000
+11:27:19 start 5 4 zufall:1
+11:32:20 ende  5 4 zufall:1: |C|=185 m=60 untere_schranke_cpsat=107 sigma=q^(3-c)*m=12.000
+11:32:20 start 7 4 kubik
+11:37:21 ende  7 4 kubik: |C|=617 m=274 untere_schranke_cpsat=227 sigma=q^(3-c)*m=39.143
