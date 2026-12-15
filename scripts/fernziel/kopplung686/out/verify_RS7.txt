@@ -1,0 +1,4 @@
+read 114365 rows x 8 columns over v=6 (t=6, 4 threads)
+checked 28 column sets in 0.09 s (avx2, one-hot lanes)
+VERIFIED: CA(N=114365; t=6, k=8, v=6) - all 28 column sets fully cover all 46656 tuples
+VERIFIED: CA(N=114365; t=6, k=8, v=6) - all 28 column sets cover all 46656 tuples (1306368 total interactions) [elapsed: 1.0004s]

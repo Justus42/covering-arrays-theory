@@ -1,0 +1,14 @@
+identity pruning OFF
+reps[1]=1  list[1]=36
+reps[2]=2  list[2]=630
+reps[3]=4  list[3]=7140
+reps[4]=10  list[4]=58500
+reps[5]=20  list[5]=-1
+reps[6]=50  list[6]=-1
+reps[7]=99  list[7]=-1
+reps[8]=227  list[8]=-1
+k=7 profile 5 4 1 1 1 1 cand=14229423 full=9380868 pass=9380171 under=0
+k=7 profile 6 2 2 1 1 1 cand=106690092 full=90217932 pass=90202576 under=0
+k=7 profile 6 3 1 1 1 1 cand=22701276 full=17545356 pass=17539590 under=0
+k=7 profile 7 2 1 1 1 1 cand=7978347 full=7978347 pass=7978150 under=0
+k=7 profile 8 1 1 1 1 1 cand=3316084 full=3316084 pass=3315925 under=0

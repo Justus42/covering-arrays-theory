@@ -1,0 +1,9 @@
+q=4 c=4: alpha=2 beta=8/5; 41 d = 768 + Z + G - 4R + H0; Z+G-4R >= 20 d  =>  21 d >= 768  =>  d >= 37, N >= 293
+q=5 c=5: alpha=15/7 beta=5/3; 76 d = 12500 + Z + G - 5R + H0; Z+G-5R >= 35 d  =>  41 d >= 12500  =>  d >= 305, N >= 3430
+q=6 c=5: alpha=9/4 beta=12/7; 127 d = 233280 + Z + G - 6R + H0; Z+G-6R >= 140/3 d  =>  241/3 d >= 233280  =>  d >= 2904, N >= 49560
+q=6 c=11/2: alpha=9/4 beta=12/7; 127 d = 233280 + Z + G - 6R + H0; Z+G-6R >= 154/3 d  =>  227/3 d >= 233280  =>  d >= 3083, N >= 49739
+q=6 c=6: alpha=9/4 beta=12/7; 127 d = 233280 + Z + G - 6R + H0; Z+G-6R >= 56 d  =>  71 d >= 233280  =>  d >= 3286, N >= 49942
+q=7 c=7: alpha=7/3 beta=7/4; 197 d = 4941258 + Z + G - 7R + H0; Z+G-7R >= 84 d  =>  113 d >= 4941258  =>  d >= 43728, N >= 867271
+q=6: 127d = 233280 + Z + G - 6R + H0; Z + G - 6R >= 56d; 71d >= 233280; d >= 3286; CAN(6,8,6) >= 49942
+fractional point: d* = 233280/71 = 3285.6338, n1 = 89579520/71, n2 = 26127360/71; summed local inequality >= 0 (c <= 6a trivially; c > 6a: >= (c - 6a)(4*435456 - 56 d*) = (c-6a)*110605824/71 > 0)
+method maximum at q = 6: d >= 3286 (no local linear inequality in Z_C, T_C, r_C, k_C, 1 that holds at transversal and S_2 excludes d = 3285.6...)

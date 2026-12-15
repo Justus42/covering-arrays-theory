@@ -10,7 +10,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), `#142` (`k = 
 
 1. Phase 8: [Rest](docs/p8rest/P8_REST_VORPRUEFUNG.md). Externe Arrays (`#145`, `#162`) auf [Zenodo](https://doi.org/10.5281/zenodo.24857967).
 2. `M_3(R_3)`, `k = q + 3`: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B, Tafel #183), ZP bedingt (C). Kopplung (Kq): `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,5) ≥ 3430` (bisher 3372; C, [Bericht](docs/fernziel/R3_TQ_KOPPLUNG_575_OPUS.md)).
+3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B, Tafel #183), ZP bedingt (C). Kopplung (Kq): `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,5) ≥ 3430` (B), `CAN(6,8,6) ≥ 49942` (bisher 49410; C, [Bericht](docs/fernziel/R3_TQ_KOPPLUNG_686_OPUS.md)).
 
 ## Gates
 
@@ -32,7 +32,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), `#142` (`k = 
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?
-- Kopplung (Kq) bei `q = 6` rechnen (Vorhersage `CAN(6,8,6) ≥ 49942`, bisher 49410)?
+- Gegenlese Kopplung `q = 6` (Identitätsschranke P2)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 - Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). SDP ≥ q²/12 (Satz U). `(2,8,4)` offen.
 

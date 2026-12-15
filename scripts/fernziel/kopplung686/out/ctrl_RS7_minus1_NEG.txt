@@ -1,0 +1,3 @@
+rows read 114364, distinct 114364
+not a CA of strength 6 (columns mask 3f, tuple 9334 missing)
+NEG control fired

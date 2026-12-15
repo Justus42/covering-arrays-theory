@@ -1,0 +1,15 @@
+rows read 279936, distinct 279936
+strength 6: all 28 projections complete
+N=279936 d=233280 sections=435456 Z=0 R=0 X=39191040 G=29393280 H0=0 sumC(t,3)=78382080
+sum k_C=13063680 sum Z_C=0 sum r_C=0 sum T_C=78382080  min slack (Kq) all=6300 k>0=6300 (units of L)
+OK   C1 sum k_C = C(n,3) d  13063680 = 56*233280
+OK   C2 sum Z_C = q Z  0 = 6*0
+OK   C3 sum r_C = C(q+1,2) R  0 = 21*0
+OK   C4 sum T_C = sum C(t,3)  78382080 = 78382080
+OK   C5 3 sum T_C <= n G  3*78382080 <= 8*29393280
+OK   C6 X = q C(n,2) d - Z  39191040 = 39191040 - 0
+OK   C7 balance  29626560 = 29626560
+OK   C8 Z+G-qR >= C(n,3) d  29393280 >= 13063680
+OK   C9 identity (I_q) on all sections  0 sections violate
+OK   C10 (Kq), c = q, on all sections  0 sections violate
+RESULT: all checks OK

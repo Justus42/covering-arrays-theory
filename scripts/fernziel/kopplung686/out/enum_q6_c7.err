@@ -1,0 +1,55 @@
+reps[1]=1  list[1]=36
+reps[2]=2  list[2]=630
+reps[3]=4  list[3]=7140
+reps[4]=10  list[4]=58905
+reps[5]=20  list[5]=376992
+reps[6]=50  list[6]=-1
+reps[7]=99  list[7]=-1
+reps[8]=227  list[8]=-1
+reps[9]=458  list[9]=-1
+reps[10]=934  list[10]=-1
+k=3 profile 4 1 1 1 1 1 cand=1361 full=3 pass=3 under=3
+k=4 profile 5 1 1 1 1 1 cand=106 full=9 pass=9 under=9
+k=5 profile 5 2 1 1 1 1 cand=2 full=2 pass=0 under=0
+k=5 profile 6 1 1 1 1 1 cand=48 full=40 pass=39 under=39
+k=6 profile 4 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=6 profile 5 2 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=6 profile 5 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=6 profile 6 2 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=6 profile 7 1 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 4 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 5 2 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 5 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 5 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 6 2 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 6 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 7 2 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=7 profile 8 1 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 4 4 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 5 3 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 5 3 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 5 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 5 5 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 6 2 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 6 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 6 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 7 2 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 7 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 8 2 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 profile 9 1 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 4 4 4 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 5 3 3 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 5 4 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 5 4 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 5 5 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 2 2 2 2 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 3 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 3 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 5 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 7 2 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 7 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 7 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 8 2 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 8 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 9 2 1 1 1 1 cand=0 full=0 pass=0 under=0

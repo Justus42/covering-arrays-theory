@@ -1,0 +1,22 @@
+identity pruning OFF
+reps[1]=1  list[1]=36
+reps[2]=2  list[2]=630
+reps[3]=4  list[3]=7140
+reps[4]=10  list[4]=58905
+reps[5]=20  list[5]=373320
+reps[6]=50  list[6]=-1
+reps[7]=99  list[7]=-1
+reps[8]=227  list[8]=-1
+reps[9]=458  list[9]=-1
+reps[10]=934  list[10]=-1
+k=9 profile 5 4 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 5 5 2 1 1 1 cand=1174544280 full=934390080 pass=934323323 under=0
+k=9 profile 6 2 2 2 2 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 3 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 3 3 1 1 1 cand=1115197020 full=951115260 pass=950912850 under=0
+k=9 profile 6 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 6 5 1 1 1 1 cand=462826377 full=356234517 pass=356214700 under=0
+k=9 profile 7 2 2 2 1 1 cand=1366747218 full=1366747218 pass=1366425151 under=0
+k=9 profile 7 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 profile 7 4 1 1 1 1 cand=183584232 full=177773592 pass=177771690 under=0
+k=9 profile 8 3 1 1 1 1 cand=40302990 full=40302990 pass=40302904 under=0
