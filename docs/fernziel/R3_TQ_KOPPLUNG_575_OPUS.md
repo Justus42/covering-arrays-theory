@@ -211,8 +211,8 @@ live_record: intern >= 3372 (M6, rho_5 = 1); Obergrenze 4250 (results/phase7); c
 result: (K5) 21Z+45T-35r >= 105k fuer alle lochfreien Dreischnitte; c = 5 maximal (S_2); 41d >= 12500, d >= 305, CAN(5,7,5) >= 3430
 method_limit: 3430 ist Maximum jeder lokalen linearen Ungleichung + exakter Bilanz (Punkt P(12500/41), bilanz575.py)
 run_log (letzte 3): UEBER-A-GEGENLESE-ABNAHME | KOPPLUNG-464 | KOPPLUNG-575
-gate_status: verifiers sha256sum -c 3/3, test_verifiers 23/23, git diff main -- verifiers/ leer; ca_verify + verify_independent auf CA_4250 Exit 0
-files: 15 Skripte/Ausgaben unter scripts/fernziel/kopplung575/ + 1 Bericht neu (19 Ausgabedateien + SHA256SUMS) / geaendert: STATUS.md, docs/ANSAETZE.md, docs/RUN_LOG.md / geschuetzte Pfade: leer
+gate_status: verifiers sha256sum -c 3/3, test_verifiers 23/23, git diff origin/main -- verifiers/ leer; ca_verify + verify_independent auf CA_4250 Exit 0
+files: 29 neu (Bericht; scripts/fernziel/kopplung575/: 7 Quellen, 21 Ausgaben inkl. SHA256SUMS) / 3 geaendert (STATUS.md, docs/ANSAETZE.md, docs/RUN_LOG.md) / geschuetzte Pfade: leer (gegen origin/main)
 deviations: THEOREMS.md nicht geaendert (Auftrag; RULES §6 verlangt sonst die Zeile); k = 6, 7 nur mit einem Programm (enum575), zweites Programm bis k = 5; kein Literaturabgleich; LP-Scan float (optional, kein Beweisteil); STATUS.md: Links bei #101/#111/#113/#142 entfernt (Zeichengrenze). Budget: Sitzung < 3 h, Erstlaeufe ~12 min CPU-Wand, Repro enum byte-gleich (~1,5 min)
 unverified: Reduktionen E2/E3 (Argument, §3.1; gegengeprueft an q = 4 gegen J4 und q = 5 k <= 5 gegen bf575); Handbeweis §1-4 und Optimalitaetsargument §5 ohne Gegenlese (C); q = 6-Vorhersage 49942 nicht gerechnet
 repro: cd scripts/fernziel/kopplung575 && ./run.sh   (Hauptlauf: ./build/enum575 5 5 1; enum575.c c5be9dff..., out/enum_q5_c5.txt 6c988b3d..., volle Liste out/SHA256SUMS)
