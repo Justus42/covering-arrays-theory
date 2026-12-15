@@ -246,3 +246,12 @@ Lieferung: [`R3_TQ_DREIECK_OPUS.md`](R3_TQ_DREIECK_OPUS.md), Code unter `scripts
 **Einordnung.** Die Dreiecks-Frage ist in exakter Form für `r ≥ 5` gemessen negativ, in robuster Form offen. Wichtiger ist Nr. 178: Die Schubfach-Linie fällt damit auf eine `r`-freie Frage über die 2-Flächen von `T` zusammen, nämlich ob `T` im Fenster `s ~ Cb/q²` einen festen Anteil seines Flächenüberschusses auf Flächen mit `u_F > εq` legen kann. Satz K′ ist eine kurze Folgerung aus Folgerung K und der Paarschranke. Er ist weniger ein neuer Gedanke als die richtige Form der Bruchstelle: Die Hierarchie in `r` trägt für diese Frage nichts bei, solange nur die Paarschranke benutzt wird.
 
 **Nächster Schritt.** (1) Gegenlese Nr. 178 (und D2) durch ChatGPT, klein. (2) Eigener Auftrag zur Flächenkonzentration `φ_{εq}(T)`: Vermutung P als ein möglicher Weg, nicht als Vorgabe.
+
+## Nachtrag 42 – Gegenlese Satz K′ und Lemma D2 (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_K_STRICH_CHATGPT.md`](R3_TQ_GEGENLESE_K_STRICH_CHATGPT.md), Lesestand `c537d96`, analytisch.
+
+- **Nr. 178 (Satz K′) → B.** Doppelzählung, Anwendbarkeit von Folgerung K für alle `3 ≤ r ≤ n` (die Inzidenzzählung aus Stufe 4 gilt bis `r = q + 1`), (b) und (c) halten. Textkorrektur: Diagonalwahl mit Ganzzahligkeit und Gleichmäßigkeit ausgeschrieben (in der Lieferung eingetragen).
+- **Neu aus der Gegenlese, übernommen:** die quantitative Umkehrung. Ein `T` mit `s ≤ Cb/q²` muss `φ_{q/(2C)} ≥ 1/C` haben. Die Bedingung aus K′ ist also für Gegenbeispiele nicht nur hinreichend widerlegt, sondern notwendig verletzt: Z-T ist bei der Paarschranke **äquivalent** zur Frage, ob ein fester Anteil des Flächenüberschusses auf Flächen der Größe `Θ(q)` liegen kann. (Äquivalenz relativ zu dieser Beweistechnik, nicht zu Z-T selbst.)
+- **Lemma D2 (aus Nr. 179) → B** nach zwei Präzisierungen (Disjunktheit der belegten Punktmengen; `G` durch eine schwere Fläche wählen), beide eingetragen. D1, D3 bleiben C.
+- Vermutung P und unbedingtes Z-T: offen.
