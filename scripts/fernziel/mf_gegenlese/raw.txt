@@ -1,0 +1,10 @@
+[gemischt-ChatGPT] q=5 n=7 |S|=5625 d=2500 L=2 M=1 R_l=35000 R_v=17500 voll=4375 kappa-Verteilung={0: 2500, 1: 1875} E>0 bei 4375 vollen Flaechen; sum P = sum lambda = 97500 <= 2LR_l = 140000; (1) verletzt (q<8, nur Info): 0
+[zufall-1] q=5 n=7 |S|=5625 d=2500 L=2 M=1 R_l=35000 R_v=17500 voll=4375 kappa-Verteilung={0: 2500, 1: 1875} E>0 bei 3750 vollen Flaechen; sum P = sum lambda = 105000 <= 2LR_l = 140000; (1) verletzt (q<8, nur Info): 0
+[zufall-2] q=5 n=7 |S|=5625 d=2500 L=2 M=1 R_l=35000 R_v=17500 voll=4375 kappa-Verteilung={0: 2500, 1: 1875} E>0 bei 4375 vollen Flaechen; sum P = sum lambda = 105000 <= 2LR_l = 140000; (1) verletzt (q<8, nur Info): 0
+[zufall-3] q=5 n=7 |S|=5625 d=2500 L=2 M=1 R_l=32500 R_v=20000 voll=5000 kappa-Verteilung={0: 1250, 1: 3750} E>0 bei 5000 vollen Flaechen; sum P = sum lambda = 85000 <= 2LR_l = 130000; (1) verletzt (q<8, nur Info): 0
+[zeilen] q=5 n=7 |S|=5625 d=2500 L=2 M=1 R_l=22500 R_v=30000 voll=7500 kappa-Verteilung={0: 1875, 1: 1875, 2: 3750} E>0 bei 7500 vollen Flaechen; sum P = sum lambda = 82500 <= 2LR_l = 90000; (1) verletzt (q<8, nur Info): 0
+[M2-a] q=5 n=7 |S|=5625 d=2500 L=2 M=2 R_l=35000 R_v=17500 voll=4375 kappa-Verteilung={0: 2500, 1: 1875} E>0 bei 4375 vollen Flaechen; sum P = sum lambda = 97500 <= 2LR_l = 140000; (1) verletzt (q<8, nur Info): 0
+[M2-b] q=5 n=7 |S|=5625 d=2500 L=2 M=2 R_l=30000 R_v=22500 voll=5625 kappa-Verteilung={0: 1875, 2: 3750} E>0 bei 5000 vollen Flaechen; sum P = sum lambda = 75000 <= 2LR_l = 120000; (1) verletzt (q<8, nur Info): 0
+7/7 Konfigurationen ohne Verletzung
+ALL CHECKS PASSED
+exit 0
