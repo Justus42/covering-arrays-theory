@@ -388,3 +388,17 @@ Gegenlese: [`R3_TQ_GEGENLESE_MF_OPUS.md`](R3_TQ_GEGENLESE_MF_OPUS.md), Handprüf
 - Nr. 210 bleibt Skizze.
 
 **Stand des Knotens.** In Klasse (a) ist die Lücke von `√q ≲ L < q/2` auf `q^{2/3} ≲ L < q/2` geschrumpft (geradeneinfach: ab `q^{3/4}`). In der Lochschnitt-Linie liegt das Hindernis nach Nr. 211 (C) bei Kernflächen linearer Größe. Beide Linien zielen damit auf Flächen der Größe `q^{2/3}` bis `Θ(q)`.
+
+## Nachtrag 53 – Kurzabnahme Mittelflächen 2 (Codex/Astra, #443), 15.12.2026
+
+Lieferung: [`R3_TQ_MITTELFLAECHEN_2_ASTRA.md`](R3_TQ_MITTELFLAECHEN_2_ASTRA.md), Skripte unter `scripts/fernziel/mittelflaechen_2/`. Modell laut Bericht Codex (GPT-6, Projektname Astra); von Justus eingestellt. Gelesen: Ergebnis, §1, §5; §2–3 in der Übersicht. THEOREMS.md unverändert, wie beauftragt.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 212 | **Satz MF2:** In Klasse (a) gilt `d = Ω(q^{q−2}·√(q/(LU)))` mit einem gewichteten Mittel `U ≤ M` der Geradenbesetzung; Lemma Z für `LU = o(q)`, insbesondere für `L = o(q)` bei beschränktem `M` (geradeneinfach). Idee: jeden Zusatzpunkt der weniger geteilten Geraden zuordnen, so dass ein hoher Teilungsgrad die Restlast je Gerade um denselben Faktor senkt | C (Handbeweis) | erweitert Nr. 209 (`o(q^{3/4})`) bis knapp vor linear; für beliebiges `M` bleibt Nr. 208 (`o(q^{2/3})`) |
+| 213 | Würfelmodell zu Nr. 210: alle `q` Würfel durch dieselbe volle Fläche erreichen zugleich `P(F) = Θ(qL)` bei `L ~ q^{2/3}`, schon mit `M ~ q^{1/3}` | C | lokal; globale Fortsetzbarkeit offen – erklärt, warum MF bei `q^{2/3}` hängt |
+| 214 | Messung vor dem Beweis: 13 Testmengen (`q = 5, 11`, `M ∈ {1, 2, 4}`), Negativkontrolle (Wahl des größeren `e` scheitert bei `q = 11`), fünf Modellgrößen | Messung | |
+
+**Einordnung.** Falls die Gegenlese hält, ist Klasse (a) für geradeneinfache Arrays bis auf Flächen linearer Größe erledigt. Offen bleiben in Klasse (a) beliebiges `M` ab `q^{2/3}` (dort zeigt 213, wo die Lastteilung lokal an ihre Grenze kommt) und lineares `L`. Damit treffen sich Klasse (a), Lochschnitt (Nr. 211) und Lemma R endgültig bei Flächen der Größe `Θ(q)`.
+
+**Nächster Schritt.** Unabhängige Gegenlese von §2 (und §3) durch Claude Opus (Modellwechsel).
