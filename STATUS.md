@@ -4,7 +4,7 @@ Stand 2026-12-15. Höchstens 4.000 Zeichen; Erledigtes streichen. Ansätze: [`do
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101), [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) (P8), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) (`k = q + 3`, `b735083`), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (`e90bdbe`, `EXTERNAL.csv`), `#150` LIN-2D (`6746b24`, in Tabelle `@ 35de174`), [`#162`](https://github.com/chrispbsmolen/ca-tools/pull/162) LIN-2D extern (`91e0b66`, 05.12., in Tabelle `@ cfbb2e7`).
+Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/ca-tools/pull/101), [`#111`](https://github.com/chrispbsmolen/ca-tools/pull/111), [`#113`](https://github.com/chrispbsmolen/ca-tools/pull/113) (P8), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) (`k = q + 3`, `b735083`), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (`e90bdbe`, `EXTERNAL.csv`), `#150` LIN-2D (`6746b24`, in Tabelle `@ 35de174`), [`#162`](https://github.com/chrispbsmolen/ca-tools/pull/162) LIN-2D extern (`91e0b66`, in Tabelle `@ cfbb2e7`).
 
 ## Ziele
 
@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (Bilanz B: [Register](docs/ANSAETZE.md)). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Kern: Flächen `≳√q` (C); K2 offen. Klasse (a): MF (B), [MF2](docs/fernziel/R3_TQ_MITTELFLAECHEN_2_ASTRA.md) für LU=o(q), M beschränkt bis L=o(q) (C). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (Bilanz B: [Register](docs/ANSAETZE.md)). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Kern: Flächen `≳√q` (C); K2 offen. Klasse (a): MF (B), MF2 LU=o(q), M=O(1) bis L=o(q) (C; [Gegenlese](docs/fernziel/R3_TQ_GEGENLESE_MF2_OPUS.md) hält, Empf. B). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?

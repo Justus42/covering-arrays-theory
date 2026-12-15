@@ -402,3 +402,13 @@ Lieferung: [`R3_TQ_MITTELFLAECHEN_2_ASTRA.md`](R3_TQ_MITTELFLAECHEN_2_ASTRA.md),
 **Einordnung.** Falls die Gegenlese hält, ist Klasse (a) für geradeneinfache Arrays bis auf Flächen linearer Größe erledigt. Offen bleiben in Klasse (a) beliebiges `M` ab `q^{2/3}` (dort zeigt 213, wo die Lastteilung lokal an ihre Grenze kommt) und lineares `L`. Damit treffen sich Klasse (a), Lochschnitt (Nr. 211) und Lemma R endgültig bei Flächen der Größe `Θ(q)`.
 
 **Nächster Schritt.** Unabhängige Gegenlese von §2 (und §3) durch Claude Opus (Modellwechsel).
+
+## Nachtrag 54 – Gegenlese Satz MF2 (Opus, #445), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_MF2_OPUS.md`](R3_TQ_GEGENLESE_MF2_OPUS.md), Handprüfung plus eigene Rechenkontrolle im vollen Raum `F_q^{q+2}` (`q = 5` vollständig, `q = 7, 11` Stichproben; Negativkontrolle schlägt an), Würfelmodell für `s = 3, 4, 5` nachgebaut. Modellwechsel erfüllt (Codex/Astra → Claude Opus); keine weitere Gegenlese nötig.
+
+- **Nr. 212 (Satz MF2) → B.** Zuordnung wohldefiniert, keine Doppelzählung, Konstante 545 richtig; explizit `d ≥ q^{q−2}√(q/(LU))/439` (`q ≥ 8`). `U ≤ M ≤ L` bestätigt.
+- **Nr. 213 (Würfelmodell) → B** als lokale Modellaussage; globale Fortsetzung offen.
+- Textkorrekturen K1–K5 als Kasten in der Lieferung. Wichtig K5: MF2 *ergänzt* MF; als Aussage über Lemma Z ist Nr. 209 in Nr. 208 ∪ Nr. 212 enthalten.
+
+**Stand Klasse (a), B:** Lemma Z gilt für `L = o(q^{2/3})` oder `LU = o(q)`; für geradeneinfache Arrays (`M = O(1)`) also bis `L = o(q)`. Offen: `q^{2/3} ≲ L < q/2` bei großem `U` (dort zeigt Nr. 213 die lokale Grenze der Lastteilung), sowie lineares `L`. Mit Nr. 211 (Lochschnitt, C) und Lemma R treffen sich die Linien bei Flächen linearer Größe.
