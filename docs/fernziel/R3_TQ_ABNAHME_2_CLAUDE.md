@@ -444,3 +444,17 @@ Gegenlese: [`R3_TQ_GEGENLESE_MF2_OPUS.md`](R3_TQ_GEGENLESE_MF2_OPUS.md), Handpr�
 | 221 | Barriere: Der Dreischnitt `S₂` (`r_C = T_C = 0`, `Z_C = qk_C`) begrenzt jede rein lokale Grundlast auf `q` je Überschuss; Lemma Z braucht kompatibilitätsabhängige Last über mehrere Schnitte | C | ehrliche Grenze der Methode |
 
 **Einordnung.** Der erste konkrete Fortschritt an einer echten Zelle aus der Theorie-Linie, und methodisch sauber: Grundlast und Wiederholungspreis werden *gemeinsam* lokal optimiert und erst dann mit exakten Vielfachheiten summiert. Für Lemma Z selbst trägt das nach Nr. 221 nicht (nur Größenordnung `q^{q−2}`), für konkrete kleine Zellen aber sehr wohl – der Ansatz (Kq) dürfte auch `q = 5` (bisher 3372) verbessern. **Vor jeder externen Verwendung:** Literaturabgleich (ist für `CAN(4,6,4)` irgendwo eine bessere Untergrenze veröffentlicht? Eine kurze Suche fand keine, die Prüfung war aber nicht erschöpfend) und eine zweite unabhängige Gegenlese.
+
+## Nachtrag 58 – Kurzabnahme Kopplungsbilanz `q = 5` (Opus, #454), 15.12.2026
+
+Lieferung: [`R3_TQ_KOPPLUNG_575_OPUS.md`](R3_TQ_KOPPLUNG_575_OPUS.md), Skripte unter `scripts/fernziel/kopplung575/`. Gelesen: Ergebnis, Laufdaten, §1.
+
+**Globaler Teil von mir allgemein nachgerechnet** (für alle `q`, `n = q+2`): `ΣZ_C = qZ`, `Σr_C = C(q+1,2)R`, `ΣT_C = ΣC(t,3) ≤ (n/3)G`, `Σk_C = C(n,3)d`; Bilanz `[q·C(n,2) − (q²+q−1)]d = (q−1)q^q + Z + G − qR + H_0` aus `X = qC(n,2)d − Z` und `Σt = (q−1)nN − qR`. Für `q = 5`: `76d = 12500 + Z + G − 5R + H_0`; mit (K5) summiert `Z + G − 5R ≥ 35d`, also `41d ≥ 12500`, `d ≥ 305`. Stimmt.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 222 | **`CAN(5,7,5) ≥ 3430`** für beliebige Arrays (bisher intern 3372, extern 3126, Obergrenze 4250): lokal `21Z_C + 45T_C − 35r_C ≥ 105k_C` (K5) je lochfreiem Dreischnitt, für `k_C ≥ 8` aus der exakten Identität, für `k_C = 1…7` durch vollständige Aufzählung (31,5 Mio. Mengen; zwei Implementierungen für `k ≤ 5`, eine für `k = 6, 7`) | C | globaler Teil nachgerechnet; endliche Restprüfung braucht Prüfung durch die OpenAI-Familie; macht die noch nicht abgenommene `ρ_5`-Rechnung für diese Zelle überflüssig |
+| 223 | Grundlastfaktor `c = q` ist für die Methode optimal (Barriere `S_2`, Nr. 221); Wiederholungspreis `2q/(q+1)` minimal; gebrochener Punkt `d* = 12500/41` zeigt Optimalität innerhalb der Methode | C | |
+| 224 | Allgemeine Bilanz und Form (Kq) für alle `q` | C → von mir nachgerechnet | ersetzt Nr. 220 inhaltlich |
+
+**Einordnung.** Die Methode trägt auch bei `q = 5`, sogar mit vollem Grundlastfaktor `c = q`. Dots Vorhersage („voller Preis `q` gäbe 3430“) trifft exakt. Vor B: Gegenlese durch ChatGPT mit eigener Aufzählung, mindestens für `k ≤ 5`, möglichst für `k = 6, 7`.
