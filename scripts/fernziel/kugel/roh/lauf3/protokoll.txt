@@ -1,0 +1,26 @@
+START 2026-12-15 08:17:46 4 Kerne gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+08:17:57 lin_q7_r4 m=42 seed=1 steps=30000000 T0=4 T1=0.05 W=84 start=SatzM sek=9
+08:17:57 lin_q7_r4 m=42 seed=1 steps=30000000 T0=1 T1=0.05 W=84 start=SatzM sek=9
+08:18:05 lin_q7_r4 m=49 seed=1 steps=30000000 T0=1 T1=0.05 W=84 start=SatzM sek=8
+08:18:07 lin_q7_r4 m=49 seed=1 steps=30000000 T0=4 T1=0.05 W=84 start=SatzM sek=10
+08:18:15 lin_q7_r4 m=35 seed=1 steps=30000000 T0=1 T1=0.05 W=84 start=SatzM sek=10
+08:18:21 lin_q7_r4 m=35 seed=1 steps=30000000 T0=4 T1=0.05 W=84 start=SatzM sek=14
+08:18:22 lin_q9_r4 m=72 seed=1 steps=30000000 T0=1 T1=0.05 W=108 start=SatzM sek=7
+08:18:29 lin_q9_r4 m=72 seed=1 steps=30000000 T0=4 T1=0.05 W=108 start=SatzM sek=8
+08:18:31 lin_q9_r4 m=81 seed=1 steps=30000000 T0=1 T1=0.05 W=108 start=SatzM sek=9
+08:18:38 lin_q9_r4 m=81 seed=1 steps=30000000 T0=4 T1=0.05 W=108 start=SatzM sek=9
+08:18:42 lin_q9_r4 m=63 seed=1 steps=30000000 T0=1 T1=0.05 W=108 start=SatzM sek=11
+08:18:51 lin_q11_r4 m=110 seed=1 steps=30000000 T0=1 T1=0.05 W=132 start=SatzM sek=9
+08:18:51 lin_q9_r4 m=63 seed=1 steps=30000000 T0=4 T1=0.05 W=108 start=SatzM sek=13
+08:19:00 lin_q11_r4 m=110 seed=1 steps=30000000 T0=4 T1=0.05 W=132 start=SatzM sek=9
+08:19:01 lin_q11_r4 m=121 seed=1 steps=30000000 T0=1 T1=0.05 W=132 start=SatzM sek=10
+08:19:10 lin_q11_r4 m=121 seed=1 steps=30000000 T0=4 T1=0.05 W=132 start=SatzM sek=10
+08:19:13 lin_q11_r4 m=99 seed=1 steps=30000000 T0=1 T1=0.05 W=132 start=SatzM sek=12
+08:19:26 lin_q11_r4 m=99 seed=1 steps=30000000 T0=4 T1=0.05 W=132 start=SatzM sek=16
+08:19:34 lin_q7_r6 m=2058 seed=1 steps=30000000 T0=1 T1=0.05 W=126 start=SatzM sek=21
+08:19:47 lin_q7_r6 m=2058 seed=1 steps=30000000 T0=4 T1=0.05 W=126 start=SatzM sek=21
+08:19:55 lin_q7_r6 m=2065 seed=1 steps=30000000 T0=1 T1=0.05 W=126 start=SatzM sek=21
+08:20:08 lin_q7_r6 m=2065 seed=1 steps=30000000 T0=4 T1=0.05 W=126 start=SatzM sek=21
+08:20:17 lin_q7_r6 m=2051 seed=1 steps=30000000 T0=1 T1=0.05 W=126 start=SatzM sek=22
+08:20:28 lin_q7_r6 m=2051 seed=1 steps=30000000 T0=4 T1=0.05 W=126 start=SatzM sek=20
+ENDE 2026-12-15 08:20:28

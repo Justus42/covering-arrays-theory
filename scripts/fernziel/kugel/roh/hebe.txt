@@ -1,0 +1,32 @@
+### gen.py quot 5 3 5 gen 1 ; hebe.py zufall 0.3 1
+q=5 c=3 r=5 |C|=59 m=34 N2(Ebene)=397 N2/m=11.6765
+Huelle: |S|=295 e=170 unbedeckt=0 N2=1985 N_k={0: 80, 1: 435, 2: 835, 3: 855, 4: 245, 5: 50}
+UEBEREINSTIMMUNG
+### gen.py quot 5 3 6 match 1 ; hebe.py zufall 0.3 1
+q=5 c=3 r=6 |C|=66 m=41 N2(Ebene)=460 N2/m=11.2195
+Huelle: |S|=1650 e=1025 unbedeckt=0 N2=11500 N_k={0: 100, 1: 900, 2: 2475, 3: 4150, 4: 3250, 5: 1450, 6: 175}
+UEBEREINSTIMMUNG
+### gen.py quot 7 3 5 gen 1 ; hebe.py zufall 0.3 1
+q=7 c=3 r=5 |C|=134 m=85 N2(Ebene)=1342 N2/m=15.7882
+Huelle: |S|=938 e=595 unbedeckt=0 N2=9394 N_k={0: 1085, 1: 3927, 2: 5068, 3: 3304, 4: 945, 5: 77}
+UEBEREINSTIMMUNG
+### gen.py quot 5 2 4 kegel 1 ; hebe.py zufall 0.3 1
+q=5 c=2 r=4 |C|=12 m=7 N2(Ebene)=71 N2/m=10.1429
+Huelle: |S|=60 e=35 unbedeckt=0 N2=355 N_k={0: 35, 1: 110, 2: 220, 3: 130, 4: 5}
+UEBEREINSTIMMUNG
+### gen.py quot 7 4 6 match 1 ; hebe.py zufall 0.3 1
+q=7 c=4 r=6 |C|=948 m=605 N2(Ebene)=11190 N2/m=18.4959
+Huelle: |S|=6636 e=4235 unbedeckt=0 N2=78330 N_k={0: 3969, 1: 18543, 2: 33698, 3: 28791, 4: 12838, 5: 2786, 6: 217}
+UEBEREINSTIMMUNG
+### gen.py quot 8 3 6 match 1 ; hebe.py zufall 0.3 1
+q=8 c=3 r=6 |C|=189 m=125 N2(Ebene)=2581 N2/m=20.6480
+Huelle: |S|=12096 e=8000 unbedeckt=0 N2=165184 N_k={0: 12992, 1: 51200, 2: 75712, 3: 58240, 4: 25792, 5: 5120, 6: 320}
+UEBEREINSTIMMUNG
+### drei Ebenen q=5 r=6; Formel (q^3-(q-3)^3)/(2q-1) = 13.0
+q=5 c=3 r=6 |C|=61 m=36 N2(Ebene)=468 N2/m=13.0000
+Huelle: |S|=1525 e=900 unbedeckt=0 N2=11700 N_k={0: 800, 2: 3600, 3: 3800, 4: 3600, 5: 600, 6: 100}
+UEBEREINSTIMMUNG
+### drei Ebenen q=7 r=6; Formel (q^3-(q-3)^3)/(2q-1) = 21.46153846153846
+q=7 c=3 r=6 |C|=127 m=78 N2(Ebene)=1674 N2/m=21.4615
+Huelle: |S|=6223 e=3822 unbedeckt=0 N2=82026 N_k={0: 18816, 2: 42336, 3: 21756, 4: 15876, 5: 1764, 6: 294}
+UEBEREINSTIMMUNG
