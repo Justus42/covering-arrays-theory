@@ -444,3 +444,21 @@ Gegenlese: [`R3_TQ_GEGENLESE_MF2_OPUS.md`](R3_TQ_GEGENLESE_MF2_OPUS.md), Handpr�
 | 221 | Barriere: Der Dreischnitt `S₂` (`r_C = T_C = 0`, `Z_C = qk_C`) begrenzt jede rein lokale Grundlast auf `q` je Überschuss; Lemma Z braucht kompatibilitätsabhängige Last über mehrere Schnitte | C | ehrliche Grenze der Methode |
 
 **Einordnung.** Der erste konkrete Fortschritt an einer echten Zelle aus der Theorie-Linie, und methodisch sauber: Grundlast und Wiederholungspreis werden *gemeinsam* lokal optimiert und erst dann mit exakten Vielfachheiten summiert. Für Lemma Z selbst trägt das nach Nr. 221 nicht (nur Größenordnung `q^{q−2}`), für konkrete kleine Zellen aber sehr wohl – der Ansatz (Kq) dürfte auch `q = 5` (bisher 3372) verbessern. **Vor jeder externen Verwendung:** Literaturabgleich (ist für `CAN(4,6,4)` irgendwo eine bessere Untergrenze veröffentlicht? Eine kurze Suche fand keine, die Prüfung war aber nicht erschöpfend) und eine zweite unabhängige Gegenlese.
+
+## Nachtrag 57 – Literaturabgleich Diagonale (ChatGPT), 15.12.2026
+
+Bericht: [`R3_TQ_LITERATUR_DIAGONALE_CHATGPT.md`](R3_TQ_LITERATUR_DIAGONALE_CHATGPT.md); Zeile in LITERATURE ergänzt.
+
+- Extern bekannt (CKRS 2010, ca-tools-Datenbank): 257 / 3126 / 47952 / 1028 für `CAN(4,6,4)`, `CAN(5,7,5)`, `CAN(6,8,6)`, `CAN(5,7,4)`. Unsere Schranken 293 / 3372 / 49410 / 1172 liegen jeweils darüber; nach dieser Recherche wahrscheinlich neu, kein absoluter Prioritätsnachweis.
+- Methode: Prinzip (lokal zählen, global summieren) bekannt; die gemeinsame Dreischnittbilanz mit exakten Vielfachheiten erscheint eigenständig.
+
+**Belegstand der vier Zahlen – wichtig vor jeder Verwendung nach außen:**
+
+| Zelle | Schranke | Grundlage | Stand |
+|---|---|---|---|
+| `CAN(4,6,4)` | 293 | Nr. 219 | B (Abnahme mit unabhängiger Nachrechnung) |
+| `CAN(5,7,4)` | 1172 | 4 · 293 per Spaltenfixierung | B, sobald Nr. 219 steht |
+| `CAN(5,7,5)` | 3372 | Registerzeile „`ρ_q` exakt (A3)“ mit M6 | **Rechnung noch nicht abgenommen** |
+| `CAN(6,8,6)` | 49410 | dieselbe Zeile | **Rechnung noch nicht abgenommen** |
+
+Für 3372 und 49410 fehlt also noch die Abnahme der `ρ_q`-Aufzählung ([`R3_TQ_RHO_EXAKT.md`](R3_TQ_RHO_EXAKT.md), `scripts/fernziel/rho_exakt/`) durch eine zweite Modellfamilie. Das ist der nächste billige Schritt, falls wir diese Zahlen nach außen tragen wollen; der laufende Pilot (Kopplungsbilanz für `q = 5`) kann 3372 ohnehin noch verbessern.
