@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rang 4–7, KV-L dort Rang ≤ 6, `C₁ < 2` aus (B); rangunabh. offen. `TQ-SCHUBFACH`: lat. Hülle `s ≥ (3−o(1))b/q²`, Z-T ⇔ `ρ_{q+1} = o(q⁴)`, Stern `q ≤ 6` (B); Z-T ⇔ `φ_{εq}→0`; Quot. `c≤6` aus; Kegel: `s(5)≤292`. Lochschnitt: Krit. B über `Λ` trägt nicht, K widerlegt; K2 offen ([Übergabe](docs/UEBERGABE_R3R4_2026-12-14b.md)). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A [zweitgeprüft](docs/fernziel/R3_TQ_ZWEITPRUEFUNG_F_SONNET.md) (DRAT), Abnahme offen; offen: Fenster, (R), nicht geradeneinfach.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt: lat. Hülle `s ≥ (3−o(1))b/q²`, Z-T ⇔ `ρ_{q+1} = o(q⁴)`, Stern `q ≤ 6` (B); Kegel: `s(5)≤292`. [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: Krit. B über `Λ` trägt nicht, K widerlegt; K2 offen ([Übergabe](docs/UEBERGABE_R3R4_2026-12-14b.md)). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?
