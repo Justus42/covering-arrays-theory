@@ -1,0 +1,4 @@
+s=3 q=27 L=10 ok=True M=3 E=18 (2s^2=18) D markiert=[4] sonst=[1] P==Formel:True P/(qL)=2.033 leere Typ-2-Zellen=554 (ausserhalb Rechteck 554, q^2=729) ML/q=1.111
+s=4 q=64 L=17 ok=True M=4 E=32 (2s^2=32) D markiert=[5] sonst=[1] P==Formel:True P/(qL)=2.506 leere Typ-2-Zellen=3543 (ausserhalb Rechteck 3543, q^2=4096) ML/q=1.062
+s=5 q=125 L=26 ok=True M=5 E=50 (2s^2=50) D markiert=[6] sonst=[1] P==Formel:True P/(qL)=2.800 leere Typ-2-Zellen=14284 (ausserhalb Rechteck 14284, q^2=15625) ML/q=1.040
+exit 0
