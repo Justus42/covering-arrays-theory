@@ -1,0 +1,9 @@
+q=7 n=8 c=3 |T|=175273 b=117649 s=57624 sigma=24.0000 unbedeckt=0
+phi_1=1.0000  K-Schranke(h=1)=4176.89
+phi_2=0.6964  K-Schranke(h=2)=4855.68
+phi_3=0.2143  K-Schranke(h=3)=7391.56
+phi_4=0.2143  K-Schranke(h=4)=6059.18
+phi_5=0.0000  K-Schranke(h=5)=6659.38
+phi_6=0.0000  K-Schranke(h=6)=5558.22
+Pi=5042100 E=1613472 ubar=3.1250 2q/sigma-2/(q(q-1))=0.5357 u_max=5 s/g=24.0
+u-Histogramm {1: 2328970, 2: 489804, 3: 388962, 5: 86436}

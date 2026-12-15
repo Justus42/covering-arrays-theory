@@ -1,0 +1,7 @@
+h=1: M_eff: -
+h=1: phi=1.0000  pbar(alle)=1.0000 -> 1/(2-pbar)=1.0000  pbar(Nachbarn)=1.0000  Paare verletzt=0
+h=2: M_eff max=3.17 mittel=2.83 (n-2=4)
+h=2: phi=0.6444  pbar(alle)=0.7857 -> 1/(2-pbar)=0.8235  pbar(Nachbarn)=0.7802  Paare verletzt=0
+h=3: M_eff max=2.00 mittel=1.40 (n-2=4)
+h=3: phi=0.3333  pbar(alle)=0.2857 -> 1/(2-pbar)=0.5833  pbar(Nachbarn)=0.3000  Paare verletzt=0
+h=4: keine schweren Flaechen

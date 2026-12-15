@@ -1,0 +1,5 @@
+q=3 n=4 c=3 |T|=13 b=9 s=4 sigma=4.0000 unbedeckt=0
+phi_1=1.0000  K-Schranke(h=1)=1.38
+phi_2=0.6667  K-Schranke(h=2)=1.38
+Pi=64 E=24 ubar=2.6667 2q/sigma-2/(q(q-1))=1.1667 u_max=3 s/g=4.0
+u-Histogramm {1: 38, 2: 8, 3: 8}

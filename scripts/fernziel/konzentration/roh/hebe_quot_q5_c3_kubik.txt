@@ -1,0 +1,7 @@
+q=5 n=6 c=3 |T|=925 b=625 s=300 sigma=12.0000 unbedeckt=0
+phi_1=1.0000  K-Schranke(h=1)=40.98
+phi_2=0.6444  K-Schranke(h=2)=46.97
+phi_3=0.3333  K-Schranke(h=3)=52.45
+phi_4=0.0000  K-Schranke(h=4)=60.98
+Pi=13400 E=4500 ubar=2.9778 2q/sigma-2/(q(q-1))=0.7333 u_max=4 s/g=12.0
+u-Histogramm {1: 6575, 2: 1600, 3: 700, 4: 500}
