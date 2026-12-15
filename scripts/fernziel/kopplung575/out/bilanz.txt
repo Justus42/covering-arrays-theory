@@ -1,0 +1,13 @@
+q=4: balance 41 d = 768 + Z + G - 4R + H0; local c=4: 21 d >= 768 -> d >= 256/7 -> d >= 37, N >= 293
+q=5: balance 76 d = 12500 + Z + G - 5R + H0; local c=5: 41 d >= 12500 -> d >= 12500/41 -> d >= 305, N >= 3430
+q=6: balance 127 d = 233280 + Z + G - 6R + H0; local c=6: 71 d >= 233280 -> d >= 233280/71 -> d >= 3286, N >= 49942
+P(d*): d*=12500/41, n_1=2187500/41, n_2=875000/41, Z=437500/41 (= 35 d*: True), R=0, G=0, H0=0
+grid: 5625 local functionals valid on S_2 and transversal, summed at P(d*): 0 negative
+closed form: sum = 35 d*(5a - c) + 21875 gamma; c <= 5a: >= 0 (gamma >= 0); c > 5a: gamma >= 3(c-5a), sum >= (c-5a)(65625 - 35 d*) > 0.
+optional float LP scan (alpha = 15/7, c = 5), min d over the relaxation:
+  beta=1.5000: LP min d = 256.2642
+  beta=1.6000: LP min d = 284.6300
+  beta=1.6667: LP min d = 304.8780
+  beta=1.8000: LP min d = 304.8780
+  beta=1.9000: LP min d = 304.8780
+  beta=2.5000: LP min d = 304.8780

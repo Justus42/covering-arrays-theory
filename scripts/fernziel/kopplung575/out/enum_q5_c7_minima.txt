@@ -1,0 +1,46 @@
+q=5 c=7/1 beta=10/6 alpha=15/7: KMAX=7, plane Gf bound 195 (scale 2bd=12), sizes 2..8
+  size 2: 300 patterns, 2 H-minimal
+  size 3: 2300 patterns, 4 H-minimal
+  size 4: 12650 patterns, 10 H-minimal
+  size 5: 53120 patterns, 19 H-minimal
+  size 6: 165100 patterns, 30 H-minimal
+  size 7: 360400 patterns, 44 H-minimal
+  size 8: 222925 patterns, 31 H-minimal
+  k=2 profile 3 +4 singletons: sets 20475, violations 21
+  k=3 profile 4 +4 singletons: sets 40950, violations 631
+  k=4 profile 5 +4 singletons: sets 122850, violations 5652
+  k=4 profile 4 2 +3 singletons: sets 190125, violations 126
+  k=4 profile 3 3 +3 singletons: sets 78975, violations 0
+  k=5 profile 6 +4 singletons: sets 143325, violations 465
+  k=5 profile 5 2 +3 singletons: sets 830700, violations 187
+  k=5 profile 4 3 +3 singletons: sets 535275, violations 21
+  k=5 profile 4 2 2 +2 singletons: sets 1281475, violations 18
+  k=5 profile 3 3 2 +2 singletons: sets 1755000, violations 0
+  k=6 profile 7 +4 singletons: sets 614250, violations 90
+  k=6 profile 6 2 +3 singletons: sets 1892475, violations 81
+  k=6 profile 5 3 +3 singletons: sets 3627000, violations 8
+  k=6 profile 5 2 2 +2 singletons: sets 8441875, violations 19
+  k=6 profile 4 4 +3 singletons: sets 3606525, violations 1
+  k=6 profile 4 3 2 +2 singletons: sets 13422500, violations 0
+  k=6 profile 4 2 2 2 +1 singletons: sets 9760925, violations 22
+  k=6 profile 3 3 3 +2 singletons: sets 4145375, violations 0
+  k=7 profile 8 +4 singletons: sets 634725, violations 35
+  k=7 profile 7 2 +3 singletons: sets 6976125, violations 24
+  k=7 profile 6 3 +3 singletons: sets 15125175, violations 0
+  k=7 profile 6 2 2 +2 singletons: sets 32652425, violations 3
+  k=7 profile 5 4 +3 singletons: sets 18951075, violations 0
+  k=7 profile 5 3 2 +2 singletons: sets 63212500, violations 0
+  k=7 profile 5 2 2 2 +1 singletons: sets 33534525, violations 2
+  k=7 profile 4 4 2 +2 singletons: sets 86027500, violations 0
+  k=7 profile 4 3 3 +2 singletons: sets 45106750, violations 0
+  k=7 profile 4 3 2 2 +1 singletons: sets 95553750, violations 0
+  k=7 profile 4 2 2 2 2 +0 singletons: sets 29478262, violations 39
+  k=7 profile 3 3 3 2 +1 singletons: sets 95662500, violations 0
+part 0/1 sets 573425387 passedW 360777812 violations 7445
+k=1: no S with V<0
+k=2: 21 sets with V<0, min K*V = -168 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-168)/84; witness x-planes: [(0,2)(1,1)(2,0)] [(0,3)] [(0,4)] [(3,0)] [(4,0)]
+k=3: 631 sets with V<0, min K*V = -504 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-504)/84; witness x-planes: [(0,3)(1,2)(2,1)(3,0)] [(0,4)] [(1,4)] [(2,4)] [(4,4)]
+k=4: 5778 sets with V<0, min K*V = -624 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-624)/84; witness x-planes: [(0,4)(1,3)(2,2)(3,1)(4,0)] [(0,0)] [(0,1)] [(0,2)] [(0,3)]
+k=5: 691 sets with V<0, min K*V = -468 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-468)/84; witness x-planes: [(0,3)(0,4)(1,2)(2,1)(3,0)(4,0)] [(0,0)] [(0,0)] [(0,1)] [(0,2)]
+k=6: 221 sets with V<0, min K*V = -480 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-480)/84; witness x-planes: [(0,2)(0,3)(0,4)(1,1)(2,0)(3,0)(4,0)] [(0,0)] [(0,0)] [(0,0)] [(0,1)]
+k=7: 103 sets with V<0, min K*V = -660 (K=84), i.e. min (Z+aT-br) = 7/1*k + (-660)/84; witness x-planes: [(0,1)(0,2)(0,3)(0,4)(1,0)(2,0)(3,0)(4,0)] [(0,0)] [(0,0)] [(0,0)] [(0,0)]

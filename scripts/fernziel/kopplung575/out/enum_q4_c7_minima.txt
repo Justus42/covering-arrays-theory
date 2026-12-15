@@ -1,0 +1,29 @@
+q=4 c=7/1 beta=8/5 alpha=12/6: KMAX=5, plane Gf bound 116 (scale 2bd=10), sizes 2..6
+  size 2: 120 patterns, 2 H-minimal
+  size 3: 560 patterns, 4 H-minimal
+  size 4: 1820 patterns, 10 H-minimal
+  size 5: 4368 patterns, 13 H-minimal
+  size 6: 6424 patterns, 17 H-minimal
+  k=1 profile 2 +3 singletons: sets 816, violations 44
+  k=2 profile 3 +3 singletons: sets 1632, violations 226
+  k=2 profile 2 2 +2 singletons: sets 1496, violations 111
+  k=3 profile 4 +3 singletons: sets 4896, violations 1494
+  k=3 profile 3 2 +2 singletons: sets 5712, violations 1001
+  k=3 profile 2 2 2 +1 singletons: sets 9760, violations 859
+  k=4 profile 5 +3 singletons: sets 8160, violations 2635
+  k=4 profile 4 2 +2 singletons: sets 22304, violations 5207
+  k=4 profile 3 3 +2 singletons: sets 28560, violations 4791
+  k=4 profile 3 2 2 +1 singletons: sets 43600, violations 6120
+  k=4 profile 2 2 2 2 +0 singletons: sets 68034, violations 1594
+  k=5 profile 6 +3 singletons: sets 13872, violations 5506
+  k=5 profile 5 2 +2 singletons: sets 57392, violations 14054
+  k=5 profile 4 3 +2 singletons: sets 96560, violations 20082
+  k=5 profile 4 2 2 +1 singletons: sets 242320, violations 33251
+  k=5 profile 3 3 2 +1 singletons: sets 516096, violations 48441
+  k=5 profile 3 2 2 2 +0 singletons: sets 214831, violations 10862
+part 0/1 sets 1336041 passedW 359934 violations 156278
+k=1: 44 sets with V<0, min K*V = -60 (K=60), i.e. min (Z+aT-br) = 7/1*k + (-60)/60; witness x-planes: [(0,1)(1,0)] [(0,2)] [(2,0)] [(3,3)]
+k=2: 337 sets with V<0, min K*V = -360 (K=60), i.e. min (Z+aT-br) = 7/1*k + (-360)/60; witness x-planes: [(0,2)(1,1)(2,0)] [(0,0)] [(0,3)] [(3,0)]
+k=3: 3354 sets with V<0, min K*V = -540 (K=60), i.e. min (Z+aT-br) = 7/1*k + (-540)/60; witness x-planes: [(0,3)(1,2)(2,1)(3,0)] [(0,0)] [(0,1)] [(0,2)]
+k=4: 20347 sets with V<0, min K*V = -588 (K=60), i.e. min (Z+aT-br) = 7/1*k + (-588)/60; witness x-planes: [(0,2)(0,3)(1,1)(2,0)(3,0)] [(0,0)] [(0,0)] [(0,1)]
+k=5: 132196 sets with V<0, min K*V = -756 (K=60), i.e. min (Z+aT-br) = 7/1*k + (-756)/60; witness x-planes: [(0,1)(0,2)(0,3)(1,0)(2,0)(3,0)] [(0,0)] [(0,0)] [(0,0)]

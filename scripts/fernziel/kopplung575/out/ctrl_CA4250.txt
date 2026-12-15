@@ -1,0 +1,16 @@
+file ../../../results/phase7/CA_4250_5_7_5.txt SHA256 0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec
+N 4250 d 1125 coverage 21 x 3125
+cubes 21875 sums k,Z,T,r (39375, 294375, 16500, 0) min L21 (all / k>0) 0 / 42
+pairs 656250 sum r_F 0 min pair slack (all / r_F>0) 0 / None
+R G H0 X Z 0 14125 0 59250 58875 | Z+G-5R 73000 required 35d 39375 | 76d 85500
+OK   sum k_C = 35 d
+OK   sum Z_C = 5 Z
+OK   sum r_C = 15 R
+OK   sum T_C = sum C(t,3)
+OK   sum T_C <= (7/3) G
+OK   X = 105 d - Z
+OK   76 d = 12500 + Z + G - 5R + H0
+OK   Z + G - 5R >= 35 d
+OK   identity (I_5) on all cubes
+OK   local (K5) on all cubes
+OK   pair inequality on all pairs
