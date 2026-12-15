@@ -1,0 +1,27 @@
+case 0 B 22 best 0
+case 0 B 21 best 2
+case 1 B 22 best 0
+case 1 B 21 best 3
+case 2 B 22 best 0
+case 2 B 21 best 1
+case 3 B 22 best 0
+case 3 B 21 best 5
+case 4 B 22 best 0
+case 4 B 21 best 3
+case 5 B 22 best 0
+case 5 B 21 best 4
+case 6 B 22 best 0
+case 6 B 21 best 2
+case 7 B 22 best 3
+case 7 B 21 best 5
+case 8 B 22 best 0
+case 8 B 21 best 5
+case 9 B 22 best 0
+case 9 B 21 best 2
+case 7 B 22 seed 11 best 3
+case 7 B 22 seed 12 best 3
+case 7 B 22 seed 13 best 3
+case 7 B 23 seed 11 best 2
+case 7 B 23 seed 12 best 2
+case 7 B 24 seed 11 best 0
+case 7 B 25 seed 11 best 0
