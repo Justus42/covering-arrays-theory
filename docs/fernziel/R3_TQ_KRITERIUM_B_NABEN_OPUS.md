@@ -4,6 +4,13 @@
 
 **Lemma Z ist nicht bewiesen.** Die Naben lassen sich durch Wechsel der fixierten Spalte erfassen (Sätze N1–N3). Bewiesen ist damit: Die Masse, die Lemma N erzwingt, liegt im Mittel über die Spalten auf Kernen. Ausgenommen ist nur eine kleine Nabenmenge von `O(Cb)` Zeilen, die dann selbst die ganze Masse tragen muss. Danach bricht die Linie an einer zweiten Stelle, die nicht an den Naben liegt. Jede Fassung von Kriterium B als Kreis- oder Färbungsbedingung misst nur, wie viele Flächen eine Marke tragen. Masse auf schweren Flächen kommt dort höchstens mit Faktor `1/(q−1)` an (Satz N5). Die nabenbewusste Fassung (Kriterium B_N, §5) ist hinreichend für Lemma Z. Ihr Kern ist aber genau der Ausschluss schwerer Kernflächen mit mindestens `c√q` Punkten im Lochschnitt (Satz N6). Das ist der bekannte offene Bereich `√q ≲ L < q/2` aus Klasse (a) (Korollar Z(a)).
 
+
+> **Korrekturen nach Gegenlese (ChatGPT, [Nachtrag 51](R3_TQ_ABNAHME_2_CLAUDE.md)):**
+> - N1/N2: Bewiesen ist eine obere Schranke für den Mittelwert („im Mittel höchstens `2C + o(1)` Spalten Nabe“), keine Konzentration um `2C`.
+> - N3: Punktweise gilt sogar `a(x) ≤ 2e(x)`, also liegt jede Zeile von `H_θ` in mehr als `θ(q+2)/4` Überschussflächen. Die in §3 genannten `Ω(q²)` anderen Zeilen je Nabe sind nur als Paarinzidenzen mit Vielfachheit nachgewiesen.
+> - N6(a): (M) muss eine zulässige Farbe unter den *verborgenen* Farben einer geeigneten beobachteten Familie liefern; die beiden numerischen Zulässigkeitsschranken allein genügen nicht.
+> - N6(b): Schwere Kernflächen sind notwendig, nicht hinreichend für das Scheitern von `F_M`. Mit der vollen Definition von `𝓡` verschärft die Gegenlese die Schwelle auf `L = μq/(33C)`: mindestens die Hälfte der Masse liegt dann auf Kernflächen linearer Besetzung (C, ungeprüft).
+
 ## Ergebnistabelle
 
 | Nr. (Vorschlag) | Aussage | Ergebnis | Belegart (Vorschlag) | Stelle |

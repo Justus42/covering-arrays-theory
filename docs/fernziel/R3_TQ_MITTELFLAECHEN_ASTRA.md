@@ -10,15 +10,15 @@ Für den Überschuss gilt
 Damit ist ein Teil des Intervalls oberhalb von `√q` geschlossen. Für beliebige
 Arrays und für allgemeine Kernmengen im Lochschnitt bleibt die Frage offen.
 
-15.12.2026 · MITTELFLAECHEN · Codex (GPT-6, Dateiname nach Auftrag) ·
+15.12.2026 · MITTELFLAECHEN · Codex (Astra 6.3, medium, von Justus manuell eingestellt; Datei nach Abnahme von `claude/…_FABLE.md` hierher verschoben) ·
 R3/R4, `CA(q^q+d; q,q+2,q)`. Theorie, keine Messung oder Suche. Seed, Hardware,
 Laufbudget, Durchsatz und Bestwert entfallen.
 
 ## 1. Ansatz und Satz
 
-Ausgangspunkt sind Fables [(★) und W1](R3_TQ_LEMMA_Z_FABLE.md) sowie
-[W2, Lemma K und Satz I](R3_TQ_K2_INSELN_FABLE.md)
-([Abnahme](../R3_TQ_K2_INSELN_ABNAHME_CLAUDE.md)).
+Ausgangspunkt sind Fables [(★) und W1](claude/R3_TQ_LEMMA_Z_FABLE.md) sowie
+[W2, Lemma K und Satz I](claude/R3_TQ_K2_INSELN_FABLE.md)
+([Abnahme](R3_TQ_K2_INSELN_ABNAHME_CLAUDE.md)).
 In I1 kostet die Abschätzung von `Σλ²` zwei Faktoren `L`.
 Wir teilen stattdessen jede Last `λ` unter allen vollen Flächen durch die
 betreffende Gerade auf. Eine große Zahl solcher Flächen senkt den Preis an
@@ -126,7 +126,7 @@ für dieselbe Summe. Sie werden an keiner Stelle addiert.
 
 ## 3. Wertbilanz und Lemma Z (C)
 
-Wie in [Lemma R](R3_TQ_SATZ_E_FABLE.md#4-reduktion-e-nur-für-wertvolle-flächen) ist `v(F)` die Summe
+Wie in [Lemma R](claude/R3_TQ_SATZ_E_FABLE.md#4-reduktion-e-nur-für-wertvolle-flächen) ist `v(F)` die Summe
 von `2/t(x)` über leere Gitterzellen von F, wobei `t(x)` die Zahl
 belegter Geraden durch x ist. Für leichte Flächen ist `v≤L(m−1)`.
 Für volle Flächen gibt Lemma K `v≤2q(q−1)/(k+2)`. Bei `k≥q/4`
@@ -156,10 +156,10 @@ aufnehmen. Bei `L≈q^{2/3}` ist `qW≈qL`, genau die Größenordnung des
 mittleren Budgets aus (2), falls voller und leichter Überschuss vergleichbar
 sind. **Skizze zur Grenze der Abschätzung**, kein Realisierbarkeitsbeleg.
 
-[Nachtrag 49, N5/N6](../R3_TQ_ABNAHME_2_CLAUDE.md#nachtrag-49--kurzabnahme-kriterium-b-mit-naben-opus-437-15122026)
+[Nachtrag 49, N5/N6](R3_TQ_ABNAHME_2_CLAUDE.md#nachtrag-49--kurzabnahme-kriterium-b-mit-naben-opus-437-15122026)
 betrifft markierte Flächen in Kernmengen. Hier braucht §2.2 jede parallele
 Schicht und §2.1 beide Permutationen. Das ist bei unabhängigen Kernen
-allein nicht gesichert. Auch [Lemma U, Nr. 185](../R3_TQ_ABNAHME_2_CLAUDE.md)
+allein nicht gesichert. Auch [Lemma U, Nr. 185](R3_TQ_ABNAHME_2_CLAUDE.md)
 über Konzentration in lateinischen Hüllen liefert diese Voraussetzungen
 nicht. Die geparkte Schubfach-Linie bleibt unberührt.
 
