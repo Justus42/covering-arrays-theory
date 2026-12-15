@@ -48,7 +48,7 @@ Sei `ψ: F_q^r → F_q^c`, `ψ(e_i) = u_i`, `P = {u_1, …, u_r}` paarweise vers
 *Beweis.* Die lineare Abbildung `Φ: F_q^r → F_q^c × F_q`, `Φ(y) = (ψ(y), Σ_i y_i)`, bildet `e_i` auf `(u_i, 1)` ab. Diese Vektoren spannen `F_q^{c+1}` auf, weil `P` affin aufspannt; also ist `Φ` surjektiv mit Fasern der Größe `q^{r−1−c}`.
 - (a) `L = {Σ = 0}`, also ist `ψ|_L` surjektiv mit Fasern der Größe `q^{r−1−c}`.
 - (b) `ψ` bildet `F_ij(x) = {x + t(e_i − e_j)}` bijektiv auf die Gerade `ψ(x) + F_q(u_i − u_j)` ab (`u_i ≠ u_j`). Über jeder Geraden dieser Richtung liegen `q^{r−c}` Punkte von `L`, also `q^{r−1−c}` Flächen vom Typ `{i, j}`. Damit ist `u_F = |C ∩ ψ(F)|`.
-- (c) Für `a ∉ L` sei `δ = Σ_i a_i ≠ 0`. Der Nachbar von `a` in `L` in Richtung `j` ist `a − δe_j`, mit Bild `ψ(a) − δu_j`. Also ist `B(a)` die Urbildmenge der Kopie `z − δP` mit `z = ψ(a)`, und `k(a) = |(z − δP) ∩ C|`. Die Zuordnung `a ↦ (z, δ) = Φ(a)` ist `q^{r−1−c}`-zu-eins. □
+- (c) Für `a ∉ L` sei `δ = Σ_i a_i ≠ 0`. Der Nachbar von `a` in `L` in Richtung `j` ist `a − δe_j`, mit Bild `ψ(a) − δu_j`. Also bildet `ψ` die Kugel `B(a)` bijektiv auf die Kopie `z − δP` mit `z = ψ(a)` ab (die volle Urbildmenge der Kopie in `L` kann größer sein), und `k(a) = |(z − δP) ∩ C|`. Die Kopien werden als Paare `(z, δ)` gezählt, nicht als Punktmengen; jedes Paar hat genau `q^{r−1−c}` äußere Zentren `a`. *(Textkorrektur nach Gegenlese, Nachtrag 40.)* Die Zuordnung `a ↦ (z, δ) = Φ(a)` ist `q^{r−1−c}`-zu-eins. □
 
 **Prüfung.** [`hebe.py`](../../scripts/fernziel/kugel/hebe.py) hebt eine Menge `C` des Quotienten nach `L` und zählt dort mit [`zaehle.py`](../../scripts/fernziel/kugel/zaehle.py) (eigener Code, nur das Körpermodul `packung/koerper.py` geteilt). Geprüft: Überdeckung, `e`, alle `N_k` (`k ≥ 1`). Übereinstimmung in 6 von 6 Zufallsinstanzen, `(q, c, r, P)` = (5,3,5,gen), (5,3,6,match), (7,3,5,gen), (5,2,4,kegel), (7,4,6,match), (8,3,6,match), Rohausgabe `roh/hebe.txt`. Die vollen Hüllen in Lauf 1 sind der Fall `c = r − 1`, `P` = Simplex (`u_i = e_i`, `u_r = 0`).
 
@@ -56,7 +56,7 @@ Sei `ψ: F_q^r → F_q^c`, `ψ(e_i) = u_i`, `P = {u_1, …, u_r}` paarweise vers
 
 ### 2.1 Aussage
 
-Sei `r` gerade, `r/2 ≤ q`. Seien `M₁, M₂` perfekte Matchings auf `[r]` ohne gemeinsame Kante. Sei `g¹: [r] → F_q` konstant auf den Kanten von `M₁` mit verschiedenen Werten auf verschiedenen Kanten, ebenso `g²` zu `M₂`. Für `c₁, c₂ ∈ F_q` sei
+Sei `r` gerade, `4 ≤ r ≤ 2q`. Seien `M₁, M₂` perfekte Matchings auf `[r]` ohne gemeinsame Kante. Sei `g¹: [r] → F_q` konstant auf den Kanten von `M₁` mit verschiedenen Werten auf verschiedenen Kanten, ebenso `g²` zu `M₂`. Für `c₁, c₂ ∈ F_q` sei
 
 `S = H₁ ∪ H₂`, `H_s = {y ∈ L : Σ_i g^s_i y_i = c_s}`.
 
