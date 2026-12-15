@@ -1,0 +1,14 @@
+Datei ../../../results/phase7/CA_4250_5_7_5.txt  q=5  n=7  N=4250  B=3125  d=1125  d/q^(q-2)=9
+N1  Kern = {x: col nicht in K*(x)} fuer alle 7 Spalten: ok
+N1' Summe_x a(x) = 28500 <= (q+2)(2q+2)d = 94500;  Abstand-1-Zeilen: 0
+    Verteilung a(x): [(5, 125), (6, 1000), (7, 3125)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 4250 Zeilen
+N2  Gamma_ker (alle Spalten) = 250 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -4550.0
+N3  Pi = 59250 >= 45125 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 118125
+    Summe_col Summe_c Gamma_col(T_c) = 296250 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0008
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 59250/59250 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 59250/59250 = 1.0000
+    Ueberschussflaechen: 17875; mittleres e(x): Naben-Zeilen 9.76, uebrige 0.00
+    volle Flaechen (u = q, Permutation): 0, davon nur aus Zeilen mit a = n: 0
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 375, 450), (0, 450, 450), (50, 450, 450), (0, 450, 450), (0, 450, 450), (0, 625, 750), (0, 500, 500)]
+PASS

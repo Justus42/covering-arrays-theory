@@ -1,0 +1,28 @@
+Datei modelle/CA_380_4_6_4_s1.txt  q=4  n=6  N=380  B=256  d=124  d/q^(q-2)=31/4
+N1  Kern = {x: col nicht in K*(x)} fuer alle 6 Spalten: ok
+N1' Summe_x a(x) = 2257 <= (q+2)(2q+2)d = 7440;  Abstand-1-Zeilen: 46
+    Verteilung a(x): [(4, 2), (5, 19), (6, 359)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 380 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -97.8
+N3  Pi = 3915 >= 3020 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 7440
+    Summe_col Summe_c Gamma_col(T_c) = 15660 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 3915/3915 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 3915/3915 = 1.0000
+    Ueberschussflaechen: 1608; mittleres e(x): Naben-Zeilen 9.13, uebrige 0.00
+    volle Flaechen (u = q, Permutation): 4, davon nur aus Zeilen mit a = n: 4
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 52, 66), (0, 51, 64), (0, 50, 64), (0, 49, 66), (0, 50, 65), (0, 51, 64)]
+PASS
+Datei modelle/CA_420_4_6_4_s1.txt  q=4  n=6  N=417  B=256  d=161  d/q^(q-2)=161/16
+N1  Kern = {x: col nicht in K*(x)} fuer alle 6 Spalten: ok
+N1' Summe_x a(x) = 2491 <= (q+2)(2q+2)d = 9660;  Abstand-1-Zeilen: 141
+    Verteilung a(x): [(4, 1), (5, 9), (6, 407)]
+    Naben fuer mehr als die Haelfte der Spalten (2a > n): 417 Zeilen
+N2  Gamma_ker (alle Spalten) = 0 (= direkte Zaehlung), Cauchy-Schwarz-Schranke -55.5
+N3  Pi = 4818 >= 3495 (Lemma N symmetrisch), obere Schranke q*C(n,2)*d = 9660
+    Summe_col Summe_c Gamma_col(T_c) = 19272 = q*Pi; Kernanteil Gamma_ker/(q*Pi) = 0.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 1/2*n: 4818/4818 = 1.0000
+    Anteil von Pi auf Flaechen mit mittlerem a > 3/4*n: 4818/4818 = 1.0000
+    Ueberschussflaechen: 1914; mittleres e(x): Naben-Zeilen 10.38, uebrige 0.00
+    volle Flaechen (u = q, Permutation): 7, davon nur aus Zeilen mit a = n: 7
+N4  je Spalte (max_o m_o(X_c,X_c'), max_o m_o(T_c,T_c'), max s_c+s_c') ueber alle Paare: [(0, 57, 85), (0, 55, 85), (0, 57, 82), (0, 56, 84), (0, 56, 83), (0, 55, 84)]
+PASS
