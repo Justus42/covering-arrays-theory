@@ -1,0 +1,21 @@
+# Einzelaufrufe vor lauf1.sh, deren Ausgabe nicht in eine Datei ging.
+# Zeilen unveraendert aus der Sitzungsausgabe uebertragen (15.12.2026, vor 10:04 UTC).
+# exakt.py q r w zeit 4
+q=11 r=4 w=2 status=UNKNOWN zeit=300.1s
+q=11 r=4 w=3 status=UNKNOWN zeit=300.1s
+q=11 r=4 w=4 status=INFEASIBLE zeit=124.0s
+q=11 r=4 w=5 status=INFEASIBLE zeit=0.4s
+# Partnertest (Inline-Variante von partner.py, 100 s, 4 Threads): q w status zeit
+16 7 UNKNOWN 100.1
+16 5 UNKNOWN 100.1
+# qexakt.py q c r P w 40 2
+16 3 5 f2 3: status=UNKNOWN zeit=40.0s
+16 3 5 f2 7: status=UNKNOWN zeit=40.0s
+16 3 6 f2ohne6,7 7: status=UNKNOWN zeit=40.0s
+16 3 6 f2ohne6,7 5: status=UNKNOWN zeit=40.0s
+# kosten.py q r w var 50 2  (verworfen, siehe Bericht §4)
+kosten q=8 r=4 w=3 var=B status=FEASIBLE zeit=50s Lambda=100 schranke=0 e=23 schwer_gesamt=38 C(r,2)e=138
+kosten q=8 r=4 w=3 var=A status=FEASIBLE zeit=50s Lambda=94 schranke=0 e=21 schwer_gesamt=32 C(r,2)e=126
+# mine.py q r w zeit 1
+mine q=8 r=4 w=3 status=FEASIBLE zeit=100s e_best=16 e_schranke=2
+mine q=8 r=4 w=2 status=UNKNOWN zeit=80s e_best=None e_schranke=1

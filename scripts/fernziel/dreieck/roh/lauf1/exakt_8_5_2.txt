@@ -1,0 +1,1 @@
+q=8 r=5 w=2 status=INFEASIBLE zeit=23.2s

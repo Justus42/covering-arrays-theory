@@ -28,7 +28,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: [`#101`](https://github.com/chrispbsmolen/
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rang 4–7, KV-L dort Rang ≤ 6, `C₁ < 2` aus (B); rangunabh. offen. `TQ-SCHUBFACH`: lat. Hülle `s ≥ (3−o(1))b/q²`, Z-T ⇔ `ρ_{q+1} = o(q⁴)`, Stern `q ≤ 6` (B); `vc ≤ Ce` punktw. falsch; Kugel-Stab. offen, Satz M `r(q−r/4)` (C). Lochschnitt: Krit. B über `Λ` trägt nicht, K widerlegt; K2 offen ([Übergabe](docs/UEBERGABE_R3R4_2026-12-14b.md)). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; offen: Fenster, (R), nicht geradeneinfache Arrays.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rang 4–7, KV-L dort Rang ≤ 6, `C₁ < 2` aus (B); rangunabh. offen. `TQ-SCHUBFACH`: lat. Hülle `s ≥ (3−o(1))b/q²`, Z-T ⇔ `ρ_{q+1} = o(q⁴)`, Stern `q ≤ 6` (B); Kugel-St. offen; Z-T ⇐ `φ_{εq}→0` (C); exakte Dreiecke `r≥5` nicht. Lochschnitt: Krit. B über `Λ` trägt nicht, K widerlegt; K2 offen ([Übergabe](docs/UEBERGABE_R3R4_2026-12-14b.md)). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; offen: Fenster, (R), nicht geradeneinfache Arrays.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?

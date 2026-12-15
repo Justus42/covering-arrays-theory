@@ -1,0 +1,2 @@
+q=11 r=4 w=3 status=UNKNOWN zeit=600.0s
+partner q=11 w=3 status=UNKNOWN zeit=600.0s
