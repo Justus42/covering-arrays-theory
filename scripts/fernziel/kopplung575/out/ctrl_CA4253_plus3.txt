@@ -1,0 +1,16 @@
+file build/CA_4253_plus3.txt SHA256 bd23190dae9ce8bc79a20170010c740abee38d6a0891932ea935e26b1fd6600a
+N 4253 d 1128 coverage 21 x 3125
+cubes 21875 sums k,Z,T,r (39480, 295555, 16533, 105) min L21 (all / k>0) 0 / 42
+pairs 656250 sum r_F 420 min pair slack (all / r_F>0) 0 / 266
+R G H0 X Z 7 14152 0 59329 59111 | Z+G-5R 73228 required 35d 39480 | 76d 85728
+OK   sum k_C = 35 d
+OK   sum Z_C = 5 Z
+OK   sum r_C = 15 R
+OK   sum T_C = sum C(t,3)
+OK   sum T_C <= (7/3) G
+OK   X = 105 d - Z
+OK   76 d = 12500 + Z + G - 5R + H0
+OK   Z + G - 5R >= 35 d
+OK   identity (I_5) on all cubes
+OK   local (K5) on all cubes
+OK   pair inequality on all pairs

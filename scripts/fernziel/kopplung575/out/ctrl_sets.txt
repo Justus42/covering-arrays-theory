@@ -1,0 +1,5 @@
+S_2(5): k=3 Z=15 T=0 r=0 V=[51, 36, 30, 0] L21=0 identity=True
+enum k=3 witness: k=3 Z=15 T=0 r=0 V=[51, 36, 30, 0] L21=0 identity=True
+enum k=4 witness: k=4 Z=12 T=4 r=0 V=[52, 24, 36, 4] L21=12 identity=True
+enum k=7 witness: k=7 Z=54 T=1 r=9 V=[64, 0, 48, 1] L21=129 identity=True
+k=0 transversal: k=0 Z=0 T=0 r=0 V=[60, 60, 0, 0] L21=0 identity=True

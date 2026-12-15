@@ -1,0 +1,36 @@
+q=5 c=51/10 beta=10/6 alpha=15/7: KMAX=7, plane Gf bound 142 (scale 2bd=12), sizes 2..8
+  size 2: 300 patterns, 2 H-minimal
+  size 3: 2300 patterns, 4 H-minimal
+  size 4: 12600 patterns, 9 H-minimal
+  size 5: 39120 patterns, 10 H-minimal
+  size 6: 93400 patterns, 15 H-minimal
+  size 7: 43000 patterns, 10 H-minimal
+  size 8 excluded (Gfmin 156)
+  k=3 profile 4 +4 singletons: sets 20475, violations 8
+  k=4 profile 5 +4 singletons: sets 40950, violations 0
+  k=4 profile 4 2 +3 singletons: sets 35100, violations 0
+  k=5 profile 6 +4 singletons: sets 40950, violations 0
+  k=5 profile 5 2 +3 singletons: sets 166725, violations 0
+  k=5 profile 4 3 +3 singletons: sets 73125, violations 0
+  k=6 profile 7 +4 singletons: sets 204750, violations 0
+  k=6 profile 6 2 +3 singletons: sets 266175, violations 0
+  k=6 profile 5 3 +3 singletons: sets 263250, violations 0
+  k=6 profile 5 2 2 +2 singletons: sets 1788800, violations 0
+  k=6 profile 4 4 +3 singletons: sets 587925, violations 0
+  k=6 profile 4 3 2 +2 singletons: sets 1625000, violations 0
+  k=7 profile 7 2 +3 singletons: sets 1374750, violations 0
+  k=7 profile 6 3 +3 singletons: sets 1383525, violations 0
+  k=7 profile 6 2 2 +2 singletons: sets 5796375, violations 0
+  k=7 profile 5 4 +3 singletons: sets 2515500, violations 0
+  k=7 profile 5 3 2 +2 singletons: sets 6597500, violations 0
+  k=7 profile 5 2 2 2 +1 singletons: sets 6837775, violations 0
+  k=7 profile 4 4 2 +2 singletons: sets 3022500, violations 0
+  k=7 profile 4 3 3 +2 singletons: sets 3419000, violations 0
+part 0/1 sets 36060150 passedW 32199120 violations 8
+k=1: no S with V<0
+k=2: no S with V<0
+k=3: 8 sets with V<0, min K*V = -252 (K=840), i.e. min (Z+aT-br) = 51/10*k + (-252)/840; witness x-planes: [(0,3)(1,2)(2,1)(3,0)] [(0,4)] [(1,4)] [(2,4)] [(4,4)]
+k=4: no S with V<0
+k=5: no S with V<0
+k=6: no S with V<0
+k=7: no S with V<0

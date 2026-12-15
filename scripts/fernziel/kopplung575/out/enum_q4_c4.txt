@@ -1,0 +1,21 @@
+q=4 c=4/1 beta=8/5 alpha=12/6: KMAX=5, plane Gf bound 66 (scale 2bd=10), sizes 2..6
+  size 2: 120 patterns, 2 H-minimal
+  size 3: 560 patterns, 4 H-minimal
+  size 4: 1200 patterns, 6 H-minimal
+  size 5: 2256 patterns, 6 H-minimal
+  size 6 excluded (Gfmin 68)
+  k=2 profile 3 +3 singletons: sets 816, violations 0
+  k=3 profile 4 +3 singletons: sets 1632, violations 0
+  k=4 profile 5 +3 singletons: sets 1632, violations 0
+  k=4 profile 4 2 +2 singletons: sets 4080, violations 0
+  k=4 profile 3 3 +2 singletons: sets 2176, violations 0
+  k=5 profile 5 2 +2 singletons: sets 9112, violations 0
+  k=5 profile 4 3 +2 singletons: sets 6528, violations 0
+  k=5 profile 4 2 2 +1 singletons: sets 12352, violations 0
+  k=5 profile 3 3 2 +1 singletons: sets 18432, violations 0
+part 0/1 sets 56760 passedW 48251 violations 0
+k=1: no S with V<0
+k=2: no S with V<0
+k=3: no S with V<0
+k=4: no S with V<0
+k=5: no S with V<0

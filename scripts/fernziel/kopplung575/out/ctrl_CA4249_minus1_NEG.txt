@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/home/user/covering-arrays-theory/scripts/fernziel/kopplung575/ctrl575.py", line 193, in <module>
+    ok = mode_array(sys.argv[2])
+  File "/home/user/covering-arrays-theory/scripts/fernziel/kopplung575/ctrl575.py", line 116, in mode_array
+    assert cov == [q ** 5] * comb(n, 5), "not a CA of strength 5"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: not a CA of strength 5
+NEG control fired (exit 1)
