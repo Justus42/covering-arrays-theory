@@ -378,3 +378,13 @@ Gegenlese: [`R3_TQ_GEGENLESE_NABEN_CHATGPT.md`](R3_TQ_GEGENLESE_NABEN_CHATGPT.md
 **Korrektur meiner Einordnung in Nachtrag 49.** (1) „Die Naben sind kein grundsätzliches Hindernis mehr“ war zu stark: Der Nabenzweig aus Nr. 203 ist eine eigenständige Alternative, deren Ausschluss offen ist – nur ist er jetzt quantitativ gefasst. (2) Schwere Kernflächen sind notwendig, nicht hinreichend für das Scheitern; Korollar Z(a) gilt für echte Arrays der Klasse (a), nicht direkt für Kernmengen. Offen in der Lochschnitt-Linie: Nabenzweig ausschließen, Kernmasse auf zulässige verborgene Farben bringen, Kernflächen linearer Größe ausschließen.
 
 **Folge für den Knoten.** Nach Nr. 211 braucht die Lochschnitt-Linie nur Flächen der Größe `Ω(q)`, nicht das ganze Intervall ab `√q`. Mit Satz MF (falls B) verengt sich die Lücke in Klasse (a) von unten auf `q^{2/3} ≲ L`. Beide Linien treffen sich damit bei Flächen linearer Größe – dort liegt auch Lemma R.
+
+## Nachtrag 52 – Gegenlese Satz MF (Opus, #441), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_MF_OPUS.md`](R3_TQ_GEGENLESE_MF_OPUS.md), Handprüfung plus exakte Rechenkontrolle an 7 Mengen der Klasse (a) bei `q = 5` (jede volle Fläche einzeln, Negativkontrolle schlägt wie erwartet an). Modellwechsel erfüllt (Codex/Astra → Claude Opus); eine weitere Gegenlese durch ChatGPT halte ich nicht für nötig.
+
+- **Nr. 208, 209 → B.** Keine Doppelzählung; Konstanten 144, 8, 576 richtig; explizit `d ≥ q^{q−2}(W/L)/471` für `q ≥ 8`. In Klasse (a) gilt stets `M ≤ L`; MF ist auf ganz `[1, q/2)` mindestens so stark wie Korollar Z(a) und trifft bei `L = 1` Satz I.
+- Textkorrekturen K1–K4 als Kasten in der Lieferung eingetragen. Wichtig K1: (★) und W1 werden gar nicht benutzt, nur W2, Lemma K, K3′, Lemma R.
+- Nr. 210 bleibt Skizze.
+
+**Stand des Knotens.** In Klasse (a) ist die Lücke von `√q ≲ L < q/2` auf `q^{2/3} ≲ L < q/2` geschrumpft (geradeneinfach: ab `q^{3/4}`). In der Lochschnitt-Linie liegt das Hindernis nach Nr. 211 (C) bei Kernflächen linearer Größe. Beide Linien zielen damit auf Flächen der Größe `q^{2/3}` bis `Θ(q)`.

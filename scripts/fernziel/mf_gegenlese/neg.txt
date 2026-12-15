@@ -1,0 +1,10 @@
+[gemischt-ChatGPT] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[zufall-1] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[zufall-2] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[zufall-3] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[zeilen] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[M2-a] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+[M2-b] FEHLER: 2.1 Kapazitaet m_G - 1 ueberschritten
+0/7 Konfigurationen ohne Verletzung
+NEG: erwartet Fehler
+exit 0
