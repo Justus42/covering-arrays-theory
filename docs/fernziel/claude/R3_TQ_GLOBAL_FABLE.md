@@ -1,6 +1,6 @@
 # R3/R4 `t = q` – Z-T global: Einordnung, Kegelklasse, offene Stelle (Fable)
 
-**Datum:** 15.12.2026. **Lesebasis:** `main @ 8a30b7c` (nach #427). **Status:** eigene Herleitung und Rechnung, nicht gegengelesen. Belegklassen: **C** = von Hand hergeleitet, nicht unabhängig gelesen; **Skizze** = Argument ohne ausgeschriebene Konstanten; **Messung** = Rechnung mit abgelegter Rohausgabe; **B/Lit.** = steht mit Belegart B im Register bzw. in der dort zitierten Literatur.
+**Datum:** 15.12.2026. **Lesebasis:** `main @ 8a30b7c` (nach #427); vor der Lieferung mit `a5fb3a0` (nach #428, Gegenlese Konzentration, Nachtrag 44) zusammengeführt. **Status:** eigene Herleitung und Rechnung, nicht gegengelesen. Belegklassen: **C** = von Hand hergeleitet, nicht unabhängig gelesen; **Skizze** = Argument ohne ausgeschriebene Konstanten; **Messung** = Rechnung mit abgelegter Rohausgabe; **B/Lit.** = steht mit Belegart B im Register bzw. in der dort zitierten Literatur.
 
 Bezeichnungen wie in [Konzentration](../R3_TQ_KONZENTRATION_OPUS.md) §0: `n = q+1`, `b = q^{q−1}`, `L = {Σ y_i = 0} ⊂ F_q^{q+1}`, `T ⊆ L` trifft jede 2-Fläche, `|T| = b + s`, `σ = s·q²/b`, Fenster `σ ≤ C`. Quotientenmodell: `P = (v_1,…,v_{q+1})` in `F_q^c`, `ψ(y) = Σ y_i v_i`, `T = ψ^{-1}(C)`, `D(P)` = Richtungen `v_i − v_j`, `|C| = q^{c−1} + m`, `σ = m·q^{3−c}`.
 
@@ -8,8 +8,8 @@ Bezeichnungen wie in [Konzentration](../R3_TQ_KONZENTRATION_OPUS.md) §0: `n = q
 
 1. **Z-T ist weder bewiesen noch widerlegt.** Eine Ungleichung, die `ū` gegen `σ` drückt, habe ich nicht. (P1)/(P2) sind offen. Ein Gegenmodell im Fenster habe ich nicht.
 2. **Einordnung (C, Abgleich von Hand, §1).** Die Quotientenmodelle der Schubfach-Linie sind genau die periodischen Mengen der Z-T-Linie: Quotientendimension `c` ist Rang `r = c + 1`. Daraus folgt aus dem Register:
-   - Quotienten mit `c ≤ 6` liegen nie im Fenster (Nr. 61, 71, 96). Die „kleinste offene Klasse `c = 4`“ aus Konzentration §3 und Nachtrag 43 ist nicht offen. Die kleinste nicht erfasste Quotientenklasse ist `c = 7` (Rang 8).
-   - Für `c = 3` ist Satz S (`σ(σ+1) ≥ 2q − 1`) schwächer als Nr. 61 (`σ ≥ √(q(q−1))`).
+   - Quotienten mit `c ≤ 6` liegen nie im Fenster (Nr. 61, 71, 96). Die „kleinste offene Klasse `c = 4`“ aus Konzentration §3 und Nachtrag 43 ist nicht offen; dasselbe gilt für die Bemerkung „`c = 4` offen“ in der Registerzeile Nr. 187 (seit #428). Die kleinste nicht erfasste Quotientenklasse ist `c = 7` (Rang 8).
+   - Für `c = 3` ist Satz S (`σ(σ+1) ≥ 2q`, Fassung nach Nachtrag 44) schwächer als Nr. 61 (`σ ≥ √(q(q−1))`).
    - Die Messwerte der Tabelle in Konzentration §4 (`m = 4, 6, 12, 24, 28` für `q = 3, 4, 5, 7, 8`) sind genau die Werte der Kegel über kleinsten nichttrivialen Blockiermengen aus „Bau Korang 4“ (Register §4, B): `m = (q−1)(β(q) − q − 1)`. Der Eintrag `q = 9`, `m = 70` war nicht auskonvergiert; der Baer-Kegel gibt `m = 24`.
 3. **Kurze Hülle, Rang 4 (C + Messung, §2).** Die Kegelkonstruktion überträgt sich auf `q+1` Spalten. Damit gilt in der linearen Hülle
    - `s ≤ (q−1)√q · b/q²` für Quadrate `q` (Baer-Unterebene), also `s = o(b)`;
@@ -63,7 +63,7 @@ Das Quotientenmodell aus Konzentration §3 ist derselbe Gegenstand:
 | `c = 6` (Rang 7) | Nr. 96 (qualitativ, `q ≥ q₀(C₀)`) | — | nicht im Fenster |
 | `c ≥ 7` | keine | — | offen |
 
-Zum Vergleich Satz S (Konzentration §2): `c = 3`: `σ(σ+1) ≥ 2q − 1`; `c = 4`: `σ ≥ √2 − o(1)`. Beide Zeilen sind durch Nr. 61 überholt. Satz S bleibt eigenständig für Symmetriegruppen, die keine Translationsgruppen eines `F_q`-Unterraums sind.
+Zum Vergleich Satz S (Konzentration §2, Nr. 187): `c = 3`: `σ(σ+1) ≥ 2q` (Fassung nach Nachtrag 44); `c = 4`: `σ ≥ √2 − o(1)`. Beide Zeilen sind durch Nr. 61 überholt. Satz S bleibt eigenständig für Symmetriegruppen, die keine Translationsgruppen eines `F_q`-Unterraums sind.
 
 Die offene Frage 1 in Konzentration §6 („gibt es `C ⊆ AG(4, q)` mit `|C| = q³ + O(q)`?“) ist damit verneint: Nr. 61 gibt `|C| − q³ ≥ (1−o(1))·q^{3/2}`.
 

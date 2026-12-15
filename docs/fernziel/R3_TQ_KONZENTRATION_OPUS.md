@@ -19,7 +19,7 @@
   - Im Fenster folgt `g ≤ (C²/2 + o(1))·b/q³`. Ein Gegenbeispiel zu Z-T hat also wenig Translationssymmetrie.
 - **Quotientenmodelle (C, §2.2).** Gemeint ist `T = ψ⁻¹(C)` mit `ψ: F_q^{q+1} → F_q^c` in der linearen Hülle.
   - `c = 2`: `σ ≥ q(q−1)`. Das folgt aus der Blockiermengen-Schranke `2q − 1` (Jamison, Brouwer–Schrijver).
-  - `c = 3`: `σ(σ + 1) ≥ 2q − 1`, also `σ ≥ √(2q) − 1`. Kein Modell mit `c ≤ 3` liegt im Fenster.
+  - `c = 3`: `σ(σ + 1) ≥ 2q` (Gegenlese: `m(m+1)` ist gerade; ursprünglich `2q − 1`), also `σ ≥ √(2q) − 1`. Kein Modell mit `c ≤ 3` liegt im Fenster.
   - `c = 4` erlaubt Satz S. Dort lautet die Frage: Gibt es `C ⊆ AG(4, q)` mit `|C| = q³ + O(q)`, das jede Gerade mit Richtung in `D(P)` trifft? Das ist die kleinste algebraische Modellklasse, in der ein Zeuge liegen könnte (§3).
 - **Messung (§4).**
   - CP-SAT über Quotientenmodelle `c = 3, 4`, `q ≤ 9`.
@@ -42,7 +42,7 @@
 | Lemma U: `ū(T) ≥ 2q/σ − 2/(q(q−1))`; `(ū−h)/(q−h) ≤ φ_h ≤ ū/(h+1)` | bewiesen | C | §1 |
 | `φ_{εq} → 0` für jedes `ε` ⇔ `ū = o(q)` | bewiesen | C | §1 |
 | Satz S: `σ(1 + s/g + 2/(q(q−1))) ≥ 2q` für `T`, die unter einer flächenfreien typtreuen Gruppe der Ordnung `g` invariant sind | bewiesen | C | §2 |
-| Quotienten `c = 2`: `σ ≥ q(q−1)`; `c = 3`: `σ(σ+1) ≥ 2q − 1` | bewiesen (`c = 2` mit Jamison) | C | §2.2 |
+| Quotienten `c = 2`: `σ ≥ q(q−1)`; `c = 3`: `σ(σ+1) ≥ 2q` | bewiesen (`c = 2` mit Brouwer–Schrijver bzw. Jamison) | C | §2.2 |
 | Quotienten `c = 3, 4`, `q ≤ 9`: kleinste gefundene `σ`, `φ_h`-Profil | CP-SAT, nachgezählt `q ≤ 8` | Messung | §4 |
 | `q = 5`, lineare Hülle: Überdeckung mit `s = 300` (`c = 3`, `\|C\| = 37`) | nachgezählt in der vollen Hülle | Messung | §4 |
 | Lemma V: `H_t + H_{t′} ≤ s + K_{t,t′}`; `φ_h ≤ 1/(2 − p̄_h)`; ohne Partner bei Schwelle `εq`: `σ ≥ 4/(1+2ε) − o(1)` | bewiesen; zugesichert an `q = 4, 5` | C + Messung | §5 |
@@ -62,7 +62,7 @@ Bezeichnungen wie in Schubfach 2 §0 und Dreieck §6:
 **Lemma U (C).** Für jede Überdeckung gilt:
 - (a) `(q−1)·Π = (q+1)·h_L + W` mit `h_L = (q−1)b − s` und `W ≥ 0`;
 - (b) `ū ≥ 2q/σ − 2/(q(q−1))`;
-- (c) `(ū − h)/(q − h) ≤ φ_h ≤ ū/(h+1)` für `1 ≤ h < q`.
+- (c) `(ū − h)/(q − h) ≤ φ_h ≤ ū/(h+1)` für ganzzahliges `1 ≤ h < q` (für reelles `h` ist im rechten Nenner `⌊h⌋ + 1` zu setzen); vorausgesetzt ist `s > 0`, was aus der Lochbilanz folgt. *(Korrektur nach Gegenlese, Nachtrag 44.)*
 
 *Beweis.*
 - (a) Ein geordnetes Paar `(x, y)` verschiedener Punkte von `T` in einer Fläche vom Typ `{j, j′}` und eine Spitze `m ∉ {j, j′}` bestimmen genau ein `p ∈ L` mit `x ∈ F_{mj}(p)`, `y ∈ F_{mj′}(p)`.
@@ -107,7 +107,7 @@ Mit `g = |Γ|` gilt dann `u_F ≤ 1 + s/g` für jede Fläche, `ū ≤ 1 + s/g` u
 
 **Folgerung S1 (Fenster).**
 - Aus `σ ≤ C` folgt `s/g ≥ 2q/C − 1 − o(1)`.
-- Mit `s = σb/q²` gilt dann `g ≤ σ²·b/(q²(2q − σ − o(1))) = (C²/2 + o(1))·b/q³`.
+- Mit `s = σb/q²` gilt dann `g ≤ σ²·b/(q²(2q − σ − o(1))) ≤ (C²/2 + o(1))·b/q³`. *(Korrektur nach Gegenlese, Nachtrag 44.)*
 - Ein Gegenbeispiel zu Z-T ist also unter keiner flächenfreien Gruppe von mehr als etwa `C²b/(2q³)` Elementen invariant.
 
 ### 2.1 Translationen der linearen Hülle
@@ -125,7 +125,7 @@ Seien `v_1, …, v_n ∈ F_q^c` paarweise verschieden und affin aufspannend, `ψ
 
 **Folgerung S2 (C).**
 - **`c = 3`.**
-  - Satz S gibt `m(1 + m + 2/(q(q−1))) ≥ 2q`, also `σ(σ + 1) ≥ 2q − 1` für `q ≥ 3`, `σ = m`.
+  - Satz S gibt `m(1 + m + 2/(q(q−1))) ≥ 2q`, also `σ(σ + 1) ≥ 2q − 1` für `q ≥ 3`, `σ = m`; da `m(m+1)` gerade ist, sogar `σ(σ + 1) ≥ 2q`. *(Korrektur nach Gegenlese, Nachtrag 44.)*
   - Kein Quotientenmodell mit `c = 3` liegt im Fenster.
   - Die Rechnung zeigt den Mechanismus: Jede Fläche hat `u ≤ m + 1 = σ + 1`, also ist `ū = O(σ)`. Lemma U verlangt aber `ū ≥ 2q/σ`.
 - **`c = 2`.**
