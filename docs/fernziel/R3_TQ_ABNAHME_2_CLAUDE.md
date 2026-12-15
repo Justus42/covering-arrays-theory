@@ -475,3 +475,13 @@ Lieferung: [`R3_TQ_KOPPLUNG_575_OPUS.md`](R3_TQ_KOPPLUNG_575_OPUS.md), Skripte u
 | 224 | Allgemeine Bilanz und Form (Kq) für alle `q` | C → von mir nachgerechnet | ersetzt Nr. 220 inhaltlich |
 
 **Einordnung.** Die Methode trägt auch bei `q = 5`, sogar mit vollem Grundlastfaktor `c = q`. Dots Vorhersage („voller Preis `q` gäbe 3430“) trifft exakt. Vor B: Gegenlese durch ChatGPT mit eigener Aufzählung, mindestens für `k ≤ 5`, möglichst für `k = 6, 7`.
+
+## Nachtrag 59 – Gegenlese `CAN(5,7,5) ≥ 3430` (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md`](R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md). Modellwechsel erfüllt (Opus → ChatGPT).
+
+- **Nr. 222 → B.** Lokale Identität (I₅) von Hand bestätigt (Folgerung für `k ≥ 8` und `k = 0`); endliche Restprüfung `k = 1…7` mit eigenem C++-Code vollständig (Kostenzerlegung als eigene Vollständigkeitsschranke, explizite Gruppe der Ordnung 28 800, unabhängige Auswertung über Projektionsgrade): alle sieben exakten Minima identisch, in zwei Vergleichsmodi auch alle Rohzahlen, 0 Verletzungen; Zeugen direkt im 125-Punkte-Würfel nachgezählt. Globale Bilanz bestätigt.
+- Präzisierung eingetragen: Die „31,5 Mio. Mengen“ der Lieferung sind Kandidaten vor dem Lochfilter.
+- Nicht Gegenstand: Optimalität der Methode (Nr. 223), Vorhersage für `q = 6`, Literaturpriorität (siehe Nachtrag 57).
+
+**Belegstand der Diagonale:** `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,4) ≥ 1172` (abgeleitet, B), `CAN(5,7,5) ≥ 3430` (B). `CAN(6,8,6) ≥ 49410` hängt weiter an der nicht abgenommenen `ρ_6`-Rechnung; die Kopplungsbilanz für `q = 6` (voller Preis gäbe nach Dot 49 942) ist der naheliegende nächste Schritt.

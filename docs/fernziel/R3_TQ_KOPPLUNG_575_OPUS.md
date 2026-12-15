@@ -8,7 +8,7 @@ Außerhalb der Stufen, noch nicht gegengelesen.
 - **Modus:** exakte Aufzählung (C, `std`-only) plus Handbeweis. Kein Zufall außer dem festen Seed 20261215 der Identitätsprobe und dem Seed 575 der Kontrollzeilen.
 - **Parameter:** `c = 5`, `α = 15/7`, `β = 5/3` (Varianten `3/2`, `19/10`), `k ≤ 7`.
 - **Hardware:** Intel Xeon, 4 Kerne, gcc 13 `-O2`, Python 3.
-- **Laufzeit:** Hauptlauf 4,7 s (31,5 Mio. Mengen, ≈ 6,7·10⁶ Mengen/s); Minima-Lauf 66 s; zweite Implementierung `k ≤ 4` 2 min 45 s, `k = 5` 4 × 6 min parallel; Kontrollen < 1 min. Wiederholung aller `enum575`-Läufe byte-gleich.
+- **Laufzeit:** Hauptlauf 4,7 s (31,5 Mio. Kandidaten, gezählt vor dem Lochfilter – Präzisierung nach [Gegenlese](R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md); ≈ 6,7·10⁶ Mengen/s); Minima-Lauf 66 s; zweite Implementierung `k ≤ 4` 2 min 45 s, `k = 5` 4 × 6 min parallel; Kontrollen < 1 min. Wiederholung aller `enum575`-Läufe byte-gleich.
 - **Sitzung:** unter 3 h (Abbruchregel eingehalten).
 - **Bestwert:** `min (K5)-Slack = 0` (bei `S_2`); `d ≥ 305`.
 - **Belegart:** Rechnung exakt (vollständige Aufzählung mit begründeten Reduktionen) plus Beweis. Status C bis zur Gegenlese.
