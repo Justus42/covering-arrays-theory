@@ -94,3 +94,4 @@ Abkürzungen der Leser: **PC** = Claude im Prüferchat, **AG** = Antigravity, **
 ## 5. Beobachtung
 
 - 14.12.2026: `chrispbsmolen/ca-tools` PR #271 (Noulas), `CA(303; 4, 28, 3)` und `CA(312; 4, 29, 3)`, offen; Bauart: Färbung des Konfliktgraphen für Reparaturzeilen. Angabe aus dem Auftrag `AUFRAEUMEN_12-14`, PR nicht selbst gelesen.
+- 15.12.2026: `chrispbsmolen/ca-tools` PR #274 (Vander Galien), offen; Bauart: verschiedene Funktionenräume auf derselben Kurve auswerten, zwei Blöcke teilen sich einen Unterraum, gemeinsame Zeilen zählen nur einmal – Beispiel fürs Teilen von Reparaturzeilen. Trifft keine eigene Zielzelle, für Lemma Z (kleiner Überschuss R3/R4) nicht einschlägig. Hinweis von Dot; große Zertifikate nicht nachgerechnet, PR nicht selbst gelesen.
