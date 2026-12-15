@@ -255,3 +255,20 @@ Gegenlese: [`R3_TQ_GEGENLESE_K_STRICH_CHATGPT.md`](R3_TQ_GEGENLESE_K_STRICH_CHAT
 - **Neu aus der Gegenlese, übernommen:** die quantitative Umkehrung. Ein `T` mit `s ≤ Cb/q²` muss `φ_{q/(2C)} ≥ 1/C` haben. Jedes Gegenbeispiel im Fenster verletzt die Bedingung aus K′ also zwangsläufig. Für die Paarschranke als Beweistechnik ist die Frage damit scharf: Sie trägt genau dann, wenn kein fester Anteil des Flächenüberschusses auf Flächen der Größe `Θ(q)` liegen kann. (Das ist eine Aussage über die Reichweite dieser Technik, keine Äquivalenz zu Z-T selbst.)
 - **Lemma D2 (aus Nr. 179) → B** nach zwei Präzisierungen (Disjunktheit der belegten Punktmengen; `G` durch eine schwere Fläche wählen), beide eingetragen. D1, D3 bleiben C.
 - Vermutung P und unbedingtes Z-T: offen.
+
+## Nachtrag 43 – Kurzabnahme Konzentration (Opus, #426), 15.12.2026
+
+Lieferung: [`R3_TQ_KONZENTRATION_OPUS.md`](R3_TQ_KONZENTRATION_OPUS.md), Code unter `scripts/fernziel/konzentration/`. Gelesen: §0 und §1 vollständig, Lemma U nachgerechnet, §2–5 in der Übersicht.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 185 | **Lemma U:** `ū(T) = Σ u_F(u_F−1)/Σ(u_F−1)` erfüllt `ū ≥ 2q/σ − 2/(q(q−1))` (`σ = sq²/b`, aus Nr. 120) und `(ū − h)/(q − h) ≤ φ_h ≤ ū/(h+1)`; also `φ_{εq} → 0` ∀`ε` ⇔ `ū = o(q)`; im Fenster `φ_{q/(2C)} ≥ 3/(2C−1) − o(1)` | C, (c) von mir nachgerechnet | Kandidat für B |
+| 186 | **Einordnung:** Im Fenster ist jede Überdeckung ein Konzentrationszeuge; die Konzentrationsfrage ist dort Z-T selbst, keine schwächere Zwischenstufe. Ein Beweis über diese Linie braucht eine Ungleichung für **alle** Überdeckungen, die `ū` gegen `σ` drückt (etwa `ū ≤ o(q) + O(q/σ²)`) | C (Folgerung aus 178, 185) | korrigiert meine Einordnung in Nachtrag 41/42, siehe unten |
+| 187 | **Satz S:** Invariant unter einer flächenfreien, typtreuen Gruppe der Ordnung `g` ⇒ `u_F ≤ 1 + s/g` und `σ(1 + s/g + 2/(q(q−1))) ≥ 2q`. Quotientenmodelle: `c = 2` ⇒ `σ ≥ q(q−1)` (mit Jamison/Brouwer–Schrijver), `c = 3` ⇒ `σ(σ+1) ≥ 2q − 1`; kein Modell mit `c ≤ 3` im Fenster; `c = 4` kleinste offene Klasse | C | Literaturbaustein `c = 2` nicht neu geprüft |
+| 188 | Lemma V (Partnerbilanz): `φ_h ≤ 1/(2 − p̄_h)`; ohne Partner `σ ≥ 4/(1+2ε) − o(1)`; Doppelzählung über 3-Flachs gibt nur Faktor 1, scharf; Exklusivitätsschranke | C + Messung | |
+| 189 | **Vermutung P (Dreieck §5, Nr. 184) widerlegt:** Transversale plus `u₀ − 1` Punkte einer Fläche, leichter Überschuss `5(u₀−1)`; nachgezählt `q = 7, 9`. Korrigierte Form (P1) Vielfachheit `o(q)` + (P2) Partneranteil `≤ 1 − δ` ⇒ `φ_{εq} → 0` | C (Gegenbeispiel, Implikation) / Vermutung (P1, P2) | Nr. 184 damit erledigt |
+| 190 | CP-SAT über Quotienten `c = 3, 4`, `q ≤ 9`: beste `T` stark konzentriert (`q = 4`: `φ_2 = 1`, `σ = 6`), alle weit außerhalb des Fensters; `q = 5`: Überdeckung der linearen Hülle mit `s = 300` (bisher heuristisch 366) | Messung, nachgezählt `q ≤ 8` | keine Aussage über Minima oder CA-Schranken |
+
+**Korrektur meiner Einordnung.** In Nachtrag 41 nannte ich Satz K′ „die richtige Form der Bruchstelle“, in Nachtrag 42 die Umkehrung eine Aussage „über die Reichweite der Technik“. Das war zu optimistisch formuliert: Weil jedes `T` im Fenster nach 185 eine Konzentration trägt, ist „keine Konzentration im Fenster“ nur eine Umformulierung von Z-T. Gewonnen ist **Strukturwissen über mögliche Gegenbeispiele**: Sie müssen ihren Flächenüberschuss überwiegend auf Flächen der Größe `Θ(q)` legen (185) und dürfen keine große Symmetrie haben (187); algebraische Quotienten mit `c ≤ 3` scheiden aus.
+
+**Stand der Schubfach-Linie.** Alle lokalen Wege (festes `r`, 3-Flach-Doppelzählung, Vermutung P) sind entweder widerlegt oder geben nur konstante Faktoren. Der verbleibende Kern ist eine globale Ungleichung zwischen `ū` und `σ` für alle Überdeckungen, bzw. (P1)+(P2). Das ist der Punkt, an dem eine neue Idee nötig ist.
