@@ -17,6 +17,14 @@ Fortsetzung ist offen.
 15.12.2026 · R3/R4 · `MITTELFLAECHEN-2` · Codex (GPT-6, Projektname Astra) ·
 `CA(q^q+d; q,q+2,q)` · Basis `3753faf`.
 
+
+> **Korrekturen nach Gegenlese (Claude Opus, [Gegenlese](R3_TQ_GEGENLESE_MF2_OPUS.md), [Nachtrag 54](R3_TQ_ABNAHME_2_CLAUDE.md)):**
+> - K1: `D_g` hängt nur von `g` ab, `k` nur von `F`, `e_g = D_g − 1 − k` von beiden.
+> - K2: `U = max(1, Σr/(4Jd))` ist höchstens das ungewichtete Mittel von `r` über die Paare `(G, g)` und hängt von `S` ab; „Lemma Z für `LU = o(q)`“ heißt: auf jeder Folge von Arrays der Klasse (a) mit `L·U(S) = o(q)`; als Klassenbedingung genügt `ML = o(q)`.
+> - K3: Alle benutzten `g′` liegen quer zu `g`, daher `Σ e_{g′} ≤ E − e_g`; gleichwertig zu (2): `h ≤ [(k+1)(m_G−1) + rE]/D_g`.
+> - K4: Explizit `d ≥ q^{q−2}·√(q/(LU))/439` für `q ≥ 8` (`/682` für `q ≥ 4`); `q ≥ 8` wird in (1)–(3) nicht gebraucht.
+> - K5: MF2 *ergänzt* MF (als `d`-Schranke nur bei `L² > Mq` stärker). Als Aussage über Lemma Z ist Nr. 209 in Nr. 208 ∪ MF2 enthalten. Stand in Klasse (a): Lemma Z für `L = o(q^{2/3})` oder `LU = o(q)`.
+
 ## 1. Vom Test zur Zuordnung
 
 Abgleich mit dem [Register](../THEOREMS.md), Zeilen Satz A/A′, Korollar
