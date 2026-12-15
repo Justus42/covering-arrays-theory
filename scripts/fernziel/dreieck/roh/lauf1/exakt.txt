@@ -1,0 +1,18 @@
+q=7 r=3 w=3 status=OPTIMAL zeit=0.0s |S| 9 e 2 
+q=9 r=3 w=4 status=OPTIMAL zeit=0.0s |S| 12 e 3 
+q=11 r=3 w=5 status=OPTIMAL zeit=0.0s |S| 15 e 4 
+q=8 r=3 w=4 status=INFEASIBLE zeit=0.0s 
+q=5 r=4 w=2 status=INFEASIBLE zeit=0.0s 
+q=7 r=4 w=2 status=INFEASIBLE zeit=0.1s 
+q=7 r=4 w=3 status=INFEASIBLE zeit=0.1s 
+q=8 r=4 w=2 status=OPTIMAL zeit=0.2s |S| 72 e 8 
+q=8 r=4 w=3 status=OPTIMAL zeit=0.2s |S| 80 e 16 
+q=9 r=4 w=2 status=OPTIMAL zeit=4.6s |S| 88 e 7 
+q=9 r=4 w=3 status=INFEASIBLE zeit=4.7s 
+q=9 r=4 w=4 status=INFEASIBLE zeit=0.2s 
+q=11 r=4 w=4 status=INFEASIBLE zeit=100.7s 
+q=11 r=4 w=5 status=INFEASIBLE zeit=0.4s 
+q=7 r=5 w=2 status=INFEASIBLE zeit=2.3s 
+q=7 r=5 w=3 status=INFEASIBLE zeit=2.5s 
+q=8 r=5 w=2 status=INFEASIBLE zeit=23.2s 
+q=8 r=5 w=3 status=INFEASIBLE zeit=4.3s 
