@@ -228,3 +228,21 @@ Gegenlese: [`R3_TQ_GEGENLESE_KUGEL_CHATGPT.md`](R3_TQ_GEGENLESE_KUGEL_CHATGPT.md
 - **Abgrenzung (aus der Gegenlese, übernommen):** Entscheidend ist der Anteil am *Überschuss*, nicht an der Zahl der Schnitte; `e_G = O(1)` im Mittel reicht nicht.
 
 **Stand der Schubfach-Linie.** Bei festem `r` ist Z-T jetzt auf eine reine Konzentrationsfrage zurückgeführt (Nr. 173): Liegt in einem `T` im Fenster `s ~ Cb/q²` ein fester Anteil des Überschusses auf Schnitten mit `e_G ≥ εq`? Das ist eine Frage über `T`, nicht mehr über einzelne Überdeckungen, und damit ein anderer Angriffspunkt als die Kugel-Stabilität. Die Dreiecks-Designs (Nr. 177) bleiben für die punktweise Form bei wachsendem `r` relevant.
+
+## Nachtrag 41 – Kurzabnahme Dreiecks-Designs (Opus, #423), 15.12.2026
+
+Lieferung: [`R3_TQ_DREIECK_OPUS.md`](R3_TQ_DREIECK_OPUS.md), Code unter `scripts/fernziel/dreieck/`. Gelesen: §0 und §6 vollständig, Satz K′ Zeile für Zeile nachgerechnet; §1–5 nur in der Übersicht.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 178 | **Satz K′** (Flächenform): `s ≥ (q−1)b/(1 + (h + qφ_h)·q(q−1)/2)` für jedes `h ≥ 1`, unabhängig von `r`; `φ_h ≤ f_{h/q}`; Z-T ⇐ `φ_{εq}(T) → 0` gleichmäßig | C, von mir nachgerechnet | Herleitung nur aus B-Bausteinen: Paarschranke (P1), jede Fläche vom Typ `ij` liegt in genau `C(n−2,r−2)` `r`-Flachs, `Σ_G e_G = C(n,r)·s`, Folgerung K (Nr. 167). Kandidat für B nach Gegenlese |
+| 179 | Lemma D1–D3: exakte Dreiecks-Designs haben `u_F ∈ {1, w}`, `k ≤ 2`, `N_{≥2}/e = C(r,2)·w`, alle Typen schwer; 3-Flach-Bedingung `w ≤ (q−1)/2` (bisher Skizze) | C | nicht im Einzelnen geprüft; `w ≤ (q−1)/2` verbietet `N/e > rq` für `r ≥ 6` nicht |
+| 180 | Satz D3 (`r = 3`, `q` ungerade), Satz D4 (`r = 4`, `q = 2^h ≥ 8`, `N/e = 3q − 6`); Schranke aus 179 scharf | C + Nachzählung (Opus) | beide unter Satz M |
+| 181 | Kein exaktes Design für `r = 5` bei `q ∈ {5, 7, 8}`, damit keines für `r ≥ 5` dort; Vermutung A (Partnerbedingung im 4-Flach) bei `q = 8`, `w = 3`; Satz P: A ⇒ kein exaktes Design für `r ≥ 5`, `w ≥ 3` | Messung (CP-SAT ohne Zertifikat) / Vermutung / C bedingt | |
+| 182 | Robuste Form (`r = 6`, `q = 7, 8`): direkte Suche höchstens `0,72·rq`; Kostenmessung (`kosten.py`) verworfen | Messung | kein Beleg gegen Gegenmodelle |
+| 183 | Nachbarschaft: Jeder Schnitt durch eine Fläche mit `u_F = u` hat `e_G ≥ u − 1` in jedem Typ; die `q − 1` 3-Flachs durch `F` schneiden sich paarweise nur in `F`; schwere Schnitte treten gebündelt auf | C | |
+| 184 | Vermutung P (fehlender Partner an schwerer Fläche erzwingt `Ω(εq)` leichten Überschuss mit beschränkter Vielfachheit) ⇒ `φ_{εq} → 0` ⇒ Z-T | Skizze | |
+
+**Einordnung.** Die Dreiecks-Frage ist in exakter Form für `r ≥ 5` gemessen negativ, in robuster Form offen. Wichtiger ist Nr. 178: Die Schubfach-Linie fällt damit auf eine `r`-freie Frage über die 2-Flächen von `T` zusammen, nämlich ob `T` im Fenster `s ~ Cb/q²` einen festen Anteil seines Flächenüberschusses auf Flächen mit `u_F > εq` legen kann. Satz K′ ist eine kurze Folgerung aus Folgerung K und der Paarschranke. Er ist weniger ein neuer Gedanke als die richtige Form der Bruchstelle: Die Hierarchie in `r` trägt für diese Frage nichts bei, solange nur die Paarschranke benutzt wird.
+
+**Nächster Schritt.** (1) Gegenlese Nr. 178 (und D2) durch ChatGPT, klein. (2) Eigener Auftrag zur Flächenkonzentration `φ_{εq}(T)`: Vermutung P als ein möglicher Weg, nicht als Vorgabe.
