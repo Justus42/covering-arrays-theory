@@ -312,7 +312,7 @@ Gegenlese: [`R3_TQ_GEGENLESE_GLOBAL_CHATGPT.md`](R3_TQ_GEGENLESE_GLOBAL_CHATGPT.
 
 ## Nachtrag 47 – Kurzabnahme Bruen (Codex, #432), 15.12.2026; Schubfach-Linie geparkt
 
-Lieferung: [`R3_TQ_BRUEN_ASTRA.md`](R3_TQ_BRUEN_ASTRA.md), Skript `scripts/fernziel/bruen/check.py`. Beauftragt war Astra 6.3 (medium); die Codex-Sitzung meldet, dass sie die Modellwahl nicht einstellen konnte – welches Modell gerechnet hat, ist offen. Gelesen: Ergebnis, §1, §2 vollständig, Rest in der Übersicht.
+Lieferung: [`R3_TQ_BRUEN_ASTRA.md`](R3_TQ_BRUEN_ASTRA.md), Skript `scripts/fernziel/bruen/check.py`. Modell: Astra 6.3 (medium), von Justus in Codex manuell eingestellt (die Sitzung selbst kann die Wahl nicht ändern; Korrektur in Nachtrag 50). Gelesen: Ergebnis, §1, §2 vollständig, Rest in der Übersicht.
 
 | Nr. | Aussage | Belegart | Bemerkung |
 |---|---|---|---|
@@ -353,3 +353,28 @@ Lieferung: [`R3_TQ_KRITERIUM_B_NABEN_OPUS.md`](R3_TQ_KRITERIUM_B_NABEN_OPUS.md).
 **Einordnung.** Echter Fortschritt an einer Stelle: Die Naben sind kein grundsätzliches Hindernis mehr, sie lassen sich über den Spaltenwechsel erfassen (202, 203). Danach landet die Lochschnitt-Linie auf derselben offenen Frage wie Klasse (a) und Lemma R: schwere Flächen der Größe `√q ≲ L < q/2` (Korollar Z(a) erledigt `L² = o(q)`, Satz A′ volle Flächen). Auch die geparkte Schubfach-Linie scheiterte an Überschuss auf großen Flächen (Nr. 185). **Das Intervall `√q ≲ L < q/2` ist damit der gemeinsame Knoten mehrerer Linien** und das lohnendste nächste Ziel.
 
 **Nächster Schritt.** Gegenlese N1–N3 und N6 (Implikation) durch ChatGPT; parallel ein offener Forschungsauftrag zum Intervall `√q ≲ L < q/2`.
+
+## Nachtrag 50 – Kurzabnahme Mittelflächen (Codex, #439), 15.12.2026
+
+Lieferung: [`R3_TQ_MITTELFLAECHEN_ASTRA.md`](R3_TQ_MITTELFLAECHEN_ASTRA.md). Modell: Astra 6.3 (medium), von Justus in Codex manuell eingestellt (gilt ebenso für #432, Nachtrag 47 korrigiert). Die Lieferung lag zunächst nach dem Wortlaut des Auftrags unter `claude/…_FABLE.md`; ich habe sie in der Abnahme verschoben, die relativen Links angepasst und die Herkunftszeile korrigiert. Die von Codex angelegte Registerzeile „Satz MF“ (Belegart C) ist entfernt, weil THEOREMS nur B führt; der Verweis steht in der Bemerkung zu Korollar Z(a). Gelesen: Ergebnis, §1, §4.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 208 | **Satz MF:** In Klasse (a) (jede Fläche voll oder `≤ L` Punkte, `L < q/2`) gilt `d = Ω(q^{q−2}·max(q/L^{3/2}, q^{3/4}/(L·M^{1/4})))` (`M` = Punkte je Koordinatengerade); Lemma Z für `L = o(q^{2/3})` | C (Handbeweis) | erweitert Korollar Z(a) (`L = o(√q)`, B); Idee: Last jeder Geraden auf die vollen Flächen durch sie verteilen, viele volle Flächen erzwingen Punkte auf den Querschnitten der anderen Richtung |
+| 209 | Geradeneinfach (`M` beschränkt): Lemma Z für `ML⁴ = o(q³)`, insbesondere `L = o(q^{3/4})` | C | |
+| 210 | Grenze der Abschätzung bei `L ≈ q^{2/3}` | Skizze | kein Realisierbarkeitsbeleg |
+
+**Einordnung.** Erstmals ist ein Stück des gemeinsamen Knotens `√q ≲ L < q/2` geschlossen, wenn sich der Handbeweis hält: Klasse (a) offen nur noch ab `q^{2/3}` (geradeneinfach ab `q^{3/4}`). Gegenlese durch ChatGPT als Nächstes. Nicht übertragbar sind die Voraussetzungen (jede parallele Schicht, beide Permutationen) auf Kernmengen im Lochschnitt (§4).
+
+## Nachtrag 51 – Gegenlese Kriterium B mit Naben (ChatGPT), 15.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_NABEN_CHATGPT.md`](R3_TQ_GEGENLESE_NABEN_CHATGPT.md). Korrekturen als Kasten am Anfang der Lieferung eingetragen.
+
+- **Nr. 202 → B** mit Textkorrektur: Mittelwertschranke `≤ 2C + o(1)` Spalten, keine Konzentration.
+- **Nr. 203 → B**, punktweise verstärkt: `a(x) ≤ 2e(x)`, jede Zeile der Ausnahmemenge liegt in mehr als `θ(q+2)/4` Überschussflächen.
+- **Nr. 206 → B** in präzisierter Fassung (zulässige Farbe unter den verborgenen Farben).
+- **Nr. 211 (neu, C):** Mit der vollen Definition von `𝓡` liegt bei Verletzung von `F_M` mindestens die Hälfte der Masse auf Kernflächen mit Besetzung `≥ μq/(33C)` – lineare statt Quadratwurzelschwelle (Herleitung der Gegenlese, ungeprüft).
+
+**Korrektur meiner Einordnung in Nachtrag 49.** (1) „Die Naben sind kein grundsätzliches Hindernis mehr“ war zu stark: Der Nabenzweig aus Nr. 203 ist eine eigenständige Alternative, deren Ausschluss offen ist – nur ist er jetzt quantitativ gefasst. (2) Schwere Kernflächen sind notwendig, nicht hinreichend für das Scheitern; Korollar Z(a) gilt für echte Arrays der Klasse (a), nicht direkt für Kernmengen. Offen in der Lochschnitt-Linie: Nabenzweig ausschließen, Kernmasse auf zulässige verborgene Farben bringen, Kernflächen linearer Größe ausschließen.
+
+**Folge für den Knoten.** Nach Nr. 211 braucht die Lochschnitt-Linie nur Flächen der Größe `Ω(q)`, nicht das ganze Intervall ab `√q`. Mit Satz MF (falls B) verengt sich die Lücke in Klasse (a) von unten auf `q^{2/3} ≲ L`. Beide Linien treffen sich damit bei Flächen linearer Größe – dort liegt auch Lemma R.
