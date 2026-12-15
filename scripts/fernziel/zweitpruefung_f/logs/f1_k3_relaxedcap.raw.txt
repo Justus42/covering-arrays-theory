@@ -1,0 +1,1 @@
+SUMMARY k=3 qmax=100000 window_pairs_before_divisibility=833166684 survivors=0 method_mismatch_q<2000=0

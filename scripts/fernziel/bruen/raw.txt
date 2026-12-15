@@ -1,0 +1,19 @@
+q 4
+Baer s 24 essential 88 / 88 hist [(1, 520), (3, 120)] mean 3 h 2 phi 1 M 0 p 1
+Baer+A s 46 essential 88 / 110 hist [(1, 376), (2, 101), (3, 130), (4, 33)] mean 689/230 h 3 phi 99/460 M 30/43 p 47/99
+Baer+triples s 42 essential 88 / 106 hist [(1, 387), (2, 107), (3, 125), (4, 21)] mean 304/105 h 3 phi 3/20 M 1/2 p 32/63
+m 6 loss 3/4 bound 3/4 lower_M 3/64
+q 5
+T_q5_s292 s 292 essential 917 / 917 hist [(1, 6119), (2, 2432), (3, 668), (4, 12), (5, 144)] mean 2974/1095 h 2 phi 487/1095 M 281/134 p 2059/3896
+plant removed 7 repairs 36
+plant s 325 essential 950 / 950 hist [(1, 5806), (2, 2582), (3, 813), (4, 29), (5, 145)] mean 886/325 h 2 phi 2293/4875 M 535/273 p 5495/9172
+T_q5_s292+A s 467 essential 901 / 1092 hist [(1, 4976), (2, 2762), (3, 1113), (4, 79), (5, 445)] mean 1470/467 h 4 phi 356/1401 M 494/467 p 39/89
+T_q5_s292_z6 s 292 essential 917 / 917 hist [(1, 6291), (2, 2076), (3, 864), (5, 144)] mean 1018/365 h 2 phi 192/365 M 148/61 p 13/24
+plant removed 9 repairs 40
+plant s 327 essential 952 / 952 hist [(1, 5905), (2, 2364), (3, 923), (4, 37), (5, 146)] mean 2726/981 h 2 phi 847/1635 M 1131/506 p 12263/20328
+T_q5_s292_z6+A s 480 essential 908 / 1105 hist [(1, 4967), (2, 2640), (3, 1196), (4, 120), (5, 452)] mean 2867/900 h 4 phi 113/450 M 127/120 p 797/1808
+cross s 500 essential 1125 / 1125 hist [(1, 6000), (2, 2000), (5, 1375)] mean 21/5 h 2 phi 11/15 M 5/2 p 17/22
+T_q5_s292+triples s 501 essential 906 / 1126 hist [(1, 4711), (2, 2909), (3, 1145), (4, 124), (5, 486)] mean 23896/7515 h 4 phi 216/835 M 526/493 p 1843/3888
+m 12 loss 24/125 bound 292/375 lower_M 303/925
+T_q5_s292_z6+triples s 515 essential 904 / 1140 hist [(1, 4763), (2, 2691), (3, 1225), (4, 200), (5, 496)] mean 25052/7725 h 4 phi 1984/7725 M 546/515 p 1817/3968
+m 12 loss 0 bound 292/375 lower_M 15/37

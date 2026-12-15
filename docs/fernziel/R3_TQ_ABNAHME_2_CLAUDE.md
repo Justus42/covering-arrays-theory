@@ -309,3 +309,30 @@ Gegenlese: [`R3_TQ_GEGENLESE_GLOBAL_CHATGPT.md`](R3_TQ_GEGENLESE_GLOBAL_CHATGPT.
 - **Nr. 192 (G1) und Nr. 193 (F1) → B.** F1 für ungerade `q` ergänzt (disjunkte Platzierung, explizites `P` für `q = 3`); damit rein analytisch belegt.
 - **Nr. 196 (G3) → B**, Induktionsschritt (Cliquentransport) präzisiert. G4 bleibt C.
 - Korrekturen als Kasten am Anfang der Lieferung eingetragen; Registerzeile Nr. 187 angepasst.
+
+## Nachtrag 47 – Kurzabnahme Bruen (Codex, #432), 15.12.2026; Schubfach-Linie geparkt
+
+Lieferung: [`R3_TQ_BRUEN_ASTRA.md`](R3_TQ_BRUEN_ASTRA.md), Skript `scripts/fernziel/bruen/check.py`. Beauftragt war Astra 6.3 (medium); die Codex-Sitzung meldet, dass sie die Modellwahl nicht einstellen konnte – welches Modell gerechnet hat, ist offen. Gelesen: Ergebnis, §1, §2 vollständig, Rest in der Übersicht.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 198 | §1: Für `q ≥ 5` und jede Fläche `F` gibt es aus `T` eine inklusionsminimale Überdeckung `U ⊇ F` mit `\|U\| ≤ \|T\| + q + N·q(q−1)` (bei freier Wahl von `F`: `N(q−1)(1 + s/b)`); eine volle Fläche kostet also `O(q³)`, auf der Skala `b/q²` nichts. Folge: „im Fenster hat jedes inklusionsminimale `T` auf jeder Fläche einen fehlenden Punkt“ ist gleichwertig zu Z-T | C | Beweisidee (private Flächen, Verbotsmenge ohne ganze Fläche) plausibel, nicht im Detail geprüft |
+| 199 | §2: Schichtsatz – Zufügen von `m` vollen Schichten gibt gleichzeitig hohe Vielfachheit `M ≥ (1/4 − o(1))q`, hohes `ū/q` und hohen Partneranteil `p`. Folge: (P1) für ein festes Fenster ist gleichwertig zu Z-T; (P1), (P2) als allgemeine Aussagen sind falsch, sogar zugleich bei `s = o(b)` ohne Translationssymmetrie | C | widerlegt (P1)/(P2) aus Nr. 189 als Hilfsaussagen; kein Beispiel im Fenster |
+| 200 | §3–4: Ohne Dichtebedingung scheitern (P1), (P2) auch für inklusionsminimale Überdeckungen (dort `s/b → 1`) | C | |
+| 201 | **Restfrage:** Schranke für `ū` unter gleichzeitiger Inklusionsminimalität und `s = o(b)`; Bruen für *kleinste* `T` (§1 erlaubt Mehrkosten) | offen | |
+
+**Einordnung.** Saubere, kurze Lieferung; sie bestätigt das Muster der letzten Runden: Jede lokale Hilfsaussage ist entweder falsch oder im Fenster schon gleichwertig zu Z-T. Das ist der Anlass, die Linie bewusst zu parken.
+
+**Entscheidung: `TQ-SCHUBFACH` geparkt** (ANSAETZE, STATUS). Bilanz der Linie (B): Stufe 3 gibt `s ≥ (3 − o(1))b/q²` für jede lateinische Hülle (Nr. 144), Z-T ⇔ `ρ_{q+1}(q) = o(q⁴)` (Nr. 146), Satz M (Nr. 171), Satz K′ (Nr. 178), Lemma U und die Einordnung als Umformulierung von Z-T (Nr. 185, 186), Satz S und Quotienten (Nr. 187, 191), Kegelschranken der kurzen Hülle (Nr. 193), G3 (Nr. 196). Struktur eines möglichen Gegenbeispiels: Überschuss überwiegend auf Flächen der Größe `Θ(q)`, wenig Symmetrie, nicht periodisch bis Rang 7. Wiederaufnahme nur mit einer globalen Idee (Nr. 197, 201). Gegenlese von Nr. 198–200 nur bei Wiederaufnahme.
+
+## Nachtrag 48 – Zweitprüfung F1, F3, F4-A (Claude Code, #435), 15.12.2026
+
+Lieferung: [`R3_TQ_ZWEITPRUEFUNG_F_SONNET.md`](R3_TQ_ZWEITPRUEFUNG_F_SONNET.md). Beauftragt war Sonnet; die Sitzung lief laut Bericht auf Opus (Dateiname bleibt, Modellangabe hier maßgeblich). Gelesen: Ergebnistabelle, Kodierungsbeschreibungen, Kontrollen.
+
+- **F1 → B** (Rechnung): eigener Algorithmus (direkte `m`-Schleife statt Teileraufzählung), Gegenrechnung in Python; `k = 3` leer bis `q = 10⁵` auch unter der schwächeren Grenze `2m ≤ q+1`, `k = 4…8` dieselben 10 Paare. Nicht neu geprüft: die Notwendigkeit der vier Bedingungen (Beweisarbeit, bisherige Gegenlese).
+- **F3 → B:** `H′_min = 6` (`q = 3`), `24` (`q = 4`); eigene Kodierung (Paritätsform), UNSAT mit DRAT, drat-trim `VERIFIED`.
+- **F4-A → B:** `N = 33` nichtleer (zehn Zeugen, alle Profil W2), `N = 34, 35` UNSAT mit DRAT `VERIFIED`, auch ohne Symmetriebrechung; zusätzlich `N = 27…32` UNSAT. Nicht neu geprüft: dass die robuste Klasse die drei Regeln erfüllt (Fables Argument).
+- Kontrollen überzeugend: ChatGPT-Zeugen in der eigenen Kodierung SAT, gestörte Zeugen abgelehnt, halbierter bzw. falscher Beweis `NOT VERIFIED`. DRAT-Beweise (19–137 MB) nur als SHA-256 abgelegt.
+- Quellenhinweis: Fables Frage (b) nennt ein `CA(33; 3, 5, 3)` aus ca-tools, das es dort nicht gibt; geprüft wurden alle sechs Projektionen des `CA(33; 3, 6, 3)`.
+
+Damit sind alle B-r-Einträge der Teilpermutations-Linie von einer zweiten Modellfamilie bestätigt.

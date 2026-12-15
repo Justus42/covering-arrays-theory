@@ -1,0 +1,3 @@
+s UNSATISFIABLE
+c process-time:                             6s               6.18 seconds
+c exit 20

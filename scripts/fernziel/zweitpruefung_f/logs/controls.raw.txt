@@ -1,0 +1,12 @@
+F3 ChatGPT witness q=3 check (True, True, [6, 6, 6, 6], {0: 45, 2: 36})
+  forced into own CNF (cap=H'): kissat exit 10 (10=SAT expected)
+  negative: one line removed -> (False, True) (Q1 False expected)
+F3 ChatGPT witness q=4 check (True, True, [24, 24, 24, 24, 24], {0: 784, 2: 240})
+  forced into own CNF (cap=H'): kissat exit 10 (10=SAT expected)
+  negative: one line removed -> (False, True) (Q1 False expected)
+F4-A W1 forced into own N=33 CNF (no symmetry unit): kissat exit 10 (10 expected)
+  negative: add point (0, 0, 0, 0, 1) -> in_class False line_viol 1 cell_viol 12
+  negative: drop point -> in_class False holes 10
+F4-A W2 forced into own N=33 CNF (no symmetry unit): kissat exit 10 (10 expected)
+  negative: add point (0, 0, 0, 0, 0) -> in_class False line_viol 2 cell_viol 9
+  negative: drop point -> in_class False holes 10
