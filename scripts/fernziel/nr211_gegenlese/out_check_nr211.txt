@@ -1,0 +1,8 @@
+(1) ok, u,v <= 300; Gleichheit genau bei min(u,v)=0 oder max(u,v)<=1
+(2) ok
+(3) ok; (4) ok: Schwelle q >= 32 scharf, 32*(1+1/31) = 33.03225806451613
+(5) ok, q < 120
+(6) q=32 mu=1/2 C=1: L=0.485, Masse kleine Fl. max 0.000 <= L*E=8.000 <= mu q/2=8.000
+(6) q=100 mu=1/4 C=2: L=0.379, Masse kleine Fl. max 0.000 <= L*E=12.242 <= mu q/2=12.500
+(6) q=1000 mu=1/2 C=5: L=3.030, Masse kleine Fl. max 240.240 <= L*E=242.667 <= mu q/2=250.000
+ALLE PRUEFUNGEN BESTANDEN
