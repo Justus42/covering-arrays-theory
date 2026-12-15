@@ -282,3 +282,21 @@ Gegenlese: [`R3_TQ_GEGENLESE_KONZENTRATION_CHATGPT.md`](R3_TQ_GEGENLESE_KONZENTR
 - **Nr. 187 (Satz S, Quotienten) → B.** „Flächenfrei“ heißt: triviale Stabilisatoren der Flächen; für Quotienten bewiesen. Korrekturen eingetragen: in S1 Ungleichung statt Gleichheit; `c = 3` verschärft auf `σ(σ+1) ≥ 2q`.
 - **Nr. 189 (Vermutung P widerlegt) → B**, für jede Primzahlpotenz `q ≥ 4`; Nr. 184 damit widerlegt.
 - Nr. 188 (Lemma V) und (P1), (P2) waren nicht Gegenstand; bleiben C bzw. offen.
+
+## Nachtrag 45 – Kurzabnahme Global (Fable, #429), 15.12.2026
+
+Lieferung: [`claude/R3_TQ_GLOBAL_FABLE.md`](claude/R3_TQ_GLOBAL_FABLE.md). Gelesen: §0 mit Aussagetabelle; Einordnung E1 gegen die Registerzeilen Nr. 61, 71, 96 abgeglichen.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 191 | **Einordnung E1/E2:** Quotientenmodell der Dimension `c` = periodische Menge vom Rang `c + 1` der Z-T-Linie. Damit sind Quotienten mit `c ≤ 6` durch Nr. 61, 71, 96 (B) schon aus dem Fenster ausgeschlossen; kleinste offene Klasse `c = 7`. Für `c = 3` ist Nr. 61 (`σ ≥ √(q(q−1))`) stärker als Satz S | C (Abgleich), Inhalt B | korrigiert „`c = 4` offen“ in Nachtrag 43 und in der Registerzeile Nr. 187 (dort jetzt geändert) |
+| 192 | Kegelkriterium (G1) in jedem Rang; Flächenprofil des Kegels = Schnittprofil der Basis (G2); Baer-Kegel zweiwertig | C (+ Messung) | |
+| 193 | Kurze Hülle, Rang 4: `s ≤ (q−1)√q·b/q²` (`q` Quadrat, Baer), `s ≤ (q²−1)b/(2q²)` (`q` ungerade); bisher nur `s ≤ (1 − 1/q)b` (Nr. 69) | C + Messung (`q ≤ 27`) | Bauidee B (Bau Korang 4) |
+| 194 | Messwerte aus Konzentration §4 sind genau die Kegelwerte `(q−1)(β(q) − q − 1)`; `q = 9`: `m = 70` war nicht auskonvergiert (Baer-Kegel: 24) | Messung | korrigiert Nr. 190 für `q = 9` |
+| 195 | Kegelklasse voller Rang: `q = 5`: `s = 292` (auch `Z_6`-symmetrisch), Stand `99 ≤ s_min(5) ≤ 292`; `q = 4`: Kegeloptimum `s = 24` (Stand `19 ≤ s_min ≤ 24` unverändert) | Messung, dreifach geprüft (eigenes Skript, beide Verifier) | `σ = 11,68`, kein Signal gegen Lemma Z |
+| 196 | Lemma G3: keine Überdeckung `T ≠ L` mit `u_F ∈ {1, q}` für alle `F`; Satz G4: Taubenschlag als Operatoridentität, `T` durch Flächenzahlen bestimmt | C | geben bisher keine Schranke |
+| 197 | **Offene Stelle:** Lemma U ist im Kegelfall die Standardgleichung der Blockiermengen; Bruens Beweis braucht zusätzlich `u_max ≤ e + 1`. Ein Gegenstück für beliebige `T` fehlt; lokale Argumente können es nicht liefern (Skizze §3.2) | Skizze | präziseste Formulierung der Lücke bisher |
+
+**Einordnung.** Fable hat Z-T nicht entschieden und das klar gesagt. Der Ertrag ist Aufräumarbeit mit Gewicht: Die Schubfach-Linie war für Quotienten hinter dem Stand der alten Z-T-Linie zurück (Nr. 191; das hätte in Nachtrag 43 und in den Gegenlesen auffallen müssen, auch mir), und die Messwerte der Konzentrationsrunde sind bekannte Kegel. Neu sind die Rang-4-Schranken der kurzen Hülle (193) und `s_min(5) ≤ 292` (195). Die Lücke ist jetzt als Blockiermengen-Frage formuliert (197): ein Analogon zu `u_max ≤ e + 1` für nicht-periodische `T`.
+
+**Lehre für die Aufträge:** Vor neuen Quotienten- oder Periodizitätsaussagen das Register der alten Z-T-Linie (Nr. 60–98, Korang-Leiter) abgleichen lassen.

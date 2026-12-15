@@ -1,0 +1,5 @@
+q=3 art=dreieck |B|=6 |D(P)|=6 |C|=13 m=4 sigma=4 s/b=0.4444 geprueft=ja sha256(P,C)=ef0993dde9f29a73
+  u-Profil der D-Geraden (u: Anzahl): {1: 38, 2: 8, 3: 8}
+P [(0, 0, 0), (0, 1, 1), (1, 1, 2), (2, 2, 0)]
+B [(0, 0, 1), (0, 1, 0), (0, 1, 2), (1, 0, 0), (1, 0, 2), (1, 2, 0)]
+  gehoben: |T|=13 b=9 s=4 2-Flaechen=54 alle getroffen
