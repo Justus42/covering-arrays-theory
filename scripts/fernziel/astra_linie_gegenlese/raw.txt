@@ -1,0 +1,52 @@
+232 q4-CA328: q=4 |S|=328 M=3 R=1080 Jd=1080 max Zeilenlast=21/2 max(ij disj kl)=92/15 LHS(1)=0 Bloecke>0=0 RHS(1)=38880 scharf=25920 Sum v=1977 Masse>2X=0 Anteil=0.0000 Schranke Anteil=6.5554
+232 q4-CA328-stoer0: q=4 |S|=374 M=3 R=1770 Jd=1770 max Zeilenlast=34/3 max(ij disj kl)=13/2 LHS(1)=0 Bloecke>0=0 RHS(1)=63720 scharf=42480 Sum v=2588 Masse>2X=0 Anteil=0.0000 Schranke Anteil=8.2071
+232 q4-CA328-stoer1: q=4 |S|=381 M=3 R=1875 Jd=1875 max Zeilenlast=59/5 max(ij disj kl)=83/12 LHS(1)=0 Bloecke>0=0 RHS(1)=67500 scharf=45000 Sum v=2716 Masse>2X=0 Anteil=0.0000 Schranke Anteil=8.2842
+232 q4-greedy: q=4 |S|=531 M=3 R=4125 Jd=4125 max Zeilenlast=749/60 max(ij disj kl)=107/15 LHS(1)=0 Bloecke>0=0 RHS(1)=148500 scharf=99000 Sum v=4799 Masse>2X=0 Anteil=0.0000 Schranke Anteil=10.3146
+232 q3-lin-achsen: q=3 |S|=45 M=1 R=180 Jd=180 max Zeilenlast=20/3 max(ij disj kl)=10/3 LHS(1)=0 Bloecke>0=0 RHS(1)=3600 scharf=2160 Sum v=288 Masse>2X=0 Anteil=0.0000 Schranke Anteil=8.3333
+232 q3-lin+eins: q=3 |S|=90 M=2 R=630 Jd=630 max Zeilenlast=111/20 max(ij disj kl)=77/30 LHS(1)=144/5 Bloecke>0=27 RHS(1)=12600 scharf=7560 Sum v=342 Masse>2X=0 Anteil=0.0000 Schranke Anteil=24.5614
+232 q5-lin-diag: q=5 |S|=7500 M=1 R=91875 Jd=91875 max Zeilenlast=102/5 max(ij disj kl)=203/15 LHS(1)=0 Bloecke>0=0 RHS(1)=5145000 scharf=3675000 Sum v=147500 Masse>2X=0 Anteil=0.0000 Schranke Anteil=6.9763
+232 q5-lin-M: q=5 |S|=7500 M=5 R=91875 Jd=91875 max Zeilenlast=1049/60 max(ij disj kl)=409/30 LHS(1)=0 Bloecke>0=0 RHS(1)=5145000 scharf=3675000 Sum v=117500 Masse>2X=0 Anteil=0.0000 Schranke Anteil=8.7574
+232 q5-lin-diag-stoer: q=5 |S|=6198 M=2 R=64533 Jd=64533 max Zeilenlast=403/20 max(ij disj kl)=163/12 LHS(1)=0 Bloecke>0=0 RHS(1)=3613848 scharf=2581320 Sum v=110850 Masse>2X=0 Anteil=0.0000 Schranke Anteil=6.5202
+232 q4-dichter-block: q=4 |S|=523 M=4 R=4005 Jd=4005 max Zeilenlast=751/60 max(ij disj kl)=29/4 LHS(1)=0 Bloecke>0=0 RHS(1)=144180 scharf=96120 Sum v=4752 Masse>2X=0 Anteil=0.0000 Schranke Anteil=10.1136
+232 q5-dichter-block: q=5 |S|=7219 M=4 R=85974 Jd=85974 max Zeilenlast=1199/60 max(ij disj kl)=77/6 LHS(1)=5234/105 Bloecke>0=6 RHS(1)=4814544 scharf=3438960 Sum v=107475 Masse>2X=0 Anteil=0.0000 Schranke Anteil=8.9594
+229 q4-CA328 h=1 s=3 Z=99: |H|=240 Tripel=108 Geraden=66 max r=1 max N_g=2 max je(g,x)=2 (2): 792 <= 792 <= 6480 (Positionen mit t>1+r: 360) Sum ur=2244 harm=90.00
+229 q4-CA328 h=2 s=3 Z=99: |H|=438 Tripel=1164 Geraden=930 max r=1 max N_g=2 max je(g,x)=2 (2): 792 <= 792 <= 6480 (Positionen mit t>1+r: 360) Sum ur=2244 harm=858.00
+229 q4-CA328 h=2 s=2 Z=2: |H|=438 Tripel=1164 Geraden=930 max r=1 max N_g=2 max je(g,x)=2 (2): 792 <= 792 <= 4320 (Positionen mit t>1+r: 360) Sum ur=2244 harm=858.00
+229 q4-CA328 h=3 s=4 Z=3: |H|=3840 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 1722 <= 1722 <= 8640 (Positionen mit t>1+r: 1194) Sum ur=1500 harm=27798.00
+229 q4-CA328-stoer0 h=1 s=3 Z=99: |H|=263 Tripel=138 Geraden=101 max r=1 max N_g=4 max je(g,x)=4 (2): 2657 <= 2762 <= 10620 (Positionen mit t>1+r: 1798) Sum ur=2236 harm=104.00
+229 q4-CA328-stoer0 h=2 s=3 Z=99: |H|=862 Tripel=1790 Geraden=1085 max r=1 max N_g=6 max je(g,x)=4 (2): 2657 <= 2762 <= 10620 (Positionen mit t>1+r: 1798) Sum ur=2236 harm=2268.00
+229 q4-CA328-stoer0 h=2 s=2 Z=2: |H|=862 Tripel=1581 Geraden=992 max r=3 max N_g=5 max je(g,x)=4 (2): 1857 <= 2152 <= 7080 (Positionen mit t>1+r: 1342) Sum ur=2746 harm=2268.00
+229 q4-CA328-stoer0 h=3 s=4 Z=3: |H|=3840 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 3931 <= 3952 <= 14160 (Positionen mit t>1+r: 2723) Sum ur=1420 harm=26257.50
+229 q4-CA328-stoer1 h=1 s=3 Z=99: |H|=270 Tripel=159 Geraden=127 max r=1 max N_g=4 max je(g,x)=4 (2): 3212 <= 3336 <= 11250 (Positionen mit t>1+r: 2105) Sum ur=2158 harm=120.00
+229 q4-CA328-stoer1 h=2 s=3 Z=99: |H|=959 Tripel=1918 Geraden=1144 max r=2 max N_g=5 max je(g,x)=4 (2): 3212 <= 3336 <= 11250 (Positionen mit t>1+r: 2105) Sum ur=2158 harm=2622.08
+229 q4-CA328-stoer1 h=2 s=2 Z=2: |H|=959 Tripel=1558 Geraden=975 max r=3 max N_g=5 max je(g,x)=4 (2): 2112 <= 2480 <= 7500 (Positionen mit t>1+r: 1486) Sum ur=2806 harm=2622.08
+229 q4-CA328-stoer1 h=3 s=4 Z=3: |H|=3840 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 4379 <= 4400 <= 15000 (Positionen mit t>1+r: 2946) Sum ur=1390 harm=25839.75
+229 q4-greedy h=1 s=3 Z=99: |H|=571 Tripel=500 Geraden=436 max r=2 max N_g=3 max je(g,x)=3 (2): 9538 <= 10678 <= 24750 (Positionen mit t>1+r: 5925) Sum ur=2778 harm=422.75
+229 q4-greedy h=2 s=3 Z=99: |H|=2212 Tripel=552 Geraden=465 max r=3 max N_g=4 max je(g,x)=3 (2): 9538 <= 10678 <= 24750 (Positionen mit t>1+r: 5925) Sum ur=2778 harm=5874.67
+229 q4-greedy h=2 s=2 Z=2: |H|=2212 Tripel=104 Geraden=96 max r=3 max N_g=2 max je(g,x)=2 (2): 1985 <= 4160 <= 16500 (Positionen mit t>1+r: 1635) Sum ur=7998 harm=5874.67
+229 q4-greedy h=3 s=4 Z=3: |H|=3840 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 13807 <= 13952 <= 33000 (Positionen mit t>1+r: 7430) Sum ur=514 harm=19200.50
+229 q3-lin-achsen h=1 s=2 Z=99: |H|=135 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 360 <= 360 <= 720 (Positionen mit t>1+r: 288) Sum ur=270 harm=0.00
+229 q3-lin-achsen h=1 s=3 Z=2: |H|=135 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 900 <= 900 <= 1080 (Positionen mit t>1+r: 450) Sum ur=0 harm=0.00
+229 q3-lin+eins h=1 s=2 Z=99: |H|=198 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 108 <= 108 <= 2520 (Positionen mit t>1+r: 108) Sum ur=1404 harm=42.00
+229 q3-lin+eins h=1 s=3 Z=2: |H|=198 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 288 <= 324 <= 3780 (Positionen mit t>1+r: 216) Sum ur=1188 harm=42.00
+229 q5-lin-diag h=1 s=2 Z=99: |H|=6250 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 31875 <= 110000 <= 367500 (Positionen mit t>1+r: 25625) Sum ur=182500 harm=0.00
+229 q5-lin-diag h=2 s=3 Z=99: |H|=26875 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 346250 <= 357500 <= 551250 (Positionen mit t>1+r: 178750) Sum ur=58750 harm=41250.00
+229 q5-lin-diag h=2 s=4 Z=3: |H|=26875 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 402500 <= 402500 <= 735000 (Positionen mit t>1+r: 191250) Sum ur=43750 harm=41250.00
+229 q5-lin-diag h=3 s=4 Z=99: |H|=54375 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 402500 <= 402500 <= 735000 (Positionen mit t>1+r: 191250) Sum ur=43750 harm=206250.00
+229 q5-lin-M h=1 s=2 Z=99: |H|=4375 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 40625 <= 112500 <= 367500 (Positionen mit t>1+r: 34375) Sum ur=141250 harm=0.00
+229 q5-lin-M h=2 s=3 Z=99: |H|=14375 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 178125 <= 232500 <= 551250 (Positionen mit t>1+r: 116250) Sum ur=81250 harm=50000.00
+229 q5-lin-M h=2 s=4 Z=3: |H|=14375 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 178125 <= 232500 <= 735000 (Positionen mit t>1+r: 116250) Sum ur=81250 harm=50000.00
+229 q5-lin-M h=3 s=4 Z=99: |H|=42500 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 178125 <= 232500 <= 735000 (Positionen mit t>1+r: 116250) Sum ur=81250 harm=366250.00
+229 q5-lin-diag-stoer h=1 s=2 Z=99: |H|=4554 Tripel=34 Geraden=27 max r=3 max N_g=3 max je(g,x)=3 (2): 43038 <= 96492 <= 258132 (Positionen mit t>1+r: 35606) Sum ur=114280 harm=45.00
+229 q5-lin-diag-stoer h=2 s=3 Z=99: |H|=16684 Tripel=10711 Geraden=9154 max r=3 max N_g=5 max je(g,x)=4 (2): 227694 <= 241948 <= 387198 (Positionen mit t>1+r: 133693) Sum ur=41272 harm=24483.92
+229 q5-lin-diag-stoer h=2 s=4 Z=3: |H|=16684 Tripel=10628 Geraden=9080 max r=3 max N_g=5 max je(g,x)=4 (2): 298789 <= 298818 <= 516264 (Positionen mit t>1+r: 154746) Sum ur=22152 harm=24483.92
+229 q5-lin-diag-stoer h=3 s=4 Z=99: |H|=40895 Tripel=839 Geraden=827 max r=3 max N_g=2 max je(g,x)=2 (2): 298789 <= 298818 <= 516264 (Positionen mit t>1+r: 154746) Sum ur=22152 harm=170064.15
+229 q4-dichter-block h=1 s=3 Z=99: |H|=541 Tripel=501 Geraden=435 max r=3 max N_g=4 max je(g,x)=4 (2): 9858 <= 10838 <= 24030 (Positionen mit t>1+r: 6058) Sum ur=2422 harm=398.25
+229 q4-dichter-block h=2 s=3 Z=99: |H|=2212 Tripel=588 Geraden=502 max r=3 max N_g=3 max je(g,x)=2 (2): 9858 <= 10838 <= 24030 (Positionen mit t>1+r: 6058) Sum ur=2422 harm=6019.92
+229 q4-dichter-block h=2 s=2 Z=2: |H|=2212 Tripel=110 Geraden=102 max r=3 max N_g=3 max je(g,x)=2 (2): 2337 <= 4484 <= 16020 (Positionen mit t>1+r: 1852) Sum ur=7480 harm=6019.92
+229 q4-dichter-block h=3 s=4 Z=3: |H|=3840 Tripel=0 Geraden=0 max r=0 max N_g=0 max je(g,x)=0 (2): 13489 <= 13680 <= 32040 (Positionen mit t>1+r: 7304) Sum ur=582 harm=19283.25
+229 q5-dichter-block h=1 s=2 Z=99: |H|=2336 Tripel=1178 Geraden=1138 max r=4 max N_g=3 max je(g,x)=3 (2): 15921 <= 68320 <= 343896 (Positionen mit t>1+r: 13483) Sum ur=180408 harm=1802.45
+229 q5-dichter-block h=2 s=3 Z=99: |H|=15798 Tripel=27751 Geraden=19247 max r=4 max N_g=8 max je(g,x)=6 (2): 145167 <= 202568 <= 515844 (Positionen mit t>1+r: 93303) Sum ur=83754 harm=47370.87
+229 q5-dichter-block h=2 s=4 Z=3: |H|=15798 Tripel=32020 Geraden=21376 max r=4 max N_g=10 max je(g,x)=6 (2): 286764 <= 303798 <= 687792 (Positionen mit t>1+r: 148931) Sum ur=25818 harm=47370.87
+229 q5-dichter-block h=3 s=4 Z=99: |H|=42540 Tripel=2862 Geraden=2665 max r=3 max N_g=4 max je(g,x)=2 (2): 286764 <= 303798 <= 687792 (Positionen mit t>1+r: 148931) Sum ur=25818 harm=261228.50
+ALL CHECKS PASSED

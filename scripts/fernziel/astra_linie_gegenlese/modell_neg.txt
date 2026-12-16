@@ -1,0 +1,13 @@
+T1 p=3: q=27 h=9 E=295 D,K/P=1404 K,K/P=78 gleich/P=720 normiert=2,488136 = Lieferung
+T1 p=7: q=343 h=49 E=55931 D,K/P=695604 K,K/P=7182 gleich/P=343392 normiert=2,672114 = Lieferung
+T1 p=11: q=1331 h=121 E=866559 D,K/P=17595820 K,K/P=73150 gleich/P=8741040 normiert=2,770625 = Lieferung
+T1 p=19: q=6859 h=361 E=23341463 D,K/P=844727004 K,K/P=1172718 gleich/P=421330320 normiert=2,857418 = Lieferung
+T2-T5 p=3 q=27 n=26 K=[2, 6, 14]: Wuerfel 60 ok; Paare verschiedener Steigung 292, max Platzpunkt 0 (<= n/2 = 13), max ausserhalb 52 (<= np = 78), min Rechteckpaare 240 (0.822 aller Paare); r = p-1; max t(x) = 7 (<= p + 4)
+T2-T5 p=7 q=343 n=338 K=[2, 56, 165, 174, 187, 225, 319]: Wuerfel 12 ok; Paare verschiedener Steigung 55926, max Platzpunkt 0 (<= n/2 = 169), max ausserhalb 2509 (<= np = 2366), min Rechteckpaare 53417 (0.955 aller Paare); r = p-1; max t(x) = 15 (<= p + 8)
+T6 p=3 q=27: log_q P / q = 0.6667, log_q mu / q = 0.8239, log_q(mu / Tests) = 17.9, log_q(mu / P) = 4.2
+T6 p=7 q=343: log_q P / q = 0.6706, log_q mu / q = 0.9771, log_q(mu / Tests) = 327.7, log_q(mu / P) = 105.1
+T6 p=11 q=1331: log_q P / q = 0.6687, log_q mu / q = 0.9918, log_q(mu / Tests) = 1309.6, log_q(mu / P) = 430.1
+T6 p=19 q=6859: log_q P / q = 0.6674, log_q mu / q = 0.9975, log_q(mu / Tests) = 6825.7, log_q(mu / P) = 2264.1
+T6 p=23 q=12167: log_q P / q = 0.6672, log_q mu / q = 0.9984, log_q(mu / Tests) = 12127.7, log_q(mu / P) = 4029.2
+T6 p=31 q=29791: log_q P / q = 0.6670, log_q mu / q = 0.9991, log_q(mu / Tests) = 29739.9, log_q(mu / P) = 9895.2
+FEHLER T3 ausserhalb Rechteck <= np: 1x, z.B. 2509
