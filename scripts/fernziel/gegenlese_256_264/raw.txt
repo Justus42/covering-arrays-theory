@@ -1,0 +1,36 @@
+== T1 (Nr. 256, lineares Modell) ==
+p=3: |X|=59049, R_X=1102248
+  D=1: K=2125764, S_RHS=4251528 (=2K), K/(bD R_X)=9/14 ~ 0.6429
+  D=2: K=4251528, S_RHS=8503056 (=2K), K/(bD R_X)=9/14 ~ 0.6429
+p=5,7 lokal: 160 Zufallspunkte geprueft
+  p=3: K/(bD R_X) = 0.64286
+  p=5: K/(bD R_X) = 0.65789
+  p=7: K/(bD R_X) = 0.66216
+  p=11: K/(bD R_X) = 0.66484
+  p=101: K/(bD R_X) = 0.66664
+  p=10007: K/(bD R_X) = 0.66667
+Fehler T1: 0
+== T2 (Nr. 257/258, Parameter) ==
+2hD<=q/4: 0 Verletzungen; D<h ab h>=sqrt q: 0; Nr. 258 (3) bei h>=2/eta: 0 von 75485
+Fehler T2: 0
+== T3 (Nr. 259/260) ==
+3000 + 2000 Zufallsfaelle
+Fehler T3: 0
+== T4 (Nr. 262) ==
+p=2: |S_0|=16, |P|=8, d_0=6, R_0=36, K(D=1)=192, K/(D^2 R_0)=16/3 >= 2(q-2)/D = 4
+p=3 D=1: K=3306744, d_0=5832, R_0=209952, K/(D^2 R_0)=15.750 >= 2(q-2)/D = 14.000; K/(4qD R_0)=0.438
+p=3 D=2: K=6613488, d_0=5832, R_0=209952, K/(D^2 R_0)=7.875 >= 2(q-2)/D = 7.000; K/(4qD R_0)=0.438
+Pfeilwahrscheinlichkeit D/(r-1) fuer r = 3,5,7 exakt bestaetigt
+Fehler T4: 0
+== T5 (Nr. 263) ==
+w*=1/100: a=1/320000, eta=1/2560000, gamma=1/8388608000000000000, c1=1/16777216000000000000 (= w*^6/2^24), c2=1/67108864000000000000
+w*=1/10: a=1/3200, eta=1/25600, gamma=1/8388608000000, c1=1/16777216000000 (= w*^6/2^24), c2=1/67108864000000
+w*=1/3: a=1/288, eta=1/2304, gamma=1/6115295232, c1=1/12230590464 (= w*^6/2^24), c2=1/48922361856
+Faecher: (q-1)(q+1) < q^2 fuer q < 2000; Ungleichungen an Zufallsdaten
+Fehler T5: 0
+== T6 (Nr. 264) ==
+4000 Zufallsfaelle, kleinster Ueberschuss ueber q-2h: 0
+Fehler T6: 0
+== Summe ==
+Fehler je Teil: {}
+Fehler gesamt: 0
