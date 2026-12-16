@@ -560,3 +560,25 @@ Gegenlese: [`R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md`](R3_TQ_GEGENLESE_ASTRA_LINIE_O
 - Die Korrekturen K1–K9 stehen in der Gegenlese; die Registerfassung ist von dort übernommen, die Lieferungen bleiben unverändert.
 
 **Restfrage Nr. 234, jetzt scharf:** Ein Gegenmodell zu Lemma Z müsste im Fenster große Ausgangsflächen (Wert `≥ ηq²`) so dünn verteilen, dass im Mittel nur `O(q/η)` davon in einem echten Viererblock liegen, und trotzdem ihre Außengeraden so oft teilen wie im Modell Nr. 233. Das ist die Frage für den frischen Blick.
+
+## Nachtrag 66 – Kopplungsbilanz abseits der Diagonale (Hinweis Dot), 16.12.2026
+
+Dot hat vorgeschlagen, die Kopplungsbilanz für `t > v` neu durchzurechnen, statt die Diagonalwerte per Spaltenfixierung hochzumultiplizieren. Von mir allgemein nachgerechnet ([`off_diag.py`](../../scripts/fernziel/kopplung_abseits/off_diag.py), Ausgabe `out.txt`):
+
+- Für `k = t+2` fixieren die Dreischnitte `t−1` Koordinaten; ihre Ebenen fixieren `t`, sind also belegt. Lokale Mengen sind daher dieselben lochfreien `S ⊆ [v]^3` wie auf der Diagonale `q = v`.
+- Vielfachheiten für `n = t+2`: `Σk_C = C(n,3)d`, `ΣZ_C = (n−2)Z`, `Σr_C = C(n−1,2)R`, `ΣT_C ≤ (n/3)G`. Die globale Summe braucht lokal `Z_C + (3(n−2)/n)T_C − (2v/(n−1))r_C ≥ vk_C`. Für `n ≥ v+2` ist `3(n−2)/n ≥ 3v/(v+2)` und `2v/(n−1) ≤ 2v/(v+1)`; die Ungleichung folgt also aus der Diagonalungleichung (Nr. 219, 222, 225), weil `T_C, r_C ≥ 0`.
+- Bilanz allgemein: `[vC(n,2) − ((v−1)n+1)]d = ((v−1)n+1−v²)v^t + Z + G − vR + H_0` (Herleitung wie Nachtrag 58 mit `N = v^t + d`).
+
+| Zelle | bisher (Nr. 231) | neu (Nr. 235) | Weg |
+|---|---:|---:|---|
+| `CAN(5,7,4)` | 1172 | **1205** | direkt |
+| `CAN(6,8,4)` | 4688 | **4839** | direkt |
+| `CAN(7,9,4)` | 18752 | **19356** | 4 · 4839 |
+| `CAN(8,10,4)` | 75008 | **77424** | 4 · 19356 |
+| `CAN(6,8,5)` | 17150 | **17697** | direkt |
+| `CAN(7,9,5)` | 85750 | **89421** | direkt |
+| `CAN(8,10,5)` | 428750 | **447965** | direkt |
+| `CAN(7,9,6)` | 299652 | **308501** | direkt |
+| `CAN(8,10,6)` | 1797912 | **1874921** | direkt |
+
+Neu über dem externen Stand: `CAN(7,10,6) ≥ 308501` (extern 303264 über Kokkala et al. 2020 und R2, Gemini-Bericht Z. 85); damit **22 verbesserte Zellen**. Dots Zahlen (17 697, 4839, 19 356, 308 501) stimmen mit meiner Rechnung überein. Für Lemma Z bringt das nichts.
