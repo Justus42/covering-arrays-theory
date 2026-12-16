@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-15. Max. 4.000 Zeichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-16. Max. 4.000 Zeichen. [Ansätze](docs/ANSAETZE.md); [Regeln](RULES.md); [Index](docs/INDEX.md).
 
 ## Außen
 
@@ -38,4 +38,4 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 
 ## Verweise
 
-[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [Archiv bis 29.11.2026](docs/history/README.md).
+[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [J4 lokal](docs/fernziel/R3_TQ_J4_ZW_464.md), [Archiv bis 29.11.2026](docs/history/README.md).
