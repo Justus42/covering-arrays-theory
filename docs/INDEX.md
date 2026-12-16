@@ -136,6 +136,7 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`claude/R3_TQ_N0_MECHANISMUS_FABLE.md`](fernziel/claude/R3_TQ_N0_MECHANISMUS_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_GLOBAL_FABLE.md) | abgeschlossen |
 | [`claude/R3_TQ_TEILPERM_ROBUST_FABLE.md`](fernziel/claude/R3_TQ_TEILPERM_ROBUST_FABLE.md) | abgeschlossen |
+| [`claude/R3_TQ_DUENN_GETEILT_FABLE.md`](fernziel/claude/R3_TQ_DUENN_GETEILT_FABLE.md) | aktuell (Restfrage Nr. 234, nicht entschieden; Abnahme offen) |
 
 ## `docs/fernziel/` – Ablage und Abnahme R3/R4 (ab 14.12.2026)
 

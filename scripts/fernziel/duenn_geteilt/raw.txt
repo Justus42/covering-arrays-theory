@@ -1,0 +1,11 @@
+A q=4 N=328 d=72 R=1080 alle Flaechen getroffen=True
+A r=3 Summe_max=1264 mu_r=2.791139 von 3 Schranke R>=948.00
+A r=3 Wuerfel=1280 aktiv=496 verletzt=0 Summe_e=1440 C(r,2)*Summe_e=4320 Summe_b=3528 Anteil=0.816667 Orientierungen_mit_grossen={0: 176, 3: 320}
+A r=4 Summe_max=972 mu_r=5.444444 von 6 Schranke R>=972.00
+A r=4 Wuerfel=240 aktiv=216 verletzt=0 Summe_e=1080 C(r,2)*Summe_e=6480 Summe_b=5292 Anteil=0.816667 Orientierungen_mit_grossen={6: 216}
+A r=5 Summe_max=384 mu_r=9.187500 von 10 Schranke R>=960.00
+A r=5 Wuerfel=24 aktiv=24 verletzt=0 Summe_e=432 C(r,2)*Summe_e=4320 Summe_b=3528 Anteil=0.816667 Orientierungen_mit_grossen={10: 24}
+A R_gross/R=882/1080=0.816667
+B p=3 q=27 h=9 n=26 Plaetze_je_Block original=81 duenn=9 (h=9, 2q=54) D-Nachbarn_gleicher_Farbe=0 Rechteckpaare=4757/5900 min_Anteil=0.7661 Platzpunkt=234 ausgezeichnete_Reihen=909
+B p=7 q=343 h=49 n=338 Plaetze_je_Block original=2401 duenn=49 (h=49, 2q=686) D-Nachbarn_gleicher_Farbe=0 Rechteckpaare=161297/167793 min_Anteil=0.9611 Platzpunkt=512 ausgezeichnete_Reihen=5984
+ALL CHECKS PASSED
