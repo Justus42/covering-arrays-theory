@@ -1,0 +1,9 @@
+# 2026-12-15T22:03:05Z out/best_fam1_fall2_B22_352.txt N=352 sha256=07a232dc94b1d0248aa4be5ed1d15f84831552036e3090ef7b2d593aee46b76b
+ca_verify out/best_fam1_fall2_B22_352.txt 4 4 -> exit 0 (.004280463s)
+verify_independent.py out/best_fam1_fall2_B22_352.txt 4 4 -n 352 -k 6 -> exit 0 (.031868110s)
+# 2026-12-15T22:03:05Z out/best_fam2_d2n0_B85_340.txt N=340 sha256=d27fa2224058ca54780e24e9e4c8f6c8fd0e5b3168c0ba324479e4e25fb9d555
+ca_verify out/best_fam2_d2n0_B85_340.txt 4 4 -> exit 0 (.004184156s)
+verify_independent.py out/best_fam2_d2n0_B85_340.txt 4 4 -n 340 -k 6 -> exit 0 (.032959981s)
+# 2026-12-15T22:03:06Z out/best_fam2_d3n0_B43_344.txt N=344 sha256=fac78425fd585b881f2583fcf24499206bfde9e0262e9763d186aee2ef79458f
+ca_verify out/best_fam2_d3n0_B43_344.txt 4 4 -> exit 0 (.004032778s)
+verify_independent.py out/best_fam2_d3n0_B43_344.txt 4 4 -n 344 -k 6 -> exit 0 (.032501081s)

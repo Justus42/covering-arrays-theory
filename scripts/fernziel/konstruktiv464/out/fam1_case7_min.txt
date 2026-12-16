@@ -1,0 +1,1 @@
+case 7 minimize 60s 1 worker: FEASIBLE best 26.0 bound 1.0

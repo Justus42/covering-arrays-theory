@@ -4,13 +4,13 @@ Stand 2026-12-15. Max. 4.000 Zeichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAET
 
 ## Außen
 
-Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), `#142` (`k = q + 3`, `b735083`), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (`e90bdbe`, `EXTERNAL.csv`), `#150` LIN-2D (`6746b24`, in Tabelle `@ 35de174`), [`#162`](https://github.com/chrispbsmolen/ca-tools/pull/162) LIN-2D extern (`91e0b66`, in Tabelle `@ cfbb2e7`).
+Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](https://github.com/chrispbsmolen/ca-tools/pull/142) (`k = q + 3`, `b735083`), [`#145`](https://github.com/chrispbsmolen/ca-tools/pull/145) `CA(1294336; 5, 18, 16)` (`e90bdbe`, `EXTERNAL.csv`), `#150` LIN-2D (`6746b24`, in Tabelle `@ 35de174`), [`#162`](https://github.com/chrispbsmolen/ca-tools/pull/162) LIN-2D extern (`91e0b66`, in Tabelle `@ cfbb2e7`).
 
 ## Ziele
 
 1. Phase 8: [Rest](docs/p8rest/P8_REST_VORPRUEFUNG.md). Externe Arrays (`#145`, `#162`) auf [Zenodo](https://doi.org/10.5281/zenodo.24857967).
 2. `M_3(R_3)`, `k = q + 3`: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)` (C.2). `LIN2D-Q9-BRUEN`: `q = 4` Min 22, `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B, Tafel #183), ZP bedingt (C). Kopplung (Kq): `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,5) ≥ 3430` (B), `CAN(6,8,6) ≥ 49942` (bisher 49410; C, [Bericht](docs/fernziel/R3_TQ_KOPPLUNG_686_OPUS.md)).
+3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)`. `LIN2D-Q9-BRUEN`: `q = 9` bis 104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 Teilfälle offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Bericht](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B), ZP (C). Kopplung (Kq): `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,5) ≥ 3430` (B), `CAN(6,8,6) ≥ 49942` (C, [Bericht](docs/fernziel/R3_TQ_KOPPLUNG_686_OPUS.md)); [Orbits](docs/fernziel/messung/KONSTRUKTIV_464_OPUS.md) ≤ 327: nichts.
 
 ## Gates
 

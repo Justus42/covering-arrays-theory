@@ -1,0 +1,101 @@
+{"tag": "f1c2", "w": 16, "B": 19, "cap": 0, "seed": 1, "tabu_cost": 8, "miss": 128, "rep_status": "FEASIBLE", "rep_rows": 128, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 19, "cap": 0, "seed": 2, "tabu_cost": 8, "miss": 128, "rep_status": "FEASIBLE", "rep_rows": 128, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 19, "cap": 1, "seed": 1, "tabu_cost": 0, "miss": 208, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 0.0, "total": 352, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 19, "cap": 1, "seed": 2, "tabu_cost": 0, "miss": 208, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 0.0, "total": 352, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 18, "cap": 0, "seed": 1, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 128, "rep_bound": 14.0, "total": 416, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 18, "cap": 0, "seed": 2, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 160, "rep_bound": 0.0, "total": 448, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 18, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 400, "rep_status": "FEASIBLE", "rep_rows": 103, "rep_bound": 0.0, "total": 391, "missing_check": 0}
+{"tag": "f1c2", "w": 16, "B": 18, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 416, "rep_status": "FEASIBLE", "rep_rows": 92, "rep_bound": 0.0, "total": 380, "missing_check": 0}
+{"tag": "f1c2", "best_total": 352}
+{"tag": "f1c0", "w": 16, "B": 19, "cap": 0, "seed": 1, "tabu_cost": 6, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 0.0, "total": 352, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 19, "cap": 0, "seed": 2, "tabu_cost": 6, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 0.0, "total": 352, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 19, "cap": 1, "seed": 1, "tabu_cost": 0, "miss": 208, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 19, "cap": 1, "seed": 2, "tabu_cost": 0, "miss": 224, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 18, "cap": 0, "seed": 1, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 8.0, "total": 432, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 18, "cap": 0, "seed": 2, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 8.0, "total": 432, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 18, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 480, "rep_status": "FEASIBLE", "rep_rows": 92, "rep_bound": 0.0, "total": 380, "missing_check": 0}
+{"tag": "f1c0", "w": 16, "B": 18, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 432, "rep_status": "FEASIBLE", "rep_rows": 84, "rep_bound": 0.0, "total": 372, "missing_check": 0}
+{"tag": "f1c0", "best_total": 352}
+{"tag": "f1c6", "w": 16, "B": 19, "cap": 0, "seed": 1, "tabu_cost": 8, "miss": 128, "rep_status": "FEASIBLE", "rep_rows": 128, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 19, "cap": 0, "seed": 2, "tabu_cost": 8, "miss": 128, "rep_status": "FEASIBLE", "rep_rows": 128, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 19, "cap": 1, "seed": 1, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 72, "rep_bound": 0.0, "total": 376, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 19, "cap": 1, "seed": 2, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 72, "rep_bound": 0.0, "total": 376, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 18, "cap": 0, "seed": 1, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 160, "rep_bound": 0.0, "total": 448, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 18, "cap": 0, "seed": 2, "tabu_cost": 9, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 18, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 400, "rep_status": "FEASIBLE", "rep_rows": 80, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f1c6", "w": 16, "B": 18, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 464, "rep_status": "FEASIBLE", "rep_rows": 109, "rep_bound": 0.0, "total": 397, "missing_check": 0}
+{"tag": "f1c6", "best_total": 368}
+{"tag": "f1c9", "w": 16, "B": 19, "cap": 0, "seed": 1, "tabu_cost": 6, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 19, "cap": 0, "seed": 2, "tabu_cost": 6, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 19, "cap": 1, "seed": 1, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 72, "rep_bound": 1.0, "total": 376, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 19, "cap": 1, "seed": 2, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 63, "rep_bound": 0.0, "total": 367, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 18, "cap": 0, "seed": 1, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 160, "rep_bound": 0.0, "total": 448, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 18, "cap": 0, "seed": 2, "tabu_cost": 10, "miss": 160, "rep_status": "FEASIBLE", "rep_rows": 160, "rep_bound": 0.0, "total": 448, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 18, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 352, "rep_status": "FEASIBLE", "rep_rows": 80, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f1c9", "w": 16, "B": 18, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 480, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 384, "missing_check": 0}
+{"tag": "f1c9", "best_total": 367}
+{"tag": "f2d3n0", "w": 8, "B": 39, "cap": 0, "seed": 1, "tabu_cost": 11, "miss": 88, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 39, "cap": 0, "seed": 2, "tabu_cost": 11, "miss": 88, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 39, "cap": 1, "seed": 1, "tabu_cost": 4, "miss": 152, "rep_status": "FEASIBLE", "rep_rows": 52, "rep_bound": 1.0, "total": 364, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 39, "cap": 1, "seed": 2, "tabu_cost": 4, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 60, "rep_bound": 1.0, "total": 372, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 38, "cap": 0, "seed": 1, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 38, "cap": 0, "seed": 2, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 38, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 224, "rep_status": "FEASIBLE", "rep_rows": 60, "rep_bound": 0.0, "total": 364, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 38, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 224, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 36, "cap": 0, "seed": 1, "tabu_cost": 18, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 36, "cap": 0, "seed": 2, "tabu_cost": 18, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 36, "cap": 4, "seed": 1, "tabu_cost": 0, "miss": 464, "rep_status": "FEASIBLE", "rep_rows": 107, "rep_bound": 0.0, "total": 395, "missing_check": 0}
+{"tag": "f2d3n0", "w": 8, "B": 36, "cap": 4, "seed": 2, "tabu_cost": 0, "miss": 448, "rep_status": "FEASIBLE", "rep_rows": 94, "rep_bound": 0.0, "total": 382, "missing_check": 0}
+{"tag": "f2d3n0", "best_total": 364}
+{"tag": "f2d3n2", "w": 8, "B": 39, "cap": 0, "seed": 1, "tabu_cost": 11, "miss": 88, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 39, "cap": 0, "seed": 2, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 408, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 39, "cap": 1, "seed": 1, "tabu_cost": 4, "miss": 136, "rep_status": "FEASIBLE", "rep_rows": 32, "rep_bound": 0.0, "total": 344, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 39, "cap": 1, "seed": 2, "tabu_cost": 3, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 40, "rep_bound": 0.0, "total": 352, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 38, "cap": 0, "seed": 1, "tabu_cost": 14, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 38, "cap": 0, "seed": 2, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 38, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 65, "rep_bound": 0.0, "total": 369, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 38, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 240, "rep_status": "FEASIBLE", "rep_rows": 56, "rep_bound": 0.0, "total": 360, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 36, "cap": 0, "seed": 1, "tabu_cost": 19, "miss": 152, "rep_status": "FEASIBLE", "rep_rows": 152, "rep_bound": 0.0, "total": 440, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 36, "cap": 0, "seed": 2, "tabu_cost": 18, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 36, "cap": 4, "seed": 1, "tabu_cost": 0, "miss": 448, "rep_status": "FEASIBLE", "rep_rows": 106, "rep_bound": 0.0, "total": 394, "missing_check": 0}
+{"tag": "f2d3n2", "w": 8, "B": 36, "cap": 4, "seed": 2, "tabu_cost": 0, "miss": 456, "rep_status": "FEASIBLE", "rep_rows": 117, "rep_bound": 0.0, "total": 405, "missing_check": 0}
+{"tag": "f2d3n2", "best_total": 344}
+{"tag": "f2d3n3", "w": 8, "B": 39, "cap": 0, "seed": 1, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 408, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 39, "cap": 0, "seed": 2, "tabu_cost": 12, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 12.0, "total": 400, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 39, "cap": 1, "seed": 1, "tabu_cost": 4, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 44, "rep_bound": 2.0, "total": 356, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 39, "cap": 1, "seed": 2, "tabu_cost": 4, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 2.0, "total": 360, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 38, "cap": 0, "seed": 1, "tabu_cost": 14, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 104, "rep_bound": 2.0, "total": 408, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 38, "cap": 0, "seed": 2, "tabu_cost": 14, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 38, "cap": 2, "seed": 1, "tabu_cost": 0, "miss": 192, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 368, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 38, "cap": 2, "seed": 2, "tabu_cost": 0, "miss": 232, "rep_status": "FEASIBLE", "rep_rows": 69, "rep_bound": 0.0, "total": 373, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 36, "cap": 0, "seed": 1, "tabu_cost": 18, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 36, "cap": 0, "seed": 2, "tabu_cost": 18, "miss": 144, "rep_status": "FEASIBLE", "rep_rows": 144, "rep_bound": 0.0, "total": 432, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 36, "cap": 4, "seed": 1, "tabu_cost": 0, "miss": 456, "rep_status": "FEASIBLE", "rep_rows": 113, "rep_bound": 0.0, "total": 401, "missing_check": 0}
+{"tag": "f2d3n3", "w": 8, "B": 36, "cap": 4, "seed": 2, "tabu_cost": 0, "miss": 472, "rep_status": "FEASIBLE", "rep_rows": 104, "rep_bound": 0.0, "total": 392, "missing_check": 0}
+{"tag": "f2d3n3", "best_total": 356}
+{"tag": "f2d2n0", "w": 4, "B": 80, "cap": 0, "seed": 1, "tabu_cost": 16, "miss": 64, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 384, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 80, "cap": 0, "seed": 2, "tabu_cost": 17, "miss": 68, "rep_status": "FEASIBLE", "rep_rows": 48, "rep_bound": 2.0, "total": 368, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 80, "cap": 1, "seed": 1, "tabu_cost": 4, "miss": 76, "rep_status": "FEASIBLE", "rep_rows": 28, "rep_bound": 9.0, "total": 348, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 80, "cap": 1, "seed": 2, "tabu_cost": 5, "miss": 80, "rep_status": "FEASIBLE", "rep_rows": 31, "rep_bound": 2.0, "total": 351, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 78, "cap": 0, "seed": 1, "tabu_cost": 20, "miss": 80, "rep_status": "FEASIBLE", "rep_rows": 80, "rep_bound": 0.0, "total": 392, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 78, "cap": 0, "seed": 2, "tabu_cost": 22, "miss": 88, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 0.0, "total": 400, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 78, "cap": 3, "seed": 1, "tabu_cost": 0, "miss": 164, "rep_status": "FEASIBLE", "rep_rows": 52, "rep_bound": 6.0, "total": 364, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 78, "cap": 3, "seed": 2, "tabu_cost": 0, "miss": 176, "rep_status": "FEASIBLE", "rep_rows": 52, "rep_bound": 1.0, "total": 364, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 76, "cap": 0, "seed": 1, "tabu_cost": 28, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 76, "cap": 0, "seed": 2, "tabu_cost": 28, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 76, "cap": 5, "seed": 1, "tabu_cost": 0, "miss": 292, "rep_status": "FEASIBLE", "rep_rows": 80, "rep_bound": 0.0, "total": 384, "missing_check": 0}
+{"tag": "f2d2n0", "w": 4, "B": 76, "cap": 5, "seed": 2, "tabu_cost": 0, "miss": 296, "rep_status": "FEASIBLE", "rep_rows": 77, "rep_bound": 0.0, "total": 381, "missing_check": 0}
+{"tag": "f2d2n0", "best_total": 348}
+{"tag": "f2d2n2", "w": 4, "B": 80, "cap": 0, "seed": 1, "tabu_cost": 16, "miss": 64, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 384, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 80, "cap": 0, "seed": 2, "tabu_cost": 16, "miss": 64, "rep_status": "FEASIBLE", "rep_rows": 64, "rep_bound": 0.0, "total": 384, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 80, "cap": 1, "seed": 1, "tabu_cost": 8, "miss": 80, "rep_status": "FEASIBLE", "rep_rows": 44, "rep_bound": 6.0, "total": 364, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 80, "cap": 1, "seed": 2, "tabu_cost": 8, "miss": 88, "rep_status": "FEASIBLE", "rep_rows": 44, "rep_bound": 6.0, "total": 364, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 78, "cap": 0, "seed": 1, "tabu_cost": 24, "miss": 96, "rep_status": "FEASIBLE", "rep_rows": 96, "rep_bound": 0.0, "total": 408, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 78, "cap": 0, "seed": 2, "tabu_cost": 20, "miss": 80, "rep_status": "FEASIBLE", "rep_rows": 80, "rep_bound": 0.0, "total": 392, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 78, "cap": 3, "seed": 1, "tabu_cost": 0, "miss": 164, "rep_status": "FEASIBLE", "rep_rows": 56, "rep_bound": 2.0, "total": 368, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 78, "cap": 3, "seed": 2, "tabu_cost": 0, "miss": 168, "rep_status": "FEASIBLE", "rep_rows": 62, "rep_bound": 1.0, "total": 374, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 76, "cap": 0, "seed": 1, "tabu_cost": 28, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 76, "cap": 0, "seed": 2, "tabu_cost": 28, "miss": 112, "rep_status": "FEASIBLE", "rep_rows": 112, "rep_bound": 0.0, "total": 416, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 76, "cap": 5, "seed": 1, "tabu_cost": 0, "miss": 296, "rep_status": "FEASIBLE", "rep_rows": 88, "rep_bound": 1.0, "total": 392, "missing_check": 0}
+{"tag": "f2d2n2", "w": 4, "B": 76, "cap": 5, "seed": 2, "tabu_cost": 0, "miss": 284, "rep_status": "FEASIBLE", "rep_rows": 85, "rep_bound": 1.0, "total": 389, "missing_check": 0}
+{"tag": "f2d2n2", "best_total": 364}
