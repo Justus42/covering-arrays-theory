@@ -201,7 +201,7 @@ Die vollständigen Zeugen und Nachzählungen stehen in `out/enum_q6_minima.txt` 
 
 ### 4.4 Nachzählung `S_2(6)`
 
-Für `k = 4`: `S = {(0,i,i) : i < 5} ∪ {(x,0,z_x) : x = 1…5}` mit verschiedenen `z_x ∈ {0,1,2,3,5}`. Direkt gezählt (`wit686.py`): `Z = 24`, `r = T = 0`, `V_1 = 54`, `L = 672 = 168·4`. In (I′₆): `504 − 1260 + 756 = 0`.
+Für `k = 4`: `S = {(0,i+1,i) : i < 5} ∪ {(x,0,z_x) : x = 1…5}` *(korrigiert nach [Gegenlese](R3_TQ_GEGENLESE_KOPPLUNG_686_GEMINI.md): mit `(0,i,i)` bliebe die Ebene `y = 5` leer)* mit verschiedenen `z_x ∈ {0,1,2,3,5}`. Direkt gezählt (`wit686.py`): `Z = 24`, `r = T = 0`, `V_1 = 54`, `L = 672 = 168·4`. In (I′₆): `504 − 1260 + 756 = 0`.
 
 ## 5. Globale Bilanz für `q = 6` (Handrechnung)
 

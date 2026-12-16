@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-15. Max. 4.000 Zeichen. Ansätze: [`docs/ANSAETZE.md`](docs/ANSAETZE.md); Regeln: [`RULES.md`](RULES.md); Dokumente: [`docs/INDEX.md`](docs/INDEX.md).
+Stand 2026-12-16. Max. 4.000 Zeichen. [Ansätze](docs/ANSAETZE.md); [Regeln](RULES.md); [Index](docs/INDEX.md).
 
 ## Außen
 
@@ -32,10 +32,10 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?
-- Gegenlese Kopplung `q = 6` (Identitätsschranke P2)?
+- Abnahme Gegenlese Kopplung `q = 6` (Gemini)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
 - Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). SDP ≥ q²/12 (Satz U). `(2,8,4)` offen.
 
 ## Verweise
 
-[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [Archiv bis 29.11.2026](docs/history/README.md).
+[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [J4-Paare](docs/fernziel/R3_TQ_J4_ZW_464.md), [Archiv bis 29.11.2026](docs/history/README.md).

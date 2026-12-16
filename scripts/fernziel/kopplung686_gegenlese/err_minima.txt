@@ -1,0 +1,12 @@
+Setup done in 0.152s (max_cap=153, max_n0=10, use_p2=1)
+  n=1: pats=36 firsts=1
+  n=2: pats=630 firsts=2
+  n=3: pats=7140 firsts=4
+  n=4: pats=58905 firsts=10
+  n=5: pats=376992 firsts=20
+  n=6: firsts=46
+  n=7: firsts=24
+  n=8: firsts=53
+  n=9: firsts=37
+  n=10: firsts=12
+Total wall time: 13.067s

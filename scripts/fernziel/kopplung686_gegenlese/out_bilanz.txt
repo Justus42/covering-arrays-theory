@@ -1,0 +1,6 @@
+Global balance: 127*d = 233280 + Z + G - 6*R + H0
+With Z + G - 6*R >= 56*d => 71*d >= 233280
+d* = 233280/71 (~3285.633803), d >= 3286, N >= 49942
+Fractional point n1=89579520/71 (~1261683.38), n2=26127360/71 (~367990.99)
+Convex weight on S2(6): theta = 15/142 (~0.105634) in [0, 1]
+Exact match on all global identities and cut averages (k, Z, T, r, V0, V1, V2): OK
