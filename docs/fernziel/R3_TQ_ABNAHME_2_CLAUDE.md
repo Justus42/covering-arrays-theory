@@ -641,3 +641,18 @@ Lieferung: [`R3_TQ_WINDSCHIEF_CHATGPT.md`](R3_TQ_WINDSCHIEF_CHATGPT.md) (Upload,
 Nachgerechnet: (2a) und die Momentenkette zu (W2); die Injektivität `d ↦ (γ, F′)` in (3a), einschließlich `F′ ⊂ F + L_k + L_l`; die Kapazität `q − 1` Zeugen je `γ`; (W4) → (W1) mit `M_Q = 2wR(q−1)`; (W5), (W6) (`√(α*/(2w*)) = p*/2`); (W8) über beide Querorientierungen; die Ladung in (W9) (höchstens `8(q−1)` Zeugenpaare je Fläche außerhalb der Maximalorientierung, `Σ_W Σ_o B_o = C(q,2)R_V`) und die Umformung zu `2(1−w)/(2−3w)`. Einen Fehler habe ich nicht gefunden.
 
 **Gegenlese:** ChatGPT (GPT-Familie) → Gegenlese durch Opus. Gebündelt mit dem nächsten Schritt zu Nr. 247.
+
+## Nachtrag 72 – Einkarte (Fable, #483), 16.12.2026
+
+Lieferung: [`claude/R3_TQ_EINKARTE_FABLE.md`](claude/R3_TQ_EINKARTE_FABLE.md), Rechenkontrolle [`scripts/fernziel/einkarte/`](../../scripts/fernziel/einkarte/). Nachgefahren: `sha256sum -c` 3/3, Lauf 0,48 s bytegleich (`39b9437c…`), Negativkontrolle Exit 1. Kurzabnahme, keine Gegenlese. Voraussetzungen durchweg wie Nr. 242.
+
+**Nr. 247 ist nicht entschieden.** Neu sind:
+
+- **Nr. 248 (C): Lokale Fassung.** An jedem Punkt `y` bilden die kleinen Flächen einen Graphen `Λ_y` auf den Richtungen. Es gilt die Inzidenzbilanz `2N = q·Σ_y|E(Λ_y)| − U` (G1); daraus `w ≤ 1/3`, also wieder die 6 aus Nr. 237. Gleichheit gilt genau für vollständig bipartite Graphen auf allen Richtungen (G2). Ein Anteil `p₀/2` der Tripel sitzt an Mittelpunkten vom Grad `≥ p₀q/2` (G3), `p₀ = w/(1−w)`.
+- **Nr. 249 (C): Parallelvervielfachung.** Eine V-Fläche `F ∥ ij` hat im Viererwürfel `F + L_k + L_l` im Mittel `≥ (p₀³ − o(1))L` weitere V-Flächen gleicher Orientierung mit anderem `k`- und `l`-Wert, `L = ⌊√(q/(h+1))⌋` (E1). Gleichwertig: Die Nachbarschichten haben im Mittel so viele weitere V-Nachbarn (E2). Bedingung Q∥ (`𝔼 b₂ = o(L)` oder mit festem Abstand unter `p₀(w₀)³L`) schließt das Fenster aus.
+- **Nr. 250 (C): Abschlusslemma E3.** Ist jede Nachbarlage eines Codes mit Mindestabstand 2 in `[q]^m` auf allen Geraden bedient, so ist der Code ein voller MDS-Code (`q^{m−1}` Punkte). Damit scheidet das Ende `{i,j} | Rest` der Idealstruktur aus.
+- **Nr. 251 (Skizze, offen): Sternwelt und Z-Eck.** Die Sternwelt (jeder Nabenpunkt hat genau eine Mittelpunktrichtung) ist mit Bilanz, Lemma S und Nr. 232 verträglich. Sie verletzt alle vier hinreichenden Bedingungen (`μ₄ ≈ 6`). Ihre Widerlegung scheitert an Eckschichten, die nur von leichten Punkten bedient werden (Fall γ). Zielaussage Z-Eck: `Σ_P u(P)(u(P)−1) = o(L·qR)`. Die Isoperimetrie-Schranke in Fable §4.3 ist aus dem Gedächtnis zitiert und trägt nur eine Skizze.
+
+Nachgerechnet: G1 (Inzidenz bestimmt den Würfel, `U ≤ (1−3w)qR`); G3 (`e ≤ C(|D_k|,2)`, Hölder-Kette bis `2N²/Σ|D_k|`); E1 Schritte 1–6 (Indexzahl `q(q−1)·#G`, `#G ≤ R/L`, Abzug nicht guter `l` `o(q²R)`, Cauchy, `y′_l ≠ y_l` aus Geradeneinfachheit, `κ′ ≠ κ` aus „`l` gut“, Faser `≤ q − 1`, Mittel `p₀³L`); E2; den Beweis von E3. Einen Fehler habe ich nicht gefunden.
+
+**Gegenlese:** gebündelt mit Nr. 244–246. Fables Nr. 248–250 liest Gemini 4 Neon (Antigravity), ChatGPTs Nr. 244–246 liest Opus.

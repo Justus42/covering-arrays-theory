@@ -1,0 +1,112 @@
+FEHLER: G2 verletzt n=4: 7
+T1 n=4 Graphen=64 Verletzungen=7 Gleichheitsfaelle=0 (= Schnitte 7)
+FEHLER: Zahl der Schnitte
+FEHLER: G2 verletzt n=5: 15
+T1 n=5 Graphen=1024 Verletzungen=15 Gleichheitsfaelle=0 (= Schnitte 15)
+FEHLER: Zahl der Schnitte
+FEHLER: G2 verletzt n=6: 31
+T1 n=6 Graphen=32768 Verletzungen=31 Gleichheitsfaelle=0 (= Schnitte 31)
+FEHLER: Zahl der Schnitte
+FEHLER: M1-Ungleichung verletzt: 15254
+T2 Stichproben=20000 Verletzungen=15254
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+FEHLER: E1: zwei Punkte auf einer l-Geraden
+T3 Laeufe=40 Zeugenpaare=536 groesste Faser=4
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+T4 q=2 m=3 Codes mit Abstand>=2: 34, davon abgeschlossen: 2 (alle mit q^(m-1) Punkten)
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+T4 q=2 m=4 Codes mit Abstand>=2: 742, davon abgeschlossen: 2 (alle mit q^(m-1) Punkten)
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+T4 q=3 m=2 Codes mit Abstand>=2: 33, davon abgeschlossen: 6 (alle mit q^(m-1) Punkten)
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+T4 q=3 m=3 Codes mit Abstand>=2: 11775, davon abgeschlossen: 12 (alle mit q^(m-1) Punkten)
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+FEHLER: Negativkontrolle E3
+T4 q=4 m=2 Codes mit Abstand>=2: 208, davon abgeschlossen: 24 (alle mit q^(m-1) Punkten)
+CHECKS FAILED
