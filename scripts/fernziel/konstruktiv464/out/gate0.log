@@ -1,0 +1,6 @@
+# 2026-12-15T21:09:30Z out/gate0_pos_352.txt N=352 sha256=33af9804ecdfb05d7f823086a7c27ceedd3ad496f8408577c45fb98c8b6c56ac
+ca_verify out/gate0_pos_352.txt 4 4 -> exit 0 (.003325537s)
+verify_independent.py out/gate0_pos_352.txt 4 4 -n 352 -k 6 -> exit 0 (.028123162s)
+# 2026-12-15T21:09:30Z out/gate0_neg_351.txt N=351 sha256=9b509a1800efb1ab3af9ce730811d802d8ab99f85f1cea4fec0f8ce665921fe9
+ca_verify out/gate0_neg_351.txt 4 4 -> exit 1 (.003299750s)
+verify_independent.py out/gate0_neg_351.txt 4 4 -n 351 -k 6 -> exit 1 (.027972489s)

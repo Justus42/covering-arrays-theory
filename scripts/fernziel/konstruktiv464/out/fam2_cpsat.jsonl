@@ -1,0 +1,12 @@
+{"d": 4, "n": 1, "dimR": [0, 1, 1, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 4, "n": 3, "dimR": [0, 1, 2, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 4, "n": 36, "dimR": [1, 1, 1, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 4, "n": 41, "dimR": [1, 1, 2, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 4, "n": 286, "dimR": [1, 2, 2, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 4, "n": 556, "dimR": [2, 2, 2, 2, 2, 2], "budget": 20, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 3, "n": 0, "dimR": [0, 0, 1, 2, 2, 2], "budget": 40, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 3, "n": 2, "dimR": [0, 0, 2, 2, 2, 2], "budget": 40, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 3, "n": 3, "dimR": [0, 1, 1, 2, 2, 2], "budget": 40, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 3, "n": 5, "dimR": [0, 1, 1, 1, 1, 2], "budget": 40, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 2, "n": 0, "dimR": [0, 0, 0, 2, 2, 2], "budget": 81, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}
+{"d": 2, "n": 2, "dimR": [0, 0, 1, 1, 2, 2], "budget": 81, "status": "UNKNOWN", "wall": 60.0, "seed": 1, "workers": 2, "tl": 60.0}

@@ -1,0 +1,41 @@
+firsts[1]=1 list=36
+firsts[2]=2 list=630
+firsts[3]=6 list=7140
+firsts[4]=21 list=58905
+firsts[5]=78 list=373320
+firsts[6]=328 list=0
+firsts[7]=616 list=0
+firsts[8]=1528 list=0
+firsts[9]=3282 list=0
+firsts[10]=8081 list=0
+k=4 prof 5 1 1 1 1 1 cand=496121 full=176215 pass=176215 under=0
+k=5 prof 6 1 1 1 1 1 cand=3155402 full=2130466 pass=2128188 under=0
+k=5 prof 5 2 1 1 1 1 cand=1788370 full=743800 pass=729290 under=0
+k=6 prof 7 1 1 1 1 1 cand=345400 full=342270 pass=339430 under=0
+k=6 prof 6 2 1 1 1 1 cand=1992525 full=1952085 pass=1934355 under=0
+k=6 prof 5 3 1 1 1 1 cand=1440 full=960 pass=240 under=0
+k=7 prof 8 1 1 1 1 1 cand=10 full=10 pass=10 under=0
+k=7 prof 7 2 1 1 1 1 cand=360 full=360 pass=240 under=0
+k=7 prof 6 3 1 1 1 1 cand=5760 full=5760 pass=5040 under=0
+k=7 prof 6 2 2 1 1 1 cand=3240 full=3240 pass=2520 under=0
+k=7 prof 5 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 9 1 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 8 2 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 7 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 7 2 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 6 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 6 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 6 2 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 5 5 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=8 prof 5 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 8 3 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 7 4 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 7 3 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 7 2 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 6 5 1 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 6 4 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 6 3 3 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 6 3 2 2 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 6 2 2 2 2 1 cand=0 full=0 pass=0 under=0
+k=9 prof 5 5 2 1 1 1 cand=0 full=0 pass=0 under=0
+k=9 prof 5 4 3 1 1 1 cand=0 full=0 pass=0 under=0

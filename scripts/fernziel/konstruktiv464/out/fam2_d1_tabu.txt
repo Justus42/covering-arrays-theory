@@ -1,0 +1,12 @@
+d 1 supp 3 B 163 best 30
+d 1 supp 3 B 168 best 9
+d 1 supp 3 B 170 best 6
+d 1 supp 4 B 163 best 32
+d 1 supp 4 B 168 best 14
+d 1 supp 4 B 170 best 7
+d 1 supp 5 B 163 best 32
+d 1 supp 5 B 168 best 23
+d 1 supp 5 B 170 best 18
+d 1 supp 6 B 163 best 34
+d 1 supp 6 B 168 best 22
+d 1 supp 6 B 170 best 17

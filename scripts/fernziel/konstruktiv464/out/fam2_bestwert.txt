@@ -1,0 +1,18 @@
+d 3 n 0 B 42 best 2
+d 3 n 0 B 44 best 0
+d 3 n 0 B 46 best 0
+d 2 n 0 B 84 best 1
+d 2 n 0 B 88 best 0
+d 2 n 0 B 92 best 0
+d 3 n 0 B 43 best 0
+d 2 n 0 B 85 best 0
+d 2 n 0 B 86 best 0
+d 2 n 0 B 87 best 0
+d 2 n 0 B 84 seed 6 best 2
+d 2 n 0 B 84 seed 7 best 2
+d 2 n 2 B 84 seed 6 best 4
+d 2 n 2 B 84 seed 7 best 3
+d 2 n 4 B 84 seed 6 best 4
+d 2 n 4 B 84 seed 7 best 9
+d 2 n 5 B 84 seed 6 best 4
+d 2 n 5 B 84 seed 7 best 4

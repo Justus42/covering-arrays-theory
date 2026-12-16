@@ -485,3 +485,16 @@ Gegenlese: [`R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md`](R3_TQ_GEGENLESE_KOPPLUNG_
 - Nicht Gegenstand: Optimalität der Methode (Nr. 223), Vorhersage für `q = 6`, Literaturpriorität (siehe Nachtrag 57).
 
 **Belegstand der Diagonale:** `CAN(4,6,4) ≥ 293` (B), `CAN(5,7,4) ≥ 1172` (abgeleitet, B), `CAN(5,7,5) ≥ 3430` (B). `CAN(6,8,6) ≥ 49410` hängt weiter an der nicht abgenommenen `ρ_6`-Rechnung; die Kopplungsbilanz für `q = 6` (voller Preis gäbe nach Dot 49 942) ist der naheliegende nächste Schritt.
+
+## Nachtrag 60 – Kurzabnahme Kopplung `q = 6` (Opus, #459) und KONSTRUKTIV-464-OPUS (#458), 16.12.2026
+
+**Kopplung `q = 6`.** Lieferung: [`R3_TQ_KOPPLUNG_686_OPUS.md`](R3_TQ_KOPPLUNG_686_OPUS.md). Globaler Teil mit meiner allgemeinen Formel (Nachtrag 58) nachgerechnet: `6·C(8,2) − 41 = 127`, `5·6^6 = 233280`, `Σk_C = C(8,3)d = 56d`, Koeffizienten `9/4`, `12/7`; also `71d ≥ 233280`, `d ≥ 3286`. Stimmt.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 225 | **`CAN(6,8,6) ≥ 49942`** für beliebige Arrays (bisher intern 49410 über die nicht abgenommene `ρ_6`-Rechnung, extern 47952): (K6) `28Z_C + 63T_C − 48r_C ≥ 168k_C`, für `k_C ≥ 10` und `k_C = 0` aus der Identität (I₆), für `k_C = 1…9` durch Aufzählung; zwei unabhängige Programme ohne Verletzung, A zusätzlich ohne die neue Schranke P2 (2,6·10¹⁰ Blätter); exakte Minima 336 … 1839, Gleichheit nur bei `k = 4` (`S_2(6)`) | C | globaler Teil nachgerechnet; Prüfung der Aufzählung durch die OpenAI-Familie offen; erledigt die Abnahmefrage der `ρ_6`-Rechnung für diese Zelle |
+| 226 | Grundlastfaktor `c = q` hält auch bei `q = 6`; Optimalität innerhalb der Methode wie Nr. 223 | C | |
+
+**KONSTRUKTIV-464-OPUS.** Lieferung: [`messung/KONSTRUKTIV_464_OPUS.md`](messung/KONSTRUKTIV_464_OPUS.md). Kein Treffer `≤ 327`: Familie 1 (alle 10 GF(4)-linearen Fälle) bestens 352, Familie 2 (additive Unterräume `d = 2, 3, 4`) bestens 340, Hybrid bestens 344; CP-SAT durchweg UNKNOWN, also keine Nichtexistenzaussage. Bestwert-Arrays bestehen beide Verifier. Belegart: heuristische Suche erfolglos. **Einordnung:** Die Obergrenze 328 ist mit Orbitbauarten dieser Größe nicht zu schlagen; weitere Versuche nur mit einer neuen Bauidee.
+
+**Stand der Diagonale:** 293 (B), 1172 (B, abgeleitet), 3430 (B), 49942 (C). Gebündelte Gegenlese von Nr. 225 als Abschluss des Abschnitts.

@@ -1,0 +1,17 @@
+firsts[1]=1 list=36
+firsts[2]=2 list=630
+firsts[3]=6 list=7140
+firsts[4]=21 list=58905
+firsts[5]=78 list=376992
+firsts[6]=328 list=0
+firsts[7]=616 list=0
+firsts[8]=1528 list=0
+firsts[9]=3282 list=0
+firsts[10]=8081 list=0
+k=1 prof 2 1 1 1 1 1 cand=658008 full=1968 pass=1968 under=1776
+k=2 prof 3 1 1 1 1 1 cand=658008 full=13590 pass=13590 under=216
+k=3 prof 4 1 1 1 1 1 cand=642980 full=61508 pass=61508 under=12
+k=4 prof 5 1 1 1 1 1 cand=496121 full=176215 pass=176215 under=10
+k=5 prof 6 1 1 1 1 1 cand=7149298 full=3899636 pass=3856016 under=12
+k=5 prof 5 2 1 1 1 1 cand=4595690 full=1996750 pass=1982080 under=0
+k=6 prof 7 1 1 1 1 1 cand=22926900 full=17310085 pass=17298700 under=20
