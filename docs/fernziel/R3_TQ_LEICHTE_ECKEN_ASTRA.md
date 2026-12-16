@@ -334,3 +334,7 @@ deren Anteil ohne dieses Gewicht.
 | Positiver Ausnahmeanteil entgegen (9) unter (V) aus §1 | Skizze | Viele mögliche Mittelpunkte an demselben Punkt geometrisch beschränken |
 | Punktweise γ-Schranke und Z-Eck unter (V) aus §1 | Skizze | Für die direkte Momentenbilanz fehlt die Kontrolle von $u(P)-1$ auf den ausgelassenen Inzidenzen. Für den Umweg über α genügt ein Widerspruch zu (8) |
 | Lemma Z für geradeneinfache Arrays | Skizze | Fensterausschluss unter (V) und Behandlung der Folgen außerhalb von (V) |
+
+---
+
+**Hinweis der Abnahme (Nachtrag 75):** Gegengelesen von Claude Opus in [`R3_TQ_GEGENLESE_LEICHTE_ECKEN_OPUS.md`](R3_TQ_GEGENLESE_LEICHTE_ECKEN_OPUS.md). Nr. 252–254 tragen, Textkorrekturen K1–K8 dort. Die Konstante in (1) ist asymptotisch `26/3 + o(1)`; `w ≤ 1` gilt erst für große `q` (K4). Die Sternwelt ist als Tripelstruktur eines Arrays unter (V) ausgeschlossen, eine isolierte Relaxation von (S1)–(S5) nicht (K8).
