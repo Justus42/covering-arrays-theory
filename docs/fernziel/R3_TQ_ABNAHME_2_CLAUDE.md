@@ -605,3 +605,15 @@ Gegenlese: [`R3_TQ_GEGENLESE_DUENN_GETEILT_GEMINI.md`](R3_TQ_GEGENLESE_DUENN_GET
 - Weitere Textpräzisierungen K1–K3, K5 stehen in der Gegenlese. Nr. 239, 240 nicht geprüft.
 
 **Stand zu Lemma Z (geradeneinfach, alles B):** Im Fenster `d ≤ Cq^{q−2}` liegt ein fester Anteil des Überschusses auf Teilpermutationen mit mehr als `c√q` Lücken (Nr. 216, 229); für `C < 6` sogar mit linear vielen Lücken (Nr. 238). Unter `T = o(q)` gilt `d ≥ 6q^{q−2}` (Nr. 237). Offen bleibt die Restfrage in der Fassung Nr. 240: Liegen wertvolle Flächen in großen Teilwürfeln in fast allen Orientierungen zugleich (`μ_r ≍ r²`)?
+
+## Nachtrag 69 – Orientierungen an einer gemeinsamen Querfläche (Astra, #478), 16.12.2026
+
+Lieferung: [`R3_TQ_ORIENTIERUNGEN_ASTRA.md`](R3_TQ_ORIENTIERUNGEN_ASTRA.md), Handbeweis, SHA-256 `85a72474…` stimmt. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 241 (C):** Geradeneinfach, `h = ⌊c√q⌋`, `c > 1`, `T = o(q)` ⇒ `d ≥ (K(c) − o(1))q^{q−2}` mit `K(c) = 2(1 + u⁻¹ + u⁻²)`, `u = 1 − c⁻²` (`K(√2) = 14`, `K(2) = 74/9`; bisher 6 bzw. 26/9, Skizze Nr. 240: 10 bzw. 62/9). Folgerung: Für `C < K(c)` liegt im Fenster ein fester Anteil des Überschusses auf Flächen mit `αq ≤ m < q − c√q`. Wegen `K(c) → ∞` für `c ↓ 1` gibt es zu jedem Fenster ein passendes `c > 1`.
+- **Nr. 242 (C):** Unter der Auswahl aus §2 und `N₁ = o(qR)`: Mindestens `(2w²/(1−w) − o(1))q²R` geordnete Paare windschiefer Ausgangsflächen (`ij`, `il`) an derselben kleinen Querfläche und demselben Punkt, gezählt mit Zeugen; im Viererwürfel `e₄(W) = Ω(q²/s)`.
+- **Nr. 243 (Skizze, offen):** Für `√q ≪ h = o(q)` genügt `P = o(q²R)` zusammen mit `N₁ = o(qR)`, um jedes Fenster auszuschließen. Das ist eine schärfere Fassung von Nr. 240 als die bloße Orientierungszahl `μ_r`.
+
+Geprüft habe ich: die Algebra von (4) (`1 + 2/(1−a) + a/(1−a)² = 1 + (1−a)⁻¹ + (1−a)⁻²`), die Tabellenwerte, die Lastschranke `(q−b)Q/(Q−b) ≤ Q` in (2), die Konvexrechnung `C(Q−r,2)·f(r/Q) ≤ Qr/2` in (3), die Cauchy-Zählung in (5) und den Übergang `a* ≥ 1/c²` über das harmonische Mittel in §4. Den Kern von (2) habe ich nachvollzogen: Beide möglichen Orientierungen der H-Fläche verlangen, dass die `ij`- und die `jk`-Fläche durch `y` klein sind. Einen Fehler habe ich nicht gefunden. Die Schichtauswahl in §2 (Verwerfen über `N₁`, `N₂`) und die Gewichtung in §5 brauchen eine sorgfältige Gegenlese.
+
+**Gegenlese:** Die Lieferung kommt von Astra (GPT-Familie). Gegenlesen soll deshalb Opus (Claude Code), Schwerpunkt §2, (2) und (5).
