@@ -537,3 +537,15 @@ Bericht: [`R3_TQ_ABGELEITETE_ZELLEN_GEMINI.md`](R3_TQ_ABGELEITETE_ZELLEN_GEMINI.
 - 8 der 21 Zellen (`t = 7, 8`) liegen außerhalb der ca-tools-Datenbank und sind nur in CKRS 2010 tabelliert.
 
 **Einordnung.** Aus vier Kopplungsbilanzen werden 21 verbesserte Tabellenzellen. Für eine Einreichung wären die drei direkten Werte die Substanz; die abgeleiteten Zellen folgen mechanisch und gehören als Liste dazu.
+
+## Nachtrag 64 – Kurzabnahme Große Lücken (Codex/Astra, #468), 16.12.2026
+
+Lieferung: [`R3_TQ_GROSSE_LUECKEN_ASTRA.md`](R3_TQ_GROSSE_LUECKEN_ASTRA.md), Skripte unter `scripts/fernziel/grosse_luecken/`. Gelesen: Ergebnis, offene Punkte, Messtabellen.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 232 | **Viererblock-Schranke:** Für echte Arrays (auch mit Geradenwiederholungen) gilt über alle Blöcke aus `q²` parallelen `ij`-Flächen eines Viererwürfels `Σ(V₄ − q²(q−1))₊ ≤ 2(q−1)(q+2)Jd`. Im Fenster liegt für fast alle (nach `v` gewichteten) Flächen und fast alle äußeren Paare der Blockwert unter `(1+δ)q²(q−1)`; insbesondere nur `O(q)` parallele Flächen mit Wert `Ω(q²)` je Block. Ohne Lückenschranke und ohne `T = o(q)` | C | erste globale Aussage, die nicht von der Lückengröße abhängt |
+| 233 | Modell bei `q = p³`, `p² − 1` Lücken: Außengeraden lassen sich mit `Θ(q²)` Richtungspaaren teilen; in der Relaxation reichen `O(q)` Einheiten je Ausgangsfläche. Eine dichte Realisierung dieses Modells schließt Nr. 232 aus | C (Relaxation) + Messung | zeigt, dass Außengeraden-Teilung allein große Lücken nicht verbietet |
+| 234 | Offen: dünn verteilte Ausgangsflächen mit stark geteilten Außengeraden; Wert gegen Überschuss bei Teilpermutationen mit Lücken; `M > 1` | offen | §6 der Lieferung |
+
+**Einordnung.** Astra liefert, was die letzte Runde verlangte: eine globale Schranke (232) und ein Modell (233), das die Lücke präzise benennt, nämlich ob dünn verteilte Ausgangsflächen ihre Außengeraden so oft teilen können wie im Modell. Die Astra-Linie ist damit an einem natürlichen Abschnittsende. **Gebündelte Gegenlese** von Nr. 229, 232, 233 durch Claude Opus als Nächstes; danach, wie verabredet, Fable mit frischem Blick auf die Restfrage 234.
