@@ -498,3 +498,21 @@ Gegenlese: [`R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md`](R3_TQ_GEGENLESE_KOPPLUNG_
 **KONSTRUKTIV-464-OPUS.** Lieferung: [`messung/KONSTRUKTIV_464_OPUS.md`](messung/KONSTRUKTIV_464_OPUS.md). Kein Treffer `≤ 327`: Familie 1 (alle 10 GF(4)-linearen Fälle) bestens 352, Familie 2 (additive Unterräume `d = 2, 3, 4`) bestens 340, Hybrid bestens 344; CP-SAT durchweg UNKNOWN, also keine Nichtexistenzaussage. Bestwert-Arrays bestehen beide Verifier. Belegart: heuristische Suche erfolglos. **Einordnung:** Die Obergrenze 328 ist mit Orbitbauarten dieser Größe nicht zu schlagen; weitere Versuche nur mit einer neuen Bauidee.
 
 **Stand der Diagonale:** 293 (B), 1172 (B, abgeleitet), 3430 (B), 49942 (C). Gebündelte Gegenlese von Nr. 225 als Abschluss des Abschnitts.
+
+## Nachtrag 61 – Gegenlese `CAN(6,8,6) ≥ 49942` (Gemini, #462) und J4-ZW-464 (Codex, #461), 16.12.2026
+
+**Gegenlese:** [`R3_TQ_GEGENLESE_KOPPLUNG_686_GEMINI.md`](R3_TQ_GEGENLESE_KOPPLUNG_686_GEMINI.md), Gemini 4 Hydrogen (Reasoning hoch) über Antigravity – dritte Modellfamilie. Identität (I₆) von Hand, eigener C++17-Enumerator über alle `k = 1…9` (0 Verletzungen, alle neun Minima exakt), Zeugen im 216-Punkte-Würfel nachgezählt, zusätzliche Ablation ohne P2 für `k ≤ 8`, Reduktionen der Lieferung nachbewiesen, globale Bilanz exakt.
+
+- **Nr. 225 → B.** Textkorrektur: Die Formel für `S_2(6)` in §4.4 der Lieferung hatte ein Loch (Ebene `y = 5`); der tatsächliche Zeuge war richtig. In der Lieferung korrigiert.
+- **Nr. 226 → B** (Optimalität innerhalb der Methode, mit Präzisierung: lineare Ungleichungen in `(Z_C, T_C, r_C, V_j, k_C, 1)`).
+
+**Stand der Diagonale (alle B):** `CAN(4,6,4) ≥ 293`, `CAN(5,7,4) ≥ 1172` (abgeleitet), `CAN(5,7,5) ≥ 3430`, `CAN(6,8,6) ≥ 49942`; extern bisher 257 / 1028 / 3126 / 47952. Damit ist der Abschnitt „Kopplungsbilanz“ abgeschlossen. Mehr gibt die Methode nach Nr. 226 nicht her.
+
+**J4-ZW-464 (Codex, ungefragt im Rahmen dieser Runde).** Lieferung: [`R3_TQ_J4_ZW_464.md`](R3_TQ_J4_ZW_464.md).
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 227 | Zwei fixierte J4-Schnitte bei `q = 4` (Gleichheitszeuge `k = 2`) brauchen in der Projektion `zw` einen Aufpreis von einer Zeile (19 statt 18 Punkte), mit Zeugen | C + Zeugen | erstes konkretes Beispiel nichtadditiver Kopplung (Nr. 221), keine neue CAN-Schranke |
+| 228 | Unter 50 713 344 kompatiblen Paaren erzwingen 476 928 (0,94 %) den Aufpreis schon durch die Paarzahl | Messung | Häufigkeit insgesamt offen |
+
+**Einordnung.** Richtige Richtung (nichtadditive Kopplung ist laut Nr. 226 der einzige Weg zu mehr), aber bisher nur ein Einzelfall mit seltener Wirkung. Keine Gegenlese, solange daraus keine Schranke folgt.
