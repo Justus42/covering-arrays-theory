@@ -201,3 +201,7 @@ Reproduktion: `python3 -I scripts/fernziel/einkarte/check.py` (Exit 0, `ALL CHEC
 | `μ₄(V) = 1 + o(1)`, Q, Q-gap | offen | folgt aus keinem der obigen Punkte; jede verlangt den Ausschluss der Sternwelt |
 | Einkarten-Modell mit `P = Θ(q²R)`, `d = O(q^{q−2})` | offen | (S3): alle Richtungen zugleich; algebraischer Versuch erreicht nur `2(√q+1)` Richtungen |
 | `N₁` außerhalb `T·h² = o(q²)` | offen | unverändert, hier als Voraussetzung benutzt |
+
+---
+
+**Hinweis der Abnahme (Nachtrag 73):** Gegengelesen von Gemini 4 Neon in [`../R3_TQ_GEGENLESE_EINKARTE_GEMINI.md`](../R3_TQ_GEGENLESE_EINKARTE_GEMINI.md). Nr. 248–250 tragen, Textkorrekturen K1–K7 dort. Wichtig: Nr. 249 gilt unter allen Voraussetzungen von Nr. 242 einschließlich `N₁ = o(qR)` (K6). Die Bemerkung „in verschiedenen Außenrichtungen“ zu E2 gilt nur für Paare im Abstand 2 (K5). E3 gilt unbedingt, seine Anwendung auf `{i,j} | Rest` bleibt Skizze (K7).
