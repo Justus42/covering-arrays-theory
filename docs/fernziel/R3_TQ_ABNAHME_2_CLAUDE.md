@@ -549,3 +549,14 @@ Lieferung: [`R3_TQ_GROSSE_LUECKEN_ASTRA.md`](R3_TQ_GROSSE_LUECKEN_ASTRA.md), Skr
 | 234 | Offen: dünn verteilte Ausgangsflächen mit stark geteilten Außengeraden; Wert gegen Überschuss bei Teilpermutationen mit Lücken; `M > 1` | offen | §6 der Lieferung |
 
 **Einordnung.** Astra liefert, was die letzte Runde verlangte: eine globale Schranke (232) und ein Modell (233), das die Lücke präzise benennt, nämlich ob dünn verteilte Ausgangsflächen ihre Außengeraden so oft teilen können wie im Modell. Die Astra-Linie ist damit an einem natürlichen Abschnittsende. **Gebündelte Gegenlese** von Nr. 229, 232, 233 durch Claude Opus als Nächstes; danach, wie verabredet, Fable mit frischem Blick auf die Restfrage 234.
+
+## Nachtrag 65 – Gegenlese Astra-Linie (Opus, #470), 16.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md`](R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md), Handprüfung plus eigene Rechenkontrolle (`q = 3, 4, 5`, 11 Mengen, 6 nichtlinear; Modell bei `p = 3, 7`, Lasttabelle bis `p = 19`), Negativkontrollen. Modellwechsel erfüllt (Astra → Claude Opus).
+
+- **Nr. 232 → B**, Konstante auf `2q(q−1)Jd` verbessert, Fensterfolgerungen mit expliziten Konstanten.
+- **Nr. 229 → B**, Präzisierungen K4–K7.
+- **Nr. 233 → B** als Modellaussage. Wichtige Korrektur der Richtung: Nicht die Realisierung schließt Nr. 232 aus, sondern **Nr. 232 schließt jede dichte Realisierung aus** (quantitativ `d ≥ (φη/8 − o(1))q^{q−1}`). Rechenfehler in einem Nebensatz (K9: `q²/h² = p²`) ohne Folgen.
+- Die Korrekturen K1–K9 stehen in der Gegenlese; die Registerfassung ist von dort übernommen, die Lieferungen bleiben unverändert.
+
+**Restfrage Nr. 234, jetzt scharf:** Ein Gegenmodell zu Lemma Z müsste im Fenster große Ausgangsflächen (Wert `≥ ηq²`) so dünn verteilen, dass im Mittel nur `O(q/η)` davon in einem echten Viererblock liegen, und trotzdem ihre Außengeraden so oft teilen wie im Modell Nr. 233. Das ist die Frage für den frischen Blick.
