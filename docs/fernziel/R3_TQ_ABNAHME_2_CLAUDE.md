@@ -527,3 +527,13 @@ Lieferung: [`R3_TQ_LINEARE_TEILPERM_ASTRA.md`](R3_TQ_LINEARE_TEILPERM_ASTRA.md),
 | 230 | Offen: Lücken `h/√q → ∞`; allgemeines Fenster mit `T` von Ordnung `q` (Satz F); Übertragung auf den Lochschnitt | offen | §4 der Lieferung |
 
 **Einordnung.** Kleiner, sauber abgegrenzter Fortschritt. Die neue Idee (Kopplung verschiedener Würfel über eine gemeinsame Außengerade) ist eine echte globale Kopplung, wie Nr. 226 sie verlangt. Sie trägt bisher aber nur bis zu Lücken der Größe `Θ(√q)`. Das eigentliche Hindernis bleibt, nämlich Teilpermutationen linearer Größe mit Lücken weit oberhalb von `√q`.
+
+## Nachtrag 63 – Abgeleitete Zellen und Literaturabgleich (Gemini, #466), 16.12.2026
+
+Bericht: [`R3_TQ_ABGELEITETE_ZELLEN_GEMINI.md`](R3_TQ_ABGELEITETE_ZELLEN_GEMINI.md), Gemini 4 Hydrogen über Antigravity. Abgleich gegen CKRS 2010 (§8, `t ≤ 8`, `k ≤ 10`) und die ca-tools-Untergrenzendatenbank (`t ≤ 6`, Stand `443f18bf`) sowie neuere Untergrenzenliteratur.
+
+- **Nr. 231 (B):** Nur Spaltenfixierung und Monotonie in `k` erzeugen Verbesserungen; zusammen mit den drei Ausgangswerten **21 Zellen über dem externen Stand** (`v = 4, 5, 6`, `t = 4…8`, `k = t+2…t+4`), Zuwächse von +55 (`CAN(5,9,5)`) bis +71 640 (`CAN(8,10,6)`). Die Herleitungen sind Standardargumente aus B-Werten und von mir nachvollzogen (Stichproben: `4·293 = 1172`, `4·1172 = 4688`, `5·3430 = 17150`, `6·49942 = 299652`); die Neuheit gilt nach diesem Abgleich, nicht erschöpfend.
+- Andere Standardungleichungen (Reduktion in `t`, Alphabetfusion, invertierte Komposition und Erweiterung) bleiben unter dem bekannten Stand.
+- 8 der 21 Zellen (`t = 7, 8`) liegen außerhalb der ca-tools-Datenbank und sind nur in CKRS 2010 tabelliert.
+
+**Einordnung.** Aus vier Kopplungsbilanzen werden 21 verbesserte Tabellenzellen. Für eine Einreichung wären die drei direkten Werte die Substanz; die abgeleiteten Zellen folgen mechanisch und gehören als Liste dazu.
