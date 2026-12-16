@@ -516,3 +516,14 @@ Gegenlese: [`R3_TQ_GEGENLESE_KOPPLUNG_575_CHATGPT.md`](R3_TQ_GEGENLESE_KOPPLUNG_
 | 228 | Unter 50 713 344 kompatiblen Paaren erzwingen 476 928 (0,94 %) den Aufpreis schon durch die Paarzahl | Messung | Häufigkeit insgesamt offen |
 
 **Einordnung.** Richtige Richtung (nichtadditive Kopplung ist laut Nr. 226 der einzige Weg zu mehr), aber bisher nur ein Einzelfall mit seltener Wirkung. Keine Gegenlese, solange daraus keine Schranke folgt.
+
+## Nachtrag 62 – Kurzabnahme Lineare Teilpermutationen (Codex/Astra, #464), 16.12.2026
+
+Lieferung: [`R3_TQ_LINEARE_TEILPERM_ASTRA.md`](R3_TQ_LINEARE_TEILPERM_ASTRA.md), Skript `scripts/fernziel/lineare_teilperm/check.py`. Modell laut Bericht Codex (GPT-6, Astra). Gelesen: Ergebnis, §1, §4.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 229 | **Verschärfung von Nr. 216:** Der Faktor vor `√q` darf größer als 1 sein. Für festes `C > 0` genügt jedes feste `c > 1` mit `C < 2 + 2c²/(c²−1)²` (für jedes `C` gibt es solche `c` nahe 1): Jedes geradeneinfache Array im Fenster `d ≤ Cq^{q−2}` trägt mindestens `βJd` Überschuss auf Flächen mit `αq ≤ m < q − c√q`; bei beschränktem `M` mit `min(a,b) < q − c√(q/M)`. Idee: die belegte Außengerade durch einen Zusatzpunkt festhalten und zählen, für welche Richtungspaare sie als Speicher dient; oft genutzte Rechtecke verlangen viele belegte Richtungen am selben Ort und koppeln so verschiedene Würfel | C | Gewinn im Faktor, nicht im Exponenten; Gegenlese gebündelt mit der nächsten Lieferung dieser Linie |
+| 230 | Offen: Lücken `h/√q → ∞`; allgemeines Fenster mit `T` von Ordnung `q` (Satz F); Übertragung auf den Lochschnitt | offen | §4 der Lieferung |
+
+**Einordnung.** Kleiner, sauber abgegrenzter Fortschritt. Die neue Idee (Kopplung verschiedener Würfel über eine gemeinsame Außengerade) ist eine echte globale Kopplung, wie Nr. 226 sie verlangt. Sie trägt bisher aber nur bis zu Lücken der Größe `Θ(√q)`. Das eigentliche Hindernis bleibt, nämlich Teilpermutationen linearer Größe mit Lücken weit oberhalb von `√q`.
