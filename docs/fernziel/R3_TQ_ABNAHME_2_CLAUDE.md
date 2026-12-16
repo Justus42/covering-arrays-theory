@@ -667,3 +667,20 @@ Gegenlesen: [`R3_TQ_GEGENLESE_WINDSCHIEF_OPUS.md`](R3_TQ_GEGENLESE_WINDSCHIEF_OP
 - Korrekturhinweise in beiden Lieferungen ergänzt.
 
 **Stand Restfrage (alles unter (V)):** Ein Fensterarray erzwingt gleichzeitig `Ω(q²R)` windschiefe Paare (Nr. 242), Häufung auf Skala `q/T_Q` (Nr. 245), Orientierungsmischung `μ₄(V) > 1` (Nr. 246) und Parallelhäufung `p₀³L` (Nr. 249). Jede der Bedingungen Q, Q-e, Q-gap, `μ₄(V) = 1 + o(1)` oder Q∥ schließt das Fenster aus (Nr. 244, 246, 249). Offen ist, eine davon aus der Einkartenstruktur zu beweisen (Nr. 247). Das bekannte Hindernis ist die Sternwelt mit dem Fall der leichten Eckpunkte (Nr. 251).
+
+## Nachtrag 74 – Leichte Ecken und gemeinsame Mittelpunkte (Astra, #488), 16.12.2026
+
+Lieferung: [`R3_TQ_LEICHTE_ECKEN_ASTRA.md`](R3_TQ_LEICHTE_ECKEN_ASTRA.md), Handbeweis, SHA-256 `e4747c30…`. Kurzabnahme, keine Gegenlese. Voraussetzungen durchweg (V) wie Nr. 242 (geradeneinfach, Fenster mit `C ≥ 6`, `h = o(q)`, `T = o(q)`, `N₁ = o(qR)`, Auswahl `V`, `𝒯` mit einer Wahl je Schicht).
+
+Astra hat Fall γ nicht direkt beschränkt. Es umgeht ihn: Die Paare vom Typ α (zwei Mittelpunkte am selben Punkt für dasselbe Paar `ij`) sind erzwungen, und leichte Schichten tragen zu ihnen nichts bei.
+
+- **Nr. 252 (C): Mittelpunktschranke.** Für jede Teilfamilie `𝒜 ⊆ 𝒯` mit höchstens `a` Mittelpunkten je `(P,y)` gilt `|𝒜|/(qR) ≤ 14(ah/q)^{1/4}` für `1 ≤ a ≤ q/h` (1). Beweis: höchstens `b` Mittelpunkte je Punkt behalten; zyklische Pfeile vom Grad `D` in jeder Querflächengruppe; zwei Pfeile auf demselben `k`-Niveau ergeben zwei Punkte einer `ij`-Fläche `B`; die Rückzählung bezahlt nur Inzidenzen `(B,x,i)`.
+- **Nr. 253 (C): α-Paare und Ausschluss der Sternwelt.** `A_α = Σ_{P,y} r(P,y)(r(P,y)−1) = Ω_{C,ε}((q/h)·qR)` und `A_α ≤ |𝒟₂|`. Also `𝔼b₂ = Ω(q/h)`, das ist stärker als `p₀³L` aus Nr. 249. Teilfamilien mit einem Mittelpunkt je `(P,y)` haben `o(N)` Tripel. Damit ist die Sternwelt aus Nr. 251 als Bild eines Fensterarrays ausgeschlossen. Nr. 251 ist als Hindernis überholt.
+- **Nr. 254 (C): Kriterium ohne Punktwahl.** `g(P)` = größte Zahl zulässiger Mittelpunkte an einem Punkt von `P`, bestimmbar vor der Tripelwahl. Für Schwellen `a_q = o(q/h)` und `b_q = o(q)` hat das Ereignis `(m_P = 1 ∧ g(P) ≤ a_q) ∨ (m_P ≥ 2 ∧ g(P) ≤ b_q)` unter `(F,P)` Wahrscheinlichkeit `o(1)` (9). Ein positiver Limes superior schließt das Fenster aus. Schichten vom Typ γ haben `g(P) = 0`.
+- **Nr. 255 (offen):** Eine obere Schranke `A_α = o((q/h)·qR)` würde unter (V) das Fenster ausschließen. Gleichwertig gesucht ist eine geometrische Beschränkung vieler Mittelpunkte am selben `(P,y)`. Die Rückzählung verliert den Faktor `b` (Astra §4).
+
+Nachgerechnet: (2) (`m ≤ 2(m−1)` für `m ≥ 2`); Schritt 1 (gestrichene Grade `≤ s_y/b`, Minimum `≤` geometrisches Mittel, `J ≤ q²`); Schritt 2 (höchstens `h` Querflächen je Orientierung und `(F,k)`, Verlust `2whDR`); Schritt 3 (verschiedene Endniveaus in einer Fläche und `x_i ≠ y_i` aus der Geradeneinfachheit; `x, z` in derselben `ij`-Fläche; Faser `b·D·1`); die Kombination `M ≤ 2(q−1)(1+b)R/D`; die Parameterwahl (`D ≤ 4a/t³`, Summe `≤ 14t`; numerisch geprüft, der Quotient bleibt unter 8,1); die Injektion `A_α ≤ |𝒟₂|`; (9). Einen Fehler habe ich nicht gefunden.
+
+**Bewertung:** Das ist der bisher stärkste Schritt in der Restfrage. Er beseitigt das von Fable benannte Hindernis und hebt die erzwungene Parallelhäufung von `√(q/h)` auf `q/h`. Lemma Z bleibt offen.
+
+**Gegenlese:** Astra (GPT-Familie) → Opus. Wegen der Tragweite (Nr. 251 überholt) gleich, nicht gebündelt.
