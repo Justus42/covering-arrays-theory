@@ -708,3 +708,19 @@ Nachgerechnet: die untere Schranke (Verlust in Schritt 2 ist `2whDR = wqR/4`, es
 **Einordnung:** Nr. 255 bleibt offen, ist aber schärfer gefasst. Jede Verbesserung muss nicht nur Mittelpunkte am Endpunkt zählen, sondern gemeinsame Koordinatenwerte zwischen der Fläche `B` und den Querflächengruppen über viele Würfel hinweg begrenzen. Das lineare Modell zeigt, dass dafür die fehlenden Zeilen und Spalten der echten H-Flächen und die globale Überdeckung gebraucht werden. Lokale Zählung allein reicht nicht.
 
 **Gegenlese:** gebündelt mit dem nächsten Schritt zu Nr. 255.
+
+## Nachtrag 77 – Schnittzählung (Gemini 4 Neon, #494), 16.12.2026
+
+Lieferung: [`R3_TQ_SCHNITTZAEHLUNG_GEMINI.md`](R3_TQ_SCHNITTZAEHLUNG_GEMINI.md), Handbeweis, SHA-256 `4838f9ce…`. Kurzabnahme, keine Gegenlese. Voraussetzungen (V) wie Nr. 257, `D = ⌊q/(8h)⌋`.
+
+Neon hat die Schranke `o(D²R)` für die rechte Seite von Nr. 257 nicht bewiesen. Es zeigt stattdessen, dass dieser Weg ohne den Kern von Nr. 255 nicht tragen kann.
+
+- **Nr. 258 (C): Fehlzeilen-Einschluss.** Für jede behaltene Gruppe `(G,k)`, `G ∥ ik`, und jede dort benutzte `F ∈ V` liegen die `i`-Werte der Gruppe in `U_i(F) ∪ E₁(F,G)`, und `Σ |E₁(F,G)| ≤ N₁`. Folgerung: `h ≤ √(q/(8(1+η)))` ist unter (V) ausgeschlossen. **Einordnung:** Diesen Bereich deckt schon Nr. 215 I ab (`h² ≤ (1−γ)q` bei `T = o(q)`, `M = 1`), mit besserer Konstante. Neu ist nur der Weg.
+- **Nr. 259 (C): Barriere für Nr. 257.** `S_RHS ≥ D²/(q−1)·Σ_{x,i} c(x,i)² − 4DR` mit `(3w/2 − o(1))R ≤ Σ c(x,i) ≤ 4R`, und `S_RHS ≥ D·Σ β_full(x,i)·c(x,i)`. Dabei ist `c(x,i)` die Zahl der Mittelpunkte `k` mit behaltener `ik`-Gruppe an `x`. Also verlangt `S_RHS = o(D²R)` schon `Σ c(x,i)² = o(qR)`. Das ist im Kern wieder der Ausschluss vieler Mittelpunkte am selben Punkt (Nr. 255). Nr. 257 umgeht Nr. 255 also nicht.
+- **Nr. 260 (C, bedingt):** Unter (V) und (Z1) `Σ β_H·c = o(DR)` sowie (Z2) `μ ≤ M₀` mit `M₀T = o(D²)` oder (Z2′) `c ≤ b`, `bT = o(qD)` und Dekorrelation folgt `S_RHS = o(D²R)`, also kein Fenster.
+
+Nachgerechnet: Behauptung 1 (Injektion `((G,k),F,u_i) ↦ (F,k,u)` in die `N₁`-Menge: `u_{j′} = y_{j′}` liegt in einer leeren Spalte von `F`, die Zeile `u_i ∉ U_i(F)` ist belegt, `k` ist frei; je `((G,k),F)` höchstens `h` Tripel), Behauptung 2 (Injektion `(x,i,j,k) ↦ (G_ij(x),x,i,k)`, `J_ij(x) ⊆ I_i(B,x)`, Cauchy über `q − 1` Werte, `Σc = Σd′`), Behauptung 3 (Zerlegung nach `B ∈ H`, `Σ_{B∉H} 2m(m−1) ≤ 2TR`). Einen Fehler habe ich nicht gefunden. Nicht geprüft: das lokale Quadrikmodell `Q⁺(3,p)` in §4. Es trägt nur eine Bemerkung.
+
+**Einordnung:** Nach Nr. 256 (lokal scharf) und Nr. 259 (Barriere) führen weder die Rückzählung noch die Schnittzählung an Nr. 255 vorbei. Offen bleibt der Kern: viele Mittelpunkte am selben Punkt geometrisch auszuschließen, also `Σ c(x,i)² = o(qR)` bzw. `A_α = o((q/h)qR)` unter (V).
+
+**Gegenlese:** gebündelt mit Nr. 256, 257 und dem nächsten Schritt (Gemini → Opus bzw. GPT-Familie).
