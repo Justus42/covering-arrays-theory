@@ -656,3 +656,14 @@ Lieferung: [`claude/R3_TQ_EINKARTE_FABLE.md`](claude/R3_TQ_EINKARTE_FABLE.md), R
 Nachgerechnet: G1 (Inzidenz bestimmt den Würfel, `U ≤ (1−3w)qR`); G3 (`e ≤ C(|D_k|,2)`, Hölder-Kette bis `2N²/Σ|D_k|`); E1 Schritte 1–6 (Indexzahl `q(q−1)·#G`, `#G ≤ R/L`, Abzug nicht guter `l` `o(q²R)`, Cauchy, `y′_l ≠ y_l` aus Geradeneinfachheit, `κ′ ≠ κ` aus „`l` gut“, Faser `≤ q − 1`, Mittel `p₀³L`); E2; den Beweis von E3. Einen Fehler habe ich nicht gefunden.
 
 **Gegenlese:** gebündelt mit Nr. 244–246. Fables Nr. 248–250 liest Gemini 4 Neon (Antigravity), ChatGPTs Nr. 244–246 liest Opus.
+
+## Nachtrag 73 – Gegenlesen Windschief (Opus, #486) und Einkarte (Gemini 4 Neon, #485), 16.12.2026
+
+Gegenlesen: [`R3_TQ_GEGENLESE_WINDSCHIEF_OPUS.md`](R3_TQ_GEGENLESE_WINDSCHIEF_OPUS.md) (ChatGPT → Opus) und [`R3_TQ_GEGENLESE_EINKARTE_GEMINI.md`](R3_TQ_GEGENLESE_EINKARTE_GEMINI.md) (Fable → Gemini). Modellwechsel jeweils erfüllt. Opus' Begleitskript nachgefahren: `sha256sum -c` 3/3, Ausgabe bytegleich (`1abca1a6…`), Negativkontrolle Exit 1.
+
+- **Nr. 244, 245, 246 → B** (bedingt, Voraussetzungen wie Nr. 242). Beide wichtigen Korrekturen sind im Register: Quantorenreihenfolge bei Q-gap (`α, η` vor `ε`, Opus K6) und Einordnung gegen Lemma O (Opus K10). Nachgerechnet: `6w = 2(1−w)/(2−3w)` genau bei `w = (7−√13)/18`, also `C ≈ 10,61`.
+- **Nr. 248, 249 → B** (G1, G3, E1, E2, Q∥ bedingt; G2 unbedingt). **Nr. 250 → B** (Lemma E3 unbedingt). Die Anwendung auf `{i,j} | Rest` bleibt Skizze.
+- **Opus B1:** Aus `T_Q ≥ 2wq/h` und `T_Q ≤ T = o(q)` folgt `h → ∞` auf jeder Fensterfolge unter (V).
+- Korrekturhinweise in beiden Lieferungen ergänzt.
+
+**Stand Restfrage (alles unter (V)):** Ein Fensterarray erzwingt gleichzeitig `Ω(q²R)` windschiefe Paare (Nr. 242), Häufung auf Skala `q/T_Q` (Nr. 245), Orientierungsmischung `μ₄(V) > 1` (Nr. 246) und Parallelhäufung `p₀³L` (Nr. 249). Jede der Bedingungen Q, Q-e, Q-gap, `μ₄(V) = 1 + o(1)` oder Q∥ schließt das Fenster aus (Nr. 244, 246, 249). Offen ist, eine davon aus der Einkartenstruktur zu beweisen (Nr. 247). Das bekannte Hindernis ist die Sternwelt mit dem Fall der leichten Eckpunkte (Nr. 251).

@@ -216,3 +216,7 @@ Genau an dieser Stelle fehlt die zusätzliche Struktur: eine Kontrolle der **gem
 | P=o(q²R) oder K13 ohne Zusatzannahme an die Blockprofile | Skizze | Kontrolle der gemischtorientierten Profile deutlich unter der Nr.-232-Kappe oder eine andere Einkarten-Struktur |
 | Modell in einer Karte mit allen Richtungen in beiden Rollen und P=Θ(q²R) | Skizze | vollständige gleichzeitige Schichtbedienung und Überschussabrechnung in einer Karte; kein Modell geliefert |
 | Entfernen der N₁-Voraussetzung für √q≪h=o(q) und T=o(q) allein | Skizze | B1 deckt Th²=o(q²) ab; außerhalb dieses Bereichs neue N₁-Kontrolle nötig |
+
+---
+
+**Hinweis der Abnahme (Nachtrag 73):** Gegengelesen von Claude Opus in [`R3_TQ_GEGENLESE_WINDSCHIEF_OPUS.md`](R3_TQ_GEGENLESE_WINDSCHIEF_OPUS.md). Nr. 244–246 tragen als bedingte Aussagen, Textkorrekturen K1–K11 dort. Wichtig: Bei Q-gap werden `α, η` vor `ε` gewählt (K6). Lemma O gibt schon `μ₄(V) ≥ 6w`, stärker als (W9) für `C < 10,61` (K10).
