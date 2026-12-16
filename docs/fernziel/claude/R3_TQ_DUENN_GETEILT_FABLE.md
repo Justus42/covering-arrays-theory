@@ -13,7 +13,7 @@
 
 ## 1. Abgleich und Richtungswechsel
 
-Gelesen: [Nachtrag 53–56, 62–65](../R3_TQ_ABNAHME_2_CLAUDE.md), [Große Lücken](../R3_TQ_GROSSE_LUECKEN_ASTRA.md), [Gegenlese](../R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md), [Lineare Teilperm.](../R3_TQ_LINEARE_TEILPERM_ASTRA.md), [Über (a)](../R3_TQ_UEBER_KLASSE_A_ASTRA.md), Register Nr. 208–217, 219–226, 229, 232, 233, Lemma R, K3′.
+Gelesen: [Nachtrag 53–56, 62–65](../R3_TQ_ABNAHME_2_CLAUDE.md), [Große Lücken](../R3_TQ_GROSSE_LUECKEN_ASTRA.md), [Gegenlese](../R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md), [Lineare Teilperm.](../R3_TQ_LINEARE_TEILPERM_ASTRA.md), [Über (a)](../R3_TQ_UEBER_KLASSE_A_ASTRA.md), [MF2](../R3_TQ_MITTELFLAECHEN_2_ASTRA.md), Register Nr. 208–217, 219–226, 229, 232, 233, Lemma R, K3′.
 
 Notation wie dort. `S ⊆ [q]^{q+2}` trifft jede Koordinaten-2-Fläche, `B = q^q`, `|S| = B + d`, `J = C(q+2,2)`, `R = Jd = Σ_F (m_F − 1)`. `v(F)`, `a`, `b`, `t(x)` wie in K3′. `M` ist die größte Geradenbesetzung.
 
