@@ -1,0 +1,40 @@
+T1 Schritt 1: 20000 Zufallsfaelle geprueft
+   q=2: J=6, q^2=4, J<=q^2: False
+   q=3: J=10, q^2=9, J<=q^2: False
+   q=4: J=15, q^2=16, J<=q^2: True
+   q=5: J=21, q^2=25, J<=q^2: True
+   q=6: J=28, q^2=36, J<=q^2: True
+   q=7: J=36, q^2=49, J<=q^2: True
+   q=8: J=45, q^2=64, J<=q^2: True
+   q=9: J=55, q^2=81, J<=q^2: True
+   q=10: J=66, q^2=100, J<=q^2: True
+   q=11: J=78, q^2=121, J<=q^2: True
+T2 q=5 n=4 b=1 D=1 rep=0: |S|=93 Gruppen=46 K=20 Faser max=1 (<= bD=1)
+T2 q=5 n=4 b=1 D=1 rep=1: |S|=85 Gruppen=47 K=24 Faser max=1 (<= bD=1)
+T2 q=5 n=4 b=1 D=1 rep=2: |S|=90 Gruppen=54 K=18 Faser max=1 (<= bD=1)
+T2 q=5 n=4 b=2 D=1 rep=0: |S|=89 Gruppen=152 K=114 Faser max=2 (<= bD=2)
+T2 q=5 n=4 b=2 D=1 rep=1: |S|=87 Gruppen=131 K=108 Faser max=2 (<= bD=2)
+T2 q=5 n=4 b=2 D=1 rep=2: |S|=88 Gruppen=129 K=86 Faser max=2 (<= bD=2)
+T2 q=5 n=4 b=2 D=2 rep=0: |S|=80 Gruppen=40 K=54 Faser max=2 (<= bD=4)
+T2 q=5 n=4 b=2 D=2 rep=1: |S|=82 Gruppen=41 K=64 Faser max=2 (<= bD=4)
+T2 q=5 n=4 b=2 D=2 rep=2: |S|=87 Gruppen=40 K=78 Faser max=2 (<= bD=4)
+T2 q=5 n=5 b=1 D=2 rep=0: |S|=387 Gruppen=22 K=4 Faser max=1 (<= bD=2)
+T2 q=5 n=5 b=1 D=2 rep=1: |S|=392 Gruppen=25 K=6 Faser max=1 (<= bD=2)
+T2 q=5 n=5 b=1 D=2 rep=2: |S|=392 Gruppen=25 K=10 Faser max=1 (<= bD=2)
+T2 q=7 n=4 b=2 D=2 rep=0: |S|=240 Gruppen=195 K=410 Faser max=4 (<= bD=4)
+T2 q=7 n=4 b=2 D=2 rep=1: |S|=244 Gruppen=210 K=520 Faser max=3 (<= bD=4)
+T2 q=7 n=4 b=2 D=2 rep=2: |S|=247 Gruppen=218 K=490 Faser max=3 (<= bD=4)
+T2 q=7 n=4 b=3 D=3 rep=0: |S|=251 Gruppen=253 K=1706 Faser max=4 (<= bD=9)
+T2 q=7 n=4 b=3 D=3 rep=1: |S|=250 Gruppen=262 K=1790 Faser max=5 (<= bD=9)
+T2 q=7 n=4 b=3 D=3 rep=2: |S|=252 Gruppen=249 K=1580 Faser max=6 (<= bD=9)
+T2 q=6 n=5 b=2 D=3 rep=0: |S|=815 Gruppen=76 K=70 Faser max=2 (<= bD=6)
+T2 q=6 n=5 b=2 D=3 rep=1: |S|=818 Gruppen=74 K=72 Faser max=2 (<= bD=6)
+T2 q=6 n=5 b=2 D=3 rep=2: |S|=827 Gruppen=67 K=54 Faser max=1 (<= bD=6)
+T2 q=4 n=5 b=3 D=1 rep=0: |S|=165 Gruppen=488 K=638 Faser max=2 (<= bD=3)
+T2 q=4 n=5 b=3 D=1 rep=1: |S|=162 Gruppen=506 K=656 Faser max=3 (<= bD=3)
+T2 q=4 n=5 b=3 D=1 rep=2: |S|=153 Gruppen=467 K=638 Faser max=2 (<= bD=3)
+T3 (6)/t max = 12.2794 bei a=1, t=0.9975 (Schranke 14; w = 1)
+T3 Stern: max f/sqrt(h/q) = 6.0000 (Schranke 8; w = 1)
+T4 Injektion: 200 Zufallslagen, Bild = D_2 exakt (Bijektion auf Abstand 2)
+FEHLERZAHL: 0 je Teil: []
+ALL CHECKS PASSED
