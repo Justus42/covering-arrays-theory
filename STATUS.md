@@ -28,13 +28,13 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (B). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Hindernis: Flächen `Θ(q)` (Nr. 211, B); K2 offen. MF/MF2 (B). [Nr. 216](docs/fernziel/R3_TQ_UEBER_KLASSE_A_ASTRA.md) (B), Nr. 229 (C), [große Lücken](docs/fernziel/R3_TQ_GROSSE_LUECKEN_ASTRA.md) Viererblöcke (C). (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A zweitgeprüft (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
+- R3/R4 `t = q`: Satz O `d ≥ 3,01·B/q²` (`q ≥ 48559`). `ω` ⇔ Lemma Z ⇐ KV-L ⇐ KV-U ⇐ KV-H (Implik. B). Z-T ([`TQ-ZT`](docs/ANSAETZE.md)): per. linear Rg. 4–7, KV-L Rg. ≤ 6, `C₁ < 2` aus (B). `TQ-SCHUBFACH` geparkt (B). [Bruen](docs/fernziel/R3_TQ_BRUEN_ASTRA.md): P1/P2 widerlegt (C). Lochschnitt: K widerlegt; [Naben](docs/fernziel/R3_TQ_KRITERIUM_B_NABEN_OPUS.md) per Spaltenwechsel, B_N ⇒ Z, Hindernis: Flächen `Θ(q)` (Nr. 211, B); K2 offen. MF/MF2 (B). [Nr. 216](docs/fernziel/R3_TQ_UEBER_KLASSE_A_ASTRA.md) (B), Nr. 229, 232/233 ([große Lücken](docs/fernziel/R3_TQ_GROSSE_LUECKEN_ASTRA.md)): C, [Gegenlese](docs/fernziel/R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md): hält. (ii) [Teilperm.](docs/ANSAETZE.md#teilpermutationen): Satz L, F; F1/F3/F4-A (DRAT, B); offen: Fenster, (R), nicht geradeneinfach.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?
 - Abnahme Gegenlese Kopplung `q = 6` (Gemini)?
 - Welcher Vorschlag von Sol (`SOL-3`) nach der Untergrenze?
-- Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²` (`q ≤ 9`). SDP ≥ q²/12 (Satz U). `(2,8,4)` offen.
+- Korang-SDP ([Abnahme 2](docs/fernziel/R3_TQ_EXAKT_SDP2_ABNAHME_CLAUDE.md)): exakt `M ≤ 23` (`q = 7`), `M ≤ 32` (`q = 8`); SDP `≤ 0,51 q²`, `≥ q²/12`. `(2,8,4)` offen.
 
 ## Verweise
 
