@@ -560,3 +560,17 @@ Gegenlese: [`R3_TQ_GEGENLESE_ASTRA_LINIE_OPUS.md`](R3_TQ_GEGENLESE_ASTRA_LINIE_O
 - Die Korrekturen K1–K9 stehen in der Gegenlese; die Registerfassung ist von dort übernommen, die Lieferungen bleiben unverändert.
 
 **Restfrage Nr. 234, jetzt scharf:** Ein Gegenmodell zu Lemma Z müsste im Fenster große Ausgangsflächen (Wert `≥ ηq²`) so dünn verteilen, dass im Mittel nur `O(q/η)` davon in einem echten Viererblock liegen, und trotzdem ihre Außengeraden so oft teilen wie im Modell Nr. 233. Das ist die Frage für den frischen Blick.
+
+## Nachtrag 67 – Kurzabnahme Dünn geteilt (Fable, #473), 16.12.2026
+
+Lieferung: [`claude/R3_TQ_DUENN_GETEILT_FABLE.md`](claude/R3_TQ_DUENN_GETEILT_FABLE.md), Skript `scripts/fernziel/duenn_geteilt/check.py`. Gelesen: Ergebnis, §1, §3 (Satz D1, Korollar D2) vollständig, §2, §4, §5 in der Übersicht. Restfrage Nr. 234 nicht entschieden, wie Fable klar sagt.
+
+| Nr. | Aussage | Belegart | Bemerkung |
+|---|---|---|---|
+| 236 | Lemma S, O: In jedem `r`-Würfel trägt jede Orientierung denselben Überschuss; daraus `R_𝓑/R ≤ μ_r(𝓑)/C(r,2)` (`μ_r`: in wie vielen Orientierungen Flächen aus `𝓑` im selben Würfel liegen) | C (exakt) + Messung `CA(328;4,6,4)` | |
+| 237 | **Satz D1:** Für eine Familie `H` fast voller Flächen mit `h = o(q)` Lücken und `T = o(q)` gilt `Σv ≤ (1/3 + o(1))qR`, also `d ≥ (6 − o(1))q^{q−2}`; Beweis über Lemma O mit `r = 3` und Nr. 215 §2 (B) | C | gilt für alle `h = o(q)`; ohne Fensterannahme |
+| 238 | **Korollar D2:** Für `C < 6`, `M` fest: Jedes Array im Fenster `d ≤ Cq^{q−2}` trägt mindestens `γJd` Überschuss auf Flächen mit `m ≥ γq` und `min(a,b) ≤ (1−γ)q`; bei `M = 1` Teilpermutationen mit **linear vielen Lücken** | C | stärker als Nr. 229 (dort Lücken `> c√q`), aber nur für `C < 6` |
+| 239 | Dünne Variante des Modells Nr. 233: höchstens `h` statt `h²` Plätze je Block, Abrechnung unverändert; Nr. 232 trennt starke Teilung und dünne Verteilung auf Relaxationsebene also nicht | C (Relaxation) + Messung `p = 3, 7` | kein Signal gegen den Weg: die Relaxation hat viele Karten, ein echtes Array eine |
+| 240 | Neue Fassung der Restfrage: „starke Teilung“ heißt `μ_r ≍ r²`; Lemma Z folgt, sobald für jedes `ε` ein `r = r(q)` mit `μ_r = o(r²)` für die wertvollen Flächen existiert. Verschärfung auf `C ≥ 6 + 2c²/(c²−1)²` | Skizze | |
+
+**Einordnung.** Satz D1 ist der interessanteste Punkt: Unter `T = o(q)` verdoppelt er die bisherige unbedingte Konstante (Satz O: `3,01`) auf `6`, und Korollar D2 verschiebt für kleine Fenster das Hindernis von `√q`-Lücken zu linearen Lücken. Beides hängt an einem kurzen Argument über Dreierwürfel (Schritt 2 des Beweises: jede `V`-Fläche einer anderen Orientierung schneidet eine der maximalen Orientierung in einer Geraden). **Gegenlese durch eine andere Modellfamilie als Nächstes**, eng auf Lemma O, D1, D2.
