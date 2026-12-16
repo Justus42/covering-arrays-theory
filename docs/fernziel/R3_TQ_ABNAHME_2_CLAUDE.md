@@ -724,3 +724,19 @@ Nachgerechnet: Behauptung 1 (Injektion `((G,k),F,u_i) ↦ (F,k,u)` in die `N₁`
 **Einordnung:** Nach Nr. 256 (lokal scharf) und Nr. 259 (Barriere) führen weder die Rückzählung noch die Schnittzählung an Nr. 255 vorbei. Offen bleibt der Kern: viele Mittelpunkte am selben Punkt geometrisch auszuschließen, also `Σ c(x,i)² = o(qR)` bzw. `A_α = o((q/h)qR)` unter (V).
 
 **Gegenlese:** gebündelt mit Nr. 256, 257 und dem nächsten Schritt (Gemini → Opus bzw. GPT-Familie).
+
+## Nachtrag 78 – Leere Ecken und gemeinsame Ursprungsrichtungen (Dot, ChatGPT), 16.12.2026
+
+Lieferung: [`R3_TQ_LEERE_ECKEN_DOT.md`](R3_TQ_LEERE_ECKEN_DOT.md) (Upload, SHA-256 `9c29dc0f…`), Handbeweis am Stand `4e591ba`, Modell ChatGPT (Dot, GPT-Familie). Kurzabnahme, keine Gegenlese. Dot hat den Angriff selbst vorgeschlagen.
+
+- **Nr. 261 (C): Lemma „leere Ecke“.** Jedes von Astra (Nr. 252, Schritt 3) gezählte Pfeilpaar `y → x` (`ik`), `y → z` (`jk`) auf gleichem Endniveau `t` hat die Ecke `e = y[k ← t]`. Sie ist leer, und `y, x, z` liegen auf den drei Geraden durch `e`. Exakt gilt `K = Σ_{e∉S} Σ_k |I(e,k)|(|I(e,k)|−1)`. Dafür genügt die Geradeneinfachheit.
+- **Nr. 262 (C, außerhalb (V)): Prüfsummen-Beispiel.** `q = p²`, `q` Spalten, `S = S₀ ∪ P` mit MDS-Kern `S₀` (zwei Prüfsummen über `𝔽_q`) und `P ⊂ 𝔽_p^q` (erste Prüfsumme). Das Beispiel ist geradeneinfach, deckt jede 2-Fläche ab, und `K/(D²R₀) ≥ 2(q−2)/D`. Die Häufung bleibt auch bei zufälligen Zyklen. Wie Nr. 256 ist es nur lokal: `q` statt `q+2` Spalten, keine fast vollen Flächen.
+- **Nr. 263 (C, unter (V)): Strukturlemma.** Die Zyklen lassen sich so wählen, dass mindestens `c₁D²R` Pfeilpaare je mindestens `c₂D` gemeinsame Ursprungsrichtungen `ℓ` tragen. Eine solche Richtung heißt: Dieselbe `F ∥ iℓ` trägt Tripel an `y` und `x`, und dieselbe `F′ ∥ jℓ` trägt Tripel an `y` und `z`. Beide liegen im Viererwürfel mit den Achsen `i, j, k, ℓ`. Konstanten: `δ = w_*/4`, `a = δ²/2`, `η = a/8`, `γ = ηa²/32`, `c₂ = γ/8`, `c₁ = γ/2`.
+- **Nr. 264 (C, unter (V)): lokale Kosten bei gleichem Ursprungsniveau.** Haben `F, F′` denselben festen `k`-Wert, so tragen mindestens `q − 2h` verschiedene `ij`-Flächen in diesem Viererwürfel je zwei Punkte. Bei verschiedenen `k`-Werten fällt diese Buchung weg.
+- **Nr. 265 (offen):** Globale Bilanz. Offen ist, ob die gleichstufigen Inzidenzen einen festen Anteil haben und ob `Σ_B a_B` begrenzt ist (dieselbe Fläche `B` kann vielfach bezahlt werden). Für den windschiefen Teil (verschiedene `k`-Werte) fehlt eine Kopplung, die eine begrenzte Ressource verbraucht.
+
+Nachgerechnet: die Bijektion in Nr. 261; die Überdeckung und Geradeneinfachheit in Nr. 262, `m_G ∈ {0, p}` auf `P`, `K = qD(q−1)(q−2)|P|`; in Nr. 263 die Kette `𝔼Z ≥ D·U²/(4qR) − U` (`d(d−1)/(r−1) ≥ d²/r − d/(r−1)`, `r − 1 ≥ D`), höchstens `q` Ursprünge je Gruppe, „reich“ ⇒ `d′_yk ≥ ηq` (jede Marke gibt eine behaltene Gruppe in Richtung `ℓk`), höchstens `4qR/η` Fächer, `ℓ ∉ {i,j,k}`, Übergang von Inzidenzen zu Paaren; in Nr. 264 die leere `ℓ`-Gerade im Schnitt und `q − 2h` gemeinsame `ℓ`-Werte. Einen Fehler habe ich nicht gefunden.
+
+**Einordnung:** Das ist der erste Schritt, der die echte Herkunft der Pfeile aus fast vollen Flächen in die Zählung zurückholt. Daran sind Nr. 256, 259 und 262 als lokale Modelle gescheitert. Die Bruchstelle verschiebt sich auf die Frage, ob die erzwungenen Viererwürfel dieselben Flächen mehrfach benutzen können.
+
+**Gegenlese:** gebündelt. Nr. 256–264 stammen aus GPT- (Astra, Dot) bzw. Gemini-Modellen (Neon) und werden zusammen von Opus gegengelesen.
