@@ -38,4 +38,4 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 
 ## Verweise
 
-[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [J4 lokal](docs/fernziel/R3_TQ_J4_ZW_464.md), [Archiv bis 29.11.2026](docs/history/README.md).
+[Literatur](docs/LITERATURE.md), [Listen](data/INDEX.csv), [Läufe](docs/RUN_LOG.md), [J4-Paare](docs/fernziel/R3_TQ_J4_ZW_464.md), [Archiv bis 29.11.2026](docs/history/README.md).
