@@ -684,3 +684,14 @@ Nachgerechnet: (2) (`m ≤ 2(m−1)` für `m ≥ 2`); Schritt 1 (gestrichene Gra
 **Bewertung:** Das ist der bisher stärkste Schritt in der Restfrage. Er beseitigt das von Fable benannte Hindernis und hebt die erzwungene Parallelhäufung von `√(q/h)` auf `q/h`. Lemma Z bleibt offen.
 
 **Gegenlese:** Astra (GPT-Familie) → Opus. Wegen der Tragweite (Nr. 251 überholt) gleich, nicht gebündelt.
+
+## Nachtrag 75 – Gegenlese Leichte Ecken (Claude Opus, #490), 16.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_LEICHTE_ECKEN_OPUS.md`](R3_TQ_GEGENLESE_LEICHTE_ECKEN_OPUS.md). Modellwechsel erfüllt (Astra → Opus). Begleitskript nachgefahren: `sha256sum -c` 3/3, Ausgabe bytegleich (`e8ee3f03…`), Negativkontrolle Exit 1.
+
+- **Nr. 252, 253, 254 → B** (bedingt unter (V)). Kein Beweisfehler; K1–K8 sind Textpräzisierungen.
+- **Sternwelt:** Der Ausschluss trägt für die Tripel eines echten Arrays unter (V), ohne die Idealannahmen von Fable §4 und für jedes feste `C ≥ 6`. Nicht entschieden ist eine isolierte Relaxation von (S1)–(S5). Der Bestandteil, den Fables Prüfungen nicht einzeln zählen, sind die Flächen `B` aus Astras Schritt 3.
+- **Korrektur zu Nachtrag 74:** Meine Angabe „Quotient unter 8,1“ beruhte auf vier Stichproben für `(q,h)` mit `w = 1`. Über einen größeren Bereich liegt das Maximum bei `w = 1` bei 12,3 (Opus T3), also weiter unter 14. Asymptotisch ist die Konstante unter (V) `26/3`.
+- **Zusatz (C, Opus):** Welten mit `o(q/h)` Mittelpunkten je `(P,y)` auf einem festen Anteil sind unter (V) ausgeschlossen, darunter Fables Zwischenwelten mit `|A| = o(q/h)`.
+
+**Stand Restfrage:** Offen ist Nr. 255. Ein Fensterarray muss an typischen Punkten `≳ q/h` Mittelpunkte für dasselbe Paar tragen. Gesucht ist eine Schranke `A_α = o((q/h)qR)` oder ein geometrischer Grund, warum so viele Mittelpunkte am selben `(P,y)` unvereinbar sind. Astras Rückzählung verliert dafür den Faktor `b`.
