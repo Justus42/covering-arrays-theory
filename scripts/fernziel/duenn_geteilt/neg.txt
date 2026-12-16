@@ -1,0 +1,22 @@
+A q=4 N=327 d=71 R=1075 alle Flaechen getroffen=False
+A r=3 Summe_max=1258 mu_r=2.788553 von 3 Schranke R>=943.50
+A r=3 Wuerfel=1280 aktiv=496 verletzt=20 Summe_e=1420 C(r,2)*Summe_e=4260 Summe_b=3508 Anteil=0.823474 Orientierungen_mit_grossen={0: 176, 3: 320}
+A r=4 Summe_max=968 mu_r=5.435950 von 6 Schranke R>=968.00
+A r=4 Wuerfel=240 aktiv=216 verletzt=15 Summe_e=1065 C(r,2)*Summe_e=6390 Summe_b=5262 Anteil=0.823474 Orientierungen_mit_grossen={6: 216}
+A r=5 Summe_max=384 mu_r=9.135417 von 10 Schranke R>=960.00
+A r=5 Wuerfel=24 aktiv=24 verletzt=6 Summe_e=426 C(r,2)*Summe_e=4260 Summe_b=3508 Anteil=0.823474 Orientierungen_mit_grossen={10: 24}
+A R_gross/R=877/1075=0.815814
+B p=3 q=27 h=9 n=26 Plaetze_je_Block original=81 duenn=81 (h=9, 2q=54) D-Nachbarn_gleicher_Farbe=3200 Rechteckpaare=4800/5900 min_Anteil=0.7898 Platzpunkt=216 ausgezeichnete_Reihen=884
+B p=7 q=343 h=49 n=338 Plaetze_je_Block original=2401 duenn=2401 (h=49, 2q=686) D-Nachbarn_gleicher_Farbe=2880 Rechteckpaare=161390/167793 min_Anteil=0.9616 Platzpunkt=488 ausgezeichnete_Reihen=5915
+FAIL A: R != J d
+FAIL A: Schnittidentitaet verletzt r=3
+FAIL A: Schnittidentitaet verletzt r=4
+FAIL A: Schnittidentitaet verletzt r=5
+FAIL A: Summe e_r r=3
+FAIL A: Summe e_r r=4
+FAIL A: Summe e_r r=5
+FAIL A: nicht jede Flaeche getroffen
+FAIL B p=3: benachbarte Plaetze gleicher Farbe: 3200
+FAIL B p=3: duenne Variante hat mehr als h Plaetze je Block
+FAIL B p=7: benachbarte Plaetze gleicher Farbe: 2880
+FAIL B p=7: duenne Variante hat mehr als h Plaetze je Block
