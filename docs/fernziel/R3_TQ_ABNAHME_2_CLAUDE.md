@@ -628,3 +628,16 @@ Gegenlese: [`R3_TQ_GEGENLESE_ORIENTIERUNGEN_OPUS.md`](R3_TQ_GEGENLESE_ORIENTIERU
 - **Bemerkung B1 (C, Opus):** `N₁ = o(qR)` folgt aus Nr. 215 schon unter `T·h² = o(q²)` (Wahl `T ≪ A ≪ min(q, q²/h²)`). Für `√q ≪ h = o(q)` bleibt damit nur der Bereich `q²/h² ≲ T = o(q)` ohne `N₁`-Kontrolle.
 
 Korrekturhinweis in der Lieferung ergänzt. **Nächster Schritt:** Schranke für `P` aus Nr. 243 (Paare windschiefer Ausgangsflächen am selben Punkt einer kleinen Querfläche), dazu `N₁` im Restbereich.
+
+## Nachtrag 71 – Windschiefe Teilung (ChatGPT), 16.12.2026
+
+Lieferung: [`R3_TQ_WINDSCHIEF_CHATGPT.md`](R3_TQ_WINDSCHIEF_CHATGPT.md) (Upload, SHA-256 `04d0c388…`), Handbeweis am Stand `9d20213`. Kurzabnahme, keine Gegenlese. Alles unter den Voraussetzungen von Nr. 242 (geradeneinfach, Fenster, `h = o(q)`, `T = o(q)`, `N₁ = o(qR)`).
+
+- **Nr. 244 (C): Momentenschranke für `P`.** Mit `T_Q = max(1, Σ_{L<m≤s} m(m−1)/R) ≤ T` und `b_γ` = Zahl der V-Flächen ∥ `il` im Viererwürfel `F + L_k + L_l` (gleichverteilt über `γ = (F,k,i,l)`, zeugenfrei) gilt `P/(q²R) ≤ 2w·Pr(b_γ > αq/T_Q) + √(2wα) + o(1)` für jedes feste `α > 0` (W1). Folgerung: Die Bedingung Q (`Pr(b_γ > αq/T_Q) → 0` für alle `α`) oder Q-e (`T_Q e₄(W)/q² → 0` in Wahrscheinlichkeit) gibt `P = o(q²R)`, also mit Nr. 243 den Ausschluss des Fensters. Für den festen Abstand aus K13 genügt eine Quantilsbedingung Q-gap.
+- **Nr. 245 (C): Erzwungene Häufung.** Mit `w* = 2/C − ε`, `p* = w*/(1−w*)`, `α* = w*p*²/2` hat ein Anteil `≥ p*/2 − o(1)` der `γ` mehr als `α*q/T_Q` parallele V-Partner, dort `e₄(W) ≥ (α* − o(1))q²/T_Q` (W6, W7). Außerdem `T_Q ≥ (2w − o(1))q/h` (W8), also `q/T_Q = O(h)`.
+- **Nr. 246 (C): Orientierungsmischung.** `μ₄(V) ≥ 2(1−w)/(2−3w) − o(1)` (W9). Damit würde schon `μ₄(V) = 1 + o(1)` (festes `r = 4`, nicht wachsendes `r`) Nr. 243 entscheiden.
+- **Nr. 247 (offen):** Q, Q-gap oder `μ₄(V) = 1 + o(1)` aus der Einkartenstruktur beweisen, oder eine Karte mit `P = Θ(q²R)` angeben.
+
+Nachgerechnet: (2a) und die Momentenkette zu (W2); die Injektivität `d ↦ (γ, F′)` in (3a), einschließlich `F′ ⊂ F + L_k + L_l`; die Kapazität `q − 1` Zeugen je `γ`; (W4) → (W1) mit `M_Q = 2wR(q−1)`; (W5), (W6) (`√(α*/(2w*)) = p*/2`); (W8) über beide Querorientierungen; die Ladung in (W9) (höchstens `8(q−1)` Zeugenpaare je Fläche außerhalb der Maximalorientierung, `Σ_W Σ_o B_o = C(q,2)R_V`) und die Umformung zu `2(1−w)/(2−3w)`. Einen Fehler habe ich nicht gefunden.
+
+**Gegenlese:** ChatGPT (GPT-Familie) → Gegenlese durch Opus. Gebündelt mit dem nächsten Schritt zu Nr. 247.
