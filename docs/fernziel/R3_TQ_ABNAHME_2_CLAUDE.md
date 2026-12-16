@@ -595,3 +595,13 @@ Lieferung: [`claude/R3_TQ_DUENN_GETEILT_FABLE.md`](claude/R3_TQ_DUENN_GETEILT_FA
 | 240 | Neue Fassung der Restfrage: „starke Teilung“ heißt `μ_r ≍ r²`; Lemma Z folgt, sobald für jedes `ε` ein `r = r(q)` mit `μ_r = o(r²)` für die wertvollen Flächen existiert. Verschärfung auf `C ≥ 6 + 2c²/(c²−1)²` | Skizze | |
 
 **Einordnung.** Satz D1 ist der interessanteste Punkt: Unter `T = o(q)` verdoppelt er die bisherige unbedingte Konstante (Satz O: `3,01`) auf `6`, und Korollar D2 verschiebt für kleine Fenster das Hindernis von `√q`-Lücken zu linearen Lücken. Beides hängt an einem kurzen Argument über Dreierwürfel (Schritt 2 des Beweises: jede `V`-Fläche einer anderen Orientierung schneidet eine der maximalen Orientierung in einer Geraden). **Gegenlese durch eine andere Modellfamilie als Nächstes**, eng auf Lemma O, D1, D2.
+
+## Nachtrag 68 – Gegenlese Dünn geteilt (Gemini 4 Neon, #476), 16.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_DUENN_GETEILT_GEMINI.md`](R3_TQ_GEGENLESE_DUENN_GETEILT_GEMINI.md), Handprüfung von Lemma S, O, Satz D1 (alle vier Schritte) und Korollar D2. Modellwechsel erfüllt (Fable → Gemini).
+
+- **Nr. 236, 237, 238 → B.** Kein Beweisfehler. Schritt 2 von D1 (Schnitt zweier Flächen verschiedener Orientierung im Dreierwürfel ist eine Gerade; dritte Richtung dann nicht frei) trägt wörtlich; die Summation ist eine exakte Bijektion.
+- **Wichtig K4:** Satz D1 braucht „Geradenbesetzung innerhalb `H` von `o(q)`“. In meiner Kurzfassung (Nachtrag 67, Nr. 237) fehlte das; die Registerfassung enthält es.
+- Weitere Textpräzisierungen K1–K3, K5 stehen in der Gegenlese. Nr. 239, 240 nicht geprüft.
+
+**Stand zu Lemma Z (geradeneinfach, alles B):** Im Fenster `d ≤ Cq^{q−2}` liegt ein fester Anteil des Überschusses auf Teilpermutationen mit mehr als `c√q` Lücken (Nr. 216, 229); für `C < 6` sogar mit linear vielen Lücken (Nr. 238). Unter `T = o(q)` gilt `d ≥ 6q^{q−2}` (Nr. 237). Offen bleibt die Restfrage in der Fassung Nr. 240: Liegen wertvolle Flächen in großen Teilwürfeln in fast allen Orientierungen zugleich (`μ_r ≍ r²`)?
