@@ -1,0 +1,11 @@
+T1 n=4 Graphen=64 Verletzungen=0 Gleichheitsfaelle=7 (= Schnitte 7)
+T1 n=5 Graphen=1024 Verletzungen=0 Gleichheitsfaelle=15 (= Schnitte 15)
+T1 n=6 Graphen=32768 Verletzungen=0 Gleichheitsfaelle=31 (= Schnitte 31)
+T2 Stichproben=20000 Verletzungen=0
+T3 Laeufe=40 Zeugenpaare=502 groesste Faser=4
+T4 q=2 m=3 Codes mit Abstand>=2: 34, davon abgeschlossen: 2 (alle mit q^(m-1) Punkten)
+T4 q=2 m=4 Codes mit Abstand>=2: 742, davon abgeschlossen: 2 (alle mit q^(m-1) Punkten)
+T4 q=3 m=2 Codes mit Abstand>=2: 33, davon abgeschlossen: 6 (alle mit q^(m-1) Punkten)
+T4 q=3 m=3 Codes mit Abstand>=2: 11775, davon abgeschlossen: 12 (alle mit q^(m-1) Punkten)
+T4 q=4 m=2 Codes mit Abstand>=2: 208, davon abgeschlossen: 24 (alle mit q^(m-1) Punkten)
+ALL CHECKS PASSED
