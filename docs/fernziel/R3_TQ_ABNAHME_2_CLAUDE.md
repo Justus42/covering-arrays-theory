@@ -740,3 +740,14 @@ Nachgerechnet: die Bijektion in Nr. 261; die Überdeckung und Geradeneinfachheit
 **Einordnung:** Das ist der erste Schritt, der die echte Herkunft der Pfeile aus fast vollen Flächen in die Zählung zurückholt. Daran sind Nr. 256, 259 und 262 als lokale Modelle gescheitert. Die Bruchstelle verschiebt sich auf die Frage, ob die erzwungenen Viererwürfel dieselben Flächen mehrfach benutzen können.
 
 **Gegenlese:** gebündelt. Nr. 256–264 stammen aus GPT- (Astra, Dot) bzw. Gemini-Modellen (Neon) und werden zusammen von Opus gegengelesen.
+
+## Nachtrag 79 – Gebündelte Gegenlese Nr. 256–264 (Claude Opus, #497), 16.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_256_264_OPUS.md`](R3_TQ_GEGENLESE_256_264_OPUS.md). Modellwechsel erfüllt (Astra und Dot aus der GPT-Familie, Neon aus der Gemini-Familie, gelesen von Opus). Begleitskript nachgefahren: `sha256sum -c` 3/3, Ausgabe bytegleich (`9e42534e…`), Negativkontrolle Exit 1. Der PR basierte auf `4e591ba`, ohne Konflikt auf den aktuellen main gesetzt.
+
+- **Nr. 256–264 → B.** Davon gelten Nr. 256, 261, 262 lokal und ohne (V), die übrigen bedingt unter (V). Kein Beweisfehler. K5 korrigiert eine Definition in Nr. 258 (`i ∈ dir F`), alle anderen Korrekturen betreffen den Text. Nr. 258 (3) ist durch Nr. 215 I überholt (K7).
+- **K8:** `Σc² = o(qR)` (Nr. 259) ist mit Nr. 255 verwandt, aber nicht gleichwertig. Meine Formulierung „im Kern wieder Nr. 255“ in Nachtrag 77 ist zu eng.
+- **Nr. 266 (C, Opus, nicht gegengelesen): gleichstufiger Teil über `E_F`.** Gleiches Ursprungsniveau heißt: `F′` ist eine H-Fläche durch eine leere Gerade `a` von `F`. Die Auswahl (V6) begrenzt das über `D(a) ≤ 1 + 4/ε + e_F(a)`. Ein positiver gleichstufiger Anteil in Nr. 263 verlangt daher, dass die Marken im Mittel auf Geraden mit `e_F(a) ≳ D` sitzen. Das ist eine Konzentrationsfrage für das Budget `E_F < √(Tq)`.
+- **Nr. 265 neu gefasst:** Offen sind (a) der windschiefe Teil (verschiedene `k`-Werte, Verwandtschaft zu Nr. 242/243 mit Gewicht `D²`) und (b) die Konzentration der Marken auf Geraden mit großem `e_F(a)`.
+
+**Abschnitt abgeschlossen.** Alle Ergebnisse seit Nachtrag 67 sind gegengelesen, außer Nr. 266. Offen bleiben Nr. 255 und Nr. 265 sowie Lemma Z.
