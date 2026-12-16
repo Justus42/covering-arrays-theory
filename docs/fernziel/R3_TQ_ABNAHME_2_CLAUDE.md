@@ -695,3 +695,16 @@ Gegenlese: [`R3_TQ_GEGENLESE_LEICHTE_ECKEN_OPUS.md`](R3_TQ_GEGENLESE_LEICHTE_ECK
 - **Zusatz (C, Opus):** Welten mit `o(q/h)` Mittelpunkten je `(P,y)` auf einem festen Anteil sind unter (V) ausgeschlossen, darunter Fables Zwischenwelten mit `|A| = o(q/h)`.
 
 **Stand Restfrage:** Offen ist Nr. 255. Ein Fensterarray muss an typischen Punkten `≳ q/h` Mittelpunkte für dasselbe Paar tragen. Gesucht ist eine Schranke `A_α = o((q/h)qR)` oder ein geometrischer Grund, warum so viele Mittelpunkte am selben `(P,y)` unvereinbar sind. Astras Rückzählung verliert dafür den Faktor `b`.
+
+## Nachtrag 76 – Der Faktor b in der Rückzählung (Astra, medium, #492), 16.12.2026
+
+Lieferung: [`R3_TQ_MITTELPUNKTE_ASTRA.md`](R3_TQ_MITTELPUNKTE_ASTRA.md), Handbeweis, SHA-256 `a7e48fb5…`. Kurzabnahme, keine Gegenlese. Ergebnis über die Abbruchregel: Der Faktor `b` lässt sich in dieser Zählung nicht entfernen.
+
+- **Nr. 256 (C, lokal, ohne (V)): Der Faktor `b` ist scharf.** Lineares Modell über `𝔽_p²`, `q = p²`, `h = b = p`, `p` Mittelpunktkoordinaten und `p − 1` Blattklassen mit verschiedenen Geraden `v_i`. Darin hat jede Inzidenz `(B,x,i)` genau `bD` Urbilder, und `K = Θ(bD·R_X)`. Das Modell ist eine lokale Konfiguration und kein Array: Es fehlen die H-Flächen und die Überdeckung. Die Kollisionen liegen auf unmarkierten Blattpaaren, die (4) mitzählt.
+- **Nr. 257 (C, unter (V)): Schnittzählung.** Mit `D = ⌊q/(8h)⌋` und den Gruppen aus Schritt 2 für ganz `𝒯` (ohne Kürzung auf `b`) gilt `Ω_{C,ε}(D²R) ≤ K ≤ Σ_{B,x,i} Σ_k min{D, |I_i(B,x) ∩ J_ik(x)|}`. `I_i(B,x)` sind die `i`-Werte der übrigen Punkte von `B`, `J_ik(x)` die der übrigen Punkte der Gruppe durch `x`. Eine Schranke `o(D²R)` für die rechte Seite schließt das Fenster aus (Skizze, offen).
+
+Nachgerechnet: die untere Schranke (Verlust in Schritt 2 ist `2whDR = wqR/4`, es bleiben `(3w/4)qR` Tripel, (4) gibt `Ω(D²R)` wegen `D → ∞`); die obere (`y_i = z_i` liegt in beiden Mengen und bestimmt `y` in `G` eindeutig, höchstens `D` Vorgänger); die Freiheitsaussagen des Modells (zwei Klassen mit linear unabhängigen Erzeugern). Einen Fehler habe ich nicht gefunden.
+
+**Einordnung:** Nr. 255 bleibt offen, ist aber schärfer gefasst. Jede Verbesserung muss nicht nur Mittelpunkte am Endpunkt zählen, sondern gemeinsame Koordinatenwerte zwischen der Fläche `B` und den Querflächengruppen über viele Würfel hinweg begrenzen. Das lineare Modell zeigt, dass dafür die fehlenden Zeilen und Spalten der echten H-Flächen und die globale Überdeckung gebraucht werden. Lokale Zählung allein reicht nicht.
+
+**Gegenlese:** gebündelt mit dem nächsten Schritt zu Nr. 255.
