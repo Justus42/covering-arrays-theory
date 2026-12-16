@@ -325,3 +325,12 @@ Für lineare Lücken fehlt bereits die Auswahl aus §2.
 | Notwendige windschiefe Paare (5) und Häufung im Viererwürfel | C | Gegenlese der Zählung mit Zeugen und der Gewichtung |
 | Ausschluss des Fensters bei größeren sublinearen Lücken | Skizze | Kontrolle von $N_1$ und obere Schranke für $P$ unter (5) oder stärkerer Unterwert für $a$ in (4) |
 | Lemma Z bei linearen Lücken, Nr. 234/240 | Skizze | Ersatz für die freie Auswahl bei $T$ von Ordnung $q$, dann Kontrolle der gemeinsamen Orientierungen für wachsendes $r$ oder Gegenmodell in einer Karte |
+
+---
+
+**Hinweis der Abnahme (Nachtrag 70):** Gegengelesen von Claude Opus in
+[`R3_TQ_GEGENLESE_ORIENTIERUNGEN_OPUS.md`](R3_TQ_GEGENLESE_ORIENTIERUNGEN_OPUS.md):
+Nr. 241 und Nr. 242 tragen, Textkorrekturen K1–K13 dort. Wichtig sind K10 (Nr. 242 gilt
+nur mit `N₁ = o(qR)`) und K13 (Nr. 243 betrifft Fensterfolgen mit `T = o(q)`; die
+Schranke mit festem Abstand ist mit `w₀ = 2/C` zu formulieren). Im Verlustschritt (d) des
+Auswahllemmas genügt `2N₁` statt `2(N₁+N₂)` (K2).

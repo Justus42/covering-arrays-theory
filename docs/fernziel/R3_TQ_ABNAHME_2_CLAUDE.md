@@ -617,3 +617,14 @@ Lieferung: [`R3_TQ_ORIENTIERUNGEN_ASTRA.md`](R3_TQ_ORIENTIERUNGEN_ASTRA.md), Han
 Geprüft habe ich: die Algebra von (4) (`1 + 2/(1−a) + a/(1−a)² = 1 + (1−a)⁻¹ + (1−a)⁻²`), die Tabellenwerte, die Lastschranke `(q−b)Q/(Q−b) ≤ Q` in (2), die Konvexrechnung `C(Q−r,2)·f(r/Q) ≤ Qr/2` in (3), die Cauchy-Zählung in (5) und den Übergang `a* ≥ 1/c²` über das harmonische Mittel in §4. Den Kern von (2) habe ich nachvollzogen: Beide möglichen Orientierungen der H-Fläche verlangen, dass die `ij`- und die `jk`-Fläche durch `y` klein sind. Einen Fehler habe ich nicht gefunden. Die Schichtauswahl in §2 (Verwerfen über `N₁`, `N₂`) und die Gewichtung in §5 brauchen eine sorgfältige Gegenlese.
 
 **Gegenlese:** Die Lieferung kommt von Astra (GPT-Familie). Gegenlesen soll deshalb Opus (Claude Code), Schwerpunkt §2, (2) und (5).
+
+## Nachtrag 70 – Gegenlese Orientierungen (Claude Opus, #480), 16.12.2026
+
+Gegenlese: [`R3_TQ_GEGENLESE_ORIENTIERUNGEN_OPUS.md`](R3_TQ_GEGENLESE_ORIENTIERUNGEN_OPUS.md). Modellwechsel erfüllt (Astra → Opus). Begleitskript von mir nachgefahren: Exit 0, SHA-256 der Ausgabe `1fc32366…` stimmt.
+
+- **Nr. 241 → B** (K1–K9 Text). Alle Schritte von §2–§4 einzeln nachgerechnet, kein Fehler.
+- **Nr. 242 → B als bedingte Aussage** (K10–K12). Die Voraussetzung `N₁ = o(qR)` steht in der Registerfassung.
+- **Nr. 243 bleibt Skizze.** Die Implikation „`P = o(q²R)` ⇒ kein Fenster“ trägt, für Fensterfolgen mit `T = o(q)` und `N₁ = o(qR)` (K13). Die Zielaussage ist unbewiesen.
+- **Bemerkung B1 (C, Opus):** `N₁ = o(qR)` folgt aus Nr. 215 schon unter `T·h² = o(q²)` (Wahl `T ≪ A ≪ min(q, q²/h²)`). Für `√q ≪ h = o(q)` bleibt damit nur der Bereich `q²/h² ≲ T = o(q)` ohne `N₁`-Kontrolle.
+
+Korrekturhinweis in der Lieferung ergänzt. **Nächster Schritt:** Schranke für `P` aus Nr. 243 (Paare windschiefer Ausgangsflächen am selben Punkt einer kleinen Querfläche), dazu `N₁` im Restbereich.
