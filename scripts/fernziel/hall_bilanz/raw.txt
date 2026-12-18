@@ -1,0 +1,7 @@
+pilot cover True geradeneinfach True
+ l 0 A [] B [0] nu 0
+ l 1 A [] B [0] nu 0
+ l 2 A [2] B [1] nu 0
+(H) gesamt 4
+(G) = 4
+q=5 Flaechen 1250 getroffen 1250 Histogramm {5: 1, 1: 1213, 2: 36}
