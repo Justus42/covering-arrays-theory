@@ -751,3 +751,12 @@ Gegenlese: [`R3_TQ_GEGENLESE_256_264_OPUS.md`](R3_TQ_GEGENLESE_256_264_OPUS.md).
 - **Nr. 265 neu gefasst:** Offen sind (a) der windschiefe Teil (verschiedene `k`-Werte, Verwandtschaft zu Nr. 242/243 mit Gewicht `D²`) und (b) die Konzentration der Marken auf Geraden mit großem `e_F(a)`.
 
 **Abschnitt abgeschlossen.** Alle Ergebnisse seit Nachtrag 67 sind gegengelesen, außer Nr. 266. Offen bleiben Nr. 255 und Nr. 265 sowie Lemma Z.
+
+## Nachtrag 80 – Gleichstufige Marken, Vielfachheitsschranke (Dot, Chat), 18.12.2026
+
+Lieferung im Chat (ChatGPT, Dot), Bezug [Leere Ecken §§3–4](R3_TQ_LEERE_ECKEN_DOT.md). Kurzabnahme, keine Gegenlese.
+
+- **Nr. 267 (C, unter (V)):** Für die gleichstufigen Markeninzidenzen `𝓜_=` aus Nr. 263/264 gilt `(q − 2h)|𝓜_=| ≤ 4q(q−1)h²·min(D, h−1)·R`. Beweis: Eine bezahlte `ij`-Fläche `B` wird höchstens `2q(q−1)m_B h² min(D,h−1)`-mal belastet. Die Faktoren sind: Reihenfolge `(i,j)`; Marke `ℓ`; erste Zeile `P ∈ B` (legt `F ∥ iℓ` fest); Gegenzeile `Q` mit einem in `F` fehlenden `i`-Wert, höchstens `h` (legt `F′` fest); `k` mit `q − 1` Möglichkeiten; Startpunkt `y` über seinen in `F` fehlenden `ℓ`-Wert, höchstens `h`; Endniveau höchstens `min(D, h−1)`. Dazu `Σ_{m_B≥2} m_B ≤ 2R`. Nachgerechnet, kein Fehler gefunden.
+- **Einordnung:** Gegen die `Ω(qD²R)` Marken aus Nr. 263 ist der gleichstufige Anteil höchstens `O(h²·min(D,h−1)/D²)`. Das ist `o(1)` nur für `h = o(q^{2/5})`. **Dieser Bereich ist unter (V) leer:** Nach Nr. 215 I (mit `M = 1`, `T = o(q)`) gilt auf jeder Fensterfolge `h² > (1−γ)q` für jedes feste `γ` (Opus K7 zu Nr. 258). Für `h ≥ (1−o(1))√q` ist `D < h`, und die Schranke gibt nur `O(h²/D) = O(h³/q) → ∞`. Nr. 267 ist richtig, trägt aber im relevanten Bereich nichts bei. Verbessern ließe sich die Zählung, wenn die Faktoren `h` aus Gegenzeile und Startpunkt über das Budget `E_F` (Nr. 266) laufen statt über die Rechteckgröße.
+
+Nebenbei: ca-tools nimmt seit PR 295 (Merge `2a73203`) Untergrenzen aus öffentlichen Preprints auf, mit Zenodo-DOI und Status „preprint“. Unsere sechs Werte im Bereich `t ≤ 6` (Nr. 219, 222, 225, 235) liegen weiter über der Tabelle: `CAN(4,6,4) ≥ 293` (Tabelle 257), `CAN(5,7,4) ≥ 1205` (1028), `CAN(5,7,5) ≥ 3430` (3126), `CAN(6,8,4) ≥ 4839` (4112), `CAN(6,8,5) ≥ 17697` (15630), `CAN(6,8,6) ≥ 49942` (47952).
