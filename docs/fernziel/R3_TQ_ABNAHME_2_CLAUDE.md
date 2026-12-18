@@ -774,3 +774,11 @@ Lieferung im Chat (ChatGPT, Dot), Beweisvorschlag unter (V). Kurzabnahme, keine 
 **Stand Restfrage:** Offen ist im Kern der windschiefe Teil (Nr. 265 a): Markenpaare mit verschiedenen `k`-Höhen der Ursprungsflächen. Im Bereich `h²T = o(q²)` ist er der einzige verbleibende Teil.
 
 **Gegenlese:** Nr. 266–268 gebündelt durch Opus (Dot gehört zur GPT-Familie; Nr. 266 stammt von Opus selbst und braucht deshalb eine Gegenlese durch GPT oder Gemini).
+
+## Nachtrag 82 – Windschiefe Marken: Reduktion auf eine Querfläche (Dot, Chat), 18.12.2026
+
+Lieferung im Chat (ChatGPT, Dot), unter (V) und `h²T = o(q²)`. Kurzabnahme, keine Gegenlese. Kein Ausschluss.
+
+- **Nr. 269 (C):** Für feste `F ∥ iℓ`, `F′ ∥ jℓ` und `k` liegen alle gemeinsamen Starts in einer `kℓ`-Querfläche `G`. Ihren `j`-Wert legt `F` fest, ihren `i`-Wert `F′`, und der `ℓ`-Wert fehlt in beiden. Ist `c(F,F′,k) ≤ min(h, m_G)` die Zahl solcher Punkte, so trägt das Paar höchstens `Dc` windschiefe Marken. Mit `Σc² ≤ q(q−1)(1+1/L)T_Q R` und der Trennung bei `b_γ = αq/T_Q` wie in Nr. 244 gilt `M_≠/(qD²R) ≤ (q/D)[2w·Pr_γ(b_γ > αq/T_Q) + √(2wα(1+1/L))]`.
+- **Einordnung:** Die Momentenschranke verliert genau den Faktor `q/D ≍ h` auf der gesuchten Skala. Anders als bei Nr. 242 reicht eine Dünnheit ohne Rate nicht. `N₁ = o(qR)` bucht die gemeinsamen Starts nicht, weil sie für beide Ursprünge über leeren Geraden liegen. Im Quadratwurzelbereich können `c` und `D` beide von Ordnung `√q` sein. Offen ist eine Schranke für die gemeinsamen Fehlwerte `c` oder für die Schnittmenge der Endniveaus bei festem `(F,F′,k,y)`.
+- Nachgerechnet: die Lage der Starts in einer `kℓ`-Fläche (sie ist Querfläche der Tripel `(F,k,y)`, also klein), `c ≤ min(h,m_G)`, höchstens `q(q−1)` potentielle Paare je kleiner Fläche und die Endrechnung. Kein Fehler gefunden.
