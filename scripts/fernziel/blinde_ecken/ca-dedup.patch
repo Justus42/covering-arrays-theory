@@ -1,0 +1,38 @@
+--- enum686.c
++++ ca-dedup.c
+@@ -112 +112 @@
+-#define NMAX 12
++#define NMAX 18
+@@ -148,0 +149,25 @@
++static long blindMin=1L<<60; static long blindBad=0, blindEq=0; static int minB, minA; static long minS;static u64 minM[8];
++static void blindScore(long S,int full){
++ unsigned char plane[3][8][8]={0};int cb[3][8]={0}, n[3][8]={0},union_[3][8]={0};
++ for(int x=0;x<q;x++)for(int y=0;y<q;y++)for(int z=0;z<q;z++)if((pick[x].row[y]>>z)&1){
++ plane[0][x][y]|=1<<z;plane[1][y][x]|=1<<z;plane[2][z][x]|=1<<y;
++ cb[0][x]|=1<<z;cb[1][y]|=1<<z;cb[2][z]|=1<<y;
++ union_[0][y]|=1<<z;union_[1][x]|=1<<z;union_[2][x]|=1<<y;
++ n[0][x]++;n[1][y]++;n[2][z]++;
++ }
++ int B=0,A=0,I=0; unsigned char seen[8][8][8]={0};
++ for(int i=0;i<3;i++)for(int j=0;j<q;j++){
++ int m=n[i][j];if(m<2||m>=q||pc(cb[i][j])!=m)continue;
++ int rq=0;for(int u=0;u<q;u++)rq+=!!plane[i][j][u];if(rq!=m)continue;
++ B+=(q-m)*(q-m);
++ for(int u=0;u<q;u++)if(!plane[i][j][u])for(int v=0;v<q;v++)if(!(cb[i][j]>>v&1)){
++ if(union_[i][u]>>v&1) A++;
++ else { unsigned char *w=i==0?&seen[j][u][v]:i==1?&seen[u][j][v]:&seen[u][v][j]; if(!*w){*w=1;I++;}}
++ }
++ }
++ long v=(q==5?15:10)*(I-(q-1)*A)+(q==5?9:6)*S-(q==5?95:135)*k;
++ if(v<0)blindBad++;
++ if(S==0)blindEq++;
++ if(v<blindMin){blindMin=v;minB=I;minA=A;minS=S;for(int i=0;i<q;i++)minM[i]=pick[i].m;}
++}
++
+@@ -175 +200 @@
+-    if (L2 <= M2) { nunder++; if (L2 < best) { best = L2; for (int i = 0; i < q; i++) bestm[i] = pick[i].m; } }
++    if (L2 <= M2) { blindScore(L2/2-H*q*k, full); nunder++; if (L2 < best) { best = L2; for (int i = 0; i < q; i++) bestm[i] = pick[i].m; } }
+@@ -280 +305,2 @@
+-        parts(0, mm, mm);
++        blindMin=1L<<60;blindBad=blindEq=0;parts(0, mm, mm);
++ if(nunder){printf("BLIND k=%d min=%ld bad=%ld eq=%ld S=%ld I=%d A=%d witness",k,blindMin,blindBad,blindEq,minS,minB,minA);for(int i=0;i<q;i++)printf(" %012llx",(unsigned long long)minM[i]);puts("");}
