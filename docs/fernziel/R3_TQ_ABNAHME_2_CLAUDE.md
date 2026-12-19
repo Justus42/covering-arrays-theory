@@ -860,3 +860,15 @@ Lieferung: [`R3_TQ_KONFLIKTPAARE_PHANTOM_DOT.md`](R3_TQ_KONFLIKTPAARE_PHANTOM_DO
 - **Nr. 287 (C, nicht nachgerechnet): Korrekturmuster.** Für `c + ⌊log₂ c⌋ ≤ q − 2` gibt es genau ein Multiset aus `c` Wörtern, dessen Projektionen alle Überschüsse sind. Das gilt nur für kleine `c`, nicht für die im Fenster typischen Reserven.
 - **Nachgerechnet:** Nr. 285 (Buchung je Faser `⌊m/2⌋ ≤ m − 1`, beide Streichungen `qQ/8 + d/2` und `qQ/8`, die Schichtzahl), das Beispiel für q = 3 und die Suche für q = 4 (4167 Knoten, 9 Startfälle, kein Zeuge; Ausgangslage `x = 0000` ohne Einschränkung). Kein Fehler gefunden.
 - **Einordnung:** Damit ist die Restfrage auf ein Problem über einzelne Schichten reduziert: CAs der Stärke q − 2 auf q Spalten mit kleinem Überschuss `c`. Ein Gegenbeispiel wären Phantomschichten für große q. Nr. 286 gibt einen konkreten ersten Test: Existieren Phantomschichten mit `c = 1` für `q ≥ 5`?
+
+## Nachtrag 90 – Phantom: q = 5, 6 und Viererschnitte (Dot), 19.12.2026
+
+Lieferung: [`R3_TQ_PHANTOM_VIERER_DOT.md`](R3_TQ_PHANTOM_VIERER_DOT.md) (Upload, `f8a9d7d8…`) und Suchprogramm, ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Programme und Ausgaben: [`scripts/fernziel/phantom/`](../../scripts/fernziel/phantom/).
+
+- **Nr. 288 (C, gerechnet):**
+  - **(a) Reduktion:** Ein Ein-Zeilen-Phantom einer Schicht (Phantom = Nullwort) erzwingt im Viererschnitt durch das Phantom ein Array mit `q² + 1` Zeilen. In jeder Zweierprojektion ist genau `00` doppelt, und die Nullzeile fehlt. Jeder gleich gerichtete Schnitt mit einem Nichtnullwert ist ein exaktes `OA(q²; 4, q, 2)`.
+  - **(b) q = 5:** Der Null-Viererschnitt ist durch vollständige Suche ausgeschlossen (5.148.859 Knoten, alle Startfälle erschöpft). Damit gibt es keine Phantomschicht mit `c = 1`.
+  - **(c) q = 6:** Ein `OA(36; 4, 6, 2)` gäbe zwei orthogonale lateinische Quadrate der Ordnung 6, die es nach Euler–Tarry nicht gibt. Also ist jeder Viererschnitt mindestens 37 Zeilen groß, jede Schicht hat `c ≥ 36`, und eine Phantomschicht ist unmöglich. Ein lokaler 37er-Viererschnitt mit Phantom existiert trotzdem (Zeuge).
+  - **(d) Familie:** Für `q = 3r` mit ungeradem `r ≥ 3` gibt es Viererschnitt-Phantome (Konstruktion über `ℤ/3 × ℤ/r` mit Wechselzyklus). Viererschnitte allein entscheiden die allgemeine Frage also nicht.
+- **Nachgerechnet:** die Suche für q = 5 (Dots C-Programm, 11 s, identische Knotenzahl, Ergebnis NONE); der 37er-Zeuge für q = 6 (37 verschiedene Zeilen ohne `0000`, jede Projektion 36 Werte, nur `00` doppelt); die Familie für q = 9, 15, 21, 27, 33 (82, 226, 442, 730, 1090 Zeilen, je eine Doppelzelle, Phantom fehlt). Das Programm ist Dots eigenes, keine unabhängige Implementierung. Die Euler–Tarry-Folgerung ist Standard.
+- **Einordnung:** Für q = 3, 4, 5, 6 ist der Phantomtest jetzt entschieden: Nur q = 3 hat ein Phantom. Für allgemeine q reichen Viererschnitte nicht. Der nächste Test ist, ob mehrere Phantom-Viererschnitte dieselben Null-Dreierschnitte teilen können, während alle Nichtnullschnitte exakte OAs bleiben.

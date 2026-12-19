@@ -1,0 +1,35 @@
+{
+  q: 9,
+  rows: 82,
+  ghost: [ 0, 0, 1, 0 ],
+  changed: 6,
+  counts: [ 1, 1, 1, 1, 1, 1 ]
+}
+{
+  q: 15,
+  rows: 226,
+  ghost: [ 0, 0, 1, 0 ],
+  changed: 6,
+  counts: [ 1, 1, 1, 1, 1, 1 ]
+}
+{
+  q: 21,
+  rows: 442,
+  ghost: [ 0, 0, 1, 0 ],
+  changed: 6,
+  counts: [ 1, 1, 1, 1, 1, 1 ]
+}
+{
+  q: 27,
+  rows: 730,
+  ghost: [ 0, 0, 1, 0 ],
+  changed: 6,
+  counts: [ 1, 1, 1, 1, 1, 1 ]
+}
+{
+  q: 33,
+  rows: 1090,
+  ghost: [ 0, 0, 1, 0 ],
+  changed: 6,
+  counts: [ 1, 1, 1, 1, 1, 1 ]
+}

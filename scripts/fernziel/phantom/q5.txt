@@ -1,0 +1,10 @@
+root 0 0 1 2: 400893 status 0
+root 0 1 1 0: 958625 status 0
+root 0 1 1 2: 534481 status 0
+root 1 0 0 1: 958625 status 0
+root 1 0 1 2: 534481 status 0
+root 1 2 0 0: 435453 status 0
+root 1 2 0 1: 548305 status 0
+root 1 2 1 0: 548305 status 0
+root 1 2 1 2: 229691 status 0
+NONE 5148859
