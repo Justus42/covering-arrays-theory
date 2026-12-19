@@ -911,3 +911,14 @@ Lieferungen (Uploads): [`R3_TQ_BRUEN_PALETTENNETZE_DOT.md`](R3_TQ_BRUEN_PALETTEN
 - **Nr. 295 (C, Gemini, nicht gegengelesen):** (P) ist starrer, als „feldfrei“ klingt. Jedes 3-Teilnetz ist ein Gruppennetz (Autotopismus-Argument erzwingt Assoziativität), und für `q > p(r)` sind nur Ordnungen affiner Ebenen möglich.
 - **Nachgerechnet:** das Gegenbeispiel aus §4 über `ℤ/5` (25 Klassen mit Abstand 3; `(0,0,1)` und `(1,1,0)` haben dieselbe Farbe, aber verschiedene `x`-Paletten). (P) folgt also nicht aus dem Mindestabstand.
 - **Einordnung (Gemini, geteilt):** Drei saubere Bruen-Notizen schließen nacheinander strukturierte Klassen von Gegenbeispielen aus. Ein Invers-Theorem in Richtung (P) wäre schwer, weil schon eine Transposition (P) zerstört. Der schärfste nächste Schritt ist ein gezielter Falsifikationsversuch außerhalb der Bruen-Zone: wechselnde Prüfräume, `r = Θ(√q)` oder inkohärente Paletten.
+
+## Nachtrag 95 – Falsifikationstest: wechselnde Prüfräume (Dot), 19.12.2026
+
+Lieferung: [`R3_TQ_FALSIFIKATION_WECHSELNDE_PRUEFRAEUME_DOT.md`](R3_TQ_FALSIFIKATION_WECHSELNDE_PRUEFRAEUME_DOT.md) (Upload, `184ab3b5…`), ChatGPT (Dot). Kurzabnahme, nur gelesen, keine Gegenlese.
+
+- **Nr. 296 (C): Wechselnde Prüfräume in einem 3-dimensionalen Raum liefern keinen Zeugen.** Die Schicht besteht aus `q` exakten Schnitten `C_a` (eine Steuerkoordinate) mit 2-dimensionalen Prüfräumen `D_a`. Alle enthalten dieselbe voll besetzte Prüfform `u` und liegen in einem gemeinsamen `E` mit `dim E = 3`. Die `c ≤ Cq^{q−3}` Zusatzzeilen sind frei.
+  - **Feldfreies Hilfslemma:** `q` affine Geraden, die bis auf `Cq` Punkte überdecken, liegen bis auf `O_C(1)` in einer Parallelklasse oder in einem Büschel.
+  - **Das Büschel scheitert:** Ein nichtkollinearer Satz aus `q − 1` Spaltenpunkten verbietet mindestens `√(q − 2)` Prüfeinstellungen.
+  - **Die Parallelklasse liegt in der robusten Zone von Nr. 293:** `τ = O_C(c log q)`.
+- **Gelesen:** Hilfslemma (Wiederholungsüberschuss = fehlende Punkte; verschiedene Schnittpunkte außerhalb der Basisgeraden), Richtungszählung, Rückführung auf Nr. 293. Plausibel, kein Fehler gesehen, nicht im Einzelnen nachgerechnet.
+- **Einordnung:** Ein vierter strukturierter Kandidat fällt weg. Offen sind volle Beweglichkeit in einem 4-dimensionalen Raum, Schichten ohne exakten Ausgangscode je Steuerwert und `r ≈ √q` Steuerkoordinaten.
