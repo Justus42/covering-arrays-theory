@@ -841,3 +841,13 @@ Lieferungen (Uploads, ChatGPT, Dot) in [`blinde_ecken/`](blinde_ecken/), Skripte
 **Nicht geprüft:** eine unabhängige Neuimplementierung der Blindzählung; die analytischen Fallgrenzen (Partitionsschranke `M(k)`, die Schwellen je `k`); die Korrektheit der zusätzlichen Beschneidung `blind_proves` bei q = 6. Diese Beschneidung ist der heikelste Punkt, weil eine zu starke Abschätzung Fälle unbemerkt wegschneiden würde. Nr. 281, 282 nur gelesen.
 
 **Gegenlese:** Dot gehört zur GPT-Familie, also prüft Opus. Das ist nötig, bevor Nr. 277–279 als B gelten und die Werte in die gebündelte ca-tools-Einreichung gehen. Die abgeleiteten Werte aus Nr. 235 ändern sich nicht (z. B. `4·294 = 1176 < 1205`).
+
+## Nachtrag 89 – Konfliktpaare je Schicht und der Phantomfall (Dot), 19.12.2026
+
+Lieferung: [`R3_TQ_KONFLIKTPAARE_PHANTOM_DOT.md`](R3_TQ_KONFLIKTPAARE_PHANTOM_DOT.md) (Upload, `7614ee03…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Suche q = 4: [`scripts/fernziel/phantom/`](../../scripts/fernziel/phantom/).
+
+- **Nr. 285 (C, ohne Geradeneinfachheit): Reduktion auf Schichten.** In der Ankerschicht `λ` mit `c_λ = |S_λ| − Q` gilt für jedes zeilendisjunkte Konfliktmatching `M_λ ≤ r_λ c_λ` und `M_λ ≤ (Q + c_λ)/2`. Dabei ist `r_λ` die Zahl der benutzten Zweierpaare. Mit Nr. 283 folgt: Im Fenster gibt es mindestens `(1/2 − o(1))q` Schichten mit `1 ≤ c ≤ 4CQ/q`, `M ≥ qc/(8C)` und `r ≥ q/(8C)`. **Hinreichend für den Fensterausschluss** ist damit eine gleichmäßige Schranke `M = o(qc)` für Schichten (q Spalten, Stärke q − 2, `c = O(Q/q)`).
+- **Nr. 286 (C, gerechnet): Eine Zusatzzeile.** Bei `c = 1` gehen alle doppelten Fasern durch ein gemeinsames Wort `x`. Ist `x` keine Zeile (Phantom), so gilt `M ≥ ⌊q/2⌋`, also `M = Θ(qc)`. Phantomschichten verletzen das Ziel aus Nr. 285 also schon. Für q = 3 existiert eines (`{000, 011, 102, 222}`), für q = 4 keines (vollständige Suche). Für `q ≥ 5` ist die Frage offen.
+- **Nr. 287 (C, nicht nachgerechnet): Korrekturmuster.** Für `c + ⌊log₂ c⌋ ≤ q − 2` gibt es genau ein Multiset aus `c` Wörtern, dessen Projektionen alle Überschüsse sind. Das gilt nur für kleine `c`, nicht für die im Fenster typischen Reserven.
+- **Nachgerechnet:** Nr. 285 (Buchung je Faser `⌊m/2⌋ ≤ m − 1`, beide Streichungen `qQ/8 + d/2` und `qQ/8`, die Schichtzahl), das Beispiel für q = 3 und die Suche für q = 4 (4167 Knoten, 9 Startfälle, kein Zeuge; Ausgangslage `x = 0000` ohne Einschränkung). Kein Fehler gefunden.
+- **Einordnung:** Damit ist die Restfrage auf ein Problem über einzelne Schichten reduziert: CAs der Stärke q − 2 auf q Spalten mit kleinem Überschuss `c`. Ein Gegenbeispiel wären Phantomschichten für große q. Nr. 286 gibt einen konkreten ersten Test: Existieren Phantomschichten mit `c = 1` für `q ≥ 5`?
