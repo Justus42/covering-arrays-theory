@@ -1,0 +1,67 @@
+--- enum686.c
++++ ca-dedup-nine.c
+@@ -112 +112 @@
+-#define NMAX 12
++#define NMAX 18
+@@ -147 +147,26 @@
+-typedef struct { unsigned char cnt[64]; unsigned char l0[64], l1[64], l2[64]; int r; } St;
++typedef struct { unsigned char cnt[64]; unsigned char l0[64], l1[64], l2[64], blind0[64]; int r; } St;
++
++static long blindMin=1L<<60; static long blindBad=0, blindEq=0; static int minB, minA; static long minS;static u64 minM[8];
++static void blindScore(long S,int full){
++ unsigned char plane[3][8][8]={0};int cb[3][8]={0}, n[3][8]={0},union_[3][8]={0};
++ for(int x=0;x<q;x++)for(int y=0;y<q;y++)for(int z=0;z<q;z++)if((pick[x].row[y]>>z)&1){
++ plane[0][x][y]|=1<<z;plane[1][y][x]|=1<<z;plane[2][z][x]|=1<<y;
++ cb[0][x]|=1<<z;cb[1][y]|=1<<z;cb[2][z]|=1<<y;
++ union_[0][y]|=1<<z;union_[1][x]|=1<<z;union_[2][x]|=1<<y;
++ n[0][x]++;n[1][y]++;n[2][z]++;
++ }
++ int B=0,A=0,I=0; unsigned char seen[8][8][8]={0};
++ for(int i=0;i<3;i++)for(int j=0;j<q;j++){
++ int m=n[i][j];if(m<2||m>=q||pc(cb[i][j])!=m)continue;
++ int rq=0;for(int u=0;u<q;u++)rq+=!!plane[i][j][u];if(rq!=m)continue;
++ B+=(q-m)*(q-m);
++ for(int u=0;u<q;u++)if(!plane[i][j][u])for(int v=0;v<q;v++)if(!(cb[i][j]>>v&1)){
++ if(union_[i][u]>>v&1) A++;
++ else { unsigned char *w=i==0?&seen[j][u][v]:i==1?&seen[u][j][v]:&seen[u][v][j]; if(!*w){*w=1;I++;}}
++ }
++ }
++ long v=(q==5?15:10)*(I-(q-1)*A)+(q==5?9:9)*S-(q==5?95:135)*k;
++ if(v<0)blindBad++;
++ if(S==0)blindEq++;
++ if(v<blindMin){blindMin=v;minB=I;minA=A;minS=S;for(int i=0;i<q;i++)minM[i]=pick[i].m;}
++}
+@@ -175 +200 @@
+-    if (L2 <= M2) { nunder++; if (L2 < best) { best = L2; for (int i = 0; i < q; i++) bestm[i] = pick[i].m; } }
++    if (L2 <= M2) { blindScore(L2/2-H*q*k, full); nunder++; if (L2 < best) { best = L2; for (int i = 0; i < q; i++) bestm[i] = pick[i].m; } }
+@@ -183 +208 @@
+-        if (l == 0) s->l0[c]++; else if (l == 1) s->l1[c]++; else s->l2[c]++;
++        if (l == 0) {s->l0[c]++; if(p->n>=2&&p->n<q&&p->a==p->n&&p->b==p->n)s->blind0[c]++;} else if (l == 1) s->l1[c]++; else s->l2[c]++;
+@@ -188,0 +214,17 @@
++static int blind_proves(const St *s,int j) {
++ if(q!=6 || getenv("NOBLIND"))return 0;
++ long base=9L*(126*k-1260);int extra[64],nn=0;
++ int r=s->r;
++ for(int y=0;y<q;y++)for(int z=0;z<q;z++){
++   int c=8*y+z;
++   int inside=76*s->l0[c]+189*s->l2[c], outside=76*s->l1[c]+10*s->blind0[c];
++   if(s->cnt[c]){base+=inside;r+=s->cnt[c]-1;}
++   else {base+=outside;if(outside>inside)extra[nn++]=outside-inside;}
++ }
++ base+=324L*r;
++ for(int i=0;i<j&&i<nn;i++){
++   for(int h=i+1;h<nn;h++)if(extra[h]>extra[i]){int t=extra[i];extra[i]=extra[h];extra[h]=t;}
++   base-=extra[i];
++ }
++ return base>=135L*k;
++}
+@@ -218 +260 @@
+-        if (lb2(&s2, rem_after[i]) > M2) { nprune_v++; continue; }
++        if (lb2(&s2, rem_after[i]) > M2 || blind_proves(&s2,rem_after[i])) { nprune_v++; continue; }
+@@ -234 +276 @@
+-        if (lb2(&s, rem_after[0]) > M2) { nprune_v++; continue; }
++        if (lb2(&s, rem_after[0]) > M2 || blind_proves(&s,rem_after[0])) { nprune_v++; continue; }
+@@ -280 +322,2 @@
+-        parts(0, mm, mm);
++        blindMin=1L<<60;blindBad=blindEq=0;parts(0, mm, mm);
++ if(nunder){printf("BLIND k=%d min=%ld bad=%ld eq=%ld S=%ld I=%d A=%d witness",k,blindMin,blindBad,blindEq,minS,minB,minA);for(int i=0;i<q;i++)printf(" %012llx",(unsigned long long)minM[i]);puts("");}
