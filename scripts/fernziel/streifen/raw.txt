@@ -1,0 +1,23 @@
+[
+  {
+    q: 3,
+    rowsPerStrip: 9,
+    overlap: 3,
+    overlapPerEqualLabel: 1,
+    oldWordsMissingFromPairDisjointIdeal: 3
+  },
+  {
+    q: 5,
+    rowsPerStrip: 625,
+    overlap: 125,
+    overlapPerEqualLabel: 25,
+    oldWordsMissingFromPairDisjointIdeal: 125
+  },
+  {
+    q: 7,
+    rowsPerStrip: 117649,
+    overlap: 16807,
+    overlapPerEqualLabel: 2401,
+    oldWordsMissingFromPairDisjointIdeal: 16807
+  }
+]
