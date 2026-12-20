@@ -1410,3 +1410,22 @@ Zusammenführung: [`MDS_LAGE_CLAUDE.md`](MDS_LAGE_CLAUDE.md) (C).
 - Neuheitskandidat: Nr. 305 §7.2. Laut GDR ist keine allgemeine Konstruktion nicht-gruppenaffiner `(q−1, q^{q−3}, 3)_q`-Codes für ungerade `q = p²` bekannt. Vor einer Verwendung ist eine Literaturwache nötig.
 - Story: Unsere Linien sind Stabilitätsfassungen an den bewiesenen Rändern der Vermutung (`t = 3`, `t = q−1`, `t ≥ q`). Laut GDR sind CA-Exzessschranken für `t ≥ 3`, `k = q + 2` jenseits von `Δ ≥ 1` nicht bekannt.
 - Die Linearbrüche 2026 von Fan (2610.03740) und Chen–Huang (2610.28208) habe ich per Websuche bestätigt. Kumar (Palomar) und Chen–Huang–Zhang (2612.20692) sind nicht geprüft.
+
+## Nachtrag 125 – Abnahme der Gegenlese Nr. 315/316 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_315_316_GEMINI.md`](R3_TQ_GEGENLESE_315_316_GEMINI.md) (PR #560), Gemini 4 Helium, Reasoning high.
+
+- **Urteil: beide tragen, ohne Lücke und ohne Fehler.** K1–K6 sind Präzisierungen:
+  - K1: Voraussetzung `n ≥ 2`; die ungekürzte Fassung von (1) in §1 ausschreiben.
+  - K2: Vereinigungsschranke und Summenvertauschung in (3) explizit machen.
+  - K3: Die Punkte aus `G ∪ R` liegen auf verschiedenen Geraden, und `2/D(w) ≤ 1`.
+  - K4: `t = 2q−2` ist nur asymptotisch optimal.
+  - K5: In §4 `q ≥ 3` und das Löschen doppelter Zeilen ausdrücklich nennen.
+  - K6: Begründungen in §5.
+- **Gemini hat reproduziert:** SHA 2/2, `check.py` bytegleich.
+- **Nr. 315 und 316 → B**, Rechnungen B-r. In THEOREMS, FERNZIEL und STATUS eingetragen.
+- **Teil 2:**
+  1. Die Paritätsidee greift weder bei `t = q` noch bei `t = q−2` direkt. Bei `t = q` ist der Spaltengraph vollständig, bei `t = q−2` kippt der Hauptterm.
+  2. Die Zweiteilung aus §5 vererbt sich vermutlich auf fast extremale R2-Arrays.
+  3. Aus (6) folgt direkt: Die Schwelle für `Δ(t, t+2, q) ≥ ½q^{t−1}` sinkt asymptotisch von `a ≈ 1,822` (Nr. 313) auf `a = 4 − 2√2 ≈ 1,172`. Nachgerechnet: `4(a−1)/a² = 1/2` ⇔ `a² − 8a + 8 = 0`. Das ist eine Folgerung aus Nr. 315 ohne explizite Schranke an `q`, als Notiz ausreichend.
+- **Story-Folge:** Die Ecke ist jetzt belegt quantifiziert, mit Faktor 2 bei `t = q−1` (ungerade `q`) und Faktor 4 bei `t = q`. Methoden mit vier Spalten kommen nachweislich nicht weiter (Nr. 314).
