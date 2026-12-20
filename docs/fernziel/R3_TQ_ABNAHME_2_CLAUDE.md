@@ -1260,3 +1260,31 @@ Lieferung: [`R3_TQ_GEGENLESE_306_K5_GEMINI.md`](R3_TQ_GEGENLESE_306_K5_GEMINI.md
   3. Für festes `c` hängt die lokale Seite nur noch an nicht-gruppenaffinen Scheiben.
 - **Zusatz zu Nachtrag 114 (kleines `K`):** Aus `H_0 ≥ 0` folgt mit der Lochbilanz `d/Q ≥ 2(q−1)/(q+1+2/q²)`, also `→ 2` (Größenordnung wie Nr. 55–56). Der dort nötige Bereich `C < 2⁻¹¹` ist damit für alle `q ≥ 3` leer.
 - **Einordnung:** Der Weg zur Nabenarmut über `D_*` ist damit praktisch aus. Er bräuchte eine Lochschranke, für die keine Bilanz in Sicht ist. Alle Gegenlesen dieser Runde sind zurück, und beide Voraussetzungen von R′ stehen ohne Werkzeug da. Nächster Schritt ist ein offener Auftrag an Fable.
+
+## Nachtrag 116 – Hebelsuche zu Lemma Z (Fable) und Antwort auf (B-T), 20.12.2026
+
+Lieferung: [`claude/R3_TQ_LEMMA_Z_HEBEL_FABLE.md`](claude/R3_TQ_LEMMA_Z_HEBEL_FABLE.md), Rechnung [`scripts/fernziel/lemma_z_hebel/`](../../scripts/fernziel/lemma_z_hebel/) (PR #545), Claude Code (Fable), offener Auftrag. Kurzabnahme, keine Gegenlese über Kreuz. Prüfer zur Abnahme: [`scripts/fernziel/hebel_abnahme/`](../../scripts/fernziel/hebel_abnahme/).
+
+**Ergebnis: Abbruchfall.** Kein Hebel greift das Fenster an. Lemma Z, (St) und Nabenarmut stehen unverändert.
+
+- **Nr. 308 (C): Faltung unter Spaltentausch.** `S ⊆ [q]^n` trifft jede 2-Fläche, `n ≥ 4`, `B = q^{n−2}`, `τ` ein Spaltentausch mit beliebiger Bijektion.
+  - A1: `|S ∩ τS| ≤ B/q + 3d`.
+  - A2: `τS = S` ⇒ `d ≥ (q−1)B/(2q)`. Bei q = 3 scharf (Minimum 36, CP-SAT optimal).
+  - A3: `m` disjunkte Tausche, `n ≥ 2m+2` ⇒ `d ≥ (q−1)B/(2q^m)`. Für `n = q+2`, `m = 2` also `d ≥ (q−1)Q/2`.
+  - Folge für Bahnsuchen: Mit einem Spaltentausch in der Gruppe sind 328 (q = 4) und 4250 (q = 5) nicht zu unterbieten, denn die Schranken sind 352 und 4375. Bei q = 6 schließt die Schranke 66096 eine Verbesserung von 70761 **nicht** aus.
+- **Nr. 309 (C): Bias im Hüllenmodell** (`T ⊆ L ⊆ A^{q+1}`, `A` abelsch). B1: jede nichttriviale Charaktersumme ist `≤ s`. Dazu B2–B5.
+  - **Korrektur:** B1 ist nicht neu. Für `F_q`-lineare Hüllen steht es mit demselben Schubfachargument in der [Tomographie](R3_TQ_MOONSHOT_TOMOGRAPHIE_CHATGPT.md) §§1.1–1.2 (`X(f) ≤ δ²` für jede Frequenz) und als Lemma 1 in [Z-T robust](claude/R3_TQ_ZT_ROBUST_CLAUDECODE.md). Neu ist nur die Fassung ohne Körper. Dasselbe gilt für B5 (Nr. 78, wie Fable selbst schreibt).
+- **Nr. 310 (C): Die entkoppelte Frage (B-T) hat die Antwort Ja** (Claude, bei dieser Abnahme).
+  - **Satz.** Sei `q ≥ 7` eine Primzahlpotenz, `k ∈ {1, 2}`, `L = {x ∈ F_q^{q+1} : Σx_i = 0}`, `b = q^{q−1}`. Es gibt `T ⊆ L` mit `|T| = b`, alle nichttrivialen Charaktersummen sind `≤ |T|/q^k`, und die mittlere Kollisionszahl des Spektralmaßes ist `c̄ = (k(q+1−k) + C(k,2))/q ≤ k`.
+  - **Konstruktion.** Zu jedem `c ∈ F_q^k` wähle einen Vektor `a_c ∈ F_q^{q+1−k}` mit paarweise verschiedenen Einträgen, sodass die Ebenen `⟨1, a_c⟩` paarweise verschieden sind. Das geht, weil es `q!/((k−1)!·q(q−1)) ≥ (q−2)!` solche Ebenen gibt und `(q−2)! ≥ q²` ab `q = 7` gilt. Setze `T = {x ∈ L : a_c·y = 0}` mit `c = (x_1,…,x_k)` und `y` = übrige Koordinaten.
+  - **Größe und Bias.** Jede der `q^k` Scheiben ist ein affiner Raum mit `b/q^k` Punkten. Ein Charakter hat auf ihr Summe 0 oder Betrag `b/q^k`. Betrag `b/q^k` tritt nur auf, wenn sein `y`-Teil in `⟨1, a_c⟩` liegt. Ist der `y`-Teil nicht konstant, so trifft das auf höchstens ein `c` zu. Ist er konstant, so heben sich die Scheiben über `c` weg, außer beim trivialen Charakter.
+  - **Kollisionszahl.** Jede Gerade in einer Richtung `ij` mit `i, j > k` liegt in einer Scheibe und trifft `T` genau einmal, weil `a_c` verschiedene Einträge hat. Defekt sind nur die `k(q+1−k) + C(k,2)` Richtungen mit einer Steuerkoordinate, jede mit `Σ_ℓ(m_ℓ−1)² = b(1 − 1/q)`. Mit B5 folgt `c̄`.
+  - **Gerechnet** für q = 7, `k = 1, 2`, über alle Charaktere und alle Geraden: Bias genau `|T|/q^k`, `c̄ = 1` bzw. `13/7`.
+  - **Bedeutung.** `T` ist eine echte 0/1-Menge mit Bias `|T|/q²` und `c̄ < 2`. Die in §3.4 gesuchte Ungleichung dritter oder vierter Ordnung, die allein aus B1 und B5 einen Widerspruch zieht, gibt es also nicht. `T` ist keine blockierende Menge und kein Gegenbeispiel zu Z-T.
+- **Nachgerechnet und gelesen:**
+  - Beweise A1–A3 und B1–B5 Schritt für Schritt, dazu die Stufenidentität in §4.1 und die Schranken in §4.4. Kein Fehler gesehen. §§4.2 und 4.3 sind nur überflogen.
+  - SHA256 2/2 OK, `check.py` reproduziert die Ausgabe identisch, einschließlich der CP-SAT-Optima 36 und 33.
+- **Einordnung:**
+  - Der Bias-Weg ist damit geschlossen. Die Blockierbedingung wird punktweise gebraucht, globale Spektraldaten reichen nicht.
+  - (A-T), drei Tausche bei q = 4, ist eine Frage der Obergrenzen-Seite und hilft Lemma Z nicht.
+  - Nach den Gegenlesen (Nachtrag 114, 115) und dieser Suche gibt es für das geradeneinfache Fenster keinen Ansatz mit benanntem nächsten Schritt. **Empfehlung:** Nr. 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen und die Linie danach parken. Wiederaufnahme, wenn ein Werkzeug auftaucht, das die Blockierbedingung punktweise und global zugleich benutzt.

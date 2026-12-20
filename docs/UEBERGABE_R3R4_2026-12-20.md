@@ -3,7 +3,7 @@
 Stand: 20.12.2026, nachmittags. Geschrieben vom Orchestrator-Chat (Claude) am Ende eines langen Chats.
 
 - Nachfolger von [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md). Dessen §0 gilt weiter, soweit hier nichts anderes steht.
-- Alle Urteile ab Nr. 171: [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md), derzeit Nachtrag 39–115. Bei Widerspruch gilt der spätere Nachtrag. Register: [`THEOREMS.md`](THEOREMS.md); Läufe: [`RUN_LOG.md`](RUN_LOG.md).
+- Alle Urteile ab Nr. 171: [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md), derzeit Nachtrag 39–116. Bei Widerspruch gilt der spätere Nachtrag. Register: [`THEOREMS.md`](THEOREMS.md); Läufe: [`RUN_LOG.md`](RUN_LOG.md).
 
 ## 0. Arbeitsregeln (Stand 20.12.)
 
@@ -59,5 +59,6 @@ Einschätzung: Seit Nr. 298 hat jeder Lauf korrekt geliefert, aber jeder hat die
 
 - **Dot:** Gegenlese von Nr. 307 ist zurück und abgenommen (Nachtrag 114): alle Sätze B. Die Abstand-3-Clusterung deutet nicht auf (St) als falsch hin, ein kleineres `K` umgeht die Lücke nicht.
 - **Gemini 4 Helium:** Gegenlese von Nr. 306 und K5 ist zurück und abgenommen (Nachtrag 115): beide B. Der Weg zur Nabenarmut über `D_*` ist praktisch aus.
+- **Fable:** offene Hebelsuche zu Lemma Z ist zurück (Nachtrag 116): Abbruchfall, kein Hebel. Die Teilfrage (B-T) ist mit Ja beantwortet (Nr. 310), der Bias-Weg ist damit zu.
 
-Entscheidung: (St) wird nicht erneut direkt beauftragt. Nächster Schritt ist ein offener Auftrag an Fable für einen anderen Hebel zu Lemma Z: [`AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md`](fernziel/auftraege/AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md).
+**Empfehlung, Entscheidung bei Justus:** die offenen C-Nummern 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen ([Auftrag](fernziel/auftraege/AUFTRAG_GEMINI_ABSCHLUSS_GEGENLESE_LEMMA_Z_12-20.md)) und die Linie Lemma Z danach parken. (St) wird nicht erneut direkt beauftragt.
