@@ -1359,3 +1359,20 @@ Lieferung: [`R3_TQ_METHODENGRENZE_ASTRA.md`](R3_TQ_METHODENGRENZE_ASTRA.md), Rec
   - Das erklärt die Reduktionsspirale seit Nr. 298. Alle unsere Werkzeuge leben in `L_4`, und `L_4` hat eine Lösung der Ordnung `q^{q−2}`.
   - Zusammen mit Nr. 313 steht die R3/R4-Ecke jetzt scharf da: Die Ordnung `q^{t−1}` gilt ab `t ≥ (1+ε)q`, Lemma Z ab `t = q + ω(1)`. Für `t = q + O(1)` reichen lokale Vier-Spalten-Methoden beweisbar nicht.
   - **Gegenlese nötig**, durch Opus oder Gemini. Das gilt besonders für die Konsistenz der Ränder zwischen den Typen, für die Momentinversion mit nichtnegativen `p_j` und dafür, dass die Teilkern-Bedingungen (1) im Zeugen erfüllt sind.
+
+## Nachtrag 121 – Abnahme der Gegenlese Nr. 311–314 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_311_314_GEMINI.md`](R3_TQ_GEGENLESE_311_314_GEMINI.md) (PR #555), Gemini 4 Helium, Reasoning high, zweiteilig. Modellwechsel gegeben: Astra und Dot gehören zu GPT, gegengelesen hat Gemini.
+
+- **Teil 1, Urteil:** Alle vier Nummern tragen, ohne tragende Lücke.
+  - **Nr. 314:** K1 ist ein Zahlenfehler in der §6-Tabelle (2,0681 → 2,068768, 2,4977 → 2,480116). K2: Für allgemeine Arrays muss vor der Teilkernwahl über die Spaltenpermutationen gemittelt werden. K3 präzisiert die Abschätzung des Kreuzterms in `A_D`; der explizite D-Bau braucht ungerades `q ≥ 5`. K4: Den LP-Teil hat Gemini mangels numpy/scipy nicht neu gelöst, wohl aber algebraisch geprüft. Ich hatte ihn in Nachtrag 120 reproduziert.
+  - **Nr. 313:** trägt. K5 ist eine Quellenangabe: Die Konstante 104 steht in K3D §3.3. K6: Die Differenz zu B2 ist sogar `≥ 1/(840q³)`.
+  - **Nr. 311:** Gemini hat die heiklen Stellen einzeln nachgerechnet und schreibt jeweils „vollständig sauber“: dreifache Auswahl (§3), Inklusionsschranken (3)/(4), zweiter Einsatz von (5) und Dualraumschluss. K7 präzisiert die Bedingung „Träger in einer Hyperebene“.
+  - **Nr. 312:** trägt. K8: In Rang 8 hängt `η` von der Konstanten der Formenbedingung ab.
+- **Gelesen:** Geminis Abschnitt zu Nr. 311/312 ist ausführlich und rechnet die Exponentenbilanzen nach (z. B. `L^{43} = o(q)`, `L^{130} = o(q^{1/2})`). Die Prüfer hatte ich in Nachtrag 118 bis 120 reproduziert.
+- **Belegart B:** Nr. 311, 312, 313 und 314, mit den Vermerken. Die gerechneten Teile sind B-r, die LP-Werte bei q = 4 bis 7 bleiben Messung. Die Liste „Vor Gegenlese“ in THEOREMS ist aufgelöst.
+- **Anzeigetafel:** [FERNZIEL.md](FERNZIEL.md) §R3 hat drei neue Zeilen bekommen: Ordnung im Zwischenbereich, Methodengrenze bei `t = q`, Teilklasse periodisch-linear. Den Stand habe ich auf den 20.12. gesetzt.
+- **Teil 2 (Gemini, vermutet):**
+  1. In einer Relaxation `L_5` stößt der konkrete Zeuge aus Nr. 314 auf ein Realisierungshindernis. Eine P-Scheibe erzwingt volle 2-Flächen in allen `4q` orthogonalen Viererschnitten, und das verträgt sich nicht mit dem Typenträger. Ein allgemeines `L_5` ist damit aber nicht ausgeschlossen.
+  2. Die naheliegendste Kopplung für `L_5`: volle 2-Flächen orthogonal koppeln und dazu konsistente Teilkern-Konflikte auf vier alten Spalten.
+  3. Feste Relaxationen `L_r` verschieben vermutlich nur die Konstante. Für Lemma Z braucht es wachsende Tiefe oder globale Projektion wie in Nr. 312 §2.
