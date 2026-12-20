@@ -1477,3 +1477,21 @@ Lieferung: [`MDS_4_11_9_OPUS.md`](MDS_4_11_9_OPUS.md), Code unter [`scripts/fern
   2. Literaturwache.
   3. Nach beidem: THEOREMS, und ob `(5, 11, 9)` angegangen wird (Opus schätzt, dass die Methode dafür günstig aussieht).
   4. Keine Meldung nach außen ohne Freigabe.
+
+## Nachtrag 127 – Folgerungen aus Nr. 315/316: explizite Schwelle und R2 über 2 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_ECKE_FOLGERUNGEN_GEMINI.md`](R3_TQ_ECKE_FOLGERUNGEN_GEMINI.md), Rechnungen unter [`scripts/fernziel/ecke_folgerungen/`](../../scripts/fernziel/ecke_folgerungen/) (PR #566). Gemini 4 Helium, Reasoning high, Folgeauftrag zum Ausblick der Gegenlese. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 318 (C): explizite Diagonalschwelle.**
+  - Fehlerterm von (6) ohne `o(1)`: `q·f(q,t) ≥ 4(β−1)/β² − 20/q − 50/q²` mit `β = t/q`.
+  - Daraus folgt `Δ(t, t+2, q) ≥ ½q^{t−1}` für alle `t ≥ ⌈αq⌉` ab `q ≥ q₀`, mit den Paaren `(α, q₀)`: `(11/6, 11)`, `(6/5, 106)`, `(59/50, 323)`, `(293/250, 6437)`.
+  - Nr. 313 brauchte für dieselbe Schwelle `11/6` noch `q ≥ 1129`.
+- **Nr. 319 (C): R2 über Faktor 2.**
+  - `Δ(q−1, q+2, q) > (2 + 1/1000)·q^{q−3}` für ungerade `q ≥ 60 001`.
+  - `Δ(q−1, q+2, q) > (2 + 1/500)·q^{q−3}` ab `q ≥ 21 000 001`.
+  - Weg: Fast extremale Arrays erzwingen gute 4-Schnitte mit vier fast kollisionsfreien, gesättigten 3-Projektionen. Weder vier Projektionen vom Typ 1 noch vier vom Typ 2 vertragen sich mit der Überdeckung der 3-Flächen.
+- **Nachgerechnet:** SHA256 2/2 OK. `check.py` reproduziert `output.txt` identisch. Die Beweise habe ich nicht gelesen, nur die Tabelle und die Gliederung.
+- **Einordnung:**
+  - Nr. 318 ist eine saubere, zitierbare Verbesserung von Nr. 313.
+  - Nr. 319 ist qualitativ interessant: Der Faktor 2 ist nicht scharf. Quantitativ ist der Gewinn klein, und die Schwellen für `q` sind riesig. Für die Story reicht eine Nebenbemerkung.
+- **Gegenlese nötig**, durch Opus oder Dot. Schwerpunkt sind die Lemmata B1–B4, insbesondere der Ausschluss der gemischten Typen in 4-Schnitten.
