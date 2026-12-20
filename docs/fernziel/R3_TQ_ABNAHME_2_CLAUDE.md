@@ -978,3 +978,18 @@ Lieferung: [`R3_TQ_SCHICHTSTABILITAET_ASTRA.md`](R3_TQ_SCHICHTSTABILITAET_ASTRA.
   - §5: Exakte Schnitte auf einer Steuerachse dürfen beliebig, auch nichtlinear, sein. Dann gilt `τ ≤ c + (q − 1)L`, wobei `L` die Zeilen in Komponenten von `E` der Größe `≥ 2^{q−3}` zählt.
 - **Gelesen und geprüft:** (1) mit Löschargument und Knotenüberdeckung, die Endrechnung `M/(qc) ≤ 2/q + 3η/2` aus (4) und die Paritätsidentität (5). Den Paarungsbeweis von (2) und das Komponentenkriterium habe ich nur gelesen, kein Fehler gesehen.
 - **Einordnung:** Das ist der erste Stabilitätssatz für Schichten **ohne** Linearität. Die offene Frage verschiebt sich damit auf zwei Größen: die gemeinsame Vertreterwahl (`B`) und die Lage der gelöschten Zeilen (`p_ij`), siehe §6. §5 verallgemeinert Nr. 297 auf nichtlineare exakte Schnitte; dafür kommt die Bedingung `L = o(c)` an `E` hinzu. Lemma Z folgt nicht, und es gibt kein Gegenbeispiel.
+
+## Nachtrag 100 – Abnahme der Gegenlese blinde Ecken (Opus), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_BLINDE_ECKEN_OPUS.md`](blinde_ecken/R3_TQ_GEGENLESE_BLINDE_ECKEN_OPUS.md) mit Code und Logs unter [`scripts/fernziel/blinde_ecken_gegenlese/`](../../scripts/fernziel/blinde_ecken_gegenlese/) (PR #521), Claude Code (Opus). Modellwechsel gegeben: Dot (GPT) → Opus (Claude).
+
+- **Ergebnis:** Nr. 277–280 tragen. Opus hat weder Rechen- noch Beweisfehler gefunden. Die Korrekturen K1–K4 betreffen nur Dokumentation und Formulierung, keine Zahl.
+- **Geprüft wurde unabhängig:**
+  - eine eigene Blindzählung und eine eigene Aufzählung der lochfreien Dreischnitte;
+  - q = 4 vollständig mit denselben Minima 3, 0, 9, 22, 19;
+  - q = 5 unter allen Schwellen bis k = 7, ohne Verletzung und mit denselben Minima; für k = 8 gibt es keine Menge;
+  - q = 6 für k = 1–5 und 9–11 mit eigener Aufzählung;
+  - q = 6 für k = 6–8 nur mit Dots Kern ohne Beschneidung (`NOBLIND=1`), aus Zeitgründen.
+- **Beschneidung `blind_proves`:** Die Restkostenabschätzung ist als untere Schranke für jede Fortsetzung bewiesen. Ein Audit an rund 2,8 Mio. lochfreien Blättern fand keinen unsicheren Schnitt. Mit und ohne Beschneidung ergeben sich dieselben Minima.
+- **Erledigt durch mich:** K1. Das fehlende `run_q5_k2_8.log` war durch `*.log` in `.gitignore` ausgeschlossen. Ich habe es mit `git add -f` nachgereicht, `sha256sum -c` meldet jetzt 5/5 OK. K2–K4 sind Formulierungen; die Einträge in THEOREMS stehen schon in der korrigierten Fassung (K4: Reichweite gilt nur als Aussage über diese Preisform).
+- **Belegart B:** Nr. 277, 278, 279, 280. Bei Nr. 279 ist vermerkt, dass k = 6–8 nur mit Dots Kern nachgefahren wurde. Damit gelten `CAN(4,6,4) ≥ 294`, `CAN(5,7,5) ≥ 3459` und `CAN(6,8,6) ≥ 50191` auf B. Vor einer externen Verwendung (gebündelte ca-tools-Einreichung) braucht es noch einen Literaturabgleich wie bei Nr. 219/222/225.
