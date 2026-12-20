@@ -1146,3 +1146,26 @@ Lieferung: [`R3_TQ_KLEINE_DEFEKTE_GEMINI.md`](R3_TQ_KLEINE_DEFEKTE_GEMINI.md), R
   - Das ist die lokale Seite von (St) für festes `c`. Die Antwort ist eine scharfe Dichotomie, aber noch keine Entscheidung: Offen sind genau reine Mehrfachphantome mit nicht-gruppenaffinen guten Scheiben.
   - Ob (G) für Primzahl-`q` aus bekannten Sätzen folgt, ist die naheliegende nächste Frage. Nahe vollständige Netze lassen sich nach Bruck vervollständigen; die Linearität hinge dann an der Struktur der Ebenen. Das könnte an ein bekanntes offenes Problem stoßen.
   - Für (St) im Bereich `c ~ Q/q²` fehlt außerdem die Packungsfrage.
+
+## Nachtrag 111 – Abnahme der Gegenlese Nr. 305 (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_305_DOT.md`](R3_TQ_GEGENLESE_305_DOT.md) (Upload), ChatGPT (Dot), zweiteilig. Modellwechsel gegeben: Gemini Neon → GPT.
+
+- **Teil 1, Urteil:**
+  - Satz 1, 2a und 3a tragen.
+  - 2b trägt mit Präzisierung (K2): Der Abstieg braucht keine Komponentenannahme, die Paritätsidentität reicht. Bei `n = 4` ist Stärke 1 auf drei Spalten zuzulassen.
+  - 3b trägt (K3), aber die Schwellen sind nur hinreichend und nicht scharf. Satz 3b ersetzt die q = 7-Rechnung aus Nr. 291 **nicht**. Meine Formulierung in Nachtrag 110 war insoweit falsch.
+  - §7.2 trägt (K8): Die Formel ist direkt mit `n = q − 1` zu wählen. Verkürzungen bleiben nicht automatisch nicht-gruppenaffin.
+- **K4 – echte Lücke in Satz 4:** Nach der Slice-Reduktion können gute Symbole des reinen Phantoms ursprünglich Defektsymbole `p'_i` sein. Für diese Scheiben gibt (G) nichts her, es gibt also nichts zu vererben. Satz 4 in der Originalfassung bleibt **C**.
+- **K5 – Reparaturvorschlag von Dot:** Unter (G) mit der zusätzlichen Box-Schwelle `q ≥ (c−1)² + 6` folgt `M ≤ c`. Dafür werden die ursprünglich guten Scheiben synchronisiert, über eine gemeinsame affine Fortsetzung entsteht ein OA, dann greift Satz 3b. Das ist eine Weiterentwicklung durch den Gegenleser. Sie bleibt C, bis jemand anderes sie gegenliest.
+- **K6 – Fehler im schnellen Enumerator:** `if (cnt > best_cnt) break;` konnte zu früh abbrechen. Ich habe das in `phantom_multi_sym.c` korrigiert (`&& cnt >= need`), `run_all.sh` neu laufen lassen und `out.txt` sowie SHA256SUMS erneuert. Alle Ergebnisse bleiben NONE. Die neuen Knotenzahlen (q = 4, m = 3: 52; q = 5, m = 3: 14 365; q = 5, m = 4: 104 629) stimmen mit Dots Nachrechnung überein. Der Satz für q = 5, c = 2 war nicht betroffen.
+- **K7:** Bei q = 4, c = 2 sind `M = 5, 6` Werte von Zeugen, keine Klassifikation.
+- **K9:** Der Γ-Test bei q = 9 gilt nur im getesteten Modell.
+- **Belegart:**
+  - **B:** Sätze 1, 2a, 2b, 3a, 3b und §7.2.
+  - **B-r:** q = 5, c = 2 und der Modelltest §7.3.
+  - Satz 4 bleibt **C**.
+- **Teil 2 (Dot, vermutet), mit Korrektur meiner Einordnung:**
+  1. (G) für Primzahl-`q` hängt **nicht nachweislich** an der Desargues-Frage für Ebenen von Primzahlordnung. Die Verkürzungen auf zwei freie Eingaben haben Netze der Defizienz `q − 3`. Brucks Satz braucht aber kleine Defizienz. Meine Vermutung in Nachtrag 110 ist deshalb nur eine mögliche Forschungsrichtung, keine Reduktion. Einschlägig ist KKÖ Satz III.6: Linearität der Graeco-Latin cubes, also Verkürzungen mit drei freien Eingaben und fünf Spalten.
+  2. Die neue Literatur (Low–Schmidt, Hande) betrifft nur Nachbarprobleme.
+  3. Für (St) im Bereich `c ~ Q/q²` würden viele unabhängige Defekte mit Kosten `Θ(q)` zunächst nur `M ~ qc` nahelegen, nicht `q²c`. Satz 1 entscheidet die Packungsfrage nicht.
