@@ -1185,3 +1185,23 @@ Lieferung: [`R3_TQ_NAHPAARMASSE_DOT.md`](R3_TQ_NAHPAARMASSE_DOT.md) (Upload, `71
   - Dots Prüfer: alle Projektionen vor und nach der Ergänzung, die Vierschnitt-Identität, die gemischte Rechnung und die Lochbilanz bei q = 4 (691/700 Zeilen, 429/400 Löcher), dazu die Krawtchouk-Prüfungen für q = 8…40.
   - Das Ergänzungsargument (Lochauswahl über eine Farbklasse mit paarweisem Abstand `≥ 2`) habe ich gelesen und halte es für richtig.
 - **Einordnung:** Für die Nabenseite ist das ein Warnsignal. Der Weg über `D_*` aus Nr. 304 ist nicht unbedingt gangbar: Er setzt stillschweigend wenige Kugellöcher voraus. Dazu kommt eine neue, direkt messbare Bedingung `H_0 = O(B/√q)`. Die Nabenlinie ruht, bis (St) entschieden ist.
+
+## Nachtrag 113 – Packungsseite von (St) (Gemini Neon), 20.12.2026
+
+Lieferung: [`R3_TQ_ST_PACKUNG_GEMINI.md`](R3_TQ_ST_PACKUNG_GEMINI.md), Rechnungen unter [`scripts/fernziel/st_packung/`](../../scripts/fernziel/st_packung/) (PR #538), Gemini 4 Neon, Reasoning high. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 307 (C): (St) im Fenster `μQ/q² ≤ c ≤ KQ/q²` bleibt unbedingt offen. Ein Gegenbeispiel gibt es nicht.**
+  - **Satz 1, ohne Korrekturmuster und feldfrei:** Eine Gegen-Schicht mit `M ≥ κq²c` hat einen Abstand-1-Anteil `≤ (q/2)c`. Der mittlere Konfliktrichtungsgrad auf den gematchten Zeilen ist `≤ 1/(2κ)`. Ein fester Anteil der `s`-Spalten-Schnitte ist nicht löschbar.
+  - **Satz 2b (Kugelradius-Satz):** Relativ zu jedem exakten OA `C_0` liefern Komponenten von `S △ C_0` mit Radius `≤ 0,417q` nur `O(c)` zum Matching. Ein Gegenbeispiel braucht also makroskopisch perkolierende Komponenten.
+  - **Satz 3a (Starrheit):** Reine m-fach-Phantome haben `|B_ij| ≤ 1` und `M ≤ τ ≤ (m+1)q/2`; für `m = 1` gilt `u ≤ 1`. Das widerlegt die Vermutung aus Geminis Gegenlese zu Nr. 302 (Teil 2, Punkt 1), ein `c = 1`-Phantom könne `u = q` leere Achsen und `M ≈ q²/2` haben.
+  - **Satz 3b:** Master-Überlagerungsungleichung unter einem Korrekturmultiset.
+  - **Satz 4a, unbedingt:** Für festes `c ≤ c₀` gilt `M = O(c₀^{3/2} q^{3/2}) = o(q²)`. Damit ist die Frage aus Nr. 305 nach `Θ(q²)` bei kleinem `c` **negativ entschieden**.
+  - **Satz 4b, unter Korrekturmultiset:** Haben die Phantomzentren Abstand `≥ 4`, so gilt `M ≤ qc`. Sonst ist Clusterung im Abstand `≤ 3` erzwungen.
+  - **Negativkontrollen:** Stern-Überlagerungen, Zweinebenklassen-Umbau (Spektrallücke `q` bei q = 3, 4, 5, 7) und Korang-4-Lifts liefern alle `M = O(qc)`.
+- **Hängestellen nach Neon:**
+  1. Ohne Korrekturmultiset, also im Fenster selbst: Makro-Perkolation mit Radius `> 0,417q` ist nicht ausgeschlossen. Dafür bräuchte man eine isoperimetrische Ungleichung.
+  2. Mit Korrekturmultiset: Die erzwungene Abstand-3-Clusterung `Ê_3 ≥ (κ²/192)q²c` liegt bei `c = KQ/q²` genau auf Zufallsdichte. Unterhalb des Fensters oder für kleines `K` reicht sie.
+- **Nachgerechnet:** SHA256 2/2 OK, `check.py` reproduziert die Ausgabe identisch (0,4 s). Den Satz 3a (Faser- und Scheibenungleichungen (1)–(2)) und die Hängestellen habe ich gelesen und kein Fehler gesehen. Satz 2b und die Master-Ungleichung habe ich nur überflogen.
+- **Einordnung:**
+  - Das ist der bisher stärkste Beitrag zu (St). Kleine feste Defekte sind unbedingt erledigt, und gut getrennte Defekte auch, sofern ein Korrekturmultiset existiert. Die verbleibende Lücke ist genau benannt: makroskopische Perkolation und Clusterung im Abstand 3.
+  - Dass (St) bei `c ~ Q/q²` gerade auf der Zufallsskala für Abstand-3-Paare liegt, deutet darauf hin, dass das Fenster von R′ an dieser Stelle knapp ist.
