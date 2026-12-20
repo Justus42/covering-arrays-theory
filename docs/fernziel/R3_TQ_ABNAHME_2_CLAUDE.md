@@ -978,3 +978,65 @@ Lieferung: [`R3_TQ_SCHICHTSTABILITAET_ASTRA.md`](R3_TQ_SCHICHTSTABILITAET_ASTRA.
   - §5: Exakte Schnitte auf einer Steuerachse dürfen beliebig, auch nichtlinear, sein. Dann gilt `τ ≤ c + (q − 1)L`, wobei `L` die Zeilen in Komponenten von `E` der Größe `≥ 2^{q−3}` zählt.
 - **Gelesen und geprüft:** (1) mit Löschargument und Knotenüberdeckung, die Endrechnung `M/(qc) ≤ 2/q + 3η/2` aus (4) und die Paritätsidentität (5). Den Paarungsbeweis von (2) und das Komponentenkriterium habe ich nur gelesen, kein Fehler gesehen.
 - **Einordnung:** Das ist der erste Stabilitätssatz für Schichten **ohne** Linearität. Die offene Frage verschiebt sich damit auf zwei Größen: die gemeinsame Vertreterwahl (`B`) und die Lage der gelöschten Zeilen (`p_ij`), siehe §6. §5 verallgemeinert Nr. 297 auf nichtlineare exakte Schnitte; dafür kommt die Bedingung `L = o(c)` an `E` hinzu. Lemma Z folgt nicht, und es gibt kein Gegenbeispiel.
+
+## Nachtrag 100 – Abnahme der Gegenlese blinde Ecken (Opus), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_BLINDE_ECKEN_OPUS.md`](blinde_ecken/R3_TQ_GEGENLESE_BLINDE_ECKEN_OPUS.md) mit Code und Logs unter [`scripts/fernziel/blinde_ecken_gegenlese/`](../../scripts/fernziel/blinde_ecken_gegenlese/) (PR #521), Claude Code (Opus). Modellwechsel gegeben: Dot (GPT) → Opus (Claude).
+
+- **Ergebnis:** Nr. 277–280 tragen. Opus hat weder Rechen- noch Beweisfehler gefunden. Die Korrekturen K1–K4 betreffen nur Dokumentation und Formulierung, keine Zahl.
+- **Geprüft wurde unabhängig:**
+  - eine eigene Blindzählung und eine eigene Aufzählung der lochfreien Dreischnitte;
+  - q = 4 vollständig mit denselben Minima 3, 0, 9, 22, 19;
+  - q = 5 unter allen Schwellen bis k = 7, ohne Verletzung und mit denselben Minima; für k = 8 gibt es keine Menge;
+  - q = 6 für k = 1–5 und 9–11 mit eigener Aufzählung;
+  - q = 6 für k = 6–8 nur mit Dots Kern ohne Beschneidung (`NOBLIND=1`), aus Zeitgründen.
+- **Beschneidung `blind_proves`:** Die Restkostenabschätzung ist als untere Schranke für jede Fortsetzung bewiesen. Ein Audit an rund 2,8 Mio. lochfreien Blättern fand keinen unsicheren Schnitt. Mit und ohne Beschneidung ergeben sich dieselben Minima.
+- **Erledigt durch mich:** K1. Das fehlende `run_q5_k2_8.log` war durch `*.log` in `.gitignore` ausgeschlossen. Ich habe es mit `git add -f` nachgereicht, `sha256sum -c` meldet jetzt 5/5 OK. K2–K4 sind Formulierungen; die Einträge in THEOREMS stehen schon in der korrigierten Fassung (K4: Reichweite gilt nur als Aussage über diese Preisform).
+- **Belegart B:** Nr. 277, 278, 279, 280. Bei Nr. 279 ist vermerkt, dass k = 6–8 nur mit Dots Kern nachgefahren wurde. Damit gelten `CAN(4,6,4) ≥ 294`, `CAN(5,7,5) ≥ 3459` und `CAN(6,8,6) ≥ 50191` auf B. Vor einer externen Verwendung (gebündelte ca-tools-Einreichung) braucht es noch einen Literaturabgleich wie bei Nr. 219/222/225.
+
+## Nachtrag 101 – Was der Streifen für den B-Term erzwingt (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_STREIFEN_BTERM_DOT.md`](R3_TQ_STREIFEN_BTERM_DOT.md) (Upload, `3f6cd855…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/streifen_bterm/`](../../scripts/fernziel/streifen_bterm/).
+
+- **Nr. 300 (C): Streifenkopplung und Astras B-Term (Nr. 299).**
+  - (a) **Gegenbeispiel bei q = 4:** ein vollständiger Streifen der Stärke 3 auf fünf Spalten mit 108 Zeilen. In jeder der vier Schichten (`c = 11`) gilt für jede Wahl von `E, a, b` die Schranke `B ≥ 2 = (2/11)c`. Die Kopplung im Streifen allein macht die gemeinsame Vertreterwahl also nicht exakt.
+  - (b) **Isolierte defekte Zellen:** Haben die defekten Zellen paarweise Abstand `≥ 3`, so erzwingt der Streifen in allen alten Richtungen dieselben Fehlwertmengen `D_a, D_b`. Für die Wahl je eines Vertreters pro Zelle zerfällt `B` exakt in unabhängige Zellkosten. Außerdem gilt `Σ p_ij = C(q−2,2)·Σ w_y`.
+  - (c) **Bedingte Stabilität:** Ist die Überschussmasse der Zellen ohne wiederholungsfreie Außenfläche `o(c/q)` und `Σ w_y = o(c/q)`, so folgt mit Nr. 299, dass eine gute Schicht mit `M ≥ qc/(8C)` unmöglich ist.
+- **Nachgerechnet:** Dots Prüfer läuft unverändert durch: 108 Zeilen, alle zehn Dreispaltenprojektionen vollständig, je Label 27 Zeilen, Eckauswahl `B ∈ {2, 4}`. Eine exakte Suche zeigt, dass `B = 0` bei keiner Partition erreichbar ist. Das Argument `B ≠ 1` (Marginalregel) habe ich gelesen und halte es für richtig.
+- **Einordnung:** (a) ist ein endliches Beispiel: ein einzelner Streifen, kein vollständiges Array auf sechs Spalten, keine asymptotische Familie. Es zeigt nur, dass ein Beweis von `B = o(c)` mehr braucht als einen Streifen, etwa beide Ankerfamilien zugleich oder eine Massenbilanz. (b)/(c) verlagern die Frage auf die Isolation defekter Zellen und auf die Existenz wiederholungsfreier Außenflächen. Dots Vorschlag für den nächsten Schritt ist ein gekoppeltes Massendefizit über beide Ankerfamilien.
+
+## Nachtrag 102 – Abnahme der Gegenlese Nr. 298–300 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_298_300_GEMINI.md`](R3_TQ_GEGENLESE_298_300_GEMINI.md) (PR #524), Gemini 4 Helium, Reasoning high, im neuen zweiteiligen Format. Der Modellwechsel ist gegeben: Die Beiträge stammen von Dot und Astra (GPT), gegengelesen hat Gemini.
+
+- **Teil 1, Urteil:**
+  - Nr. 299 trägt (K1, K2). Gemini hat (1)–(6) auch mit einem eigenen Python-Test an q = 4-Schichten bestätigt.
+  - Nr. 300 trägt (K3). Gemini hat unabhängig vollständig gesucht: Kein Kern hat drei exakte Kreuzprojektionen.
+  - Nr. 298 trägt mit Korrektur.
+    - K4: Der Pilotsatz zu `kv = 10` ist falsch, die Zeugen sind `{1100, 1220}`. Tabelle und Zertifikat bleiben richtig.
+    - K5: Im Kontrollmodell von `check.js` waren die Vorzeichen der letzten beiden Spalten vertauscht. Das erzeugte Array war damit weder geradeneinfach, noch erhielt es die erste Prüfsumme.
+    - K6: Die Schwelle im Sekantenlemma verbessert sich auf `q > r² − 2r + 2`.
+- **Erledigt durch mich:** K5 im Prüfer korrigiert (`mod(w−(k+1)s), mod(−w+ks)`). Die Ausgabe ist byte-identisch geblieben (`n = 1`, Beitrag 1/20 bzw. 1/14), SHA256SUMS ist erneuert. Der Code im Anhang von Dots Bericht bleibt als Original stehen.
+- **Belegart B:** Nr. 298 (mit K4/K5-Vermerk), 299, 300.
+- **Teil 2, was sich ergibt (Gemini, vermutet):**
+  1. Für `B = o(c)` scheint es keinen fertigen Stabilitätssatz aus der Literatur zu fast-MDS-Codes oder fast-orthogonalen Arrays zu geben. Die einseitige Überdeckung bei wachsender Stärke ist dort nicht abgedeckt.
+  2. Eine Störungsversion der Paritätsidentität (5) aus Nr. 299 (`T_k g_I = −g_I + e_k`, `‖e_k‖₁ ≤ 2b_k`) könnte `B` gegen die ganze gerade Musterfamilie koppeln statt nur gegen ein Paar `{a, b}`.
+  3. Das q = 4-Gegenbeispiel liegt bei `c/Q = 11/16`, also nicht im Fenster `c ≤ 4CQ/q`. Offen ist, ob ein einzelner Streifen bei wachsendem q dort noch `B ≥ εc` tragen kann.
+
+## Nachtrag 103 – Der B-Term kann im Fenster so groß wie c sein (Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.md`](R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.md), Prüfer unter [`scripts/fernziel/bterm_asymptotisch/`](../../scripts/fernziel/bterm_asymptotisch/) (PR #526), Codex/Astra, Stufe medium. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 301 (C): Vollständige Streifen mit großem B-Term.**
+  - **Konstruktion:** Man nimmt einen perfekten Streifen (Stärke `q − 1` auf `q + 1` Spalten) und ersetzt in jeder Schicht `m` Zentren `y` durch ihre `q` Nachbarn `N_j y`; dabei ist `N_j` eine fixpunktfreie Symbolpermutation in Spalte `j`. Das ergibt wieder einen vollständigen Streifen mit `c = (q−1)m` je Schicht.
+  - **Zählung über alle Kernwahlen:** Es gilt `B ≥ (d − 6t)(m + r)`. Die Zentren werden zufällig gewählt, mit Mindestabstand 4 und `t = 2`.
+  - **Am unteren Fensterrand** (`c = (q−1)Q/q⁴`, `q ≥ 14`) ist `min_{E,a,b} B = (q−2)c/(q−1)` exakt, in jeder Schicht.
+  - **Bis `c ~ KQ/q`** gilt `min B / c → 1`.
+  - **Kontrolle q = 5:** 645 Zeilen, alle 15 Projektionen vollständig, in jeder Schicht `min B = 3` bei `c = 4`.
+- **Gelesen und geprüft:**
+  - Die untere Zählung, also Anforderungen `(x, I)` gegen eigene und fremde Nachbarn.
+  - Die obere Wahl: `N_a y` behalten macht alle `ai` exakt, je `bi` fehlen dann `m` Werte.
+  - Das Streifenargument mit dem Label.
+  - Den Prüfer, ab Repo-Wurzel reproduziert: SHA256 OK, Ausgabe identisch.
+  - Die Wahrscheinlichkeitsabschätzungen in §§3–4 habe ich nur gelesen.
+- **Einordnung, wichtig:** In diesen Beispielen gilt `M ≤ τ ≤ qm = o(qc)`. Die Schichten sind also stabil, obwohl `B ~ c`. Damit ist die hinreichende Bedingung `B = o(c)` aus Nr. 299 (4) nicht notwendig. Über ein festes Sternpaar `a, b` lässt sich Lemma Z aus Streifendeckung und Fenster allein nicht schließen. Der Verlust steckt im Faktor `(q−1)/2` vor `B` in (4). Gebraucht wird entweder eine Abschätzung von `τ` mit `O(B)` statt `Θ(qB)` oder ein direkter Angriff aus `M ≥ εqc`.

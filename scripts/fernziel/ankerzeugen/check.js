@@ -43,7 +43,7 @@ for (const q of [5,7]) {
   for(let z=0;z<B;z++) {
     let a=[],t=z,s=0,w=0;
     for(let i=0;i<k;i++){let b=t%q;t=Math.floor(t/q);a.push(b);s+=b;w+=i*b;}
-    a.push(mod(-w+(k+1)*s),mod(w-k*s)); rows.push(a);
+    a.push(mod(w-(k+1)*s),mod(-w+k*s)); rows.push(a);
   }
   for(const [i,j] of pairs) if(i<U||j<U){
     const a=Array(q).fill(0); a[i]=1; a[j]=q-1; rows.push(a);
