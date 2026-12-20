@@ -1,0 +1,18 @@
+Teil 1: Lemma T, Verteilung von u(y) ueber Y, E[u], E[u(u-2)]
+  q=4: {1: 45, 5: 3}  E[u]=5/4  E[u(u-2)]=0
+  q=5: {0: 40, 2: 60}  E[u]=6/5  E[u(u-2)]=0
+  q=7: {0: 126, 2: 168}  E[u]=8/7  E[u(u-2)]=0
+  q=8: {1: 441, 9: 7}  E[u]=9/8  E[u(u-2)]=0
+  q=9: {0: 288, 2: 360}  E[u]=10/9  E[u(u-2)]=0
+  q=5 direkt (ohne Syndrome): {0: 5000, 2: 7500}
+Teil 2: Gleichheitsfall der Segre-Abzaehlung, RS [q+1,4]
+  q=5: |N|, Zahl der Typ-Zeilen = (25, 200)  (2q^2(q-1) = 200)
+  q=7: |N|, Zahl der Typ-Zeilen = (49, 588)  (2q^2(q-1) = 588)
+Teil 3: Mittel der Restgroesse auf X_2 und X_tief, zweites Moment, Cauchy-Schwarz-Minimum
+  q=5: 5/2  63/13 ~ 4.8462  E[l^2]=16.2081  CS=13.7687
+  q=7: 7/2  144/25 ~ 5.7600  E[l^2]=25.1355  CS=21.6166
+  q=9: 9/2  275/41 ~ 6.7073  E[l^2]=36.1001  CS=31.5335
+  q=11: 11/2  468/61 ~ 7.6721  E[l^2]=49.0793  CS=43.4811
+  q=13: 13/2  147/17 ~ 8.6471  E[l^2]=64.0655  CS=57.4451
+  q=25: 25/2  4563/313 ~ 14.5783  E[l^2]=196.0321  CS=183.3508
+  q=7: zulaessiger Bereich von E[l^2]: [22.6036, 34.8031], Wert 25.1355
