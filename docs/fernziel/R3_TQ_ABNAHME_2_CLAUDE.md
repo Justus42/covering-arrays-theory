@@ -934,3 +934,34 @@ Lieferung: [`R3_TQ_FALSIFIKATION_AFFINE_SCHNITTE_DOT.md`](R3_TQ_FALSIFIKATION_AF
   - **Paarweise windschiefe Büschel:** Sie zwingen den Kern auf eine Regelschar der Rang-1-Quadrik. Eine gewichtete Inzidenzbilanz in einer Syndromebene widerlegt dann die Deckung (`I² ≤ C(I + m(m−1)/q)` gegen `I ≈ m = Ω(q)`).
 - **Gelesen:** Hyperebenenlemma, Fallunterscheidung, Endbilanz. Plausibel, kein Fehler gesehen, nicht im Einzelnen nachgerechnet. Die Teile in §§3–4 (Dualisierung, Regelschar) sind die heikelsten.
 - **Einordnung:** Nach Nr. 292–294, 296 und jetzt 297 ist jede Schicht aus exakten **linearen** Ausgangscodes je Steuerwert als Zeuge gegen `τ = o(qc)` ausgeschlossen. Offen sind nichtlineare exakte Schnitte und unvollständige Schnitte.
+
+## Nachtrag 97 – Abnahme der gebündelten Gegenlese Nr. 266–291, 295–297 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_266_297_GEMINI.md`](R3_TQ_GEGENLESE_266_297_GEMINI.md) (PR #517), Gemini 4 Helium, Reasoning high. Modellwechsel gegeben: Opus → Gemini (Nr. 266), ChatGPT → Gemini (übrige). Ausnahme Nr. 295: Gemini → Gemini.
+
+- **Ergebnis:** Alle 25 geprüften Nummern tragen, keine tragende Lücke. Zehn Präzisierungen K1–K10. Sachlich falsch ist nur eine Nebenbemerkung (K9, Nr. 286 Fall 2: `q − u + C(u,2)` ist keine obere Schranke). Eine weitere Kleinkorrektur betrifft Nr. 270: `p − 3` statt `p − 2` gemeinsame Niveaus.
+- **Nachprüfung durch mich:**
+  - Bei Nr. 283, 285, 275 und 297 habe ich die Schrittfolge gelesen; sie deckt die heiklen Stellen ab (Fensterrechnung in 285, Dualisierung und Regelschar in 297, `char 2` eingeschlossen).
+  - K1, K2 und K9 sind sachlich richtig. K2 (unterer Rand `Q/(8q³)`) macht das Ziel aus Nr. 285 etwas bequemer.
+  - Die übrigen Abschnitte sind kürzer gehalten. Die Prioritäten 6–7 hat Gemini erkennbar weniger tief geprüft als 1–5.
+- **Belegart B:** Nr. 266, 268, 271–276, 281–287, 288 (a), (c), (d), 289–291, 296, 297.
+  - Nr. 290/291 übernehmen die rechnergestützte Klassifikation von Kokkala–Krotov–Östergård (arXiv:1411.5822, Satz III.7, Kor. III.10). Gemini hat die Quelle nachgeschlagen.
+  - Nr. 291 und 288 (b) beruhen rechnerisch nur auf Dots Programmen.
+- **Bleibt C:**
+  - Nr. 267, 269, 270: nur auf grobe Fehler geprüft, wie beauftragt.
+  - Nr. 288 (b): q = 5, keine zweite Implementierung.
+  - Nr. 295: eigenfamiliär gegengelesen. Für B fehlt eine Lesung durch GPT oder Claude.
+- **Stand:** Die Kette Nr. 283 → 285 steht damit auf B. Lemma Z folgt, wenn in jeder Ankerschicht mit `Q/(8q³) ≤ c_λ ≤ 4CQ/q` gleichmäßig `M_λ = o(qc_λ)` gilt. Alle bisher getesteten linearen Zeugenmodelle sind auf B ausgeschlossen (292–294, 296, 297).
+
+## Nachtrag 98 – Gemeinsame Reparatur über beide Anker (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_GEMEINSAME_ANKERZEUGEN_DOT.md`](R3_TQ_GEMEINSAME_ANKERZEUGEN_DOT.md) (Upload, `d4228a9b…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/ankerzeugen/`](../../scripts/fernziel/ankerzeugen/).
+
+- **Nr. 298 (C): Neue Einzelzeugen durch die Projektion mit beiden Ankern.**
+  - (a) **13-Zeilen-Pilot (ternär):** Die gemeinsame Reparatur kostet für alle 12 Vertreterkerne 4. Die gemischten Projektionen allein kosten 2 oder 3, je nach Kern. Für einen Kern gibt es ein explizites Zertifikat aus vier Löchern mit je einem eigenen Zeugen.
+  - (b) **Exaktes Kriterium:** Eine ausgelassene Zeile `y` ist genau dann ein individueller Zeuge, der erst durch die Projektion mit beiden Ankern `a, b` erzwungen wird, wenn `a, b` universelle Spalten des Kollisionsgraphen `G_y` sind und `G_y` nicht vollständig ist. Dazu gibt es eine exakte Erwartungswertformel.
+  - (c) **Zählung:** Aus `Σ_y Σ_{ij∈G_y}(1 − 1/m_ij(y)) = Md` folgt: Ein Anteil `εd` neuer Einzelzeugen braucht `Ω(d)` Zeilen mit `≥ αq` universellen Spalten und je `Ω(q²)` Kollisionsflächen.
+  - (d) **Modell mit wenigen Syndromfasern:** Ein linearer Grundcode plus Teilmengen von `r` Fasern liefert höchstens `r − 1` universelle Spalten je Zeile, sobald `q > (r−1)² + r` (Sekantenlemma). Ein linearer Anteil universeller Spalten an einer relevanten Zeile verlangt also `r = Ω(√q)`.
+- **Gelesen:** Äquivalenzkriterium und Kantenzählung in §2, Sekantenlemma in §3. Kein Fehler gesehen. Dot weist selbst darauf hin, dass ein neuer Einzelzeuge nicht dasselbe ist wie ein höheres gemeinsames LP-Optimum. (c) schließt also nur diesen einen Zeugenmechanismus ein, keine Kosten.
+- **Nachgerechnet:** Dots Prüfer läuft unverändert durch: Pilot-Histogramm, Kontrollmodell q = 5/7 (Beitrag 1/20 bzw. 1/14), Sekantentest q = 5 vollständig und q = 7 als Stichprobe (Maximum `r − 1`). Das ist Dots eigenes Programm, keine unabhängige Implementierung.
+- **Einordnung:** Eine Mechanismusanalyse ohne neue Schranke. Dots Abbruchregel (keine weitere lineare Modellvariante) passt zum Stand nach Nachtrag 97. Offen bleibt die Dichte der Zeilen mit `≥ αq` universellen Spalten im echten Fenster auf `q + 2` Spalten, ohne linearen Grundcode.
