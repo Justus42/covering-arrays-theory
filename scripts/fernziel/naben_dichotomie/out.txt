@@ -1,0 +1,69 @@
+## scripts/fernziel/kriterium_b_naben/modelle/CA_33_3_5_3_s1.txt
+q=3 N=33 B=27 Q=3 d=6 C=d/Q=2.0000 J=10
+n1=0 n2=60 (q-1)B/2=27 A2=2*n2/N=3.6364 unbedeckt=0
+Flaechengroessen m:Anzahl 1:210 2:60
+Schwelle schwer: m > (q-4)/C = -0.500
+Ankerpaare: 10; Angaben min/mittel/max
+  n2_alt                 18.0/18.0/18.0
+  Inzidenzen (Zeile, schwere alte Flaeche)  36.0/36.0/36.0
+  |W_h| Zeilen in schweren alten Flaechen   24.0/24.0/24.0
+  |F_h| schwere alte Flaechen               18.0/18.0/18.0
+  t_h (max. schwere Flaechen je Zeile)      2.0/2.0/2.0
+  Schranke (|W_h|-|F_h|)/2                  3.0/3.0/3.0
+  Matching (gierig, untere Schranke)        6.0/10.2/12.0
+  c_lambda min je Ankerpaar                 0.0/0.0/0.0
+  c_lambda max je Ankerpaar                 1.0/1.0/1.0
+  Nr. 283: (q-1)B-2q^2 d)/(2(q^2-1)) = -3.4; d/q^2 = 0.67
+
+## scripts/fernziel/nachopt464/out/CA_328_4_6_4_start_c0.txt
+q=4 N=328 B=256 Q=16 d=72 C=d/Q=4.5000 J=15
+n1=108 n2=1761 (q-1)B/2=384 A2=2*n2/N=10.7378 unbedeckt=249
+Flaechengroessen m:Anzahl 1:3402 2:198 4:93 5:132 6:15
+Schwelle schwer: m > (q-4)/C = 0.000
+Ankerpaare: 15; Angaben min/mittel/max
+  n2_alt                 918.0/920.4/930.0
+  Inzidenzen (Zeile, schwere alte Flaeche)  604.0/607.2/608.0
+  |W_h| Zeilen in schweren alten Flaechen   191.0/191.2/192.0
+  |F_h| schwere alte Flaechen               172.0/175.2/176.0
+  t_h (max. schwere Flaechen je Zeile)      4.0/4.0/4.0
+  Schranke (|W_h|-|F_h|)/2                  7.5/8.0/10.0
+  Matching (gierig, untere Schranke)        88.0/89.6/96.0
+  c_lambda min je Ankerpaar                 0.0/3.2/4.0
+  c_lambda max je Ankerpaar                 5.0/5.8/9.0
+  Nr. 283: (q-1)B-2q^2 d)/(2(q^2-1)) = -51.2; d/q^2 = 4.50
+
+## scripts/fernziel/konstruktiv464/out/best_fam2_d2n0_B85_340.txt
+q=4 N=340 B=256 Q=16 d=84 C=d/Q=5.2500 J=15
+n1=4 n2=1500 (q-1)B/2=384 A2=2*n2/N=8.8235 unbedeckt=20
+Flaechengroessen m:Anzahl 1:2840 2:740 3:260
+Schwelle schwer: m > (q-4)/C = 0.000
+Ankerpaare: 15; Angaben min/mittel/max
+  n2_alt                 576.0/608.0/644.0
+  Inzidenzen (Zeile, schwere alte Flaeche)  868.0/904.0/936.0
+  |W_h| Zeilen in schweren alten Flaechen   228.0/288.5/324.0
+  |F_h| schwere alte Flaechen               364.0/400.0/432.0
+  t_h (max. schwere Flaechen je Zeile)      5.0/5.6/6.0
+  Schranke (|W_h|-|F_h|)/2                  -76.0/-55.7/-36.0
+  Matching (gierig, untere Schranke)        91.0/118.6/141.0
+  c_lambda min je Ankerpaar                 0.0/1.4/4.0
+  c_lambda max je Ankerpaar                 6.0/7.3/12.0
+  Nr. 283: (q-1)B-2q^2 d)/(2(q^2-1)) = -64.0; d/q^2 = 5.25
+
+## results/phase7/CA_4250_5_7_5.txt
+q=5 N=4250 B=3125 Q=125 d=1125 C=d/Q=9.0000 J=21
+n1=0 n2=29625 (q-1)B/2=6250 A2=2*n2/N=13.9412 unbedeckt=0
+Flaechengroessen m:Anzahl 1:47750 2:12375 3:5250 4:250
+Schwelle schwer: m > (q-4)/C = 0.111
+Ankerpaare: 21; Angaben min/mittel/max
+  n2_alt                 13500.0/14107.1/15000.0
+  Inzidenzen (Zeile, schwere alte Flaeche)  18750.0/19761.9/20375.0
+  |W_h| Zeilen in schweren alten Flaechen   1875.0/3946.4/4250.0
+  |F_h| schwere alte Flaechen               7500.0/8511.9/9125.0
+  t_h (max. schwere Flaechen je Zeile)      7.0/8.1/10.0
+  Schranke (|W_h|-|F_h|)/2                  -2812.5/-2282.7/-2062.5
+  Matching (gierig, untere Schranke)        750.0/1636.9/2000.0
+  c_lambda min je Ankerpaar                 0.0/27.4/45.0
+  c_lambda max je Ankerpaar                 45.0/63.1/250.0
+  Nr. 283: (q-1)B-2q^2 d)/(2(q^2-1)) = -911.5; d/q^2 = 45.00
+
+alle Pruefungen bestanden
