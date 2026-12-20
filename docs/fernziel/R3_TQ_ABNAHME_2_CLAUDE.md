@@ -1114,3 +1114,18 @@ Lieferung: [`R3_TQ_NABENARMUT_DOT.md`](R3_TQ_NABENARMUT_DOT.md) (Upload, `54fac7
   - Den Prüfer des Zählmodells für q = 24, 32, 64: `I_h/B ≈ 3`, Matching `≈ 1,5·qQ`.
   - Kein Fehler gesehen.
 - **Einordnung:** Die Nabenfrage ist präzisiert, aber nicht geschlossen. Mit den B-Werkzeugen ist sie nicht entscheidbar. Gebraucht wird eine Kontrolle schwerer Flächen am **selben belegten Punkt** (schwer–schwer-Schnittbudget) oder (P). Der nabenreiche Fall mit `t/q → ∞` ist praktisch erledigt. Offen bleibt der Bereich `t` fest bis `t = O(q)`.
+
+## Nachtrag 109 – Schwer–schwer-Schnitte über die beiden Anker (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_SCHWER_SCHWER_DOT.md`](R3_TQ_SCHWER_SCHWER_DOT.md) (Upload, `d28ba4f9…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/schwer_schwer/`](../../scripts/fernziel/schwer_schwer/).
+
+- **Nr. 304 (C): Schnittbudget `W = Σ_y C(k(y),2)` (Nabenfrage aus Nr. 303).**
+  - (a) **Transport über die Anker:** Jeder Schnitt zweier schwerer Flächen lässt sich mit `b²` Einheiten aus zwei gemischten Ankerprojektionen verrechnen. Daraus folgt `b²W ≤ Σ_r T_r`. Dabei sind `T_r` gewichtete Paarungen der alten Doppelbelegungen im Abstand `r`, gemessen ohne Auswahl schwerer Flächen. Geradeneinfachheit wird genau am Schnittpunkt benutzt (`A(x)` ist ein Matching).
+  - (b) **Bedingte Folgerungen:** Ist die normierte Nahpaarmasse `D_* = O_C(B)` und der Trefferanteil `η = O_C(q⁻²)`, so folgt `W = O_C(B)`. Schon `η = o(q⁻¹)` liefert Nabenarmut für jedes `t = aq`. `D_0, D_1` sind kontrolliert, `D_2, D_3, D_4` nicht.
+  - (c) **Lokale Kappen:** Mit einem `O(q)`-Überschuss je altem 4-Schnitt und Ankerlabel gilt `W = O(Bq)`. Mit einem solchen Überschuss je 3-Schnitt gilt für angrenzende Richtungen `W = O(B)`.
+  - (d) **Offen:** `W = O_C(B)` unbedingt. Es gibt kein Gegenarray.
+- **Nachgerechnet:** Dots Prüfer läuft unverändert durch.
+  - Er prüft `b²W ≤ ΣT_r`, die lokalen Obergrenzen und die Geometriezahlen `L_r` (q = 4: 51, 39, 27, 15, 3) an echten Kleinarrays mit q = 3, 4.
+  - Die Arrays liegen nicht im Fenster, die Rechnung testet also nur die Identitäten.
+  - Die Transportungleichung (2) habe ich gelesen und kein Fehler gesehen.
+- **Einordnung:** Die Nabenfrage hängt jetzt an zwei messbaren, aber unbewiesenen Größen: der Nahpaarmasse `D_2–D_4` der Doppelbelegungen und dem Trefferanteil `η`. Auch das ist wieder eine Reduktion. Die Linie zur Nabenarmut ruht, bis (St) entschieden ist (Neon läuft). Ist (St) falsch, ist die Nabenfrage für R′ ohnehin gegenstandslos.
