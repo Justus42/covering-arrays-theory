@@ -1527,3 +1527,19 @@ Lieferung: [`MDS_GEGENLESE_317_GEMINI.md`](MDS_GEGENLESE_317_GEMINI.md), Code un
   - den Überdeckungsradius 6 bestätigt (Zeuge für Abstand 6, Gegenkontrolle `[9, 3]`).
 - **Nachgeprüft:** SHA 4/4 OK, die Rechnung nicht erneut laufen lassen.
 - **Einordnung nach Nachtrag 128:** Die Reproduktion der bekannten Ergebnisse (Steinke 1992, Dür 1994) ist jetzt mit drei Implementierungen gesichert: Opus, Claude, Gemini. Mehr ist dort nicht zu holen. Nr. 317 bleibt als „bekannt, reproduziert“ geführt, ohne eigene Zeile in THEOREMS.
+
+## Nachtrag 130 – R1-Oberseite, Moonshot ohne Treffer (Opus), 20.12.2026
+
+Lieferung: [`R1_OBEN_MOONSHOT_OPUS.md`](R1_OBEN_MOONSHOT_OPUS.md), Code und Logs unter [`scripts/fernziel/r1_oben_moonshot/`](../../scripts/fernziel/r1_oben_moonshot/) (PR #570). Opus, Stufe medium, 1 h 36 min Wandzeit auf 4 Kernen. Kurzabnahme.
+
+- **Ergebnis: kein Treffer.** Die besten Läufe liegen jeweils eins unter dem Tabellenwert und lassen trotzdem Tupel offen:
+  - `CA(468; 3, 9, 7)` mit 8 ungedeckten Tupeln;
+  - `CA(944; 3, 11, 9)` mit 48 ungedeckten Tupeln.
+- **Neue Tabellenstände:** Die Werte in ca-tools (`f6173ec`) sind inzwischen 469 bzw. 945, früher 472 bzw. 1175. Die Oberseite bewegt sich auch außen.
+- **Wege:** acht vorgeschriebene Gruppen mit Zufallsstart, SA- und CP-SAT-LNS-Nachoptimierung der Tabellen-Arrays, Bahnensuche unter Coset-Automorphismen.
+- **Lehren:**
+  - Unstrukturierter Zufallsstart trägt bei `v = 7` nicht (erst `N ≈ 770` gültig).
+  - Lokale Nachoptimierung kommt bis knapp unter die Tabelle, schließt aber nicht.
+  - Ein neuer Versuch bräuchte eine Bauidee mit eigener Vorhersage unter der Tabelle oder deutlich mehr Rechenzeit.
+- **Nachgeprüft:** SHA 63/63 OK. Ich habe nichts neu gerechnet, weil es keinen Treffer zu verifizieren gibt.
+- **Folge:** R1-OBEN bleibt geparkt. Lohnt sich höchstens mit einer konkreten Bauidee, etwa dem `G_7`-Vertretersystem nach dem Muster des fraktionalen Zeugen.
