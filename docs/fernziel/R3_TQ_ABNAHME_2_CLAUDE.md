@@ -1169,3 +1169,19 @@ Lieferung: [`R3_TQ_GEGENLESE_305_DOT.md`](R3_TQ_GEGENLESE_305_DOT.md) (Upload), 
   1. (G) für Primzahl-`q` hängt **nicht nachweislich** an der Desargues-Frage für Ebenen von Primzahlordnung. Die Verkürzungen auf zwei freie Eingaben haben Netze der Defizienz `q − 3`. Brucks Satz braucht aber kleine Defizienz. Meine Vermutung in Nachtrag 110 ist deshalb nur eine mögliche Forschungsrichtung, keine Reduktion. Einschlägig ist KKÖ Satz III.6: Linearität der Graeco-Latin cubes, also Verkürzungen mit drei freien Eingaben und fünf Spalten.
   2. Die neue Literatur (Low–Schmidt, Hande) betrifft nur Nachbarprobleme.
   3. Für (St) im Bereich `c ~ Q/q²` würden viele unabhängige Defekte mit Kosten `Θ(q)` zunächst nur `M ~ qc` nahelegen, nicht `q²c`. Satz 1 entscheidet die Packungsfrage nicht.
+
+## Nachtrag 112 – Nahpaarmasse und Kugellöcher (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_NAHPAARMASSE_DOT.md`](R3_TQ_NAHPAARMASSE_DOT.md) (Upload, `7185dba3…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/nahpaarmasse/`](../../scripts/fernziel/nahpaarmasse/).
+
+- **Nr. 306 (C): Nahpaarmasse `D_2/q² + D_3/q³ + D_4/q⁴` (Bedingung aus Nr. 304).**
+  - (a) **Obere Tests:**
+    - Aus den gemischten Projektionen folgt `D_2/q² ≤ (q−1)(2N_v − qd)/2`. Es reicht also eine gemischte Distanz-2-Paarzahl `N_v = O_C(qd)` für einen Anker, alternativ `n_uv = O_C(d)`.
+    - Exakte Identität: `Σ_G e(G)² = Σ_r C(q−r, 4−r) D_r` über alte Vierkoordinaten-Schnitte.
+  - (b) **Untere Schranke (feldfrei, Krawtchouk-Spektrum):** Konzentrierte alte Marginalen erzwingen große `D_r`. Ein Schnitt mit zwei festen alten Werten und Überschuss `ω(Q/q)` gibt schon `D_4/q⁴ = ω(B)`.
+  - (c) **Bedingter Gegenmechanismus:** Hat eine Fensterfolge `ω(B/√q)` Kugellöcher (Wörter mit Abstand `≥ 2` zu `S`), so lässt sie sich durch Zeilenzusatz in ein echtes geradeneinfaches Fensterarray mit Konstante `≤ C + 1` und `D_4/q⁴ = ω(B)` überführen. Eine universelle Schranke `D_* = O_C(B)` würde deshalb bereits `H_0 = O_C(B/√q)` in jedem Fenster erzwingen.
+  - (d) **Offen:** ob echte Fensterarrays solche Lochmengen oder Marginalspitzen haben.
+- **Nachgerechnet:**
+  - Dots Prüfer: alle Projektionen vor und nach der Ergänzung, die Vierschnitt-Identität, die gemischte Rechnung und die Lochbilanz bei q = 4 (691/700 Zeilen, 429/400 Löcher), dazu die Krawtchouk-Prüfungen für q = 8…40.
+  - Das Ergänzungsargument (Lochauswahl über eine Farbklasse mit paarweisem Abstand `≥ 2`) habe ich gelesen und halte es für richtig.
+- **Einordnung:** Für die Nabenseite ist das ein Warnsignal. Der Weg über `D_*` aus Nr. 304 ist nicht unbedingt gangbar: Er setzt stillschweigend wenige Kugellöcher voraus. Dazu kommt eine neue, direkt messbare Bedingung `H_0 = O(B/√q)`. Die Nabenlinie ruht, bis (St) entschieden ist.
