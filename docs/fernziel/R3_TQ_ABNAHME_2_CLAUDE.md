@@ -1081,3 +1081,36 @@ Lieferung: [`claude/R3_TQ_NABEN_DICHOTOMIE_FABLE.md`](claude/R3_TQ_NABEN_DICHOTO
   - Dafür kommen zwei offene Voraussetzungen hinzu. **Nabenarmut** ist global; sie muss gegen die Mittelpunkte `≳ q/h` und die Sternwelt (Nr. 216, 252–254) abgeglichen werden. **(St)** betrifft eine einzelne Schicht.
   - Für `t ≳ √q` ist R′ schwächer als Nr. 285; der Gewinn liegt bei `t = o(√q)`.
   - Fable hat nur eine `RUN_LOG`-Zeile geschrieben. THEOREMS und STATUS habe ich hier nachgezogen (Nr. 302 als C).
+
+## Nachtrag 107 – Abnahme der Gegenlese Nr. 302 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_302_GEMINI.md`](R3_TQ_GEGENLESE_302_GEMINI.md) (PR #532), Gemini 4 Helium, Reasoning high. Modellwechsel gegeben: Fable (Claude) → Gemini.
+
+- **Teil 1, Urteil:** Alle zentralen Aussagen tragen, es gibt keine tragende Lücke. K1–K7 sind Präzisierungen und Randfälle:
+  - In Satz 3 fehlt die Voraussetzung `t ≥ 1` (K2).
+  - Der Faktor `(1+o(1))` in der Nabenzählung gilt nur für `C = o(q)`. Genauer ist `|H| < [C²B/(2t)]·(q−1)/(q−4−C)` (K3).
+  - (St) ist mit `c ≥ 1` bzw. `c ≥ μQ/q²` zu quantifizieren (K5).
+  - Die Bemerkung zu Nr. 301 ist zu pauschal: Dort kann die kanonische Löschmenge `Σ p_ij ≤ κ′q²c/2` verfehlen. Außerdem ist `κ′ < κ − 2/q²` zu beachten (K6).
+  - Der Prüfer hat Doku-Mängel (K7).
+- **Belegart B:** Nr. 302 mit den Sätzen 2–3, der Nabenzählung, Korollar 4 und der Implikation R′ (Korollar 5 und Anschluss an Nr. 299). Die Vermerke K1–K6 stehen in THEOREMS. Die Skizzen in §5 sowie Nabenarmut und (St) bleiben C bzw. Vermutung.
+- **Teil 2 (Gemini, vermutet):**
+  1. Im typischen Bereich `c = Θ(Q/q²)` ist (St) deutlich plausibler als `M = o(qc)`. Am unteren Rand muss (St) jedoch eingeschränkt werden: Ein Ein-Zeilen-Phantom hätte `M ≈ q²/2`. Deshalb gilt (St) hier mit `c ≥ μQ/q²`.
+  2. Der Engpass bei Nr. 299 (4) verlagert sich auf `Σ p_ij`.
+  3. Der nabenreiche Zweig mit `t = Θ(q)` sollte gegen Nr. 203, 216 und 252–254 abgeglichen werden. Das hat Dot parallel getan (Nachtrag 108).
+
+## Nachtrag 108 – Schwere Naben sind keine Mittelpunkte (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_NABENARMUT_DOT.md`](R3_TQ_NABENARMUT_DOT.md) (Upload, `54fac706…`), ChatGPT (Dot). Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/nabenarmut/`](../../scripts/fernziel/nabenarmut/).
+
+- **Nr. 303 (C): Nabenfrage.**
+  - (a) **Abgleich:** Nr. 252–254 erzeugen an einem Zeugen viele **leichte** Querflächen der Größe `o(q)`. Viele schwere alte Flächen erzeugen sie nicht. Nr. 216 beschränkt Flächengrößen und Überschussmasse, nicht deren Bündelung an Zeilen. Nabenarmut folgt also aus keinem der beiden. Die Mittelpunkte `≳ q/h` erzwingen aber auch keine Naben.
+  - (b) **Schärfere Nabenzahl:** `|H_t| ≤ (1+o(1))CB/(2(⌊t⌋+1))` statt `C²`. Hinreichend für Nabenarmut wäre ein `O_C(B)`-Budget für die schwer–schwer-Schnitte `Σ |S ∩ F ∩ F′|`.
+  - (c) **Abstraktes Zählmodell** (`C = 8`, kein Array): Es erfüllt alle Richtungsbudgets, Paar- und Matchingzahlen. Trotzdem liegen alle schweren Inzidenzen an Zeilen vom Grad `q`. Zählungen allein erzwingen also keine Nabenarmut.
+  - (d) **Bewiesen aus Nr. 283:** Nach Entfernen beliebiger `D` Zeilen bleibt ein Matching `≥ (h_* − |D|)_+/2` (P0). Für `t/q → ∞` bleiben `(3/8 − o(1))q` gute K2-Schichten, deren Konflikte außerhalb der entfernten Naben liegen.
+  - (e) **Bedingt:** Unter (P) `|H_t| + 2Σ s_λ c_λ < h_*` ist der nabenreiche Fall ausgeschlossen.
+- **Gelesen und nachgerechnet:**
+  - (b): Zuordnung der Inzidenzen zu Überschusseinheiten.
+  - (d): Schritt mit Vertreterwahl und Teilkern sowie die K2-Buchung.
+  - Den Prüfer des Zählmodells für q = 24, 32, 64: `I_h/B ≈ 3`, Matching `≈ 1,5·qQ`.
+  - Kein Fehler gesehen.
+- **Einordnung:** Die Nabenfrage ist präzisiert, aber nicht geschlossen. Mit den B-Werkzeugen ist sie nicht entscheidbar. Gebraucht wird eine Kontrolle schwerer Flächen am **selben belegten Punkt** (schwer–schwer-Schnittbudget) oder (P). Der nabenreiche Fall mit `t/q → ∞` ist praktisch erledigt. Offen bleibt der Bereich `t` fest bis `t = O(q)`.
