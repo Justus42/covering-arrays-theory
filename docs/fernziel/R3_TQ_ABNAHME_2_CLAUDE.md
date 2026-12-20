@@ -1327,3 +1327,18 @@ Lieferung: [`R3_TQ_ZT_RANG8_CODEX.md`](R3_TQ_ZT_RANG8_CODEX.md), [`R3_TQ_ZT_AUSR
 - **Nr. 312 (C): Ausreißerschranke.** Unter den dortigen Spaltenannahmen (zusätzlich Nr. 127–130) gibt es bei festem Fensterparameter in Rang 7 mindestens `Ω(q^{3+1/6})` Ausreißer, in allgemeiner Lage in Rang 7 und 8 mindestens `Ω(A/q)`. Für KV-L reicht die Konstante nicht.
 - **Nachgerechnet:** `check.py` reproduziert die Ausgabe (SHA-256 `9f313004…` wie angegeben, 1,6 s). Den Beweis habe ich nicht im Einzelnen gelesen. Codex nennt als heikle Stellen die dreifache Auswahl in §3, die Inklusionsschranken (3) und (4), den zweiten Einsatz von (5) und die Verluste am abgeschnittenen Spektrum.
 - **Einordnung:** Das ist ein echter **unbedingter, quantitativer** Gewinn in einer Teilklasse: periodisch, linear, Rang 7 und teilweise 8. Lemma Z allgemein bleibt offen, ebenso Rang 8 ohne Zusatzannahme und der nichtlineare Fall. Eine Gegenlese ist nötig, durch Opus oder Gemini, weil Codex zur GPT-Familie gehört. Ich würde sie bündeln, sobald die beiden Aufträge zur Diagonalleiter und zur Methodengrenze zurück sind.
+
+## Nachtrag 119 – Die Diagonale zwischen q und 2q − 2 (Dot), 20.12.2026
+
+Lieferung: [`R3_DIAGONALE_ZWISCHENBEREICH_DOT.md`](R3_DIAGONALE_ZWISCHENBEREICH_DOT.md) (Upload, `76e926ea…`), ChatGPT (Dot), Auftrag „Diagonalleiter“. Kurzabnahme, keine Gegenlese. Prüfer: [`scripts/fernziel/diagonale_zwischen/`](../../scripts/fernziel/diagonale_zwischen/).
+
+- **Nr. 313 (C): Untergrenzen auf der Diagonale `k = t + 2` für `q ≤ t ≤ 2q − 2`, alle Arrays.**
+  - (a) **Schon B2 (D1–D3) gibt die Ordnung `q^{t−1}` ab `t = (1+ε)q`.** Es gilt `Δ(t)/q^t ≥ f_q(t) ≥ (t − q + 1)/(3q²)` für `q ≥ 3` und `q ≤ t ≤ 2q − 2`. Bei `t ∼ αq` mit `1 < α < 2` ist das `Δ ≥ (2(α−1)/α² − o(1))·q^{t−1}`. Die Schwelle `2q − 2` ist nur der Maximierer der linearen B2-Formel, keine Mindeststärke der Zählung.
+  - (b) **Neue endliche Schranke aus K3D:** Die Kreuzungszahl wird direkt mit `W(k) = C(k,2)(1 + (n−k)/(104(n−2))) ≥ (105/104)(k−1)` gewichtet. Das ergibt `δ ≥ g(q,t) = 105(q−1)(t+1−q)/(104q·C(t+2,2) + 105(t+1))` für `q ≥ 4`. Ab `t + 2 > 211` ist das strikt besser als lineares B2, ab `q ≥ 210` auch besser als das gerundete exakte B2.
+  - (c) Folgerung: `Δ(t) ≥ ½·q^{t−1}` schon ab `t ≥ ⌈11q/6⌉` (`q ≥ 1129`) bzw. `t ≥ ⌈15q/8⌉` (`q ≥ 283`), statt erst ab `2q − 2`.
+- **Nachgerechnet:** Die Abschätzung in (a) habe ich selbst nachgerechnet: Der Nenner von `f_q` ist `≤ 2q³`, und `q − 1 ≥ 2q/3`. Dots Prüfer läuft unverändert durch (Polynomverschiebungen, Restbereiche 1129–1199 und 283–511, Vergleich mit exaktem B2). Die Konstante 104 (statt 120) steht in der [K3D-Gegenlese](K3D_GEGENLESE_CLAUDE.md) §3.3 als Maximum der Fälle 97, 104, 17, 61. Den Gewichtungsschritt in (b) habe ich gelesen und kein Fehler gesehen.
+- **Einordnung, wichtig für die R3/R4-Story:**
+  - (a) war im Kern schon da: Es folgt in wenigen Zeilen aus der vorhandenen B2-Formel. In der Anzeigetafel ([FERNZIEL](FERNZIEL.md) §R3) stand es aber nur ab `2q − 2`. Meine Aussage vom Abend („zwischen q und 2q wissen wir nichts“) war deshalb falsch.
+  - Richtig ist: Auf `q = s + 1`, wo die Rang-Obergrenze gilt, steht die Ordnung `Θ(q^{t−1})` für **alle** `t ≥ (1+ε)q`. Offen bleibt nur die Ecke `t = q + o(q)`.
+  - Dort gibt B2 die Leiter `Δ(q+j) ≥ ((j+1)/3)·q^{q+j−2}`, also einen linearen Anstieg in `j`. Lemma Z fragt, ob dieser Anstieg schon bei `j = 0` unbeschränkt ist.
+  - Die Anzeigetafel sollte bei der nächsten Überarbeitung angepasst werden.
