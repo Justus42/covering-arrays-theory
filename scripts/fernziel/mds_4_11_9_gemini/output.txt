@@ -1,0 +1,70 @@
+=== planes_and_aut.py ===
+Arithmetik OK: GF(9) Koerper, N_9 Rechtsfastkoerper (left_dist_fail=288).
+Axiome OK fuer desarguesian: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer dual_hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hughes: 91 Punkte, 91 Geraden, Ordnung 9.
+
+--- Strukturelle Invarianten & exakte |Aut(Pi)| ---
+desarguesian  : |Aut| =   84913920 | elation_lines=91 elation_pts=91 | {'n_ordered_quads': 42456960, 'stab_quad': 2}
+hall          : |Aut| =     311040 | elation_lines=1 elation_pts=0 | {'n_translations': 81, 'stab_O': 3840, 'stab_quad': 6, 'n_reachable_inf_pairs': 80}
+dual_hall     : |Aut| =     311040 | elation_lines=0 elation_pts=1 | {'n_translations': 81, 'stab_O': 3840, 'stab_quad': 6, 'n_reachable_inf_pairs': 80}
+hughes        : |Aut| =      33696 | elation_lines=0 elation_pts=0 | {'baer_pts': 13, 'pgl33_verified': 5616, 'stab_baer_pointwise': 6}
+Exportiert nach /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_4_11_9_gemini/planes_q9.txt
+
+=== verify_all ===
+Alle 4 Ebenen geladen und Axiome in C bestaetigt.
+
+--- Fano-Invarianten (Nicht-Isomorphie) ---
+Fano-Signatur desarguesian: Fano-Vierecke = 0
+  diag_cnt Verteilung: 0 x 91  
+  corner_cnt Verteilung: 0 x 91  
+Fano-Signatur hall: Fano-Vierecke = 362880
+  diag_cnt Verteilung: 11520 x 81  15552 x 10  
+  corner_cnt Verteilung: 46080 x 81  62208 x 10  
+Fano-Signatur dual_hall: Fano-Vierecke = 362880
+  diag_cnt Verteilung: 12096 x 90  0 x 1  
+  corner_cnt Verteilung: 48384 x 90  0 x 1  
+Fano-Signatur hughes: Fano-Vierecke = 235872
+  diag_cnt Verteilung: 7776 x 91  
+  corner_cnt Verteilung: 31104 x 91  
+
+--- Kandidatenanzahl fuer alle 910 Fahnen je Ebene ---
+Fahnen desarguesian (910 Fahnen): 648 x 910 (min=648, max=648)
+Fahnen hall (910 Fahnen): 0 x 10, 96 x 810, 216 x 90 (min=0, max=216)
+  Punkt-Fahnenprofile hall: 81x{96,96,96,96,96,96,96,96,96,96}  10x{0,216,216,216,216,216,216,216,216,216}  
+Fahnen dual_hall (910 Fahnen): 0 x 10, 96 x 810, 216 x 90 (min=0, max=216)
+  Punkt-Fahnenprofile dual_hall: 90x{96,96,96,96,96,96,96,96,96,216}  1x{0,0,0,0,0,0,0,0,0,0}  
+Fahnen hughes (910 Fahnen): 0 x 156, 36 x 702, 54 x 52 (min=0, max=54)
+  Punkt-Fahnenprofile hughes: 13x{0,0,0,0,0,0,54,54,54,54}  78x{0,36,36,36,36,36,36,36,36,36}  
+
+--- Schichtzerlegung im desarguesschen Fall ---
+Desarguessch: X ist OA(81;2,9,9), X u U (81+648=729 Woerter) ist OA(729;3,9,9)!
+Desarguessch: U-Paaruebereinstimmung: ag=0:84240  ag=1:43740  ag=2:81648  
+Desarguessch: Anzahl der OA(81;2,9,9)-Schichten in U = 8
+Desarguessch: Die 8 Schichten sind paarweise disjunkt und ueberdecken alle 648 Kandidaten exakt!
+Desarguessch: Anzahl der Zerlegungen in 8 Schichten = 1 (erzwungen und eindeutig).
+Resultierender Code: OA(729;3,10,9) verifiziert, min_dist = 8.
+
+--- Ueberdeckungsradius RS [10,3,8]_9 & Gegenkontrolle [9,3,7]_9 ---
+RS-Codes (ueber GF(9)=F_3[w]/(w^2+w+2)): min_d([10,3])=8, min_d([9,3])=7.
+Paritaetsrelationen verifiziert: 210 fuer [10,3,8]_9, 126 fuer [9,3,7]_9 (alle 729 Codewoerter orthogonal).
+Beispielwort Abstand 6 in [10,3,8]_9 gefunden: 1 (0001121234)
+RS [10,3,8]_9: Woerter (0,0,0,*) mit Abstand >= 7: 0 (DFS-Knoten: 145)
+RS [10,3,8]_9 (Brute-Force alle 4782969 Woerter ohne Pruning): Abstand >= 7: 0
+Gegenkontrolle RS [9,3,7]_9: Woerter (0,0,0,*) mit Abstand >= 6: 8 (DFS-Knoten: 145)
+  Loch 0: 000111222 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 1: 000222111 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 2: 000333666 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 3: 000444888 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 4: 000555777 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 5: 000666333 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 6: 000777555 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+  Loch 7: 000888444 -> direkter min_dist zu allen 729 RS[9,3]-Codewoertern = 6
+Stichprobe Aequivalenz (d_H <= 6 <=> Paritaetspruefung == 0): 49309 / 49309 OK.
+
+--- Expliziter RS-Vergleich ohne nauty ---
+RS-Eindeutigkeit (ohne nauty): RS[10,3,8]_9 liefert exakt 648 / 648 duale Boegen und 8 OA(81;2,9,9)-Schichten.
+Erweiterung der 8 RS[9,3]-Loecher auf x_9 in GF(9) (72 Woerter): max_d=6, d>=7: 0
+
+Fertig in 5.47 s.

@@ -1,0 +1,5 @@
+q=9 k=11 Ziel N<=944: Tupel 120285, pro Zeile 165 Tripel, Mindestdeckung N*C(k,3)/Tupel = 1.295
+grp/triv_9_11.txt: |G|=1  Tripelbahnen=165  Tupelklassen=120285  Variablen=10384 (m=0, f=944, const=0)  N=944  Deckungsquote=1.295
+grp/agl_3_2_9_11.txt: |G|=72  Tripelbahnen=5  Tupelklassen=2433  Variablen=913 (m=12, f=71, const=1)  N=944  Deckungsquote=1.295
+grp/frob_11_5_9_11.txt: |G|=55  Tripelbahnen=3  Tupelklassen=2187  Variablen=187 (m=17, f=0, const=1)  N=944  Deckungsquote=1.295
+grp/frob_11_10_9_11.txt: |G|=110  Tripelbahnen=2  Tupelklassen=1134  Variablen=693 (m=8, f=55, const=1)  N=944  Deckungsquote=1.295
