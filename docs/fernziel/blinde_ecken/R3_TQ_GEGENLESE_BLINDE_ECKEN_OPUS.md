@@ -7,21 +7,21 @@ Außerhalb der Stufen. Gegenlese, kein Statuswechsel (Register unverändert).
 **Laufdaten (AGENTS §2).**
 - **Modus:** Handprüfung aller Schritte; eigene Neuimplementierung in C (`ge_enum.c`, `std`-only) und Python (`blindzaehlung.py`, `schwellen.py`); Nachlauf von Dots Patches mit und ohne `blind_proves` sowie ein Audit dieser Beschneidung (`mk_audit.py`). Kein Zufall.
 - **Hardware:** Intel Xeon @ 2,30 GHz, 4 Kerne, gcc `-O2` (eigener Code) bzw. `-O3 -march=native` (Dots Code), Python 3.
-- **Laufzeit:** q = 4 vollständig 5 s, Brute-Force-Abgleich k ≤ 3 rund 3 min; q = 5 zusammen rund 20 min CPU (k = 5, 6 je vier Teile parallel); Dots Läufe q = 6 mit/ohne `blind_proves` und Audit je unter 1 min pro k; eigene q = 6-Läufe siehe §3.4.
+- **Laufzeit:** q = 4 vollständig 5 s, Brute-Force-Abgleich k ≤ 3 rund 3 min; q = 5 zusammen rund 1 h CPU (k = 5, 6 je vier Teile parallel); Dots Läufe q = 6 mit/ohne `blind_proves` und Audit zusammen 6 min; eigene q = 6-Läufe k = 1–5, 9–11 rund 3 h CPU, k = 6, 8 nach 88 bzw. 30 min je Teil abgebrochen (Zeitlimit), k = 7 nicht gestartet. Sitzung gesamt rund 3 h Wand.
 - **Durchsatz:** eigene Aufzählung rund 1–3 · 10⁶ ausgewertete Mengen/s (q = 5, k = 4: 15,9 Mio. Mengen in 33 s).
-- **Bestwert:** keine Verletzung in irgendeinem Lauf; Minima der Zielwerte wie bei Dot (Tabellen §3).
+- **Bestwert:** keine Verletzung in irgendeinem Lauf (Positiv-Läufe); Minima der Zielwerte wie bei Dot (Tabellen §3), Gleichheit nur an S₂ (q = 4: k = 2; q = 5: k = 3; q = 6: k = 4).
 - **Belegart:** Gegenlese mit unabhängiger Neuimplementierung; Positivkontrolle an zwei echten Arrays; Negativkontrollen greifen.
 
 ## 0. Ergebnis
 
 | Nr. | Aussage | Urteil | Fundstelle |
 |---|---|---|---|
-| 277 | `CAN(4,6,4) ≥ 294` | **trägt** | §1.1, §2.1, §3.1; [464](R3_TQ_BLINDE_ECKEN_464_DOT.md) §§1–3 |
-| 278 | `CAN(5,7,5) ≥ 3459` | **trägt** (mit Dokumentkorrektur K1) | §1.2, §2.2, §3.2; [Dedup](R3_TQ_BLINDE_ECKEN_DEDUP_DOT.md) §§1–2 |
-| 279 | `CAN(6,8,6) ≥ 50191` | **trägt** (mit Dokumentkorrekturen K2, K3) | §1.2, §2.3, §3.3, §4; [Dedup](R3_TQ_BLINDE_ECKEN_DEDUP_DOT.md) §3 |
+| 277 | `CAN(4,6,4) ≥ 294` | **trägt** | §1.1, §1.4, §2.1, §3.2; [464](R3_TQ_BLINDE_ECKEN_464_DOT.md) §§1–3 |
+| 278 | `CAN(5,7,5) ≥ 3459` | **trägt** (mit Dokumentkorrektur K1) | §1.2–1.4, §2.2, §3.3; [Dedup](R3_TQ_BLINDE_ECKEN_DEDUP_DOT.md) §§1–2 |
+| 279 | `CAN(6,8,6) ≥ 50191` | **trägt** (mit Dokumentkorrekturen K2, K3) | §1.2–1.4, §2.3, §3.4, §4; [Dedup](R3_TQ_BLINDE_ECKEN_DEDUP_DOT.md) §3 |
 | 280 | Exakte Punktbilanz für alle q, Reichweite O(q²) gegen q³, Sternmodell | **trägt** (Reichweite als Aussage über diese Methode, K4) | §1.2, §5; [Dedup](R3_TQ_BLINDE_ECKEN_DEDUP_DOT.md) §1, [686](R3_TQ_BLINDE_ECKEN_686_DOT.md) §2 |
 
-Kein Rechen- oder Beweisfehler gefunden. Die Korrekturen K1–K4 (§6) betreffen Dokumentation und Formulierung, keine Zahl. **Empfehlung:** Nr. 277–279 auf **B** (zwei Modellfamilien, unabhängige Neuimplementierung der Restprüfung für q = 4, 5 und Audit plus Lauf ohne Beschneidung für q = 6); Nr. 280 auf **B** für die exakten Formeln, die Reichweitenaussage bleibt eine Aussage über die Methode (§5). Der Registereintrag ist nicht Teil dieses Auftrags.
+Kein Rechen- oder Beweisfehler gefunden. Die Korrekturen K1–K4 (§6) betreffen Dokumentation und Formulierung, keine Zahl. **Empfehlung:** Nr. 277–279 auf **B** (zwei Modellfamilien; unabhängige Neuimplementierung der Restprüfung für q = 4, 5 und für q = 6 bei k = 1–5, 9–11; für q = 6, k = 6–8 Dots Kern ohne Beschneidung plus Audit); Nr. 280 auf **B** für die exakten Formeln, die Reichweitenaussage bleibt eine Aussage über die Methode (§5). Der Registereintrag ist nicht Teil dieses Auftrags.
 
 ## 1. Globale Schritte
 
@@ -150,7 +150,21 @@ Die Vertreterzahlen sind wegen der anderen Reduktion nicht mit Dots `under` verg
 
 ### 3.4 q = 6 (Nr. 279)
 
-**Eigene Aufzählung.** k = 1: keine Menge mit `S ≤ 167`. k = 2 (S ≤ 344): 296 910 Vertreter, keine Verletzung, min `10(I−5A)+9S−135k` = 852, mit Multiplikator 3/5 min 348. k = 3 (S ≤ 592): 24 733 537 Vertreter, keine Verletzung, min 282 (mit 3/5: 93), beides wie in Dots Kern. k = 4 (S ≤ 596, zwei Teile, je rund 6 min): 58 797 395 Vertreter, keine Verletzung, min **0** an 10 Vertretern mit `S = 0`, alle `I = 64`, `A = 2`, `B = 66` (S₂(6)). Weitere k: ERGEBNIS_Q6.
+**Eigene Aufzählung.** k = 1: keine Menge mit `S ≤ 167`. k = 2 (S ≤ 344): 296 910 Vertreter, keine Verletzung, min `10(I−5A)+9S−135k` = 852, mit Multiplikator 3/5 min 348. k = 3 (S ≤ 592): 24 733 537 Vertreter, keine Verletzung, min 282 (mit 3/5: 93), beides wie in Dots Kern. k = 4 (S ≤ 596, zwei Teile, je rund 6 min): 58 797 395 Vertreter, keine Verletzung, min **0** an 10 Vertretern mit `S = 0`, alle `I = 64`, `A = 2`, `B = 66` (S₂(6)). k = 5 (S ≤ 538, vier Teile, je 17–23 min): 10 430 111 Vertreter, keine Verletzung, min 440 (wie Dot), min `S` = 35 (= K6-Reserve). k = 10 (S ≤ 248) und k = 11 (S ≤ 190): keine Menge (je unter 70 s). k = 9 (S ≤ 306, zwei Teile, je 25–28 min): keine Menge; das bestätigt die K6-Reserve `S ≥ 327 > 306` unabhängig. **Nicht gelaufen (Zeitlimit):** k = 6 (nach 88 min je Teil abgebrochen), k = 8 (nach 30 min abgebrochen), k = 7 (nicht gestartet). Meine Beschneidung kennt nur die Identitätsschranke, keine `W`-Schranke; für q = 6 und große Ebenenzahlen ist sie zu schwach. Diese drei k sind durch Dots Kern **ohne** `blind_proves` (Suchkern aus Nr. 225, dessen Vollständigkeit dort mit zwei Programmen geprüft ist) und den Audit belegt, nicht durch eigene Aufzählung.
+
+| k | S ≤ | Vertreter (eigen) | Verletzungen | min `10(I−5A)+9S−135k` eigen | Dot (mit/ohne `blind_proves`) |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 167 | 0 | – | – | – (K6: `S ≥ 168`) |
+| 2 | 344 | 296 910 | 0 | 852 (3/5: 348) | 852 (3/5: 348) |
+| 3 | 592 | 24 733 537 | 0 | 282 (3/5: 93) | 282 (3/5: 93) |
+| 4 | 596 | 58 797 395 | 0 | **0** | 0 / 0 |
+| 5 | 538 | 10 430 111 | 0 | 440 | 440 / 440 |
+| 6 | 480 | nicht gelaufen | – | – | 1398 / 1398 |
+| 7 | 422 | nicht gelaufen | – | – | – / 1962 |
+| 8 | 364 | nicht gelaufen | – | – | – / 1971 |
+| 9 | 306 | 0 | – | – | – / – (ohne: 0 Mengen) |
+| 10 | 248 | 0 | – | – | – / – |
+| 11 | 190 | 0 | – | – | – / – |
 
 **Dots Kern mit und ohne `blind_proves`** (`ca-dedup-nine`, `NOBLIND=1`) und Audit (§4):
 
@@ -192,14 +206,14 @@ eine untere Schranke für `10(I − 5A) + 9S` jeder lochfreien Fortsetzung; gesc
 
 ## 6. Korrekturen
 
-- **K1 (Dokumentation, Skriptordner).** `scripts/fernziel/blinde_ecken/SHA256SUMS` führt `run_q5_k2_8.log`, die Datei liegt nicht im Repo; `sha256sum -c` meldet `FAILED open or read`. Abhilfe: Log nachreichen oder Zeile streichen. Inhaltlich ersetzt durch `scripts/fernziel/blinde_ecken_gegenlese/logs/dot_q5.log` (q = 5, k = 1–8, Dots Kern).
+- **K1 (Dokumentation, Skriptordner).** `scripts/fernziel/blinde_ecken/SHA256SUMS` führt `run_q5_k2_8.log`, die Datei liegt nicht im Repo; `sha256sum -c` meldet `FAILED open or read`. Ursache ist sehr wahrscheinlich die Regel `*.log` in `.gitignore` (Zeile 60): Logs außerhalb von `results/` werden ohne `git add -f` nicht übernommen. Abhilfe: Log mit `git add -f` nachreichen oder Zeile streichen. Die Logs dieser Gegenlese sind mit `-f` übernommen. Inhaltlich ersetzt durch `scripts/fernziel/blinde_ecken_gegenlese/logs/dot_q5.log` (q = 5, k = 1–8, Dots Kern).
 - **K2 (Formulierung, Dedup §3).** „den strengeren Multiplikator 3/5“: 3/5 ist der kleinere Multiplikator; die Aussage mit 3/5 ist die stärkere und schließt 9/10 ein (`S ≥ 0`). Ebenso stützen sich k = 1 und k = 9 auf die K6-Reserven `S ≥ 168` und `S ≥ 327` (Nr. 225); das sollte als Eingang genannt sein. Beide Reserven sind hier unabhängig bestätigt (§2.3).
 - **K3 (Schwelle q = 6, k = 4).** Dots Tabelle prüft bis `S = 596`; nötig ist nur `S ≤ 593` (Partitionsschranke `M(4) = 96`). Überzählig, ohne Einfluss.
 - **K4 (Reichweite, Nr. 280).** Die O(q²)-Schranke für den Preis folgt aus der S₂-Familie mit `S = 0` und gilt für jeden Multiplikator `λ`; sie begrenzt nur Preise der Form `I − (q−1)A + λS ≥ ck` (bzw. `B − qA + λS`). Ein anderer lokaler Ausdruck oder eine andere globale Kapazität ist davon nicht berührt. So sollte Nr. 280 formuliert sein.
 
 ## 7. Empfehlung zur Belegart
 
-- **Nr. 277–279: B.** Handbeweis (Dot, GPT-Familie) von mir Schritt für Schritt nachvollzogen; lokale Restprüfung für q = 4 vollständig und für q = 5 unter allen Schwellen mit eigenem, unabhängig geschriebenem Programm bestätigt (gleiche Minima, keine Verletzung); für q = 6 Restprüfung ohne die heikle Beschneidung nachgefahren, Beschneidung bewiesen und auditiert, eigene Aufzählung soweit in §3.4 angegeben. Vor externer Verwendung (gebündelte ca-tools-Einreichung): Literaturabgleich wie bei Nr. 219/222/225.
+- **Nr. 277–279: B.** Handbeweis (Dot, GPT-Familie) von mir Schritt für Schritt nachvollzogen; lokale Restprüfung für q = 4 vollständig und für q = 5 unter allen Schwellen mit eigenem, unabhängig geschriebenem Programm bestätigt (gleiche Minima, keine Verletzung); für q = 6 Restprüfung ohne die heikle Beschneidung nachgefahren, Beschneidung bewiesen und auditiert, eigene Aufzählung für q = 6 bei k = 1–5 und 9–11; k = 6–8 nur über Dots Kern ohne Beschneidung (Zeitlimit, §3.4). Vor externer Verwendung (gebündelte ca-tools-Einreichung): Literaturabgleich wie bei Nr. 219/222/225.
 - **Nr. 280: B** für die exakten Formeln (§1.2) und das Sternmodell; die Reichweitenaussage mit K4 als Aussage über die Methode.
 
 ## 8. Reproduktion und Dateien
@@ -230,9 +244,9 @@ live_record: intern 293 / 3430 / 49942 (Nr. 219/222/225, B); Kandidaten 294 / 34
 result: 277-280 tragen; keine Rechen-/Beweisluecke; K1-K4 nur Dokumentation/Formulierung
 run_log (letzte 3): TQ-PALETTENNETZE | TQ-FALSIFIKATION-H | TQ-FALSIFIKATION-AFFIN (RUN_LOG laut Auftrag nicht geaendert)
 gate_status: verifiers sha256sum -c 3/3 OK; git diff main -- verifiers/ leer; test_verifiers nicht gelaufen (kein Array)
-files: NEU_DATEIEN neu (Bericht; scripts/fernziel/blinde_ecken_gegenlese/) / 0 geaendert / geschuetzte Pfade: leer
-deviations: THEOREMS/RUN_LOG/STATUS nicht geaendert (Auftrag); q=6 eigene Aufzaehlung siehe Bericht 3.4; Budget GESAMTZEIT
+files: 52 neu (Bericht; scripts/fernziel/blinde_ecken_gegenlese/: 12 Dateien + 39 Logs) / 0 geaendert / geschuetzte Pfade: leer
+deviations: THEOREMS/RUN_LOG/STATUS nicht geaendert (Auftrag); q=6 eigene Aufzaehlung k=6,7,8 nicht gelaufen (Zeitlimit; dort nur Dots Kern ohne blind_proves + Audit); test_verifiers nicht gelaufen; Budget ca. 3 h Wand, ca. 6 h CPU
 unverified: Reichweite Nr. 280 nur fuer Preise der Form I-(q-1)A+lam*S (K4), S2-Werte gerechnet q<=9; Literaturabgleich 294/3459/50191 nicht gemacht
-repro: cd scripts/fernziel/blinde_ecken_gegenlese && ./run.sh && ./dot_runs.sh  (ge_enum.c sha256 SHA_GE)
+repro: cd scripts/fernziel/blinde_ecken_gegenlese && ./run.sh && ./dot_runs.sh  (ge_enum.c sha256 674d45a7d3252eb292194b10b48328ace3b527225d37ef8f3908b21899b441d0; Logs in SHA256SUMS)
 decision_question: Registerzeilen 277-279 auf B? Formeln 20d <= 60(21d-768) -> 294; (665/3)d <= 63(41d-12500) -> 3459; 756d <= 151,2(71d-233280) -> 50191; bisher 293/3430/49942, extern 257(alt)/3126/47952
 ```
