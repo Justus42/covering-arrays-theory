@@ -18,7 +18,8 @@ Was im nichtlinearen Fall bewiesen ist:
 | `t = q−1`, ungerades `q` | Bespalov 2022 |
 | alle `q ≤ 8` | Alderson, KKÖ 2015, KÖ 2016 |
 
-- **Kleinster offener Fall:** `(t, k, q) = (4, 11, 9)`, also ein `(11, 9⁴, 8)_9`-Code mit 6561 Zeilen. Für `q = 9`, `k = 11` sind insgesamt `t ∈ {4, 5, 6, 7}` offen. Linear (Segre) und additiv (Ball–Gamboa–Lavrauw) ist `q = 9` erledigt. **Damit ist schon `CAN(4, 11, 9) ≥ 6562` offen.** Das ist die kleinste Zelle unseres R4-Inneren.
+- **Korrektur 20.12. (Nachtrag 128):** `(4, 11, 9)` ist **nicht offen**. Er folgt aus Steinke 1992 (Laguerre-Ebenen der Ordnung 9 sind miquelianisch, also ist `(10, 9³, 8)_9` eindeutig) zusammen mit Dür 1994 (Überdeckungsradius). GDR hat das übersehen. Welcher Fall tatsächlich der kleinste offene ist, ist ungeprüft.
+- ~~**Kleinster offener Fall:** `(t, k, q) = (4, 11, 9)`, also ein `(11, 9⁴, 8)_9`-Code mit 6561 Zeilen. Für `q = 9`, `k = 11` sind insgesamt `t ∈ {4, 5, 6, 7}` offen. Linear (Segre) und additiv (Ball–Gamboa–Lavrauw) ist `q = 9` erledigt. **Damit ist schon `CAN(4, 11, 9) ≥ 6562` offen.** Das ist die kleinste Zelle unseres R4-Inneren.~~
 - **Delsartes LP entscheidet hier nichts.** Für `(11, 9⁴, 8)_9` ist die MDS-Gewichtsverteilung ganzzahlig und nichtnegativ. Nachgerechnet: `A_8 = 1320`, `A_9 = 440`, `A_10 = 3168`, `A_11 = 1632`, Summe mit `A_0` gleich 6561. Dual gilt `B_5 = 3696`.
 - **Linearer Fall 2026, nur zum Vergleich:**
   - Fan, arXiv:2610.03740: linear viele Dimensionen in ungerader Charakteristik.
