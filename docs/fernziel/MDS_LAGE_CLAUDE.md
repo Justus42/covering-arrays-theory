@@ -41,7 +41,7 @@ Was im nichtlinearen Fall bewiesen ist:
    - Laut GDR (§5) ist für ungerade Primzahlquadrate `q = p²` **keine allgemeine Konstruktion nicht-gruppenaffiner `(q−1, q^{q−3}, 3)_q`-Codes** belegt.
    - Lindström liefert nur gruppenaffine Codes, Potapovs Switching nur Längen `k ≤ p + 1`, Schönheim/Heden/Phelps setzen `m ≥ 3` voraus.
    - Unsere Familie hat alle Längen `5 ≤ n ≤ q`, also auch `q − 1`, und ist B (K8).
-   - Bevor wir das als neu bezeichnen, braucht es eine gezielte Literaturwache (Potapov, Krotov, „non-affine Latin hypercubes“).
+   - **Literaturwache (Dot, 20.12., [Bericht](LITERATURWACHE_305_DOT.md)): teilweise bekannt.** Für `5 ≤ n ≤ p+1` folgt die Existenz schon aus Potapovs Umschaltung (arXiv:1510.06212). Für `p+2 ≤ n ≤ q`, insbesondere `n = q−1` und bei `q = 9` den ganzen Bereich, ist keine frühere einheitliche Konstruktion mit der starken Äquivalenzaussage gefunden. Lindström 1969 liefert bei Länge `q+1` nur Gruppencodes. Die Neuheit ist an Längenbereich und Äquivalenzbegriff zu binden.
 3. **Im R4-Inneren haben wir keinen eigenen Hebel** (Inventar §7.7). Jede Schranke `Δ ≥ 1` für `4 ≤ t ≤ q−2` und ungerades `q ≥ 9` wäre ein Teilbeweis der Vermutung.
 
 ## 3. Ansatzpunkte, nach Aussicht geordnet

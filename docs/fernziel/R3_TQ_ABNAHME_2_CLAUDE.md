@@ -1410,3 +1410,16 @@ Zusammenführung: [`MDS_LAGE_CLAUDE.md`](MDS_LAGE_CLAUDE.md) (C).
 - Neuheitskandidat: Nr. 305 §7.2. Laut GDR ist keine allgemeine Konstruktion nicht-gruppenaffiner `(q−1, q^{q−3}, 3)_q`-Codes für ungerade `q = p²` bekannt. Vor einer Verwendung ist eine Literaturwache nötig.
 - Story: Unsere Linien sind Stabilitätsfassungen an den bewiesenen Rändern der Vermutung (`t = 3`, `t = q−1`, `t ≥ q`). Laut GDR sind CA-Exzessschranken für `t ≥ 3`, `k = q + 2` jenseits von `Δ ≥ 1` nicht bekannt.
 - Die Linearbrüche 2026 von Fan (2610.03740) und Chen–Huang (2610.28208) habe ich per Websuche bestätigt. Kumar (Palomar) und Chen–Huang–Zhang (2612.20692) sind nicht geprüft.
+
+## Nachtrag 124 – Literaturwache zu Nr. 305 §7.2 (ChatGPT/Dot), 20.12.2026
+
+Lieferung: [`LITERATURWACHE_305_DOT.md`](LITERATURWACHE_305_DOT.md), Upload. 13 Publikationen sind an den einschlägigen Stellen gelesen. Kurzabnahme.
+
+- **Urteil: teilweise bekannt.**
+  - Für `5 ≤ n ≤ p+1` liefert Potapovs Typ-I-Umschaltung (arXiv:1510.06212, Props. 8–10) bereits nicht-gruppenaffine `(n, q^{n−2}, 3)_q`-Codes über `q = p²`. Das Isometrieargument dafür ergänzt Dot selbst (Starrheit wie K8, `f = 1_{a=0}` ist nicht affin). Das ist Dots Herleitung, kein wörtlicher Satz Potapovs.
+  - **Neuheitskandidat bleibt der Bereich `p+2 ≤ n ≤ q`.** Dazu gehören `n = q−1` und `n = q`, bei `q = 9` der ganze Bereich `5 ≤ n ≤ 9`.
+  - Lindström 1969 räumt die Priorität nicht aus. Seine Codes der Länge `q+1` sind Gruppencodes, die nicht körperlinear sind. Die echt nicht-gruppenaffinen Codes bei ihm haben perfekte Längen mit `r ≥ 3`.
+  - Schönheim, Heden, Phelps–Villanueva, Heden–Krotov, Shi–Wu–Krotov, Krotov–Potapov und Taranenko passen nicht. Die Gründe stehen in der Tabelle in §3.
+- **Formulierungsvorschlag für die Einreichung:** Dots §4 übernehmen. Die Neuheit an Längenbereich und starke Äquivalenz (unabhängige Symbolumbenennungen, keine Nebenklasse eines Gruppencodes) binden. Nicht schreiben „erste nichtlineare MDS-Codes“.
+- **Geprüft:** nur die Plausibilität der Abgrenzung, keine Quelle nachgelesen. Die Herleitung für `n ≤ p+1` ist nicht Teil unseres Satzes und muss nicht gegengelesen werden.
+- **Einordnung:** Nr. 305 §7.2 ist ein kleiner eigenständiger Baustein für die Einreichung, etwa als Bemerkung oder Anhang. Er konstruiert kein Phantom und berührt Lemma Z nicht. [`MDS_LAGE_CLAUDE.md`](MDS_LAGE_CLAUDE.md) §2 ist entsprechend ergänzt.
