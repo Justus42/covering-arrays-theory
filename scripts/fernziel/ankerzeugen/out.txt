@@ -1,0 +1,7 @@
+Pilot { '2,2,2,3,4': 2, '2,3,3,3,4': 4, '2,2,2,2,4': 2, '2,3,3,2,4': 4 }
+Kontrollmodell { q: 5, d: 7, n: 1, value: 0.05 }
+Kontrollmodell { q: 7, d: 15, n: 1, value: 0.07142857142857142 }
+Sekanten { q: 5, r: 2, count: 31000, max: 1 }
+Sekanten { q: 5, r: 3, count: 31000, max: 2 }
+Sekanten { q: 7, r: 2, count: 1049916, max: 1 }
+Sekanten { q: 7, r: 3, count: 1749860, max: 2 }
