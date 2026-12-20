@@ -1051,3 +1051,33 @@ Lieferung: [`R3_TQ_BAHNSUCHE_575_OPUS.md`](R3_TQ_BAHNSUCHE_575_OPUS.md), Code un
   - Beide Arrays bestehen den eigenen Prüfer, `ca_verify` und die Repo-Verifier, Negativkontrollen inklusive.
   - Rechenzeit: 69 Minuten Wandzeit auf 4 Kernen, innerhalb der Grenze.
 - **Einordnung:** Die Gruppe „Fünferbahn plus zwei feste Spalten“ reicht in diesem Zeitrahmen nicht annähernd an den Coset-Lift (4250) heran. Für die Obergrenzen-Seite ist kein Weiterverfolgen geplant, außer Smolens PR #319 bringt nach dem Merge eine geprüfte Methode, die sich klar übertragen lässt. Lemma Z ist davon nicht berührt.
+
+## Nachtrag 105 – Nachoptimierung CA(4250; 5,7,5) (Opus), 20.12.2026
+
+Lieferung: [`R3_TQ_NACHOPT_4250_OPUS.md`](R3_TQ_NACHOPT_4250_OPUS.md), Code unter [`scripts/fernziel/nachopt_4250/`](../../scripts/fernziel/nachopt_4250/) (PR #530), Claude Code (Opus, medium).
+
+- **Ergebnis (Messung, kein Eintrag):** Es gibt kein Array mit `N ≤ 4249`.
+  - Das 4250er hat **keinen einzigen** Don't-care-Eintrag. Jede Zeile deckt mindestens 5 Fünfertupel allein, und die Pflichteinträge belegen alle 7 Spalten. Damit ist keine Zeilenverschmelzung möglich.
+  - 23 SA-Läufe bei `N = 4249` blieben bei 5 offenen Tupeln stecken.
+  - Die Automorphismengruppe hat Ordnung 125: Translationen um Polynome vom Grad `≤ 2`, 34 Bahnen. Keine Bahn ist entbehrlich.
+- **Einordnung:** Das Coset-Lift-Array ist sehr dicht, Nachoptimierung greift nicht. Die Obergrenzen-Seite für (5,7,5) ruht.
+
+## Nachtrag 106 – Naben-Dichotomie und Reduktion R′ (Fable), 20.12.2026
+
+Lieferung: [`claude/R3_TQ_NABEN_DICHOTOMIE_FABLE.md`](claude/R3_TQ_NABEN_DICHOTOMIE_FABLE.md), Prüfer [`scripts/fernziel/naben_dichotomie/`](../../scripts/fernziel/naben_dichotomie/), Claude Code (Fable), offener Auftrag. Branch `claude/busy-cori-08smak` (`4ad28bf`), mit diesem Nachtrag übernommen. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 302 (C): Naben-Dichotomie.** Annahme: `S` geradeneinfach, `q ≥ 5`, `C = d/Q`.
+  - **Satz 2:** Für ein geeignetes Ankerpaar tragen die alten Flächen mit `m_F > (q−4)/C` mindestens `(1 − 4/q)B/2` Inzidenzen.
+  - **Satz 3:** Ist `S` `t`-nabenarm, also liegt höchstens die Hälfte dieser Inzidenzen an Zeilen in mehr als `t` schweren Flächen, und gilt `t ≤ (q−4)/(4C)`, dann gibt es `≥ (1 − 4/q)B/(16t)` zeilendisjunkte Konfliktpaare. Nr. 283 liefert nur `B/(2q)`.
+  - **Korollar 4** (`q ≥ 20`): Es gibt `≥ q²/(80t)` Schichten mit `c_λ ≤ 80Ct·Q/q²` und `M_λ ≥ q²c_λ/(3200Ct²)`. Das liegt nur um einen konstanten Faktor unter der trivialen Schranke.
+  - **Korollar 5 (Reduktion R′):** Für nabenarme Arrays folgt Lemma Z aus der Bedingung **(St)**: Jede Schicht mit `c ≤ KQ/q²` hat `M < κq²c`, mit `κ` fest. Über Nr. 299 (4) genügt dafür `B ≤ κ′qc` und `Σp_ij ≤ κ′q²c/2`. Verlangt ist also nur ein konstanter Bruchteil der trivialen Schranke, nicht mehr `B = o(c)`. Die Beispiele aus Nr. 301 (`B ~ c`) erfüllen das.
+- **Gelesen und geprüft:**
+  - Satz 1 (bekannt), der Mittelungsschritt in Satz 2 mit `C(q,2)/J` und die Leicht/Schwer-Aufteilung.
+  - Satz 3: `|W′| ≥ I_h/(2t)`, `α(G) < I_h/m₀`, Matching gegen Knotenüberdeckung, Schluss mit `m₀ ≥ 4t`.
+  - Die Rechnung in Korollar 4 und die Ableitung von (St) aus Nr. 299 (4) mit `h_ab ≤ c`.
+  - Kein Fehler gesehen. Fables Prüfer läuft reproduzierbar, die Identitäten stimmen an vier kleinen Arrays; das testet keine Asymptotik.
+- **Einordnung:**
+  - Das ist die erste Reduktion, die das Ziel **abschwächt**, von `o(qc)` auf einen festen Bruchteil der trivialen Schranke, und die Nr. 301 umgeht.
+  - Dafür kommen zwei offene Voraussetzungen hinzu. **Nabenarmut** ist global; sie muss gegen die Mittelpunkte `≳ q/h` und die Sternwelt (Nr. 216, 252–254) abgeglichen werden. **(St)** betrifft eine einzelne Schicht.
+  - Für `t ≳ √q` ist R′ schwächer als Nr. 285; der Gewinn liegt bei `t = o(√q)`.
+  - Fable hat nur eine `RUN_LOG`-Zeile geschrieben. THEOREMS und STATUS habe ich hier nachgezogen (Nr. 302 als C).
