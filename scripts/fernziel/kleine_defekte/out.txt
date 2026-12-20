@@ -1,0 +1,137 @@
+=== 1. phantom_multi_sym ===
+=== q=4 m=1 (target=17 rows) ===
+  root (n2=0,n3=0,m23=2): status=0 nodes=59
+  root (n2=1,n3=0,m23=1): status=0 nodes=442
+  root (n2=1,n3=1,m23=0): status=0 nodes=1264
+  root (n2=2,n3=0,m23=0): status=0 nodes=94
+SUMMARY q=4 m=1: NONE total_nodes=1859
+
+=== q=4 m=2 (target=18 rows) ===
+  root (n2=0,n3=0,m23=3): status=0 nodes=4
+  root (n2=1,n3=0,m23=2): status=0 nodes=11
+  root (n2=1,n3=1,m23=1): status=0 nodes=407
+  root (n2=2,n3=0,m23=1): status=0 nodes=4
+  root (n2=2,n3=1,m23=0): status=0 nodes=901
+  root (n2=3,n3=0,m23=0): status=0 nodes=4
+SUMMARY q=4 m=2: NONE total_nodes=1331
+
+=== q=4 m=3 (target=19 rows) ===
+  root (n2=1,n3=1,m23=2): status=0 nodes=5
+  root (n2=2,n3=1,m23=1): status=0 nodes=1
+  root (n2=2,n3=2,m23=0): status=0 nodes=24
+  root (n2=3,n3=1,m23=0): status=0 nodes=4
+SUMMARY q=4 m=3: NONE total_nodes=34
+
+=== q=5 m=1 (target=26 rows) ===
+  root (n2=0,n3=0,m23=2): status=0 nodes=352059
+  root (n2=1,n3=0,m23=1): status=0 nodes=1196049
+  root (n2=1,n3=1,m23=0): status=0 nodes=1580921
+  root (n2=2,n3=0,m23=0): status=0 nodes=483837
+SUMMARY q=5 m=1: NONE total_nodes=3612866
+
+=== q=5 m=2 (target=27 rows) ===
+  root (n2=0,n3=0,m23=3): status=0 nodes=110
+  root (n2=1,n3=0,m23=2): status=0 nodes=956
+  root (n2=1,n3=1,m23=1): status=0 nodes=171555
+  root (n2=2,n3=0,m23=1): status=0 nodes=1573
+  root (n2=2,n3=1,m23=0): status=0 nodes=200509
+  root (n2=3,n3=0,m23=0): status=0 nodes=469
+SUMMARY q=5 m=2: NONE total_nodes=375172
+
+=== q=5 m=3 (target=28 rows) ===
+  root (n2=0,n3=0,m23=4): status=0 nodes=5
+  root (n2=1,n3=0,m23=3): status=0 nodes=1
+  root (n2=1,n3=1,m23=2): status=0 nodes=122
+  root (n2=2,n3=0,m23=2): status=0 nodes=7
+  root (n2=2,n3=1,m23=1): status=0 nodes=870
+  root (n2=2,n3=2,m23=0): status=0 nodes=9027
+  root (n2=3,n3=0,m23=1): status=0 nodes=5
+  root (n2=3,n3=1,m23=0): status=0 nodes=37
+  root (n2=4,n3=0,m23=0): status=0 nodes=5
+SUMMARY q=5 m=3: NONE total_nodes=10079
+
+=== q=5 m=4 (target=29 rows) ===
+  root (n2=1,n3=1,m23=3): status=0 nodes=6
+  root (n2=2,n3=1,m23=2): status=0 nodes=1
+  root (n2=2,n3=2,m23=1): status=0 nodes=22444
+  root (n2=3,n3=1,m23=1): status=0 nodes=1
+  root (n2=3,n3=2,m23=0): status=0 nodes=17039
+  root (n2=4,n3=1,m23=0): status=0 nodes=5
+SUMMARY q=5 m=4: NONE total_nodes=39496
+
+=== q=6 m=1 (target=37 rows) ===
+  root (n2=0,n3=0,m23=2): status=1 nodes=552104
+  WITNESS FOUND!
+    0 0 1 1
+    0 0 2 2
+    5 0 0 0
+    1 0 0 5
+    2 0 3 4
+    3 0 4 3
+    4 0 5 0
+    0 5 0 3
+    0 1 5 5
+    0 2 3 0
+    0 3 0 4
+    0 4 4 0
+    2 1 0 0
+    1 5 2 0
+    3 3 1 0
+    3 2 0 2
+    4 4 0 1
+    3 4 3 5
+    3 5 5 4
+    3 1 2 1
+    5 5 3 1
+    5 4 2 4
+    5 2 4 5
+    1 1 4 4
+    4 2 1 4
+    4 5 4 2
+    2 5 1 5
+    4 1 3 3
+    4 3 2 5
+    5 1 1 2
+    5 3 5 3
+    1 2 5 1
+    1 3 3 2
+    1 4 1 3
+    2 2 2 3
+    2 3 4 1
+    2 4 5 2
+=== 2. phantom_indep_verify ===
+INDEP_NOSYM q=4 m=1: status=0 nodes=31130
+INDEP_NOSYM q=4 m=2: status=0 nodes=23039
+INDEP_NOSYM q=4 m=3: status=0 nodes=9008
+INDEP_ORDERED q=5 m=2: roots=10 found=0 total_nodes=621493
+=== 3. kleine_defekte_checks.py ===
+=== PART A: 4-column c=2 swap construction (M >= 4, no 2-word P) ===
+  q=4, n=4, c=2, |S|=18: valid=True, M>=4 verified, has_2word_P=False exact M=4, tau=4
+  q=5, n=4, c=2, |S|=27: valid=True, M>=4 verified, has_2word_P=False
+  q=7, n=4, c=2, |S|=51: valid=True, M>=4 verified, has_2word_P=False
+  q=8, n=4, c=2, |S|=66: valid=True, M>=4 verified, has_2word_P=False
+  q=9, n=4, c=2, |S|=83: valid=True, M>=4 verified, has_2word_P=False
+
+=== PART B: q=4, n=4, c=2 exhaustive for 2-word P={0000, p2}, 0000 not in S ===
+  d=1 p2=(1, 0, 0, 0): NONE (nodes=30735)
+  d=2 p2=(1, 1, 0, 0): NONE (nodes=52933)
+  d=3 p2=(1, 1, 1, 0): FOUND (nodes=1056), M=5, tau=5, p1_in=False, p2_in=False
+  d=4 p2=(1, 1, 1, 1): FOUND (nodes=65), M=6, tau=6, p1_in=False, p2_in=False
+
+=== PART C: Non-additive MDS code C* (q=9, n=4,5) & M^(0) Gamma-graph (n=4,5,6) ===
+  C* at q=9, n=4: |C*|=81, exact OA=True, F_3-additive=False
+  C* at q=9, n=5: |C*|=729, exact OA=True, F_3-additive=False
+  M^(0) Gamma-graph q=9, n=4: |M0|=27, |R|=18, |w2|=6, comps=3, bad_comps=1
+  M^(0) Gamma-graph q=9, n=5: |M0|=243, |R|=162, |w2|=12, comps=1, bad_comps=1
+  M^(0) Gamma-graph q=9, n=6: |M0|=2187, |R|=1458, |w2|=20, comps=1, bad_comps=1
+
+=== PART D: Exact minimal q_min(c) for Satz 3b (Box-Exclusion) ===
+  c= 2: q_min=  5 <= (c-1)^2+6 =   7
+  c= 3: q_min=  8 <= (c-1)^2+6 =  10
+  c= 4: q_min= 14 <= (c-1)^2+6 =  15
+  c= 5: q_min= 21 <= (c-1)^2+6 =  22
+  c= 6: q_min= 30 <= (c-1)^2+6 =  31
+  c= 7: q_min= 41 <= (c-1)^2+6 =  42
+  c= 8: q_min= 55 <= (c-1)^2+6 =  55
+  c= 9: q_min= 70 <= (c-1)^2+6 =  70
+  c=10: q_min= 87 <= (c-1)^2+6 =  87
