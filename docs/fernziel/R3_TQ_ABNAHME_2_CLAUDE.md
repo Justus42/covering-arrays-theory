@@ -1004,3 +1004,21 @@ Lieferung: [`R3_TQ_STREIFEN_BTERM_DOT.md`](R3_TQ_STREIFEN_BTERM_DOT.md) (Upload,
   - (c) **Bedingte Stabilität:** Ist die Überschussmasse der Zellen ohne wiederholungsfreie Außenfläche `o(c/q)` und `Σ w_y = o(c/q)`, so folgt mit Nr. 299, dass eine gute Schicht mit `M ≥ qc/(8C)` unmöglich ist.
 - **Nachgerechnet:** Dots Prüfer läuft unverändert durch: 108 Zeilen, alle zehn Dreispaltenprojektionen vollständig, je Label 27 Zeilen, Eckauswahl `B ∈ {2, 4}`. Eine exakte Suche zeigt, dass `B = 0` bei keiner Partition erreichbar ist. Das Argument `B ≠ 1` (Marginalregel) habe ich gelesen und halte es für richtig.
 - **Einordnung:** (a) ist ein endliches Beispiel: ein einzelner Streifen, kein vollständiges Array auf sechs Spalten, keine asymptotische Familie. Es zeigt nur, dass ein Beweis von `B = o(c)` mehr braucht als einen Streifen, etwa beide Ankerfamilien zugleich oder eine Massenbilanz. (b)/(c) verlagern die Frage auf die Isolation defekter Zellen und auf die Existenz wiederholungsfreier Außenflächen. Dots Vorschlag für den nächsten Schritt ist ein gekoppeltes Massendefizit über beide Ankerfamilien.
+
+## Nachtrag 102 – Abnahme der Gegenlese Nr. 298–300 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_298_300_GEMINI.md`](R3_TQ_GEGENLESE_298_300_GEMINI.md) (PR #524), Gemini 4 Helium, Reasoning high, im neuen zweiteiligen Format. Der Modellwechsel ist gegeben: Die Beiträge stammen von Dot und Astra (GPT), gegengelesen hat Gemini.
+
+- **Teil 1, Urteil:**
+  - Nr. 299 trägt (K1, K2). Gemini hat (1)–(6) auch mit einem eigenen Python-Test an q = 4-Schichten bestätigt.
+  - Nr. 300 trägt (K3). Gemini hat unabhängig vollständig gesucht: Kein Kern hat drei exakte Kreuzprojektionen.
+  - Nr. 298 trägt mit Korrektur.
+    - K4: Der Pilotsatz zu `kv = 10` ist falsch, die Zeugen sind `{1100, 1220}`. Tabelle und Zertifikat bleiben richtig.
+    - K5: Im Kontrollmodell von `check.js` waren die Vorzeichen der letzten beiden Spalten vertauscht. Das erzeugte Array war damit weder geradeneinfach, noch erhielt es die erste Prüfsumme.
+    - K6: Die Schwelle im Sekantenlemma verbessert sich auf `q > r² − 2r + 2`.
+- **Erledigt durch mich:** K5 im Prüfer korrigiert (`mod(w−(k+1)s), mod(−w+ks)`). Die Ausgabe ist byte-identisch geblieben (`n = 1`, Beitrag 1/20 bzw. 1/14), SHA256SUMS ist erneuert. Der Code im Anhang von Dots Bericht bleibt als Original stehen.
+- **Belegart B:** Nr. 298 (mit K4/K5-Vermerk), 299, 300.
+- **Teil 2, was sich ergibt (Gemini, vermutet):**
+  1. Für `B = o(c)` scheint es keinen fertigen Stabilitätssatz aus der Literatur zu fast-MDS-Codes oder fast-orthogonalen Arrays zu geben. Die einseitige Überdeckung bei wachsender Stärke ist dort nicht abgedeckt.
+  2. Eine Störungsversion der Paritätsidentität (5) aus Nr. 299 (`T_k g_I = −g_I + e_k`, `‖e_k‖₁ ≤ 2b_k`) könnte `B` gegen die ganze gerade Musterfamilie koppeln statt nur gegen ein Paar `{a, b}`.
+  3. Das q = 4-Gegenbeispiel liegt bei `c/Q = 11/16`, also nicht im Fenster `c ≤ 4CQ/q`. Offen ist, ob ein einzelner Streifen bei wachsendem q dort noch `B ≥ εc` tragen kann.
