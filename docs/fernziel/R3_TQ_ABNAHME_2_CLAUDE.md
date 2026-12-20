@@ -1288,3 +1288,29 @@ Lieferung: [`claude/R3_TQ_LEMMA_Z_HEBEL_FABLE.md`](claude/R3_TQ_LEMMA_Z_HEBEL_FA
   - Der Bias-Weg ist damit geschlossen. Die Blockierbedingung wird punktweise gebraucht, globale Spektraldaten reichen nicht.
   - (A-T), drei Tausche bei q = 4, ist eine Frage der Obergrenzen-Seite und hilft Lemma Z nicht.
   - Nach den Gegenlesen (Nachtrag 114, 115) und dieser Suche gibt es für das geradeneinfache Fenster keinen Ansatz mit benanntem nächsten Schritt. **Empfehlung:** Nr. 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen. Gebraucht wird ein Werkzeug, das die Blockierbedingung punktweise und global zugleich benutzt. (Berichtigt am 20.12., abends: Die Empfehlung, die Linie danach zu parken, ist gestrichen. Entscheidung Justus: Die Fernziele laufen weiter.)
+
+## Nachtrag 117 – Abnahme der Abschluss-Gegenlese Nr. 301, 303, 304, 308–310 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_ABSCHLUSS_LEMMA_Z_GEMINI.md`](R3_TQ_GEGENLESE_ABSCHLUSS_LEMMA_Z_GEMINI.md) (PR #548), Gemini 4 Helium, Reasoning high, zweiteilig. Modellwechsel gegeben: Nr. 308–310 von Claude (Fable, Abnahme), Nr. 301, 303, 304 von GPT (Astra, Dot). Lesestand `ee8bb1e`. Der Auftrag sprach noch vom „Parken der Linie“; das ist durch PR #547 überholt, Lemma Z läuft weiter.
+
+- **Teil 1, Urteil:** Alle sechs Nummern tragen, es gibt keine tragende Lücke. Präzisierungen:
+  - **K1 (Nr. 310):** Die Ebenenzahl ist für `k ∈ {1, 2}` genau `(q−2)!`. Für `k = 1` reicht `q ≥ 5`.
+  - **K2 (Nr. 310):** Die Varianzformel `Σ(m_ℓ−1)² = b(1−1/q)` für Richtungen mit Steuerkoordinate war in Nachtrag 116 nur behauptet. Gemini hat sie nachgeleitet; sie braucht die lineare Unabhängigkeit von `1, a_c, a_{c'}`, also `q + 1 − k ≥ 3`.
+  - **K3 (Nr. 310):** Die wörtliche Frage (B-T) ist für jedes feste `C ≥ 2` mit Ja beantwortet. `T` hat aber `s = 0`. Eine verschärfte Fassung mit `|T| = b + s`, `|F(a)| ≤ s` ist davon nicht direkt berührt.
+  - **K4:** `hebel_abnahme/check.py` rechnet nur für Primzahlen und in Gleitkomma. Dazu kommen Docstring-Mängel.
+  - **K5 (Nr. 308):** A1–A3 setzen Duplikatfreiheit voraus.
+  - **K6 (Nr. 309):** Die Prior-Art ist bestätigt. Randfälle: `s > 0` in B2/B3, `σ ≤ q − 2` und `T ≠ L` in B5.
+  - **K7 (Nr. 301):** §2 gilt ab `q ≥ 4`. Fremde Zentren treffen sogar nur `≤ 2` Sternpaare, also `4t` statt `6t`.
+  - **K8 (Nr. 301):** Der Prüfer deckt nur q = 5 ab.
+  - **K9 (Nr. 303):** Es braucht `q > C_S + 4` und `t ≥ 0`. `nabenarmut/SHA256SUMS` hat relative Pfade.
+  - **K10 (Nr. 304):** In §2, Zeilen 75–76, sind Steuerzeichen-Fehler (`\b`, Tab); die Mathematik stimmt. §1 und §3 nutzen Geradeneinfachheit.
+- **Prüfer:** Gemini hat alle fünf Prüfer laufen lassen, jeweils Exit 0 und leerer Diff. `verifiers/` ist unverändert.
+- **Gelesen:** Ich habe Geminis Nachleitungen zu Nr. 310 gelesen, vor allem den Charakterfall `u_2 = λ·1` und die Varianz für Steuerrichtungen über drei unabhängige Formen. Dazu die Korrekturen K1–K3 und K7. Kein Fehler gesehen. Die Prüfer hatte ich in Nachtrag 103, 108, 109 und 116 schon reproduziert.
+- **Belegart:**
+  - **B:** Nr. 301, 303, 304, 308, 309, 310, jeweils mit den Vermerken.
+  - **B-r:** die gerechneten Kontrollfälle, also q = 5 bei 301, das Zählmodell bei 303, die Kleinarrays bei 304, q = 3 bei 308 und q = 7 bei 310.
+  - Damit stehen alle Nummern 301–310 auf B, außer der Originalfassung von Satz 4 in Nr. 305.
+- **Teil 2 (Gemini, vermutet):**
+  1. Mit `k = 3` ab `q ≥ 9` und `s = Θ(b/q²)` zusätzlichen Punkten ließe sich vermutlich auch die verschärfte (B-T)-Fassung mit `s > 0` beantworten.
+  2. Ein künftiger Hüllen-Hebel muss `m_ℓ ≥ 1` punktweise an `f² = f` koppeln, etwa über ein nichtnegatives Spektral- oder SDP-Zertifikat.
+  3. Für eine Wiederaufnahme der Nabenseite ist die lokale 3-Schnitt-Kappe aus Nr. 304 §3 (`E ≤ Kb` ⇒ `W_angrenzend = O(B)`) der direktere Prüfpunkt. Sie ist unabhängig von `D_*` und `H_0`.
