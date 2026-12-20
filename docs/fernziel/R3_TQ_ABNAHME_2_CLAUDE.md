@@ -922,3 +922,15 @@ Lieferung: [`R3_TQ_FALSIFIKATION_WECHSELNDE_PRUEFRAEUME_DOT.md`](R3_TQ_FALSIFIKA
   - **Die Parallelklasse liegt in der robusten Zone von Nr. 293:** `τ = O_C(c log q)`.
 - **Gelesen:** Hilfslemma (Wiederholungsüberschuss = fehlende Punkte; verschiedene Schnittpunkte außerhalb der Basisgeraden), Richtungszählung, Rückführung auf Nr. 293. Plausibel, kein Fehler gesehen, nicht im Einzelnen nachgerechnet.
 - **Einordnung:** Ein vierter strukturierter Kandidat fällt weg. Offen sind volle Beweglichkeit in einem 4-dimensionalen Raum, Schichten ohne exakten Ausgangscode je Steuerwert und `r ≈ √q` Steuerkoordinaten.
+
+## Nachtrag 96 – Falsifikationstest: beliebig wechselnde affine Schnitte (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_FALSIFIKATION_AFFINE_SCHNITTE_DOT.md`](R3_TQ_FALSIFIKATION_AFFINE_SCHNITTE_DOT.md) (Upload, `7a33a215…`), ChatGPT (Dot). Kurzabnahme, nur gelesen, keine Gegenlese.
+
+- **Nr. 297 (C): Kein Zeuge aus exakten affinen Ausgangscodes auf einer Steuerachse, bei beliebig wechselnden Prüfräumen.** Die Schicht hat eine Steuerachse und je Steuerwert einen exakten affinen Abstand-3-Code; die Prüfräume `D_a` sind frei, die `c ≤ Cq^{q−3}` Zusatzzeilen ebenfalls. Dann gilt `τ = O_C(√q·c·log q) = o(qc)`. Der Beweis hat vier Teile:
+  - **Hyperebenenlemma:** Fast deckende Anordnungen bestehen bis auf `O_C(1)` aus einer Parallelfamilie oder einem Büschel der Kodimension 2. Das Lemma ist feldfrei.
+  - **Mindestens eine parallele Projektion:** Die Richtungszählung schließt den Fall aus, oder er führt über eine gemeinsame lineare Restriktion zu Nr. 293 mit zwei Steuerkoordinaten.
+  - **Schneidende Büschel:** Sie sind durch Dualisierung ausgeschlossen.
+  - **Paarweise windschiefe Büschel:** Sie zwingen den Kern auf eine Regelschar der Rang-1-Quadrik. Eine gewichtete Inzidenzbilanz in einer Syndromebene widerlegt dann die Deckung (`I² ≤ C(I + m(m−1)/q)` gegen `I ≈ m = Ω(q)`).
+- **Gelesen:** Hyperebenenlemma, Fallunterscheidung, Endbilanz. Plausibel, kein Fehler gesehen, nicht im Einzelnen nachgerechnet. Die Teile in §§3–4 (Dualisierung, Regelschar) sind die heikelsten.
+- **Einordnung:** Nach Nr. 292–294, 296 und jetzt 297 ist jede Schicht aus exakten **linearen** Ausgangscodes je Steuerwert als Zeuge gegen `τ = o(qc)` ausgeschlossen. Offen sind nichtlineare exakte Schnitte und unvollständige Schnitte.
