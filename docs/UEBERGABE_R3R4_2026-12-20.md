@@ -61,4 +61,4 @@ Einschätzung: Seit Nr. 298 hat jeder Lauf korrekt geliefert, aber jeder hat die
 - **Gemini 4 Helium:** Gegenlese von Nr. 306 und K5 ist zurück und abgenommen (Nachtrag 115): beide B. Der Weg zur Nabenarmut über `D_*` ist praktisch aus.
 - **Fable:** offene Hebelsuche zu Lemma Z ist zurück (Nachtrag 116): Abbruchfall, kein Hebel. Die Teilfrage (B-T) ist mit Ja beantwortet (Nr. 310), der Bias-Weg ist damit zu.
 
-**Empfehlung, Entscheidung bei Justus:** die offenen C-Nummern 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen ([Auftrag](fernziel/auftraege/AUFTRAG_GEMINI_ABSCHLUSS_GEGENLESE_LEMMA_Z_12-20.md)) und die Linie Lemma Z danach parken. (St) wird nicht erneut direkt beauftragt.
+**Entscheidung Justus (20.12., abends):** Die Fernziele laufen weiter, Lemma Z wird **nicht** geparkt. Die offenen C-Nummern 301, 303, 304, 308–310 werden einmal gebündelt gegengelesen ([Auftrag](fernziel/auftraege/AUFTRAG_GEMINI_ABSCHLUSS_GEGENLESE_LEMMA_Z_12-20.md)). (St) wird nicht erneut direkt beauftragt.

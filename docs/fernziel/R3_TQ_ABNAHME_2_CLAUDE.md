@@ -1287,4 +1287,4 @@ Lieferung: [`claude/R3_TQ_LEMMA_Z_HEBEL_FABLE.md`](claude/R3_TQ_LEMMA_Z_HEBEL_FA
 - **Einordnung:**
   - Der Bias-Weg ist damit geschlossen. Die Blockierbedingung wird punktweise gebraucht, globale Spektraldaten reichen nicht.
   - (A-T), drei Tausche bei q = 4, ist eine Frage der Obergrenzen-Seite und hilft Lemma Z nicht.
-  - Nach den Gegenlesen (Nachtrag 114, 115) und dieser Suche gibt es für das geradeneinfache Fenster keinen Ansatz mit benanntem nächsten Schritt. **Empfehlung:** Nr. 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen und die Linie danach parken. Wiederaufnahme, wenn ein Werkzeug auftaucht, das die Blockierbedingung punktweise und global zugleich benutzt.
+  - Nach den Gegenlesen (Nachtrag 114, 115) und dieser Suche gibt es für das geradeneinfache Fenster keinen Ansatz mit benanntem nächsten Schritt. **Empfehlung:** Nr. 301, 303, 304, 308–310 einmal gebündelt gegenlesen lassen. Gebraucht wird ein Werkzeug, das die Blockierbedingung punktweise und global zugleich benutzt. (Berichtigt am 20.12., abends: Die Empfehlung, die Linie danach zu parken, ist gestrichen. Entscheidung Justus: Die Fernziele laufen weiter.)
