@@ -1040,3 +1040,14 @@ Lieferung: [`R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.md`](R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.
   - Den Prüfer, ab Repo-Wurzel reproduziert: SHA256 OK, Ausgabe identisch.
   - Die Wahrscheinlichkeitsabschätzungen in §§3–4 habe ich nur gelesen.
 - **Einordnung, wichtig:** In diesen Beispielen gilt `M ≤ τ ≤ qm = o(qc)`. Die Schichten sind also stabil, obwohl `B ~ c`. Damit ist die hinreichende Bedingung `B = o(c)` aus Nr. 299 (4) nicht notwendig. Über ein festes Sternpaar `a, b` lässt sich Lemma Z aus Streifendeckung und Fenster allein nicht schließen. Der Verlust steckt im Faktor `(q−1)/2` vor `B` in (4). Gebraucht wird entweder eine Abschätzung von `τ` mit `O(B)` statt `Θ(qB)` oder ein direkter Angriff aus `M ≥ εqc`.
+
+## Nachtrag 104 – Bahnsuche CAN(5,7,5) (Opus), 20.12.2026
+
+Lieferung: [`R3_TQ_BAHNSUCHE_575_OPUS.md`](R3_TQ_BAHNSUCHE_575_OPUS.md), Code und Arrays unter [`scripts/fernziel/bahnsuche/`](../../scripts/fernziel/bahnsuche/) (PR #528), Claude Code (Opus, medium). Anregung: Bahnsuche in ca-tools PR #319 (Smolen).
+
+- **Ergebnis (Messung, kein Eintrag):** Simulated Annealing im Bahnquotienten mit `Z_5` auf fünf Spalten, zwei festen Spalten und optional Translation auf den Symbolen.
+  - Bester Wert für (5,7,5): `CA(4550; 5,7,5)`. Das liegt über der Tabelle (4250) und über dem Katalog (4375).
+  - Kontrolle (4,6,4): 380, gegenüber 328 (Projekt) und 340 (Katalog).
+  - Beide Arrays bestehen den eigenen Prüfer, `ca_verify` und die Repo-Verifier, Negativkontrollen inklusive.
+  - Rechenzeit: 69 Minuten Wandzeit auf 4 Kernen, innerhalb der Grenze.
+- **Einordnung:** Die Gruppe „Fünferbahn plus zwei feste Spalten“ reicht in diesem Zeitrahmen nicht annähernd an den Coset-Lift (4250) heran. Für die Obergrenzen-Seite ist kein Weiterverfolgen geplant, außer Smolens PR #319 bringt nach dem Merge eine geprüfte Methode, die sich klar übertragen lässt. Lemma Z ist davon nicht berührt.
