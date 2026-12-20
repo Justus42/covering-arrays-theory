@@ -1442,3 +1442,38 @@ Lieferung: [`R3_TQ_GEGENLESE_315_316_GEMINI.md`](R3_TQ_GEGENLESE_315_316_GEMINI.
   2. Die Zweiteilung aus §5 vererbt sich vermutlich auf fast extremale R2-Arrays.
   3. Aus (6) folgt direkt: Die Schwelle für `Δ(t, t+2, q) ≥ ½q^{t−1}` sinkt asymptotisch von `a ≈ 1,822` (Nr. 313) auf `a = 4 − 2√2 ≈ 1,172`. Nachgerechnet: `4(a−1)/a² = 1/2` ⇔ `a² − 8a + 8 = 0`. Das ist eine Folgerung aus Nr. 315 ohne explizite Schranke an `q`, als Notiz ausreichend.
 - **Story-Folge:** Die Ecke ist jetzt belegt quantifiziert, mit Faktor 2 bei `t = q−1` (ungerade `q`) und Faktor 4 bei `t = q`. Methoden mit vier Spalten kommen nachweislich nicht weiter (Nr. 314).
+
+## Nachtrag 126 – Kleinste offene Zelle der nichtlinearen MDS-Vermutung: kein `(11, 9⁴, 8)_9`-Code (Opus), 20.12.2026
+
+Lieferung: [`MDS_4_11_9_OPUS.md`](MDS_4_11_9_OPUS.md), Code unter [`scripts/fernziel/mds_4_11_9/`](../../scripts/fernziel/mds_4_11_9/) (PR #564). Opus, Stufe medium, Moonshot-Auftrag. Gesamtlauf 69 s. Eigene Nachrechnung unter [`scripts/fernziel/mds_4_11_9_claude/`](../../scripts/fernziel/mds_4_11_9_claude/).
+
+- **Nr. 317 (C, B-r beantragt): Es gibt keinen `(11, 9⁴, 8)_9`-Code, also kein `OA(6561; 4, 11, 9)` mit Index 1. Daher gilt `CAN(4, 11, 9) ≥ 6562`.**
+  - Das ist der kleinste offene Fall der nichtlinearen MDS-Vermutung laut GDR. Er liegt in der kleinsten Zelle unseres R4-Inneren.
+  - Für `q = 9` und `t = 4` folgt `k ≤ 10`. Offen bleiben `t = 5, 6, 7` bei `k = 11`.
+- **Beweisgang:**
+  1. Einen `(10, 9³, 8)_9`-Code zweimal verkürzt gibt 7-MOLS(9), also ein Netz mit Defizienz 1. Ein solches Netz lässt sich eindeutig zu einer affinen Ebene ergänzen (klassisch). Nach Lam–Kolesova–Thiel 1991 gibt es vier Ebenen der Ordnung 9, also 11 Fahnenbahnen bzw. Spezies.
+  2. Jedes weitere Codewort stimmt mit jedem Schichtwort höchstens zweimal überein. Geometrisch ist das eine Wahl von 9 Geraden, je eine aus jeder Richtung `≠ P`, von denen keine drei kopunktal sind. Gebraucht werden 648 solche Wahlen. Die desarguessche Ebene hat genau 648, die anderen höchstens 216. Die Vereinigung ist damit erzwungen, und es gibt genau eine Zerlegung in Schichten. Ergebnis: Es gibt genau eine Klasse, den doppelt erweiterten RS-Code `[10, 3, 8]_9`.
+  3. Ein `(11, 9⁴, 8)_9`-Code hätte eine solche Verkürzung als Schicht. Jedes andere Wort läge im Abstand ≥ 7 von diesem RS-Code. Der Überdeckungsradius des RS-Codes ist aber 6.
+- **Nachgerechnet, unabhängig von Opus' Programmen** (eigene Axiomprüfung der Ebenen, eigene GF(9)-Arithmetik, eigenes Backtracking). Die Inzidenzen habe ich aus Opus' `planes.py` übernommen.
+  - Kandidatenzahl für **alle 910 Fahnen** jeder Ebene, nicht nur für Bahnvertreter:
+    - desarguessch: 648 bei allen Fahnen;
+    - Hall und dual Hall: 0×10, 96×810, 216×90;
+    - Hughes: 0×156, 36×702, 54×52.
+
+    Das stimmt mit Opus' Bahnwerten und Bahnlängen überein.
+  - Überdeckungsradius: Ein Wort im Abstand ≥ 7 vom RS-Code `[10, 3, 8]_9` lässt sich durch Addition eines Codeworts auf die Form `(0,0,0,*)` bringen. Unter allen 4 782 969 solchen Wörtern gibt es 0. Geprüft habe ich das über die 210 Paritätsrelationen der Viererspalten.
+  - Gegenkontrolle: Ohne die Unendlich-Spalte (RS `[9, 3]`) findet derselbe Test 8 Wörter im Abstand ≥ 6, wie erwartet.
+  - Nicht nachgerechnet habe ich die Eindeutigkeit der Schichtzerlegung in Schritt 2 (Opus: dlx und DSATUR, je genau 1) sowie Opus' nauty-Teil (in dieser Umgebung nicht installiert).
+- **Was das Ergebnis voraussetzt:**
+  - die rechnergestützte Klassifikation der Ebenen der Ordnung 9 (LKT 1991);
+  - die Ergänzung von Netzen mit Defizienz 1;
+  - dass `planes.py` die vier Ebenen richtig baut. Gestützt wird das durch `|Aut|` (nauty, Opus) und durch die unterschiedlichen Fahnenspektren (Claude).
+- **Einordnung:**
+  - Wenn Gegenlese und Literaturwache halten, ist das der **wichtigste Einzelbefund des Projekts**: der erste Fall im Inneren der nichtlinearen MDS-Vermutung jenseits von `q ≤ 8`.
+  - Die Methode ist Kokkala–Östergård-artig, aber von oben angesetzt.
+  - Neuheit ungeprüft (C). Weil das Argument so kurz ist, ist eine Literaturwache Pflicht.
+- **Nächste Schritte:**
+  1. Gegenlese durch ein anderes Modell mit eigenen Ebenen-Konstruktionen.
+  2. Literaturwache.
+  3. Nach beidem: THEOREMS, und ob `(5, 11, 9)` angegangen wird (Opus schätzt, dass die Methode dafür günstig aussieht).
+  4. Keine Meldung nach außen ohne Freigabe.

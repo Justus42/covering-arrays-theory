@@ -1,0 +1,7 @@
+ok
+desarg: Fahnen 910, Kandidaten min 648 max 648; Verteilung: 648×910
+hall: Fahnen 910, Kandidaten min 0 max 216; Verteilung: 0×10 96×810 216×90
+dualhall: Fahnen 910, Kandidaten min 0 max 216; Verteilung: 0×10 96×810 216×90
+hughes: Fahnen 910, Kandidaten min 0 max 54; Verteilung: 0×156 36×702 54×52
+RS[10,3]_9: Woerter (0,0,0,*) ohne Viererübereinstimmung (Abstand >= 7): 0 von 4782969
+Kontrolle RS[9,3]_9 (ohne Unendlich-Spalte), 126 Relationen: Woerter mit Abstand >= 6: 8 (erwartet > 0)
