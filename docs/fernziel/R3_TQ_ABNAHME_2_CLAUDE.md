@@ -1451,7 +1451,7 @@ Lieferung: [`MDS_4_11_9_OPUS.md`](MDS_4_11_9_OPUS.md), Code unter [`scripts/fern
   - Das ist der kleinste offene Fall der nichtlinearen MDS-Vermutung laut GDR. Er liegt in der kleinsten Zelle unseres R4-Inneren.
   - Für `q = 9` und `t = 4` folgt `k ≤ 10`. Offen bleiben `t = 5, 6, 7` bei `k = 11`.
 - **Beweisgang:**
-  1. Einen `(10, 9³, 8)_9`-Code zweimal verkürzt gibt 7-MOLS(9), also ein Netz mit Defizienz 1. Ein solches Netz lässt sich eindeutig zu einer affinen Ebene ergänzen (klassisch). Nach Lam–Kolesova–Thiel 1991 gibt es vier Ebenen der Ordnung 9, also 11 Fahnenbahnen bzw. Spezies.
+  1. Einen `(10, 9³, 8)_9`-Code einmal verkürzt (korrigiert nach Nachtrag 128) gibt 7-MOLS(9), also ein Netz mit Defizienz 1. Ein solches Netz lässt sich eindeutig zu einer affinen Ebene ergänzen (klassisch). Nach Lam–Kolesova–Thiel 1991 gibt es vier Ebenen der Ordnung 9, also 11 Fahnenbahnen bzw. Spezies.
   2. Jedes weitere Codewort stimmt mit jedem Schichtwort höchstens zweimal überein. Geometrisch ist das eine Wahl von 9 Geraden, je eine aus jeder Richtung `≠ P`, von denen keine drei kopunktal sind. Gebraucht werden 648 solche Wahlen. Die desarguessche Ebene hat genau 648, die anderen höchstens 216. Die Vereinigung ist damit erzwungen, und es gibt genau eine Zerlegung in Schichten. Ergebnis: Es gibt genau eine Klasse, den doppelt erweiterten RS-Code `[10, 3, 8]_9`.
   3. Ein `(11, 9⁴, 8)_9`-Code hätte eine solche Verkürzung als Schicht. Jedes andere Wort läge im Abstand ≥ 7 von diesem RS-Code. Der Überdeckungsradius des RS-Codes ist aber 6.
 - **Nachgerechnet, unabhängig von Opus' Programmen** (eigene Axiomprüfung der Ebenen, eigene GF(9)-Arithmetik, eigenes Backtracking). Die Inzidenzen habe ich aus Opus' `planes.py` übernommen.
@@ -1469,7 +1469,7 @@ Lieferung: [`MDS_4_11_9_OPUS.md`](MDS_4_11_9_OPUS.md), Code unter [`scripts/fern
   - die Ergänzung von Netzen mit Defizienz 1;
   - dass `planes.py` die vier Ebenen richtig baut. Gestützt wird das durch `|Aut|` (nauty, Opus) und durch die unterschiedlichen Fahnenspektren (Claude).
 - **Einordnung:**
-  - Wenn Gegenlese und Literaturwache halten, ist das der **wichtigste Einzelbefund des Projekts**: der erste Fall im Inneren der nichtlinearen MDS-Vermutung jenseits von `q ≤ 8`.
+  - ~~Wenn Gegenlese und Literaturwache halten, ist das der wichtigste Einzelbefund des Projekts.~~ **Überholt (Nachtrag 128): Das Ergebnis ist bekannt** (Steinke 1992 und Dür 1994).
   - Die Methode ist Kokkala–Östergård-artig, aber von oben angesetzt.
   - Neuheit ungeprüft (C). Weil das Argument so kurz ist, ist eine Literaturwache Pflicht.
 - **Nächste Schritte:**
@@ -1495,3 +1495,22 @@ Lieferung: [`R3_TQ_ECKE_FOLGERUNGEN_GEMINI.md`](R3_TQ_ECKE_FOLGERUNGEN_GEMINI.md
   - Nr. 318 ist eine saubere, zitierbare Verbesserung von Nr. 313.
   - Nr. 319 ist qualitativ interessant: Der Faktor 2 ist nicht scharf. Quantitativ ist der Gewinn klein, und die Schwellen für `q` sind riesig. Für die Story reicht eine Nebenbemerkung.
 - **Gegenlese nötig**, durch Opus oder Dot. Schwerpunkt sind die Lemmata B1–B4, insbesondere der Ausschluss der gemischten Typen in 4-Schnitten.
+
+## Nachtrag 128 – Literaturwache zu Nr. 317: bekannt über Laguerre-Ebenen (ChatGPT/Dot), 20.12.2026
+
+Lieferung: [`LITERATURWACHE_317_DOT.md`](LITERATURWACHE_317_DOT.md), Upload. Kurzabnahme.
+
+- **Urteil: Nr. 317 ist bekannt.**
+  - Die Eindeutigkeit von `(10, 9³, 8)_9` ist genau Steinkes Klassifikation der Laguerre-Ebenen der Ordnung 9 (Steinke, Ars Combin. 34 (1992), Satz C: miquelianisch). Ein OA mit Index 1, Stärke 3, `q + 1` Spalten und `q³` Zeilen ist gleichwertig zu einer Laguerre-Ebene. Dot führt die Übersetzung in §1 aus, und das miquelianische Modell ist PRS(10,3).
+  - Der Überdeckungsradius 6 von PRS(10,3) steht bei Dür 1994 (Discrete Math. 126). Zhang–Wan bestätigen ihn, explizit auch für `q = p²`, `k ≤ 2p − 3`.
+  - Die Nichtexistenz von `(11, 9⁴, 8)_9` folgt daraus in einer Zeile. Sie ist nirgends wörtlich in OA-Notation formuliert, aber unmittelbare Folgerung.
+- **Folgen:**
+  - Die Angaben „kleinster offener Fall“ und „erster neu gelöster Fall“ ziehe ich zurück. Die Lageanalyse, FERNZIEL, STATUS und Nachtrag 126 sind korrigiert.
+  - GDR hatte den Fall fälschlich als offen geführt. Die Literatur zur Laguerre-, Möbius- und Benz-Ebene lief unter einem anderen Namen.
+- **Was bleibt:**
+  - Eine dokumentierte, schnelle Reproduktion in Codekoordinaten (Opus, Nachrechnung Claude), die als Werkzeug weiterverwendbar ist.
+  - Für die Story ist das eine Randbemerkung („reproduziert bekannte Klassifikation“), kein Beitrag.
+- **Redaktionell:** In Nachtrag 126 steht „zweimal verkürzt“, richtig ist **einmal** (von Länge 10 auf 9). Korrigiert.
+- **Konsequenz für laufende Aufträge:**
+  - Der Opus-Lauf zu `q = 9`, `t = 5, 6, 7` darf weiterlaufen, er ist billig. Neuheit muss dort **vor** jeder Einordnung geprüft werden. Kandidaten sind die Klassifikationen der Kettenmengen bzw. Benz-artigen Geometrien höherer Stärke und die Literatur zu „OA mit Index 1 der Ordnung 9“.
+  - Die Gemini-Gegenlese von 317 (PR #568) dient nur noch als Bestätigung der Reproduktion.
