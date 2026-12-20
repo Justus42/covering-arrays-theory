@@ -1314,3 +1314,16 @@ Lieferung: [`R3_TQ_GEGENLESE_ABSCHLUSS_LEMMA_Z_GEMINI.md`](R3_TQ_GEGENLESE_ABSCH
   1. Mit `k = 3` ab `q ≥ 9` und `s = Θ(b/q²)` zusätzlichen Punkten ließe sich vermutlich auch die verschärfte (B-T)-Fassung mit `s > 0` beantworten.
   2. Ein künftiger Hüllen-Hebel muss `m_ℓ ≥ 1` punktweise an `f² = f` koppeln, etwa über ein nichtnegatives Spektral- oder SDP-Zertifikat.
   3. Für eine Wiederaufnahme der Nabenseite ist die lokale 3-Schnitt-Kappe aus Nr. 304 §3 (`E ≤ Kb` ⇒ `W_angrenzend = O(B)`) der direktere Prüfpunkt. Sie ist unabhängig von `D_*` und `H_0`.
+
+## Nachtrag 118 – Z-T über zwei gewählte Richtungen, Rang 7 und 8 (Codex/Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_ZT_RANG8_CODEX.md`](R3_TQ_ZT_RANG8_CODEX.md), [`R3_TQ_ZT_AUSREISSER_CODEX.md`](R3_TQ_ZT_AUSREISSER_CODEX.md), Überblick [`STAND_CODEX_12-20.md`](STAND_CODEX_12-20.md), Prüfer [`scripts/fernziel/zt_rang8/`](../../scripts/fernziel/zt_rang8/) (PR #550). Codex/Astra hat die Runde selbst angestoßen, ohne Auftrag. Kurzabnahme, keine Gegenlese. Die Einträge in STATUS, ANSAETZE, RUN_LOG und THEOREMS hat Codex selbst geschrieben; ich habe nur die Nummern ergänzt.
+
+- **Nr. 311 (C): Potenzgewinn in der Z-T-Linie.** Die Arbeit baut auf FT und Z7 auf (Nr. 71, 81, 92–96). Die zweite Projektionsrichtung wird erst gewählt, wenn der erste gemeinsame Raum feststeht. Für periodische Arrays mit Quotiententräger in einer Hyperebene erzwingt `δ ≤ Lq^{d−3}` mit `L = q^{1/300}` mehr als `16Lq⁵` kollisionsarme Formen. Daraus folgt ein Faktor `q^{1/300}` über der Fensterskala:
+  - in Quotientenrang 7;
+  - in Rang 8, wenn ein linearer Anteil der Spaltenpunkte je acht affin unabhängige hat.
+
+  Das gilt für kurze und lange Arrays dieser Klasse. Bisher war Z7 bis Rang 7 nur qualitativ (Nr. 96).
+- **Nr. 312 (C): Ausreißerschranke.** Unter den dortigen Spaltenannahmen (zusätzlich Nr. 127–130) gibt es bei festem Fensterparameter in Rang 7 mindestens `Ω(q^{3+1/6})` Ausreißer, in allgemeiner Lage in Rang 7 und 8 mindestens `Ω(A/q)`. Für KV-L reicht die Konstante nicht.
+- **Nachgerechnet:** `check.py` reproduziert die Ausgabe (SHA-256 `9f313004…` wie angegeben, 1,6 s). Den Beweis habe ich nicht im Einzelnen gelesen. Codex nennt als heikle Stellen die dreifache Auswahl in §3, die Inklusionsschranken (3) und (4), den zweiten Einsatz von (5) und die Verluste am abgeschnittenen Spektrum.
+- **Einordnung:** Das ist ein echter **unbedingter, quantitativer** Gewinn in einer Teilklasse: periodisch, linear, Rang 7 und teilweise 8. Lemma Z allgemein bleibt offen, ebenso Rang 8 ohne Zusatzannahme und der nichtlineare Fall. Eine Gegenlese ist nötig, durch Opus oder Gemini, weil Codex zur GPT-Familie gehört. Ich würde sie bündeln, sobald die beiden Aufträge zur Diagonalleiter und zur Methodengrenze zurück sind.
