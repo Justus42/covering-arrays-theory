@@ -1,6 +1,6 @@
 # Archiv der Aufträge (`docs/fernziel/auftraege/`)
 
-Eine Zeile je Auftrag (202 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_readme.py`](../../../scripts/aufraeumen/auftraege_readme.py) aus den Dateiköpfen. Datum aus dem Kopf; fehlt es dort, Datum des ersten Commits (markiert „(git)“). Empfänger aus der Überschrift „Auftrag (X)“, sonst aus der Angabe „Ausführung“/„Modell“/„Entwickler“/„Für“ im Kopf, sonst aus dem Dateinamen; „—“ = nicht angegeben. Ziel ist die Überschrift ohne Vorsilbe. Die Dateien lagen bis 14.12.2026 direkt in `docs/fernziel/` (Umzug mit `git mv`, Inhalt bis auf Links unverändert).
+Eine Zeile je Auftrag (203 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_readme.py`](../../../scripts/aufraeumen/auftraege_readme.py) aus den Dateiköpfen. Datum aus dem Kopf; fehlt es dort, Datum des ersten Commits (markiert „(git)“). Empfänger aus der Überschrift „Auftrag (X)“, sonst aus der Angabe „Ausführung“/„Modell“/„Entwickler“/„Für“ im Kopf, sonst aus dem Dateinamen; „—“ = nicht angegeben. Ziel ist die Überschrift ohne Vorsilbe. Die Dateien lagen bis 14.12.2026 direkt in `docs/fernziel/` (Umzug mit `git mv`, Inhalt bis auf Links unverändert).
 
 | Datei | Datum | Empfänger | Ziel |
 |---|---|---|---|
@@ -93,6 +93,7 @@ Eine Zeile je Auftrag (202 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_
 | [`AUFTRAG_FABLE_KV.md`](AUFTRAG_FABLE_KV.md) | 11.12.2026 (git) | Fable | Kritische Verkürzung — Gegenlese KV1/KV-A und Angriff auf die Loch-Stabilität KV-H |
 | [`AUFTRAG_FABLE_KVQ_MIN.md`](AUFTRAG_FABLE_KVQ_MIN.md) | 11.12.2026 (git) | Fable | KV-Q für inklusionsminimale Arrays (Weg 2) |
 | [`AUFTRAG_FABLE_LEMMA_Z.md`](AUFTRAG_FABLE_LEMMA_Z.md) | 10.12.2026 (git) | Fable | Lemma Z — schwere Flächen bei kleinem Überschuss |
+| [`AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md`](AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md) | 20.12.2026 | Fable | Ein anderer Hebel für Lemma Z |
 | [`AUFTRAG_FABLE_M1_TRANSPORT.md`](AUFTRAG_FABLE_M1_TRANSPORT.md) | 10.12.2026 (git) | Fable | Moonshot M1 — Gegenlese Hall-Transport und simultane Projektionsschranke |
 | [`AUFTRAG_FABLE_MK_KAPAZITAET.md`](AUFTRAG_FABLE_MK_KAPAZITAET.md) | 11.12.2026 (git) | Fable | Mehrwürfelkopplung — Gegenlese MK1–MK3 und eine Kapazitätsschranke für fremde Typ-2-Kanten |
 | [`AUFTRAG_FABLE_MU_OQ.md`](AUFTRAG_FABLE_MU_OQ.md) | 09.12.2026 (git) | Fable | Ist `μ(q) = o(q)`? Untere Schranke über die Haufen-Kopplung |

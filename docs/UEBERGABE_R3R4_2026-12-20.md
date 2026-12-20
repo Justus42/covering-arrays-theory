@@ -3,7 +3,7 @@
 Stand: 20.12.2026, nachmittags. Geschrieben vom Orchestrator-Chat (Claude) am Ende eines langen Chats.
 
 - Nachfolger von [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md). Dessen §0 gilt weiter, soweit hier nichts anderes steht.
-- Alle Urteile ab Nr. 171: [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md), derzeit Nachtrag 39–114. Bei Widerspruch gilt der spätere Nachtrag. Register: [`THEOREMS.md`](THEOREMS.md); Läufe: [`RUN_LOG.md`](RUN_LOG.md).
+- Alle Urteile ab Nr. 171: [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md), derzeit Nachtrag 39–115. Bei Widerspruch gilt der spätere Nachtrag. Register: [`THEOREMS.md`](THEOREMS.md); Läufe: [`RUN_LOG.md`](RUN_LOG.md).
 
 ## 0. Arbeitsregeln (Stand 20.12.)
 
@@ -42,15 +42,15 @@ Für die Obergrenzen gilt: Die Bahnsuche (Nachtrag 104) kam nur auf 4550. Die Na
 | Schichtstabilität | `M ≤ τ ≤ c + h_ab + ((q−1)/2)B + Σp_ij` | 299 | B |
 | B-Term | Streifen mit `min B ~ c` bei `M = o(qc)`. `B = o(c)` ist also nicht notwendig. | 300, 301 | B / C |
 | Naben-Dichotomie R′ | Für nabenarme Arrays genügt (St): `M < κq²c` bei `μQ/q² ≤ c ≤ KQ/q²`. | 302 | B |
-| Kleine Defekte | Dichotomie `M ≤ c` oder `M ≥ ⌊q/2⌋`; Reduktion auf reine Mehrfachphantome; Box-Ausschluss | 305 (ohne Satz 4) | B |
+| Kleine Defekte | Dichotomie `M ≤ c` oder `M ≥ ⌊q/2⌋`; Reduktion auf reine Mehrfachphantome; Box-Ausschluss | 305 (Satz 4 in der Fassung K5) | B |
 | (St)-Packung | Für festes `c` gilt `M = O(q^{3/2})`. Bei Zentrenabstand `≥ 4` gilt `M ≤ qc` (unter Korrekturmultiset). | 307 | B |
-| Nabenarmut | Schnittbudget über den Ankertransport; Nahpaarmasse; Kugelloch-Hindernis | 303, 304, 306 | C |
+| Nabenarmut | Schnittbudget über den Ankertransport; Nahpaarmasse; Kugelloch-Hindernis | 303, 304, 306 | C (306: B) |
 
 ## 2. Wo es hängt
 
 1. **(St) im Fenster `c ~ Q/q²`** (Nr. 307 §6.2). Ohne Korrekturmultiset ist makroskopische Perkolation von `S △ C_0` mit Radius `> 0,417q` nicht ausgeschlossen. Mit Korrekturmultiset liegt die erzwungene Abstand-3-Clusterung genau auf Zufallsdichte. Auch für kleines `K` reicht sie nicht zum Ausschluss (Nachtrag 114, K5), und über Nr. 302 ist kleines `K` nicht erreichbar.
 2. **Nabenarmut** (Nr. 304, 306). Sie hängt an der Nahpaarmasse `D_2–D_4` und am Trefferanteil `η`. Viele Kugellöcher (`H_0 = ω(B/√q)`) würden den Weg über `D_*` sprengen. Die Linie ruht, bis (St) geklärt ist.
-3. **Satz 4 aus Nr. 305** hat eine Lücke (K4). Dots Reparaturvorschlag K5 ist ungeprüft.
+3. **Satz 4 aus Nr. 305** hat eine Lücke (K4). Dots Reparatur K5 trägt (Nachtrag 115), der Punkt ist erledigt: Unter (G) gilt `M ≤ c`. Für festes `c` bleiben nur nicht-gruppenaffine Scheiben offen.
 4. **Nicht geradeneinfacher Fall:** Er ist in R′ nicht ausgeführt.
 
 Einschätzung: Seit Nr. 298 hat jeder Lauf korrekt geliefert, aber jeder hat die Frage verschoben statt geschlossen. Der echte Fortschritt des Tages: Das Ziel wurde von `o(qc)` auf einen festen Bruchteil abgeschwächt (Nr. 302), und die lokale Seite von (St) ist geklärt (Nr. 305, 307).
@@ -58,6 +58,6 @@ Einschätzung: Seit Nr. 298 hat jeder Lauf korrekt geliefert, aber jeder hat die
 ## 3. Laufend bei Übergabe
 
 - **Dot:** Gegenlese von Nr. 307 ist zurück und abgenommen (Nachtrag 114): alle Sätze B. Die Abstand-3-Clusterung deutet nicht auf (St) als falsch hin, ein kleineres `K` umgeht die Lücke nicht.
-- **Gemini 4 Helium:** gebündelte Gegenlese von Nr. 306 und K5 (zu Nr. 305, Satz 4). Zieldatei `docs/fernziel/R3_TQ_GEGENLESE_306_K5_GEMINI.md`.
+- **Gemini 4 Helium:** Gegenlese von Nr. 306 und K5 ist zurück und abgenommen (Nachtrag 115): beide B. Der Weg zur Nabenarmut über `D_*` ist praktisch aus.
 
-Danach wird entschieden, ob (St) weiterverfolgt wird (Perkolation) oder ob ein anderer Hebel für Lemma Z nötig ist. Infrage kommt Fable mit offenem Auftrag, sobald die Gegenlesen zurück sind.
+Entscheidung: (St) wird nicht erneut direkt beauftragt. Nächster Schritt ist ein offener Auftrag an Fable für einen anderen Hebel zu Lemma Z: [`AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md`](fernziel/auftraege/AUFTRAG_FABLE_LEMMA_Z_HEBEL_12-20.md).
