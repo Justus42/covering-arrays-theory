@@ -1205,3 +1205,31 @@ Lieferung: [`R3_TQ_ST_PACKUNG_GEMINI.md`](R3_TQ_ST_PACKUNG_GEMINI.md), Rechnunge
 - **Einordnung:**
   - Das ist der bisher stärkste Beitrag zu (St). Kleine feste Defekte sind unbedingt erledigt, und gut getrennte Defekte auch, sofern ein Korrekturmultiset existiert. Die verbleibende Lücke ist genau benannt: makroskopische Perkolation und Clusterung im Abstand 3.
   - Dass (St) bei `c ~ Q/q²` gerade auf der Zufallsskala für Abstand-3-Paare liegt, deutet darauf hin, dass das Fenster von R′ an dieser Stelle knapp ist.
+
+## Nachtrag 114 – Abnahme der Gegenlese Nr. 307 (Dot), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_307_DOT.md`](R3_TQ_GEGENLESE_307_DOT.md) (Upload, `8b5e9dd3…`), ChatGPT (Dot), zweiteilig. Modellwechsel gegeben: Gemini Neon → GPT. Prüfer zur Abnahme: [`scripts/fernziel/gegenlese_307/`](../../scripts/fernziel/gegenlese_307/).
+
+- **Teil 1, Urteil:** Alle Sätze tragen, es gibt keine tragende Lücke. Korrekturen:
+  - **K1:** Ausgeschlossen sind isolierte einfache Phantome mit mindestens zwei leeren Achsen und der große Matchingbeitrag isolierter Mehrfachphantome, nicht deren Existenz. q = 6 gehört nicht in die Liste der lokal ausgeschlossenen Viererschnitte.
+  - **K2 (Satz 2b):** Die faktorisierte Ableitung im Bericht ist falsch, Vorzeichen und Nullstelle `α* ≈ 0,4175` stimmen. Mit `λ = 2` gilt `C(1/3) = 9` bei q = 42 und 45 nicht. Mit `λ = 7/4` gilt es für alle `q ≥ 40`.
+  - **K3 (Satz 2b, Folgerung):** Richtig ist: für jedes feste `α < α*` und q groß liegen fast alle Matchingkanten in Komponenten mit Radius `> αq`. Eine Schwelle `> α*q` folgt nicht. Aus dem kleinen Mittelwert von `k(a)` folgt nur eine Markov-Schranke, nicht „fast alle“. Und 2b setzt ein gegebenes exaktes OA voraus.
+  - **K4 (Satz 3b):** `err^II_i` ist für jede Achse als `(q−2)d_{2,i} + d_{3,i}` zu definieren. Die Ungleichung gilt für `M`, nicht für `τ`.
+  - **K5 (Satz 4c):** Die Abstand-1-Schwelle liegt um `Ω(q³)` über der Zufallsdichte, nicht um `Ω(q⁴)`. Wichtiger: `K < κ²/32` schließt nur die typische Zufallsskala als Erklärung aus, **nicht** Gegenbeispiele zu (St).
+  - **K6 (§6.1 Nr. 3):** Der Schluss auf `M = O(qc)` braucht die Nebenklasse mit höchstens `Q/2` fehlenden Zeilen als Referenz. Das Spektrum ist nur für q = 3, 4, 5, 7 gerechnet.
+  - **K7, K8:** Der Korang-4-Test mit `δ = 2` gilt nur für das eine gewählte `W`. Die Sternbeispiele prüfen Identitäten, nicht das Fenster.
+- **Nachgerechnet und gelesen:**
+  - Neons Prüfer reproduziert identisch, SHA256 2/2 OK.
+  - K2: Dots neun Polynome exakt bestätigt. Zusätzlich die echten Koeffizienten für alle k und alle q bis 1500: keine Fehlstelle mit den korrigierten `λ`. Mit `λ = 2` fallen genau q = 42 und 45 aus.
+  - K5 und K6 nachgeleitet, K6 auch auf einem rationalen Gitter geprüft.
+  - Satz 2b (`(⋆)`, `(⋆⋆)`, Umsortierung) und die Master-Ungleichung, in Nachtrag 113 nur überflogen, habe ich jetzt Schritt für Schritt gelesen. Kein weiterer Fehler gesehen.
+- **Korrektur an Nachtrag 113 und der Übergabe vom 20.12.:** „Unterhalb des Fensters oder für kleines `K` reicht sie“ war falsch (K5).
+- **Belegart:**
+  - **B:** Sätze 1, 2a, 2b (mit K2, K3), 2c, 3a (mit K1), 3b (mit K4), 4a, 4b, 4c (mit K5). 4a gilt unbedingt. 3b, 4b und 4c setzen ein Korrekturmultiset voraus.
+  - **B-r:** die Modellrechnungen aus §6 in den tatsächlich geprüften Fällen.
+  - (St) im Fenster bleibt **offen**.
+- **Teil 2 (Dot, vermutet):**
+  1. Die Zufallsdichte bei Abstand 3 ist kein Indiz gegen (St). Sie zeigt nur, dass getrennte Budgets je Zentrum dort nicht genügen.
+  2. Kleineres `K` ist kein Ausweg über Nr. 302. Nachgerechnet: Korollar 4 liefert `K = 4C/μ` und `κ = μ²/(8C)` mit `μ < 1/(16t)`. `K < κ²/32` verlangt dann `8192·C³ < μ⁵`, also `C < 2⁻¹¹` schon bei `t = 1`. Lemma Z braucht jedes feste `C`.
+  3. Vorschlag: in kleinen `s`-Spalten-Schnitten messen, welcher Anteil der Überschussmasse aus nicht löschbaren Schnitten kommt und ob deren Konflikte beim Überlappen dieselben Zeilen verbrauchen. Das ist feldfrei und braucht kein `P`.
+- **Einordnung:** Die lokale Seite von (St) ist damit belegt: Für festes `c` gilt `M = O(q^{3/2})`. Der Weg über kleines `K` ist geschlossen. Im Fenster selbst fehlt ein Korrekturmultiset, und jedes Gegenbeispiel muss sich relativ zu jedem exakten OA über makroskopische Komponenten ausbreiten. Dafür gibt es derzeit kein Werkzeug.
