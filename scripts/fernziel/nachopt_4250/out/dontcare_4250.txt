@@ -1,0 +1,7 @@
+N=4250 unc=0
+Tupelvielfachheit: 0:0 1:47750 2:12375 3:5250 4:250 5:0 6:0 7:0 8:0 9:0
+Don't-cares gesamt: 0 von 29750 Eintraegen
+Zeilen nach Zahl der Pflichteintraege: 0:0 1:0 2:0 3:0 4:0 5:0 6:0 7:4250
+Zeilen nach Zahl einzig gedeckter Tupel: 5:125 6:625 7:1000 8:125 13:250 14:625 15:750 16:625 17:125
+am wenigsten benoetigte Zeile: 1875 (5 einzige Tupel)
+verschmelzbare Zeilenpaare (Pflichteintraege vertraeglich): 0
