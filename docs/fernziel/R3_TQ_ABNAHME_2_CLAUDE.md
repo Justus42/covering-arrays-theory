@@ -4,7 +4,7 @@ Stand: 14.12.2026. Angelegt von Claude Code nach [`auftraege/AUFTRAG_CLAUDECODE_
 
 - **Fortsetzung von** [`R3_TQ_ZT_ABNAHME_CLAUDE.md`](R3_TQ_ZT_ABNAHME_CLAUDE.md) (Kopf und Nachtrag 1–38, Stand 14.12.2026, 19:05). Neue Nachträge ab **Nachtrag 39** stehen in dieser Datei; die erste Datei bleibt unverändert.
 - Bei Widerspruch gilt wie bisher der spätere Nachtrag.
-- Register: [`../THEOREMS.md`](../THEOREMS.md) §4, [`../ANSAETZE.md`](../ANSAETZE.md). Übergabe: [`../UEBERGABE_R3R4_2026-12-14b.md`](../UEBERGABE_R3R4_2026-12-14b.md).
+- Register: [`../THEOREMS.md`](../THEOREMS.md) §4, [`../ANSAETZE.md`](../ANSAETZE.md). Übergabe: [`../UEBERGABE_R3R4_2026-12-20.md`](../UEBERGABE_R3R4_2026-12-20.md).
 
 ## Zuordnung Nr. → Nachtrag → Datei (Nr. 1–170; ab Nr. 171 in den Nachträgen unten)
 

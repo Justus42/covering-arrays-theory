@@ -52,7 +52,8 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`UEBERGABE_R3R4_2026-12-11.md`](UEBERGABE_R3R4_2026-12-11.md) | aktuell: Übergabe Orchestrator-Chat R3/R4 (Stand Lemma Z, Korang, Hauptsatz, nächste Schritte) |
 | [`UEBERGABE_R3R4_2026-12-13.md`](UEBERGABE_R3R4_2026-12-13.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14.md` (§0 und §3 gelten weiter): Übergabe R3/R4, Stand Z-T (Nr. 60–98) |
 | [`UEBERGABE_R3R4_2026-12-14.md`](UEBERGABE_R3R4_2026-12-14.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-14b.md` (§0 gilt weiter): Übergabe R3/R4, Linien Z-T, Lochschnitt, Starrheit (Nr. 99–126) |
-| [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md) | aktuell: Übergabe R3/R4, Linien Z-T, Lochschnitt, Schubfach-Hierarchie, Packung/Kugel (Nr. 134–170), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-14.md`) |
+| [`UEBERGABE_R3R4_2026-12-14b.md`](UEBERGABE_R3R4_2026-12-14b.md) | Vorgänger von `UEBERGABE_R3R4_2026-12-20.md` (§0 gilt weiter): Übergabe R3/R4, Linien Z-T, Lochschnitt, Schubfach-Hierarchie, Packung/Kugel (Nr. 134–170), Arbeitsregeln (Nachfolger von `UEBERGABE_R3R4_2026-12-14.md`) |
+| [`UEBERGABE_R3R4_2026-12-20.md`](UEBERGABE_R3R4_2026-12-20.md) | aktuell: Übergabe R3/R4, Reduktionskette Lemma Z (Nr. 283–307), Untergrenzen 294/3459/50191 (B), Hängestellen (St) und Nabenarmut, Arbeitsregeln Stand 20.12. |
 | [`phase1_dzoba_audit.md`](phase1_dzoba_audit.md) | abgeschlossen |
 
 ## `docs/phase8/`
