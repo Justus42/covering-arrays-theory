@@ -1022,3 +1022,21 @@ Lieferung: [`R3_TQ_GEGENLESE_298_300_GEMINI.md`](R3_TQ_GEGENLESE_298_300_GEMINI.
   1. Für `B = o(c)` scheint es keinen fertigen Stabilitätssatz aus der Literatur zu fast-MDS-Codes oder fast-orthogonalen Arrays zu geben. Die einseitige Überdeckung bei wachsender Stärke ist dort nicht abgedeckt.
   2. Eine Störungsversion der Paritätsidentität (5) aus Nr. 299 (`T_k g_I = −g_I + e_k`, `‖e_k‖₁ ≤ 2b_k`) könnte `B` gegen die ganze gerade Musterfamilie koppeln statt nur gegen ein Paar `{a, b}`.
   3. Das q = 4-Gegenbeispiel liegt bei `c/Q = 11/16`, also nicht im Fenster `c ≤ 4CQ/q`. Offen ist, ob ein einzelner Streifen bei wachsendem q dort noch `B ≥ εc` tragen kann.
+
+## Nachtrag 103 – Der B-Term kann im Fenster so groß wie c sein (Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.md`](R3_TQ_BTERM_ASYMPTOTISCH_ASTRA.md), Prüfer unter [`scripts/fernziel/bterm_asymptotisch/`](../../scripts/fernziel/bterm_asymptotisch/) (PR #526), Codex/Astra, Stufe medium. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 301 (C): Vollständige Streifen mit großem B-Term.**
+  - **Konstruktion:** Man nimmt einen perfekten Streifen (Stärke `q − 1` auf `q + 1` Spalten) und ersetzt in jeder Schicht `m` Zentren `y` durch ihre `q` Nachbarn `N_j y`; dabei ist `N_j` eine fixpunktfreie Symbolpermutation in Spalte `j`. Das ergibt wieder einen vollständigen Streifen mit `c = (q−1)m` je Schicht.
+  - **Zählung über alle Kernwahlen:** Es gilt `B ≥ (d − 6t)(m + r)`. Die Zentren werden zufällig gewählt, mit Mindestabstand 4 und `t = 2`.
+  - **Am unteren Fensterrand** (`c = (q−1)Q/q⁴`, `q ≥ 14`) ist `min_{E,a,b} B = (q−2)c/(q−1)` exakt, in jeder Schicht.
+  - **Bis `c ~ KQ/q`** gilt `min B / c → 1`.
+  - **Kontrolle q = 5:** 645 Zeilen, alle 15 Projektionen vollständig, in jeder Schicht `min B = 3` bei `c = 4`.
+- **Gelesen und geprüft:**
+  - Die untere Zählung, also Anforderungen `(x, I)` gegen eigene und fremde Nachbarn.
+  - Die obere Wahl: `N_a y` behalten macht alle `ai` exakt, je `bi` fehlen dann `m` Werte.
+  - Das Streifenargument mit dem Label.
+  - Den Prüfer, ab Repo-Wurzel reproduziert: SHA256 OK, Ausgabe identisch.
+  - Die Wahrscheinlichkeitsabschätzungen in §§3–4 habe ich nur gelesen.
+- **Einordnung, wichtig:** In diesen Beispielen gilt `M ≤ τ ≤ qm = o(qc)`. Die Schichten sind also stabil, obwohl `B ~ c`. Damit ist die hinreichende Bedingung `B = o(c)` aus Nr. 299 (4) nicht notwendig. Über ein festes Sternpaar `a, b` lässt sich Lemma Z aus Streifendeckung und Fenster allein nicht schließen. Der Verlust steckt im Faktor `(q−1)/2` vor `B` in (4). Gebraucht wird entweder eine Abschätzung von `τ` mit `O(B)` statt `Θ(qB)` oder ein direkter Angriff aus `M ≥ εqc`.
