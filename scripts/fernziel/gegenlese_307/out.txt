@@ -1,0 +1,19 @@
+A: Dots Polynompruefung
+  alpha=1/4 lam=3/2 q0=16 C=6: OK
+  alpha=1/3 lam=7/4 q0=40 C=9: OK
+  alpha=2/5 lam=19/10 q0=200 C=34: OK
+B: echte Koeffizienten, alle k, q0 <= q <= 1500
+  alpha=1/4 lam=3/2 C=6: Fehlstellen []
+  alpha=1/3 lam=7/4 C=9: Fehlstellen []
+  alpha=2/5 lam=19/10 C=34: Fehlstellen []
+  Neons Wahl alpha=1/3 lam=2 C=9 ab q=40: Fehlstellen [42, 45]
+C: Ableitung und Nullstelle
+  p'(1/4) = -2, Neons Faktorisierung dort = -11/8
+  alpha* = 0.4174777922
+D: K6-Schranke auf rationalem Gitter
+  9051 zulaessige Tripel, keine Verletzung
+E: Nr. 302 Kor. 4 gegen K < kappa^2/32
+  t=1: nur moeglich fuer C < 4.883e-04
+  t=2: nur moeglich fuer C < 1.538e-04
+  t=10: nur moeglich fuer C < 1.052e-05
+ALLES OK
