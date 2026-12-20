@@ -10,7 +10,7 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 
 1. Phase 8: [Rest](docs/p8rest/P8_REST_VORPRUEFUNG.md). Extern `#145`/`#162` auf [Zenodo](https://doi.org/10.5281/zenodo.24857967).
 2. `M_3(R_3)`, `k = q + 3`: Paket B (`(6, 14, 11)`, `(6, 16, 13)`, über 50 MiB) nach dem Pilot; `P1`–`P11`.
-3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)`. `LIN2D-Q9-BRUEN`: `q=9`–104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Ber.](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B), ZP (C). Kopplung (Kq): `CAN(q,q+2,q)` für q = 4/5/6: ≥ 293/3430/49942 (B), über blinde Ecken ≥ 294/3459/50191 (B, Nr. 277–279); Kopplung ausgereizt (Nr. 226). ca-tools nimmt seit PR 295 Preprint-Untergrenzen (Zenodo) an; Einreichung gebündelt, Termin offen; [Orbits](docs/fernziel/messung/KONSTRUKTIV_464_OPUS.md) ≤ 327: nichts.
+3. Theorie: [THEOREMS](docs/THEOREMS.md) §0, [FELD](docs/FELD.md). Quadrate: `c = 1`, Lücke `O(q)`. `LIN2D-Q9-BRUEN`: `q=9`–104 `UNKNOWN` ([Lauf](docs/p8rest/LIN2D_Q9_EXAKT.md#nachtrag-lin2d-q9-bruen)). `M_3`: keine `c q^3` (`c > 1`); `m(13) >= 2964` (C.1). **`m_3(3)`:** `42 <= m_3(3) <= 43`; `M = 42`: 3 offen ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)). IDEEN ([Ber.](docs/fernziel/IDEEN_FABLE.md)): RL, RG (B), ZP (C). Blinde Ecken (277–279, B) geben `CAN(q,q+2,q)` ≥ 294/3459/50191 für q=4/5/6. Kq ausgereizt (226). ca-tools nimmt seit PR 295 Preprint-Untergrenzen (Zenodo) an; Einreichung gebündelt, Termin offen; [Orbits](docs/fernziel/messung/KONSTRUKTIV_464_OPUS.md) ≤ 327: nichts.
 
 ## Gates
 
@@ -28,7 +28,8 @@ Bei `chrispbsmolen/ca-tools` gemergt: `#101`, `#111`, `#113` (P8), [`#142`](http
 
 ## Offene Entscheidungen für Justus
 
-- R3/R4 `t = q` (Lemma Z, geradeneinfach): Fenster `d ≤ Cq^{q−2}` unter (V) ⇒ windschiefe Paare (242), Mittelpunkte `≳ q/h` je Punkt, Sternwelt (252–254), `h ≳ √q` (215 I), Fensterkonstante `K(c)` (241). Offen: 255/265. Teilkern-Ungleichung (283) und Reduktion auf Schichten (285): Lemma Z folgt aus `M_λ = o(qc_λ)` je Ankerschicht. Barrieren (271, 275), Reparaturgraph und Hall-Bilanz (272–276), Phantome q ≤ 7 (286–291), lineare Zeugenmodelle ausgeschlossen (292–294, 296, 297), Schichtstabilität unter `B = o(c)` (299, 300); alles B. Naben-Dichotomie (302, B): für nabenarme Arrays genügt konstanter Bruchteil (St); (St) für festes `c` belegt (307), im Fenster offen; Nabenarmut offen. Bias-Weg (B-T) zu (310); 301–310 B. (ii) Teilperm.: offen Fenster, (R), `M > 1`.
+- R3/R4 `t = q` (Lemma Z, geradeneinfach): Unter (V) siehe 215, 241–242, 252–254. Offen 255/265. Teilkern-Ungleichung (283) und Reduktion auf Schichten (285): Lemma Z folgt aus `M_λ = o(qc_λ)` je Ankerschicht. Barrieren (271, 275), Reparaturgraph und Hall-Bilanz (272–276), Phantome q ≤ 7 (286–291), lineare Zeugenmodelle ausgeschlossen (292–294, 296, 297), Schichtstabilität unter `B = o(c)` (299, 300); alles B. Naben-Dichotomie (302, B): für nabenarme Arrays genügt konstanter Bruchteil (St); (St) für festes `c` belegt (307), im Fenster offen; Nabenarmut offen. Bias-Weg (B-T) zu (310); 301–310 B (305 Satz 4 in Fassung K5). (ii) Teilperm.: offen Fenster, (R), `M > 1`.
+- [Z-T](docs/fernziel/STAND_CODEX_12-20.md) (C) Potenzgewinn in Rang 7 und teils 8, Ausreißerschranke. Lemma Z offen.
 - Böden ([`BODEN-ABGLEICH`](docs/fernziel/boden/BODEN_ABGLEICH.md)): 18 direkt, 37 abgeleitet, A3/M6 (Nachtrag); Issue später.
 - Nach `#162`: 14 `P8_KORREKTUR`-Zellen nur auf Nachfrage; Ablage `(6,27,25)`, Paket B, `v < q` offen.
 - `main` nur über PRs (seit 01.12. auch Codex)?
