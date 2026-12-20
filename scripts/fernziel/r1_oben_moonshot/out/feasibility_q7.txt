@@ -1,0 +1,9 @@
+q=7 k=9 Ziel N<=468: Tupel 28812, pro Zeile 84 Tripel, Mindestdeckung N*C(k,3)/Tupel = 1.364
+grp/triv_7_9.txt: |G|=1  Tripelbahnen=84  Tupelklassen=28812  Variablen=4212 (m=0, f=468, const=0)  N=468  Deckungsquote=1.364
+grp/symshift_7_9.txt: |G|=7  Tripelbahnen=84  Tupelklassen=4116  Variablen=648 (m=66, f=6, const=0)  N=468  Deckungsquote=1.364
+grp/cycsh_7_7_9.txt: |G|=7  Tripelbahnen=12  Tupelklassen=4116  Variablen=648 (m=66, f=6, const=0)  N=468  Deckungsquote=1.364
+grp/frob_7_3_7_9.txt: |G|=21  Tripelbahnen=6  Tupelklassen=1610  Variablen=252 (m=22, f=6, const=0)  N=468  Deckungsquote=1.364
+grp/symaff_7_9.txt: |G|=42  Tripelbahnen=84  Tupelklassen=756  Variablen=459 (m=10, f=41, const=1)  N=468  Deckungsquote=1.364
+grp/frob_7_6_7_9.txt: |G|=42  Tripelbahnen=5  Tupelklassen=1050  Variablen=459 (m=10, f=41, const=1)  N=468  Deckungsquote=1.364
+grp/agl_2_3_7_9.txt: |G|=56  Tripelbahnen=2  Tupelklassen=539  Variablen=189 (m=8, f=13, const=1)  N=468  Deckungsquote=1.364
+grp/agl_3_2_7_9.txt: |G|=72  Tripelbahnen=2  Tupelklassen=427  Variablen=315 (m=6, f=29, const=1)  N=468  Deckungsquote=1.364
