@@ -1,6 +1,6 @@
 # Archiv der Aufträge (`docs/fernziel/auftraege/`)
 
-Eine Zeile je Auftrag (203 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_readme.py`](../../../scripts/aufraeumen/auftraege_readme.py) aus den Dateiköpfen. Datum aus dem Kopf; fehlt es dort, Datum des ersten Commits (markiert „(git)“). Empfänger aus der Überschrift „Auftrag (X)“, sonst aus der Angabe „Ausführung“/„Modell“/„Entwickler“/„Für“ im Kopf, sonst aus dem Dateinamen; „—“ = nicht angegeben. Ziel ist die Überschrift ohne Vorsilbe. Die Dateien lagen bis 14.12.2026 direkt in `docs/fernziel/` (Umzug mit `git mv`, Inhalt bis auf Links unverändert).
+Eine Zeile je Auftrag (204 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_readme.py`](../../../scripts/aufraeumen/auftraege_readme.py) aus den Dateiköpfen. Datum aus dem Kopf; fehlt es dort, Datum des ersten Commits (markiert „(git)“). Empfänger aus der Überschrift „Auftrag (X)“, sonst aus der Angabe „Ausführung“/„Modell“/„Entwickler“/„Für“ im Kopf, sonst aus dem Dateinamen; „—“ = nicht angegeben. Ziel ist die Überschrift ohne Vorsilbe. Die Dateien lagen bis 14.12.2026 direkt in `docs/fernziel/` (Umzug mit `git mv`, Inhalt bis auf Links unverändert).
 
 | Datei | Datum | Empfänger | Ziel |
 |---|---|---|---|
@@ -109,6 +109,7 @@ Eine Zeile je Auftrag (203 Dateien), erzeugt mit [`scripts/aufraeumen/auftraege_
 | [`AUFTRAG_FABLE_UNTER_R.md`](AUFTRAG_FABLE_UNTER_R.md) | 10.12.2026 (git) | Fable | Lemma Z in der robusten Klasse unterhalb von (R) |
 | [`AUFTRAG_FABLE_WEG4.md`](AUFTRAG_FABLE_WEG4.md) | 11.12.2026 (git) | Fable | Weg 4 – Lemma Z über alle Farben gemeinsam, ohne KV-H |
 | [`AUFTRAG_FABLE_ZT_RANGUNABHAENGIG.md`](AUFTRAG_FABLE_ZT_RANGUNABHAENGIG.md) | 13.12.2026 (git) | Fable | Z-T rangunabhängig |
+| [`AUFTRAG_GEMINI_ABSCHLUSS_GEGENLESE_LEMMA_Z_12-20.md`](AUFTRAG_GEMINI_ABSCHLUSS_GEGENLESE_LEMMA_Z_12-20.md) | 20.12.2026 | Gemini | Abschluss-Gegenlese Lemma Z, Nr. 308–310, 301, 303, 304 |
 | [`AUFTRAG_GEMINI_NEUHEIT.md`](AUFTRAG_GEMINI_NEUHEIT.md) | 04.12.2026 | Gemini | Neuheitsabgleich der Untergrenzen |
 | [`AUFTRAG_GEMINI_R3R4_LITERATUR.md`](AUFTRAG_GEMINI_R3R4_LITERATUR.md) | 08.12.2026 | Gemini | Primzahlen in kurzen Intervallen, polychromatische Färbungen, Produktmengen in Gruppen |
 | [`AUFTRAG_GEMINI_RS_VORARBEITEN.md`](AUFTRAG_GEMINI_RS_VORARBEITEN.md) | 08.12.2026 | Gemini | Vorarbeiten zu RS-RATIONAL und zur Klassengrenze |
