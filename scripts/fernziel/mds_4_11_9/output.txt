@@ -1,0 +1,273 @@
+# mds_4_11_9 Gesamtlauf 2026-12-20T21:43:12Z, Commit bbadf42
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Threads; nauty: Nauty&Traces version 2.8081 (64 bits)
+
+===== python3 planes.py =====
+7 desarg ok 57
+8 desarg ok 73
+9 desarg ok 91
+9 hall ok 91
+9 dualhall ok 91
+9 hughes ok 91
+[Dauer .020214599 s]
+
+===== python3 species.py 7 8 9 =====
+q=7 Ebene desarg: |Aut|=5630688, Fahnenbahnen=1, Längen=[456]
+q=7: Summe Fahnenbahnen = 1
+q=7: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+q=8 Ebene desarg: |Aut|=49448448, Fahnenbahnen=1, Längen=[657]
+q=8: Summe Fahnenbahnen = 1
+q=8: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+q=9 Ebene desarg: |Aut|=84913920, Fahnenbahnen=1, Längen=[910]
+q=9 Ebene hall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene dualhall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene hughes: |Aut|=33696, Fahnenbahnen=4, Längen=[52, 78, 78, 702]
+q=9: Summe Fahnenbahnen = 11
+q=9: verschiedene kanonische Netz-Codes unter den Vertretern: 11 von 11
+[Dauer .593074074 s]
+
+===== python3 stage_b.py 7 =====
+q=7 Ebene desarg: |Aut|=5630688, Fahnenbahnen=1, Längen=[456]
+q=7: Summe Fahnenbahnen = 1
+q=7: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+Schicht-Spezies desarg (P=0, l=49, Fahnenbahn 456):
+  Kandidaten: 294 (benötigt 294); cand: q=7 k=7 N=49 T=2 found=294 nodes=4467
+  Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=10290 rows=294 solutions=1 nodes=295
+  U: 6 Teilschichten (dlx: cols=1029 rows=294 solutions=6 nodes=295); Partitionen: 1 (dlx: cols=294 rows=6 solutions=1 nodes=7)
+  Codes (markiert): 1
+q=7: Äquivalenzklassen von (8, 7^3, 6)_7-Codes: 1
+[Dauer .062358821 s]
+
+===== python3 stage_b.py 8 =====
+q=8 Ebene desarg: |Aut|=49448448, Fahnenbahnen=1, Längen=[657]
+q=8: Summe Fahnenbahnen = 1
+q=8: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+Schicht-Spezies desarg (P=0, l=64, Fahnenbahn 657):
+  Kandidaten: 4480 (benötigt 448); cand: q=8 k=8 N=64 T=2 found=4480 nodes=22025
+  Vereinigungen U (exakte Überdeckungen): 10; dlx: cols=25088 rows=4480 solutions=10 nodes=4528
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  U: 7 Teilschichten (dlx: cols=1792 rows=448 solutions=7 nodes=449); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+  Codes (markiert): 10
+q=8: Äquivalenzklassen von (9, 8^3, 7)_8-Codes: 2
+[Dauer .663887366 s]
+
+===== python3 stage_b.py 9 =====
+q=9 Ebene desarg: |Aut|=84913920, Fahnenbahnen=1, Längen=[910]
+q=9 Ebene hall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene dualhall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene hughes: |Aut|=33696, Fahnenbahnen=4, Längen=[52, 78, 78, 702]
+q=9: Summe Fahnenbahnen = 11
+q=9: verschiedene kanonische Netz-Codes unter den Vertretern: 11 von 11
+Schicht-Spezies desarg (P=0, l=81, Fahnenbahn 910):
+  Kandidaten: 648 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=648 nodes=44155
+  Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=54432 rows=648 solutions=1 nodes=649
+  U: 8 Teilschichten (dlx: cols=2916 rows=648 solutions=8 nodes=649); Partitionen: 1 (dlx: cols=648 rows=8 solutions=1 nodes=9)
+  Codes (markiert): 1
+Schicht-Spezies hall (P=0, l=0, Fahnenbahn 810):
+  Kandidaten: 96 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=96 nodes=43979
+  Codes (markiert): 0
+Schicht-Spezies hall (P=81, l=0, Fahnenbahn 90):
+  Kandidaten: 216 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=216 nodes=45091
+  Codes (markiert): 0
+Schicht-Spezies hall (P=81, l=90, Fahnenbahn 10):
+  Kandidaten: 0 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=0 nodes=40915
+  Codes (markiert): 0
+Schicht-Spezies dualhall (P=0, l=0, Fahnenbahn 810):
+  Kandidaten: 96 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=96 nodes=43491
+  Codes (markiert): 0
+Schicht-Spezies dualhall (P=0, l=81, Fahnenbahn 90):
+  Kandidaten: 216 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=216 nodes=43435
+  Codes (markiert): 0
+Schicht-Spezies dualhall (P=90, l=81, Fahnenbahn 10):
+  Kandidaten: 0 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=0 nodes=45451
+  Codes (markiert): 0
+Schicht-Spezies hughes (P=0, l=3, Fahnenbahn 52):
+  Kandidaten: 54 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=54 nodes=44677
+  Codes (markiert): 0
+Schicht-Spezies hughes (P=3, l=11, Fahnenbahn 78):
+  Kandidaten: 0 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=0 nodes=43831
+  Codes (markiert): 0
+Schicht-Spezies hughes (P=3, l=13, Fahnenbahn 702):
+  Kandidaten: 36 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=36 nodes=44341
+  Codes (markiert): 0
+Schicht-Spezies hughes (P=0, l=16, Fahnenbahn 78):
+  Kandidaten: 0 (benötigt 648); cand: q=9 k=9 N=81 T=2 found=0 nodes=43471
+  Codes (markiert): 0
+q=9: Äquivalenzklassen von (10, 9^3, 8)_9-Codes: 1
+[Dauer .807937629 s]
+
+===== python3 orbit_check.py 7 =====
+q=7 Ebene desarg: |Aut|=5630688, Fahnenbahnen=1, Längen=[456]
+q=7: Summe Fahnenbahnen = 1
+q=7: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+Klasse 0: |Aut(C)| = 691488, Verkürzungen je Spezies: {'desarg:0:49': 56}
+Spezies desarg:0:49: |Aut(X)| = 12348, L_X(dlx) = 1, Bahnformel = 1
+q=7: Bahnformel-Kontrolle BESTANDEN
+[Dauer .153320691 s]
+
+===== python3 orbit_check.py 8 =====
+q=8 Ebene desarg: |Aut|=49448448, Fahnenbahnen=1, Längen=[657]
+q=8: Summe Fahnenbahnen = 1
+q=8: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+Klasse 0: |Aut(C)| = 602112, Verkürzungen je Spezies: {'desarg:0:64': 72}
+Klasse 1: |Aut(C)| = 5419008, Verkürzungen je Spezies: {'desarg:0:64': 72}
+Spezies desarg:0:64: |Aut(X)| = 75264, L_X(dlx) = 10, Bahnformel = 10
+q=8: Bahnformel-Kontrolle BESTANDEN
+[Dauer .375757747 s]
+
+===== python3 orbit_check.py 9 =====
+q=9 Ebene desarg: |Aut|=84913920, Fahnenbahnen=1, Längen=[910]
+q=9 Ebene hall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene dualhall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene hughes: |Aut|=33696, Fahnenbahnen=4, Längen=[52, 78, 78, 702]
+q=9: Summe Fahnenbahnen = 11
+q=9: verschiedene kanonische Netz-Codes unter den Vertretern: 11 von 11
+Klasse 0: |Aut(C)| = 8398080, Verkürzungen je Spezies: {'desarg:0:81': 90}
+Spezies desarg:0:81: |Aut(X)| = 93312, L_X(dlx) = 1, Bahnformel = 1
+Spezies hall:0:0: |Aut(X)| = 384, L_X(dlx) = 0, Bahnformel = 0
+Spezies hall:81:0: |Aut(X)| = 3456, L_X(dlx) = 0, Bahnformel = 0
+Spezies hall:81:90: |Aut(X)| = 31104, L_X(dlx) = 0, Bahnformel = 0
+Spezies dualhall:0:0: |Aut(X)| = 384, L_X(dlx) = 0, Bahnformel = 0
+Spezies dualhall:0:81: |Aut(X)| = 3456, L_X(dlx) = 0, Bahnformel = 0
+Spezies dualhall:90:81: |Aut(X)| = 31104, L_X(dlx) = 0, Bahnformel = 0
+Spezies hughes:0:3: |Aut(X)| = 648, L_X(dlx) = 0, Bahnformel = 0
+Spezies hughes:3:11: |Aut(X)| = 432, L_X(dlx) = 0, Bahnformel = 0
+Spezies hughes:3:13: |Aut(X)| = 48, L_X(dlx) = 0, Bahnformel = 0
+Spezies hughes:0:16: |Aut(X)| = 432, L_X(dlx) = 0, Bahnformel = 0
+q=9: Bahnformel-Kontrolle BESTANDEN
+[Dauer 1.766064335 s]
+
+===== python3 stage_c.py 7 =====
+Klasse 0 von (8, 7^3, 6)_7 als Schicht:
+  Kandidaten: 0 (benötigt 2058); cand: q=7 k=8 N=343 T=3 found=0 nodes=14806
+  (9, 7^4, 6)_7-Codes mit dieser Schicht: 0
+q=7: Erweiterungen insgesamt: 0
+[Dauer .036452606 s]
+
+===== python3 stage_c.py 8 =====
+Klasse 0 von (9, 8^3, 7)_8 als Schicht:
+  Kandidaten: 0 (benötigt 3584); cand: q=8 k=9 N=512 T=3 found=0 nodes=32841
+  (10, 8^4, 7)_8-Codes mit dieser Schicht: 0
+Klasse 1 von (9, 8^3, 7)_8 als Schicht:
+  Kandidaten: 0 (benötigt 3584); cand: q=8 k=9 N=512 T=3 found=0 nodes=43593
+  (10, 8^4, 7)_8-Codes mit dieser Schicht: 0
+q=8: Erweiterungen insgesamt: 0
+[Dauer .075393672 s]
+
+===== python3 stage_c.py 9 =====
+Klasse 0 von (10, 9^3, 8)_9 als Schicht:
+  Kandidaten: 0 (benötigt 5832); cand: q=9 k=10 N=729 T=3 found=0 nodes=129124
+  (11, 9^4, 8)_9-Codes mit dieser Schicht: 0
+q=9: Erweiterungen insgesamt: 0
+[Dauer .105202034 s]
+
+===== python3 indep.py 7 =====
+(a) geometrische Kandidatenzahlen (duale Bögen) je Spezies:
+q=7 Ebene desarg: |Aut|=5630688, Fahnenbahnen=1, Längen=[456]
+q=7: Summe Fahnenbahnen = 1
+q=7: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+    desarg P=0 l=49: 294
+(b) RS-Code [8,3,6]_7 gehört zu Stufe-B-Klasse(n): [0] von 1
+(c) Wörter mit <= 3 Übereinstimmungen mit jedem RS-Codewort (deep holes, Abstand 5): 0 von 16807 geprüften
+(d) Zerlegungen von U \ X (Klasse 0) in 6 Teilnetze: 1
+[Dauer .265763137 s]
+
+===== python3 indep.py 8 =====
+(a) geometrische Kandidatenzahlen (duale Bögen) je Spezies:
+q=8 Ebene desarg: |Aut|=49448448, Fahnenbahnen=1, Längen=[657]
+q=8: Summe Fahnenbahnen = 1
+q=8: verschiedene kanonische Netz-Codes unter den Vertretern: 1 von 1
+    desarg P=0 l=64: 4480
+(b) RS-Code [9,3,7]_8 gehört zu Stufe-B-Klasse(n): [1] von 2
+(c) Wörter mit <= 3 Übereinstimmungen mit jedem RS-Codewort (deep holes, Abstand 6): 0 von 262144 geprüften
+(d) Zerlegungen von U \ X (Klasse 0) in 7 Teilnetze: 1
+(d) Zerlegungen von U \ X (Klasse 1) in 7 Teilnetze: 1
+[Dauer 1.670349638 s]
+
+===== python3 indep.py 9 =====
+(a) geometrische Kandidatenzahlen (duale Bögen) je Spezies:
+q=9 Ebene desarg: |Aut|=84913920, Fahnenbahnen=1, Längen=[910]
+q=9 Ebene hall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene dualhall: |Aut|=311040, Fahnenbahnen=3, Längen=[10, 90, 810]
+q=9 Ebene hughes: |Aut|=33696, Fahnenbahnen=4, Längen=[52, 78, 78, 702]
+q=9: Summe Fahnenbahnen = 11
+q=9: verschiedene kanonische Netz-Codes unter den Vertretern: 11 von 11
+    desarg P=0 l=81: 648
+    hall P=0 l=0: 96
+    hall P=81 l=0: 216
+    hall P=81 l=90: 0
+    dualhall P=0 l=0: 96
+    dualhall P=0 l=81: 216
+    dualhall P=90 l=81: 0
+    hughes P=0 l=3: 54
+    hughes P=3 l=11: 0
+    hughes P=3 l=13: 36
+    hughes P=0 l=16: 0
+(b) RS-Code [10,3,8]_9 gehört zu Stufe-B-Klasse(n): [0] von 1
+(c) Wörter mit <= 3 Übereinstimmungen mit jedem RS-Codewort (deep holes, Abstand 7): 0 von 4782969 geprüften
+(d) Zerlegungen von U \ X (Klasse 0) in 8 Teilnetze: 1
+[Dauer 30.417534647 s]
+
+===== python3 positive_c.py 7 =====
+Klasse 0, punktiert an Spalte 0:
+  Kandidaten: 2058 (benötigt 2058); cand: q=7 k=7 N=343 T=3 found=2058 nodes=14806
+  Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=72030 rows=2058 solutions=1 nodes=2059
+  U: 6 Teilschichten (dlx: cols=12005 rows=2058 solutions=6 nodes=2065); Partitionen: 1 (dlx: cols=2058 rows=6 solutions=1 nodes=7)
+  gefundene (8, 7^4, 5)_7-Codes aus der ersten Vereinigung: 1; alle OA-Stärke 4: True
+q=7: Positivkontrolle Schichtschritt t=4 BESTANDEN
+[Dauer .395948881 s]
+
+===== python3 positive_c.py 8 =====
+Klasse 0, punktiert an Spalte 0:
+  Kandidaten: 0 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=0 nodes=32841
+  gefundene (9, 8^4, 6)_8-Codes aus der ersten Vereinigung: 0; alle OA-Stärke 4: True
+Klasse 0, punktiert an Spalte 1:
+  Kandidaten: 3584 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=3584 nodes=43593
+  Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=250880 rows=3584 solutions=1 nodes=3585
+  U: 7 Teilschichten (dlx: cols=28672 rows=3584 solutions=7 nodes=3592); Partitionen: 1 (dlx: cols=3584 rows=7 solutions=1 nodes=8)
+  gefundene (9, 8^4, 6)_8-Codes aus der ersten Vereinigung: 1; alle OA-Stärke 4: True
+q=8: Positivkontrolle Schichtschritt t=4 BESTANDEN
+[Dauer 2.870141821 s]
+
+===== python3 positive_c.py 9 =====
+Klasse 0, punktiert an Spalte 0:
+  Kandidaten: 5832 (benötigt 5832); cand: q=9 k=9 N=729 T=3 found=5832 nodes=129124
+  Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=734832 rows=5832 solutions=1 nodes=5833
+  U: 8 Teilschichten (dlx: cols=61236 rows=5832 solutions=8 nodes=5841); Partitionen: 1 (dlx: cols=5832 rows=8 solutions=1 nodes=9)
+  gefundene (10, 9^4, 7)_9-Codes aus der ersten Vereinigung: 1; alle OA-Stärke 4: True
+q=9: Positivkontrolle Schichtschritt t=4 BESTANDEN
+[Dauer 14.106123447 s]
+
+===== Brückentest: Kontrollcode CA(6561; 4, 10, 9) gegen beide Verifier =====
+Kontrollcode geschrieben: 6561 Zeilen, k = 10
+88b45613889221fa053995dfc17afb8451e7fe17fd1ab67f07a55c13875f21a6  ctrl.txt
+read 6561 rows x 10 columns over v=9 (t=4, 4 threads)
+checked 210 column sets in 0.00 s (avx2, one-hot lanes)
+VERIFIED: CA(N=6561; t=4, k=10, v=9) - all 210 column sets fully cover all 6561 tuples
+ca_verify Exit 0
+VERIFIED: CA(N=6561; t=4, k=10, v=9) - all 210 column sets cover all 6561 tuples (1377810 total interactions) [elapsed: 0.2297s]
+verify_independent Exit 0
+read 6560 rows x 10 columns over v=9 (t=4, 4 threads)
+checked 210 column sets in 0.00 s (avx2, one-hot lanes)
+ca_verify Negativkontrolle Exit 1 (erwartet 1)
+FAILED (COVERAGE): CA(N=6560; t=4, k=10, v=9) - missing 210/1377810 interactions across 210/210 column sets [elapsed: 0.2056s]
+  gap: cols=(0, 1, 2, 3) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 2, 4) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 2, 5) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 2, 6) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 2, 7) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 2, 8) tuple=(8, 8, 8, 0)
+  gap: cols=(0, 1, 2, 9) tuple=(8, 8, 8, 0)
+  gap: cols=(0, 1, 3, 4) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 3, 5) tuple=(8, 8, 8, 8)
+  gap: cols=(0, 1, 3, 6) tuple=(8, 8, 8, 8)
+verify_independent Negativkontrolle Exit 1 (erwartet != 0)
+
+# Gesamtdauer 69 s
