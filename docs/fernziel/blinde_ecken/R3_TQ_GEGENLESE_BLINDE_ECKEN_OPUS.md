@@ -244,7 +244,7 @@ live_record: intern 293 / 3430 / 49942 (Nr. 219/222/225, B); Kandidaten 294 / 34
 result: 277-280 tragen; keine Rechen-/Beweisluecke; K1-K4 nur Dokumentation/Formulierung
 run_log (letzte 3): TQ-PALETTENNETZE | TQ-FALSIFIKATION-H | TQ-FALSIFIKATION-AFFIN (RUN_LOG laut Auftrag nicht geaendert)
 gate_status: verifiers sha256sum -c 3/3 OK; git diff main -- verifiers/ leer; test_verifiers nicht gelaufen (kein Array)
-files: 52 neu (Bericht; scripts/fernziel/blinde_ecken_gegenlese/: 12 Dateien + 39 Logs) / 0 geaendert / geschuetzte Pfade: leer
+files: 51 neu (Bericht; scripts/fernziel/blinde_ecken_gegenlese/: 11 Dateien + 39 Logs) / 0 geaendert / geschuetzte Pfade: leer
 deviations: THEOREMS/RUN_LOG/STATUS nicht geaendert (Auftrag); q=6 eigene Aufzaehlung k=6,7,8 nicht gelaufen (Zeitlimit; dort nur Dots Kern ohne blind_proves + Audit); test_verifiers nicht gelaufen; Budget ca. 3 h Wand, ca. 6 h CPU
 unverified: Reichweite Nr. 280 nur fuer Preise der Form I-(q-1)A+lam*S (K4), S2-Werte gerechnet q<=9; Literaturabgleich 294/3459/50191 nicht gemacht
 repro: cd scripts/fernziel/blinde_ecken_gegenlese && ./run.sh && ./dot_runs.sh  (ge_enum.c sha256 674d45a7d3252eb292194b10b48328ace3b527225d37ef8f3908b21899b441d0; Logs in SHA256SUMS)
