@@ -965,3 +965,16 @@ Lieferung: [`R3_TQ_GEMEINSAME_ANKERZEUGEN_DOT.md`](R3_TQ_GEMEINSAME_ANKERZEUGEN_
 - **Gelesen:** Äquivalenzkriterium und Kantenzählung in §2, Sekantenlemma in §3. Kein Fehler gesehen. Dot weist selbst darauf hin, dass ein neuer Einzelzeuge nicht dasselbe ist wie ein höheres gemeinsames LP-Optimum. (c) schließt also nur diesen einen Zeugenmechanismus ein, keine Kosten.
 - **Nachgerechnet:** Dots Prüfer läuft unverändert durch: Pilot-Histogramm, Kontrollmodell q = 5/7 (Beitrag 1/20 bzw. 1/14), Sekantentest q = 5 vollständig und q = 7 als Stichprobe (Maximum `r − 1`). Das ist Dots eigenes Programm, keine unabhängige Implementierung.
 - **Einordnung:** Eine Mechanismusanalyse ohne neue Schranke. Dots Abbruchregel (keine weitere lineare Modellvariante) passt zum Stand nach Nachtrag 97. Offen bleibt die Dichte der Zeilen mit `≥ αq` universellen Spalten im echten Fenster auf `q + 2` Spalten, ohne linearen Grundcode.
+
+## Nachtrag 99 – Schichtstabilität ohne Linearität (Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_SCHICHTSTABILITAET_ASTRA.md`](R3_TQ_SCHICHTSTABILITAET_ASTRA.md) (PR #519), Codex/Astra, Stufe medium. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 299 (C): Stabilität einer Schicht über die Projektionen gelöschter Zeilen.** Gegeben ist eine Schicht `S ⊆ [q]^q` mit `Q + c` Zeilen. Man wählt `c` Zeilen `E`, der Rest heißt `T`, und `h_I` ist die Zahl der Lücken von `T` in der Projektion ohne `I`.
+  - (1) `M ≤ τ ≤ c + Σ_I h_I`.
+  - (2) **Zwei Richtungswechsel:** Lücken in `I = ij` werden durch die Fehler `min(h_ik, h_jk)` und durch die Zweiermuster begrenzt, die in `π_I E` vorkommen.
+  - (4) **Stabilitätssatz:** Für zwei Spalten `a, b` sei `B = Σ_i (h_ia + h_ib)`. Gibt es eine Wahl von `E, a, b` mit `B = o(c)` und `Σ p_ij = o(qc)`, so gilt `M ≤ τ = o(qc)` gleichmäßig im K2-Fenster. Hinreichend für die Paarbedingung sind `N₂ = o(c/q)`, `N₃ = o(c)`, `N₄ = o(qc)`.
+  - §3: Ein exaktes Dreieck `ab, ad, bd` reicht für `τ = c`, wenn die Zeilen von `E` Mindestabstand 5 haben. Dasselbe gilt im ganzen Fenster, wenn `a, b` auf `E` konstant sind.
+  - §5: Exakte Schnitte auf einer Steuerachse dürfen beliebig, auch nichtlinear, sein. Dann gilt `τ ≤ c + (q − 1)L`, wobei `L` die Zeilen in Komponenten von `E` der Größe `≥ 2^{q−3}` zählt.
+- **Gelesen und geprüft:** (1) mit Löschargument und Knotenüberdeckung, die Endrechnung `M/(qc) ≤ 2/q + 3η/2` aus (4) und die Paritätsidentität (5). Den Paarungsbeweis von (2) und das Komponentenkriterium habe ich nur gelesen, kein Fehler gesehen.
+- **Einordnung:** Das ist der erste Stabilitätssatz für Schichten **ohne** Linearität. Die offene Frage verschiebt sich damit auf zwei Größen: die gemeinsame Vertreterwahl (`B`) und die Lage der gelöschten Zeilen (`p_ij`), siehe §6. §5 verallgemeinert Nr. 297 auf nichtlineare exakte Schnitte; dafür kommt die Bedingung `L = o(c)` an `E` hinzu. Lemma Z folgt nicht, und es gibt kein Gegenbeispiel.
