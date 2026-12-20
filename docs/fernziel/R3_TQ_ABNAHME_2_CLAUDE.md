@@ -1233,3 +1233,30 @@ Lieferung: [`R3_TQ_GEGENLESE_307_DOT.md`](R3_TQ_GEGENLESE_307_DOT.md) (Upload, `
   2. Kleineres `K` ist kein Ausweg über Nr. 302. Nachgerechnet: Korollar 4 liefert `K = 4C/μ` und `κ = μ²/(8C)` mit `μ < 1/(16t)`. `K < κ²/32` verlangt dann `8192·C³ < μ⁵`, also `C < 2⁻¹¹` schon bei `t = 1`. Lemma Z braucht jedes feste `C`.
   3. Vorschlag: in kleinen `s`-Spalten-Schnitten messen, welcher Anteil der Überschussmasse aus nicht löschbaren Schnitten kommt und ob deren Konflikte beim Überlappen dieselben Zeilen verbrauchen. Das ist feldfrei und braucht kein `P`.
 - **Einordnung:** Die lokale Seite von (St) ist damit belegt: Für festes `c` gilt `M = O(q^{3/2})`. Der Weg über kleines `K` ist geschlossen. Im Fenster selbst fehlt ein Korrekturmultiset, und jedes Gegenbeispiel muss sich relativ zu jedem exakten OA über makroskopische Komponenten ausbreiten. Dafür gibt es derzeit kein Werkzeug.
+
+## Nachtrag 115 – Abnahme der Gegenlese Nr. 306 und K5 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_306_K5_GEMINI.md`](R3_TQ_GEGENLESE_306_K5_GEMINI.md) (PR #543), Gemini 4 Helium, Reasoning high, zweiteilig. Modellwechsel gegeben: Nr. 306 und K5 stammen von Dot (GPT). Prüfer zur Abnahme: [`scripts/fernziel/gegenlese_306_k5/`](../../scripts/fernziel/gegenlese_306_k5/).
+
+- **Nr. 306 trägt**, ohne tragende Lücke. Präzisierungen:
+  - **K1 (betrifft Nachtrag 112):** Die Tests `N_v = O_C(qd)` und `n_uv = O_C(d)` reichen nur für `D_2/q² = O_C(B)`, nicht für `D_3`, `D_4` oder `D_*`.
+  - **K2:** Die Vierschnitt-Faktoren sind ab `q ≥ 4` zu lesen, die Krawtchouk-Schranke für q hinreichend groß (`m ≥ r` ab `q ≥ 8`).
+  - **K3:** Der Umkehrschluss `H_0 = O_C(B/√q)` verlangt die Schranke an `D_4/q⁴` für das Fenster `C + 1` und für jedes Ankerpaar mit der Schwerinzidenz-Untergrenze aus Nr. 302.
+  - **K4:** In Dots Prüfer fehlten einige Einzelprüfungen, Fehler waren keine darin.
+- **Satz 4 aus Nr. 305:** Die Lücke K4 der Originalfassung ist bestätigt. Dots Reparatur **K5 trägt vollständig**.
+  - **Satz 4 (Fassung K5):** Sind die ursprünglich guten Scheiben von `S` gruppenaffin (G), so gilt `C ⊆ S`, `τ = c` und `M ≤ c`.
+  - Hinreichend ist `q ≥ 6` für `c = 1, 2`, `q ≥ 8` für `c = 3` und `q ≥ (c−1)² + 6` für `c ≥ 4`.
+- **Nachgerechnet und gelesen:**
+  - K5 Schritt für Schritt: Synchronisation, Parallelität der Kerne, Faktorisierung über `x_1`, Vergleich zweier Achsen, OA-Eigenschaft von `C`, Anschluss an Satz 3b. Kein Fehler gesehen.
+  - Heliums Zahlen am q = 4-Array über rohe Paarabstände bestätigt (`N_v`, `n_uv`, `n_2`, `H_0`), samt den fehlenden Einzelprüfungen.
+  - Heliums Umformung der Lochbilanz gilt exakt. Die Schwellen sind für `c < 400` geprüft.
+- **Belegart:**
+  - **B:** Nr. 306 (mit K1–K3) und Satz 4 aus Nr. 305 in der Fassung K5.
+  - **B-r:** die q = 4-Kontrolle.
+  - Die Originalfassung von Satz 4 bleibt **C**. Offen bleibt, ob echte Fensterarrays viele Kugellöcher haben.
+- **Teil 2 (Gemini, vermutet):**
+  1. Die Paarbilanz allein gibt für festes `C > 2` nur `H_0 = O_C(qB)`. Zur Schwelle `B/√q` fehlt ein Faktor `q^{3/2}`.
+  2. Dass echte Fensterarrays so wenige Kugellöcher haben, erschiene ohne eine neue globale Kopplung überraschend.
+  3. Für festes `c` hängt die lokale Seite nur noch an nicht-gruppenaffinen Scheiben.
+- **Zusatz zu Nachtrag 114 (kleines `K`):** Aus `H_0 ≥ 0` folgt mit der Lochbilanz `d/Q ≥ 2(q−1)/(q+1+2/q²)`, also `→ 2` (Größenordnung wie Nr. 55–56). Der dort nötige Bereich `C < 2⁻¹¹` ist damit für alle `q ≥ 3` leer.
+- **Einordnung:** Der Weg zur Nabenarmut über `D_*` ist damit praktisch aus. Er bräuchte eine Lochschranke, für die keine Bilanz in Sicht ist. Alle Gegenlesen dieser Runde sind zurück, und beide Voraussetzungen von R′ stehen ohne Werkzeug da. Nächster Schritt ist ein offener Auftrag an Fable.

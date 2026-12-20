@@ -1,0 +1,17 @@
+A: q=4, vorher / nachher
+  N=691 H_0=429 N_v=3264 n_uv=816 n_2=11400 d/Q=27.188
+  N=700 H_0=400 N_v=3309 n_uv=834 n_2=11628 d/Q=27.750
+B: Lochbilanz
+  q=3: d/Q >= 0.9474
+  q=4: d/Q >= 1.1707
+  q=5: d/Q >= 1.3158
+  q=6: d/Q >= 1.4173
+  q=10: d/Q >= 1.6334
+  q=50: d/Q >= 1.9215
+  q=199: d/Q >= 1.9800
+C: Schwellen fuer K5
+  c=2: benutzte Schwelle 6, Box-Ungleichung ab q=5
+  c=3: benutzte Schwelle 8, Box-Ungleichung ab q=8
+  c=4: benutzte Schwelle 15, Box-Ungleichung ab q=14
+  c=5: benutzte Schwelle 22, Box-Ungleichung ab q=21
+ALLES OK
