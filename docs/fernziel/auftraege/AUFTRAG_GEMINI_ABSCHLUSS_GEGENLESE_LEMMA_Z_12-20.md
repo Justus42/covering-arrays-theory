@@ -2,7 +2,7 @@
 
 Antigravity, Gemini 4 Helium, Reasoning high. Datum: 20.12.2026. Repo: github.com/Justus42/covering-arrays-theory, aktueller `main`.
 
-Du liest unabhängig gegen. Nr. 308–310 stammen von Claude (Fable, Opus), Nr. 301, 303, 304 von GPT. Die Linie soll danach geparkt werden. Es geht deshalb um ein sauberes Register, nicht um neue Ansätze.
+Du liest unabhängig gegen. Nr. 308–310 stammen von Claude (Fable, Opus), Nr. 301, 303, 304 von GPT. Es geht um ein sauberes Register, nicht um neue Ansätze.
 
 **Gegenstand, in dieser Reihenfolge:**
 1. **Nr. 310:** Satz, Konstruktion und Beweis in Nachtrag 116 von `docs/fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`. Prüfer: `scripts/fernziel/hebel_abnahme/`. Frage: Beantwortet der Satz die Frage (B-T) aus `docs/fernziel/claude/R3_TQ_LEMMA_Z_HEBEL_FABLE.md` §3.4 wirklich mit Ja, und stimmt die daraus gezogene Bedeutung?
