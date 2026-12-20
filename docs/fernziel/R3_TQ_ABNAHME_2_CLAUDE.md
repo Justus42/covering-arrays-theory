@@ -1342,3 +1342,20 @@ Lieferung: [`R3_DIAGONALE_ZWISCHENBEREICH_DOT.md`](R3_DIAGONALE_ZWISCHENBEREICH_
   - Richtig ist: Auf `q = s + 1`, wo die Rang-Obergrenze gilt, steht die Ordnung `Θ(q^{t−1})` für **alle** `t ≥ (1+ε)q`. Offen bleibt nur die Ecke `t = q + o(q)`.
   - Dort gibt B2 die Leiter `Δ(q+j) ≥ ((j+1)/3)·q^{q+j−2}`, also einen linearen Anstieg in `j`. Lemma Z fragt, ob dieser Anstieg schon bei `j = 0` unbeschränkt ist.
   - Die Anzeigetafel sollte bei der nächsten Überarbeitung angepasst werden.
+## Nachtrag 120 – Methodengrenze für Lemma Z bei vier Spalten (Codex/Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_METHODENGRENZE_ASTRA.md`](R3_TQ_METHODENGRENZE_ASTRA.md), Rechnungen unter [`scripts/fernziel/methodengrenze_tq/`](../../scripts/fernziel/methodengrenze_tq/) (PR #553), Codex/Astra, Stufe medium, Auftrag „Methodengrenze“. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 314 (C): Die Relaxation `L_4` lässt `d = (4 + o(1))·q^{q−2}` zu.**
+  - **Was `L_4` enthält:** symmetrische Wahrscheinlichkeitsgesetze auf ganzzahligen Schnitten mit höchstens vier freien Spalten, jede Realisierung blockierend, mit konsistenten Rändern. Dazu ein Punktgesetz mit Achsenzahlen und Markierungsgraph für die blinden Ecken, die Kq-Bilanz (Nr. 226), die Blindbilanzen (Nr. 277–280), die Teilkern-Ungleichung (Nr. 283) samt Matchingschranken und die Paarbilanz (Nr. 302 Satz 1).
+  - **Zeuge:** eine Mischung aus vier Schnitttypen. O ist ein OA(q²;2,4,q), P das Matching-Paar aus Nr. 171, D eine Doppeltransversale, H die Summe null mod q. Gewichte `a/q²` mit `a = 3 + 12/⌊√q⌋`, Punktmomente über Binomialinversion.
+  - **Folgerung:** Kein Argument, das nur diese lokalen Daten benutzt, kann Lemma Z beweisen. Der bisher beste Faktor `3 + ε` liegt unter der Methodengrenze 4. Ein Beweis muss mindestens fünf Spalten gemeinsam koppeln oder globale Struktur benutzen (Realisierung auf allen `q + 2` Spalten).
+- **Nachgerechnet:** SHA256 3/3 OK. `check.py` und `witness.py` reproduzieren `output.txt` identisch (1,5 s).
+  - Die LPs mit eingeschränkter Spaltenauswahl bei q = 4, 5 liefern zulässige `d/Q ≈ 4,17` bzw. `4,94`. Das sind Oberwerte für das Minimum von `L_4`, keine Optima.
+  - Die rationalen Kontrollen des Zeugen ergeben `d/Q = 8,42` (q = 11), `5,52` (101), `4,51` (1001) und `4,16` (10001), mit langsamer Konvergenz gegen 4.
+  - Unsere echten Untergrenzen (`2,4Q` bei q = 4, `2,7Q` bei q = 5) liegen darunter. Das passt zusammen.
+  - Definition und Typen O, P, D, H in §§1–3 habe ich gelesen. §4 (Markierungsgraph) und §5 (Teilkern, Rundung) sind nur überflogen.
+- **Einordnung, zentral für die Story:**
+  - Das erklärt die Reduktionsspirale seit Nr. 298. Alle unsere Werkzeuge leben in `L_4`, und `L_4` hat eine Lösung der Ordnung `q^{q−2}`.
+  - Zusammen mit Nr. 313 steht die R3/R4-Ecke jetzt scharf da: Die Ordnung `q^{t−1}` gilt ab `t ≥ (1+ε)q`, Lemma Z ab `t = q + ω(1)`. Für `t = q + O(1)` reichen lokale Vier-Spalten-Methoden beweisbar nicht.
+  - **Gegenlese nötig**, durch Opus oder Gemini. Das gilt besonders für die Konsistenz der Ränder zwischen den Typen, für die Momentinversion mit nichtnegativen `p_j` und dafür, dass die Teilkern-Bedingungen (1) im Zeugen erfüllt sind.
