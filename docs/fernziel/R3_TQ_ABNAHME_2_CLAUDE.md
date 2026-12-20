@@ -1129,3 +1129,20 @@ Lieferung: [`R3_TQ_SCHWER_SCHWER_DOT.md`](R3_TQ_SCHWER_SCHWER_DOT.md) (Upload, `
   - Die Arrays liegen nicht im Fenster, die Rechnung testet also nur die Identitäten.
   - Die Transportungleichung (2) habe ich gelesen und kein Fehler gesehen.
 - **Einordnung:** Die Nabenfrage hängt jetzt an zwei messbaren, aber unbewiesenen Größen: der Nahpaarmasse `D_2–D_4` der Doppelbelegungen und dem Trefferanteil `η`. Auch das ist wieder eine Reduktion. Die Linie zur Nabenarmut ruht, bis (St) entschieden ist (Neon läuft). Ist (St) falsch, ist die Nabenfrage für R′ ohnehin gegenstandslos.
+
+## Nachtrag 110 – Kleine Defekte in Ankerschichten (Gemini Neon), 20.12.2026
+
+Lieferung: [`R3_TQ_KLEINE_DEFEKTE_GEMINI.md`](R3_TQ_KLEINE_DEFEKTE_GEMINI.md), Rechnungen unter [`scripts/fernziel/kleine_defekte/`](../../scripts/fernziel/kleine_defekte/) (PR #535), Gemini 4 Neon, Reasoning high. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 305 (C): Schichten mit festem kleinem Überschuss `c ≤ c₀`, q groß.**
+  - **Satz 1 (Schwellen-Dichotomie, feldfrei):** Es gelte `q ≥ c + ⌊log₂ c⌋ + 2`. Dann ist entweder das Korrekturmultiset `P` aus Nr. 287 in `S` enthalten, also `τ = c` und `M ≤ c`. Oder es gilt `M ≥ ⌊q/2⌋`, und zwar `M ≥ (q − u) + C(u,2)` bei `u ≥ 1` leeren Achsen. Einen Zwischenbereich gibt es nicht. `Θ(q²)` Konflikte entstehen nur bei `u ≥ εq`.
+  - **Satz 2a/2b:** Ein Gegenbeispiel reduziert sich auf ein **reines m-fach-Phantom** (`1 ≤ m ≤ c`). Abstieg ist möglich bis `n₀ = max(4, ⌊log₂ c⌋ + 3)` Spalten, über Nr. 299 §5.
+  - **Satz 3a/3b (feldfrei):** Die guten Scheiben eines reinen Phantoms kleben auf keiner Achse zu einem exakten OA zusammen. Gibt es außerhalb der Defektbox ein exaktes OA und gilt `q ≥ (c−1)² + 6`, so ist `S` löschbar. Für `c = 3` ab `q ≥ 8` ersetzt das die Rechnung aus Nr. 291.
+  - **Satz 4, bedingt (G):** Sind die guten Scheiben gruppenaffin (lineare, additive und Translationsebenen-Codes), so gilt `M ≤ τ = c` für jedes feste `c₀` und `q ≥ c₀ + max(5, ⌊log₂ c₀⌋ + 2)`.
+  - **Gegenrichtung:** Für ungerade Primzahlquadrate `q = p² ≥ 9` gibt es nicht-gruppenaffine `(q−1, q^{q−3}, 3)_q`-MDS-Codes. (G) folgt also nicht von selbst.
+  - **Rechnungen:** Für q = 5, c = 2 ist jede Schicht löschbar, mit zwei unabhängigen erschöpfenden Suchen. Für q = 4 gibt es keine 4-spaltigen m-fach-Phantome mit `m ≤ 3`, für q = 5 keine mit `m ≤ 4`. Kontraste bei q = 4, c = 2 mit `M = 4, 5, 6`.
+- **Nachgerechnet:** SHA256 5/5 OK. `run_all.sh` lief in 16 s mit identischer Ausgabe; darin enthalten sind die Positivkontrolle q = 6 (Phantom-Zeuge) und die NONE-Ergebnisse. Den Beweis von Satz 1 (disjunkte Kantenwahl) und den Zählschluss in Satz 3b habe ich gelesen und kein Fehler gesehen. Die Synchronisation in Satz 4 und die Konstruktion der nicht-gruppenaffinen Codes habe ich nur überflogen.
+- **Einordnung:**
+  - Das ist die lokale Seite von (St) für festes `c`. Die Antwort ist eine scharfe Dichotomie, aber noch keine Entscheidung: Offen sind genau reine Mehrfachphantome mit nicht-gruppenaffinen guten Scheiben.
+  - Ob (G) für Primzahl-`q` aus bekannten Sätzen folgt, ist die naheliegende nächste Frage. Nahe vollständige Netze lassen sich nach Bruck vervollständigen; die Linearität hinge dann an der Struktur der Ebenen. Das könnte an ein bekanntes offenes Problem stoßen.
+  - Für (St) im Bereich `c ~ Q/q²` fehlt außerdem die Packungsfrage.
