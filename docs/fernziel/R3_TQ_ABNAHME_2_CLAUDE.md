@@ -1514,3 +1514,16 @@ Lieferung: [`LITERATURWACHE_317_DOT.md`](LITERATURWACHE_317_DOT.md), Upload. Kur
 - **Konsequenz für laufende Aufträge:**
   - Der Opus-Lauf zu `q = 9`, `t = 5, 6, 7` darf weiterlaufen, er ist billig. Neuheit muss dort **vor** jeder Einordnung geprüft werden. Kandidaten sind die Klassifikationen der Kettenmengen bzw. Benz-artigen Geometrien höherer Stärke und die Literatur zu „OA mit Index 1 der Ordnung 9“.
   - Die Gemini-Gegenlese von 317 (PR #568) dient nur noch als Bestätigung der Reproduktion.
+
+## Nachtrag 129 – Gegenlese Nr. 317 (Gemini), 20.12.2026
+
+Lieferung: [`MDS_GEGENLESE_317_GEMINI.md`](MDS_GEGENLESE_317_GEMINI.md), Code unter [`scripts/fernziel/mds_4_11_9_gemini/`](../../scripts/fernziel/mds_4_11_9_gemini/) (PR #568). Gemini 4 Helium, Reasoning high.
+
+- **Urteil: trägt.** K1–K9 sind Präzisierungen am Text und an den Zitaten, keine Lücke.
+- **Gemini hat unabhängig nachgerechnet:**
+  - die vier Ebenen selbst gebaut, die Axiome geprüft, Nicht-Isomorphie und Kollineationsgruppenordnungen ohne nauty bestimmt;
+  - alle 4 × 910 Fahnen gezählt, identisch mit Opus und Claude;
+  - die Eindeutigkeit der 8-Schichten-Zerlegung geprüft;
+  - den Überdeckungsradius 6 bestätigt (Zeuge für Abstand 6, Gegenkontrolle `[9, 3]`).
+- **Nachgeprüft:** SHA 4/4 OK, die Rechnung nicht erneut laufen lassen.
+- **Einordnung nach Nachtrag 128:** Die Reproduktion der bekannten Ergebnisse (Steinke 1992, Dür 1994) ist jetzt mit drei Implementierungen gesichert: Opus, Claude, Gemini. Mehr ist dort nicht zu holen. Nr. 317 bleibt als „bekannt, reproduziert“ geführt, ohne eigene Zeile in THEOREMS.
