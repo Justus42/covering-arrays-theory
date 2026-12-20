@@ -17,10 +17,10 @@ SUMMARY q=4 m=2: NONE total_nodes=1331
 
 === q=4 m=3 (target=19 rows) ===
   root (n2=1,n3=1,m23=2): status=0 nodes=5
-  root (n2=2,n3=1,m23=1): status=0 nodes=1
-  root (n2=2,n3=2,m23=0): status=0 nodes=24
+  root (n2=2,n3=1,m23=1): status=0 nodes=11
+  root (n2=2,n3=2,m23=0): status=0 nodes=32
   root (n2=3,n3=1,m23=0): status=0 nodes=4
-SUMMARY q=4 m=3: NONE total_nodes=34
+SUMMARY q=4 m=3: NONE total_nodes=52
 
 === q=5 m=1 (target=26 rows) ===
   root (n2=0,n3=0,m23=2): status=0 nodes=352059
@@ -40,24 +40,24 @@ SUMMARY q=5 m=2: NONE total_nodes=375172
 
 === q=5 m=3 (target=28 rows) ===
   root (n2=0,n3=0,m23=4): status=0 nodes=5
-  root (n2=1,n3=0,m23=3): status=0 nodes=1
-  root (n2=1,n3=1,m23=2): status=0 nodes=122
+  root (n2=1,n3=0,m23=3): status=0 nodes=17
+  root (n2=1,n3=1,m23=2): status=0 nodes=186
   root (n2=2,n3=0,m23=2): status=0 nodes=7
-  root (n2=2,n3=1,m23=1): status=0 nodes=870
-  root (n2=2,n3=2,m23=0): status=0 nodes=9027
+  root (n2=2,n3=1,m23=1): status=0 nodes=1748
+  root (n2=2,n3=2,m23=0): status=0 nodes=11507
   root (n2=3,n3=0,m23=1): status=0 nodes=5
-  root (n2=3,n3=1,m23=0): status=0 nodes=37
+  root (n2=3,n3=1,m23=0): status=0 nodes=885
   root (n2=4,n3=0,m23=0): status=0 nodes=5
-SUMMARY q=5 m=3: NONE total_nodes=10079
+SUMMARY q=5 m=3: NONE total_nodes=14365
 
 === q=5 m=4 (target=29 rows) ===
   root (n2=1,n3=1,m23=3): status=0 nodes=6
-  root (n2=2,n3=1,m23=2): status=0 nodes=1
-  root (n2=2,n3=2,m23=1): status=0 nodes=22444
-  root (n2=3,n3=1,m23=1): status=0 nodes=1
-  root (n2=3,n3=2,m23=0): status=0 nodes=17039
+  root (n2=2,n3=1,m23=2): status=0 nodes=19
+  root (n2=2,n3=2,m23=1): status=0 nodes=35622
+  root (n2=3,n3=1,m23=1): status=0 nodes=7
+  root (n2=3,n3=2,m23=0): status=0 nodes=68970
   root (n2=4,n3=1,m23=0): status=0 nodes=5
-SUMMARY q=5 m=4: NONE total_nodes=39496
+SUMMARY q=5 m=4: NONE total_nodes=104629
 
 === q=6 m=1 (target=37 rows) ===
   root (n2=0,n3=0,m23=2): status=1 nodes=552104

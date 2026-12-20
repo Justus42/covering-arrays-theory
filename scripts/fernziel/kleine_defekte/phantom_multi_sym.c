@@ -98,7 +98,7 @@ static int dfs(int depth, int target) {
             int r = cell_sup[c][i];
             if (row_valid(r)) {
                 cands[cnt++] = r;
-                if (cnt > best_cnt) break;
+                if (cnt > best_cnt && cnt >= need) break;
             }
         }
         if (cnt < need) return 0;
