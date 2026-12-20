@@ -1,0 +1,5 @@
+GE ax=0 q=4 k=1 Smax=-1 lb=2 part=0/1 leaves=92 full=92 red=92 under=92 prune=0 viol=0 min=3 minS=10 sig=5/eda17572b341cb27 eqS0=0 wit(I,A,B,S)=5,7,12,10 planes 2100 1 40 80
+GE ax=0 q=4 k=2 Smax=-1 lb=2 part=0/1 leaves=3543 full=3543 red=3543 under=3543 prune=0 viol=0 min=0 minS=0 sig=82/d4a4f65d25b52b16 eqS0=12 eqIAB=8/2/10(gemischt) wit(I,A,B,S)=8,2,10,0 planes 4210 1 2 8
+GE ax=0 q=4 k=3 Smax=-1 lb=2 part=0/1 leaves=31278 full=31278 red=31278 under=31278 prune=0 viol=0 min=9 minS=0 sig=732/1e43231f205369a1 eqS0=8 eqIAB=12/0/12 wit(I,A,B,S)=12,0,12,0 planes 8421 2 4 8
+GE ax=0 q=4 k=4 Smax=-1 lb=2 part=0/1 leaves=341379 full=341379 red=341379 under=341379 prune=0 viol=0 min=22 minS=11 sig=4549/f7e743979bc647a9 eqS0=0 wit(I,A,B,S)=0,0,0,13 planes e110 1 1000 1000
+GE ax=0 q=4 k=5 Smax=-1 lb=2 part=0/1 leaves=2579338 full=2579338 red=2579338 under=2579338 prune=0 viol=0 min=19 minS=12 sig=17743/f4120ee9e509b991 eqS0=0 wit(I,A,B,S)=0,0,0,12 planes e111 1000 1000 1000

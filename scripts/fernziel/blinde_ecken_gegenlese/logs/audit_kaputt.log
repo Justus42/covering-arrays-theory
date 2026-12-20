@@ -1,0 +1,2 @@
+AUDIT k=3 audited=998996 unsound=996198 wouldprune=998996 wouldprune_under=456053 min(v-LB)=-2100
+AUDIT k=4 audited=2003190 unsound=1967931 wouldprune=2003181 wouldprune_under=1250542 min(v-LB)=-1830

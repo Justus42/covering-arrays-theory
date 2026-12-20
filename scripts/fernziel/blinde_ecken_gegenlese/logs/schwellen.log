@@ -1,0 +1,49 @@
+== Partitionsschranke M(k) und groesstes offenes S je k ==
+q=4 k= 1 M(k)=  9 offen bis S=13
+q=4 k= 2 M(k)= 24 offen bis S=36
+q=4 k= 3 M(k)= 36 offen bis S=55
+q=4 k= 4 M(k)= 48 offen bis S=34
+q=4 k= 5 M(k)= 39 offen bis S=9
+q=4 k= 6 M(k)= 36 offen bis S=None
+q=4 k= 7 M(k)= 36 offen bis S=None
+q=4 k= 8 M(k)= 36 offen bis S=None
+q=5 k= 1 M(k)= 12 offen bis S=90
+q=5 k= 2 M(k)= 30 offen bis S=221
+q=5 k= 3 M(k)= 54 offen bis S=391
+q=5 k= 4 M(k)= 84 offen bis S=602
+q=5 k= 5 M(k)=120 offen bis S=509
+q=5 k= 6 M(k)=120 offen bis S=392
+q=5 k= 7 M(k)=111 offen bis S=275
+q=5 k= 8 M(k)=108 offen bis S=158
+q=5 k= 9 M(k)=108 offen bis S=None
+q=5 k=10 M(k)=108 offen bis S=None
+q=5 k=11 M(k)=108 offen bis S=None
+q=6 k= 1 M(k)= 15 offen bis S=98
+q=6 k= 2 M(k)= 36 offen bis S=229
+q=6 k= 3 M(k)= 63 offen bis S=394
+q=6 k= 4 M(k)= 96 offen bis S=593
+q=6 k= 5 M(k)=135 offen bis S=538
+q=6 k= 6 M(k)=180 offen bis S=480
+q=6 k= 7 M(k)=192 offen bis S=422
+q=6 k= 8 M(k)=198 offen bis S=364
+q=6 k= 9 M(k)=198 offen bis S=306
+q=6 k=10 M(k)=210 offen bis S=248
+q=6 k=11 M(k)=225 offen bis S=190
+q=6 k=12 M(k)=240 offen bis S=None
+q=6 k=13 M(k)=240 offen bis S=None
+q=6 Multiplikator 3/5 fuer k=2,3: [(2, 36, 344), (3, 63, 592)]
+q=6 k=1: (a) mit S>=168: True
+q=6 k=9: (b) bei S=327: True  erste durch (b) bewiesene S: 307
+q=4: ab k=6 direkt: True;  kleinere k, die schon direkt gingen: []
+q=5: ab k=9 direkt: True;  kleinere k, die schon direkt gingen: []
+q=6: ab k=12 direkt: True;  kleinere k, die schon direkt gingen: []
+
+== Globale Endrechnungen ==
+q=4: Kapazitaet 60, lam*K=40, mu=60, (c*C(n,3))=20 -> d>=38, N>=294;  d-1 widerspricht: True
+q=5: Kapazitaet 35, lam*K=63, mu=63, (c*C(n,3))=665/3 -> d>=334, N>=3459;  d-1 widerspricht: True
+q=6: Kapazitaet 56, lam*K=756/5, mu=756/5, (c*C(n,3))=756 -> d>=3535, N>=50191;  d-1 widerspricht: True
+Zwischenstufe q=5: d>=322, N>=3447
+Zwischenstufe q=6: d>=3508, N>=50164
+(Kq) q=4: d>=37, N>=293
+(Kq) q=5: d>=305, N>=3430
+(Kq) q=6: d>=3286, N>=49942

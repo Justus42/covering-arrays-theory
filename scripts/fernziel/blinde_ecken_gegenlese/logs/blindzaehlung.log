@@ -1,0 +1,26 @@
+== 2. Zeugen ==
+q=4 k=1 Minimum (ge_enum): {'k': 1, 'Z': 6, 'r': 0, 'T': 0, 'V1': 33, 'B': 12, 'A': 7, 'I': 5, 'S': 10}  OK
+q=4 k=2 Gleichheit (ge_enum): {'k': 2, 'Z': 8, 'r': 0, 'T': 0, 'V1': 22, 'B': 10, 'A': 2, 'I': 8, 'S': 0}  OK
+q=5 k=3 Dots Zeuge: {'k': 3, 'Z': 15, 'r': 0, 'T': 0, 'V1': 36, 'B': 29, 'A': 2, 'I': 27, 'S': 0}  OK
+q=5 k=3 Gleichheit (ge_enum): {'k': 3, 'Z': 15, 'r': 0, 'T': 0, 'V1': 36, 'B': 29, 'A': 2, 'I': 27, 'S': 0}  OK
+q=5 k=1 Minimum (ge_enum): {'k': 1, 'Z': 9, 'r': 0, 'T': 0, 'V1': 60, 'B': 27, 'A': 12, 'I': 13, 'S': 84}  OK
+q=6 k=4 S2 (K6 4.4): {'k': 4, 'Z': 24, 'r': 0, 'T': 0, 'V1': 54, 'B': 66, 'A': 2, 'I': 64, 'S': 0}  OK
+
+== 3. S2-Familie (Nr. 280) ==
+q=4: k=2 S=0 B=10 A=2 I=8  (B-qA)/k=1.000 [(q-2)^2-2-2/(q-2)=1.000]  (I-(q-1)A)/k=1.000  C(n,3)=20  Bilanzkoeffizient D_q=41  c/D_q=0.0244
+q=5: k=3 S=0 B=29 A=2 I=27  (B-qA)/k=6.333 [(q-2)^2-2-2/(q-2)=6.333]  (I-(q-1)A)/k=6.333  C(n,3)=35  Bilanzkoeffizient D_q=76  c/D_q=0.0833
+q=6: k=4 S=0 B=66 A=2 I=64  (B-qA)/k=13.500 [(q-2)^2-2-2/(q-2)=13.500]  (I-(q-1)A)/k=13.500  C(n,3)=56  Bilanzkoeffizient D_q=127  c/D_q=0.1063
+q=7: k=5 S=0 B=127 A=2 I=125  (B-qA)/k=22.600 [(q-2)^2-2-2/(q-2)=22.600]  (I-(q-1)A)/k=22.600  C(n,3)=84  Bilanzkoeffizient D_q=197  c/D_q=0.1147
+q=8: k=6 S=0 B=218 A=2 I=216  (B-qA)/k=33.667 [(q-2)^2-2-2/(q-2)=33.667]  (I-(q-1)A)/k=33.667  C(n,3)=120  Bilanzkoeffizient D_q=289  c/D_q=0.1165
+q=9: k=7 S=0 B=345 A=2 I=343  (B-qA)/k=46.714 [(q-2)^2-2-2/(q-2)=46.714]  (I-(q-1)A)/k=46.714  C(n,3)=165  Bilanzkoeffizient D_q=406  c/D_q=0.1151
+
+== 4. Sternmodell um den Ursprung (q+2 Spalten) ==
+q=4: Zeilen=50  Achsen durch 0 leer: True  blinde Flaechen durch 0: 15/15  Dreischnitte durch 0 lochfrei: True, Groessen [7] (q+3=7)
+q=5: Zeilen=112  Achsen durch 0 leer: True  blinde Flaechen durch 0: 21/21  Dreischnitte durch 0 lochfrei: True, Groessen [8] (q+3=8)
+q=6: Zeilen=224  Achsen durch 0 leer: True  blinde Flaechen durch 0: 28/28  Dreischnitte durch 0 lochfrei: True, Groessen [9] (q+3=9)
+
+== 5. Globale Identitaeten an echten Arrays ==
+scripts/fernziel/nachopt464/out/CA_328_4_6_4_start_c0.txt: N=328 d=72 H0=249 (davon mit Kanten 24)  sumB=3168 = q*sum e=3168; sumA=1056 = sum t e=1056; sumI=2112 = sum F=2112; sum k=1440 = C(n,3)d=1440; F-Schranken verletzt 0/0; min lokaler Preis=0; sum S=7780  -> OK
+scripts/fernziel/nachopt464/out/CA_328_4_6_4_start_c0.txt + Zusatzzeilen (s=0..2, Duplikate entfallen): N=330 d=74 H0=247 (davon mit Kanten 38)  sumB=3568 = q*sum e=3568; sumA=1166 = sum t e=1166; sumI=2382 = sum F=2382; sum k=1480 = C(n,3)d=1480; F-Schranken verletzt 0/0; min lokaler Preis=0; sum S=8480  -> OK
+results/phase7/CA_4250_5_7_5.txt: N=4250 d=1125 H0=0 (davon mit Kanten 0)  sumB=663125 = q*sum e=663125; sumA=233250 = sum t e=233250; sumI=332375 = sum F=332375; sum k=39375 = C(n,3)d=39375; F-Schranken verletzt 0/0; min lokaler Preis=0; sum S=2790000  -> OK
+results/phase7/CA_4250_5_7_5.txt + Zusatzzeilen (s=0..2, Duplikate entfallen): N=4252 d=1127 H0=0 (davon mit Kanten 0)  sumB=663920 = q*sum e=663920; sumA=233469 = sum t e=233469; sumI=332872 = sum F=332872; sum k=39445 = C(n,3)d=39445; F-Schranken verletzt 0/0; min lokaler Preis=0; sum S=2797860  -> OK
