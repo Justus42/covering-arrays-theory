@@ -1,0 +1,25 @@
+=== PART A: Concrete q=5 layers (Satz 1 & Satz 2 verification) ===
+  1_star          : |S|=129, c= 4, M= 5 (=|A|), E_F[sum M_4]=5.0>=3.0, dir_sum= 80<= 80, k_sum= 30, ov= 10, comps(|R|,|A|,c_l,radR,radZ)=[(1, 5, 4, 0, 1)]
+  2_stars_d3      : |S|=133, c= 8, M=10 (=|A|), E_F[sum M_4]=10.0>=6.0, dir_sum=158<=160, k_sum= 58, ov= 22, comps(|R|,|A|,c_l,radR,radZ)=[(2, 10, 8, 3, 4)]
+  5_stars_cluster : |S|=145, c=20, M=25 (=|A|), E_F[sum M_4]=23.8>=15.0, dir_sum=385<=400, k_sum=135, ov= 65, comps(|R|,|A|,c_l,radR,radZ)=[(5, 25, 20, 3, 4)]
+  10_stars_cluster: |S|=165, c=40, M=50 (=|A|), E_F[sum M_4]=46.2>=30.0, dir_sum=735<=800, k_sum=250, ov=150, comps(|R|,|A|,c_l,radR,radZ)=[(10, 50, 40, 3, 4)]
+
+=== PART B: Ball-Radius Theorem (Satz 2b) exact root & finite-q constants ===
+  alpha* = 0.4174777922 (residual = 3.33e-16)
+  alpha=1/4 (lam=1.5): q=16:C<=5.333, q=20:C<=4.086, q=50:C<=2.482, q=100:C<=2.491, q=1000:C<=2.464
+  alpha=1/3 (lam=2.0): q=40:C<=8.667, q=50:C<=6.447, q=100:C<=5.562, q=500:C<=4.639, q=1000:C<=4.587
+  alpha=2/5 (lam=1.9): q=200:C<=33.553, q=300:C<=25.938, q=500:C<=23.471, q=1000:C<=23.093
+
+=== PART C: Satz 3 & Satz 4b verification (q=4 c=2 witnesses & R_II bounds) ===
+  q=4 c=2 (d_H=3, p2=(0, 1, 1, 1)): M=4, tau=4, (q-1)*c=6, dist1_edges=0, dist2_edges=12, eqs(1)-(3)=OK
+  q=4 c=2 (d_H=4, p2=(1, 1, 1, 1)): M=6, tau=6, (q-1)*c=6, dist1_edges=0, dist2_edges=12, eqs(1)-(3)=OK
+  R_II(p) coefficient bounds (<= 2q d1 + 2q d2 + 4 d3) and quad min >= -1/3: verified for all 5 <= q <= 1000
+
+=== PART D: Candidate overlapping constructions (negative checks) ===
+  2-coset F_3: D= 3, exact sigma_2=0.000000 (C(q-1,2)-1=0), gap=3.000000 == q
+  2-coset F_5: D=10, exact sigma_2=5.000000 (C(q-1,2)-1=5), gap=5.000000 == q
+  2-coset F_7: D=21, exact sigma_2=14.000000 (C(q-1,2)-1=14), gap=7.000000 == q
+  2-coset F_4: D= 6, exact sigma_2=2.000000 (C(q-1,2)-1=2), gap=4.000000 == q
+  Corank-4 q=5 delta=2 (2-row swap |W|=27): 2/152 fifth directions v5 in PG(3,5) covered: [((1, 0, 0, 2), 4, 4), ((1, 0, 0, 3), 4, 4)] (lifted M(S)=20=2c at c=10)
+
+ALL CHECKS PASSED.
