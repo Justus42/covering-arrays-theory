@@ -1376,3 +1376,37 @@ Lieferung: [`R3_TQ_GEGENLESE_311_314_GEMINI.md`](R3_TQ_GEGENLESE_311_314_GEMINI.
   1. In einer Relaxation `L_5` stößt der konkrete Zeuge aus Nr. 314 auf ein Realisierungshindernis. Eine P-Scheibe erzwingt volle 2-Flächen in allen `4q` orthogonalen Viererschnitten, und das verträgt sich nicht mit dem Typenträger. Ein allgemeines `L_5` ist damit aber nicht ausgeschlossen.
   2. Die naheliegendste Kopplung für `L_5`: volle 2-Flächen orthogonal koppeln und dazu konsistente Teilkern-Konflikte auf vier alten Spalten.
   3. Feste Relaxationen `L_r` verschieben vermutlich nur die Konstante. Für Lemma Z braucht es wachsende Tiefe oder globale Projektion wie in Nr. 312 §2.
+
+## Nachtrag 122 – Die Ecke bei Stärke q: Faktor 4 und Parität (Codex/Astra), 20.12.2026
+
+Lieferung: [`R3_TQ_ECKE_ASTRA.md`](R3_TQ_ECKE_ASTRA.md), Rechnungen unter [`scripts/fernziel/ecke_tq/`](../../scripts/fernziel/ecke_tq/) (PR #558). Codex/Astra, offener Auftrag „Ecke“. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 315 (C): `Δ(t, t+2, q) ≥ (4 − o(1))(t−q+1)·q^{t−2}` für `q ≤ t = q + o(q)`, alle Arrays.**
+  - Gewichtung K3′ (Fable) auf besetzten Geraden. Eine Buchung wird in einen Dreierschnitt nur kopiert, wenn beide Querflächen einfach belegt sind. Der Verlust ist durch `8(q−1)R` beschränkt, gezählt über die mehrfach belegten Flächen durch eine gemeinsame Gerade. Diese Kopplung läuft über alle Spalten.
+  - Der Vorfaktor an der Ecke steigt von 3,0108 (Satz O) auf 4. Das ist **genau die Grenze von `L_4`** (Nr. 314). Kein Widerspruch: Das Argument liegt nicht in `L_4`, kommt aber auch nicht über 4 hinaus.
+  - §5 zeigt zwei Muster, bei denen `W_C/(qk)` gegen 3/2 geht. Allein im Hauptterm von (5) lässt sich also nicht uniform verbessern.
+- **Nr. 316 (C): `Δ(q−1, q+2, q) ≥ (2 − o(1))·q^{q−3}` für ungerades `q`.**
+  - Ein Wort im Abstand ≥ 2 erzeugt einen Spaltengraph auf `q + 2` Knoten. Bei ungerader Knotenzahl können nicht alle Grade 1 sein.
+  - Das verdoppelt R2-K und schlägt die Paritäts-Methodengrenze aus FERNZIEL §R2 (dort `1 − 5/q`). Es ist eine quantitative Fassung von Bespalov.
+  - Für Zweierpotenzen ist `Δ = 0` (Hyperoval, klassisch).
+- **Nachgerechnet:** SHA256 2/2 OK. `check.py` reproduziert `output.txt` identisch. Normierte Formelwerte bei `q = 100001`: 2,000 (`q−1`), 3,999 (`q`), 7,998 (`q+1`). §§1–2 und §4 habe ich gelesen, §3 (Optimierung des Nenners) nur überflogen.
+- **Einordnung:**
+  - Die Ecke ist jetzt beidseitig quantifiziert: Faktor 2 bei `t = q−1`, Faktor 4 bei `t = q`.
+  - Lemma Z (unbeschränkter Faktor) bleibt offen. Für einen Faktor über 4 hinaus braucht es nachweislich neue Struktur.
+- **Gegenlese nötig**, gebündelt mit diesem Abschnitt, durch Gemini (anderes Modell als Astra). Schwerpunkte:
+  - Ungleichung (3), insbesondere die Doppelzählung der Verluste über beide Achsen;
+  - die Klassifikation in §2;
+  - die Punktierung in §4 (`d_i ≤ d`, Grad gleich `D_i`).
+
+## Nachtrag 123 – Lageanalyse nichtlineare MDS-Vermutung, 20.12.2026
+
+Eingänge:
+- Gemini Deep Research, abgelegt als [`GEMINI_MDS_LAGE_2026-12-20.pdf`](GEMINI_MDS_LAGE_2026-12-20.pdf);
+- Opus-Inventar [`MDS_INVENTAR_OPUS.md`](MDS_INVENTAR_OPUS.md) (PR #557), 57 Funde, keine neue Mathematik.
+
+Zusammenführung: [`MDS_LAGE_CLAUDE.md`](MDS_LAGE_CLAUDE.md) (C).
+
+- Kleinster offener Fall außen ist `(4, 11, 9)`. Damit ist schon `CAN(4, 11, 9) ≥ 6562` offen. Delsartes LP ist dort blind, die Gewichtsverteilung habe ich nachgerechnet.
+- Neuheitskandidat: Nr. 305 §7.2. Laut GDR ist keine allgemeine Konstruktion nicht-gruppenaffiner `(q−1, q^{q−3}, 3)_q`-Codes für ungerade `q = p²` bekannt. Vor einer Verwendung ist eine Literaturwache nötig.
+- Story: Unsere Linien sind Stabilitätsfassungen an den bewiesenen Rändern der Vermutung (`t = 3`, `t = q−1`, `t ≥ q`). Laut GDR sind CA-Exzessschranken für `t ≥ 3`, `k = q + 2` jenseits von `Δ ≥ 1` nicht bekannt.
+- Die Linearbrüche 2026 von Fan (2610.03740) und Chen–Huang (2610.28208) habe ich per Websuche bestätigt. Kumar (Palomar) und Chen–Huang–Zhang (2612.20692) sind nicht geprüft.

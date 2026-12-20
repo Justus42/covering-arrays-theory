@@ -1,0 +1,21 @@
+Binary four-cubes checked: 27535
+Additional q, n, runs: 3 5 20
+Additional q, n, runs: 4 6 3
+Additional q, n, runs: 5 5 3
+Two types q, retained: 3 0 12
+Two types q, retained: 5 6 48
+Two types q, retained: 7 18 108
+Two types q, retained: 9 36 192
+Two types q, retained: 15 126 588
+Two types q, retained: 31 630 2700
+Puncturing q, N, far, sum of deviations: 3 17 91 825
+Puncturing q, N, far, sum of deviations: 5 2091 33567 822560
+q, normalized bounds for q-1 (odd), q, q+1 and 2q-2
+5 0.213732 0.518403 0.883652 0.265340
+7 0.343625 0.771943 1.347079 0.362329
+11 0.566016 1.200072 2.160393 0.496502
+51 1.407231 2.827245 5.469894 0.838510
+101 1.659332 3.322948 6.526784 0.912701
+1001 1.960682 3.921423 7.827345 0.990583
+10001 1.996007 3.992014 7.982434 0.999051
+100001 1.999600 3.999200 7.998240 0.999905
