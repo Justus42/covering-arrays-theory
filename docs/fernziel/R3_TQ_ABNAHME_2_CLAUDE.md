@@ -1423,3 +1423,22 @@ Lieferung: [`LITERATURWACHE_305_DOT.md`](LITERATURWACHE_305_DOT.md), Upload. 13 
 - **Formulierungsvorschlag für die Einreichung:** Dots §4 übernehmen. Die Neuheit an Längenbereich und starke Äquivalenz (unabhängige Symbolumbenennungen, keine Nebenklasse eines Gruppencodes) binden. Nicht schreiben „erste nichtlineare MDS-Codes“.
 - **Geprüft:** nur die Plausibilität der Abgrenzung, keine Quelle nachgelesen. Die Herleitung für `n ≤ p+1` ist nicht Teil unseres Satzes und muss nicht gegengelesen werden.
 - **Einordnung:** Nr. 305 §7.2 ist ein kleiner eigenständiger Baustein für die Einreichung, etwa als Bemerkung oder Anhang. Er konstruiert kein Phantom und berührt Lemma Z nicht. [`MDS_LAGE_CLAUDE.md`](MDS_LAGE_CLAUDE.md) §2 ist entsprechend ergänzt.
+
+## Nachtrag 125 – Abnahme der Gegenlese Nr. 315/316 (Gemini), 20.12.2026
+
+Lieferung: [`R3_TQ_GEGENLESE_315_316_GEMINI.md`](R3_TQ_GEGENLESE_315_316_GEMINI.md) (PR #560), Gemini 4 Helium, Reasoning high.
+
+- **Urteil: beide tragen, ohne Lücke und ohne Fehler.** K1–K6 sind Präzisierungen:
+  - K1: Voraussetzung `n ≥ 2`; die ungekürzte Fassung von (1) in §1 ausschreiben.
+  - K2: Vereinigungsschranke und Summenvertauschung in (3) explizit machen.
+  - K3: Die Punkte aus `G ∪ R` liegen auf verschiedenen Geraden, und `2/D(w) ≤ 1`.
+  - K4: `t = 2q−2` ist nur asymptotisch optimal.
+  - K5: In §4 `q ≥ 3` und das Löschen doppelter Zeilen ausdrücklich nennen.
+  - K6: Begründungen in §5.
+- **Gemini hat reproduziert:** SHA 2/2, `check.py` bytegleich.
+- **Nr. 315 und 316 → B**, Rechnungen B-r. In THEOREMS, FERNZIEL und STATUS eingetragen.
+- **Teil 2:**
+  1. Die Paritätsidee greift weder bei `t = q` noch bei `t = q−2` direkt. Bei `t = q` ist der Spaltengraph vollständig, bei `t = q−2` kippt der Hauptterm.
+  2. Die Zweiteilung aus §5 vererbt sich vermutlich auf fast extremale R2-Arrays.
+  3. Aus (6) folgt direkt: Die Schwelle für `Δ(t, t+2, q) ≥ ½q^{t−1}` sinkt asymptotisch von `a ≈ 1,822` (Nr. 313) auf `a = 4 − 2√2 ≈ 1,172`. Nachgerechnet: `4(a−1)/a² = 1/2` ⇔ `a² − 8a + 8 = 0`. Das ist eine Folgerung aus Nr. 315 ohne explizite Schranke an `q`, als Notiz ausreichend.
+- **Story-Folge:** Die Ecke ist jetzt belegt quantifiziert, mit Faktor 2 bei `t = q−1` (ungerade `q`) und Faktor 4 bei `t = q`. Methoden mit vier Spalten kommen nachweislich nicht weiter (Nr. 314).
