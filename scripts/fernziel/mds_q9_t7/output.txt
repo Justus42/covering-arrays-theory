@@ -1,0 +1,474 @@
+# mds_q9_t7, Lauf vom 21.12.2026 (UTC 03:00-05:15), Branch claude/mds-q9-t7, Basis c556932
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads, 15 GB; Nauty&Traces version 2.8081 (64 bits)
+# EW-Daten: 8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599  data/maxMOLS9.5.txt 0128ba744c2b6a9f48429baeba41d3b0ac1f03ee76cef0bbab7d4c83e197532e  data/maxMOLS9.4.txt 
+# Zusammengesetzt aus den Protokollen der Einzelschritte in der Reihenfolge von run_all.sh (die Schritte liefen einzeln,
+# teils parallel; Zwischenergebnisse je Spezies/Klasse in work_q9_m4/, nicht im Repo). Laufzeiten je Abschnitt in Klammern.
+
+===== 1. chain7.py: t = 5, 6 bei q = 7, 8, 9 mit cand2/dlx2/color2 (1 Prozess; zusammen < 1 min) =====
+cat: /tmp/claude-0/s/895623486386/ctrl.log: No such file or directory
+
+===== 1b. compare_old.py gegen mds_q9_rest =====
+q=7 m=2 t=2: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 2
+q=7 m=2 t=3: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 1
+q=7 m=2 t=4: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 0
+q=7 m=2 t=5: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=7 m=2: Vergleich alt/neu BESTANDEN
+q=8 m=2 t=2: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 10
+q=8 m=2 t=3: Klassen alt 2, neu 2, gleich True; L_X gleich True; Summe L_X 1
+q=8 m=2 t=4: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 0
+q=8 m=2 t=5: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=8 m=2: Vergleich alt/neu BESTANDEN
+q=9 m=2 t=2: Klassen alt 15, neu 15, gleich True; L_X gleich True; Summe L_X 2
+q=9 m=2 t=3: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 1
+q=9 m=2 t=4: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 0
+q=9 m=2 t=5: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=9 m=2: Vergleich alt/neu BESTANDEN
+q=7 m=3 t=2: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 7
+q=7 m=3 t=3: Klassen alt 3, neu 3, gleich True; L_X gleich True; Summe L_X 2
+q=7 m=3 t=4: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 1
+q=7 m=3 t=5: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 0
+q=7 m=3 t=6: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=7 m=3: Vergleich alt/neu BESTANDEN
+q=8 m=3 t=2: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 10
+q=8 m=3 t=3: Klassen alt 2, neu 2, gleich True; L_X gleich True; Summe L_X 2
+q=8 m=3 t=4: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 1
+q=8 m=3 t=5: Klassen alt 1, neu 1, gleich True; L_X gleich True; Summe L_X 0
+q=8 m=3 t=6: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=8 m=3: Vergleich alt/neu BESTANDEN
+q=9 m=3 t=2: Klassen alt 56, neu 56, gleich True; L_X gleich True; Summe L_X 23
+q=9 m=3 t=3: Klassen alt 5, neu 5, gleich True; L_X gleich True; Summe L_X 6
+q=9 m=3 t=4: Klassen alt 3, neu 3, gleich True; L_X gleich True; Summe L_X 3
+q=9 m=3 t=5: Klassen alt 3, neu 3, gleich True; L_X gleich True; Summe L_X 0
+q=9 m=3 t=6: Klassen alt 0, neu 0, gleich True; L_X gleich True; Summe L_X 0
+q=9 m=3: Vergleich alt/neu BESTANDEN
+
+===== 2. species4.py =====
+4-MOLS(9): nicht maximal 74, maximal 22, zusammen 96; davon einbettbar 27 (aus den Ebenen: 27)
+Kandidatenzahlen (benötigt 648): min 17010 max 23328 Summe 1770378 unter 648: 0
+
+===== 2b. lin7.py (wenige Minuten) =====
+cat: /tmp/claude-0/s/895623486386/lin7.log: No such file or directory
+
+===== 3. estimate.py 1000 (Knuth-Schätzer, ≈ 3 min) =====
+0 desarg:0:81-82-83/-0: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1447278 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.5 s]
+1 desarg:0:81-82-83/-6: Kandidaten 23328; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=113067842 (Pfade 1000); dlx2: cols=12960 rows=23328 solutions=0 nodes=0 [2.1 s]
+2 hall:0:0-9-18/-0: Kandidaten 18480; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1001298 (Pfade 1000); dlx2: cols=12960 rows=18480 solutions=0 nodes=0 [1.5 s]
+3 hall:0:0-9-18/-6: Kandidaten 19728; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=5859155 (Pfade 1000); dlx2: cols=12960 rows=19728 solutions=0 nodes=0 [1.8 s]
+4 hall:0:0-9-27/-1: Kandidaten 19360; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3733372 (Pfade 1000); dlx2: cols=12960 rows=19360 solutions=0 nodes=0 [1.7 s]
+5 hall:0:0-9-27/-6: Kandidaten 18736; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3396510 (Pfade 1000); dlx2: cols=12960 rows=18736 solutions=0 nodes=0 [1.6 s]
+6 hall:90:81-82-83/-0: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2174684 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.6 s]
+7 hall:90:81-82-84/-1: Kandidaten 19440; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=10276905 (Pfade 1000); dlx2: cols=12960 rows=19440 solutions=0 nodes=0 [1.7 s]
+8 dualhall:0:0-9-18/-0: Kandidaten 18704; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1883147 (Pfade 1000); dlx2: cols=12960 rows=18704 solutions=0 nodes=0 [1.7 s]
+9 dualhall:0:0-9-18/-6: Kandidaten 19680; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=5610119 (Pfade 1000); dlx2: cols=12960 rows=19680 solutions=0 nodes=0 [1.6 s]
+10 dualhall:0:0-9-27/-1: Kandidaten 19008; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2500881 (Pfade 1000); dlx2: cols=12960 rows=19008 solutions=0 nodes=0 [1.6 s]
+11 dualhall:81:0-1-2/-0: Kandidaten 17928; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1946725 (Pfade 1000); dlx2: cols=12960 rows=17928 solutions=0 nodes=0 [1.4 s]
+12 dualhall:81:0-1-2/-6: Kandidaten 20736; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=22021742 (Pfade 1000); dlx2: cols=12960 rows=20736 solutions=0 nodes=0 [2.0 s]
+13 dualhall:81:0-1-3/-1: Kandidaten 20160; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=12990531 (Pfade 1000); dlx2: cols=12960 rows=20160 solutions=0 nodes=0 [1.7 s]
+14 dualhall:81:0-1-3/-6: Kandidaten 18504; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2325714 (Pfade 1000); dlx2: cols=12960 rows=18504 solutions=0 nodes=0 [1.5 s]
+15 hughes:0:2-10-18/-0: Kandidaten 18360; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1490335 (Pfade 1000); dlx2: cols=12960 rows=18360 solutions=0 nodes=0 [1.6 s]
+16 hughes:0:2-10-35/-1: Kandidaten 19476; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=4300680 (Pfade 1000); dlx2: cols=12960 rows=19476 solutions=0 nodes=0 [1.7 s]
+17 hughes:0:2-10-35/-3: Kandidaten 18432; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2251385 (Pfade 1000); dlx2: cols=12960 rows=18432 solutions=0 nodes=0 [1.7 s]
+18 hughes:0:2-10-35/-4: Kandidaten 19872; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=6041314 (Pfade 1000); dlx2: cols=12960 rows=19872 solutions=0 nodes=0 [1.8 s]
+19 hughes:0:2-35-43/-2: Kandidaten 18630; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2513050 (Pfade 1000); dlx2: cols=12960 rows=18630 solutions=0 nodes=0 [1.7 s]
+20 hughes:0:2-35-43/-3: Kandidaten 18630; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2181781 (Pfade 1000); dlx2: cols=12960 rows=18630 solutions=0 nodes=0 [1.7 s]
+21 hughes:0:35-43-51/-3: Kandidaten 17928; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1129648 (Pfade 1000); dlx2: cols=12960 rows=17928 solutions=0 nodes=0 [1.4 s]
+22 hughes:0:35-43-59/-4: Kandidaten 20160; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=9573333 (Pfade 1000); dlx2: cols=12960 rows=20160 solutions=0 nodes=0 [1.8 s]
+23 hughes:13:3-15-18/-0: Kandidaten 18798; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3297175 (Pfade 1000); dlx2: cols=12960 rows=18798 solutions=0 nodes=0 [1.6 s]
+24 hughes:13:3-15-18/-6: Kandidaten 19332; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3946521 (Pfade 1000); dlx2: cols=12960 rows=19332 solutions=0 nodes=0 [1.8 s]
+25 hughes:13:3-15-34/-1: Kandidaten 19272; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3091935 (Pfade 1000); dlx2: cols=12960 rows=19272 solutions=0 nodes=0 [1.8 s]
+26 hughes:13:3-15-34/-3: Kandidaten 18570; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1552913 (Pfade 1000); dlx2: cols=12960 rows=18570 solutions=0 nodes=0 [1.6 s]
+27 EWmax5:0/-0: Kandidaten 18594; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2124941 (Pfade 1000); dlx2: cols=12960 rows=18594 solutions=0 nodes=0 [1.5 s]
+28 EWmax5:0/-1: Kandidaten 18468; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1899706 (Pfade 1000); dlx2: cols=12960 rows=18468 solutions=0 nodes=0 [1.6 s]
+29 EWmax5:1/-0: Kandidaten 18306; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1799711 (Pfade 1000); dlx2: cols=12960 rows=18306 solutions=0 nodes=0 [1.5 s]
+30 EWmax5:2/-0: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1388440 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.4 s]
+31 EWmax5:3/-0: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1444505 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.4 s]
+32 EWmax5:4/-0: Kandidaten 19440; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=11304883 (Pfade 1000); dlx2: cols=12960 rows=19440 solutions=0 nodes=0 [1.9 s]
+33 EWmax5:4/-2: Kandidaten 18630; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3968048 (Pfade 1000); dlx2: cols=12960 rows=18630 solutions=0 nodes=0 [1.9 s]
+34 EWmax5:4/-3: Kandidaten 17766; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1403055 (Pfade 1000); dlx2: cols=12960 rows=17766 solutions=0 nodes=0 [1.6 s]
+35 EWmax5:5/-2: Kandidaten 17820; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=909348 (Pfade 1000); dlx2: cols=12960 rows=17820 solutions=0 nodes=0 [1.5 s]
+36 EWmax5:5/-3: Kandidaten 17388; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=792228 (Pfade 1000); dlx2: cols=12960 rows=17388 solutions=0 nodes=0 [1.5 s]
+37 EWmax5:6/-2: Kandidaten 17010; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=726664 (Pfade 1000); dlx2: cols=12960 rows=17010 solutions=0 nodes=0 [1.5 s]
+38 EWmax5:8/-0: Kandidaten 18216; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1326310 (Pfade 1000); dlx2: cols=12960 rows=18216 solutions=0 nodes=0 [1.6 s]
+39 EWmax5:8/-2: Kandidaten 18360; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1218098 (Pfade 1000); dlx2: cols=12960 rows=18360 solutions=0 nodes=0 [1.6 s]
+40 EWmax5:9/-0: Kandidaten 17802; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1018612 (Pfade 1000); dlx2: cols=12960 rows=17802 solutions=0 nodes=0 [1.5 s]
+41 EWmax5:9/-2: Kandidaten 18900; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1628700 (Pfade 1000); dlx2: cols=12960 rows=18900 solutions=0 nodes=0 [1.5 s]
+42 EWmax5:10/-0: Kandidaten 17784; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=830298 (Pfade 1000); dlx2: cols=12960 rows=17784 solutions=0 nodes=0 [1.4 s]
+43 EWmax5:10/-2: Kandidaten 19170; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=5703351 (Pfade 1000); dlx2: cols=12960 rows=19170 solutions=0 nodes=0 [1.8 s]
+44 EWmax5:11/-0: Kandidaten 17514; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=649586 (Pfade 1000); dlx2: cols=12960 rows=17514 solutions=0 nodes=0 [1.3 s]
+45 EWmax5:12/-0: Kandidaten 17640; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1108763 (Pfade 1000); dlx2: cols=12960 rows=17640 solutions=0 nodes=0 [1.5 s]
+46 EWmax5:13/-0: Kandidaten 18900; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3389547 (Pfade 1000); dlx2: cols=12960 rows=18900 solutions=0 nodes=0 [1.8 s]
+47 EWmax5:13/-3: Kandidaten 17739; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1230889 (Pfade 1000); dlx2: cols=12960 rows=17739 solutions=0 nodes=0 [1.5 s]
+48 EWmax5:14/-3: Kandidaten 17550; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1207193 (Pfade 1000); dlx2: cols=12960 rows=17550 solutions=0 nodes=0 [1.6 s]
+49 EWmax5:15/-3: Kandidaten 18036; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1259593 (Pfade 1000); dlx2: cols=12960 rows=18036 solutions=0 nodes=0 [1.6 s]
+50 EWmax5:16/-0: Kandidaten 18630; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3017589 (Pfade 1000); dlx2: cols=12960 rows=18630 solutions=0 nodes=0 [1.8 s]
+51 EWmax5:16/-3: Kandidaten 17847; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1825446 (Pfade 1000); dlx2: cols=12960 rows=17847 solutions=0 nodes=0 [1.6 s]
+52 EWmax5:17/-0: Kandidaten 18900; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=5400428 (Pfade 1000); dlx2: cols=12960 rows=18900 solutions=0 nodes=0 [1.5 s]
+53 EWmax5:17/-3: Kandidaten 17658; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1407796 (Pfade 1000); dlx2: cols=12960 rows=17658 solutions=0 nodes=0 [1.5 s]
+54 EWmax5:18/-0: Kandidaten 19092; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3141114 (Pfade 1000); dlx2: cols=12960 rows=19092 solutions=0 nodes=0 [1.6 s]
+55 EWmax5:18/-3: Kandidaten 17982; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1011309 (Pfade 1000); dlx2: cols=12960 rows=17982 solutions=0 nodes=0 [1.5 s]
+56 EWmax5:19/-0: Kandidaten 19284; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3784787 (Pfade 1000); dlx2: cols=12960 rows=19284 solutions=0 nodes=0 [1.8 s]
+57 EWmax5:19/-3: Kandidaten 18306; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1194427 (Pfade 1000); dlx2: cols=12960 rows=18306 solutions=0 nodes=0 [1.7 s]
+58 EWmax5:20/-0: Kandidaten 18117; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2058327 (Pfade 1000); dlx2: cols=12960 rows=18117 solutions=0 nodes=0 [1.7 s]
+59 EWmax5:21/-0: Kandidaten 17982; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2773142 (Pfade 1000); dlx2: cols=12960 rows=17982 solutions=0 nodes=0 [1.7 s]
+60 EWmax5:22/-0: Kandidaten 18171; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1466299 (Pfade 1000); dlx2: cols=12960 rows=18171 solutions=0 nodes=0 [1.6 s]
+61 EWmax5:23/-0: Kandidaten 18408; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1980553 (Pfade 1000); dlx2: cols=12960 rows=18408 solutions=0 nodes=0 [1.7 s]
+62 EWmax5:24/-0: Kandidaten 18456; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1765554 (Pfade 1000); dlx2: cols=12960 rows=18456 solutions=0 nodes=0 [1.7 s]
+63 EWmax5:25/-0: Kandidaten 18474; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1259423 (Pfade 1000); dlx2: cols=12960 rows=18474 solutions=0 nodes=0 [1.7 s]
+64 EWmax5:26/-3: Kandidaten 17955; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1465538 (Pfade 1000); dlx2: cols=12960 rows=17955 solutions=0 nodes=0 [1.7 s]
+65 EWmax5:27/-3: Kandidaten 17739; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1274235 (Pfade 1000); dlx2: cols=12960 rows=17739 solutions=0 nodes=0 [1.5 s]
+66 EWmax5:28/-3: Kandidaten 17631; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=947288 (Pfade 1000); dlx2: cols=12960 rows=17631 solutions=0 nodes=0 [1.4 s]
+67 EWmax5:29/-1: Kandidaten 17694; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=867564 (Pfade 1000); dlx2: cols=12960 rows=17694 solutions=0 nodes=0 [1.6 s]
+68 EWmax5:30/-1: Kandidaten 17775; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1195415 (Pfade 1000); dlx2: cols=12960 rows=17775 solutions=0 nodes=0 [1.4 s]
+69 EWmax5:31/-1: Kandidaten 17667; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1063581 (Pfade 1000); dlx2: cols=12960 rows=17667 solutions=0 nodes=0 [1.6 s]
+70 EWmax5:32/-1: Kandidaten 17748; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=846680 (Pfade 1000); dlx2: cols=12960 rows=17748 solutions=0 nodes=0 [1.5 s]
+71 EWmax5:33/-0: Kandidaten 17703; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1380062 (Pfade 1000); dlx2: cols=12960 rows=17703 solutions=0 nodes=0 [1.5 s]
+72 EWmax5:34/-0: Kandidaten 17784; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1956997 (Pfade 1000); dlx2: cols=12960 rows=17784 solutions=0 nodes=0 [1.6 s]
+73 EWmax5:35/-0: Kandidaten 18594; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1818646 (Pfade 1000); dlx2: cols=12960 rows=18594 solutions=0 nodes=0 [1.8 s]
+74 EWmax4:0: Kandidaten 19224; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=3583399 (Pfade 1000); dlx2: cols=12960 rows=19224 solutions=0 nodes=0 [1.8 s]
+75 EWmax4:1: Kandidaten 19752; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=4018718 (Pfade 1000); dlx2: cols=12960 rows=19752 solutions=0 nodes=0 [1.8 s]
+76 EWmax4:2: Kandidaten 17892; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=850105 (Pfade 1000); dlx2: cols=12960 rows=17892 solutions=0 nodes=0 [1.5 s]
+77 EWmax4:3: Kandidaten 18018; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1600782 (Pfade 1000); dlx2: cols=12960 rows=18018 solutions=0 nodes=0 [1.6 s]
+78 EWmax4:4: Kandidaten 17892; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1180651 (Pfade 1000); dlx2: cols=12960 rows=17892 solutions=0 nodes=0 [1.6 s]
+79 EWmax4:5: Kandidaten 17640; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=917677 (Pfade 1000); dlx2: cols=12960 rows=17640 solutions=0 nodes=0 [1.4 s]
+80 EWmax4:6: Kandidaten 17640; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1110783 (Pfade 1000); dlx2: cols=12960 rows=17640 solutions=0 nodes=0 [1.5 s]
+81 EWmax4:7: Kandidaten 17514; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1032305 (Pfade 1000); dlx2: cols=12960 rows=17514 solutions=0 nodes=0 [1.5 s]
+82 EWmax4:8: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1129833 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.6 s]
+83 EWmax4:9: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1649009 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.7 s]
+84 EWmax4:10: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1579127 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.7 s]
+85 EWmax4:11: Kandidaten 18144; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1824992 (Pfade 1000); dlx2: cols=12960 rows=18144 solutions=0 nodes=0 [1.6 s]
+86 EWmax4:12: Kandidaten 17934; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=792748 (Pfade 1000); dlx2: cols=12960 rows=17934 solutions=0 nodes=0 [1.6 s]
+87 EWmax4:13: Kandidaten 17976; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1037028 (Pfade 1000); dlx2: cols=12960 rows=17976 solutions=0 nodes=0 [1.6 s]
+88 EWmax4:14: Kandidaten 17724; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=862836 (Pfade 1000); dlx2: cols=12960 rows=17724 solutions=0 nodes=0 [1.5 s]
+89 EWmax4:15: Kandidaten 17808; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1098085 (Pfade 1000); dlx2: cols=12960 rows=17808 solutions=0 nodes=0 [1.5 s]
+90 EWmax4:16: Kandidaten 17864; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=886630 (Pfade 1000); dlx2: cols=12960 rows=17864 solutions=0 nodes=0 [1.6 s]
+91 EWmax4:17: Kandidaten 17920; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1352021 (Pfade 1000); dlx2: cols=12960 rows=17920 solutions=0 nodes=0 [1.6 s]
+92 EWmax4:18: Kandidaten 17794; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1045631 (Pfade 1000); dlx2: cols=12960 rows=17794 solutions=0 nodes=0 [1.4 s]
+93 EWmax4:19: Kandidaten 18900; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=1592896 (Pfade 1000); dlx2: cols=12960 rows=18900 solutions=0 nodes=0 [1.6 s]
+94 EWmax4:20: Kandidaten 18720; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2052041 (Pfade 1000); dlx2: cols=12960 rows=18720 solutions=0 nodes=0 [1.7 s]
+95 EWmax4:21: Kandidaten 19132; Vorfilter: 0 Zeilen gestrichen in 1 Durchgängen; Schätzung Knoten=2425722 (Pfade 1000); dlx2: cols=12960 rows=19132 solutions=0 nodes=0 [1.7 s]
+
+===== 4a. Erster Lauf OHNE Symmetrie (chain7.py 9 4, dlx2), nach 11 Spezies abgebrochen (zu langsam); Ergebnisse dienen als Gegenprobe =====
+cat: /tmp/claude-0/s/895623486386/t7_L3.log: No such file or directory
+
+===== 4b. run_l3sym.py 4: Stufe 2 -> 3 mit Wurzel-Symmetrie, 4 Prozesse (4083 s Wanduhr) =====
+[1/96, 231 s] dualhall:81:0-1-3/-1: Kandidaten 20160, |Aut(X)|=576, Spaltenbahnen 34, Wurzelspalte: Bahnlänge 144, Zeilen 28, Vertreter 7; U-Vertreter 2, markiert 8, Klassen 1; dlx3 Vertreter 7, Knoten 2631756 [230.7 s]
+[2/96, 252 s] EWmax5:4/-0: Kandidaten 19440, |Aut(X)|=162, Spaltenbahnen 84, Wurzelspalte: Bahnlänge 54, Zeilen 30, Vertreter 10; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 10, Knoten 2958989 [251.7 s]
+[3/96, 375 s] dualhall:81:0-1-2/-6: Kandidaten 20736, |Aut(X)|=2592, Spaltenbahnen 9, Wurzelspalte: Bahnlänge 432, Zeilen 30, Vertreter 6; U-Vertreter 2, markiert 9, Klassen 1; dlx3 Vertreter 6, Knoten 4107925 [374.6 s]
+[4/96, 405 s] hall:90:81-82-84/-1: Kandidaten 19440, |Aut(X)|=3888, Spaltenbahnen 7, Wurzelspalte: Bahnlänge 648, Zeilen 24, Vertreter 5; U-Vertreter 1, markiert 3, Klassen 1; dlx3 Vertreter 5, Knoten 1980361 [174.0 s]
+[5/96, 462 s] hughes:0:35-43-59/-4: Kandidaten 20160, |Aut(X)|=288, Spaltenbahnen 62, Wurzelspalte: Bahnlänge 72, Zeilen 28, Vertreter 7; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 7, Knoten 2306414 [210.2 s]
+[6/96, 526 s] hall:0:0-9-18/-6: Kandidaten 19728, |Aut(X)|=288, Spaltenbahnen 55, Wurzelspalte: Bahnlänge 48, Zeilen 33, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 1350904 [121.3 s]
+[7/96, 626 s] EWmax5:10/-2: Kandidaten 19170, |Aut(X)|=108, Spaltenbahnen 135, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 1868934 [163.8 s]
+[8/96, 626 s] hughes:0:2-10-35/-4: Kandidaten 19872, |Aut(X)|=144, Spaltenbahnen 104, Wurzelspalte: Bahnlänge 72, Zeilen 23, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 2790157 [251.8 s]
+[9/96, 642 s] dualhall:0:0-9-18/-6: Kandidaten 19680, |Aut(X)|=384, Spaltenbahnen 45, Wurzelspalte: Bahnlänge 96, Zeilen 28, Vertreter 7; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 7, Knoten 1281290 [116.0 s]
+[10/96, 667 s] EWmax5:17/-0: Kandidaten 18900, |Aut(X)|=108, Spaltenbahnen 135, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 463839 [41.0 s]
+[11/96, 716 s] EWmax5:4/-2: Kandidaten 18630, |Aut(X)|=324, Spaltenbahnen 50, Wurzelspalte: Bahnlänge 54, Zeilen 27, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 557872 [49.4 s]
+[12/96, 739 s] EWmax4:1: Kandidaten 19752, |Aut(X)|=24, Spaltenbahnen 612, Wurzelspalte: Bahnlänge 6, Zeilen 20, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 1096106 [97.4 s]
+[13/96, 817 s] hughes:13:3-15-18/-6: Kandidaten 19332, |Aut(X)|=36, Spaltenbahnen 380, Wurzelspalte: Bahnlänge 6, Zeilen 27, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 1124059 [100.5 s]
+[14/96, 869 s] hughes:0:2-10-35/-1: Kandidaten 19476, |Aut(X)|=72, Spaltenbahnen 198, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 2765343 [242.6 s]
+[15/96, 911 s] hall:0:0-9-27/-1: Kandidaten 19360, |Aut(X)|=64, Spaltenbahnen 234, Wurzelspalte: Bahnlänge 16, Zeilen 28, Vertreter 7; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 7, Knoten 1060257 [94.0 s]
+[16/96, 914 s] EWmax5:19/-0: Kandidaten 19284, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1982791 [174.4 s]
+[17/96, 967 s] hall:0:0-9-27/-6: Kandidaten 18736, |Aut(X)|=48, Spaltenbahnen 290, Wurzelspalte: Bahnlänge 8, Zeilen 26, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 617954 [56.3 s]
+[18/96, 980 s] EWmax4:0: Kandidaten 19224, |Aut(X)|=54, Spaltenbahnen 255, Wurzelspalte: Bahnlänge 9, Zeilen 33, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 1219443 [111.4 s]
+[19/96, 1030 s] hughes:13:3-15-18/-0: Kandidaten 18798, |Aut(X)|=6, Spaltenbahnen 2200, Wurzelspalte: Bahnlänge 1, Zeilen 21, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 704901 [62.8 s]
+[20/96, 1050 s] EWmax5:13/-0: Kandidaten 18900, |Aut(X)|=54, Spaltenbahnen 258, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 10; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 10, Knoten 1536910 [136.1 s]
+[21/96, 1098 s] EWmax5:16/-0: Kandidaten 18630, |Aut(X)|=162, Spaltenbahnen 95, Wurzelspalte: Bahnlänge 27, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 554915 [48.1 s]
+[22/96, 1108 s] hughes:13:3-15-34/-1: Kandidaten 19272, |Aut(X)|=8, Spaltenbahnen 1692, Wurzelspalte: Bahnlänge 2, Zeilen 24, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 885337 [78.6 s]
+[23/96, 1120 s] EWmax5:18/-0: Kandidaten 19092, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 27, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 1617459 [139.5 s]
+[24/96, 1134 s] EWmax5:21/-0: Kandidaten 17982, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 421940 [35.6 s]
+[25/96, 1166 s] dualhall:0:0-9-27/-1: Kandidaten 19008, |Aut(X)|=48, Spaltenbahnen 291, Wurzelspalte: Bahnlänge 8, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 507811 [45.7 s]
+[26/96, 1196 s] hughes:0:2-35-43/-2: Kandidaten 18630, |Aut(X)|=324, Spaltenbahnen 55, Wurzelspalte: Bahnlänge 18, Zeilen 33, Vertreter 4; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 4, Knoten 1044837 [87.9 s]
+[27/96, 1206 s] dualhall:81:0-1-3/-6: Kandidaten 18504, |Aut(X)|=432, Spaltenbahnen 38, Wurzelspalte: Bahnlänge 72, Zeilen 26, Vertreter 6; U-Vertreter 1, markiert 2, Klassen 1; dlx3 Vertreter 6, Knoten 464268 [40.9 s]
+[28/96, 1210 s] EWmax4:21: Kandidaten 19132, |Aut(X)|=8, Spaltenbahnen 1692, Wurzelspalte: Bahnlänge 2, Zeilen 28, Vertreter 7; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 7, Knoten 836414 [76.0 s]
+[29/96, 1291 s] hughes:0:2-10-35/-3: Kandidaten 18432, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1101191 [94.9 s]
+[30/96, 1295 s] hall:90:81-82-83/-0: Kandidaten 18144, |Aut(X)|=2592, Spaltenbahnen 8, Wurzelspalte: Bahnlänge 1296, Zeilen 24, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 1000245 [85.9 s]
+[31/96, 1329 s] EWmax5:20/-0: Kandidaten 18117, |Aut(X)|=54, Spaltenbahnen 256, Wurzelspalte: Bahnlänge 9, Zeilen 27, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 380239 [33.3 s]
+[32/96, 1333 s] hughes:0:2-35-43/-3: Kandidaten 18630, |Aut(X)|=36, Spaltenbahnen 372, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1442087 [126.5 s]
+[33/96, 1380 s] EWmax5:0/-0: Kandidaten 18594, |Aut(X)|=36, Spaltenbahnen 380, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1029276 [89.4 s]
+[34/96, 1424 s] EWmax5:23/-0: Kandidaten 18408, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 20, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 1049616 [91.1 s]
+[35/96, 1439 s] EWmax4:20: Kandidaten 18720, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1201816 [110.5 s]
+[36/96, 1445 s] EWmax5:34/-0: Kandidaten 17784, |Aut(X)|=144, Spaltenbahnen 96, Wurzelspalte: Bahnlänge 72, Zeilen 26, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 704511 [64.6 s]
+[37/96, 1460 s] dualhall:81:0-1-2/-0: Kandidaten 17928, |Aut(X)|=432, Spaltenbahnen 38, Wurzelspalte: Bahnlänge 72, Zeilen 27, Vertreter 6; U-Vertreter 3, markiert 15, Klassen 2; dlx3 Vertreter 6, Knoten 414465 [36.2 s]
+[38/96, 1479 s] EWmax5:16/-3: Kandidaten 17847, |Aut(X)|=54, Spaltenbahnen 256, Wurzelspalte: Bahnlänge 9, Zeilen 27, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 219742 [19.3 s]
+[39/96, 1549 s] dualhall:0:0-9-18/-0: Kandidaten 18704, |Aut(X)|=32, Spaltenbahnen 432, Wurzelspalte: Bahnlänge 16, Zeilen 23, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 1170244 [104.1 s]
+[40/96, 1587 s] EWmax4:11: Kandidaten 18144, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1209317 [107.6 s]
+[41/96, 1622 s] EWmax5:35/-0: Kandidaten 18594, |Aut(X)|=6, Spaltenbahnen 2202, Wurzelspalte: Bahnlänge 2, Zeilen 27, Vertreter 9; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 9, Knoten 812125 [73.1 s]
+[42/96, 1624 s] EWmax5:0/-1: Kandidaten 18468, |Aut(X)|=18, Spaltenbahnen 720, Wurzelspalte: Bahnlänge 18, Zeilen 22, Vertreter 22; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 22, Knoten 2078283 [184.9 s]
+[43/96, 1634 s] EWmax5:1/-0: Kandidaten 18306, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 533195 [46.6 s]
+[44/96, 1713 s] EWmax4:9: Kandidaten 18144, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1032334 [88.8 s]
+[45/96, 1723 s] EWmax5:24/-0: Kandidaten 18456, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 25, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 1201464 [100.9 s]
+[46/96, 1760 s] EWmax5:9/-2: Kandidaten 18900, |Aut(X)|=54, Spaltenbahnen 246, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 10; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 10, Knoten 1421855 [125.8 s]
+[47/96, 1774 s] EWmax4:19: Kandidaten 18900, |Aut(X)|=36, Spaltenbahnen 380, Wurzelspalte: Bahnlänge 6, Zeilen 27, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 557885 [50.9 s]
+[48/96, 1823 s] EWmax4:10: Kandidaten 18144, |Aut(X)|=72, Spaltenbahnen 198, Wurzelspalte: Bahnlänge 36, Zeilen 26, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 742472 [63.2 s]
+[49/96, 1823 s] EWmax4:3: Kandidaten 18018, |Aut(X)|=18, Spaltenbahnen 720, Wurzelspalte: Bahnlänge 18, Zeilen 23, Vertreter 23; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 23, Knoten 1300123 [110.4 s]
+[50/96, 1839 s] hughes:13:3-15-34/-3: Kandidaten 18570, |Aut(X)|=6, Spaltenbahnen 2202, Wurzelspalte: Bahnlänge 2, Zeilen 24, Vertreter 8; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 8, Knoten 716933 [65.0 s]
+[51/96, 1850 s] hughes:0:2-10-18/-0: Kandidaten 18360, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 322179 [27.5 s]
+[52/96, 1873 s] EWmax5:22/-0: Kandidaten 18171, |Aut(X)|=54, Spaltenbahnen 256, Wurzelspalte: Bahnlänge 9, Zeilen 24, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 573837 [49.8 s]
+[53/96, 1873 s] EWmax5:26/-3: Kandidaten 17955, |Aut(X)|=54, Spaltenbahnen 255, Wurzelspalte: Bahnlänge 9, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 399535 [34.6 s]
+[54/96, 1895 s] EWmax5:17/-3: Kandidaten 17658, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 237260 [21.3 s]
+[55/96, 1923 s] desarg:0:81-82-83/-0: Kandidaten 18144, |Aut(X)|=5184, Spaltenbahnen 4, Wurzelspalte: Bahnlänge 2592, Zeilen 28, Vertreter 14; U-Vertreter 14, markiert 28, Klassen 2; dlx3 Vertreter 14, Knoten 862610 [72.5 s]
+[56/96, 1959 s] EWmax5:4/-3: Kandidaten 17766, |Aut(X)|=108, Spaltenbahnen 128, Wurzelspalte: Bahnlänge 54, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 734103 [64.1 s]
+[57/96, 1960 s] EWmax5:3/-0: Kandidaten 18144, |Aut(X)|=108, Spaltenbahnen 128, Wurzelspalte: Bahnlänge 54, Zeilen 27, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 1002451 [87.2 s]
+[58/96, 2004 s] EWmax4:17: Kandidaten 17920, |Aut(X)|=8, Spaltenbahnen 1656, Wurzelspalte: Bahnlänge 4, Zeilen 26, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 494597 [43.5 s]
+[59/96, 2008 s] EWmax5:2/-0: Kandidaten 18144, |Aut(X)|=108, Spaltenbahnen 128, Wurzelspalte: Bahnlänge 54, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 988911 [85.3 s]
+[60/96, 2021 s] EWmax5:33/-0: Kandidaten 17703, |Aut(X)|=18, Spaltenbahnen 732, Wurzelspalte: Bahnlänge 9, Zeilen 20, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 727980 [62.4 s]
+[61/96, 2041 s] EWmax5:15/-3: Kandidaten 18036, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 223828 [19.7 s]
+[62/96, 2072 s] EWmax5:27/-3: Kandidaten 17739, |Aut(X)|=18, Spaltenbahnen 732, Wurzelspalte: Bahnlänge 9, Zeilen 20, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 759388 [64.1 s]
+[63/96, 2086 s] EWmax5:8/-0: Kandidaten 18216, |Aut(X)|=72, Spaltenbahnen 192, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 991102 [82.1 s]
+[64/96, 2089 s] EWmax5:25/-0: Kandidaten 18474, |Aut(X)|=12, Spaltenbahnen 1119, Wurzelspalte: Bahnlänge 2, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 528406 [47.7 s]
+[65/96, 2089 s] EWmax5:13/-3: Kandidaten 17739, |Aut(X)|=54, Spaltenbahnen 256, Wurzelspalte: Bahnlänge 9, Zeilen 27, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 192468 [17.0 s]
+[66/96, 2111 s] EWmax5:14/-3: Kandidaten 17550, |Aut(X)|=108, Spaltenbahnen 134, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 255887 [22.6 s]
+[67/96, 2137 s] EWmax5:8/-2: Kandidaten 18360, |Aut(X)|=108, Spaltenbahnen 135, Wurzelspalte: Bahnlänge 18, Zeilen 30, Vertreter 6; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 6, Knoten 599116 [51.5 s]
+[68/96, 2152 s] EWmax5:30/-1: Kandidaten 17775, |Aut(X)|=18, Spaltenbahnen 732, Wurzelspalte: Bahnlänge 9, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 736607 [62.8 s]
+[69/96, 2189 s] EWmax5:19/-3: Kandidaten 18306, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 21, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 887573 [77.4 s]
+[70/96, 2204 s] EWmax4:8: Kandidaten 18144, |Aut(X)|=72, Spaltenbahnen 198, Wurzelspalte: Bahnlänge 36, Zeilen 22, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 622414 [52.5 s]
+[71/96, 2208 s] hughes:0:35-43-51/-3: Kandidaten 17928, |Aut(X)|=432, Spaltenbahnen 38, Wurzelspalte: Bahnlänge 72, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 223645 [19.8 s]
+[72/96, 2237 s] EWmax4:4: Kandidaten 17892, |Aut(X)|=18, Spaltenbahnen 720, Wurzelspalte: Bahnlänge 18, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 1203077 [99.9 s]
+[73/96, 2256 s] EWmax4:6: Kandidaten 17640, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 26, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 601619 [51.6 s]
+[74/96, 2305 s] EWmax5:31/-1: Kandidaten 17667, |Aut(X)|=18, Spaltenbahnen 732, Wurzelspalte: Bahnlänge 9, Zeilen 22, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 570494 [49.0 s]
+[75/96, 2308 s] EWmax5:12/-0: Kandidaten 17640, |Aut(X)|=36, Spaltenbahnen 360, Wurzelspalte: Bahnlänge 36, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 1173548 [99.7 s]
+[76/96, 2317 s] EWmax4:15: Kandidaten 17808, |Aut(X)|=6, Spaltenbahnen 2160, Wurzelspalte: Bahnlänge 6, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 953600 [79.7 s]
+[77/96, 2353 s] EWmax4:18: Kandidaten 17794, |Aut(X)|=8, Spaltenbahnen 1638, Wurzelspalte: Bahnlänge 4, Zeilen 22, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 564773 [47.8 s]
+[78/96, 2368 s] EWmax4:7: Kandidaten 17514, |Aut(X)|=72, Spaltenbahnen 190, Wurzelspalte: Bahnlänge 36, Zeilen 26, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 593046 [51.2 s]
+[79/96, 2401 s] EWmax4:13: Kandidaten 17976, |Aut(X)|=6, Spaltenbahnen 2160, Wurzelspalte: Bahnlänge 6, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 1111368 [92.9 s]
+[80/96, 2413 s] EWmax5:9/-0: Kandidaten 17802, |Aut(X)|=36, Spaltenbahnen 372, Wurzelspalte: Bahnlänge 18, Zeilen 26, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 707479 [60.1 s]
+[81/96, 2425 s] EWmax5:18/-3: Kandidaten 17982, |Aut(X)|=12, Spaltenbahnen 1104, Wurzelspalte: Bahnlänge 6, Zeilen 19, Vertreter 10; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 10, Knoten 652012 [56.6 s]
+[82/96, 2426 s] EWmax5:28/-3: Kandidaten 17631, |Aut(X)|=54, Spaltenbahnen 255, Wurzelspalte: Bahnlänge 9, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 139965 [12.5 s]
+[83/96, 2426 s] hall:0:0-9-18/-0: Kandidaten 18480, |Aut(X)|=48, Spaltenbahnen 291, Wurzelspalte: Bahnlänge 8, Zeilen 18, Vertreter 4; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 4, Knoten 280543 [24.5 s]
+[84/96, 2448 s] EWmax5:5/-2: Kandidaten 17820, |Aut(X)|=324, Spaltenbahnen 50, Wurzelspalte: Bahnlänge 54, Zeilen 24, Vertreter 5; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 5, Knoten 259593 [22.9 s]
+[85/96, 2500 s] EWmax4:5: Kandidaten 17640, |Aut(X)|=18, Spaltenbahnen 720, Wurzelspalte: Bahnlänge 18, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 869711 [74.7 s]
+[86/96, 2503 s] EWmax5:29/-1: Kandidaten 17694, |Aut(X)|=36, Spaltenbahnen 372, Wurzelspalte: Bahnlänge 18, Zeilen 20, Vertreter 11; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 11, Knoten 623215 [54.9 s]
+[87/96, 2520 s] EWmax4:16: Kandidaten 17864, |Aut(X)|=4, Spaltenbahnen 3240, Wurzelspalte: Bahnlänge 4, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 1133140 [94.8 s]
+[88/96, 2581 s] EWmax5:32/-1: Kandidaten 17748, |Aut(X)|=36, Spaltenbahnen 372, Wurzelspalte: Bahnlänge 18, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 709559 [61.0 s]
+[89/96, 2590 s] EWmax4:14: Kandidaten 17724, |Aut(X)|=6, Spaltenbahnen 2160, Wurzelspalte: Bahnlänge 6, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 1072198 [89.9 s]
+[90/96, 2606 s] EWmax4:2: Kandidaten 17892, |Aut(X)|=18, Spaltenbahnen 720, Wurzelspalte: Bahnlänge 18, Zeilen 22, Vertreter 22; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 22, Knoten 1195358 [102.5 s]
+[91/96, 2650 s] EWmax5:10/-0: Kandidaten 17784, |Aut(X)|=72, Spaltenbahnen 192, Wurzelspalte: Bahnlänge 36, Zeilen 24, Vertreter 13; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 13, Knoten 808191 [68.1 s]
+[92/96, 2654 s] EWmax5:5/-3: Kandidaten 17388, |Aut(X)|=108, Spaltenbahnen 128, Wurzelspalte: Bahnlänge 54, Zeilen 26, Vertreter 14; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 14, Knoten 557693 [48.4 s]
+[93/96, 2664 s] EWmax5:6/-2: Kandidaten 17010, |Aut(X)|=5832, Spaltenbahnen 5, Wurzelspalte: Bahnlänge 324, Zeilen 33, Vertreter 4; U-Vertreter 2, markiert 6, Klassen 1; dlx3 Vertreter 4, Knoten 96643 [14.9 s]
+[94/96, 2671 s] EWmax4:12: Kandidaten 17934, |Aut(X)|=6, Spaltenbahnen 2160, Wurzelspalte: Bahnlänge 6, Zeilen 21, Vertreter 21; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 21, Knoten 928894 [81.8 s]
+[95/96, 2712 s] EWmax5:11/-0: Kandidaten 17514, |Aut(X)|=36, Spaltenbahnen 372, Wurzelspalte: Bahnlänge 18, Zeilen 22, Vertreter 12; U-Vertreter 0, markiert 0, Klassen 0; dlx3 Vertreter 12, Knoten 611143 [57.3 s]
+[96/96, 4083 s] desarg:0:81-82-83/-6: Kandidaten 23328, |Aut(X)|=31104, Spaltenbahnen 2, Wurzelspalte: Bahnlänge 5184, Zeilen 36, Vertreter 8; U-Vertreter 8, markiert 36, Klassen 3; dlx3 Vertreter 8, Knoten 39802102 [4082.7 s]
+
+===== 4c. compare_sym.py =====
+desarg:0:81-82-83/-0: ohne Symmetrie L=28 Klassen 2 (dlx2: cols=12960 rows=18144 solutions=28 nodes=2685079); mit: L=28 Klassen 2 (dlx3 Vertreter 14, Knoten 862610); gleich True
+dualhall:0:0-9-27/-1: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=19008 solutions=0 nodes=4410383); mit: L=0 Klassen 0 (dlx3 Vertreter 5, Knoten 507811); gleich True
+dualhall:81:0-1-2/-0: ohne Symmetrie L=15 Klassen 2 (dlx2: cols=12960 rows=17928 solutions=15 nodes=3573763); mit: L=15 Klassen 2 (dlx3 Vertreter 6, Knoten 414465); gleich True
+hall:0:0-9-18/-0: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=18480 solutions=0 nodes=1917870); mit: L=0 Klassen 0 (dlx3 Vertreter 4, Knoten 280543); gleich True
+hall:0:0-9-18/-6: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=19728 solutions=0 nodes=10374225); mit: L=0 Klassen 0 (dlx3 Vertreter 6, Knoten 1350904); gleich True
+hall:0:0-9-27/-1: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=19360 solutions=0 nodes=6363307); mit: L=0 Klassen 0 (dlx3 Vertreter 7, Knoten 1060257); gleich True
+hall:0:0-9-27/-6: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=18736 solutions=0 nodes=4018119); mit: L=0 Klassen 0 (dlx3 Vertreter 6, Knoten 617954); gleich True
+hall:90:81-82-83/-0: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=18144 solutions=0 nodes=3124488); mit: L=0 Klassen 0 (dlx3 Vertreter 12, Knoten 1000245); gleich True
+hall:90:81-82-84/-1: ohne Symmetrie L=3 Klassen 1 (dlx2: cols=12960 rows=19440 solutions=3 nodes=14122633); mit: L=3 Klassen 1 (dlx3 Vertreter 5, Knoten 1980361); gleich True
+dualhall:0:0-9-18/-0: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=18704 solutions=0 nodes=3514700); mit: L=0 Klassen 0 (dlx3 Vertreter 12, Knoten 1170244); gleich True
+dualhall:0:0-9-18/-6: ohne Symmetrie L=0 Klassen 0 (dlx2: cols=12960 rows=19680 solutions=0 nodes=9614444); mit: L=0 Klassen 0 (dlx3 Vertreter 7, Knoten 1281290); gleich True
+Symmetrie-Gegenprobe: 11 Spezies, BESTANDEN
+
+===== 4d. finish_chain.py 4: Stufen 4..7 (Klassen der Stufen 3, 4 zuvor mit --teil vorgerechnet und nach Hash zwischengespeichert; Laufzeiten in Klammern je Klasse) =====
+Stufe t=2: (6, 9^2, 5)_9: 96 Klassen; Stufe t=3: (7, 9^3, 5)_9: 6 Klassen
+  t3c0f6fbdb114: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c3ff6542536: Kandidaten 13608, U 2, Partitionen 2, Klassen 1; dlx2: cols=204120 rows=13608 solutions=2 nodes=11665 [1.2 s]
+  t3c236078658c: Kandidaten 29160, U 5, Partitionen 5, Klassen 2; dlx2: cols=204120 rows=29160 solutions=5 nodes=29179 [1.9 s]
+  t3cb24fb89843: Kandidaten 6480, U 0, Partitionen 0, Klassen 0; dlx2: 87480 offene t-Muster ohne Kandidat; dlx2: cols=116640 rows=6480 solutions=0 nodes=0 [0.0 s]
+  t3c06a1b1c960: Kandidaten 34992, U 6, Partitionen 6, Klassen 3; dlx2: cols=204120 rows=34992 solutions=6 nodes=34993 [2.1 s]
+  t3c4c2c6cb2c2: Kandidaten 46656, U 8, Partitionen 8, Klassen 2; dlx2: cols=204120 rows=46656 solutions=8 nodes=46828 [2.3 s]
+Stufe t=4: (8, 9^4, 5)_9: 6 Klassen  [2.4 s]
+  t4c67d405aab9: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t4cc28013f45b: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.1 s]
+  t4ce68ea12511: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t4c0cc8a0c61c: Kandidaten 52488, U 1, Partitionen 1, Klassen 1; dlx2: cols=2939328 rows=52488 solutions=1 nodes=52489 [5.7 s]
+  t4cee4ce6bf15: Kandidaten 52488, U 1, Partitionen 1, Klassen 1; dlx2: cols=2939328 rows=52488 solutions=1 nodes=52489 [6.8 s]
+  t4cf1c48b3667: Kandidaten 104976, U 2, Partitionen 2, Klassen 1; dlx2: cols=2939328 rows=104976 solutions=2 nodes=104977 [11.9 s]
+Stufe t=5: (9, 9^5, 5)_9: 3 Klassen  [0.1 s]
+  t5c78bca9ec02: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.5 s]
+  t5c94850ae1a9: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.6 s]
+  t5cce80e9a6f3: Kandidaten 472392, U 1, Partitionen 1, Klassen 1; dlx2: cols=39680928 rows=472392 solutions=1 nodes=472393 [103.3 s]
+Stufe t=6: (10, 9^6, 5)_9: 1 Klassen  [0.7 s]
+  t6c1d2b903cac: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [8.8 s]
+Stufe t=7: (11, 9^7, 5)_9: 0 Klassen  [0.4 s]
+[Dauer 7 s]
+
+===== 5a. analyze_chain.py 9 4 _v2 (Bahnformel, |Aut|) =====
+Stufe t=2 (6, 9^2, 5)_9: 96 Klassen, |Aut| = [31104, 5832, 5184, 3888, 2592, 2592, 576, 432, 432, 432, 384, 324, 324, 324, 288, 288, 162, 162, 144, 144, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 72, 72, 72, 72, 72, 72, 72, 72, 72, 72, 72, 64, 54, 54, 54, 54, 54, 54, 54, 54, 54, 48, 48, 48, 36, 36, 36, 36, 36, 36, 36, 36, 36, 32, 24, 18, 18, 18, 18, 18, 18, 18, 18, 18, 12, 12, 12, 12, 12, 12, 12, 8, 8, 8, 8, 6, 6, 6, 6, 6, 6, 6, 4]
+Stufe t=3 (7, 9^3, 5)_9: 6 Klassen, |Aut| = [244944, 69984, 34992, 11664, 2592, 1944]
+Stufe t=4 (8, 9^4, 5)_9: 6 Klassen, |Aut| = [17635968, 1679616, 419904, 419904, 314928, 93312]
+Stufe t=5 (9, 9^5, 5)_9: 3 Klassen, |Aut| = [68024448, 34012224, 7558272]
+Stufe t=6 (10, 9^6, 5)_9: 1 Klassen, |Aut| = [6122200320]
+Stufe t=7 (11, 9^7, 5)_9: 0 Klassen, |Aut| = []
+  Klasse t3c06a1b1c960: Verkürzungen je Vorgängerklasse {'desarg:0:81-82-83/-0': 54, 'desarg:0:81-82-83/-6': 9}
+  Klasse t3c0f6fbdb114: Verkürzungen je Vorgängerklasse {'EWmax5:6/-2': 36, 'hall:90:81-82-84/-1': 27}
+  Klasse t3c236078658c: Verkürzungen je Vorgängerklasse {'desarg:0:81-82-83/-0': 54, 'desarg:0:81-82-83/-6': 9}
+  Klasse t3c3ff6542536: Verkürzungen je Vorgängerklasse {'dualhall:81:0-1-2/-0': 54, 'dualhall:81:0-1-2/-6': 9}
+  Klasse t3c4c2c6cb2c2: Verkürzungen je Vorgängerklasse {'desarg:0:81-82-83/-6': 63}
+  Klasse t3cb24fb89843: Verkürzungen je Vorgängerklasse {'dualhall:81:0-1-2/-0': 27, 'dualhall:81:0-1-3/-6': 9, 'dualhall:81:0-1-3/-1': 27}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:81-82-83/-0': (28, '28'), 'desarg:0:81-82-83/-6': (36, '36'), 'hall:90:81-82-84/-1': (3, '3'), 'dualhall:81:0-1-2/-0': (15, '15'), 'dualhall:81:0-1-2/-6': (9, '9'), 'dualhall:81:0-1-3/-1': (8, '8'), 'dualhall:81:0-1-3/-6': (2, '2'), 'EWmax5:6/-2': (6, '6')}; übrige 0/0; BESTANDEN
+  Klasse t4c0cc8a0c61c: Verkürzungen je Vorgängerklasse {'t3c06a1b1c960': 72}
+  Klasse t4c67d405aab9: Verkürzungen je Vorgängerklasse {'t3c06a1b1c960': 54, 't3c4c2c6cb2c2': 9, 't3c236078658c': 9}
+  Klasse t4cc28013f45b: Verkürzungen je Vorgängerklasse {'t3c06a1b1c960': 72}
+  Klasse t4ce68ea12511: Verkürzungen je Vorgängerklasse {'t3c4c2c6cb2c2': 72}
+  Klasse t4cee4ce6bf15: Verkürzungen je Vorgängerklasse {'t3c3ff6542536': 72}
+  Klasse t4cf1c48b3667: Verkürzungen je Vorgängerklasse {'t3c236078658c': 72}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c06a1b1c960': (6, '6'), 't3c236078658c': (5, '5'), 't3c3ff6542536': (2, '2'), 't3c4c2c6cb2c2': (8, '8')}; übrige 0/0; BESTANDEN
+  Klasse t5c78bca9ec02: Verkürzungen je Vorgängerklasse {'t4c0cc8a0c61c': 81}
+  Klasse t5c94850ae1a9: Verkürzungen je Vorgängerklasse {'t4cee4ce6bf15': 81}
+  Klasse t5cce80e9a6f3: Verkürzungen je Vorgängerklasse {'t4cf1c48b3667': 81}
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {'t4c0cc8a0c61c': (1, '1'), 't4cee4ce6bf15': (1, '1'), 't4cf1c48b3667': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t6c1d2b903cac: Verkürzungen je Vorgängerklasse {'t5cce80e9a6f3': 90}
+  Bahnformel t=5->6: (L_X dlx, Formel) ungleich 0: {'t5cce80e9a6f3': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=6->7: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=9 m=4: Bahnformel gesamt BESTANDEN
+[Dauer 200 s]
+
+===== 5b. lincheck7.py =====
+t=3 (7, 9^3, 5)_9: 6 Klassen, linear 3 ['t3c06a1b1c960', 't3c236078658c', 't3c4c2c6cb2c2']; lineare Klassen 3, nicht in der Kette: 0
+t=4 (8, 9^4, 5)_9: 6 Klassen, linear 5 ['t4c0cc8a0c61c', 't4c67d405aab9', 't4cc28013f45b', 't4ce68ea12511', 't4cf1c48b3667']; lineare Klassen 5, nicht in der Kette: 0
+t=5 (9, 9^5, 5)_9: 3 Klassen, linear 2 ['t5c78bca9ec02', 't5cce80e9a6f3']; lineare Klassen 2, nicht in der Kette: 0
+t=6 (10, 9^6, 5)_9: 1 Klassen, linear 1 ['t6c1d2b903cac']; lineare Klassen 1, nicht in der Kette: 0
+Vollständigkeitsprobe linear: BESTANDEN
+[Dauer 27 s]
+
+===== 5c. indep_final.py 9 4 _v2 (Zweitprogramm, Breitensuche; Positivprobe (p) traf eine Klasse ohne Fortsetzung, echte Positivprobe in 5d) =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=9, m=4:
+    desarg:0:81-82-83/-0: 18144
+    desarg:0:81-82-83/-6: 23328
+    hall:0:0-9-18/-0: 18480
+    hall:0:0-9-18/-6: 19728
+    hall:0:0-9-27/-1: 19360
+    hall:0:0-9-27/-6: 18736
+    hall:90:81-82-83/-0: 18144
+    hall:90:81-82-84/-1: 19440
+    dualhall:0:0-9-18/-0: 18704
+    dualhall:0:0-9-18/-6: 19680
+    dualhall:0:0-9-27/-1: 19008
+    dualhall:81:0-1-2/-0: 17928
+    dualhall:81:0-1-2/-6: 20736
+    dualhall:81:0-1-3/-1: 20160
+    dualhall:81:0-1-3/-6: 18504
+    hughes:0:2-10-18/-0: 18360
+    hughes:0:2-10-35/-1: 19476
+    hughes:0:2-10-35/-3: 18432
+    hughes:0:2-10-35/-4: 19872
+    hughes:0:2-35-43/-2: 18630
+    hughes:0:2-35-43/-3: 18630
+    hughes:0:35-43-51/-3: 17928
+    hughes:0:35-43-59/-4: 20160
+    hughes:13:3-15-18/-0: 18798
+    hughes:13:3-15-18/-6: 19332
+    hughes:13:3-15-34/-1: 19272
+    hughes:13:3-15-34/-3: 18570
+    EWmax5:0/-0: 18594
+    EWmax5:0/-1: 18468
+    EWmax5:1/-0: 18306
+    EWmax5:2/-0: 18144
+    EWmax5:3/-0: 18144
+    EWmax5:4/-0: 19440
+    EWmax5:4/-2: 18630
+    EWmax5:4/-3: 17766
+    EWmax5:5/-2: 17820
+    EWmax5:5/-3: 17388
+    EWmax5:6/-2: 17010
+    EWmax5:8/-0: 18216
+    EWmax5:8/-2: 18360
+    EWmax5:9/-0: 17802
+    EWmax5:9/-2: 18900
+    EWmax5:10/-0: 17784
+    EWmax5:10/-2: 19170
+    EWmax5:11/-0: 17514
+    EWmax5:12/-0: 17640
+    EWmax5:13/-0: 18900
+    EWmax5:13/-3: 17739
+    EWmax5:14/-3: 17550
+    EWmax5:15/-3: 18036
+    EWmax5:16/-0: 18630
+    EWmax5:16/-3: 17847
+    EWmax5:17/-0: 18900
+    EWmax5:17/-3: 17658
+    EWmax5:18/-0: 19092
+    EWmax5:18/-3: 17982
+    EWmax5:19/-0: 19284
+    EWmax5:19/-3: 18306
+    EWmax5:20/-0: 18117
+    EWmax5:21/-0: 17982
+    EWmax5:22/-0: 18171
+    EWmax5:23/-0: 18408
+    EWmax5:24/-0: 18456
+    EWmax5:25/-0: 18474
+    EWmax5:26/-3: 17955
+    EWmax5:27/-3: 17739
+    EWmax5:28/-3: 17631
+    EWmax5:29/-1: 17694
+    EWmax5:30/-1: 17775
+    EWmax5:31/-1: 17667
+    EWmax5:32/-1: 17748
+    EWmax5:33/-0: 17703
+    EWmax5:34/-0: 17784
+    EWmax5:35/-0: 18594
+    EWmax4:0: 19224
+    EWmax4:1: 19752
+    EWmax4:2: 17892
+    EWmax4:3: 18018
+    EWmax4:4: 17892
+    EWmax4:5: 17640
+    EWmax4:6: 17640
+    EWmax4:7: 17514
+    EWmax4:8: 18144
+    EWmax4:9: 18144
+    EWmax4:10: 18144
+    EWmax4:11: 18144
+    EWmax4:12: 17934
+    EWmax4:13: 17976
+    EWmax4:14: 17724
+    EWmax4:15: 17808
+    EWmax4:16: 17864
+    EWmax4:17: 17920
+    EWmax4:18: 17794
+    EWmax4:19: 18900
+    EWmax4:20: 18720
+    EWmax4:21: 19132
+(p) Positivprobe Stufe t=5 Klasse t5c78bca9ec02: Kandidaten 0 (benötigt 472392)
+(e) letzte Stufe t=6 Klasse t6c1d2b903cac: Wörter mit <= 6 Übereinstimmungen zu allen Codewörtern: 0  [264 s]
+[Dauer 277 s]
+
+===== 5d. indep_dead.py =====
+t=3 t3c06a1b1c960: Breitensuche 34992, cand2 34992, gleich True [0 s]
+t=3 t3c0f6fbdb114: Breitensuche 0, cand2 0, gleich True [0 s]
+t=3 t3c236078658c: Breitensuche 29160, cand2 29160, gleich True [0 s]
+t=3 t3c3ff6542536: Breitensuche 13608, cand2 13608, gleich True [0 s]
+t=3 t3c4c2c6cb2c2: Breitensuche 46656, cand2 46656, gleich True [0 s]
+t=3 t3cb24fb89843: Breitensuche 6480, cand2 6480, gleich True [0 s]
+t=4 t4c0cc8a0c61c: Breitensuche 52488, cand2 52488, gleich True [1 s]
+t=4 t4c67d405aab9: Breitensuche 0, cand2 0, gleich True [0 s]
+t=4 t4cc28013f45b: Breitensuche 0, cand2 0, gleich True [1 s]
+t=4 t4ce68ea12511: Breitensuche 0, cand2 0, gleich True [0 s]
+t=4 t4cee4ce6bf15: Breitensuche 52488, cand2 52488, gleich True [1 s]
+t=4 t4cf1c48b3667: Breitensuche 104976, cand2 104976, gleich True [1 s]
+t=5 t5c78bca9ec02: Breitensuche 0, cand2 0, gleich True [11 s]
+t=5 t5c94850ae1a9: Breitensuche 0, cand2 0, gleich True [12 s]
+t=5 t5cce80e9a6f3: Breitensuche 472392, cand2 472392, gleich True [30 s]
+
+===== 5e. Kandidatenabgleich Stufe 2 -> 3: Breitensuche (5c) gegen cand2 (4b) =====
+Breitensuche 96 Spezies, cand2 96, verschieden: 0; Summe 1770378
+
+===== 5f. class_table7.py =====
+t=3 (7, 9^3, 5)_9 t3c06a1b1c960: |Aut| = 11664, linear: ja, Herkunft: Spezies desarg:0:81-82-83/-0, desarg:0:81-82-83/-6
+t=3 (7, 9^3, 5)_9 t3c0f6fbdb114: |Aut| = 34992, linear: nein, Herkunft: Spezies EWmax5:6/-2, hall:90:81-82-84/-1
+t=3 (7, 9^3, 5)_9 t3c236078658c: |Aut| = 69984, linear: ja, Herkunft: Spezies desarg:0:81-82-83/-0, desarg:0:81-82-83/-6
+t=3 (7, 9^3, 5)_9 t3c3ff6542536: |Aut| = 2592, linear: nein, Herkunft: Spezies dualhall:81:0-1-2/-0, dualhall:81:0-1-2/-6
+t=3 (7, 9^3, 5)_9 t3c4c2c6cb2c2: |Aut| = 244944, linear: ja, Herkunft: Spezies desarg:0:81-82-83/-6
+t=3 (7, 9^3, 5)_9 t3cb24fb89843: |Aut| = 1944, linear: nein, Herkunft: Spezies dualhall:81:0-1-2/-0, dualhall:81:0-1-3/-1, dualhall:81:0-1-3/-6
+t=4 (8, 9^4, 5)_9 t4c0cc8a0c61c: |Aut| = 419904, linear: ja, Herkunft: t3c06a1b1c960
+t=4 (8, 9^4, 5)_9 t4c67d405aab9: |Aut| = 314928, linear: ja, Herkunft: t3c236078658c
+t=4 (8, 9^4, 5)_9 t4cc28013f45b: |Aut| = 419904, linear: ja, Herkunft: t3c06a1b1c960
+t=4 (8, 9^4, 5)_9 t4ce68ea12511: |Aut| = 17635968, linear: ja, Herkunft: t3c4c2c6cb2c2
+t=4 (8, 9^4, 5)_9 t4cee4ce6bf15: |Aut| = 93312, linear: nein, Herkunft: t3c3ff6542536
+t=4 (8, 9^4, 5)_9 t4cf1c48b3667: |Aut| = 1679616, linear: ja, Herkunft: t3c236078658c
+t=5 (9, 9^5, 5)_9 t5c78bca9ec02: |Aut| = 34012224, linear: ja, Herkunft: t4c0cc8a0c61c
+t=5 (9, 9^5, 5)_9 t5c94850ae1a9: |Aut| = 7558272, linear: nein, Herkunft: t4cee4ce6bf15
+t=5 (9, 9^5, 5)_9 t5cce80e9a6f3: |Aut| = 68024448, linear: ja, Herkunft: t4cf1c48b3667
+t=6 (10, 9^6, 5)_9 t6c1d2b903cac: |Aut| = 6122200320, linear: ja, Herkunft: t5cce80e9a6f3
+t=7 (11, 9^7, 5)_9: keine Klassen
+[Dauer 61 s]
+
+===== Prüfsummen der Verifier (nur gelesen) =====
+verifiers/ca_verify.c: OK
+verifiers/verify_independent.py: OK
+verifiers/test_verifiers.py: OK
+git diff origin/main -- verifiers/: 0 Zeilen
