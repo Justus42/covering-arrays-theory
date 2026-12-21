@@ -1,0 +1,66 @@
+# gleichheit.sh 2026-12-21T16:45:24Z, Commit bc925e2, netz.c d1772742912534e9
+# Hardware: Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Threads; gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== 1. p = 7, K = 1..5, alle o (run_all.sh) =====
+K=1 alt: p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0 Lösungen-sha bfe363cb9b70ec4b
+K=1 bit: p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0 Lösungen-sha bfe363cb9b70ec4b
+K=1 liste: p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0 Lösungen-sha bfe363cb9b70ec4b
+K=1 output.txt (alter Lauf): p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0
+K=1: alt = bit = liste = output.txt
+K=2 alt: p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9 Lösungen-sha c2e37a1af1b9f092
+K=2 bit: p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9 Lösungen-sha c2e37a1af1b9f092
+K=2 liste: p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9 Lösungen-sha c2e37a1af1b9f092
+K=2 output.txt (alter Lauf): p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9
+K=2: alt = bit = liste = output.txt
+K=3 alt: p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6 Lösungen-sha 26f9af6de957b5c2
+K=3 bit: p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6 Lösungen-sha 26f9af6de957b5c2
+K=3 liste: p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6 Lösungen-sha 26f9af6de957b5c2
+K=3 output.txt (alter Lauf): p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6
+K=3: alt = bit = liste = output.txt
+K=4 alt: p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4 Lösungen-sha 872ea739361ff736
+K=4 bit: p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4 Lösungen-sha 872ea739361ff736
+K=4 liste: p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4 Lösungen-sha 872ea739361ff736
+K=4 output.txt (alter Lauf): p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4
+K=4: alt = bit = liste = output.txt
+K=5 alt: p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1 Lösungen-sha 6f027c8a3ed4d615
+K=5 bit: p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1 Lösungen-sha 6f027c8a3ed4d615
+K=5 liste: p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1 Lösungen-sha 6f027c8a3ed4d615
+K=5 output.txt (alter Lauf): p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1
+K=5: alt = bit = liste = output.txt
+
+===== 2. p = 11, K = 4, o = 14..62 (run_all.sh, Teil des Teillaufs) =====
+alt: p=11 K=4 o=14..62 Einheiten 809: Knoten 1654161 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686 | Zaehlweg alt, Wanduhr 4.47 s, Durchsatz 3.701e+05 Knoten/s | CPU 25.532 s user, 12.465 s Wanduhr | Lösungen-sha cd1ee326d0ed39e6 | Einheiten-sha efa6485b46a2ae16
+bit: p=11 K=4 o=14..62 Einheiten 809: Knoten 1654161 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686 | Zaehlweg bit, Wanduhr 3.17 s, Durchsatz 5.211e+05 Knoten/s | CPU 21.228 s user, 12.107 s Wanduhr | Lösungen-sha cd1ee326d0ed39e6 | Einheiten-sha efa6485b46a2ae16
+liste: p=11 K=4 o=14..62 Einheiten 809: Knoten 1654161 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686 | Zaehlweg liste, Wanduhr 2.01 s, Durchsatz 8.232e+05 Knoten/s | CPU 15.889 s user, 10.174 s Wanduhr | Lösungen-sha cd1ee326d0ed39e6 | Einheiten-sha efa6485b46a2ae16
+o14: alt = bit = liste (Lösungsmenge, Knoten und Lösungen je Einheit, Büschelzahlen)
+o=14: Knoten Lösungen neu 1021676 0, Teillauf 1021676 0
+o=17: Knoten Lösungen neu 568109 0, Teillauf 568109 0
+o=24: Knoten Lösungen neu 43442 0, Teillauf 43442 0
+o=25: Knoten Lösungen neu 18523 0, Teillauf 18523 0
+o=60: Knoten Lösungen neu 2404 56, Teillauf 2404 56
+o=62: Knoten Lösungen neu 7 0, Teillauf 7 0
+Lösungsmenge o >= 14 = teillauf/loes_o3.txt (56 Lösungen)
+
+===== 3. p = 11, K = 4, o = 3: Stichprobe jede 40. Einheit (Einheit i mit i mod 40 = 0) =====
+alt: p=11 K=4 o=3..3 Einheiten 25: Knoten 58974407 Loesungen 0 Bueschel B1=25 B2=25 B3=3730 B4=101044 | Zaehlweg alt, Wanduhr 145.07 s, Durchsatz 4.065e+05 Knoten/s | CPU 580.516 s user, 153.988 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4aea316f93caa21b
+bit: p=11 K=4 o=3..3 Einheiten 25: Knoten 58974407 Loesungen 0 Bueschel B1=25 B2=25 B3=3730 B4=101044 | Zaehlweg bit, Wanduhr 99.26 s, Durchsatz 5.942e+05 Knoten/s | CPU 400.195 s user, 107.984 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4aea316f93caa21b
+liste: p=11 K=4 o=3..3 Einheiten 25: Knoten 58974407 Loesungen 0 Bueschel B1=25 B2=25 B3=3730 B4=101044 | Zaehlweg liste, Wanduhr 45.58 s, Durchsatz 1.294e+06 Knoten/s | CPU 187.376 s user, 53.371 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4aea316f93caa21b
+o3s: alt = bit = liste (Lösungsmenge, Knoten und Lösungen je Einheit, Büschelzahlen)
+
+===== 4. Knuth-Schätzer: gleiche Ausgabe je Weg (netz est 11 4 100 1) =====
+alt: p=11 K=4 S=100 je o: Summe Knoten 1.872e+10 (SE 1.9e+09), Loesungen 55.68, Bueschel j=1..K: 11 5.34e+03 7.32e+05 1.92e+07  Zeit je Knoten 20.3 us
+bit: p=11 K=4 S=100 je o: Summe Knoten 1.872e+10 (SE 1.9e+09), Loesungen 55.68, Bueschel j=1..K: 11 5.34e+03 7.32e+05 1.92e+07  Zeit je Knoten 12.1 us
+liste: p=11 K=4 S=100 je o: Summe Knoten 1.872e+10 (SE 1.9e+09), Loesungen 55.68, Bueschel j=1..K: 11 5.34e+03 7.32e+05 1.92e+07  Zeit je Knoten 14.4 us
+Schätzer: alt = bit = liste (bis auf Zeitangabe)
+
+===== 5. Durchsatz auf o in {0, 2}: Stichprobe jede 145. Einheit (16 Einheiten) =====
+alt: p=11 K=4 o=0..2 Einheiten 16: Knoten 116814824 Loesungen 0 Bueschel B1=16 B2=16 B3=2903 B4=94061 | Zaehlweg alt, Wanduhr 331.32 s, Durchsatz 3.526e+05 Knoten/s | CPU 1090.918 s user, 339.228 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4e6c18676a800ade
+bit: p=11 K=4 o=0..2 Einheiten 16: Knoten 116814824 Loesungen 0 Bueschel B1=16 B2=16 B3=2903 B4=94061 | Zaehlweg bit, Wanduhr 232.96 s, Durchsatz 5.014e+05 Knoten/s | CPU 763.109 s user, 241.446 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4e6c18676a800ade
+liste: p=11 K=4 o=0..2 Einheiten 16: Knoten 116814824 Loesungen 0 Bueschel B1=16 B2=16 B3=2903 B4=94061 | Zaehlweg liste, Wanduhr 98.56 s, Durchsatz 1.185e+06 Knoten/s | CPU 324.627 s user, 107.512 s Wanduhr | Lösungen-sha e3b0c44298fc1c14 | Einheiten-sha 4e6c18676a800ade
+o02s: alt = bit = liste (Lösungsmenge, Knoten und Lösungen je Einheit, Büschelzahlen)
+alt: Knoten 116814824, Summe der Einheitenzeiten (Thread-Wanduhr) 1089.7 s, 9.328 µs/Knoten je Thread
+bit: Knoten 116814824, Summe der Einheitenzeiten (Thread-Wanduhr) 759.838 s, 6.504 µs/Knoten je Thread
+liste: Knoten 116814824, Summe der Einheitenzeiten (Thread-Wanduhr) 318.158 s, 2.723 µs/Knoten je Thread
+
+# Ende 2026-12-21T17:03:09Z
+rc=0
