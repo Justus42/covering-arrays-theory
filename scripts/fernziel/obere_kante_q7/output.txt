@@ -1,0 +1,46 @@
+== Teil 1: Positivkontrollen (controls.py) ==
+K1: Wiederholungscode (5, 3, 5)_3
+  R=1: mit echtem Code SAT, frei SAT (3 Woerter)
+  R=2: mit echtem Code SAT, frei SAT (3 Woerter)
+  R=3: mit echtem Code SAT, frei SAT (3 Woerter)
+K2: RS-Code [8, 4, 5]_7, Regel aus
+  R=1: mit echtem Code SAT, 1 Iter., 337 Woerter im Ball
+  R=2: mit echtem Code SAT, 1 Iter., 673 Woerter im Ball
+  R=3: mit echtem Code SAT, 1 Iter., 1729 Woerter im Ball
+K3: Nachschlage-Literale der Gradregel am RS-Code [8, 4, 5]_7 (R = 3)
+  3600 (Wort, Punkt)-Paare mit echter Tripelzahl erzwungen: SAT
+  40 Stichproben mit Tripelzahl + 1: 40 UNSAT, 0 SAT
+KONTROLLEN ok
+
+== Teil 2: q = 5, Radius 1 ==
+  Lemma T an : UNSAT, 8401 Var., 53777 Kl., CNF sha256 4dcbd1b177f6cb1155956ace0a9c28ee965b038e813483031dc8f38c9d2c734b
+  Lemma T aus: UNSAT, 3361 Var., 37649 Kl., CNF sha256 c750940d4159fd6a4f1dc0a8e4fc1a5046e4c02322828602d3cc17f68f563213
+
+== Teil 3: q = 7, Radius 1, V = {0..5} linear (vlinear.py) ==
+  n=9, Radius 1, ohne Lemma T, V linear: UNSAT (45361 Var., 1512865 Kl.)
+  n=8, Radius 1, V linear (Kontrolle): SAT
+  CNF n=9 sha256 3e41772182e4d0a26968e2daa46fd5546109c5a253c0266b288ba405ba3b5021
+  Pruefung des n=8-Zeugen mit check.py:
+    1. Schalen: k=5: 336 ok
+    2. max. Uebereinstimmung zweier Woerter: 3 (zulaessig <= 3)
+    3. d(x,c0)=2, d(x,C)=2: 1008 Woerter; l-Verteilung {6: 1008}, Mittel 6.0000; Kreistypen {(2, 2, 2): 336, (6,): 672}
+    GESAMT: ok
+
+== Teil 4: Welche Klauseln braucht der Widerspruch (V linear)? ==
+  nur s4        : UNSAT
+  nur s3        : SAT
+  nur s3+s4     : UNSAT
+  nur s4+LemmaT : UNSAT
+
+== Teil 5: Traeger durch U = {1,2,3,5} ausserhalb von V (V linear) ==
+  zulaessige Muster eines Traegers U+y auf U: 82
+  Vertraeglichkeitsgraph: 198 Kanten, 0 Dreiecke, bipartit: True, isolierte Muster: 12
+  V linear + Traeger U+y fuer y in (6, 7): SAT
+  V linear + Traeger U+y fuer y in (6, 7, 8): UNSAT
+  dieselben 9 Traeger, V frei (nicht linear festgelegt): SAT
+
+== Teil 6: 12 zufaellige V-Strukturen (Radius-1-Daten von (6,7^2,5)), Fortsetzung auf n = 9 ==
+  nicht zu OA(49) ergaenzbar, Fortsetzung UNSAT: 12
+
+== Teil 7: Stufe 0 (ein Spaltenpaar allein, 35 Permutationen, Lemma F + Lemma T) ==
+  SAT (die Familien R_ab eines Paars allein sind realisierbar)
