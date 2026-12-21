@@ -1,0 +1,6 @@
+Vorberechnung 8 s, W=592
+Plan p=11 K=4 o=0..2: Einheiten 2312, Schaetzung gesamt 1.717e+10 Knoten, N=4 Shards, Planzeit 204 s
+  Shard 0: Einheiten 536, Schaetzung 4.292e+09 Knoten (25.0%)
+  Shard 1: Einheiten 590, Schaetzung 4.292e+09 Knoten (25.0%)
+  Shard 2: Einheiten 632, Schaetzung 4.292e+09 Knoten (25.0%)
+  Shard 3: Einheiten 554, Schaetzung 4.292e+09 Knoten (25.0%)

@@ -2247,3 +2247,63 @@ Lieferung: [`T4_MOONSHOT_ASTRA.md`](T4_MOONSHOT_ASTRA.md), Prüfer `scripts/fern
   - Alle bekannten Laguerre-Ebenen ungerader Ordnung sind miquelsch.
   - **Einordnung Claude:** Ein `(q+2, q⁴, q−1)`-Code bei ungeradem `q ≥ 5` bräuchte also lauter **nicht miquelsche** Schichten. Nach Chen–Kaerlein hätte dann keine Schicht eine desarguessche Ableitung. Das ist die bekannte Abhängigkeit von der Ebenen-Klassifikation (vgl. Nr. 335), kein neuer Zugang.
 - **Fazit.** Die Symmetrieschranken sind ein kleines, sauberes Teilresultat, aber kein Hebel auf den allgemeinen Fall. Der Strang `t = 4` endet hier, solange kein neuer Ansatz kommt. Die Literaturwache bei Gemini Deep Research läuft noch.
+
+## Nachtrag 166 – Lemma Z: Streifenkern-Moonshot (Fable, PR #624), 21.12.2026
+
+Lieferung: [`LEMMA_Z_STREIFEN_FABLE.md`](LEMMA_Z_STREIFEN_FABLE.md), `scripts/fernziel/lemma_z_streifen_fable/`. Kurzabnahme.
+
+- **Ergebnis.** Lemma Z ist nicht bewiesen, ein Gegenmodell gibt es auch nicht.
+  - **Dots Schritte (1)–(3) aus Nachtrag 159 tragen** (Fable). Sie gelten sogar für jeden Code mit Abstand 3 in der Projektion auf `q+1` Spalten, nicht nur für Streifen.
+- **Neu (C, Handbeweise).**
+  - Satz 2: `d ≥ (q−1)(Q − c_a − h/2) − c_a/q`. In leichten Streifen steigt die Schwelle von `Q` auf `2Q`.
+  - Satz A: `q·d ≥ G + S₂`, eine Kopplung des Schattendefekts mit den gemischten Fasern. Der Gleichheitsfall von (3) kostet damit `d ≥ (q−2)Q`.
+  - Satz 3: Fast jedes alte Wort außerhalb eines leichten Streifens ist Ecke eines gleich beschrifteten Paars gelöschter Zeilen. Offen bleiben die schweren Flächen aus Nr. 302.
+- **Reproduziert.** `run.sh` (92 s), Ausgabe bytegleich, `SHA256SUMS` stimmt. Grenze: Alle bekannten kleinen Arrays haben `d > (q−1)Q`. Geprüft sind die Zählschritte, nicht die Endungleichung in einem Fall, in dem sie bindet.
+
+## Nachtrag 167 – t = 4: zwei Erzeuger, C₅-Ausschluss, Skelett (Astra, PR #625); Gemini-Material und Literaturwache, 21.12.2026
+
+Lieferung:
+- [`T4_ZWEI_ERZEUGER_ASTRA.md`](T4_ZWEI_ERZEUGER_ASTRA.md);
+- Strategie [`astra-strategie-nl-mds-ideen.md`](astra-strategie-nl-mds-ideen.md);
+- Code `scripts/fernziel/t4_zwei_erzeuger/`.
+
+Dazu abgelegt:
+- Gemini-Gegenlese zu Nachtrag 165 ([`GEMINI_GEGENLESE_T4_2026-12-21.md`](GEMINI_GEGENLESE_T4_2026-12-21.md));
+- Geminis Umformulierungen inkl. Skelett ([`GEMINI_UMFORMULIERUNGEN_MDS_2026-12-21.md`](GEMINI_UMFORMULIERUNGEN_MDS_2026-12-21.md));
+- Geminis zweite Strategie-Einordnung ([`GEMINI_STRATEGIE_MDS_2_2026-12-21.md`](GEMINI_STRATEGIE_MDS_2_2026-12-21.md));
+- Gemini-Gegenlese zu #625 ([`GEMINI_GEGENLESE_625_2026-12-21.md`](GEMINI_GEGENLESE_625_2026-12-21.md));
+- Literaturwache GDR ([`GEMINI_LITERATURWACHE_T4_LAGUERRE_2026-12-21.pdf`](GEMINI_LITERATURWACHE_T4_LAGUERRE_2026-12-21.pdf)).
+
+- **Ergebnisse Astra.**
+  - Das Zwei-Erzeuger-Modell ist bei `q = 4, 5, 7, 8` unerfüllbar (Handbeweis bzw. vollständige Rechnung).
+  - Bei `q = 9, 11` bleibt es offen.
+  - Keine der 22 000 Färbungen mit `C₅`-Wirkung bei `q = 11` hat einen Partner, auch nicht bei asymmetrischer Gegenseite. Zusammen mit Nachtrag 165 wirkt der Stabilisator eines hypothetischen 12-Bogens frei, und seine Ordnung teilt 12.
+  - Gemini hat die Aussagen von Nachtrag 165 unabhängig bestätigt.
+- **Reproduziert.** `SHA256SUMS` 12/12. `run_all.sh exact` (47 s): Alle exakten Tests sind identisch mit `output.txt`.
+- **Wichtige Einschränkung (Gemini, bestätigt durch `output.txt`).** Die SAT-Läufe hatten ein Konfliktlimit statt eines echten Zeitbudgets:
+  - zwei Erzeuger, `q = 11`: 3·10⁶ Konflikte, 689 CPU-s;
+  - zwei Erzeuger, `q = 9`: 10⁶ Konflikte;
+  - Skelett, `q = 7, 9, 11`: je nur 2·10⁴ Konflikte.
+  - „Offen bei 9 und 11“ heißt also: **noch nicht ernsthaft gerechnet**, nicht „erfüllbar“.
+- **Gemini, harmonisches Gegenbeispiel (C, nicht von Claude nachgerechnet).** Die gekoppelten Fast-Einfaktorisierungen der Paarwörter `x_e` allein sind für jedes ungerade `q` widerspruchsfrei. Eine Konstruktion über `PGL(2, q)` mit harmonisch konjugierten Punkten erfüllt sie. Astras Ansatz 1 muss daher die Bedingung für disjunkte Paare oder die Tripelwörter `x_T` einbauen. Das Beispiel taugt als Positivkontrolle für jede Kodierung.
+- **Literaturwache (GDR).**
+  - `t = 4` ist für ungerades `q ≥ 11` offen.
+  - Es ist keine nicht miquelsche Laguerre-Ebene ungerader Ordnung bekannt, und für `n > 10` gibt es keine Klassifikation.
+  - Elation-Laguerre-Ebenen von Primzahlordnung sind miquelsch (Steinke 2024).
+  - `ρ(PRS(q+1, 3)) = q − 3` für alle ungeraden `q ≥ 5` (Kaipa 2017).
+  - Kein Literaturtreffer nimmt den Zwei-Erzeuger- oder den Skelett-Ansatz vorweg.
+- **Belegart.** Rechnungen B-r (reproduziert), Handbeweise C.
+- **Nächster Schritt.** Ein echter SAT-Lauf mit Budget und Zertifikat. Zur Kalibrierung zuerst `q = 9` ohne Symmetrie: Das Modell muss dort unerfüllbar sein.
+
+## Nachtrag 168 – p = 11: schnellere Zählung und Shard-Plan (Opus, PR #626), 21.12.2026
+
+Lieferung: [`P11_SHARDS_OPUS.md`](P11_SHARDS_OPUS.md), Änderungen in `scripts/fernziel/p11_zyklisch/` (`netz.c`, `volllauf/`). Kurzabnahme.
+
+- **Ergebnis.**
+  - Drei Zählwege mit identischem Suchbaum. Der Weg `liste` ist 3,43-mal schneller.
+  - Gleichheitsnachweis von Opus über alle bisher gerechneten Teile und Stichproben von `o = 0, 2`.
+  - 4 Shards zu je ≈ 4,3·10⁹ Knoten, erwartet ≈ 1 h je Shard auf 4 Threads.
+- **Geprüft durch Claude.**
+  - `SHA256SUMS` stimmt.
+  - Stichprobe `p = 7`, `K = 4, 5` mit `alt` und `liste`: Lösungsmengen und Zähler identisch und gleich `output.txt`.
+- **Belegart.** Infrastruktur B-r. Die Aufträge für die vier Shards und die Zusammenführung stehen im PR-Text von #626. Sie setzen voraus, dass dieser PR gemergt ist.

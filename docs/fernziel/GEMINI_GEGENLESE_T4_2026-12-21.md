@@ -1,0 +1,46 @@
+**Ja — ein eng begrenzter Zwei-Erzeuger-Test bei $q = 11$ lohnt sich, aber strikt zweistufig und mit festem Zeitbudget.** Die beiden von Astra gemeldeten Handbeweise sind als *Aussagen* unabhängig nachgerechnet vollständig wahr (beim ersten mit der im Target stehenden Bedingung $q \ge 5$), lösen aber das Hauptproblem noch nicht, weil ein hypothetisches Außenwort schlicht trivialen Stabilisator ($\vert{}H\vert{} = 1$) haben könnte.
+
+*(Prüfhinweis: `T4_MOONSHOT_ASTRA.md` und `check.py` lagen nicht bei und sind von hier aus nicht abrufbar. Ich prüfe daher die mathematischen **Aussagen** der ersten beiden Punkte eigenständig, nicht Astras schriftliche Beweise A–C, nicht die Literaturprüfung und nicht den konkreten $C_5$-Zeugen.)*
+
+---
+
+## 1. Unabhängige Prüfung der drei Teilergebnisse
+
+Sei $\mathcal{L}$ eine Laguerre-Ebene ungerader Ordnung $q$ (äquivalent zu einem $(q+1, q^3, q-1)_q$-Code) und $w$ ein Außenwort ($\vert{}w\vert{} = q + 1$, ein Punkt je Erzeuger, $\vert{}w \cap c\vert{} \le 3$ für jeden Kreis $c$). In jeder abgeleiteten projektiven Ebene $\Pi_{p_0}$ ($p_0 \in w \cap G_0$) bildet $O = (w \setminus \{p_0\}) \cup \{\infty\}$ ein **Oval** der Größe $q + 1$, wobei $\infty \in \ell_\infty$ der Fernpunkt der übrigen $q$ Erzeuger ist.
+
+* **Aussage 1 (Involution) — wahr für alle ungeraden Nichtquadrate $q \ge 5$:** Fixiert eine Involution $\tau \in \mathrm{Aut}(\mathcal{L})$ den Punkt $p_0 \in w$ und erhält $w$, induziert sie eine nichttriviale Involution $\bar{\tau}$ auf $\Pi_{p_0}$ mit $\bar{\tau}(\infty) = \infty$ und $\bar{\tau}(\ell_\infty) = \ell_\infty$. Nach Baers Satz ist $\bar{\tau}$ eine **Homologie** (kein Baer-Fall, da $q$ kein Quadrat; keine Elation, da $q$ ungerade) mit Zentrum $C \notin a$:
+* $C = \infty$ fixiert alle $G_j$ ($j \ge 1$) und damit ganz $w' = w \setminus \{p_0\}$; alle $q$ Punkte von $w'$ lägen auf dem Kreis $a$, Widerspruch zu $\vert{}w \cap a\vert{} \le 3$.
+* $a = \ell_\infty$ erzwingt $C = p_k \in w' \cap G_k$; dann wären $p_k, x, \bar{\tau}(x)$ für jedes $x \in w' \setminus \{p_k\}$ drei kollineare Punkte von $O$, Widerspruch.
+* Bleibt $\infty \in a = G_k$ und $C \in \ell_\infty \setminus \{\infty\}$: $\tau$ fixiert $G_k$ punktweise und paart die übrigen $q - 1$ Erzeuger. Dasselbe Argument in $\Pi_{p_k}$ fixiert $G_0$ punktweise. Für $q \ge 5$ existieren mindestens zwei Bahnen $\{x_1, \tau(x_1)\}$ und $\{x_2, \tau(x_2)\}$ in $w \setminus \{p_0, p_k\}$. Der eindeutige Kreis $c$ durch $x_1, \tau(x_1), x_2$ trifft $G_0$ in einem Fixpunkt $r$, ist also $\tau$-invariant und enthält auch $\tau(x_2)$ — damit $\vert{}w \cap c\vert{} \ge 4$, Widerspruch. *(Prüfpunkt für den Bericht: Für $q = 3$ gilt das nicht, weil $q - 1 = 2 < 4$; dort liefert $C = \{\sum x_i = 0\}$, $w = (1,0,0,0)$ und Spaltentausch $(3\,4)$ ein triviales Gegenbeispiel. Im Text sollte $q \ge 5$ explizit stehen.)*
+
+
+* **Aussage 2 ($q = 11$: $\vert{}H_{p_0}\vert{} \in \{1, 5\}$ und $\vert{}H\vert{} \mid 60$) — wahr:** $H_{p_0}$ operiert treu auf $w'$ (ein Element, das ganz $w'$ fixiert, fixiert alle $12$ Punkte von $O$; jede echte Unterebene von $\Pi_{p_0}$ hat nach Bruck Ordnung $m^2 + m \le 11$, also $m = 2$, und damit höchstens $m + 1 = 3$ Geraden durch $\infty$). Dasselbe Bruck-Argument begrenzt die Fixpunktzahl $f$ jedes $g \in H_{p_0} \setminus \{1\}$ auf $w'$ auf $f \le 2$:
+* Ordnung $2$: ausgeschlossen durch Aussage 1.
+* Ordnung $7$: $11 \equiv 4 \pmod 7$ erzwingt $f \ge 4 > 2$, unmöglich.
+* Ordnung $3$: $11 \equiv 2 \pmod 3$ erzwingt $f = 2$ (etwa $p_1 \in G_1, p_2 \in G_2$). Da $10 \equiv 1 \pmod 3$, existiert auf $G_1$ und $G_2$ jeweils ein zweiter Fixpunkt $x_1, x_2$; das Viereck $\{p_1, x_1, p_2, x_2\}$ macht $\mathrm{Fix}(\bar{g})$ zur Fano-Unterebene ($m = 2$), sodass $G_0, G_1, G_2$ jeweils **genau** zwei Fixpunkte tragen. Die Kreise zweier verschiedener $3$-Zykel von $w \setminus \{p_0, p_1, p_2\}$ sind $g$-invariant, treffen daher beide $\{x_0, x_1, x_2\}$ und fallen zusammen ($\vert{}c \cap w\vert{} \ge 6$), Widerspruch.
+* Ordnung $11$: $g$ fixiert $G_0$ punktweise und zyklisiert $w'$. Für jedes der $10$ Punkte $r \in G_0 \setminus \{p_0\}$ bilden die Kreise durch $r$ mit $k \ge 1$ Treffern in $w'$ Bahnen der Länge $11$. Ist $a_k$ die Zahl dieser Bahnen, gilt $a_2 + 3 a_3 = \binom{11}{2}/11 = 5$, also $a_3 \le 1$. Zusammen liegen höchstens $10 \cdot 11 = 110$ Dreierkreise vor — im Widerspruch zu $\binom{11}{3} = 165$ Tripeln in $w'$.
+* Ordnung $25$: In $C_5 \times C_5$ fixiert jedes nichttriviale Element genau $1$ Punkt von $w'$ ($f \le 2$, $f \equiv 1 \pmod 5$); Burnside liefert $(11 + 24)/25 = 7/5 \notin \mathbb{Z}$, unmöglich. Damit $\vert{}H_{p_0}\vert{} \in \{1, 5\}$.
+* Gesamtstabilisator $H$: Operiert $H$ semiregulär auf $w$, gilt $\vert{}H\vert{} \mid 12 \mid 60$. Hat ein $p_0$ Stabilisator $C_5$ (Bahnengrößen $1, 1, 5, 5$ auf $w$), liegt $\vert{}H \cdot p_0\vert{}$ in $\{1, 2, 6, 7, 11, 12\}$, also $\vert{}H\vert{} \in \{5, 10, 30, 35, 55, 60\}$. Bei $35$ und $55$ fixiert ein Element der Ordnung $7$ bzw. $11$ mindestens einen Punkt von $w$, Widerspruch. Alle übrigen Werte teilen $60$.
+
+
+* **Aussage 3 ($C_5$-Zeuge an einem Erzeuger) — plausibel, aber unbestätigt:** An einem Erzeuger $G_0$ müssen die $\binom{11}{3} = 165$ Tripel von $w'$ auf die $10$ Punkte von $G_0 \setminus \{p_0\}$ so verteilt werden, dass jeder Punkt ein partielles Steiner-Tripelsystem $\mathrm{PSTS}(11)$ trägt. Da die Packungszahl $D(2, 3, 11) = 17$ beträgt (der Restgraph auf $55 - 51 = 4$ Kanten ist zwingend ein $C_4$), liegt die Gesamtkapazität bei $10 \cdot 17 = 170$. Ein Überschuss von **$5$ Tripeln** existiert also (anders als bei $q = 5$, wo $4 \cdot D(2,3,5) = 8 < 10 = \binom{5}{3}$ sofort den Ein-Erzeuger-Widerspruch liefert). Ohne `check.py` bleibt der konkrete $C_5$-Zeuge ungeprüft.
+
+---
+
+## 2. Bewertung der Entscheidungsfrage: Zwei-Erzeuger-Test bei $q = 11$
+
+Der Test ist aus einem ganz konkreten Grund **ungewöhnlich aussichtsreich** bei $q = 11$: Für $q \equiv 5 \pmod 6$ verliert man an jedem Punkt von $G_0 \setminus \{p_0\}$ einen $C_4$-Rest, sodass der Ein-Erzeuger-Spielraum exakt $\frac{(q-1)(q-8)}{6}$ beträgt — bei $q = 11$ sind das nur **$5$ Tripel** ($165$ von $170$), während $q = 13$ schon $26$ Tripel Luft hat ($286$ von $312$) und große Mengen von $\mathrm{STS}(13)$ zulässt. $q = 11$ ist also der **mit Abstand engste** offene Fall der gesamten Vermutung.
+
+Koppelt man zwei Erzeuger $G_0$ und $G_1$ ($w'' = w \setminus \{p_0, p_1\}$ hat $10$ Punkte), landen die $\binom{10}{3} = 120$ Tripel von $w''$ in einem $10 \times 10$-Raster $(r_{0,i}, r_{1,j})$ mit **paarweise disjunkten** Tripeln je Zelle (daher `Zellgröße ≤ ⌊10/3⌋ = 3`), ergänzt um je $45$ Randtripel mit $p_1$ bzw. $p_0$ (zusammen $120 + 45 + 45 + 10 = 220 = \binom{12}{3}$).
+
+* **Was im Erfolgsfall herausspringt:** Liefert der **unbeschränkte** Zwei-Erzeuger-Test `UNSAT`, ist $\mathrm{OA}(11^4; 4, 13, 11)$ **komplett, Desargues-frei und ohne MOLS-Katalog ausgeschlossen** — der erste echte Fall der nichtlinearen MDS-Vermutung jenseits von $q \le 9$.
+* **Der Haken:** Die Suchgröße ($120$ Tripel in $100$ Zellen plus $90$ Randtripel) ist deutlich größer als bei einem Erzeuger, und selbst ein Erfolg bei $q = 11$ überträgt sich wegen des größeren Spielraums nicht automatisch auf $q = 13, 17, \dots$. Außerdem reicht eine `UNSAT`-Aussage *nur* unter $C_5$-Symmetrie nicht für den allgemeinen Ausschluss (wohl aber ein `SAT`-Zeuge für die sofortige Falsifikation des Zwei-Erzeuger-Ansatzes).
+
+**Konkrete Leitplanken für den Auftrag an Astra:**
+
+1. **Zuerst als Falsifikationstest (schnell):** Den Zwei-Erzeuger-Test zunächst **mit $C_5$-Symmetrie** an den beiden fixierten Erzeugern $G_0, G_1$ laufen lassen (plus optional einen kurzen Kalibrierungslauf bei $q = 9$, falls noch nicht geschehen). Findet der Solver eine Lösung, ist die Zwei-Erzeuger-Relaxation sofort widerlegt — Abbruch ohne stundenlange Suche.
+2. **Volle Zell-Partition mitnehmen, nicht nur Tripel:** In jeder Zelle $(i, j)$ (inklusive der Randzellen mit $p_1$ bzw. $p_0$) partitionieren die Kreise $w''$ in paarweise disjunkte Blöcke der Größe $\in \{1, 2, 3\}$ (nicht bloß die Tripel); über jede Zeile $i$ bzw. Spalte $j$ zusammen müssen die Blöcke der Größe $2$ und $3$ jedes Paar von $w''$ exakt einmal überdecken. Das ist deutlich schärfer als eine reine `Zellgröße ≤ 3`-Bedingung auf den Tripeln allein.
+3. **Hartes Zeitbudget für den unbeschränkten Lauf:** Nur wenn der $C_5$-Fall `UNSAT` ist, den allgemeinen $q = 11$-Test starten — mit explizitem Zeit- oder Knotendeckel (anders als beim letzten Lauf, wo kein Budget gesetzt war).
+4. **PR #622 erst nach kurzer Prüfung mergen:** Vor dem Merge kurz in `T4_MOONSHOT_ASTRA.md` prüfen, ob $q \ge 5$ in Aussage 1 steht, was genau hinter dem dritten Handbeweis (`A–C`) steckt und was die Literaturprüfung zu bestehenden Symmetriesätzen für Laguerre-Ebenen (insb. Ordnung $11$) ergeben hat.
+
+Willst du `T4_MOONSHOT_ASTRA.md` kurz hier reinkopieren, damit ich die Beweise A–C und die Literaturprüfung vor dem Merge von PR #622 gegenlese, oder soll ich dir direkt den eng geschnittenen Auftrag mit Zeitbudget für den Zwei-Erzeuger-Test formulieren?

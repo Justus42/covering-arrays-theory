@@ -1,0 +1,49 @@
+q=4 rows=0
+q=4 colourings=0 events=3
+ordered survivors (TT, +TP, +PP): 0 0 0
+5 colourings 0
+5 signatures 0
+5 compatible False
+7 colourings 3360
+7 signatures 3360
+7 compatible False
+q=8 rows=840
+q=8 colourings=15360 events=840
+ordered survivors (TT, +TP, +PP): 6720 0 0
+787b4185a5080dcd9b60ee62e582827bcde192ed7e385379dd67bbfc1520b495  q8.txt
+q=9 C2 fixed rows, nontrivial row orbits: 296 9600
+q=9 colourings=15936 events=924
+ordered survivors (TT, +TP, +PP): 0 0 0
+525ab9528d8ad2130cbe0068f659e282412835cdece3a2b710939c68380f2bf3  q9.txt
+9 checked 83 nodes 395646
+9 checked 332 nodes 1573991
+q=9 C3 fixed rows, nontrivial row orbits: 48 1668
+q=9 colourings=6912 events=924
+ordered survivors (TT, +TP, +PP): 0 0 0
+ecdccb5aa6958d10b38ff0b5db4ddc953ec2eb8308d92e3c9522c01375c1858c  q9.txt
+9 checked 576 nodes 3067992
+9 checked 240 nodes 1248646
+q=9 C3 fixed rows, nontrivial row orbits: 213 3690
+q=9 free C3 colourings=15930
+3a6f7c1a925dc07e06cbd92cfa6d7e9eb8c762ebe0b8c58cb5869afe2d6a8921  q9.txt
+9 checked 933 nodes 4839614
+q=11 C5 cycle representatives=120 first classes=49060
+q=11 colourings=22000 events=1332
+ordered survivors (TT, +TP, +PP): 0 0 0
+403f0ae4bfeed924dc982f9fe0472dc708f60fa6231996de0f0be84d2424353c  q11.txt
+11 checked 550 nodes 232955187
+11 checked 1100 nodes 468864173
+11 11060 198664
+None {'restarts': 50595, 'conflicts': 3000000, 'decisions': 6723337, 'propagations': 564388057}
+9 3768 51636
+None {'restarts': 19290, 'conflicts': 1000001, 'decisions': 1716030, 'propagations': 120419554}
+skeleton 4 20 285 555
+False {'restarts': 0, 'conflicts': 0, 'decisions': 0, 'propagations': 140}
+skeleton 5 35 1260 3780
+False {'restarts': 0, 'conflicts': 18, 'decisions': 150, 'propagations': 702}
+skeleton 7 84 12488 68048
+None {'restarts': 1169, 'conflicts': 20002, 'decisions': 48065, 'propagations': 2905415}
+skeleton 9 165 70920 599420
+None {'restarts': 206, 'conflicts': 20000, 'decisions': 55280, 'propagations': 8668932}
+skeleton 11 286 285780 3474240
+None {'restarts': 291, 'conflicts': 20002, 'decisions': 73250, 'propagations': 19158447}
