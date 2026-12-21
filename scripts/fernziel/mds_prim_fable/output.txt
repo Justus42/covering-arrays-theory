@@ -1,0 +1,191 @@
+== Bueschel-Reinheit (pencil.c) ==
+q = 7, |P| = 7, Codelaenge n = 8, freie Geraden durch V: r = 1
+  Klasse 1: Z = {}, Paar (0,1): Boegen 6, reine Bueschel 1, Ueberdeckungen 1, Knoten 7 -> rein
+Summe q = 7, |P| = 7: 1 Klassen, davon rein 1, unrein 0, offen 0
+q = 7, |P| = 6, Codelaenge n = 7, freie Geraden durch V: r = 2
+  Klasse 1: Z = {0}, Paar (1,2): Boegen 12, reine Bueschel 2, Ueberdeckungen 2, Knoten 13 -> rein
+  Klasse 2: Z = {0}, Paar (1,3): Boegen 12, reine Bueschel 2, Ueberdeckungen 2, Knoten 13 -> rein
+  Klasse 3: Z = {0}, Paar (1,6): Boegen 12, reine Bueschel 2, Ueberdeckungen 2, Knoten 13 -> rein
+Summe q = 7, |P| = 6: 3 Klassen, davon rein 3, unrein 0, offen 0
+q = 7, |P| = 5, Codelaenge n = 6, freie Geraden durch V: r = 3
+  Klasse 1: Z = {0,1}, Paar (2,3): Boegen 42, reine Bueschel 7, Ueberdeckungen 94, Knoten 361 -> UNREIN
+  Klasse 2: Z = {0,1}, Paar (2,4): Boegen 42, reine Bueschel 7, Ueberdeckungen 60, Knoten 267 -> UNREIN
+  Klasse 3: Z = {0,1}, Paar (3,5): Boegen 42, reine Bueschel 7, Ueberdeckungen 91, Knoten 321 -> UNREIN
+Summe q = 7, |P| = 5: 3 Klassen, davon rein 0, unrein 3, offen 0
+q = 11, |P| = 11, Codelaenge n = 12, freie Geraden durch V: r = 1
+  Klasse 1: Z = {}, Paar (0,1): Boegen 10, reine Bueschel 1, Ueberdeckungen 1, Knoten 11 -> rein
+Summe q = 11, |P| = 11: 1 Klassen, davon rein 1, unrein 0, offen 0
+q = 11, |P| = 10, Codelaenge n = 11, freie Geraden durch V: r = 2
+  Klasse 1: Z = {0}, Paar (1,2): Boegen 20, reine Bueschel 2, Ueberdeckungen 2, Knoten 21 -> rein
+  Klasse 2: Z = {0}, Paar (1,3): Boegen 20, reine Bueschel 2, Ueberdeckungen 2, Knoten 21 -> rein
+  Klasse 3: Z = {0}, Paar (1,5): Boegen 20, reine Bueschel 2, Ueberdeckungen 2, Knoten 21 -> rein
+  Klasse 4: Z = {0}, Paar (1,7): Boegen 20, reine Bueschel 2, Ueberdeckungen 2, Knoten 21 -> rein
+  Klasse 5: Z = {0}, Paar (1,10): Boegen 20, reine Bueschel 2, Ueberdeckungen 2, Knoten 21 -> rein
+Summe q = 11, |P| = 10: 5 Klassen, davon rein 5, unrein 0, offen 0
+q = 11, |P| = 9, Codelaenge n = 10, freie Geraden durch V: r = 3
+  Klasse 1: Z = {0,1}, Paar (2,3): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 2: Z = {0,1}, Paar (2,4): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 3: Z = {0,1}, Paar (2,6): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 42 -> rein
+  Klasse 4: Z = {0,1}, Paar (2,8): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 5: Z = {0,1}, Paar (3,4): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 6: Z = {0,1}, Paar (3,5): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 7: Z = {0,1}, Paar (3,7): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+  Klasse 8: Z = {0,1}, Paar (3,9): Boegen 40, reine Bueschel 4, Ueberdeckungen 4, Knoten 41 -> rein
+Summe q = 11, |P| = 9: 8 Klassen, davon rein 8, unrein 0, offen 0
+q = 11, |P| = 8, Codelaenge n = 9, freie Geraden durch V: r = 4
+  Klasse 1: Z = {0,1,2}, Paar (3,4): Boegen 320, reine Bueschel 32, Ueberdeckungen 140, Knoten 15067 -> UNREIN
+  Klasse 2: Z = {0,1,2}, Paar (3,5): Boegen 320, reine Bueschel 32, Ueberdeckungen 110, Knoten 15027 -> UNREIN
+  Klasse 3: Z = {0,1,2}, Paar (3,6): Boegen 320, reine Bueschel 32, Ueberdeckungen 126, Knoten 15037 -> UNREIN
+  Klasse 4: Z = {0,1,2}, Paar (3,7): Boegen 320, reine Bueschel 32, Ueberdeckungen 364, Knoten 17682 -> UNREIN
+  Klasse 5: Z = {0,1,2}, Paar (3,8): Boegen 320, reine Bueschel 32, Ueberdeckungen 82, Knoten 17756 -> UNREIN
+  Klasse 6: Z = {0,1,2}, Paar (3,10): Boegen 320, reine Bueschel 32, Ueberdeckungen 401, Knoten 18837 -> UNREIN
+  Klasse 7: Z = {0,1,3}, Paar (2,4): Boegen 320, reine Bueschel 32, Ueberdeckungen 83, Knoten 16454 -> UNREIN
+  Klasse 8: Z = {0,1,3}, Paar (2,5): Boegen 320, reine Bueschel 32, Ueberdeckungen 91, Knoten 16102 -> UNREIN
+  Klasse 9: Z = {0,1,3}, Paar (2,6): Boegen 320, reine Bueschel 32, Ueberdeckungen 86, Knoten 15819 -> UNREIN
+  Klasse 10: Z = {0,1,3}, Paar (2,7): Boegen 320, reine Bueschel 32, Ueberdeckungen 192, Knoten 15270 -> UNREIN
+  Klasse 11: Z = {0,1,3}, Paar (2,8): Boegen 320, reine Bueschel 32, Ueberdeckungen 94, Knoten 16561 -> UNREIN
+  Klasse 12: Z = {0,1,3}, Paar (2,9): Boegen 320, reine Bueschel 32, Ueberdeckungen 173, Knoten 15701 -> UNREIN
+  Klasse 13: Z = {0,1,3}, Paar (2,10): Boegen 320, reine Bueschel 32, Ueberdeckungen 146, Knoten 14091 -> UNREIN
+  Klasse 14: Z = {0,1,3}, Paar (4,5): Boegen 320, reine Bueschel 32, Ueberdeckungen 94, Knoten 16472 -> UNREIN
+  Klasse 15: Z = {0,1,3}, Paar (4,9): Boegen 320, reine Bueschel 32, Ueberdeckungen 216, Knoten 15171 -> UNREIN
+  Klasse 16: Z = {0,1,3}, Paar (5,6): Boegen 320, reine Bueschel 32, Ueberdeckungen 152, Knoten 15488 -> UNREIN
+Summe q = 11, |P| = 8: 16 Klassen, davon rein 0, unrein 16, offen 0
+q = 13, |P| = 13, Codelaenge n = 14, freie Geraden durch V: r = 1
+  Klasse 1: Z = {}, Paar (0,1): Boegen 12, reine Bueschel 1, Ueberdeckungen 1, Knoten 13 -> rein
+Summe q = 13, |P| = 13: 1 Klassen, davon rein 1, unrein 0, offen 0
+q = 13, |P| = 12, Codelaenge n = 13, freie Geraden durch V: r = 2
+  Klasse 1: Z = {0}, Paar (1,2): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+  Klasse 2: Z = {0}, Paar (1,3): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+  Klasse 3: Z = {0}, Paar (1,4): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+  Klasse 4: Z = {0}, Paar (1,5): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+  Klasse 5: Z = {0}, Paar (1,6): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+  Klasse 6: Z = {0}, Paar (1,12): Boegen 24, reine Bueschel 2, Ueberdeckungen 2, Knoten 25 -> rein
+Summe q = 13, |P| = 12: 6 Klassen, davon rein 6, unrein 0, offen 0
+q = 13, |P| = 11, Codelaenge n = 12, freie Geraden durch V: r = 3
+  Klasse 1: Z = {0,1}, Paar (2,3): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 2: Z = {0,1}, Paar (2,4): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 3: Z = {0,1}, Paar (2,5): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 4: Z = {0,1}, Paar (2,6): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 5: Z = {0,1}, Paar (2,7): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 6: Z = {0,1}, Paar (3,4): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 7: Z = {0,1}, Paar (3,5): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 8: Z = {0,1}, Paar (3,8): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 9: Z = {0,1}, Paar (3,9): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 50 -> rein
+  Klasse 10: Z = {0,1}, Paar (3,10): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 11: Z = {0,1}, Paar (3,11): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+  Klasse 12: Z = {0,1}, Paar (4,10): Boegen 48, reine Bueschel 4, Ueberdeckungen 4, Knoten 49 -> rein
+Summe q = 13, |P| = 11: 12 Klassen, davon rein 12, unrein 0, offen 0
+q = 13, |P| = 10, Codelaenge n = 11, freie Geraden durch V: r = 4
+  Klasse 1: Z = {0,1,2}, Paar (3,4): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 106 -> rein
+  Klasse 2: Z = {0,1,2}, Paar (3,5): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 106 -> rein
+  Klasse 3: Z = {0,1,2}, Paar (3,6): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 127 -> UNREIN
+  Klasse 4: Z = {0,1,2}, Paar (3,7): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 104 -> rein
+  Klasse 5: Z = {0,1,2}, Paar (3,8): Boegen 96, reine Bueschel 8, Ueberdeckungen 20, Knoten 197 -> UNREIN
+  Klasse 6: Z = {0,1,2}, Paar (3,9): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 123 -> UNREIN
+  Klasse 7: Z = {0,1,2}, Paar (3,10): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 122 -> UNREIN
+  Klasse 8: Z = {0,1,2}, Paar (3,12): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 121 -> rein
+  Klasse 9: Z = {0,1,2}, Paar (6,9): Boegen 96, reine Bueschel 8, Ueberdeckungen 12, Knoten 157 -> UNREIN
+  Klasse 10: Z = {0,1,3}, Paar (2,4): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 103 -> rein
+  Klasse 11: Z = {0,1,3}, Paar (2,5): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 113 -> rein
+  Klasse 12: Z = {0,1,3}, Paar (2,6): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 103 -> rein
+  Klasse 13: Z = {0,1,3}, Paar (2,7): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 103 -> rein
+  Klasse 14: Z = {0,1,3}, Paar (2,8): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 101 -> rein
+  Klasse 15: Z = {0,1,3}, Paar (2,9): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 116 -> UNREIN
+  Klasse 16: Z = {0,1,3}, Paar (2,10): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 99 -> rein
+  Klasse 17: Z = {0,1,3}, Paar (2,11): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 106 -> rein
+  Klasse 18: Z = {0,1,3}, Paar (2,12): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 108 -> rein
+  Klasse 19: Z = {0,1,3}, Paar (4,5): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 105 -> rein
+  Klasse 20: Z = {0,1,3}, Paar (4,6): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 103 -> rein
+  Klasse 21: Z = {0,1,3}, Paar (4,9): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 101 -> rein
+  Klasse 22: Z = {0,1,3}, Paar (5,6): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 106 -> rein
+  Klasse 23: Z = {0,1,3}, Paar (5,7): Boegen 96, reine Bueschel 8, Ueberdeckungen 12, Knoten 131 -> UNREIN
+  Klasse 24: Z = {0,1,3}, Paar (5,11): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 108 -> rein
+  Klasse 25: Z = {0,1,4}, Paar (2,3): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 120 -> UNREIN
+  Klasse 26: Z = {0,1,4}, Paar (2,5): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 116 -> UNREIN
+  Klasse 27: Z = {0,1,4}, Paar (2,7): Boegen 96, reine Bueschel 8, Ueberdeckungen 8, Knoten 106 -> rein
+  Klasse 28: Z = {0,1,4}, Paar (2,11): Boegen 96, reine Bueschel 8, Ueberdeckungen 16, Knoten 154 -> UNREIN
+  Klasse 29: Z = {0,1,4}, Paar (3,5): Boegen 96, reine Bueschel 8, Ueberdeckungen 10, Knoten 117 -> UNREIN
+Summe q = 13, |P| = 10: 29 Klassen, davon rein 18, unrein 11, offen 0
+== Klassifikation mit desarguesscher Ableitung (global.c) ==
+q = 5, |P| = 5, Codes (6, 5^3, 4), r = 1
+  Klasse 1: Z = {}: Boegen 100 = 1 Bahnen, Spalten 1000, Loesungen 1, Knoten 101 -> alle linear
+Summe q = 5, |P| = 5: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 7, |P| = 7, Codes (8, 7^3, 6), r = 1
+  Klasse 1: Z = {}: Boegen 294 = 1 Bahnen, Spalten 10290, Loesungen 1, Knoten 295 -> alle linear
+Summe q = 7, |P| = 7: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 7, |P| = 6, Codes (7, 7^3, 5), r = 2
+  Klasse 1: Z = {0}: Boegen 588 = 2 Bahnen, Spalten 5880, Loesungen 2, Knoten 589 -> alle linear
+Summe q = 7, |P| = 6: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 7, |P| = 5, Codes (6, 7^3, 4), r = 3
+  Klasse 1: Z = {0,1}: Boegen 2058 = 7 Bahnen, Spalten 2940, Loesungen 7, Knoten 2861 -> alle linear
+Summe q = 7, |P| = 5: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 11, |P| = 11, Codes (12, 11^3, 10), r = 1
+  Klasse 1: Z = {}: Boegen 1210 = 1 Bahnen, Spalten 199650, Loesungen 1, Knoten 1211 -> alle linear
+Summe q = 11, |P| = 11: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 11, |P| = 10, Codes (11, 11^3, 9), r = 2
+  Klasse 1: Z = {0}: Boegen 2420 = 2 Bahnen, Spalten 145200, Loesungen 2, Knoten 2421 -> alle linear
+Summe q = 11, |P| = 10: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 11, |P| = 9, Codes (10, 11^3, 8), r = 3
+  Klasse 1: Z = {0,1}: Boegen 4840 = 4 Bahnen, Spalten 101640, Loesungen 4, Knoten 4841 -> alle linear
+Summe q = 11, |P| = 9: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 11, |P| = 8, Codes (9, 11^3, 7), r = 4
+  Klasse 1: Z = {0,1,2}: Boegen 38720 = 32 Bahnen, Spalten 67760, Loesungen 32, Knoten 73366 -> alle linear
+  Klasse 2: Z = {0,1,3}: Boegen 38720 = 32 Bahnen, Spalten 67760, Loesungen 32, Knoten 73109 -> alle linear
+Summe q = 11, |P| = 8: 2 Klassen von P; alle Codes linear: 2, mit nichtlinearer Loesung: 0, offen: 0
+q = 13, |P| = 13, Codes (14, 13^3, 12), r = 1
+  Klasse 1: Z = {}: Boegen 2028 = 1 Bahnen, Spalten 580008, Loesungen 1, Knoten 2029 -> alle linear
+Summe q = 13, |P| = 13: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 13, |P| = 12, Codes (13, 13^3, 11), r = 2
+  Klasse 1: Z = {0}: Boegen 4056 = 2 Bahnen, Spalten 446160, Loesungen 2, Knoten 4057 -> alle linear
+Summe q = 13, |P| = 12: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 13, |P| = 11, Codes (12, 13^3, 10), r = 3
+  Klasse 1: Z = {0,1}: Boegen 8112 = 4 Bahnen, Spalten 334620, Loesungen 4, Knoten 8113 -> alle linear
+Summe q = 13, |P| = 11: 1 Klassen von P; alle Codes linear: 1, mit nichtlinearer Loesung: 0, offen: 0
+q = 13, |P| = 10, Codes (11, 13^3, 9), r = 4
+  Klasse 1: Z = {0,1,2}: Boegen 16224 = 8 Bahnen, Spalten 243360, Loesungen 8, Knoten 16249 -> alle linear
+  Klasse 2: Z = {0,1,3}: Boegen 16224 = 8 Bahnen, Spalten 243360, Loesungen 8, Knoten 16225 -> alle linear
+  Klasse 3: Z = {0,1,4}: Boegen 16224 = 8 Bahnen, Spalten 243360, Loesungen 8, Knoten 16225 -> alle linear
+Summe q = 13, |P| = 10: 3 Klassen von P; alle Codes linear: 3, mit nichtlinearer Loesung: 0, offen: 0
+== check.py ==
+Teil 1: Bueschel-Reinheit, Zweitprogramm
+  q=7 Z=[0] Paar=(1,2): Boegen 12, rein 2, Ueberdeckungen 2 -> rein
+  q=7 Z=[0] Paar=(1,3): Boegen 12, rein 2, Ueberdeckungen 2 -> rein
+  q=7 Z=[0] Paar=(1,6): Boegen 12, rein 2, Ueberdeckungen 2 -> rein
+  q=7 Z=[0, 1] Paar=(2,3): Boegen 42, rein 7, Ueberdeckungen 94 -> UNREIN
+  q=7 Z=[0, 1] Paar=(2,4): Boegen 42, rein 7, Ueberdeckungen 60 -> UNREIN
+  q=7 Z=[0, 1] Paar=(3,5): Boegen 42, rein 7, Ueberdeckungen 91 -> UNREIN
+  q=11 Z=[0] Paar=(1,2): Boegen 20, rein 2, Ueberdeckungen 2 -> rein
+  q=11 Z=[0] Paar=(1,10): Boegen 20, rein 2, Ueberdeckungen 2 -> rein
+  q=11 Z=[0, 1] Paar=(2,3): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(2,4): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(2,6): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(2,8): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(3,4): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(3,5): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(3,7): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+  q=11 Z=[0, 1] Paar=(3,9): Boegen 40, rein 4, Ueberdeckungen 4 -> rein
+Teil 2: Graphboegen ueber P und ihre Bahnen unter Gamma_V (Ordnung (q-1) q^2)
+  q=7 |P|=7: Boegen 294 = 1 Bahnen, davon auf Kegelschnitten 294 = 1 Bahnen, freie Geraden durch V: 1
+  q=7 |P|=6: Boegen 588 = 2 Bahnen, davon auf Kegelschnitten 588 = 2 Bahnen, freie Geraden durch V: 2
+  q=11 |P|=11: Boegen 1210 = 1 Bahnen, davon auf Kegelschnitten 1210 = 1 Bahnen, freie Geraden durch V: 1
+  q=11 |P|=10: Boegen 2420 = 2 Bahnen, davon auf Kegelschnitten 2420 = 2 Bahnen, freie Geraden durch V: 2
+  q=11 |P|=9: Boegen 4840 = 4 Bahnen, davon auf Kegelschnitten 3630 = 3 Bahnen, freie Geraden durch V: 3
+Teil 3: Gram-Matrix der Funktionen chi^-1(L(x)) auf P' (Diagonaldominanz fuer r^2 + 1 < q)
+  q=11, r=3 (r^2+1=10): kleinster Wert Diagonale - Zeilensumme = 1.000 (Schranke q-1-r-r(r-1) = 1) -> ok
+  q=13, r=3 (r^2+1=10): kleinster Wert Diagonale - Zeilensumme = 4.212 (Schranke q-1-r-r(r-1) = 3) -> ok
+  q=17, r=3 (r^2+1=10): kleinster Wert Diagonale - Zeilensumme = 7.698 (Schranke q-1-r-r(r-1) = 7) -> ok
+  q=19, r=4 (r^2+1=17): kleinster Wert Diagonale - Zeilensumme = 5.062 (Schranke q-1-r-r(r-1) = 2) -> ok
+  q=23, r=4 (r^2+1=17): kleinster Wert Diagonale - Zeilensumme = 8.000 (Schranke q-1-r-r(r-1) = 6) -> ok
+  q=29, r=5 (r^2+1=26): kleinster Wert Diagonale - Zeilensumme = 9.439 (Schranke q-1-r-r(r-1) = 3) -> ok
+Teil 4: nichtdesarguessche Netze der Ordnung p mit (p+1)/2 Klassen
+  p=7: [A,B]=[3,5], lineare Klassen C=[], Grad 4 (soll 4), Netzaxiom ok; theta bestimmt 5 Richtungen (soll 5), frei: [0, 1] und unendlich
+  p=11: [A,B]=[2,6], lineare Klassen C=[7, 8], Grad 6 (soll 6), Netzaxiom ok; theta bestimmt 7 Richtungen (soll 7), frei: [0, 1, 7, 8] und unendlich
+  p=13: [A,B]=[2,5], lineare Klassen C=[6, 7, 10], Grad 7 (soll 7), Netzaxiom ok; theta bestimmt 8 Richtungen (soll 8), frei: [0, 1, 6, 7, 10] und unendlich
+  p=17: [A,B]=[2,9], lineare Klassen C=[10, 11, 12, 14, 16], Grad 9 (soll 9), Netzaxiom ok; theta bestimmt 10 Richtungen (soll 10), frei: [0, 1, 10, 11, 12, 14, 16] und unendlich
+  p=19: [A,B]=[2,8], lineare Klassen C=[4, 6, 9, 10, 13, 16], Grad 10 (soll 10), Netzaxiom ok; theta bestimmt 11 Richtungen (soll 11), frei: [0, 1, 4, 6, 9, 10, 13, 16] und unendlich
+  p=23: [A,B]=[2,3], lineare Klassen C=[4, 5, 6, 11, 13, 15, 17, 22], Grad 12 (soll 12), Netzaxiom ok; theta bestimmt 13 Richtungen (soll 13), frei: [0, 1, 4, 5, 6, 11, 13, 15, 17, 22] und unendlich
+Teil 5: Starrheitslemma (Symbolpermutationen zwischen linearen MDS-Codes sind affin)
+  [4,2]_5: 20000 Stichproben, Bild affin-linear bei affinen Permutationen: 2299, bei nicht affinen: 0 (soll 0)
+  [5,3]_5: 20000 Stichproben, Bild affin-linear bei affinen Permutationen: 1357, bei nicht affinen: 0 (soll 0)
+  [4,2]_7: 20000 Stichproben, Bild affin-linear bei affinen Permutationen: 1246, bei nicht affinen: 0 (soll 0)
+  [5,2]_7: 20000 Stichproben, Bild affin-linear bei affinen Permutationen: 657, bei nicht affinen: 0 (soll 0)
