@@ -1,0 +1,132 @@
+== 1. mu(PRS(p+1, t-1)), Programm 1 (mu.c, alle Nebenklassen)
+mu.c p=5 t=4 nmiss=0: X = GRS[6,3], C(6,4) = 15 t-Mengen, Nebenklassen ausser X: 124 (erwartet 124)
+  kleinste Werte m (Nebenklassen): 2 (60) 3 (40) 5 (24)
+  mu = 2
+mu.c p=7 t=4 nmiss=0: X = GRS[8,3], C(8,4) = 70 t-Mengen, Nebenklassen ausser X: 16806 (erwartet 16806)
+  kleinste Werte m (Nebenklassen): 5 (504) 7 (2016) 8 (2184) 9 (1932) 10 (5418)
+  mu = 5
+mu.c p=7 t=5 nmiss=0: X = GRS[8,4], C(8,5) = 56 t-Mengen, Nebenklassen ausser X: 2400 (erwartet 2400)
+  kleinste Werte m (Nebenklassen): 5 (336) 7 (1008) 9 (672) 10 (336) 21 (48)
+  mu = 5
+mu.c p=11 t=4 nmiss=0: X = GRS[12,3], C(12,4) = 495 t-Mengen, Nebenklassen ausser X: 2357947690 (erwartet 2357947690)
+  kleinste Werte m (Nebenklassen): 15 (1320) 24 (13200) 26 (52800) 27 (51150) 28 (62700)
+  mu = 15
+mu.c p=11 t=5 nmiss=0: X = GRS[12,4], C(12,5) = 792 t-Mengen, Nebenklassen ausser X: 214358880 (erwartet 214358880)
+  kleinste Werte m (Nebenklassen): 30 (1320) 47 (13200) 48 (13200) 49 (13200) 50 (33000)
+  mu = 30
+
+== 2. mu, Programm 2 (mu2.py, Nullstellen-Normierung, dividierte Differenzen)
+mu2.py p=5 t=4: Vertreter lam = [2], normierte Woerter 6, min m = 2 (2 Woerter)
+  Vergleich C(p, t-1)/p = 2
+mu2.py p=7 t=4: Vertreter lam = [2, 3], normierte Woerter 800, min m = 5 (13 Woerter)
+  Vergleich C(p, t-1)/p = 5
+mu2.py p=7 t=5: Vertreter lam = [2, 3], normierte Woerter 456, min m = 5 (40 Woerter)
+  Vergleich C(p, t-1)/p = 5
+mu2.py p=11 t=4: Vertreter lam = [2, 3], normierte Woerter 42871776, min m = 15 (8 Woerter)
+  Vergleich C(p, t-1)/p = 15
+mu2.py p=11 t=5: Vertreter lam = [2, 3], normierte Woerter 31179472, min m = 30 (80 Woerter)
+  Vergleich C(p, t-1)/p = 30
+
+== 3. Lemma E: tiefe Loecher von Y = RS(k') auf p+2-j Punkten (m = 0 <=> tiefes Loch), Programm 1 (mu.c)
+   Aufruf mu p k'+1 j-1; Vorhersage: Zahl der Nebenklassen mit m = 0 ist (j-1)(p-1)
+mu.c p=5 t=3 nmiss=1: X = GRS[5,2], C(5,3) = 10 t-Mengen, Nebenklassen ausser X: 124 (erwartet 124)
+  kleinste Werte m (Nebenklassen): 0 (4) 1 (40) 2 (60) 4 (20)
+mu.c p=7 t=3 nmiss=1: X = GRS[7,2], C(7,3) = 35 t-Mengen, Nebenklassen ausser X: 16806 (erwartet 16806)
+  kleinste Werte m (Nebenklassen): 0 (6) 2 (588) 3 (3402) 4 (4032) 5 (2604)
+mu.c p=7 t=4 nmiss=1: X = GRS[7,3], C(7,4) = 35 t-Mengen, Nebenklassen ausser X: 2400 (erwartet 2400)
+  kleinste Werte m (Nebenklassen): 0 (6) 2 (42) 3 (420) 4 (714) 5 (420)
+mu.c p=7 t=3 nmiss=2: X = GRS[6,2], C(6,3) = 20 t-Mengen, Nebenklassen ausser X: 2400 (erwartet 2400)
+  kleinste Werte m (Nebenklassen): 0 (12) 1 (288) 2 (948) 3 (528) 4 (228)
+mu.c p=11 t=3 nmiss=1: X = GRS[11,2], C(11,3) = 165 t-Mengen, Nebenklassen ausser X: 2357947690 (erwartet 2357947690)
+  kleinste Werte m (Nebenklassen): 0 (10) 4 (1650) 5 (5170) 6 (149050) 7 (2085600)
+mu.c p=11 t=4 nmiss=1: X = GRS[11,3], C(11,4) = 330 t-Mengen, Nebenklassen ausser X: 214358880 (erwartet 214358880)
+  kleinste Werte m (Nebenklassen): 0 (10) 10 (110) 11 (1100) 12 (1100) 16 (4400)
+mu.c p=11 t=3 nmiss=2: X = GRS[10,2], C(10,3) = 120 t-Mengen, Nebenklassen ausser X: 214358880 (erwartet 214358880)
+  kleinste Werte m (Nebenklassen): 0 (20) 3 (6800) 4 (126000) 5 (1214520) 6 (5779100)
+
+== 4. Lemma E, Programm 2 (holes2.py, Lagrange, Zugehoerigkeit zu D_z)
+holes2.py p=5 k'=2 |Z|=1: Y = RS auf 5 Punkten, 10 (3)-Mengen, normierte Vertreter 31 (erwartet 31), tiefe Loecher (projektiv) 1, je z in D_z: {4: 1}
+  Lemma E: Cand(Y) hat 100 Woerter = (j-1)(p-1)p^k' = 100: gleich
+holes2.py p=7 k'=2 |Z|=1: Y = RS auf 7 Punkten, 35 (3)-Mengen, normierte Vertreter 2801 (erwartet 2801), tiefe Loecher (projektiv) 1, je z in D_z: {6: 1}
+  Lemma E: Cand(Y) hat 294 Woerter = (j-1)(p-1)p^k' = 294: gleich
+holes2.py p=7 k'=3 |Z|=1: Y = RS auf 7 Punkten, 35 (4)-Mengen, normierte Vertreter 400 (erwartet 400), tiefe Loecher (projektiv) 1, je z in D_z: {6: 1}
+  Lemma E: Cand(Y) hat 2058 Woerter = (j-1)(p-1)p^k' = 2058: gleich
+holes2.py p=7 k'=2 |Z|=2: Y = RS auf 6 Punkten, 20 (3)-Mengen, normierte Vertreter 400 (erwartet 400), tiefe Loecher (projektiv) 2, je z in D_z: {5: 1, 6: 1}
+  Lemma E: Cand(Y) hat 588 Woerter = (j-1)(p-1)p^k' = 588: gleich
+holes2.py p=11 k'=2 |Z|=1: Y = RS auf 11 Punkten, 165 (3)-Mengen, normierte Vertreter 235794769 (erwartet 235794769), tiefe Loecher (projektiv) 1, je z in D_z: {10: 1}
+  Lemma E: Cand(Y) hat 1210 Woerter = (j-1)(p-1)p^k' = 1210: gleich
+holes2.py p=11 k'=3 |Z|=1: Y = RS auf 11 Punkten, 330 (4)-Mengen, normierte Vertreter 21435888 (erwartet 21435888), tiefe Loecher (projektiv) 1, je z in D_z: {10: 1}
+  Lemma E: Cand(Y) hat 13310 Woerter = (j-1)(p-1)p^k' = 13310: gleich
+holes2.py p=11 k'=2 |Z|=2: Y = RS auf 10 Punkten, 120 (3)-Mengen, normierte Vertreter 21435888 (erwartet 21435888), tiefe Loecher (projektiv) 2, je z in D_z: {9: 1, 10: 1}
+  Lemma E: Cand(Y) hat 2420 Woerter = (j-1)(p-1)p^k' = 2420: gleich
+
+== 5. Schranken c(p, t) (bounds.py)
+Kontrolle q = 9 (MDS_Q9_TABELLE_CA_OPUS.md): G, B wie dort, D1 = 262 (t = 4)
+  t = 4, j = 2: 36 (dort 36)
+  t = 5, j = 3: 210 (dort 210)
+
+p   t  | Fall E: D_ex(j) [Lemma A]        D1 [Lemma 1', mu] | Fall O: j=2 exakt, j>=3 Mittelung | c = min | CAN >= p^t + c | Grenze
+5   4  | j=2: 37                          mu=2: 77           | j=2: 21                            | 21       | 646          | 25
+7   4  | j=2: 56                          mu=5: 159          | j=2: 28                            | 28       | 2429         | 49
+7   5  | j=2: 357, j=3: 218               mu=5: 1413         | j=2: 49, j=3: 139                  | 139      | 16946        | 294
+11  4  | j=2: 77                          mu=15: 416         | j=2: 44                            | 44       | 14685        | 121
+11  5  | j=2: 440, j=3: 615               mu=30: 5765        | j=2: 121, j=3: 315                 | 315      | 161366       | 1210
+13  4  | j=2: 91                          mu nicht gerechnet | j=2: 49                            | 49       | 28610        | 169
+13  5  | j=2: 481, j=3: 933               mu=55: 9682        | j=2: 169, j=3: 442                 | 442      | 371735       | 2028
+17  4  | j=2: 119                         mu nicht gerechnet | j=2: 65                            | 65       | 83586        | 289
+17  5  | j=2: 561, j=3: 1734              mu nicht gerechnet | j=2: 249, j=3: 711                 | 711      | 1420568      | 4624
+19  4  | j=2: 133                         mu nicht gerechnet | j=2: 73                            | 73       | 130394       | 361
+19  5  | j=2: 608, j=3: 2166              mu nicht gerechnet | j=2: 283, j=3: 836                 | 836      | 2476935      | 6498
+23  4  | j=2: 161                         mu nicht gerechnet | j=2: 89                            | 89       | 279930       | 529
+23  5  | j=2: 713, j=3: 3174              mu nicht gerechnet | j=2: 349, j=3: 1227                | 1227     | 6437570      | 11638
+101 4  | j=2: 707                         mu nicht gerechnet | j=2: 401                           | 401      | 104060802    | 10201
+101 5  | j=2: 2626, j=3: 61206            mu nicht gerechnet | j=2: 1313, j=3: 23769              | 23769    | 10510124270  | 1020100
+101 6  | j=2: 13332, j=3: 275427, j=4: 1020100 mu nicht gerechnet | j=2: 6546, j=3: 90177, j=4: 706404 | 706404   | 1061520857005 | 1030301
+101 7  | j=2: 83830, j=3: 1417939, j=4: 22666622, j=5: 1020100 mu nicht gerechnet | j=2: 10201, j=3: 420248, j=4: 6619684, j=5: 1020100 | 6619684  | 107213541830385 | 103030100
+
+Folgerung F (geschlossen): c >= max_j min(B_j, ceil(sigma p^j / (j(p-1) + sigma))), sigma = (t-j+1)!
+  p=5 t=4: F = 9 {2: 9}  <= c = 21: True
+  p=7 t=4: F = 17 {2: 17}  <= c = 28: True
+  p=7 t=5: F = 33 {2: 33, 3: 19}  <= c = 139: True
+  p=11 t=4: F = 28 {2: 28}  <= c = 44: True
+  p=11 t=5: F = 119 {2: 66, 3: 119}  <= c = 315: True
+  p=13 t=4: F = 34 {2: 34}  <= c = 49: True
+  p=13 t=5: F = 219 {2: 85, 3: 219}  <= c = 442: True
+  p=17 t=4: F = 46 {2: 46}  <= c = 65: True
+  p=17 t=5: F = 546 {2: 124, 3: 546}  <= c = 711: True
+  p=19 t=4: F = 52 {2: 52}  <= c = 73: True
+  p=19 t=5: F = 686 {2: 145, 3: 686}  <= c = 836: True
+  p=23 t=4: F = 64 {2: 64}  <= c = 89: True
+  p=23 t=5: F = 1014 {2: 187, 3: 1014}  <= c = 1227: True
+  p=101 t=4: F = 298 {2: 298}  <= c = 401: True
+  p=101 t=5: F = 20202 {2: 1093, 3: 20202}  <= c = 23769: True
+  p=101 t=6: F = 156848 {2: 3826, 3: 76319, 4: 156848}  <= c = 706404: True
+  p=101 t=7: F = 3764375 {2: 7984, 3: 294372, 4: 3764375, 5: 152095}  <= c = 6619684: True
+
+Zum Vergleich ohne Kantenterm (j >= 3):
+  p=7 t=5: {3: 123}
+  p=11 t=5: {3: 281}
+  p=13 t=5: {3: 400}
+  p=101 t=5: {3: 23493}
+  p=101 t=6: {3: 85071, 4: 706404}
+  p=101 t=7: {3: 326223, 4: 6351105, 5: 1020100}
+
+== 6. Zweitrechnung der Schranken (bounds2.py)
+p=5 t=4: E2:ok O2:ok
+p=7 t=4: E2:ok O2:ok
+p=7 t=5: E2:ok E3:ok O2:ok O3:ok
+p=11 t=4: E2:ok O2:ok
+p=11 t=5: E2:ok E3:ok O2:ok O3:ok
+p=13 t=4: E2:ok O2:ok
+p=13 t=5: E2:ok E3:ok O2:ok O3:ok
+p=17 t=4: E2:ok O2:ok
+p=17 t=5: E2:ok E3:ok O2:ok O3:ok
+p=19 t=4: E2:ok O2:ok
+p=19 t=5: E2:ok E3:ok O2:ok O3:ok
+p=23 t=4: E2:ok O2:ok
+p=23 t=5: E2:ok E3:ok O2:ok O3:ok
+p=101 t=4: E2:ok O2:ok
+p=101 t=5: E2:ok E3:ok O2:ok O3:ok
+p=101 t=6: E2:ok E3:ok E4:ok O2:ok O3:ok O4:ok
+p=101 t=7: E2:ok E3:ok E4:ok E5:ok O2:ok O3:ok O4:ok O5:ok
+bounds2.py: alle Eintraege bestaetigt
