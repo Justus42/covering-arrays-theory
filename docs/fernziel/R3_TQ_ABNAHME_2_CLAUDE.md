@@ -1759,3 +1759,49 @@ Lieferung: [`MDS_Q9_T7_OPUS.md`](MDS_Q9_T7_OPUS.md), Code unter [`scripts/fernzi
   1. Gegenlese mit eigener Kette, gebündelt mit Satz B, durch Gemini.
   2. Literaturwache speziell zu `t = 7` und zur Gesamtaussage „MDS-Vermutung für `q = 9`“.
   3. Steinke 2000 im Volltext.
+
+## Nachtrag 140 – Tabelle `q = 9` und `CAN(t, 11, 9)` (Opus), 21.12.2026
+
+Lieferung: [`MDS_Q9_TABELLE_CA_OPUS.md`](MDS_Q9_TABELLE_CA_OPUS.md), Code unter [`scripts/fernziel/q9_tabelle_ca/`](../../scripts/fernziel/q9_tabelle_ca/) (PR #586). Opus, Stufe medium, Gesamtlauf 637 s. Kurzabnahme.
+
+- **Teil A (C): vollständige Klassifikationstabelle aller `(n, 9^k, n−k+1)_9`-MDS-Codes mit `k ≥ 2`, `d ≥ 5`.**
+  - Je Zelle: Klassen, davon linear, davon additiv über GF(3), dazu `|Aut|`.
+  - Mit `k ≥ 3` gibt es genau zwei nichtlineare, aber additive Klassen, `(7, 9³, 5)` und `(8, 9³, 6)`. Das passt zu BGL. Ab Länge 9 ist jede additive Klasse linear.
+  - Die Konsistenzprüfungen sind bestanden: Verkürzen und Punktieren, lineare Vollständigkeit gegen Hirschfeld–Storme, Abgleich mit Nr. 330.
+  - Das ist das Gegenstück zu Kokkala–Östergård 2016 (`q ≤ 8`) und für eine Einreichung zur MDS-Vermutung bei `q = 9` nützlich.
+- **Teil B (C, Rechenteile B-r-Kandidat): `CAN(t, 11, 9) ≥ 9^t + c`.**
+
+  | `t` | Schranke | Zuschlag `c` |
+  |---|---|---|
+  | 4 | `≥ 6597` | `+36`, ohne Desargues-Annahme |
+  | 5 | `≥ 59 259` | `+210` |
+  | 6 | `≥ 532 170` | `+729` |
+  | 7 | `≥ 4 783 698` | `+729` |
+
+  - Weg: Satz B_j mit `j = 2, 3` Ankerspalten. Lemma 1′ gibt bei exakten Schichten `d` in den Tausenden. Die Grenze setzt der Fall ohne exakte Faser.
+  - `μ = 9, 14, 18, 9` für `t = 4, …, 7`, mit zwei Programmen übereinstimmend.
+  - `t = 4` hebt Nr. 321/327 unbedingt auf 6597. Ob das ohne Desargues stimmt, muss die Gegenlese klären (§3.3).
+- **Nachgeprüft:** SHA 13/13 OK. Den Lauf (rund 10 min) habe ich nicht wiederholt, Beweise nicht gelesen.
+
+## Nachtrag 141 – MDS für Primzahlen: Hebung und Reduktion auf Dimension 3 (Fable), 21.12.2026
+
+Lieferung: [`R4_MDS_PRIM_FABLE.md`](R4_MDS_PRIM_FABLE.md), Kontrollcode unter [`scripts/fernziel/mds_prim_fable/`](../../scripts/fernziel/mds_prim_fable/) (PR #587). Fable, Stufe high, über Claude Code. Kurzabnahme.
+
+- **Nr. 331 (C): Satz 1, Hebung.** Sei `p` prim und `t ≥ 4`. Ist jede Schicht eines `(n, p^t, d)_p`-Codes in drei Spalten linear, ist der Code linear.
+  - Der Beweis geht über Starrheit (Lemma S, affine Symbolabbildungen über `F_p`) und gemeinsame Richtungsräume.
+  - **Folgerung 1:** Sind alle Dreierschnitte linear, ist der Code linear.
+  - Den Beweis in §2.2 habe ich gelesen, er wirkt schlüssig.
+- **Nr. 332 (C): Satz 2, Reduktion.** Für `p` prim folgt die nichtlineare MDS-Vermutung aus einer Aussage `K3(p, m)` über die dreidimensionalen Codes `(m, p³, m−2)_p`, zusammen mit Ball 2012.
+- **Nr. 333 (C): Satz 3 und 4, ein desarguesscher Zweierschnitt genügt.**
+  - Gilt `R(p, d+2)`, ist jeder Code mit einem desarguesschen Zweierschnitt linear.
+  - Büschelreinheit nach Segre gilt für `(p+2−m)² + 1 < p`.
+  - Gerechnet sind `R(11, m)` für `m ≥ 9` und `R(13, m)` für `m ≥ 11`. Daraus folgen `t = 6, 7` bei `q = 11, 13`, **bedingt** auf die Netzaussage `N(p, ·)`.
+- **Nr. 334 (C): Satz 5, Sperre.** Es gibt nichtdesarguessche Netze der Ordnung `p` mit `(p+1)/2` Klassen. Für `t ≥ (p+7)/2` muss jede Reduktion auf Netze scheitern.
+- **Einordnung:**
+  - Unbedingt neu für die Vermutung selbst ist nichts.
+  - Strukturell interessant ist es trotzdem: Bei Primzahlen ist die nichtlineare Vermutung auf Laguerre-artige Geometrien in Dimension 3 zurückgeführt (`K3(p, p+1)` ist „jede Laguerre-Ebene der Ordnung `p` ist miquelsch“).
+  - Die Neuheit ist ungeprüft. Lemma S steht bei additiven Codes schon in der ChatGPT-Wache, und BGL bzw. KKÖ könnten Satz 1 enthalten.
+- **Nachgerechnet:** SHA 5/5 OK. `run_all.sh` reproduziert `output.txt` bytegleich, das umfasst `pencil.c` und `global.c` für `p = 5, 7, 11, 13` und `check.py`.
+- **Nötig:**
+  - Gegenlese von Satz 1–5, bevorzugt Dot oder Gemini;
+  - Literaturwache zu Satz 1/2 (Hebung für Primkörper, Linearität aus Dreierschnitten).
