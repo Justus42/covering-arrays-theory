@@ -2084,3 +2084,18 @@ Lieferung: [`LEAN_MDS_Q9_BAUPLAN_OPUS.md`](LEAN_MDS_Q9_BAUPLAN_OPUS.md). Pilot i
   1. H4 akzeptieren?
   2. Reihenfolge der Stufen; Empfehlung Claude: erst die LP/Farkas-Erkundung zu K7.1, dann Stufe 5a vorziehen.
   3. `RULES.md` §7 (Ort der Lean-Dateien) an `combinatorics-lean` anpassen.
+
+## Nachtrag 156 – Datensatz MDS q = 9 (Opus, PR #610), 21.12.2026
+
+Lieferung: [`DATENSATZ_MDS_Q9_OPUS.md`](DATENSATZ_MDS_Q9_OPUS.md), `data/mds_q9/`. Kurzabnahme.
+
+- **Reproduziert.** Ich habe `run_all.sh` auf 2 Kernen nachlaufen lassen (655 s). Die Ausgabe ist bis auf die Zeiten identisch mit `output.txt`:
+  - `check_mds_q9.py`: 215 Klassen, 0 Fehler. Geprüft werden MDS, linear/additiv, nicht additiv, nicht linear und die paarweise Nichtäquivalenz in allen 15 Zellen.
+  - Kontrollen bestanden.
+  - Literaturabgleich: Der BGL-Code ist wortgleich mit `n08k3-01`, RS und Glynn treffen je genau eine Klasse.
+  - `ca_verify`: 215/215.
+- **K1 (Fehler, Reparatur nötig).** `SHA256SUMS` führt vier Dateien unter `data/mds_q9/build/` auf (Erzeugerskripte, `meta_raw.json`). Die globale `.gitignore` (`build/`) hat sie aber nicht committen lassen.
+  - Folge: `sha256sum -c` schlägt fehl, und `run_all.sh` bricht wegen `set -e` im ersten Schritt ab.
+  - Mein Lauf hat diese vier Zeilen übersprungen; sonst sind alle 219 SHA in Ordnung.
+  - Reparatur: Die Erzeugerdateien mit `git add -f` nachreichen, auf frischem Branch mit eigenem PR. Geht das nicht, sind die vier Zeilen zu streichen und die Herkunft im Bericht als nicht reproduzierbar zu kennzeichnen.
+- **Belegart.** Existenz, MDS-Eigenschaft und paarweise Nichtäquivalenz der 215 Vertreter: **B-r**, mit zwei unabhängigen Prüfern (schlanker Python-Prüfer und `ca_verify`). Die Vollständigkeit der Liste beruht unverändert auf Nr. 317–330. THEOREMS bleibt unverändert, die Tabelle ist dort bereits eingetragen.

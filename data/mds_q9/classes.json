@@ -1,0 +1,6408 @@
+[
+ {
+  "id": "n06k2-01",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-01.txt.gz",
+  "sha256_words": "497b11e0d1663cc0e05ee09cfb25021766d54e4fe6222d08e62b5ead35e4df10",
+  "traces_hash": "e2daf5a05c08d84c1f7da461d21c07fdbd1cd6a4053374952b3ced1b09c782d6",
+  "table_name": "desarg:0:81-82-83/-6",
+  "aut_traces": 31104,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "ad317f669f878c676353ff8f"
+ },
+ {
+  "id": "n06k2-02",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-02.txt.gz",
+  "sha256_words": "c5a2f87361901c8c89fe4b348518ce01cdd205224c4d844f2aee30efdcad8739",
+  "traces_hash": "050a4138ddba23b9bb0314807d604f8984894c6c091aeabac6601337002154c2",
+  "table_name": "EWmax5:6/-2",
+  "aut_traces": 5832,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse; additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "60225f125f768c3e5fe91c82",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n06k2-03",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-03.txt.gz",
+  "sha256_words": "fa25267e71ddb71b218e86d88b0bebf1b96c09428489d74a90491f7b4f62bc86",
+  "traces_hash": "516ad0e7fb64fe01be785735845a848a512b930795fbf00af26c4c400beedff1",
+  "table_name": "desarg:0:81-82-83/-0",
+  "aut_traces": 5184,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "4c24d818259ff82a5dd118bf"
+ },
+ {
+  "id": "n06k2-04",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-04.txt.gz",
+  "sha256_words": "3b3a09141f7a29ca8457c3784fdb88cb965e1d61231615b9ba1f5d1dca388d23",
+  "traces_hash": "11de9433a366f88d809cf956244f752ecb75a962fd6aad03459406e236db4143",
+  "table_name": "hall:90:81-82-84/-1",
+  "aut_traces": 3888,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "7dae8ff131c3907474e1946b",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n06k2-05",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-05.txt.gz",
+  "sha256_words": "64a79ab2e88d213ac31b9353a5a909522c9f1a8357b95def6c616ff24bcf7230",
+  "traces_hash": "4974f5144c12aac7abbc9a9079b5dd2b44bb8afe47cede99f9a75d3e90c16c2f",
+  "table_name": "dualhall:81:0-1-2/-6",
+  "aut_traces": 2592,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=72, 3-Anteil von |A0| = 3^2 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "53608aecd49b936374dc8169",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-06",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-06.txt.gz",
+  "sha256_words": "4024b3ac5715636b41e974b85ce5bbc7bd2abd58550fffea8ec8a107276de574",
+  "traces_hash": "8cc6599793138c44001017a8d57d190d52f5a5c156af9c643d11b55823eada7a",
+  "table_name": "hall:90:81-82-83/-0",
+  "aut_traces": 2592,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "7eee46af3657972cb161d1c4",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n06k2-07",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-07.txt.gz",
+  "sha256_words": "c89c96951bf0de503153f7cba8d3f0efbb476850989e9bd3f8b9168eb9175318",
+  "traces_hash": "66189d368d9749e14624e8d289ddec95a52b22cf039584763fef468fa1b0fc57",
+  "table_name": "dualhall:81:0-1-3/-1",
+  "aut_traces": 576,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "906d465aaadfbe1295a1faa5",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-08",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-08.txt.gz",
+  "sha256_words": "2b53a535b7a2e55a95743c3b1302d648f27b0654bbd1b373f7e4b0a575727308",
+  "traces_hash": "84a45a799e1bc393f8550d84bf86c3c5c5f823104e5883a5597730caf6286b3c",
+  "table_name": "dualhall:81:0-1-3/-6",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "74e60f5c30ff0ccdaa0f34c8",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-09",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-09.txt.gz",
+  "sha256_words": "c4a7d567417e39b6984c6f83c2f7f8da5174e23643b172def98bae6881e0f0a7",
+  "traces_hash": "e07b83dae138de27c2d7162f11530dfca3a01186898050f1c0b885a3d31ba64d",
+  "table_name": "dualhall:81:0-1-2/-0",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "14934de9752a0a7c18aab370",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-10",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-10.txt.gz",
+  "sha256_words": "b1d65e894eee47e5ce991af41c90eb0b4d99cf118d63e9c66c44379018dd2cb0",
+  "traces_hash": "f951f9880f5fdb88d0c950a0cdf4d962ec86615756af35665fb542620a2d458c",
+  "table_name": "hughes:0:35-43-51/-3",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "802a226b635e4b291590ffec",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-11",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-11.txt.gz",
+  "sha256_words": "f51ff99f1390523a3a6784e833c8b711b4df36589a5d8ea5d892825d58a165a0",
+  "traces_hash": "1fb8aba2c213e3ef444e0383b1d4b210c24ccd733c791a29fd53b674bd5171d7",
+  "table_name": "dualhall:0:0-9-18/-6",
+  "aut_traces": 384,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ae68a05c747b990f4463de02",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-12",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-12.txt.gz",
+  "sha256_words": "7caf92364b3f293caed752f140e524162c9b39dd22b5ebee2f00599504dad56c",
+  "traces_hash": "47d91bf03ce66e9a956b89382d5f966d0012e94755e6b941116b0d8d899d6dce",
+  "table_name": "EWmax5:5/-2",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=54, 3-Anteil von |A0| = 3^3 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "2e4f0cfdb5722178a37b6061",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-13",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-13.txt.gz",
+  "sha256_words": "e32346c9b8925070728cb610f4f87703d025b245450224017914c7f973635591",
+  "traces_hash": "6730e4361c0c9c4f3a1cb01ea3a9bf5d79196c325c670e07554f557d7e4d36f4",
+  "table_name": "hughes:0:2-35-43/-2",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=18, 3-Anteil von |A0| = 3^2 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "3e2deb6ed3a1254bdf3fac73",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-14",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-14.txt.gz",
+  "sha256_words": "9b14fe06793ff511659762d4b8c4759bec268a26a520c42904e3626cc2e1895c",
+  "traces_hash": "a648642b58eaa5426e799f0ac2b98b12d1f95453507bf7a323a7dc0ba27e3bd3",
+  "table_name": "EWmax5:4/-2",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=54, 3-Anteil von |A0| = 3^3 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "46a47f976f4c682a277890c9",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-15",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-15.txt.gz",
+  "sha256_words": "6720ad677e2f36f4386c8536dad38d3d141d6cd4ee4bc504516179bf7acd15f4",
+  "traces_hash": "98fda8df76ae197f638dba72fbcc10d8d72fb2d79ba22205dfd92c864f738036",
+  "table_name": "hall:0:0-9-18/-6",
+  "aut_traces": 288,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "80f78131f97f25878bde98fd",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-16",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-16.txt.gz",
+  "sha256_words": "7e9a24f04a9206a0e766ff4e309a2139a8834be179ebb2ae025ec4eefc73c63e",
+  "traces_hash": "b5b6e39eaedaf508320e8fc5d3b828fda429bed21adae2df28d4ce0b61fb65cb",
+  "table_name": "hughes:0:35-43-59/-4",
+  "aut_traces": 288,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "5950543c2202eb69130e2578",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-17",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-17.txt.gz",
+  "sha256_words": "638ce9bc5ba5c26b09ad497ac032d4c87ce5e05e5cf5e9e80fb96ca61228e8e1",
+  "traces_hash": "126862253d5b4d86fb4e2aba4e2185b18754c3fddb34d290ea39f22206ab3a31",
+  "table_name": "EWmax5:16/-0",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=9, 3-Anteil von |A0| = 3^2 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "f9dbd710fdde1499e4b60717",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-18",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-18.txt.gz",
+  "sha256_words": "7691d51877b7c01dca7112a69cfc7b1bfe6750eb6fd296370f464a2a7606d169",
+  "traces_hash": "b22dc24575b5c7095bbf21bc7e09a1fcb0c930dc9b9c71ba25fab14e3767ecdc",
+  "table_name": "EWmax5:4/-0",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Gruppentest: |A0|=54, 3-Anteil von |A0| = 3^3 < 3^4",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "d62826279a351ced9b61bebd",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-19",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-19.txt.gz",
+  "sha256_words": "9769e690ca9a82c18becf4fdd3568774646d8159840022b1acda05746cde78d4",
+  "traces_hash": "88315e8e0c27aeccc1043752f11bae01481a919b873730cbaa64f17eef953a98",
+  "table_name": "EWmax5:34/-0",
+  "aut_traces": 144,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "cd55d27ad7102f94f68426d0",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-20",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-20.txt.gz",
+  "sha256_words": "dca6e57e9d82fc21f5ac61042a7e3a85474632b6326cd3129acee6f3eb26dde9",
+  "traces_hash": "cf117be343459e93131ee656e1e7295b7f0894d345beb08cb0ab39fc01915a97",
+  "table_name": "hughes:0:2-10-35/-4",
+  "aut_traces": 144,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "281483942e078fdbb7c146ca",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-21",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-21.txt.gz",
+  "sha256_words": "ce969db7ab8f89e0a0ee528bf5cd0df576eef6c1f7b340c1b1d6efa14c66ad18",
+  "traces_hash": "0fa9cc84174764910126c1f2e967c9a6909aa953e98f4979112cb786d6ec9b3e",
+  "table_name": "EWmax5:5/-3",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "7d7afe0ed9a2e1a26d405156",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-22",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-22.txt.gz",
+  "sha256_words": "0edf63c7c3f06f7edd0a3032d201922d964522b7aa12635a0ffb3dbeefb9d8bd",
+  "traces_hash": "1adf8aa3f6a653d1d337984479005b360a0827249c62c7de887266cd7427f41a",
+  "table_name": "EWmax5:17/-3",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "82570d3f5164197a45f3ddc3",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-23",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-23.txt.gz",
+  "sha256_words": "04639185c35505acac8bcbb674ea0766e3fa8b46ec066842e6f16607913f8685",
+  "traces_hash": "40279fb5ac13cafe3886c943df49aa6e947fdc84268d645f0e6a9e5a0913a988",
+  "table_name": "EWmax5:14/-3",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "d6261420014d478c6b09488b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-24",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-24.txt.gz",
+  "sha256_words": "66ba17185bcbc4a8e74fd27318dcacb02e70513d872c92bf29b44998b6761aa9",
+  "traces_hash": "5e9b27f4fa3c628ff2d7a6aba56ba533e55ed7da4d8dc04aaf10e6bc5ebc6d16",
+  "table_name": "EWmax5:2/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "97f9c125df96ef8289cc981e",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-25",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-25.txt.gz",
+  "sha256_words": "030dc39425b66290f7f5f41cd793a7b6c61914dfd77f84c50831b8cd0045ab07",
+  "traces_hash": "62eb1054b53a56ebf8353324f2085a810a804c36a1df718ab6548aa4e5f8dea9",
+  "table_name": "EWmax5:8/-2",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "c1b867cc7c94c7adaeca99e0",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-26",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-26.txt.gz",
+  "sha256_words": "d90f5100b9f06cbcbbd3e64ddaa4eeefe8bdc194aa517d5d99097f21bc1e6e12",
+  "traces_hash": "6800438bb729cb37303cd95262afa437e876c13ed0284bdaa766e5c427815b54",
+  "table_name": "EWmax5:21/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "5c1cf9755f004b3bf6340868",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-27",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-27.txt.gz",
+  "sha256_words": "0f7aa7641cd04082296a46314de87ad41857966fab900a415d6b17bd38904923",
+  "traces_hash": "839f11ca2ced06c87745836fc0ea72bb3e6a5dd25e1a24657e1323346b7ae5c5",
+  "table_name": "hughes:0:2-10-18/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "0ce2989841df249a674372b6",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-28",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-28.txt.gz",
+  "sha256_words": "c76e55772cb8c812932d2f8ca481c1bffbbe92287baa326e37fa708cb45c9288",
+  "traces_hash": "87cf1739db9898c802f5d2933b6f6ae9b9ef59a206739e5032a8aa183d0f2fe8",
+  "table_name": "EWmax5:15/-3",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "b413068728057435b0364b91",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-29",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-29.txt.gz",
+  "sha256_words": "cff30686a269de9e48cf2533ca6632e554713dcb8dcbda346fa8d132085fc9a8",
+  "traces_hash": "8f2670c1c83f24941cadd02e4fb0ea89355025e73b8ed4db3f31542bf4140959",
+  "table_name": "EWmax5:10/-2",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "0ea2fdf33ba3096d32ea260d",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-30",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-30.txt.gz",
+  "sha256_words": "27b5d077dc7bc625554a86d413a8a1854d049dff7bb02ada9d8abbad6b0e233b",
+  "traces_hash": "99d091b08fecc5c32369521d3ff7bb0c0751046518609e99bef515e9a088a056",
+  "table_name": "EWmax5:1/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "1dcc0f7889c206d6ec55699f",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    36
+   ]
+  }
+ },
+ {
+  "id": "n06k2-31",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-31.txt.gz",
+  "sha256_words": "f63ef80f91a2f79a649c2269f11ead1a7b5d497acd5e4b078d8f82351118b6a8",
+  "traces_hash": "9f4a1296e89244fd5e67a55b82e01b2ed170645f1a6896346898cb2f7e041db7",
+  "table_name": "EWmax5:3/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "9681a99575d69ce79bb7e669",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-32",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-32.txt.gz",
+  "sha256_words": "01f263d34c4fe5466ddb470965dcd3a0a22f54a9b44b5219aad1f282293d5694",
+  "traces_hash": "b2caf5ff19971b1fc035d300786cae9628f7f703f2fce0dc26e7194b4a29d5dc",
+  "table_name": "EWmax5:4/-3",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "e12b40151c34b493eee47e5c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-33",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-33.txt.gz",
+  "sha256_words": "29bd20e990660fb365b0e008087a8b89b5a0029faea1cd69e05712a5294430f6",
+  "traces_hash": "f430bc7d7f8e4e17bc75efbd057131bbc5788371e5d013d187c3d6c91a43d6f2",
+  "table_name": "EWmax5:17/-0",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "ecf53339f32eb0fc6b1c6e8d",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-34",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-34.txt.gz",
+  "sha256_words": "061ca65f1b6b34223e8eef85f33a6d28108238523974d8571b2a83bb5850f193",
+  "traces_hash": "193333969faf329dc2c37f1d64a3576e22b007c459287ec8012507d8cf03347a",
+  "table_name": "hughes:0:2-10-35/-1",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "7fb0402e59132e7db188fdf7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-35",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-35.txt.gz",
+  "sha256_words": "954c48ebdc7b593311369dbb4db6e527ae36fa1ce9699912ca400f90c34e481d",
+  "traces_hash": "3f2ca40cc393d0d2fa7f458fc164b5e82e2d90745ddf2e90ba7508ef089c18c0",
+  "table_name": "EWmax4:10",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "ea85d06acfe3e7c1a04d7df9",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-36",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-36.txt.gz",
+  "sha256_words": "0284daa9d102a1153835d0cc663367000597694381d82e1e878903178eef4e51",
+  "traces_hash": "5417d54cb4b39c80238a06d6deafaaa1040e8a07251b6506e236bf08a97d4c48",
+  "table_name": "hughes:0:2-10-35/-3",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "6a3906e308202d1e84f3feb7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-37",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-37.txt.gz",
+  "sha256_words": "ada48a965478df530821b743437c21caa9de915f2901436f2079c7f002fa6484",
+  "traces_hash": "77aa8afbcbfd4e812f5c41b9c2a0f0dabbae4acb7a3e26f2dbf1eaa486ec5763",
+  "table_name": "EWmax5:10/-0",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "4f8ff4d84c77ef95cc2968cf",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-38",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-38.txt.gz",
+  "sha256_words": "f17aa3e74349dabae94b09ebbb0900fe4357ee3cd39cfe0aaa2b9de15edd3c2c",
+  "traces_hash": "89020e6395f95fe01c0f310725fddc1291b715843bb4319232ebe2c1f023c41f",
+  "table_name": "EWmax4:7",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "bf1ad9f70ff52f49b4266631",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-39",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-39.txt.gz",
+  "sha256_words": "dcd02769b376ac11d28f4ff77880907d7b6b719c1cc088082cd9ded86404de9b",
+  "traces_hash": "982e530c0ed1bf3638a1c1e0bb1a46ec6fc8cd3dc201c23e6667fe94f5ffe38f",
+  "table_name": "EWmax4:9",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "09786371b29fb122058e7d77",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-40",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-40.txt.gz",
+  "sha256_words": "80013fc4c88b6d800e8bb4261dc1950ab4e2f3856364807f0cc4e00cd0d7fb9e",
+  "traces_hash": "a37eda900b1abb30944dbc76b1f3e0378ca47c7dda42cf264f4edd4491871cb9",
+  "table_name": "EWmax4:20",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "e6adc29d535fbf1c9523cf0f",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-41",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-41.txt.gz",
+  "sha256_words": "23b69bfe5905297fcaffeb0cfdf982ac0fbeeb996c090d87fd6c0c36bc1c9c37",
+  "traces_hash": "a4b6dc930b7af5364c0ee3794dbea4f467c7c1bcbf53fd0627d59a6e1b67f0b0",
+  "table_name": "EWmax5:8/-0",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "e199867e490657f057b81958",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-42",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-42.txt.gz",
+  "sha256_words": "8ed16841394d636d410087cf751ef6e35fb23ef725813c562a5c426a31d98832",
+  "traces_hash": "acfd68267ba0e32bbe97aa6768e129f1ff8b99af9500a60d6c527c6b5601ae8d",
+  "table_name": "EWmax4:6",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "f8e8e6981c24ce5f71acbb4c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-43",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-43.txt.gz",
+  "sha256_words": "6ce38986171a2d79630f54872b01f6e02de267d2869ae66460337232ad67453b",
+  "traces_hash": "b68f4d7f09cb2dd0a98ab2f114d5c1c8e2a870ed6e91b34b3a022c73aa6b0df7",
+  "table_name": "EWmax4:8",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "b74530f50a2b9b5b945759f9",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-44",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-44.txt.gz",
+  "sha256_words": "541a04bfb6000ef7a449f46ba85d73e7064f577b796268eb62178d6ad40e8733",
+  "traces_hash": "ff898eec2289e7f66881d6bf997b11efc9172c3e9ba8c1d0e1646b81c39e7388",
+  "table_name": "EWmax4:11",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "e5e669e2990c0c9677c1c868",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-45",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-45.txt.gz",
+  "sha256_words": "0fa70f404dc40fbda8f53ca09688255f95c4de905387568464e6e9897c5ef633",
+  "traces_hash": "32204cfa7965ac8497e80bc017eb30fa1eb20e2d729504aeb757d1f1288eebbd",
+  "table_name": "hall:0:0-9-27/-1",
+  "aut_traces": 64,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "5556f54e78d34a0216748178",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-46",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-46.txt.gz",
+  "sha256_words": "7d15b85a1311bf3ca59ac581620c1ca278c98b86f0fb6a079bd669cdedc58bbb",
+  "traces_hash": "0c8381502ce94b59e40748777cd59e7c6efa0c11b01fd0a4d24ce9fa88dd7f42",
+  "table_name": "EWmax5:28/-3",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "effd70046d85c306d8708bfd",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-47",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-47.txt.gz",
+  "sha256_words": "42145034b293cc6dd9b3683072eb8c99a9662d3fbcc2ed87424fff22e8fc7f27",
+  "traces_hash": "1829a65c1fb91ac2c08e0c6a519ded8583af15c384cc21a7385b2855f9450a6c",
+  "table_name": "EWmax5:13/-0",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "20ef8d7c33ca6d6ac92ebafe",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-48",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-48.txt.gz",
+  "sha256_words": "026c6c2605167764307fd6893e9608a28ae6ffcddf1001452d0587738e8b1245",
+  "traces_hash": "25e842c5d01f3845d460ed910db4a5a6cdf1d198820b0f118f7c380bf739ef63",
+  "table_name": "EWmax4:0",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "0a819717d534163965381e48",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-49",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-49.txt.gz",
+  "sha256_words": "dcde64dea19a320affcf0623eac351cf70b3a92eb3baab09bcb53eb738eb0d06",
+  "traces_hash": "923bf786582acafd4fb824d770c0f681990e0f82a6d0033b07761accaf2684fa",
+  "table_name": "EWmax5:9/-2",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "5bed29140c578cd7114b09d0",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-50",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-50.txt.gz",
+  "sha256_words": "282e519427857dc63f2b7b1d924de1ea7b4f8da26ce43d4e36e09d31d6ba97b9",
+  "traces_hash": "b668c752adbf0f8b0b1476798e481b86b0e9d22d9b25a84c23407676502c3999",
+  "table_name": "EWmax5:22/-0",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "8c998dbd3cc5df7597770655",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-51",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-51.txt.gz",
+  "sha256_words": "da8e6ee12f358631bbe5749ce7c2c7dd99024d9729dd3e29dda10c89ab06bafb",
+  "traces_hash": "c7bcacefe971b99022a0f6ad900134dad8d53702dda355e3e7675d083d31f79b",
+  "table_name": "EWmax5:20/-0",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "da30adc2061ceff8b5c1d9d5",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-52",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-52.txt.gz",
+  "sha256_words": "7eed107bfbdf0650a0f97a1e883af3f4a33a3c2e06c5fecc75e3078ecec53255",
+  "traces_hash": "cc6c7f9bcb18cb026d9a99948cf351762c8225ca5da2cd2f29110efef7fd0c5e",
+  "table_name": "EWmax5:13/-3",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "67898cae4bf98dd5c2922ba6",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-53",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-53.txt.gz",
+  "sha256_words": "7169aac3cb92a86da1efe6f8e1096a4ea7deb94243c313f009595a9bdafb36d1",
+  "traces_hash": "e79b90acf6e86a443038eb4eab493b30fef7d1c82f8c0d1d40c65fb0d1050ece",
+  "table_name": "EWmax5:16/-3",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "ab7aa7d351551d67d37f74d3",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-54",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-54.txt.gz",
+  "sha256_words": "d9e60d7ffffc8dbb12aca1c0b76ed6e50a1f9442f81aaa2214e4bab7319f039f",
+  "traces_hash": "ed825308f7da1f472e92f7f3a4f6b7a87e3dcababfaed9f6d2f1bf651b4becf7",
+  "table_name": "EWmax5:26/-3",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "31b2b70cc3fa72c4e3b13a5c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-55",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-55.txt.gz",
+  "sha256_words": "008274c61a17caa0f9b5dd477aea5f5df38c0993ddf0b5434af449e23a318237",
+  "traces_hash": "356cc6391b47a7f07de8a2354c0934ec03d83f4b592bc71b5dac51049a3b4da9",
+  "table_name": "hall:0:0-9-27/-6",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "c7061995fca36a72ddc18c2c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-56",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-56.txt.gz",
+  "sha256_words": "23310d324da0fca67b65c50bf7242aedca8b3f23d6cdb2aa8fe94bf8efc50938",
+  "traces_hash": "777e885845364254f83b593bbe1e42620168067571fe66fdb4f51fe2af32e0bf",
+  "table_name": "dualhall:0:0-9-27/-1",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "5de9537d16d27f52a6e6a075",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-57",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-57.txt.gz",
+  "sha256_words": "617aa74852c1c261641d57eba78e5e6140c4cd652c2307c182e1cfa15a6da1d1",
+  "traces_hash": "80093739259875c05daa81c9d359ec4dafb7ca7c5739634e3132f10c443ec9d4",
+  "table_name": "hall:0:0-9-18/-0",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "3fd4d36610bf73d7d9d18551",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-58",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-58.txt.gz",
+  "sha256_words": "20ec34fabcaf1f473047849d14b4b7c34b1796e27ede28b68559d7f76dc30571",
+  "traces_hash": "05a0ecbd8f410ffd21c84c9d5283176d106d115c2e66735c570446b20ab47ce9",
+  "table_name": "hughes:0:2-35-43/-3",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "3a458774260d70644d9852fc",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-59",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-59.txt.gz",
+  "sha256_words": "34172de520c9ad0b7300b49caea73bb33dac563e8e36ca46165bc44143486ad9",
+  "traces_hash": "0c1c5c00b520151247efb598dc75e0b60369aed4db8881c241baf93fea9edc04",
+  "table_name": "EWmax4:19",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "b745f2b593bf26228fb5fe13",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-60",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-60.txt.gz",
+  "sha256_words": "09caeec1bc560d30639cccf196368a79a60345ea01b749be59d17208719958af",
+  "traces_hash": "1973186fb6f0d805ad4efbb191f36989087f153c59e91b045c5c8f0e3b6e94b1",
+  "table_name": "EWmax5:12/-0",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "69c8465c013fabda6b65680c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-61",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-61.txt.gz",
+  "sha256_words": "2ed8077142146b8fa570405399be8a7e629976fc600558200e24bd0dad67076f",
+  "traces_hash": "26e56367b9ee72deb8e56af1335a23d556188ad17d8b808ecfaef5bafc0196c4",
+  "table_name": "EWmax5:32/-1",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "b42508178e1ab0c82a47e230",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-62",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-62.txt.gz",
+  "sha256_words": "a44fbe7d0c7cf6037fc0e36b53abce592e49022de6cc60fe76332c8b55a61a96",
+  "traces_hash": "5e9c715729e71ce89e78e8191d1dfa77cb9d5a7b04739a4f3c33135800596bbd",
+  "table_name": "EWmax5:11/-0",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "c4a1197ac2d50d1b57976214",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-63",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-63.txt.gz",
+  "sha256_words": "9a8fa799931f00e31583e9318bc05ca886c62095d79f423f722af5db072b771b",
+  "traces_hash": "6bd0cec2de5ab45000fdb13690060ac82a47a21a1fe3cb4a2cded3bb0e03104f",
+  "table_name": "EWmax5:29/-1",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "54e142f442e084523ed86f6e",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-64",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-64.txt.gz",
+  "sha256_words": "28fcbdf735355774fcf90e8c1228492ad5574f864870ae01f6b082b04fe0f424",
+  "traces_hash": "72ed66d7e9ef6232a639eceae7288318164c06819d1f680257aca5da6d75dfa5",
+  "table_name": "hughes:13:3-15-18/-6",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "2eedc5cdcf3a051e31010680",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-65",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-65.txt.gz",
+  "sha256_words": "b40a75a50c1ca3a83a4e1ac54bacbcbd0c3dd8b38a80f03b4f1f736ec3fc6fe7",
+  "traces_hash": "a7513315d235b0b1ddc58ade1e38ddecc1d9a56b8cc8824a47e65adbd9f3ce60",
+  "table_name": "EWmax5:9/-0",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "82c3857db71168a0bfb51ede",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-66",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-66.txt.gz",
+  "sha256_words": "c9ae00c5c97b541b68fb36de99d7c5970dec5bc32b8d66b728989f5a0cb5cdc6",
+  "traces_hash": "e85e334f665645fb18bf1ecaf893136c54bf4c6c67e520eb21679a467ac10bfe",
+  "table_name": "EWmax5:0/-0",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "9437e8f78a16277d21ab1bbe",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-67",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-67.txt.gz",
+  "sha256_words": "00d804d4d227ae433cd4375ee7422585acb253e3ebbd93bb2843ac2ac462ffe6",
+  "traces_hash": "78fbe2cb5c33abb95f19433fa585f718fd82918f7700be53e5de2b18ec15ff84",
+  "table_name": "dualhall:0:0-9-18/-0",
+  "aut_traces": 32,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "16fe63df6e72b8ac4fa708ae",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-68",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-68.txt.gz",
+  "sha256_words": "f4a9b037bbaa813a08c1c8a0f3893f9450dfe94bbfd8fe897787b23ab655cb09",
+  "traces_hash": "707d3bf149f6b09b42e719737683ea9fd3d61e7ef0cac9372d15677a74603ae0",
+  "table_name": "EWmax4:1",
+  "aut_traces": 24,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "a4e112d8bcabccf816332ebc",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-69",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-69.txt.gz",
+  "sha256_words": "bad6b04bdb08c31011dd505e02269f074cafecccf68de8c9097f6ee97e6a3729",
+  "traces_hash": "0922271c36523b4c87637809953098c6071350abb8d01a5ce239a724e6cc8d37",
+  "table_name": "EWmax4:4",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "f6a9d86095a3f35c3cae50bf",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-70",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-70.txt.gz",
+  "sha256_words": "5845bde1f87302069d507c1859a97b51908c501bfe9c6a217062f0893fdd7c6c",
+  "traces_hash": "28b672f2f935a4ba43ee3cca0fec4edec5d8056e2572d1518ec42a65073f14dc",
+  "table_name": "EWmax5:27/-3",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "f945e7da979aaaa250bb4314",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-71",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-71.txt.gz",
+  "sha256_words": "13ad38bcfaf2815b511ce245bf2ed0c9bccfb0b60328c5d26b62d35f6f56a3c2",
+  "traces_hash": "3f3ce495fd44966d54a7d54a17c555d4ebad79cc3ac2879cc24741b5f61fc8d9",
+  "table_name": "EWmax4:3",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "b8860c294db8e1ff28fc76b4",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-72",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-72.txt.gz",
+  "sha256_words": "6b60f94d8e3f383acb0ac0dbbc4c307deba6f72a79604ce4e77dccdf35794832",
+  "traces_hash": "5ffda5dcd3f8c281fc1392cca2788620e9262317414b8054a3345f91eecd398d",
+  "table_name": "EWmax5:0/-1",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "c179ad98b3855e7e61b58691",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-73",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-73.txt.gz",
+  "sha256_words": "cde1416aa49327d0d5a899bad38d44c74522619ff96389baec1656b5e5090721",
+  "traces_hash": "9f6195a54997e3ec3af2d5518eded93cca60ee91e131bbeb9d4eb6abed1aed03",
+  "table_name": "EWmax5:33/-0",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "aa3152ef3786a07ee0d6d775",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-74",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-74.txt.gz",
+  "sha256_words": "3b7a8fd4ba46961751434971128bd1b1053a92fc2c4e1830844ef74fd73983f0",
+  "traces_hash": "a83abbd099348e984ed1a76b1adc5d175110bfc911c95a45f13fefb743664955",
+  "table_name": "EWmax4:2",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "510a0e0bca9225d4b63e8b7b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n06k2-75",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-75.txt.gz",
+  "sha256_words": "10926374a3ddd15debc9bc1111fbc428b5f66b28ac9d413395e53a9dc708816f",
+  "traces_hash": "ad7e7c2622f6fc8e210117397120b9948940a3161421f48b4109359e23a4db28",
+  "table_name": "EWmax5:31/-1",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "12d0d7754b9aaf48f6033d34",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-76",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-76.txt.gz",
+  "sha256_words": "f81febf4146d0401f95090980ca358efaf00e3ee0f5632631f4d17dcbf282b06",
+  "traces_hash": "f3bc11c5f5514fa2d90bbb84e367dcc3f570da11d78ec9b35c7d1637f0a47ed7",
+  "table_name": "EWmax5:30/-1",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "188b77462c76f588c1f55809",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-77",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-77.txt.gz",
+  "sha256_words": "96254477ca3f7ad6eee7a4d1901e923afe21ad2728935e3a1701aab37993191f",
+  "traces_hash": "fd515dddfe0d7bdcec184e4fb2715d774350be8be62e382ad77d5d9f28aa01e0",
+  "table_name": "EWmax4:5",
+  "aut_traces": 18,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "5ef9dc004432e1258a8540d8",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n06k2-78",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-78.txt.gz",
+  "sha256_words": "3d3c492e7d6fcd32dd196a4b8f621194f982204788638a8b90adc4f7a7d647ce",
+  "traces_hash": "0edec94bdfe4981c0e734ab8306900a0ca420046a9096050239541d5ea664f87",
+  "table_name": "EWmax5:25/-0",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "e92e5a97ad6466b75d84cfd6",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-79",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-79.txt.gz",
+  "sha256_words": "52e6e975cb3ab01fa28a359306e292bbedbfcd72d85b35533ac0a740254ea100",
+  "traces_hash": "283925b92da2d83c38e711f78b26aff51c79d14582992be8019ae6b65bd5769f",
+  "table_name": "EWmax5:23/-0",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "f354a251973299758c8e9738",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-80",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-80.txt.gz",
+  "sha256_words": "9179f4d1d6005f4dcfb3bef6b3ea4f2df2954c77336ffaefe43325e7183741a0",
+  "traces_hash": "3ae844562e5f6ca7be9a50c747b8508141fa2090252446cdc0cf2e382fc237df",
+  "table_name": "EWmax5:19/-3",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "117885680ae9db90d43f575c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-81",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-81.txt.gz",
+  "sha256_words": "6a969e69feb1351b538776c01e75d58743bbfd4d9c5720f5240919be61e14a97",
+  "traces_hash": "3deaa70e8b68d07b0c7537199afe3523be108825d4bc6a409020fa9a1b86fe11",
+  "table_name": "EWmax5:24/-0",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "50195e1ce4687267a238f297",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-82",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-82.txt.gz",
+  "sha256_words": "bcbeaed3feb85c3561298b79567c1e1ef1530c0017bebf9e06a45b06db6a4eb6",
+  "traces_hash": "7c7b27195170fb370869ce583c08005b35aff77e5e10e5a1dfedc8f36a9118f5",
+  "table_name": "EWmax5:18/-3",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "16f640fc30fef51c33e16021",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-83",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-83.txt.gz",
+  "sha256_words": "9b191e8668085ad8ef6e4e23afb72ea4a098f8af64de810d27498c8d06e4d2d4",
+  "traces_hash": "7eb6a5b32769bb0b3f5aa9b526f9eb039e0d6a11f4238d99a963d42234c40c06",
+  "table_name": "EWmax5:18/-0",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "038682a0e6ed5b5b0e845ac4",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-84",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-84.txt.gz",
+  "sha256_words": "b6b51ac970a01c47d7d57890628ed6879382226f209c2b9c96dc74e4f41ea063",
+  "traces_hash": "f86302c7a307f83565fdcff8f85bc6cbd376f77e4a524e74440358df322c2662",
+  "table_name": "EWmax5:19/-0",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "7412212341d22a4f7aeaa8e7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-85",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-85.txt.gz",
+  "sha256_words": "10a42dd8a9a29f0b2fedb3564ec4565b21d5af48dbf7f396e706b39611dad974",
+  "traces_hash": "4bb742daa046ec4a2f268f28526766545c9d5a586f5db13ed7e39bf9f2fa1d42",
+  "table_name": "hughes:13:3-15-34/-1",
+  "aut_traces": 8,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "2936f4aa52585094a5db2000",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-86",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-86.txt.gz",
+  "sha256_words": "6a77aa8986177aaa6c5bc091ba73cd1db77d52b8819dec562aa29fde49e86574",
+  "traces_hash": "91f46664e95df416c98bd76170309a3c6fc9f4c87fb523d3834f07d7a16dfabd",
+  "table_name": "EWmax4:17",
+  "aut_traces": 8,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "cba09b62c53dc1b73dfd81af",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-87",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-87.txt.gz",
+  "sha256_words": "30879a94394235202fc11116074c1d29880e751ee6c7fa8780929f47ff85ed57",
+  "traces_hash": "92f98193e4585965d9fd48673ccd072f34809369de81ba4b6defaccce6c221bb",
+  "table_name": "EWmax4:18",
+  "aut_traces": 8,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "64d2f22c73f65e8a6e29af65",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-88",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-88.txt.gz",
+  "sha256_words": "a3fa8085fabe4da0f88f2e7fd4de35da131607f910838d7e0ba3c4b7229e727a",
+  "traces_hash": "d4de0d50385079eb22bae9b7f859bb2cd20813a5fa41cdc2019f328183bbfae8",
+  "table_name": "EWmax4:21",
+  "aut_traces": 8,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "416fccd7c16f25ad2b90071a",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-89",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-89.txt.gz",
+  "sha256_words": "e48052db0e4d9994110c6a692a50f0e0d66af00507519bdca585ad95477682d8",
+  "traces_hash": "678a247c102ff0c921abddb0bbb30564ced8c4dcb52b60e2fd4ddf8973b36d6b",
+  "table_name": "EWmax4:15",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "83e662dd3fc88ab50747e1e2",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-90",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-90.txt.gz",
+  "sha256_words": "eb8b89a3c56bb363aa0e0c417446907516d41a4beb92f968be8815e8bd69d500",
+  "traces_hash": "784cfa5f8e8b753b208e50630456b8b1b7b873fcb23454d9a1fda091e8c8ea87",
+  "table_name": "EWmax5:35/-0",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt), Netz nach Streichen einer Klasse",
+  "invariant": "ab49f89374bb24c6394b7ebb",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-91",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-91.txt.gz",
+  "sha256_words": "2ced8ef2c6b23e5410270cf177c23f2b11ac1f1d072867e775aa97aae40bbfcf",
+  "traces_hash": "b9238476424ff08887bb4b931477a75d370f8b0a5c420a15a7c6df5a3b49f04c",
+  "table_name": "hughes:13:3-15-18/-0",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "43ba3f4731399e96c19e5984",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n06k2-92",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-92.txt.gz",
+  "sha256_words": "2cc76ee6d64de1c1f6c9a6f884850baeb01f9f6f3c36894d0dcc221b6628ad3a",
+  "traces_hash": "c4825d31735c736438e432012c026b690380ca1b79ac71fadb5d46f5df4452db",
+  "table_name": "hughes:13:3-15-34/-3",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "Netz aus 6 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "36bbd332f5b69fddfb7c99c7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-93",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-93.txt.gz",
+  "sha256_words": "6c291b11587f1f0908f9fd0a3c14104d47e1e2d89aa3e75306ce797aab0a4a1d",
+  "traces_hash": "dc4c311d734c6b6491ef4e33a2d99bfae1c2ac37c5e6381de21bfe62c05f5725",
+  "table_name": "EWmax4:14",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "66ab396fe038817a0b6ea51d",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-94",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-94.txt.gz",
+  "sha256_words": "b8cc6c9a33927f6eeec4bfabb4e9ffc0f0d776f4288e1115af40e5c765af940b",
+  "traces_hash": "edbab4f8d8bde7fd6ad81fe6809d7e9c76cebdb909e3dbd725908342b9e40144",
+  "table_name": "EWmax4:12",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "33342dcdd190d45749a3e5f5",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-95",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-95.txt.gz",
+  "sha256_words": "2a1f7ed5436620208d76a5418dec28a195a16c6e0f85537507c511cc43a033d3",
+  "traces_hash": "ede791894fb453b7516f183ecea81fed03c60e5d91c5c5ce2f037fc665c65afe",
+  "table_name": "EWmax4:13",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "810c0ae2be19c08ca6492235",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n06k2-96",
+  "n": 6,
+  "k": 2,
+  "d": 5,
+  "N": 81,
+  "file": "codes/n06k2-96.txt.gz",
+  "sha256_words": "23122e2f9d2f46c6b12eda6521018ad49fabb11ef9e93a0aaad48924ea200c85",
+  "traces_hash": "12e0d9913deaa64d8633067de6e3a034da82b4716491812fcb69b5357c8fb4dd",
+  "table_name": "EWmax4:16",
+  "aut_traces": 4,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {},
+  "literature": "maximale 4-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.4.txt)",
+  "invariant": "ff7feeb35f7b0c631ee86c50",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-01",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-01.txt.gz",
+  "sha256_words": "de1bafc5d5400bc1a248483a98fe181648544b695a1c8ff5eb5b8a71537408da",
+  "traces_hash": "05cf85e0f1cb8f2d54fdb97c2054b35b34b3d4edac63643697eca55703c7d3f7",
+  "table_name": "EWmax5:6",
+  "aut_traces": 11664,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-02": 4,
+   "n06k2-04": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "36c0bbc4d54fe8adee88122d",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n07k2-02",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-02.txt.gz",
+  "sha256_words": "df46fdf5a943e1766050de61b0b350658a5d6b95a0db89f34a30b94a8b85e39f",
+  "traces_hash": "499f6538cfe3eef35a4d23cf895017db48da0fcd995e6bd52b5d4ebd24bbd6b6",
+  "table_name": "desarg:0:81-82-83",
+  "aut_traces": 7776,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-03": 6,
+   "n06k2-01": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "74ce49230f7b2ed857b314d4"
+ },
+ {
+  "id": "n07k2-03",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-03.txt.gz",
+  "sha256_words": "b00e6c0b3a0f9daf8712e9a7919f2653cdbe9c8496f31696590c488a848a507b",
+  "traces_hash": "96e7842edb18d39a77a4b55983beafee5693d9d2da00a939e08bd021950776fd",
+  "table_name": "hall:90:81-82-83",
+  "aut_traces": 7776,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-01": 1,
+   "n06k2-06": 6
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "f5e7f21dfebf61aabc3784dc",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n07k2-04",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-04.txt.gz",
+  "sha256_words": "db77e12a63e00be74e69b76a820b03906dfe3759fa20b118dbce20d9917eb540",
+  "traces_hash": "556b01cbea62157358ed7f1bc65b603f419faf5695401b04f29cea3b8a0d5d07",
+  "table_name": "hall:90:81-82-84",
+  "aut_traces": 3888,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-06": 3,
+   "n06k2-04": 4
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "7c3936ff3ec938079226d41a",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n07k2-05",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-05.txt.gz",
+  "sha256_words": "75d8d43762578df6ba8560d091ab78934dfdfaa2a63e99d8bb6bd0eef1149331",
+  "traces_hash": "e302e7f178c6977afe45ee859929f91e5f4ab89e902ea2a556e3de08a7602443",
+  "table_name": "dualhall:81:0-1-2",
+  "aut_traces": 2592,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung dualhall:81:0-1-2/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-09": 6,
+   "n06k2-05": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ca596b9caacd3ec1b243c572",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-06",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-06.txt.gz",
+  "sha256_words": "401eccce87b5b74251d66fef7a1d7c53b142647cb92336de4bbaef1dab4c8e0b",
+  "traces_hash": "2e1d4cef7bd1e86ea6f0a207a58e1304179902277f530552c5f86e8f0462ce79",
+  "table_name": "hughes:0:35-43-51",
+  "aut_traces": 1296,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung hughes:0:2-35-43/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-13": 4,
+   "n06k2-10": 3
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ab4603760ef0b2e918487797",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-07",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-07.txt.gz",
+  "sha256_words": "851b949d5569e1a393c39ddcc84ddb6cf11d5bfa3c74f6cf3be5a2fe2bfd5cac",
+  "traces_hash": "2d418a9b2d95fd44ab80f19e77ee6dccea933367ae7f55ba0facdc9b85b3cfd1",
+  "table_name": "EWmax5:7",
+  "aut_traces": 972,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:4/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-14": 3,
+   "n06k2-12": 3,
+   "n06k2-02": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "dc7d30d299a8b9202ea6c76a",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n07k2-08",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-08.txt.gz",
+  "sha256_words": "08bc45a8abe4738d0691e7edd14622203284302faa6aa35490d887274d8826d7",
+  "traces_hash": "aba769896720a05cb20b58c2c6396da9e980dd3cd515382a49c44801969bb0e9",
+  "table_name": "dualhall:81:0-1-90",
+  "aut_traces": 864,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-05": 1,
+   "n06k2-08": 6
+  },
+  "literature": "Netz aus 7 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "75180ee4b4c4ec9de1e85efb",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-09",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-09.txt.gz",
+  "sha256_words": "5cb7157c5dc307209e31a4118ba6d54af0ba52972fccd5ec2bfd39a698684c09",
+  "traces_hash": "4f9c62f86d5ee13d4b2cb30721151cb556d4c541eaa272d1cb79fc74563a36b2",
+  "table_name": "EWmax5:2",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:2/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-24": 6,
+   "n06k2-01": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "22915b753adec6d9c89ccdf8",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-10",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-10.txt.gz",
+  "sha256_words": "59ad025338ff9c3d44cdb3da6016a629a58173842ff0acc5a4fd9c8227ea0909",
+  "traces_hash": "8877f0028023fa1e35724f8f562757479ac6c6881801619d0dd001ee9eb842da",
+  "table_name": "EWmax5:3",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:3/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-31": 6,
+   "n06k2-01": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "b6a2307cf5a37cb481fe3268",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-11",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-11.txt.gz",
+  "sha256_words": "526eb8645e6c77b6e08ea8633dfc626259d9a18b260db62e779f833ec7e97c36",
+  "traces_hash": "d00ef3ff300982df1ee7cbe2ba4d0653241519e081927192896427c6c4ba7af9",
+  "table_name": "EWmax5:21",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:21/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-26": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "0ae08ea0b3b4a196fcbbbeb8",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-12",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-12.txt.gz",
+  "sha256_words": "41f936c547ff5c8f7386e656e24edd7bf1f3837b26147bd25fee4c86872327e5",
+  "traces_hash": "f6bf8a1a17acab4ad2359cac148bf1021cad1a7349aef2fc50de4cf42dcd85d2",
+  "table_name": "hughes:0:2-10-18",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung hughes:0:2-10-18/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-05": 1,
+   "n06k2-27": 6
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "7c837b4d64b54ea37f2ac89e",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n07k2-13",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-13.txt.gz",
+  "sha256_words": "f56fb14fc80255f7b9e19fefacedd195da58973ddb5fb7a154a662f73fe7aa20",
+  "traces_hash": "fa6ce13c5d6c507a4bf132e4f61688cf1b15a75802b9cd9e02966ff0af5657f6",
+  "table_name": "EWmax5:1",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:1/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-30": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "ce4c3302e9e2c184b1ce75aa",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    4
+   ]
+  }
+ },
+ {
+  "id": "n07k2-14",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-14.txt.gz",
+  "sha256_words": "96a171a14c99ea1215f45f5d2f800a781cdf59407eb46d8beb694d3a8ee28de7",
+  "traces_hash": "0f25ee273470aed0bcac75074371c2048e7beeafdfb172b315c0b786acb881eb",
+  "table_name": "dualhall:81:0-1-3",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-09": 3,
+   "n06k2-07": 3,
+   "n06k2-08": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "1e3c41a1c8a2390d19949bab",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-15",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-15.txt.gz",
+  "sha256_words": "77ef0db68fe747f0a306cce8f0d20171eb3ad39d04c37be9a750abaece530a61",
+  "traces_hash": "ebea24de90e270600ef311a367ffbc153c8b623a470c1867d4abf71da2a77e06",
+  "table_name": "EWmax5:34",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-33": 4,
+   "n06k2-19": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "f3c8864882b8e2c818f089e4",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-16",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-16.txt.gz",
+  "sha256_words": "1f47f98d727b428ea7ad9afd919a46ab019ecd00af75c692a27bd639ef4f8852",
+  "traces_hash": "0b2bd35b2767d0c5553ed7b31a49a16d6788846c92e22fdc025323bb023c3d4b",
+  "table_name": "EWmax5:15",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:8/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-28": 3,
+   "n06k2-25": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "7da0b099078a716876e5e916",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-17",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-17.txt.gz",
+  "sha256_words": "cf26714669121d67a025c5422f9e4ce4031ade5ba644cb2851a87f9278d7df03",
+  "traces_hash": "3a7475d7d441417a4e7e8a03342ddc106f04b1377c700f5aef0b6123e1321ca0",
+  "table_name": "EWmax5:22",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:22/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-50": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "766b06cb5d1a6fa75379b858",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-18",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-18.txt.gz",
+  "sha256_words": "0ba17115977f9495bfdc51b905313b7fdac6ccade82dc8665ea3d7b5869371f9",
+  "traces_hash": "51e1a66f1b5952f5cf7ae56b11b1e8fe8fe5de1d2320c94ce5e2bd437db1e797",
+  "table_name": "EWmax5:20",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:20/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-51": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "97bf61cbdafef9366c434613",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-19",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-19.txt.gz",
+  "sha256_words": "110500d80db9d847b852474af6b336cb70705458cdc7c5116adc971cec4ada93",
+  "traces_hash": "53d34f26dd31e82f5298eee53ad088c001656482e46b93f363e5a373fc3585ff",
+  "table_name": "EWmax5:17",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:17/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-33": 3,
+   "n06k2-22": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "590369f7da4ae400cf18d74b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-20",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-20.txt.gz",
+  "sha256_words": "b9cce6d96b4e5ff5904b538c9c75156f1365c6b5ddcc8ebdb7715d1744ef1169",
+  "traces_hash": "aad6d1531aa56fa943f59bdb2fc0a4fe9d869272c1f052443115ac31c902af3b",
+  "table_name": "EWmax5:14",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:10/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-29": 3,
+   "n06k2-23": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "1a863274633aa238fe3f9d21",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-21",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-21.txt.gz",
+  "sha256_words": "f8cfbd6f7d02fe17603530761146fc9f883d48fbe6234e50f1c87acd1521cf2f",
+  "traces_hash": "bdded6415a385901084e7b0889f12a3e8a11b7daf4c3054e163983c8dff1406a",
+  "table_name": "EWmax5:4",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:4/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-18": 2,
+   "n06k2-14": 1,
+   "n06k2-32": 3,
+   "n06k2-04": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "360800a8381e35f623e3547c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-22",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-22.txt.gz",
+  "sha256_words": "6a29afec0f7d890c4b3b5af2072f02a3eb1007c17f99ec26d1d2b95523e6cc6b",
+  "traces_hash": "e33cdf4c17618c1c0ee82d6d701ff4fedd8d96a932aa4337a5f75064ffe91f46",
+  "table_name": "EWmax5:5",
+  "aut_traces": 324,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:4/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-18": 2,
+   "n06k2-12": 1,
+   "n06k2-21": 3,
+   "n06k2-04": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "f5c92cf525bb84f8e29de3bc",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-23",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-23.txt.gz",
+  "sha256_words": "f578a2635a2edb8a9bacbf19fe47eeb9581e3f7485dad6de3d6e5f5d0460ff93",
+  "traces_hash": "f886e6ed5b9b10e6c4f95bddef90a3cb80a5445305befc1554d6c501d13335af",
+  "table_name": "hall:0:0-9-18",
+  "aut_traces": 288,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-57": 6,
+   "n06k2-15": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "cf2fad6f61d74b374bca1729",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-24",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-24.txt.gz",
+  "sha256_words": "d26cf96a5b7c15b6c1d912f736b3d2f0ab5b322d34aa539676c54a3758e0fad3",
+  "traces_hash": "307e3e498f9cbd8e729e3f7dc2873eac8587ab23e4fc837f8707ad92cec331b4",
+  "table_name": "EWmax5:8",
+  "aut_traces": 216,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-12": 2,
+   "n06k2-41": 3,
+   "n06k2-25": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "2d5c6498af3965961cb68099",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n07k2-25",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-25.txt.gz",
+  "sha256_words": "c023f15e5dc2f65c76c1fb676107f17e7e1f30ea98bb0fd04e7cc78d62c578c4",
+  "traces_hash": "e6cbff58d10a8d1eacb8935b75316f7457215787793817ae1923925510832654",
+  "table_name": "EWmax5:10",
+  "aut_traces": 216,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-37": 3,
+   "n06k2-29": 2,
+   "n06k2-14": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "c2d58da94642c22fcf9b5327",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-26",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-26.txt.gz",
+  "sha256_words": "971d1bbc44a6d86642170b97ed717f5a40cafa8b32312e316fa01d78374e4f5a",
+  "traces_hash": "197f52ab68968fa10222bdac726d10955f0aa36a476772ca011616b60294be94",
+  "table_name": "EWmax5:28",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:10/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-29": 3,
+   "n06k2-17": 1,
+   "n06k2-46": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "663db61e7b77d8b5b638070b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-27",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-27.txt.gz",
+  "sha256_words": "1806b282159818f8371cd729a89d946eb62cc248c8ffe402268169f77d1e2234",
+  "traces_hash": "56307102afba1ea086b8d8bf6093c6b7aeee03947f17eab9da8346f3aecd32d8",
+  "table_name": "EWmax5:13",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:13/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-47": 3,
+   "n06k2-52": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "75c885a077001c3aa4cd21ea",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-28",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-28.txt.gz",
+  "sha256_words": "4434f811def85209c003424aac3ff72914fc20aff5dd2bbc4d8ea2a725267b1f",
+  "traces_hash": "e5d06faa6de104cbe4e40ca7e43b7193292476e2abd8f9be01908dd77900c204",
+  "table_name": "EWmax5:26",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:8/-2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-17": 1,
+   "n06k2-54": 3,
+   "n06k2-25": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "ca0f34cac54c86e1f6d3444b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-29",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-29.txt.gz",
+  "sha256_words": "21484e2f86668b7444cb2ea600312a034cbcb5e61f8802488723fbc13f648b34",
+  "traces_hash": "fe3349f88c065b274c4bcafbbc555dde3f7a599176bd3b909c636e65ef9e576b",
+  "table_name": "EWmax5:16",
+  "aut_traces": 162,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung EWmax5:16/-0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-17": 3,
+   "n06k2-53": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "eba3e0853b9c1efa8cfcc9fa",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-30",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-30.txt.gz",
+  "sha256_words": "da4aeac4f4e4d5c817e1bb160d1a9c63c58212478218a950f09b6fb4610c1c29",
+  "traces_hash": "24b1c280137ef1be52acdded8ce496e13cf2edd2967ebab79611b57a68a7e8ba",
+  "table_name": "hughes:0:35-43-59",
+  "aut_traces": 144,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-58": 4,
+   "n06k2-10": 1,
+   "n06k2-16": 2
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "0ae0e11ae23c5b0b51573713",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-31",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-31.txt.gz",
+  "sha256_words": "4ab2b9cdef1c6558b0c29add0d995c0a29bcda166124b1e00e2526e1b469124c",
+  "traces_hash": "05fab1d69f5f27c292e46bad0728f3e5a88d92e581e4b644a3482070d7afd07b",
+  "table_name": "EWmax5:29",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-33": 1,
+   "n06k2-63": 3,
+   "n06k2-25": 1,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "813d607d081c9bc874eea9aa",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-32",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-32.txt.gz",
+  "sha256_words": "e0ffe48db7575ac38409151a997647adc4700965d6a0d0d44516c277f1bc3400",
+  "traces_hash": "8d06bf8eefe5d96cf775ea724625abe4d3114c5f16a70f6fc8b55fc6576df6a3",
+  "table_name": "EWmax5:12",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-60": 3,
+   "n06k2-18": 2,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "1e1fa4cd36dde68a63632268",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-33",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-33.txt.gz",
+  "sha256_words": "1cce83a091e14dc3f5ccfb9b82e203d07456245edf4d9676a9e051bfeb495c8e",
+  "traces_hash": "97f937cac56e634f6db4f75abd4e352ba9ba67bb4cbb664c0e8425564c0517bd",
+  "table_name": "hughes:0:2-35-43",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-34": 3,
+   "n06k2-13": 1,
+   "n06k2-58": 3
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "9cd287a3cf6e1a86fc88cf07",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-34",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-34.txt.gz",
+  "sha256_words": "31b79862f9d376674daa16d9dcf8f9a5d13cab8613edf485a001526c7e94ffe4",
+  "traces_hash": "e0226389dc28d1a54253e9220cb5712a178bc5b66a5cf0fadcdb008cfca5b3fe",
+  "table_name": "EWmax5:11",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-29": 1,
+   "n06k2-62": 3,
+   "n06k2-18": 2,
+   "n06k2-25": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "8666d73a266caa4e63af9ec5",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-35",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-35.txt.gz",
+  "sha256_words": "5dcb8e6bfa9d0f4604751deda03c975665543a152c51b7e1135dbd015d85b270",
+  "traces_hash": "fcda49bbb3237c8d3451633cc408cfa466536155c485ac54f5dcc848c137c214",
+  "table_name": "EWmax5:9",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-14": 1,
+   "n06k2-12": 1,
+   "n06k2-65": 3,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "646bf16772dc03faea6859f3",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-36",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-36.txt.gz",
+  "sha256_words": "31ae34f6318eae27639a687e11a7009743ec0871762f7a3020682334b0c3a650",
+  "traces_hash": "ff6a926e1e908c9331a8e80ad036988738404a3ef6f608a2dfe63a0c4e5d25b4",
+  "table_name": "EWmax5:32",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-29": 1,
+   "n06k2-33": 1,
+   "n06k2-61": 3,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "1d9e37a329836a4de4483165",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    6
+   ]
+  }
+ },
+ {
+  "id": "n07k2-37",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-37.txt.gz",
+  "sha256_words": "3a8df8f4d383399871d0b947d5ea3fe3cd882652af1114da602892a606f7b66d",
+  "traces_hash": "ca4886beddc9546f4060944e5b86ac75465e1c75e81be786d300975c9ce72e99",
+  "table_name": "hall:0:0-9-81",
+  "aut_traces": 96,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-15": 1,
+   "n06k2-55": 6
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "258d3c4fd67e0088ef74f989",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-38",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-38.txt.gz",
+  "sha256_words": "ccd89b6d5e991ec081ca598c11f6d7019388754384b3d4f8139bc4d8fe5553e9",
+  "traces_hash": "e9ff31f6c8144d4c1551c54627c8e4aaed095a4f2ece7718a758b1f32dd7bae5",
+  "table_name": "dualhall:0:0-9-18",
+  "aut_traces": 96,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-67": 6,
+   "n06k2-11": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "6a78793461c6fadbe6488199",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-39",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-39.txt.gz",
+  "sha256_words": "505a285b5b234538ff1e7d24aca7c305b119acf189b0b78602210ba1d6f19f2f",
+  "traces_hash": "0af677a25a1b70f8ee4adb26ca525436af94dba0d32502cb5046f9187be86fce",
+  "table_name": "EWmax5:25",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-78": 6,
+   "n06k2-15": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "13c7ec85755371c6ec70411b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-40",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-40.txt.gz",
+  "sha256_words": "210ad5130b7c20b3a99491b4aeaebc068965c461bbeb55d2a811df80bca5c8a6",
+  "traces_hash": "132d79165cc04e91ef834a06896a9504b36fe1c82b7be5d74d90e9314d9f6296",
+  "table_name": "hughes:0:2-10-35",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-27": 2,
+   "n06k2-34": 2,
+   "n06k2-36": 2,
+   "n06k2-20": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "9ee63708f563f8683e5017d1",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-41",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-41.txt.gz",
+  "sha256_words": "5ffd888f590af38da9abfd4aedcc2cf7187c9a112ec6310de57695e47bd1d1ef",
+  "traces_hash": "44fb143a5192dd980b6bd04dbd876d8e35e766a110362fc4fc87d3df71ab71b4",
+  "table_name": "hughes:0:2-35-59",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-36": 2,
+   "n06k2-20": 1,
+   "n06k2-58": 4
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "50b4a7fccf89df5605d1e55c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-42",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-42.txt.gz",
+  "sha256_words": "53d6e1910b5f21f0e6bc831655b38ec76f23de6c6876068e4b4cb6fb724af6fd",
+  "traces_hash": "4533a1e5fa855be46ce646c6f9de1d0863680f0a1fc22572aede5470e6ff0e6d",
+  "table_name": "EWmax5:24",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-81": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "eddfa624f2e450ca278cd147",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-43",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-43.txt.gz",
+  "sha256_words": "245db1ba3f26be2d00b33262a864a6766acdff3b290cfa7718533af2c75ebcac",
+  "traces_hash": "913131e5f14741d714579f0cdd8df859114451ec83d1ff5098f56a713a689fd4",
+  "table_name": "EWmax5:0",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-66": 2,
+   "n06k2-72": 4,
+   "n06k2-20": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "f770b069186c9ff2a0e57dfd",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-44",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-44.txt.gz",
+  "sha256_words": "7e4ae1294491bc8deea4131202169c71cb1faf69ce285011bf5d7d0d82b309fe",
+  "traces_hash": "e65f9f1605d93caeaf5015b6a2202fa845953270d15f753deff79296718bddfc",
+  "table_name": "EWmax5:23",
+  "aut_traces": 72,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-79": 6,
+   "n06k2-05": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "c0fc66f5e9e7df682c3b58c9",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-45",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-45.txt.gz",
+  "sha256_words": "cf2ecc17d62a903bd4db05a9b405f6835c1958da4fb01a90e1f0a1e767c505cf",
+  "traces_hash": "38b6661edc72d50b1c9741fa715ccbb885b110b1144ee75625e263e157ec4836",
+  "table_name": "EWmax5:31",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-29": 1,
+   "n06k2-47": 1,
+   "n06k2-75": 3,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "165a180c003e2ae5c5536224",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-46",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-46.txt.gz",
+  "sha256_words": "a9b87df2be1541af7dbfd254f2c36a223161463da93df35758dace95087c506a",
+  "traces_hash": "3f5f65247af71a2f5de2cefd0b0a48e607992d0fc1c7dd55e4542b258d00a10d",
+  "table_name": "EWmax5:33",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-47": 3,
+   "n06k2-33": 1,
+   "n06k2-73": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "a6b6c4af3aad076753e41d7b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-47",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-47.txt.gz",
+  "sha256_words": "d98f8e942e725fa9a2d15d0135fd7111304ebf19651d7584ffa01c7ca26c77bc",
+  "traces_hash": "5f85d7148224660c9e4cb6cfa80b3cb7a2f8b78079da8ef4f8cd4eed685067b8",
+  "table_name": "EWmax5:27",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-47": 2,
+   "n06k2-17": 1,
+   "n06k2-33": 1,
+   "n06k2-70": 3
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "e4dedb041e4ab3e76a2ef055",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-48",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-48.txt.gz",
+  "sha256_words": "bfaf584099210d5b124cfb833cad11c6896df53ad553cd7af8cdbb1fde7f3530",
+  "traces_hash": "c7ba8a541211fb03e8c9d3d95242ebb09f0e3d0bece0a45720b8051574944112",
+  "table_name": "EWmax5:30",
+  "aut_traces": 54,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-47": 1,
+   "n06k2-76": 3,
+   "n06k2-25": 1,
+   "n06k2-49": 2
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "fe2776beeb5f36c90155bc70",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-49",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-49.txt.gz",
+  "sha256_words": "dac997d27ba4cee8220a405014913559077bd0cbfed2b88b9ac8c9436c96e3b7",
+  "traces_hash": "01ba88dc001b21d98d5d574d97acaf2c660cc2e3ca853c71bb1bf48036e4f8e6",
+  "table_name": "hall:0:0-9-27",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-57": 3,
+   "n06k2-45": 3,
+   "n06k2-55": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "602f79dc50dd7b93a687ef25",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-50",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-50.txt.gz",
+  "sha256_words": "4e33ccf4bfbacac0fa0ce384fb79f6404fbb281cb971cf65de929e944fc4e272",
+  "traces_hash": "8fa34768813cedcd867a9ad42f6f078035038c979e3d947a9353b72a388578e1",
+  "table_name": "dualhall:0:0-9-27",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-67": 3,
+   "n06k2-56": 4
+  },
+  "literature": "Netz aus 7 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "09094d5e29efbbf2ce7479f6",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n07k2-51",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-51.txt.gz",
+  "sha256_words": "5184bb2414ec3724f28a4dfce7691c1cd4d7161e8f105bba4a24e64ba918e924",
+  "traces_hash": "3b3a233c9b77755579312e9bd0f390cf4190e6375654546de6008ebe6c63e6e0",
+  "table_name": "EWmax5:18",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-83": 3,
+   "n06k2-82": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "849e3293cce9c7503691e211",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n07k2-52",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-52.txt.gz",
+  "sha256_words": "871f37cf5f91f37261f6ffe9a1624ccf87bae2b73cb5b5a70ff0f04ebf587698",
+  "traces_hash": "5d8f33c7f3f91590a14fe5e5a3f8cd710a5c47c64e4577b0de4700cf62e19ec0",
+  "table_name": "EWmax5:35",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-90": 6,
+   "n06k2-64": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "478c83debd064c5694475d29",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-53",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-53.txt.gz",
+  "sha256_words": "a100ca675331704e3e55dd979db9fca0f8228490066ed1ec3253a9667ca33c8c",
+  "traces_hash": "7f2e66bb638d73325d7b87ad84df29c6ed817e82459fd9298722f9a56ae5e6be",
+  "table_name": "EWmax5:19",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-84": 3,
+   "n06k2-80": 3,
+   "n06k2-13": 1
+  },
+  "literature": "maximale 5-MOLS(9) nach Egan-Wanless (Datei maxMOLS9.5.txt)",
+  "invariant": "f32bd7db0e71c12fd0f9d64a",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-54",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-54.txt.gz",
+  "sha256_words": "64f9708fe6124e4449d5bad872ddfc6373a4ef27f87a84fae8b7fe0dead9c3e4",
+  "traces_hash": "93b37ab51f02e450c0b29ad2801620b476e2420b51836572518c2ee6281cfa97",
+  "table_name": "hughes:13:3-15-87",
+  "aut_traces": 36,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-64": 1,
+   "n06k2-92": 6
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "9c15cdec6ef72433d0f68202",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n07k2-55",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-55.txt.gz",
+  "sha256_words": "01e94ceed76fb9233e31d5f1ef40748195ef4ccca0f6c350e601aaa39bf2325f",
+  "traces_hash": "a5f472b3a5a784fc40c51299faaf99404d0e9936ed54c5d8ad6a32faf505b918",
+  "table_name": "hughes:13:3-15-18",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-91": 6,
+   "n06k2-64": 1
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "b18b1ce0804be06c32a6705b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k2-56",
+  "n": 7,
+  "k": 2,
+  "d": 6,
+  "N": 81,
+  "file": "codes/n07k2-56.txt.gz",
+  "sha256_words": "be96bcf46b776148b1f366e608e82891324ebfb8dab2cb10a0b970ff1b8eb074",
+  "traces_hash": "3dc447d226644fe5588fb9dbc130665326e9417cd1560eb5088d6e6427bb999b",
+  "table_name": "hughes:13:3-15-34",
+  "aut_traces": 6,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n06k2-91": 1,
+   "n06k2-85": 3,
+   "n06k2-92": 3
+  },
+  "literature": "Netz aus 7 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "27438c24e6fb54e8872f777b",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n07k3-01",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-01.txt.gz",
+  "sha256_words": "69e325c2210ec29dcd42d020a7750ab5593c7245eb6cc21c93418af24c37e1f6",
+  "traces_hash": "4c2c6cb2c27e19a6c9533ec3692d8d4603a11717c4a9e6ed65e09faaf4515aab",
+  "table_name": "lin[7,3]#2",
+  "aut_traces": 244944,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n06k2-01": 63
+  },
+  "punctures": {},
+  "literature": "linear: 7-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "8b1a13f11409053296cb1718"
+ },
+ {
+  "id": "n07k3-02",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-02.txt.gz",
+  "sha256_words": "2ea42f95a6127f4178fba9b41f6181b73b04118d408699aea4fea459c3397061",
+  "traces_hash": "236078658c1e3cff263505273752daa20cc3f1a24c3e93fd978d165c5ac7eb86",
+  "table_name": "lin[7,3]#1",
+  "aut_traces": 69984,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n06k2-03": 54,
+   "n06k2-01": 9
+  },
+  "punctures": {},
+  "literature": "linear: 7-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "b1c19d49521e4ffabb35e40e"
+ },
+ {
+  "id": "n07k3-03",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-03.txt.gz",
+  "sha256_words": "4bde6100d9e71ecca55553aaadd0baad6c474c6b45555366b1a102f54b349726",
+  "traces_hash": "0f6fbdb1141dcea50328b53f3324357238df1f04c9ea0304973d8d65d7d03500",
+  "table_name": "t3c0f6fbdb114",
+  "aut_traces": 34992,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=1458, |P| = 9^3, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Kette m=4 (Spezies EWmax5:6/-2, dualhall:81:0-1-2/-0)",
+  "representative": "BGL-(8,9^3,6)-Code, Spalte 0 punktiert",
+  "shortenings": {
+   "n06k2-02": 36,
+   "n06k2-04": 27
+  },
+  "punctures": {},
+  "literature": "additiv nicht linear: BGL 2020 §6 nennen genau den (7,9^3,5)_9-Code dieser Art (k >= 3, d >= 4)",
+  "invariant": "38932b42bf70c1663ddb9457",
+  "cert_nonlinear": {
+   "ops": [
+    "S 0 0"
+   ]
+  }
+ },
+ {
+  "id": "n07k3-04",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-04.txt.gz",
+  "sha256_words": "ac2194dc5c079b102a0200730207945fb518b013e49a3d795e31972b4984dddb",
+  "traces_hash": "06a1b1c960808554d92c9562dcd1b60f3dc76083afe7140c7001cab19fda04cb",
+  "table_name": "lin[7,3]#0",
+  "aut_traces": 11664,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n06k2-03": 54,
+   "n06k2-01": 9
+  },
+  "punctures": {},
+  "literature": "linear: 7-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "20cb8f006de0151d2fe106df"
+ },
+ {
+  "id": "n07k3-05",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-05.txt.gz",
+  "sha256_words": "5a56bb16caee1be9648fa61f274f7c3cb0f5b7a8c7e2df84980e723ba19da983",
+  "traces_hash": "3ff6542536082831773ba5c3a9d0d0344c04a0da84a4e715d25cfb621368d5da",
+  "table_name": "t3c3ff6542536",
+  "aut_traces": 2592,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^6 teilt |Aut| nicht",
+  "origin": "Kette m=4 (Spezies EWmax5:6/-2, dualhall:81:0-1-2/-0)",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n06k2-09": 54,
+   "n06k2-05": 9
+  },
+  "punctures": {},
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": "dd3b1109d784e56e364a8237",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    9
+   ]
+  }
+ },
+ {
+  "id": "n07k3-06",
+  "n": 7,
+  "k": 3,
+  "d": 5,
+  "N": 729,
+  "file": "codes/n07k3-06.txt.gz",
+  "sha256_words": "88583ff1663b46bd7543025e985e0e83852b223293dfdc31c2f80451fd218ab8",
+  "traces_hash": "b24fb898435a712d90c0d3c43dfdfaaef63577e0ca00b6bb21f9a74600414831",
+  "table_name": "t3cb24fb89843",
+  "aut_traces": 1944,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^6 teilt |Aut| nicht",
+  "origin": "Kette m=4 (Spezies EWmax5:6/-2, dualhall:81:0-1-2/-0)",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n06k2-09": 27,
+   "n06k2-07": 27,
+   "n06k2-08": 9
+  },
+  "punctures": {},
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": "d2212da9b52ef064dbd8fa39",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-01",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-01.txt.gz",
+  "sha256_words": "ed6d04562d160a47960487724ceff07a63f8babe73fae20859d680e4a904cc4c",
+  "traces_hash": "d56f57adec11a08afadd17b4b8d4e05b630d5ff5ad94d73165d79860f4720a2e",
+  "table_name": "hall:90:81-90",
+  "aut_traces": 62208,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-03": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "9614a55eb27d5e7760d62e17",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n08k2-02",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-02.txt.gz",
+  "sha256_words": "4247500e3bae6f233ee9f1fbad44b1666ad871a2330120dd5ed4d8a037da27a7",
+  "traces_hash": "2749d4cde0ade06a9de9a8fc7070052473ad5988cd6e65a565bd2162a908005e",
+  "table_name": "desarg:0:81-82",
+  "aut_traces": 20736,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-02": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "0bf594a9b9aa4d4b637115fa"
+ },
+ {
+  "id": "n08k2-03",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-03.txt.gz",
+  "sha256_words": "8d5c1ea7c4888e8a76c9c0a13f8128f138a6dd84fdb523799dc5cd59b7bd341b",
+  "traces_hash": "ac9a6adeb1341aa9d4ea39f298297b9c627ad0f6c3f6bff0c0da84bc8b6f50d9",
+  "table_name": "hall:90:81-82",
+  "aut_traces": 7776,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-03": 2,
+   "n07k2-04": 6
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "142497e9090f07dc94c26b96",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n08k2-04",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-04.txt.gz",
+  "sha256_words": "6cb2c3cf22be9d3892fb3c2b46590abfeb94a3184e137e24e20a83f982a448d1",
+  "traces_hash": "dbae6385ada893326d3d726e3b8c43fb9dcaef484bdaf596194c7566c5594654",
+  "table_name": "dualhall:81:0-90",
+  "aut_traces": 3456,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-08": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "b70598f14ba63b3ccc18a2bf",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-05",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-05.txt.gz",
+  "sha256_words": "f269e4b9b20062db10b1d86430bb3225876ae0510e0f8304f548945b03e8f457",
+  "traces_hash": "c2f12225e3909d30bd5b9f8986944a740300a97b47e7ba39954fb68e3ba56ab6",
+  "table_name": "dualhall:81:0-1",
+  "aut_traces": 864,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-05": 1,
+   "n07k2-14": 6,
+   "n07k2-08": 1
+  },
+  "literature": "Netz aus 8 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "d9e05beb116b6ededa0ee1f9",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-06",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-06.txt.gz",
+  "sha256_words": "5b58cd30052be9e1a2c5528d78585ca0b7a356cc37766a7922f0d59caa2d61b9",
+  "traces_hash": "ee28788161645eed980ae03a9ed6b93a3e363f5d41ff5049f9dd7a55b7c7dcf5",
+  "table_name": "dualhall:0:0-81",
+  "aut_traces": 768,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-38": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "dda334f224fc0182c3a43252",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n08k2-07",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-07.txt.gz",
+  "sha256_words": "07af2137a8c2bb4af189d35c2c8743b3db4940c22257e072a3d3c82fe9d7dabd",
+  "traces_hash": "01baa7b806704999aafe537673bafd7e85488524c828ae1f91bc6aa0260ec8ee",
+  "table_name": "hughes:0:2-10",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-12": 2,
+   "n07k2-40": 6
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ab19c7c71f553bae71ad43bb",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n08k2-08",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-08.txt.gz",
+  "sha256_words": "e7967a9484d9d14c0c8db2288da2ac32cedcf4be14851111b20ae9fbf4e00e4b",
+  "traces_hash": "11c6f49a202d82a5010c3da55583ccb5cd2b5167897233ba6999cd07fbb0a8f1",
+  "table_name": "hughes:0:35-43",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-33": 4,
+   "n07k2-06": 1,
+   "n07k2-30": 3
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "cb68018d30381ed7e861346d",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n08k2-09",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-09.txt.gz",
+  "sha256_words": "d59266c4d008c993acd31413efee4174766595d9bf112430bcd0aa74dc264bde",
+  "traces_hash": "ee046c5af68fb2a4bd85bc41ec1d49a69c8b3ac6580aa129eada4f1782dd4f32",
+  "table_name": "hall:0:0-81",
+  "aut_traces": 384,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-37": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "be58b1d14d29ea13a0d25f88",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-10",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-10.txt.gz",
+  "sha256_words": "d5138afb83ed0d300ea23d36dbf1c293dc674571a0c8d2eb6e0eabcd8dde0b7e",
+  "traces_hash": "b8dff07ca14da71e0dbe93b8f799cd1c35815ca87e74b6e5d7874efb06aac960",
+  "table_name": "hughes:0:35-59",
+  "aut_traces": 288,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-41": 4,
+   "n07k2-30": 4
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ec29e5e8ef1923e1407eccff",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n08k2-11",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-11.txt.gz",
+  "sha256_words": "ddad00bfe78c5a6b6c22e1b0b51e01d2a4fd561aa2f336d3e957b17bfcd2ca86",
+  "traces_hash": "f958036d8dd77f21216d47ba8fae98b33a828c0302b47602c8b2756bfd8aa687",
+  "table_name": "hughes:0:2-35",
+  "aut_traces": 108,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-40": 3,
+   "n07k2-33": 2,
+   "n07k2-41": 3
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "a69b5c1a7e276f2c6fedbb2c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n08k2-12",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-12.txt.gz",
+  "sha256_words": "37850cff097be8396b84396dc55046dbbb17a641dcb55d4b311abdb591d0f7dd",
+  "traces_hash": "a65134839c84bdcbc5303f63cb45c8454226d71473a612617d5c875e3bbda4cb",
+  "table_name": "dualhall:0:0-9",
+  "aut_traces": 96,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-38": 2,
+   "n07k2-50": 6
+  },
+  "literature": "Netz aus 8 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "9560803d0a100e0dff7b0d45",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-13",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-13.txt.gz",
+  "sha256_words": "d6941e822679baf66838c4cdc43e9d46a209d5e8b35cbed41c40f8ca22c348a7",
+  "traces_hash": "f410a7c0447b794cc4302dd2543f0421b38761e5733e5c8a3858fd786137847f",
+  "table_name": "hall:0:0-9",
+  "aut_traces": 96,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-23": 1,
+   "n07k2-49": 6,
+   "n07k2-37": 1
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "c6115a9462b2a9437041a25a",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k2-14",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-14.txt.gz",
+  "sha256_words": "a5b390a97d8aea032cf74809b47bd7d5738bd556ed628f4c8c5a65371dc327bb",
+  "traces_hash": "1547f1a28c32c064ade875523ed14c49633dbf3a13a67a626e40f88d172328a5",
+  "table_name": "hughes:13:3-18",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-55": 8
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "d1e02f7938d5ab78264322eb",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n08k2-15",
+  "n": 8,
+  "k": 2,
+  "d": 7,
+  "N": 81,
+  "file": "codes/n08k2-15.txt.gz",
+  "sha256_words": "92103e580a6a187fc4b1d717105b446a665828ced34a436a2b18259c6748bfd5",
+  "traces_hash": "0ceca99498ea05c65610bdbab2666eea210427d9975b9e13625ef6cdd1997a2c",
+  "table_name": "hughes:13:3-15",
+  "aut_traces": 12,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n07k2-55": 1,
+   "n07k2-56": 6,
+   "n07k2-54": 1
+  },
+  "literature": "Netz aus 8 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "ae03ee75d0749ba9d04dec65",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k3-01",
+  "n": 8,
+  "k": 3,
+  "d": 6,
+  "N": 729,
+  "file": "codes/n08k3-01.txt.gz",
+  "sha256_words": "2f3058a47c263ff05d79e38146bbb580fa281b0a0546c22fa5379b076420a95e",
+  "traces_hash": "368be9f7109efb85c1d0911a99490da10dbb6a57ca9522e32564346b29caf2b6",
+  "table_name": "m3:t3c2",
+  "aut_traces": 279936,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=1458, |P| = 9^3, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Kette m=3",
+  "representative": "Ball-Gamboa-Lavrauw, arXiv:2012.06183v1 §6 (GF(9)-Formel)",
+  "shortenings": {
+   "n07k2-01": 72
+  },
+  "punctures": {
+   "n07k3-03": 8
+  },
+  "literature": "additiv nicht linear: BGL 2020 §6 nennen genau den (8,9^3,6)_9-Code dieser Art (k >= 3, d >= 4)",
+  "invariant": "4b41372af7dba1d7ee4131a6",
+  "cert_nonlinear": {
+   "ops": [
+    "S 0 0"
+   ]
+  }
+ },
+ {
+  "id": "n08k3-02",
+  "n": 8,
+  "k": 3,
+  "d": 6,
+  "N": 729,
+  "file": "codes/n08k3-02.txt.gz",
+  "sha256_words": "8b9a3831c77bdc5d7448d806a03cd19f28fadd7aaf20e8151b40672c91b9ed1f",
+  "traces_hash": "133976d45999c229362f66e4f23e45a132af0c3a63b5b3ba6cab2388872ab4e4",
+  "table_name": "m3:t3c1",
+  "aut_traces": 186624,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k2-02": 72
+  },
+  "punctures": {
+   "n07k3-02": 8
+  },
+  "literature": "linear: 8-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "66edf3e5bc6e890acb0ade28"
+ },
+ {
+  "id": "n08k3-03",
+  "n": 8,
+  "k": 3,
+  "d": 6,
+  "N": 729,
+  "file": "codes/n08k3-03.txt.gz",
+  "sha256_words": "e00fef4dcb8d2a5b7df136c1a671bf45a21abba531821f27e00714da89026130",
+  "traces_hash": "74482a0da83b08671129e3ce57f455b18db7c7a8659fb40e62b5fd638737c3e8",
+  "table_name": "m3:t3c4",
+  "aut_traces": 93312,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k2-02": 72
+  },
+  "punctures": {
+   "n07k3-04": 8
+  },
+  "literature": "linear: 8-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "b7def056d75da40d2d0b70b2"
+ },
+ {
+  "id": "n08k3-04",
+  "n": 8,
+  "k": 3,
+  "d": 6,
+  "N": 729,
+  "file": "codes/n08k3-04.txt.gz",
+  "sha256_words": "b30bb5e6226ba181fab917ad7410de3d0e6252b35a342e315916aeeea605a0b5",
+  "traces_hash": "40ad0649db673793e0367f41066722b49ad76437137bc0b9699a1ea996e34fd1",
+  "table_name": "m3:t3c3",
+  "aut_traces": 20736,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^6 teilt |Aut| nicht",
+  "origin": "Kette m=3",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n07k2-05": 72
+  },
+  "punctures": {
+   "n07k3-05": 8
+  },
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": "fa8e18e57357f160b4068703",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n08k3-05",
+  "n": 8,
+  "k": 3,
+  "d": 6,
+  "N": 729,
+  "file": "codes/n08k3-05.txt.gz",
+  "sha256_words": "f4e883b0a17507198536f540c0706973e2830ffcc23054a0d1e3fccb19b4122a",
+  "traces_hash": "11f69bd2b7ce04aafc9a2e7799a9bd9b6e1cf9a36f29cb05ddc1c736e2659c5c",
+  "table_name": "m3:t3c0",
+  "aut_traces": 15552,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^6 teilt |Aut| nicht",
+  "origin": "Kette m=3",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n07k2-14": 72
+  },
+  "punctures": {
+   "n07k3-06": 8
+  },
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": "5529be70676dc2eecf0f378c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    9
+   ]
+  }
+ },
+ {
+  "id": "n08k4-01",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-01.txt.gz",
+  "sha256_words": "049a67ed479157165dad02e813d04305d292f38888a088cb5777725908bc30d8",
+  "traces_hash": "e68ea125118438f95791a462dc6ae573a9aa039ac120c703f4c5f9b81a6a452a",
+  "table_name": "lin[8,4]#3",
+  "aut_traces": 17635968,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k3-01": 72
+  },
+  "punctures": {},
+  "literature": "linear: 8-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "43ceff778faebf77942ee2c7"
+ },
+ {
+  "id": "n08k4-02",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-02.txt.gz",
+  "sha256_words": "edac8abd0af80a4e63fee9d4bccd4198a97ee39cef167b14e4f419e5946f403c",
+  "traces_hash": "f1c48b36676de14db6d4b308f5b01cc3037d1627017db1a65f6a242ef8b018fc",
+  "table_name": "lin[8,4]#4",
+  "aut_traces": 1679616,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k3-02": 72
+  },
+  "punctures": {},
+  "literature": "linear: 8-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "41d0d1c0a19f31bb0e1cbf12"
+ },
+ {
+  "id": "n08k4-03",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-03.txt.gz",
+  "sha256_words": "7880566c711e1bb8acb4addff95f78c6bd1592b28633170b29921980c58857f3",
+  "traces_hash": "0cc8a0c61cecfb16db383d01849982f68f25993154c3502822f5d54639e794ae",
+  "table_name": "lin[8,4]#0",
+  "aut_traces": 419904,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k3-04": 72
+  },
+  "punctures": {},
+  "literature": "linear: 8-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "45c68469de19ed066801fff5"
+ },
+ {
+  "id": "n08k4-04",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-04.txt.gz",
+  "sha256_words": "916196d8f484be180fb238f278010c58df1ca9adc8616904f23c38c36a1dc499",
+  "traces_hash": "c28013f45b608e204148576b2ae360750ab12a08c47ae82529b9db64f547ea96",
+  "table_name": "lin[8,4]#2",
+  "aut_traces": 419904,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k3-04": 72
+  },
+  "punctures": {},
+  "literature": "linear: 8-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "f8b998b2ac7060cd1c7c9fbd"
+ },
+ {
+  "id": "n08k4-05",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-05.txt.gz",
+  "sha256_words": "1aaa919001f99d7ad7dd6e843aa74d8ea1fca72e5db104e0c2567d03ac473fdc",
+  "traces_hash": "67d405aab9964bdf322c6eb40892a748511a48cdec22d2bc729a87b0047011e4",
+  "table_name": "lin[8,4]#1",
+  "aut_traces": 314928,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n07k3-04": 54,
+   "n07k3-02": 9,
+   "n07k3-01": 9
+  },
+  "punctures": {},
+  "literature": "linear: 8-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "06909342fbf491a791eb2f5b"
+ },
+ {
+  "id": "n08k4-06",
+  "n": 8,
+  "k": 4,
+  "d": 5,
+  "N": 6561,
+  "file": "codes/n08k4-06.txt.gz",
+  "sha256_words": "d9b1dce99d9acce73ea574e12f0182d2c16a1388180d535ad041a28b13db4c55",
+  "traces_hash": "ee4ce6bf15a27af2f02e76383826d08f4c6832cbfc4272d21b4bd5cc6a492d9c",
+  "table_name": "t4cee4ce6bf15",
+  "aut_traces": 93312,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^8 teilt |Aut| nicht",
+  "origin": "Kette m=4 (Spezies EWmax5:6/-2, dualhall:81:0-1-2/-0)",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n07k3-05": 72
+  },
+  "punctures": {},
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": null,
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-01",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-01.txt.gz",
+  "sha256_words": "c9065770255afaaae512ee71624ce88fd99280f498a3d4609792d5dc34b7ba7b",
+  "traces_hash": "227e9d80133a7eb97b5302133891b369f9e7dfa30dca67471b9358d2696c8e5d",
+  "table_name": "desarg:0:81",
+  "aut_traces": 93312,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-02": 9
+  },
+  "literature": "Netz aus 9 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "cc61d38faf5f6f8642c6b5c6"
+ },
+ {
+  "id": "n09k2-02",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-02.txt.gz",
+  "sha256_words": "59f67bdf0cf0b360885c5638f31d2e29a0ca0a3bae3c7562e71dc3134896fd73",
+  "traces_hash": "b9abeebb776225b769358702f924e5015b9b060996dd9a70f2846800a5deaa0a",
+  "table_name": "dualhall:81:90",
+  "aut_traces": 31104,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung dualhall:81:0-90 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-04": 9
+  },
+  "literature": "Netz aus 9 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "7aa8fa9a08a5e43e786f6b06",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-03",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-03.txt.gz",
+  "sha256_words": "a0b5c6664121b71709468dff57ff4893601b1c827a1032895770cc2a58989613",
+  "traces_hash": "bfd442954a6a3721f129aedc949f794b9ac3282442eb27606542fc71f4d7362d",
+  "table_name": "hall:90:81",
+  "aut_traces": 31104,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-03": 8,
+   "n08k2-01": 1
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "857df5e46ac221449b92ce50",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n09k2-04",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-04.txt.gz",
+  "sha256_words": "d109d84ca463699b9d507b2f0fe86bef40c06ce130dcea65574af01940bf8992",
+  "traces_hash": "51f9189f731d2152aa31154f50e123f94dd80855c5df496e4e5ea759b049a3ca",
+  "table_name": "hall:0:81",
+  "aut_traces": 3456,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-09": 9
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "03a499b26756f8a574e9f2eb",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-05",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-05.txt.gz",
+  "sha256_words": "83f3446bd060162fd5b017975003d70ec9b9f55c2b4f8aca5d3ca31f99b31abe",
+  "traces_hash": "f571f3a1d4b61923ab3428eaeb044ac16e50ae4f26203fcb326d193301dc19de",
+  "table_name": "dualhall:81:0",
+  "aut_traces": 3456,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-05": 8,
+   "n08k2-04": 1
+  },
+  "literature": "Netz aus 9 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "546e43ab1304fab72a62ad01",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-06",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-06.txt.gz",
+  "sha256_words": "1111e2cbfeca9f989f23ac364389f3133e3f8cb3038f689e5eef836ac5fd6f7c",
+  "traces_hash": "dbe49a7c2ad794f046284435e55c02baeba7687170b50d7cda887c4ee5ce3751",
+  "table_name": "hughes:0:2",
+  "aut_traces": 648,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung hughes:0:2-10 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-07": 3,
+   "n08k2-11": 6
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "b166c212728c07773ca480ed",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n09k2-07",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-07.txt.gz",
+  "sha256_words": "e3071a90ceda4eeea3a6f2c258c2c311fb5908f70b53215a405dbe59637d7551",
+  "traces_hash": "89d03ecd660e7c0149b731b6ae86c65c5c779550113b47ac0b050454d0dfb6a3",
+  "table_name": "hughes:0:35",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-11": 4,
+   "n08k2-08": 2,
+   "n08k2-10": 3
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "d5aa2eeaeae9030eac083a3c",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n09k2-08",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-08.txt.gz",
+  "sha256_words": "7f538beb06b03398c78846f5677b55d119dddca8f5aa4b7a9aeb832491f02a1e",
+  "traces_hash": "e8a9cf01f3112120211fcb6d452e33569a9187321fe98d1f798ecd2f01841af1",
+  "table_name": "hughes:13:18",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-14": 9
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "2f1f1b74b3ba9f205f00d402",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-09",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-09.txt.gz",
+  "sha256_words": "80048bafa77f1ac0d80499cb7ec5bae6f1c4abab424aeb5c3ba543bc078f1a51",
+  "traces_hash": "22e893d860510639de8c681f80ca449875fb0d70467f2eb817e90659265ddebb",
+  "table_name": "dualhall:0:0",
+  "aut_traces": 384,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-06": 1,
+   "n08k2-12": 8
+  },
+  "literature": "Netz aus 9 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "f0bbf9fe6abfded5f0c699a7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-10",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-10.txt.gz",
+  "sha256_words": "488ba6b8cb1368997419ff27bce6baed478c7f4c1933d36c2b302bb4faa70d15",
+  "traces_hash": "ce68ee7c849824aa9c983a1c3a82fc6403aa5d97b57b8338f641133f9b25d0ef",
+  "table_name": "hall:0:0",
+  "aut_traces": 384,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-09": 1,
+   "n08k2-13": 8
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "4a6a0ac350dc173e10a8f063",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k2-11",
+  "n": 9,
+  "k": 2,
+  "d": 8,
+  "N": 81,
+  "file": "codes/n09k2-11.txt.gz",
+  "sha256_words": "714e9ee0c5086a291b85d1c22ccf434e0120738ca9ec94379d9acafa83056a49",
+  "traces_hash": "59cfd427e73cdd31762d9c0e5dd311e260eb6406b2589f30e38096998338a7cb",
+  "table_name": "hughes:13:3",
+  "aut_traces": 48,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n08k2-15": 8,
+   "n08k2-14": 1
+  },
+  "literature": "Netz aus 9 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "0fd6fb4d7ffbc3c73fbc0377",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    2
+   ]
+  }
+ },
+ {
+  "id": "n09k3-01",
+  "n": 9,
+  "k": 3,
+  "d": 7,
+  "N": 729,
+  "file": "codes/n09k3-01.txt.gz",
+  "sha256_words": "4c42b7a3b30d1f024f5f5447c7b2d16475f58790f6522702285b21fc1487977f",
+  "traces_hash": "f634b2839f92df4179b8b09a5414f9871a78e3bdd2ae3d476cc8997b9eb78f73",
+  "table_name": "m2:t3c0",
+  "aut_traces": 839808,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=2",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n08k2-02": 81
+  },
+  "punctures": {
+   "n08k3-02": 9
+  },
+  "literature": "linear: 9-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "eb7e8d50cf43ca0ae14d34bb"
+ },
+ {
+  "id": "n09k4-01",
+  "n": 9,
+  "k": 4,
+  "d": 6,
+  "N": 6561,
+  "file": "codes/n09k4-01.txt.gz",
+  "sha256_words": "656223dbcf401e3cb704e49aca8e49f5ee107c5983ec4fdef8c27bf1f7f872f0",
+  "traces_hash": "c93444394b8fb339a4dcaede3fc6809e817e818c1853b2b7336c8847d4973f07",
+  "table_name": "m3:t4c1",
+  "aut_traces": 7558272,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n08k3-02": 81
+  },
+  "punctures": {
+   "n08k4-02": 9
+  },
+  "literature": "linear: 9-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "e1bac2a47ccde7ad6f2741d2"
+ },
+ {
+  "id": "n09k4-02",
+  "n": 9,
+  "k": 4,
+  "d": 6,
+  "N": 6561,
+  "file": "codes/n09k4-02.txt.gz",
+  "sha256_words": "3a62dea206804633076634f0ac27dd88d3a0bf964da3d0a5cd1ad3ae433bb717",
+  "traces_hash": "522053a9c66621deba23ecaadc586ed2a1470139aa046b2edcc5113af5009de5",
+  "table_name": "m3:t4c0",
+  "aut_traces": 3779136,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n08k3-03": 81
+  },
+  "punctures": {
+   "n08k4-03": 9
+  },
+  "literature": "linear: 9-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "9b3e083b523ff744307a114a"
+ },
+ {
+  "id": "n09k4-03",
+  "n": 9,
+  "k": 4,
+  "d": 6,
+  "N": 6561,
+  "file": "codes/n09k4-03.txt.gz",
+  "sha256_words": "0690660902283f85bb6c1cf80eacf91c6973410dadc48920e019886254191174",
+  "traces_hash": "d846aec1a68e2e25d23c53a416d1abd40f6ed065138dca5a7e38b9fae32a2d1f",
+  "table_name": "m3:t4c2",
+  "aut_traces": 839808,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung m3:t3c3 nicht additiv",
+  "origin": "Kette m=3",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n08k3-04": 81
+  },
+  "punctures": {
+   "n08k4-06": 9
+  },
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": null,
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n09k5-01",
+  "n": 9,
+  "k": 5,
+  "d": 5,
+  "N": 59049,
+  "file": "codes/n09k5-01.txt.gz",
+  "sha256_words": "757bdf2cd8ad2738995869f0daa2666ee01c8c6cfb1c320e1becd5453573b291",
+  "traces_hash": "ce80e9a6f3a983794cae74af0cf29a1308a78bf6c848c26ab03ea7f46738f28a",
+  "table_name": "lin[9,5]#1",
+  "aut_traces": 68024448,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n08k4-02": 9
+  },
+  "punctures": {},
+  "literature": "linear: 9-Bogen in PG(4,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "43f29efcbe1c9fb15957f2e3"
+ },
+ {
+  "id": "n09k5-02",
+  "n": 9,
+  "k": 5,
+  "d": 5,
+  "N": 59049,
+  "file": "codes/n09k5-02.txt.gz",
+  "sha256_words": "911ee3e68c1263ae8e508b47e8716e0d18a0f781bac2448e207056bffb629864",
+  "traces_hash": "78bca9ec02448841b3696b1857268a103454544c3820b26bfb3748d8b274d59e",
+  "table_name": "lin[9,5]#0",
+  "aut_traces": 34012224,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n08k4-03": 9
+  },
+  "punctures": {},
+  "literature": "linear: 9-Bogen in PG(4,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3)",
+  "invariant": "50678cbdb248081eebe98277"
+ },
+ {
+  "id": "n09k5-03",
+  "n": 9,
+  "k": 5,
+  "d": 5,
+  "N": 59049,
+  "file": "codes/n09k5-03.txt.gz",
+  "sha256_words": "2ced799820426d63cb0d7befabae5ba96f46d91de9a6e2ff0ac33771423441d5",
+  "traces_hash": "94850ae1a9e546358170af0c0b6b0f33441fee1874276be4a3e247136cb46c58",
+  "table_name": "t5c94850ae1a9",
+  "aut_traces": 7558272,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung t4cee4ce6bf15 nicht additiv",
+  "origin": "Kette m=4 (Spezies EWmax5:6/-2, dualhall:81:0-1-2/-0)",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n08k4-06": 9
+  },
+  "punctures": {},
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": null,
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    9
+   ]
+  }
+ },
+ {
+  "id": "n10k2-01",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-01.txt.gz",
+  "sha256_words": "e2af5b356372bb7b5a8afea3b364b143583c7cf33b733f6b331b2316ecbe56ce",
+  "traces_hash": "3d547bdd49b8cf87a751f3f79c4e51c2ae51fcba1bd2ad650cd3a57b79c0ec26",
+  "table_name": "desarg:0:",
+  "aut_traces": 933120,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Spezies",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-01": 10
+  },
+  "literature": "Netz aus 10 Parallelklassen der desarguessche Ebene AG(2,9) (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); linear: n Punkte von PG(1,9)",
+  "invariant": "070939690d8c5c1138f50a23"
+ },
+ {
+  "id": "n10k2-02",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-02.txt.gz",
+  "sha256_words": "ad3f5252696431669ef578d4813ac65c53b4bb9e10bdb246414bf2cc72da241f",
+  "traces_hash": "93088827d8e7efaabf881020b54beaafaca8780486442f35fbc9dba130e4a9d4",
+  "table_name": "hall:90:",
+  "aut_traces": 311040,
+  "status": "additiv",
+  "linear": false,
+  "additive": true,
+  "additive_reason_table": "Gruppentest: |A0|=162, |P| = 9^2, P elementar abelsch, Zertifikat geprüft",
+  "origin": "Spezies",
+  "representative": "GF(3)-linear (Beschriftung aus 3-Sylowgruppe)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-03": 10
+  },
+  "literature": "Netz aus 10 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991); additiv nicht linear: partielle Spreizung von PG(3,3) (BGL 2020, Tab. 4)",
+  "invariant": "5fb4a7024ccfd0d7c7a708e2",
+  "cert_nonlinear": {
+   "ops": []
+  }
+ },
+ {
+  "id": "n10k2-03",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-03.txt.gz",
+  "sha256_words": "54bdc184743dc363bea36fc86a29aa6cb91008bc9b6f308d46df7a7bb40696ca",
+  "traces_hash": "fe668d64b8eddbf2152731ee022bc094e3fdc0c04f40752ea7268ae0e9a35e2c",
+  "table_name": "dualhall:81:",
+  "aut_traces": 31104,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung dualhall:81:0 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-05": 9,
+   "n09k2-02": 1
+  },
+  "literature": "Netz aus 10 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "987731adea52ef5593668301",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n10k2-04",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-04.txt.gz",
+  "sha256_words": "bfed707715f97eed73987a4e889e1c8c4f23e9e09e529d515a4fc4f208dcf121",
+  "traces_hash": "3b56094c36fe2c9fc66a67ee23f054298bcdd1b1b7dfefffbace0334a78069e0",
+  "table_name": "dualhall:0:",
+  "aut_traces": 3840,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-09": 10
+  },
+  "literature": "Netz aus 10 Parallelklassen der duale Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "563de05d9e5c636050b111be",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    80
+   ]
+  }
+ },
+ {
+  "id": "n10k2-05",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-05.txt.gz",
+  "sha256_words": "90987b7661718b8d3790fc5e48c4dd04e3856af2ff7a86e7349ac8233c26c265",
+  "traces_hash": "b308b083ddfcb1c387448e7aaed87e0309fc12fdef3641fff857103295d442c4",
+  "table_name": "hall:0:",
+  "aut_traces": 3456,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-10": 9,
+   "n09k2-04": 1
+  },
+  "literature": "Netz aus 10 Parallelklassen der Hall-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "5644380f4b7a941cdbb5f7e7",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n10k2-06",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-06.txt.gz",
+  "sha256_words": "cd5dc1d94457650152b7d70e35ed86cb45183f27e29cda7ba48aa868043cf072",
+  "traces_hash": "f214c4d0700127a1b9695b4c0b2877d2cfc40cc27031c710369732c7d225f54c",
+  "table_name": "hughes:0:",
+  "aut_traces": 2592,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung hughes:0:2 nicht additiv",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-06": 4,
+   "n09k2-07": 6
+  },
+  "literature": "Netz aus 10 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "be75423c2b13452db97dc4d5",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    3
+   ]
+  }
+ },
+ {
+  "id": "n10k2-07",
+  "n": 10,
+  "k": 2,
+  "d": 9,
+  "N": 81,
+  "file": "codes/n10k2-07.txt.gz",
+  "sha256_words": "53bab516cffcbbbc8c0569956ad990f740bbc3b521cb36d191aa6297c0642a80",
+  "traces_hash": "dba2104421becf5290de1ae4bc6bc191fe8c4a97b2481ef445c8f7c22260f2ff",
+  "table_name": "hughes:13:",
+  "aut_traces": 432,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "3^4 teilt |Aut| nicht",
+  "origin": "Spezies",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {},
+  "punctures": {
+   "n09k2-08": 1,
+   "n09k2-11": 9
+  },
+  "literature": "Netz aus 10 Parallelklassen der Hughes-Ebene (Ebenen der Ordnung 9: Lam-Kolesova-Thiel 1991)",
+  "invariant": "46e7c1d54ee6b08f9b11b989",
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n10k3-01",
+  "n": 10,
+  "k": 3,
+  "d": 8,
+  "N": 729,
+  "file": "codes/n10k3-01.txt.gz",
+  "sha256_words": "a202ad90c51a28cc9ebd9559cba1485e65d74d6a9445511442c6314fe0ae9f74",
+  "traces_hash": "c9b447437f08aaaa29c2e505afcb46db469a2011e8e07a7fe66545454ec24810",
+  "table_name": "m1:t3c0",
+  "aut_traces": 8398080,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=1",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n09k2-01": 90
+  },
+  "punctures": {
+   "n09k3-01": 10
+  },
+  "literature": "linear: 10-Bogen in PG(2,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3); RS [10,3,8], Kegelschnitt",
+  "invariant": "b47abe382f71eaf44f58f442"
+ },
+ {
+  "id": "n10k4-01",
+  "n": 10,
+  "k": 4,
+  "d": 7,
+  "N": 6561,
+  "file": "codes/n10k4-01.txt.gz",
+  "sha256_words": "fcc0f2f674d335fd806fcfbb39df331ea229de2156519667bfcafa5d2bad616e",
+  "traces_hash": "4df30762af9b1c9748d2277f285ebc835aed867140d196767cbd413d3f8ce37f",
+  "table_name": "m2:t4c0",
+  "aut_traces": 75582720,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=2",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n09k3-01": 90
+  },
+  "punctures": {
+   "n09k4-01": 10
+  },
+  "literature": "linear: 10-Bogen in PG(3,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3); RS [10,4,7], Normkurve in PG(3,9)",
+  "invariant": "698f98f330967e676fd9275b"
+ },
+ {
+  "id": "n10k5-01",
+  "n": 10,
+  "k": 5,
+  "d": 6,
+  "N": 59049,
+  "file": "codes/n10k5-01.txt.gz",
+  "sha256_words": "a9f7a0b1bbee8c5efabe752a3d4ff9de7e33ea54ddae2402c0f58b575eb5aab5",
+  "traces_hash": "ddd1f2abcdffd039901f258be5649bc958d32644bbedd18bb4a405825ac48545",
+  "table_name": "m3:t5c2",
+  "aut_traces": 680244480,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n09k4-01": 10
+  },
+  "punctures": {
+   "n09k5-01": 10
+  },
+  "literature": "linear: 10-Bogen in PG(4,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3); Normkurve bzw. Glynns 10-Bogen (Glynn 1986)",
+  "invariant": "d57e9aed704cda1ff3beaf2c"
+ },
+ {
+  "id": "n10k5-02",
+  "n": 10,
+  "k": 5,
+  "d": 6,
+  "N": 59049,
+  "file": "codes/n10k5-02.txt.gz",
+  "sha256_words": "527b3dbb23751e336a2d08f7a8cb40c19115857e06b1b723b1ada7b2fa4afcb0",
+  "traces_hash": "1e4747493c9b92bcbfac69a9fafac3593cbbea2ea6733781ae45e1976417df3e",
+  "table_name": "m3:t5c0",
+  "aut_traces": 340122240,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "Kette m=3",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n09k4-02": 10
+  },
+  "punctures": {
+   "n09k5-02": 10
+  },
+  "literature": "linear: 10-Bogen in PG(4,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3); Normkurve bzw. Glynns 10-Bogen (Glynn 1986)",
+  "invariant": "25fed89529b7969ea5ca25f3"
+ },
+ {
+  "id": "n10k5-03",
+  "n": 10,
+  "k": 5,
+  "d": 6,
+  "N": 59049,
+  "file": "codes/n10k5-03.txt.gz",
+  "sha256_words": "0deb3a2f61026d372f62b667915b8ea0040ed6f64bb7db22577afcd4de9ae63f",
+  "traces_hash": "4b8418d2a15ea485c361001823498e9c4ab5706c6f47825f3a39ac53a2444e33",
+  "table_name": "m3:t5c1",
+  "aut_traces": 75582720,
+  "status": "nicht additiv",
+  "linear": false,
+  "additive": false,
+  "additive_reason_table": "Verkürzung/Punktierung m3:t4c2 nicht additiv",
+  "origin": "Kette m=3",
+  "representative": "Tabelle (classes.json)",
+  "shortenings": {
+   "n09k4-03": 10
+  },
+  "punctures": {
+   "n09k5-03": 10
+  },
+  "literature": "nicht additiv: keine externe Fundstelle bekannt (Literaturwachen 324/325, 330)",
+  "invariant": null,
+  "cert_nonadditive": {
+   "ops": [],
+   "words": [
+    0,
+    1
+   ]
+  }
+ },
+ {
+  "id": "n10k6-01",
+  "n": 10,
+  "k": 6,
+  "d": 5,
+  "N": 531441,
+  "file": "codes/n10k6-01.txt.gz",
+  "sha256_words": "9e0ffcddc1c28476f2ef3006de923178bf1ff2b57c4b4dad84f2835cc7f28b0e",
+  "traces_hash": "1d2b903cacfdbe5bbc0fcb9a46e5589dbc705ceae0552e10992355a4ed2a5975",
+  "table_name": "lin[10,6]#0",
+  "aut_traces": 6122200320,
+  "status": "linear",
+  "linear": true,
+  "additive": true,
+  "additive_reason_table": "linear",
+  "origin": "linear (Bogen/Dualcode)",
+  "representative": "GF(9)-linear (gf9lin.py, umkodiert)",
+  "shortenings": {
+   "n09k5-01": 10
+  },
+  "punctures": {},
+  "literature": "linear: 10-Bogen in PG(5,9) bzw. Dualcode (Hirschfeld-Storme; BGL 2020, Tab. 3); Dual der Normkurve in PG(3,9)",
+  "invariant": "439f22348209193df8426067"
+ }
+]
