@@ -1,0 +1,420 @@
+# data/mds_q9 2026-12-21T13:32:32Z, Commit e9ae53a
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Threads; Python 3.13.18
+
+===== sha256sum -c --quiet SHA256SUMS =====
+[Dauer 0 s]
+SHA256SUMS: alle Dateien ok
+
+===== python3 check_mds_q9.py =====
+  n06k2-01  ( 6, 9^2, 5)  linear         MDS ok  Status belegt  G=ad317f669f878c676353ff8f
+  n06k2-02  ( 6, 9^2, 5)  additiv        MDS ok  Status belegt  G=60225f125f768c3e5fe91c82
+  n06k2-03  ( 6, 9^2, 5)  linear         MDS ok  Status belegt  G=4c24d818259ff82a5dd118bf
+  n06k2-04  ( 6, 9^2, 5)  additiv        MDS ok  Status belegt  G=7dae8ff131c3907474e1946b
+  n06k2-05  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=53608aecd49b936374dc8169
+  n06k2-06  ( 6, 9^2, 5)  additiv        MDS ok  Status belegt  G=7eee46af3657972cb161d1c4
+  n06k2-07  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=906d465aaadfbe1295a1faa5
+  n06k2-08  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=74e60f5c30ff0ccdaa0f34c8
+  n06k2-09  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=14934de9752a0a7c18aab370
+  n06k2-10  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=802a226b635e4b291590ffec
+  n06k2-11  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ae68a05c747b990f4463de02
+  n06k2-12  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=2e4f0cfdb5722178a37b6061
+  n06k2-13  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=3e2deb6ed3a1254bdf3fac73
+  n06k2-14  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=46a47f976f4c682a277890c9
+  n06k2-15  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=80f78131f97f25878bde98fd
+  n06k2-16  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5950543c2202eb69130e2578
+  n06k2-17  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=f9dbd710fdde1499e4b60717
+  n06k2-18  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=d62826279a351ced9b61bebd
+  n06k2-19  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=cd55d27ad7102f94f68426d0
+  n06k2-20  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=281483942e078fdbb7c146ca
+  n06k2-21  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=7d7afe0ed9a2e1a26d405156
+  n06k2-22  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=82570d3f5164197a45f3ddc3
+  n06k2-23  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=d6261420014d478c6b09488b
+  n06k2-24  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=97f9c125df96ef8289cc981e
+  n06k2-25  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=c1b867cc7c94c7adaeca99e0
+  n06k2-26  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5c1cf9755f004b3bf6340868
+  n06k2-27  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=0ce2989841df249a674372b6
+  n06k2-28  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=b413068728057435b0364b91
+  n06k2-29  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=0ea2fdf33ba3096d32ea260d
+  n06k2-30  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=1dcc0f7889c206d6ec55699f
+  n06k2-31  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=9681a99575d69ce79bb7e669
+  n06k2-32  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=e12b40151c34b493eee47e5c
+  n06k2-33  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ecf53339f32eb0fc6b1c6e8d
+  n06k2-34  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=7fb0402e59132e7db188fdf7
+  n06k2-35  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ea85d06acfe3e7c1a04d7df9
+  n06k2-36  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=6a3906e308202d1e84f3feb7
+  n06k2-37  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=4f8ff4d84c77ef95cc2968cf
+  n06k2-38  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=bf1ad9f70ff52f49b4266631
+  n06k2-39  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=09786371b29fb122058e7d77
+  n06k2-40  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=e6adc29d535fbf1c9523cf0f
+  n06k2-41  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=e199867e490657f057b81958
+  n06k2-42  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=f8e8e6981c24ce5f71acbb4c
+  n06k2-43  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=b74530f50a2b9b5b945759f9
+  n06k2-44  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=e5e669e2990c0c9677c1c868
+  n06k2-45  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5556f54e78d34a0216748178
+  n06k2-46  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=effd70046d85c306d8708bfd
+  n06k2-47  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=20ef8d7c33ca6d6ac92ebafe
+  n06k2-48  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=0a819717d534163965381e48
+  n06k2-49  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5bed29140c578cd7114b09d0
+  n06k2-50  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=8c998dbd3cc5df7597770655
+  n06k2-51  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=da30adc2061ceff8b5c1d9d5
+  n06k2-52  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=67898cae4bf98dd5c2922ba6
+  n06k2-53  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ab7aa7d351551d67d37f74d3
+  n06k2-54  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=31b2b70cc3fa72c4e3b13a5c
+  n06k2-55  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=c7061995fca36a72ddc18c2c
+  n06k2-56  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5de9537d16d27f52a6e6a075
+  n06k2-57  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=3fd4d36610bf73d7d9d18551
+  n06k2-58  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=3a458774260d70644d9852fc
+  n06k2-59  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=b745f2b593bf26228fb5fe13
+  n06k2-60  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=69c8465c013fabda6b65680c
+  n06k2-61  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=b42508178e1ab0c82a47e230
+  n06k2-62  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=c4a1197ac2d50d1b57976214
+  n06k2-63  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=54e142f442e084523ed86f6e
+  n06k2-64  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=2eedc5cdcf3a051e31010680
+  n06k2-65  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=82c3857db71168a0bfb51ede
+  n06k2-66  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=9437e8f78a16277d21ab1bbe
+  n06k2-67  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=16fe63df6e72b8ac4fa708ae
+  n06k2-68  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=a4e112d8bcabccf816332ebc
+  n06k2-69  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=f6a9d86095a3f35c3cae50bf
+  n06k2-70  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=f945e7da979aaaa250bb4314
+  n06k2-71  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=b8860c294db8e1ff28fc76b4
+  n06k2-72  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=c179ad98b3855e7e61b58691
+  n06k2-73  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=aa3152ef3786a07ee0d6d775
+  n06k2-74  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=510a0e0bca9225d4b63e8b7b
+  n06k2-75  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=12d0d7754b9aaf48f6033d34
+  n06k2-76  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=188b77462c76f588c1f55809
+  n06k2-77  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=5ef9dc004432e1258a8540d8
+  n06k2-78  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=e92e5a97ad6466b75d84cfd6
+  n06k2-79  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=f354a251973299758c8e9738
+  n06k2-80  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=117885680ae9db90d43f575c
+  n06k2-81  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=50195e1ce4687267a238f297
+  n06k2-82  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=16f640fc30fef51c33e16021
+  n06k2-83  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=038682a0e6ed5b5b0e845ac4
+  n06k2-84  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=7412212341d22a4f7aeaa8e7
+  n06k2-85  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=2936f4aa52585094a5db2000
+  n06k2-86  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=cba09b62c53dc1b73dfd81af
+  n06k2-87  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=64d2f22c73f65e8a6e29af65
+  n06k2-88  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=416fccd7c16f25ad2b90071a
+  n06k2-89  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=83e662dd3fc88ab50747e1e2
+  n06k2-90  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ab49f89374bb24c6394b7ebb
+  n06k2-91  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=43ba3f4731399e96c19e5984
+  n06k2-92  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=36bbd332f5b69fddfb7c99c7
+  n06k2-93  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=66ab396fe038817a0b6ea51d
+  n06k2-94  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=33342dcdd190d45749a3e5f5
+  n06k2-95  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=810c0ae2be19c08ca6492235
+  n06k2-96  ( 6, 9^2, 5)  nicht additiv  MDS ok  Status belegt  G=ff7feeb35f7b0c631ee86c50
+  n07k2-01  ( 7, 9^2, 6)  additiv        MDS ok  Status belegt  G=36c0bbc4d54fe8adee88122d
+  n07k2-02  ( 7, 9^2, 6)  linear         MDS ok  Status belegt  G=74ce49230f7b2ed857b314d4
+  n07k2-03  ( 7, 9^2, 6)  additiv        MDS ok  Status belegt  G=f5e7f21dfebf61aabc3784dc
+  n07k2-04  ( 7, 9^2, 6)  additiv        MDS ok  Status belegt  G=7c3936ff3ec938079226d41a
+  n07k2-05  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=ca596b9caacd3ec1b243c572
+  n07k2-06  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=ab4603760ef0b2e918487797
+  n07k2-07  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=dc7d30d299a8b9202ea6c76a
+  n07k2-08  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=75180ee4b4c4ec9de1e85efb
+  n07k2-09  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=22915b753adec6d9c89ccdf8
+  n07k2-10  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=b6a2307cf5a37cb481fe3268
+  n07k2-11  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=0ae08ea0b3b4a196fcbbbeb8
+  n07k2-12  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=7c837b4d64b54ea37f2ac89e
+  n07k2-13  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=ce4c3302e9e2c184b1ce75aa
+  n07k2-14  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=1e3c41a1c8a2390d19949bab
+  n07k2-15  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=f3c8864882b8e2c818f089e4
+  n07k2-16  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=7da0b099078a716876e5e916
+  n07k2-17  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=766b06cb5d1a6fa75379b858
+  n07k2-18  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=97bf61cbdafef9366c434613
+  n07k2-19  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=590369f7da4ae400cf18d74b
+  n07k2-20  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=1a863274633aa238fe3f9d21
+  n07k2-21  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=360800a8381e35f623e3547c
+  n07k2-22  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=f5c92cf525bb84f8e29de3bc
+  n07k2-23  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=cf2fad6f61d74b374bca1729
+  n07k2-24  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=2d5c6498af3965961cb68099
+  n07k2-25  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=c2d58da94642c22fcf9b5327
+  n07k2-26  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=663db61e7b77d8b5b638070b
+  n07k2-27  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=75c885a077001c3aa4cd21ea
+  n07k2-28  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=ca0f34cac54c86e1f6d3444b
+  n07k2-29  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=eba3e0853b9c1efa8cfcc9fa
+  n07k2-30  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=0ae0e11ae23c5b0b51573713
+  n07k2-31  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=813d607d081c9bc874eea9aa
+  n07k2-32  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=1e1fa4cd36dde68a63632268
+  n07k2-33  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=9cd287a3cf6e1a86fc88cf07
+  n07k2-34  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=8666d73a266caa4e63af9ec5
+  n07k2-35  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=646bf16772dc03faea6859f3
+  n07k2-36  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=1d9e37a329836a4de4483165
+  n07k2-37  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=258d3c4fd67e0088ef74f989
+  n07k2-38  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=6a78793461c6fadbe6488199
+  n07k2-39  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=13c7ec85755371c6ec70411b
+  n07k2-40  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=9ee63708f563f8683e5017d1
+  n07k2-41  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=50b4a7fccf89df5605d1e55c
+  n07k2-42  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=eddfa624f2e450ca278cd147
+  n07k2-43  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=f770b069186c9ff2a0e57dfd
+  n07k2-44  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=c0fc66f5e9e7df682c3b58c9
+  n07k2-45  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=165a180c003e2ae5c5536224
+  n07k2-46  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=a6b6c4af3aad076753e41d7b
+  n07k2-47  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=e4dedb041e4ab3e76a2ef055
+  n07k2-48  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=fe2776beeb5f36c90155bc70
+  n07k2-49  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=602f79dc50dd7b93a687ef25
+  n07k2-50  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=09094d5e29efbbf2ce7479f6
+  n07k2-51  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=849e3293cce9c7503691e211
+  n07k2-52  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=478c83debd064c5694475d29
+  n07k2-53  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=f32bd7db0e71c12fd0f9d64a
+  n07k2-54  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=9c15cdec6ef72433d0f68202
+  n07k2-55  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=b18b1ce0804be06c32a6705b
+  n07k2-56  ( 7, 9^2, 6)  nicht additiv  MDS ok  Status belegt  G=27438c24e6fb54e8872f777b
+  n07k3-01  ( 7, 9^3, 5)  linear         MDS ok  Status belegt  G=8b1a13f11409053296cb1718
+  n07k3-02  ( 7, 9^3, 5)  linear         MDS ok  Status belegt  G=b1c19d49521e4ffabb35e40e
+  n07k3-03  ( 7, 9^3, 5)  additiv        MDS ok  Status belegt  G=38932b42bf70c1663ddb9457
+  n07k3-04  ( 7, 9^3, 5)  linear         MDS ok  Status belegt  G=20cb8f006de0151d2fe106df
+  n07k3-05  ( 7, 9^3, 5)  nicht additiv  MDS ok  Status belegt  G=dd3b1109d784e56e364a8237
+  n07k3-06  ( 7, 9^3, 5)  nicht additiv  MDS ok  Status belegt  G=d2212da9b52ef064dbd8fa39
+  n08k2-01  ( 8, 9^2, 7)  additiv        MDS ok  Status belegt  G=9614a55eb27d5e7760d62e17
+  n08k2-02  ( 8, 9^2, 7)  linear         MDS ok  Status belegt  G=0bf594a9b9aa4d4b637115fa
+  n08k2-03  ( 8, 9^2, 7)  additiv        MDS ok  Status belegt  G=142497e9090f07dc94c26b96
+  n08k2-04  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=b70598f14ba63b3ccc18a2bf
+  n08k2-05  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=d9e05beb116b6ededa0ee1f9
+  n08k2-06  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=dda334f224fc0182c3a43252
+  n08k2-07  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=ab19c7c71f553bae71ad43bb
+  n08k2-08  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=cb68018d30381ed7e861346d
+  n08k2-09  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=be58b1d14d29ea13a0d25f88
+  n08k2-10  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=ec29e5e8ef1923e1407eccff
+  n08k2-11  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=a69b5c1a7e276f2c6fedbb2c
+  n08k2-12  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=9560803d0a100e0dff7b0d45
+  n08k2-13  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=c6115a9462b2a9437041a25a
+  n08k2-14  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=d1e02f7938d5ab78264322eb
+  n08k2-15  ( 8, 9^2, 7)  nicht additiv  MDS ok  Status belegt  G=ae03ee75d0749ba9d04dec65
+  n08k3-01  ( 8, 9^3, 6)  additiv        MDS ok  Status belegt  G=4b41372af7dba1d7ee4131a6
+  n08k3-02  ( 8, 9^3, 6)  linear         MDS ok  Status belegt  G=66edf3e5bc6e890acb0ade28
+  n08k3-03  ( 8, 9^3, 6)  linear         MDS ok  Status belegt  G=b7def056d75da40d2d0b70b2
+  n08k3-04  ( 8, 9^3, 6)  nicht additiv  MDS ok  Status belegt  G=fa8e18e57357f160b4068703
+  n08k3-05  ( 8, 9^3, 6)  nicht additiv  MDS ok  Status belegt  G=5529be70676dc2eecf0f378c
+  n08k4-01  ( 8, 9^4, 5)  linear         MDS ok  Status belegt  G=43ceff778faebf77942ee2c7
+  n08k4-02  ( 8, 9^4, 5)  linear         MDS ok  Status belegt  G=41d0d1c0a19f31bb0e1cbf12
+  n08k4-03  ( 8, 9^4, 5)  linear         MDS ok  Status belegt  G=45c68469de19ed066801fff5
+  n08k4-04  ( 8, 9^4, 5)  linear         MDS ok  Status belegt  G=f8b998b2ac7060cd1c7c9fbd
+  n08k4-05  ( 8, 9^4, 5)  linear         MDS ok  Status belegt  G=06909342fbf491a791eb2f5b
+  n08k4-06  ( 8, 9^4, 5)  nicht additiv  MDS ok  Status belegt  G=-
+  n09k2-01  ( 9, 9^2, 8)  linear         MDS ok  Status belegt  G=cc61d38faf5f6f8642c6b5c6
+  n09k2-02  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=7aa8fa9a08a5e43e786f6b06
+  n09k2-03  ( 9, 9^2, 8)  additiv        MDS ok  Status belegt  G=857df5e46ac221449b92ce50
+  n09k2-04  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=03a499b26756f8a574e9f2eb
+  n09k2-05  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=546e43ab1304fab72a62ad01
+  n09k2-06  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=b166c212728c07773ca480ed
+  n09k2-07  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=d5aa2eeaeae9030eac083a3c
+  n09k2-08  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=2f1f1b74b3ba9f205f00d402
+  n09k2-09  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=f0bbf9fe6abfded5f0c699a7
+  n09k2-10  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=4a6a0ac350dc173e10a8f063
+  n09k2-11  ( 9, 9^2, 8)  nicht additiv  MDS ok  Status belegt  G=0fd6fb4d7ffbc3c73fbc0377
+  n09k3-01  ( 9, 9^3, 7)  linear         MDS ok  Status belegt  G=eb7e8d50cf43ca0ae14d34bb
+  n09k4-01  ( 9, 9^4, 6)  linear         MDS ok  Status belegt  G=e1bac2a47ccde7ad6f2741d2
+  n09k4-02  ( 9, 9^4, 6)  linear         MDS ok  Status belegt  G=9b3e083b523ff744307a114a
+  n09k4-03  ( 9, 9^4, 6)  nicht additiv  MDS ok  Status belegt  G=-
+  n09k5-01  ( 9, 9^5, 5)  linear         MDS ok  Status belegt  G=43f29efcbe1c9fb15957f2e3
+  n09k5-02  ( 9, 9^5, 5)  linear         MDS ok  Status belegt  G=50678cbdb248081eebe98277
+  n09k5-03  ( 9, 9^5, 5)  nicht additiv  MDS ok  Status belegt  G=-
+  n10k2-01  (10, 9^2, 9)  linear         MDS ok  Status belegt  G=070939690d8c5c1138f50a23
+  n10k2-02  (10, 9^2, 9)  additiv        MDS ok  Status belegt  G=5fb4a7024ccfd0d7c7a708e2
+  n10k2-03  (10, 9^2, 9)  nicht additiv  MDS ok  Status belegt  G=987731adea52ef5593668301
+  n10k2-04  (10, 9^2, 9)  nicht additiv  MDS ok  Status belegt  G=563de05d9e5c636050b111be
+  n10k2-05  (10, 9^2, 9)  nicht additiv  MDS ok  Status belegt  G=5644380f4b7a941cdbb5f7e7
+  n10k2-06  (10, 9^2, 9)  nicht additiv  MDS ok  Status belegt  G=be75423c2b13452db97dc4d5
+  n10k2-07  (10, 9^2, 9)  nicht additiv  MDS ok  Status belegt  G=46e7c1d54ee6b08f9b11b989
+  n10k3-01  (10, 9^3, 8)  linear         MDS ok  Status belegt  G=b47abe382f71eaf44f58f442
+  n10k4-01  (10, 9^4, 7)  linear         MDS ok  Status belegt  G=698f98f330967e676fd9275b
+  n10k5-01  (10, 9^5, 6)  linear         MDS ok  Status belegt  G=d57e9aed704cda1ff3beaf2c
+  n10k5-02  (10, 9^5, 6)  linear         MDS ok  Status belegt  G=25fed89529b7969ea5ca25f3
+  n10k5-03  (10, 9^5, 6)  nicht additiv  MDS ok  Status belegt  G=-
+  n10k6-01  (10, 9^6, 5)  linear         MDS ok  Status belegt  G=439f22348209193df8426067
+
+Zellen (Klassen / linear / additiv), Nichtäquivalenz:
+  ( 6, 9^2, 5):  96 / 2 / 5  paarweise nicht äquivalent: ja
+  ( 7, 9^2, 6):  56 / 1 / 4  paarweise nicht äquivalent: ja
+  ( 7, 9^3, 5):   6 / 3 / 4  paarweise nicht äquivalent: ja
+  ( 8, 9^2, 7):  15 / 1 / 3  paarweise nicht äquivalent: ja
+  ( 8, 9^3, 6):   5 / 2 / 3  paarweise nicht äquivalent: ja
+  ( 8, 9^4, 5):   6 / 5 / 5  paarweise nicht äquivalent: ja
+  ( 9, 9^2, 8):  11 / 1 / 2  paarweise nicht äquivalent: ja
+  ( 9, 9^3, 7):   1 / 1 / 1  paarweise nicht äquivalent: ja
+  ( 9, 9^4, 6):   3 / 2 / 2  paarweise nicht äquivalent: ja
+  ( 9, 9^5, 5):   3 / 2 / 2  paarweise nicht äquivalent: ja
+  (10, 9^2, 9):   7 / 1 / 2  paarweise nicht äquivalent: ja
+  (10, 9^3, 8):   1 / 1 / 1  paarweise nicht äquivalent: ja
+  (10, 9^4, 7):   1 / 1 / 1  paarweise nicht äquivalent: ja
+  (10, 9^5, 6):   3 / 2 / 2  paarweise nicht äquivalent: ja
+  (10, 9^6, 5):   1 / 1 / 1  paarweise nicht äquivalent: ja
+
+Klassen: 215; Fehler: 0
+ERGEBNIS: BESTANDEN
+[Dauer 182 s]
+
+===== python3 kontrollen.py =====
+K1 Invarianz unter zufälliger Äquivalenz
+  ok    n06k2-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-02: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-03: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-04: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-05: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-06: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-07: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-08: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-09: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-10: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-11: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-12: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-13: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-14: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-15: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-16: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-17: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-18: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-19: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-20: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-21: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-22: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-23: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-24: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-25: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-26: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-27: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-28: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-29: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-30: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-31: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-32: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-33: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-34: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-35: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-36: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-37: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-38: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-39: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-40: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-41: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-42: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-43: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-44: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-45: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-46: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-47: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-48: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-49: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-50: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-51: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-52: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-53: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-54: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-55: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-56: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-57: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-58: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-59: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-60: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-61: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-62: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-63: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-64: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-65: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-66: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-67: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-68: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-69: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-70: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-71: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-72: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-73: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-74: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-75: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-76: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-77: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-78: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-79: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-80: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-81: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-82: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-83: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-84: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-85: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-86: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-87: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-88: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-89: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-90: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-91: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-92: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-93: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-94: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-95: G nach Umbenennung gleich (alle Wörter)
+  ok    n06k2-96: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-02: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-03: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-04: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-05: G nach Umbenennung gleich (alle Wörter)
+  ok    n07k3-06: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k3-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k3-02: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k3-03: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k3-04: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k3-05: G nach Umbenennung gleich (alle Wörter)
+  ok    n08k4-01: L an 3 Zufallswörtern = L(x0)
+  ok    n08k4-02: L an 3 Zufallswörtern = L(x0)
+  ok    n08k4-03: L an 3 Zufallswörtern = L(x0)
+  ok    n08k4-04: L an 3 Zufallswörtern = L(x0)
+  ok    n08k4-05: L an 3 Zufallswörtern = L(x0)
+  ok    n09k3-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n09k4-01: L an 3 Zufallswörtern = L(x0)
+  ok    n09k4-02: L an 3 Zufallswörtern = L(x0)
+  ok    n09k5-01: L an 3 Zufallswörtern = L(x0)
+  ok    n09k5-02: L an 3 Zufallswörtern = L(x0)
+  ok    n10k2-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-02: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-03: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-04: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-05: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-06: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k2-07: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k3-01: G nach Umbenennung gleich (alle Wörter)
+  ok    n10k4-01: L an 3 Zufallswörtern = L(x0)
+  ok    n10k5-01: L an 3 Zufallswörtern = L(x0)
+  ok    n10k5-02: L an 3 Zufallswörtern = L(x0)
+  ok    n10k6-01: L an 3 Zufallswörtern = L(x0)
+K2 Negativkontrollen
+  ok    n07k3-01 mit einem geänderten Symbol: nicht MDS
+  ok    n07k3-01 umbenannt: kein GF(3)-Unterraum in neuer Beschriftung
+  ok    n07k3-01 (linear): L an 5 Zufallswörtern gleich
+  ok    n07k3-05 (nicht additiv): kein Unterraum in abgelegter Beschriftung
+  ok    n08k3-04 (nicht additiv): kein Unterraum in abgelegter Beschriftung
+  ok    n10k5-03 (nicht additiv): kein Unterraum in abgelegter Beschriftung
+  ok    n06k2-10: umbenannte Kopie hätte gleiches G, Trennkriterium würde die Kopie nicht trennen
+  ok    n08k3-04: umbenannte Kopie hätte gleiches G, Trennkriterium würde die Kopie nicht trennen
+Kontrollen: BESTANDEN
+[Dauer 241 s]
+
+===== python3 abgleich_literatur.py =====
+A1 BGL-Code (8, 9^3, 6)_9
+  ok    BGL-Code: MDS, GF(3)-Unterraum, kein GF(9)-Unterraum
+  ok    BGL-Code = Datei n08k3-01 (wortgleich)
+  ok    Invariante des BGL-Codes nur bei n08k3-01
+  ok    BGL-Code, Spalte 0 punktiert = Datei n07k3-03 (additiv nicht linear, (7,9^3,5))
+A2 RS-Codes und Glynn
+  ok    RS [10,2,9]_9: MDS, linear, Invariante = ['n10k2-01']
+  ok    RS [10,3,8]_9: MDS, linear, Invariante = ['n10k3-01']
+  ok    RS [10,4,7]_9: MDS, linear, Invariante = ['n10k4-01']
+  ok    RS [10,5,6]_9: MDS, linear, Invariante = ['n10k5-01']
+  ok    RS [10,6,5]_9: MDS, linear, Invariante = ['n10k6-01']
+  ok    Glynns 10-Bogen (eta^4 = -1): MDS, linear, von RS verschieden, Invariante = ['n10k5-02']
+A3 Klassenzahlen gegen BGL Tab. 3/4 (linear, additiv)
+  ok    (6, 9^2): linear 2 (BGL 2), additiv 5 (BGL 5)
+  ok    (7, 9^2): linear 1 (BGL 1), additiv 4 (BGL 4)
+  ok    (7, 9^3): linear 3 (BGL 3), additiv 4 (BGL 4)
+  ok    (8, 9^2): linear 1 (BGL 1), additiv 3 (BGL 3)
+  ok    (8, 9^3): linear 2 (BGL 2), additiv 3 (BGL 3)
+  ok    (9, 9^2): linear 1 (BGL 1), additiv 2 (BGL 2)
+  ok    (9, 9^3): linear 1 (BGL 1), additiv 1 (BGL 1)
+  ok    (10, 9^2): linear 1 (BGL 1), additiv 2 (BGL 2)
+  ok    (10, 9^3): linear 1 (BGL 1), additiv 1 (BGL 1)
+  ok    additiv nicht linear mit k >= 3 nur in [(7, 3), (8, 3)] (BGL: (7,9^3,5), (8,9^3,6))
+  ok    keine Klasse der Länge 11 (BGL Thm. 16 für additive Codes; hier ohne Annahme, Nr. 317-330)
+Abgleich: keine Widersprüche
+[Dauer 125 s]
+
+===== P9 ca_verify (Stärke k, v = 9) auf allen Wortlisten =====
+ca_verify: 215 bestanden, 0 nicht bestanden  [Dauer 9 s]
+
+# Gesamtdauer 558 s
