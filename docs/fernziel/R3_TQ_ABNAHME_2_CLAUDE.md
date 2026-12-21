@@ -1879,3 +1879,22 @@ Lieferung: [`LITERATURWACHE_335_DOT.md`](LITERATURWACHE_335_DOT.md), Upload, 15 
   - Die Bogengeometrie bremst nicht: Ball–Lavrauw Satz 3 erlaubt `t ≤ ⌊√p + 3/2⌋`.
 - **Engpass:** die Einbettung bzw. Erkennung eines Zweierschnitts. Dots nächste Prüfstelle ist das Netz mit Defizienz 3 bei `p = 17, 19, 23`. Dafür genügt ein einziger desarguesscher Zweierschnitt, und genau das ist die Frage des laufenden Astra-Auftrags.
 - **Einordnung für die Einreichung:** Nr. 335 kommt höchstens als Ausblick mit klarer Zuschreibung in Frage (Formulierungsvorschlag in §1). Der Beitrag des Projekts bleibt `q = 9`.
+
+## Nachtrag 146 – Primzahl-MDS ohne Ebenenannahme, Symmetrien (Codex/Astra), 21.12.2026
+
+Lieferung: [`R4_MDS_PRIM_UNBEDINGT_ASTRA.md`](R4_MDS_PRIM_UNBEDINGT_ASTRA.md), Code unter [`scripts/fernziel/mds_prim_unbedingt/`](../../scripts/fernziel/mds_prim_unbedingt/) (PR #595). Codex/Astra, offener Auftrag. Kurzabnahme.
+
+- **Die Hauptfrage bleibt offen.** Einen desarguesschen Zweierschnitt allein aus der Codestruktur zu erzwingen, gelang nicht.
+- **Nr. 337 (C), Satz 1: affiner (t−1)-Raum ⇒ linearer MDS-Code.**
+  - Enthält ein `(p+2, p^t)`-MDS-Code in irgendwelchen Symbolkoordinaten einen affinen `(t−1)`-Raum `U`, so hat `U + ⟨w⟩` für jedes weitere Codewort `w` Mindestabstand `d`. Das widerspricht Ball 2012.
+  - **Folge:** Ein hypothetisches `OA(p^t; t, p+2, p)` hat keine einzige lineare Schicht.
+  - Den Beweis habe ich gelesen und halte ihn für schlüssig: Die Hamming-Abstände bleiben unter spaltenweisen Umbenennungen erhalten, und `λw + u′ = λ(w − u)`.
+  - Neuheit unklar. ABS (lineare Codes erweitern sich nur linear) ist verwandt.
+- **Nr. 338 (C), Korollar 1:** Der `p`-Anteil der spaltentreuen Automorphismengruppe ist höchstens `p^{t−2}`, der der vollen Gruppe höchstens `p^{t−1}`. Ein Code mit großer `p`-Symmetrie ist damit ausgeschlossen.
+- **Nr. 339 (C):**
+  - Ein lokales Zentralisatorkriterium in einem Zweierschnitt, schon auf einem Teilnetz mit `(p+1)/2` Klassen, genügt im Bereich der Konikmethode.
+  - Mit Rechnung: Für `p = 11, 13` und `t = 5` muss jeder Zweierschnitt eine spaltentreue Automorphismengruppe von zu `p` teilerfremder Ordnung haben. Global sinkt die Schranke auf `p^{t−3}`.
+  - Bei `p = 13` gibt es ein nichtdesarguessches Netz mit 8 Klassen und Symmetrie der Ordnung `p`. Die lokale Methode stößt also an eine echte Grenze.
+- **Nachgerechnet:** SHA 4/4 OK. `run.sh` reproduziert `output.txt` vollständig, die Zählungen beider Programme stimmen überein.
+- **Einordnung:** Saubere Teilresultate, aber kein Durchbruch. Satz 1 eignet sich als elementares Lemma für die Einreichung („keine lineare Schicht“), vorbehaltlich Literaturprüfung. Die allgemeine Aufstiegsfrage bleibt der Engpass, siehe Nachtrag 145.
+- **Gegenlese nötig:** Nr. 337–339, durch Dot oder Opus (anderes Modell als Astra).
