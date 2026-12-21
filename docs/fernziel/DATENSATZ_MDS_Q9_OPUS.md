@@ -116,7 +116,7 @@ Die Vollständigkeit beruht auf den Läufen Nr. 317/324/325/330. Deren Eingangsd
 | Modus | Erzeugung aus der Tabellenkette (nauty/Traces 2.8.8, sympy); Prüfung mit eigenem Prüfer (Standardbibliothek) |
 | Parameter / Seed | keine Suche; Zufall nur in `kontrollen.py` (Startwert 20261221) |
 | Hardware | Intel Xeon @ 2,30 GHz, 4 Threads |
-| Laufzeit | Erzeugung: Ketten 167 s, Tabelle 233 s, Umkodierung 197 s, Invarianten 81 s. `run_all.sh`: siehe `output.txt` (Prüfer 182 s, Kontrollen ~250 s, Abgleich ~135 s, ca_verify). Erkundung der Invariante: rund 45 min Wanduhr. |
+| Laufzeit | Erzeugung: Ketten 167 s, Tabelle 233 s, Umkodierung 197 s, Invarianten 81 s. `run_all.sh` auf Commit `24e3d08`: 561 s (Prüfer 177 s, Kontrollen 249 s, Abgleich 124 s, `ca_verify` 10 s). Erkundung der Invariante: rund 45 min Wanduhr. |
 | Durchsatz | entfällt (keine Suche) |
 | Bestwert | 215/215 Klassen MDS und Status belegt; 15/15 Zellen paarweise getrennt; 215/215 `ca_verify` bestanden |
 | Belegart | Rechnung, unabhängig geprüft (eigener Prüfer + `ca_verify`). Vollständigkeit: wie Tabelle (nicht Gegenstand). Literaturabgleich: gegen BGL v1 (HTML-Fassung gelesen, §4). |
@@ -155,19 +155,19 @@ ergebnis: Prüfer bestanden (215 MDS + Status belegt, 15 Zellen paarweise getren
   BGL-(8,9^3,6) wortgleich n08k3-01, Punktierung = n07k3-03; RS/Glynn je eine Klasse; BGL Tab. 3/4 gleich; keine Widersprüche
 live_record: keiner
 run_log (letzte 3, unverändert): DREITEILNETZE-DATEN; LEMMA-Z-KUGELBLOCK; KORREKTUR-V1-V3
-gate_status: verifiers SHA 3/3 OK, git diff main -- verifiers/ leer; ca_verify nur gelesen und lokal übersetzt; kein Array eingereicht
+gate_status: verifiers SHA 3/3 OK, test_verifiers 23/23, git diff main -- verifiers/ leer; ca_verify nur gelesen und lokal übersetzt; kein Array eingereicht
 files: neu data/mds_q9/ (215 codes/*.txt.gz, classes.json/.csv, check_mds_q9.py, kontrollen.py,
   abgleich_literatur.py, run_all.sh, output.txt, SHA256SUMS, README.md, .gitignore, build/),
   docs/fernziel/DATENSATZ_MDS_Q9_OPUS.md / geaendert keine / geschuetzte Pfade: leer
 deviations: RUN_LOG, STATUS, THEOREMS, FERNZIEL nicht geändert (Auftrag; Kurzzeile §3 vorbereitet);
   G nicht berechnet für 4 nicht additive Klassen > 729 Wörter (Trennung über Status);
-  Budget ca. 1,5 h Wanduhr (Erzeugung ~11 min, Prüflauf ~12 min, Erkundung Invariante ~45 min)
+  Budget ca. 1,5 h Wanduhr (Erzeugung ~11 min, Prüflauf 2 x 9,5 min, Erkundung Invariante ~45 min)
 unverified: Vollständigkeit der Liste (Ketten Nr. 317-330, EW, LKT; B-r/C wie Tabelle);
   |Aut|, Herkunftsfelder (nur Traces bei Erzeugung);
   PΓL- = Hamming-Äquivalenz für additive MDS (Argument Literaturwache 324/325 §4.1, C);
   BGL-Zitate aus HTML-Fassung v1 über Hilfsagent (Formel durch Rechnung bestätigt)
 repro: cd data/mds_q9 && ./run_all.sh > output.txt 2>&1 && sha256sum -c SHA256SUMS
-  (Hauptergebnis classes.json, SHA-256 siehe SHA256SUMS)
+  (classes.json sha256 fea1de8a462364a4496b658fea4f050595b407aeb0c50f8389ef698811522510)
 decision_question: (a) Kurzzeile in RUN_LOG und Verweis in STATUS übernehmen? (b) Datensatz auf Zenodo
   mit dem Preprint bündeln (Vorhersage: keine Tabellenänderung, nur Nachnutzbarkeit)? (c) Gegenlese der
   Invariantenbeweise (P5/P6, §2) durch zweites Modell?

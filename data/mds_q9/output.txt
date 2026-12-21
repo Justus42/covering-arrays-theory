@@ -1,4 +1,4 @@
-# data/mds_q9 2026-12-21T13:32:32Z, Commit e9ae53a
+# data/mds_q9 2026-12-21T13:43:20Z, Commit 24e3d08
 # Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Threads; Python 3.13.18
 
 ===== sha256sum -c --quiet SHA256SUMS =====
@@ -241,7 +241,7 @@ Zellen (Klassen / linear / additiv), Nichtäquivalenz:
 
 Klassen: 215; Fehler: 0
 ERGEBNIS: BESTANDEN
-[Dauer 182 s]
+[Dauer 177 s]
 
 ===== python3 kontrollen.py =====
 K1 Invarianz unter zufälliger Äquivalenz
@@ -384,7 +384,7 @@ K2 Negativkontrollen
   ok    n06k2-10: umbenannte Kopie hätte gleiches G, Trennkriterium würde die Kopie nicht trennen
   ok    n08k3-04: umbenannte Kopie hätte gleiches G, Trennkriterium würde die Kopie nicht trennen
 Kontrollen: BESTANDEN
-[Dauer 241 s]
+[Dauer 249 s]
 
 ===== python3 abgleich_literatur.py =====
 A1 BGL-Code (8, 9^3, 6)_9
@@ -412,9 +412,9 @@ A3 Klassenzahlen gegen BGL Tab. 3/4 (linear, additiv)
   ok    additiv nicht linear mit k >= 3 nur in [(7, 3), (8, 3)] (BGL: (7,9^3,5), (8,9^3,6))
   ok    keine Klasse der Länge 11 (BGL Thm. 16 für additive Codes; hier ohne Annahme, Nr. 317-330)
 Abgleich: keine Widersprüche
-[Dauer 125 s]
+[Dauer 124 s]
 
 ===== P9 ca_verify (Stärke k, v = 9) auf allen Wortlisten =====
-ca_verify: 215 bestanden, 0 nicht bestanden  [Dauer 9 s]
+ca_verify: 215 bestanden, 0 nicht bestanden  [Dauer 10 s]
 
-# Gesamtdauer 558 s
+# Gesamtdauer 561 s
