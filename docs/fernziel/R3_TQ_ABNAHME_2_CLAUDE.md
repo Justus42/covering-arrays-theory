@@ -1650,3 +1650,29 @@ Lieferung: [`MDS_Q9_REST_OPUS.md`](MDS_Q9_REST_OPUS.md), Code unter [`scripts/fe
   1. Literaturwache.
   2. Gegenlese mit eigener Kette durch ein anderes Modell.
   3. Erst danach `t = 7`.
+
+## Nachtrag 135 – Literaturwache zu Nr. 324/325 (ChatGPT), 21.12.2026
+
+Lieferung: [`LITERATURWACHE_324_325_CHATGPT.md`](LITERATURWACHE_324_325_CHATGPT.md), Upload. Erstellt im normalen ChatGPT-Chat mit GPT-6.2 Sol, nicht von Dot. Der Kopf der Datei sagte „Dot“, korrigiert nach Justus. 15 Quellen. Kurzabnahme.
+
+- **Nichtexistenz (Punkte 1, 2): teilweise bekannt.**
+  - Für lineare Codes (Hirschfeld–Storme 2001, Tab. 3.7: Bögen in `PG(N, 9)` haben höchstens 10 Punkte) und für GF(3)-additive Codes (Ball–Gamboa–Lavrauw, Thm. 16/7.1) ist die Aussage bekannt.
+  - **Für beliebige Codes keine Fundstelle.** Anders als bei Nr. 317 ist hier keine publizierte Erledigung gefunden worden. Das ist ein negativer Suchbefund, kein Nachweis, dass es neu ist.
+- **Eindeutigkeit von `(9, 9³, 7)_9` und `(10, 9⁴, 7)_9` (Punkt 3): linear/additiv bekannt, unbeschränkt nicht gefunden.**
+  - `(9, 9³, 7)_9` ist genau eine *Laguerre-Fastebene* (near-plane) der Ordnung 9.
+  - **Offene Zugriffslücke:** Steinke 2000 (Eur. J. Combin. 21, 543–554) behandelt Laguerre-Fastebenen ungerader Ordnung mit desarguesscher Ableitung. Der Volltext war nicht erreichbar.
+  - Die Zusatzannahme dort (desarguessche Ableitung) deckt die Spezies mit nicht-desarguesschen Ebenen nicht. Steinke 2000 erledigt Punkt 3 also vermutlich nur zum Teil, das ist aber zu prüfen.
+- **Nichtlineare Codes mit Abstand 6 (Punkt 4): Länge 8 bekannt, 9 und 10 nicht gefunden.**
+  - Ein nichtlinearer `(8, 9³, 6)_9` ist bei BGL explizit angegeben (additiv).
+  - Für `(9, 9⁴, 6)_9` und `(10, 9⁵, 6)_9` fand sich nichts. Nach BGL wären Opus' nichtlineare Klassen dort **nicht einmal additiv**, falls ihre Nichtlinearität hält. Das ist der stärkste Neuheitskandidat dieses Laufs.
+  - Glynns 10-Bogen in `PG(4, 9)` liefert einen linearen Nicht-RS-Code. Er ist die zweite lineare Klasse und nicht die nichtlineare.
+- **Radien (Punkt 5): bekannt.** `ρ(PRS(10,4)_9) = 5` und `ρ(PRS(10,5)_9) = 4` folgen aus Dür 1994 zusammen mit Hirschfeld–Storme: Alle 10-Bögen in `PG(4, 9)` und `PG(5, 9)` sind vollständig.
+  - Die Bemerkung in Nachtrag 134, Dürs Bereiche deckten `k = 4, 5` nicht ab, gilt nur für die expliziten Intervalle bei Zhang–Wan, nicht für die Einzelfälle.
+  - Zusatz von ChatGPT: Jeder lineare `[10, 5, 6]_9`-Code, also auch der Glynn-Code, hat `ρ ≤ 4`. Sonst ergäbe sich ein linearer `[11, 6, 6]_9`-Code. Die nichtlineare Endklasse braucht dagegen die eigene Rechnung, und die hat Opus geliefert: 0 Kandidaten.
+- **Bruck 1963** ist im Original geprüft (Thm. 4.3 mit Korollar, `p(1) = 4`): Netze mit Defizienz 2 der Ordnung 9 lassen sich eindeutig einbetten. Opus' Zitat stimmt.
+- **Einordnung:** Nr. 324/325 und die unbeschränkten Klassifikationen sind ein **echter Neuheitskandidat**, mit zwei Vorbehalten: Steinke 2000 und eine unabhängige Gegenlese.
+- **Reihenfolge laut Bericht:**
+  1. Abgleich der Nichtlinearität mit BGL und Glynn;
+  2. Gegenlese der Kette einschließlich EW-Daten und Färbung;
+  3. Steinke 2000 im Volltext;
+  4. erst dann eine Einreichung.
