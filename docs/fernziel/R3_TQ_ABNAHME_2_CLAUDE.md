@@ -1611,3 +1611,42 @@ Lieferung: [`R4_GEGENLESE_320_322_GEMINI.md`](R4_GEGENLESE_320_322_GEMINI.md), P
 - **Nachgeprüft:** SHA 2/2 OK.
 - **Nr. 320, 321, 322 → B.** In THEOREMS eingetragen, mit dem Vermerk, dass die Aussage von Nr. 320 bekannt ist. FERNZIEL und STATUS sind ergänzt.
 - **Story:** Im R4-Inneren haben wir jetzt eine gegengelesene CA-Schranke `CAN(4, q+2, q) ≥ q⁴ + q` für `q = 7, 9`, mit Zweischichtverstärkung, in der Literatur nicht gefunden. Satz A dient als Werkzeug und Alternativbeweis.
+
+## Nachtrag 134 – `q = 9`, `t = 5, 6`: keine `(11, 9⁵, 7)_9`- und `(11, 9⁶, 6)_9`-Codes (Opus), 21.12.2026
+
+Lieferung: [`MDS_Q9_REST_OPUS.md`](MDS_Q9_REST_OPUS.md), Code unter [`scripts/fernziel/mds_q9_rest/`](../../scripts/fernziel/mds_q9_rest/) (PR #577). Opus, Stufe medium. Gesamtlauf 32 min, rund 2,5 CPU-Stunden mit Erkundung. Eigene Teilprüfung unter [`scripts/fernziel/mds_q9_rest_claude/`](../../scripts/fernziel/mds_q9_rest_claude/). Kurzabnahme.
+
+- **Nr. 324 (C, B-r beantragt): Es gibt keinen `(11, 9⁵, 7)_9`-Code, also `CAN(5, 11, 9) ≥ 59 050`.**
+  - Schichtkette über die 15 Spezies von 6-MOLS(9). Ihre Vollständigkeit folgt aus Bruck 1963 mit LKT, unabhängig davon bestätigt sie Egan–Wanless.
+  - `(9, 9³, 7)_9` und `(10, 9⁴, 7)_9` haben je genau eine Klasse, beide linear. Die zweite ist PRS(10,4).
+  - Deren Überdeckungsradius ist 5, also gibt es keinen Kandidaten.
+- **Nr. 325 (C, B-r beantragt): Es gibt keinen `(11, 9⁶, 6)_9`-Code, also `CAN(6, 11, 9) ≥ 531 442`.**
+  - Die Kette läuft über 56 Spezies von 5-MOLS(9): 20 lassen sich in Ebenen einbetten, 36 sind maximal und stammen aus den Daten von Egan–Wanless.
+  - Am Ende stehen 3 Klassen `(10, 9⁵, 6)_9`, davon eine nichtlinear. Für alle drei gibt es 0 Kandidaten.
+  - Die Vollständigkeit hängt an der EW-Liste der maximalen 5-MOLS(9) (EW: doppelt gerechnet).
+- **Nebenbefund (C): nichtlineare MDS-Codes über einem Alphabet der Größe 9:**
+  - `(8, 9³, 6)_9`: 3 von 5 Klassen;
+  - `(9, 9⁴, 6)_9`: 1 von 3 Klassen;
+  - `(10, 9⁵, 6)_9`: 1 von 3 Klassen, Länge `q + 1`.
+
+  Additivität und Bekanntheit sind ungeprüft. Laut GDR (Ball–Gamboa–Lavrauw) haben additive nichtlineare Codes über `F_9` höchstens Länge 8.
+- **Folge, falls alles hält:** Die nichtlineare MDS-Vermutung für `q = 9` hängt nur noch an `(11, 9⁷, 5)_9`. Opus schätzt dafür 5–9 CPU-Stunden, mit schnellerem DLX und Parallelisierung etwa 1–2 Stunden.
+- **Kontrollen (Opus):**
+  - Positivkontrollen bei `q = 7, 8` gegen KKÖ/KÖ;
+  - Bahnformel auf jeder Stufe;
+  - Zweitprogramme `indep_rest.py` und `indep_final.py`;
+  - Vollständigkeitsprobe gegen alle linearen Klassen;
+  - DLX gegen Färbung;
+  - Spezieszahlen gegen EW (15, 56, 96).
+- **Eigene Prüfung (Claude):**
+  - SHA 22/22 OK.
+  - Den gesamten Lauf habe ich nicht wiederholt, weil nauty/Traces hier fehlt.
+  - Mit eigener GF(9)-Arithmetik habe ich die Überdeckungsradien der linearen Endcodes über Paritätsrelationen nachgerechnet. PRS(10,4)_9 hat kein Wort mit höchstens 4 Übereinstimmungen (531 441 Wörter nach Verschiebung), also `ρ ≤ 5`; das ist der Endschritt von `t = 5`. PRS(10,5)_9 hat kein Wort mit höchstens 5 Übereinstimmungen, also `ρ ≤ 4`. PRS(10,3) liefert wie zuvor 0.
+  - Dürs explizite Bereiche decken `k = 4, 5` bei `q = 9` nicht ab. Dür sagt dort nur `ρ ∈ {d−2, d−1}`.
+  - Nicht nachgerechnet: die Eindeutigkeit von `(10, 9⁴, 7)_9`, die nichtlineare `(10, 9⁵, 6)`-Klasse und Glynns Klasse.
+- **Was das Ergebnis voraussetzt:** LKT 1991, Bruck 1963 (nur aus der Erinnerung zitiert; für `t = 5` durch EW entbehrlich), die Vollständigkeit der EW-Daten (für `t = 6`) und nauty/Traces, abgestützt durch die Bahnformel.
+- **Lehre aus Nachtrag 128:** Vor jeder Einordnung als neu kommt die Literaturwache. Kandidaten sind Klassifikationen von `OA(9⁴; 4, 10, 9)` und `OA(9⁵; 5, 10, 9)` mit Index 1, „Kreisgeometrien höheren Rangs“, Bögen und vollständige Bögen in `PG(3, 9)`/`PG(4, 9)` (Radius) sowie Kokkala 2017.
+- **Nötig:**
+  1. Literaturwache.
+  2. Gegenlese mit eigener Kette durch ein anderes Modell.
+  3. Erst danach `t = 7`.

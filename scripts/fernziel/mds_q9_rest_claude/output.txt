@@ -1,0 +1,3 @@
+PRS(10,3)_9: 210 Relationen, Woerter mit Abstand >= 7, d.h. Uebereinstimmung <= k (nach Verschiebung, 4782969 geprueft): 0
+PRS(10,4)_9: 252 Relationen, Woerter mit Abstand >= 6, d.h. Uebereinstimmung <= k (nach Verschiebung, 531441 geprueft): 0
+PRS(10,5)_9: 210 Relationen, Woerter mit Abstand >= 5, d.h. Uebereinstimmung <= k (nach Verschiebung, 59049 geprueft): 0
