@@ -1,0 +1,27 @@
+Laeufe R4-OK7-OPUS, 21.12.2026 (UTC), Intel Xeon 2,30 GHz, 4 Kerne, 15 GB; ein Loeser je Kern.
+Werkzeuge: Python 3.13, python-sat 1.9.dev27 (CaDiCaL 1.9.5), numpy; kissat Git 33c079a; drat-trim Git 2e3b2dc.
+CNF-Dateien werden von encode.py / vlinear.py / oa_v.py erzeugt (nicht im Repo, bis 53 MB).
+
+Formel                                   | Var.    | Klauseln  | Loeser            | Zeit        | Ergebnis
+-----------------------------------------+---------+-----------+-------------------+-------------+---------------------------
+q=5 R1 Lemma T an   (encode.py --q 5 --R 1 --cnf)   | 8401 | 53777 | kissat + drat-trim | <1 s + 0,26 s | UNSAT, s VERIFIED, Kern 474 Kl.
+q=5 R1 Lemma T aus  (... --norule)                  | 3361 | 37649 | kissat + drat-trim | <1 s + 0,13 s | UNSAT, s VERIFIED, Kern 80 Kl.
+q=7 R1 Lemma T an   (encode.py --q 7 --R 1 --cnf)   | 335665 | 2119873 | CaDiCaL (pysat)  | ~10 min     | abgebrochen, offen
+                                                    |        |         | kissat           | 1631 s      | abgebrochen, offen
+q=7 R1 Lemma T aus  (... --norule)                  | 45361  | 1512049 | CaDiCaL (pysat)  | ~10 min     | abgebrochen, offen
+                                                    |        |         | kissat           | KISSAT_R1N
+q=7 R1 Skalar-Ansatz, Lemma T an (--ansatz)         | 335665 | 2210593 | CaDiCaL          | 31 s        | UNSAT (nur Suchhilfe)
+q=7 R1 Skalar-Ansatz, Lemma T aus                   | 45361  | 1602769 | CaDiCaL          | 67 s        | UNSAT (nur Suchhilfe)
+q=7 R1 + V={0..5} linear (vlinear.py)               | 45361  | 1512865 | CaDiCaL          | 0,1 s       | UNSAT
+                                                    |        |         | kissat + drat-trim | 4 s + 14 s | UNSAT, s VERIFIED, DRAT 18 MB,
+                                                    |        |         |                  |             | Kern 1783 Kl., 1608 Lemmata
+  sha256 3e41772182e4d0a26968e2daa46fd5546109c5a253c0266b288ba405ba3b5021
+q=8-Kontrolle n=8 R1 + V linear                     |        |         | CaDiCaL          | <10 s       | SAT, Zeuge mit check.py ok
+q=7 R1 + RS auf Traegern ohne 8 / ohne 7,8          |        |         | CaDiCaL          | <1 s        | UNSAT (n=8-Analog: SAT)
+q=7 R2 CEGAR, Lemma T an  (--R 2)                   | 1989793 | 7154833 | CaDiCaL         | 25 min      | erste Loesung nicht erreicht, abgebrochen
+q=7 R2 CEGAR, Lemma T aus (--R 2 --norule)          | 1699489 | 6547009 | CaDiCaL         | 15 min      | erste Loesung nicht erreicht, abgebrochen
+q=7 R1 + OA(49) auf V={0..5}, Lemma T aus (oa_v.py) | 65053  | 1571989 | kissat           | KISSAT_OAV
+q=7 R1 + OA(49) auf V={0..5}, Lemma T an            | 355357 | 2179813 | kissat           | KISSAT_OAVR
+run_all.py (Teile 1-7, output.txt)                  |        |         | CaDiCaL          | ca. 15 min (parallel zu 3 kissat-Laeufen)
+
+Rechenzeit gesamt (Kernstunden, grob): KERNSTUNDEN
