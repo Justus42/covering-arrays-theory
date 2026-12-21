@@ -1,0 +1,140 @@
+fuenfeck_11.txt geschrieben: 1331 Zeilen
+fuenfeck_plus_11.txt geschrieben: 1331 Zeilen
+250615f2af11570646909e4721480dacce425bfd60122c7aa425452afe14b1f7  fuenfeck_11.txt
+d89d720f0ef1f9a8b78320a768eccd937d52334d4bcc005f9470ea71d996c080  fuenfeck_plus_11.txt
+--- fuenfeck.py
+Fuenfeck-Code: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 220, zyklisch: 0, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 40: 55x
+Fuenfeck-Code: p = 31, Woerter = 29791, OA(3) = True
+  Tripel in Zweierschnitten: 620, zyklisch: 0, Widerspruch Gruppentest/Rang: nicht geprueft
+Fuenfeck-plus (6 Spalten): p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 660, zyklisch: 440, Widerspruch Gruppentest/Rang: nicht geprueft
+Kontrolle linear: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 220, zyklisch: 220, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 38: 55x
+Kontrolle C_theta [2,6], beta = 7: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 220, zyklisch: 176, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 38: 11x, 39: 44x
+--- familie.py
+== A: t = 3, n = 5 (r = 3): alle S je Klasse von U ==
+p | Klasse tau | Bahn | Geraden | eben | nicht eben | ohne zykl. Tripel | Knoten
+5 | (0, 1, 2, 3, 4) | 6 | 1 | 0 | 0 | 0 | 5
+7 | (0, 1, 2, 3, 4) | 56 | 7 | 0 | 0 | 0 | 112
+11 | (0, 1, 2, 3, 4) | 132 | 43 | 22 | 0 | 22 | 306503
+11 | (0, 1, 2, 3, 5) | 660 | 43 | 0 | 0 | 0 | 258039
+13 | (0, 1, 2, 3, 4) | 364 | 73 | 156 | 0 | 0 | 33594914
+13 | (0, 1, 2, 3, 5) | 1092 | 73 | 52 | 0 | 26 | 33190432
+13 | (0, 1, 2, 4, 5) | 546 | 73 | 0 | 0 | 0 | 32694705
+== B: p = 11, t = 3, n = 6 (r = 4) ==
+Klasse tau | Bahn | Geraden | Loesungen der Dimension 2.. | ohne zykl. Tripel | Knoten
+(0, 1, 2, 3, 4, 5) | 330 | 122 | [0, 0, 0] | 0 | 50213
+(0, 1, 2, 3, 4, 6) | 264 | 118 | [0, 0, 0] | 0 | 49904
+(0, 1, 2, 3, 5, 6) | 220 | 124 | [0, 0, 0] | 0 | 61283
+(0, 1, 2, 3, 5, 9) | 110 | 126 | [0, 0, 0] | 0 | 71243
+== B: p = 11, t = 3, n = 7 (r = 5) ==
+Klasse tau | Bahn | Geraden | Loesungen der Dimension 2.. | ohne zykl. Tripel | Knoten
+(0, 1, 2, 3, 4, 5, 6) | 660 | 127 | [0, 0, 0, 0] | 0 | 5532
+(0, 1, 2, 3, 4, 5, 8) | 132 | 138 | [0, 0, 0, 0] | 0 | 7684
+== C: p = 11, t = 4, n = 6 (r = 3): alle normierten 6-Boegen ==
+Boegen: 1548, mit nichtlinearem S: 0, S ohne zyklisches Tripel insgesamt: 0
+Zahl der Geraden je Bogen (Wert: Haeufigkeit): {12: 6, 16: 30, 18: 150, 19: 300, 20: 630, 21: 360, 22: 72}
+== D: Kriterium gegen rohe Pruefung, t = 3, n = 5, p = 11 und 13 ==
+  p = 11, tau = (0, 1, 2, 3, 4), dim S = 2, Kriterium zyklenfrei = True: MDS = True, zyklisch 0/220 -> OK
+  p = 13, tau = (0, 1, 2, 3, 4), dim S = 2, Kriterium zyklenfrei = False: MDS = True, zyklisch 52/260 -> OK
+  p = 13, tau = (0, 1, 2, 3, 5), dim S = 2, Kriterium zyklenfrei = False: MDS = True, zyklisch 52/260 -> OK
+  p = 13, tau = (0, 1, 2, 3, 5), dim S = 2, Kriterium zyklenfrei = True: MDS = True, zyklisch 0/260 -> OK
+geprueft: 4
+--- gegenprobe.py
+p=5 (5,3) tau=(0, 1, 2, 3, 4): Gegenprobe (alle S, Geraden) = (1, 1), nebenklassen.c = (1, 1) -> OK
+p=7 (5,3) tau=(0, 1, 2, 3, 4): Gegenprobe (alle S, Geraden) = (7, 7), nebenklassen.c = (7, 7) -> OK
+p=11 (5,3) tau=(0, 1, 2, 3, 4): Gegenprobe (alle S, Geraden) = (65, 43), nebenklassen.c = (65, 43) -> OK
+p=11 (5,3) tau=(0, 1, 2, 3, 5): Gegenprobe (alle S, Geraden) = (43, 43), nebenklassen.c = (43, 43) -> OK
+p=11 (6,3) tau=(0, 1, 2, 3, 4, 5): Gegenprobe (alle S, Geraden) = (122, 122), nebenklassen.c = (122, 122) -> OK
+p=11 (6,3) tau=(0, 1, 2, 3, 4, 6): Gegenprobe (alle S, Geraden) = (118, 118), nebenklassen.c = (118, 118) -> OK
+p=11 (6,3) tau=(0, 1, 2, 3, 5, 6): Gegenprobe (alle S, Geraden) = (124, 124), nebenklassen.c = (124, 124) -> OK
+p=11 (6,3) tau=(0, 1, 2, 3, 5, 9): Gegenprobe (alle S, Geraden) = (126, 126), nebenklassen.c = (126, 126) -> OK
+p=11 (6,4): Boegen 1548, uebereinstimmend 1548, Summe aller S 30696, davon Geraden 30696 -> OK
+GESAMT: OK
+--- Aufstieg
+fuenfeck_11.txt: Woerter 1331, Netze insgesamt 33, Netze je Wort (Zahl: Woerter) {2: 1210, 13: 121}
+  Zerlegungen in 11 Netze (= weitere Spalten): 1
+  1 Erweiterung(en): MDS = True, zyklische Tripel 440/660
+fuenfeck_plus_11.txt: Woerter 1331, Netze insgesamt 0, Netze je Wort (Zahl: Woerter) {0: 1331}
+  Zerlegungen in 11 Netze (= weitere Spalten): 0
+c_theta_11.txt: Woerter 1331, Netze insgesamt 11, Netze je Wort (Zahl: Woerter) {1: 1331}
+  Zerlegungen in 11 Netze (= weitere Spalten): 1
+  1 Erweiterung(en): MDS = True, zyklische Tripel 440/660
+fuenfeck_11.txt, Wort 0: Python 13, aufstieg.c 13 -> OK
+fuenfeck_11.txt, Wort 1: Python 2, aufstieg.c 2 -> OK
+fuenfeck_11.txt, Wort 700: Python 2, aufstieg.c 2 -> OK
+fuenfeck_plus_11.txt, Wort 0: Python 0, aufstieg.c 0 -> OK
+fuenfeck_plus_11.txt, Wort 1: Python 0, aufstieg.c 0 -> OK
+fuenfeck_plus_11.txt, Wort 700: Python 0, aufstieg.c 0 -> OK
+--- rang.py
+== Teil 1: Rangschranke und erzwungene Relationen ==
+p | k | frei | Schranke | erzwungen | desarguessch | Moorhouse ohne zykl. Tripel | Luft
+7 | 3 | 19 | 26 | 0 | 18 | 19 | 7
+7 | 4 | 25 | 26 | 0 | 22 | 23 | 3
+7 | 5 | 31 | 27 | 4 | 25 | 26 | 1
+7 | 6 | 37 | 27 | 10 | 27 | 28 | -1
+7 | 7 | 43 | 28 | 15 | 28 | 29 | -1
+7 | 8 | 49 | 28 | 21 | 28 | 29 | -1
+11 | 3 | 31 | 62 | 0 | 30 | 31 | 31
+11 | 4 | 41 | 62 | 0 | 38 | 39 | 23
+11 | 5 | 51 | 63 | 0 | 45 | 46 | 17
+11 | 6 | 61 | 63 | 0 | 51 | 52 | 11
+11 | 7 | 71 | 64 | 7 | 56 | 57 | 7
+11 | 8 | 81 | 64 | 17 | 60 | 61 | 3
+11 | 9 | 91 | 65 | 26 | 63 | 64 | 1
+11 | 10 | 101 | 65 | 36 | 65 | 66 | -1
+11 | 11 | 111 | 66 | 45 | 66 | 67 | -1
+11 | 12 | 121 | 66 | 55 | 66 | 67 | -1
+13 | 3 | 37 | 86 | 0 | 36 | 37 | 49
+13 | 4 | 49 | 86 | 0 | 46 | 47 | 39
+13 | 5 | 61 | 87 | 0 | 55 | 56 | 31
+13 | 6 | 73 | 87 | 0 | 63 | 64 | 23
+13 | 7 | 85 | 88 | 0 | 70 | 71 | 17
+13 | 8 | 97 | 88 | 9 | 76 | 77 | 11
+13 | 9 | 109 | 89 | 20 | 81 | 82 | 7
+13 | 10 | 121 | 89 | 32 | 85 | 86 | 3
+13 | 11 | 133 | 90 | 43 | 88 | 89 | 1
+13 | 12 | 145 | 90 | 55 | 90 | 91 | -1
+13 | 13 | 157 | 91 | 66 | 91 | 92 | -1
+13 | 14 | 169 | 91 | 78 | 91 | 92 | -1
+== Teil 2: Schranke an Netzen ==
+  AG(2,7): k = 3, Rang = 18, Schranke = 26, frei = 19 -> OK
+  AG(2,7): k = 4, Rang = 22, Schranke = 26, frei = 25 -> OK
+  AG(2,7): k = 5, Rang = 25, Schranke = 27, frei = 31 -> OK
+  AG(2,7): k = 6, Rang = 27, Schranke = 27, frei = 37 -> OK
+  AG(2,7): k = 7, Rang = 28, Schranke = 28, frei = 43 -> OK
+  AG(2,7): k = 8, Rang = 28, Schranke = 28, frei = 49 -> OK
+  AG(2,11): k = 3, Rang = 30, Schranke = 62, frei = 31 -> OK
+  AG(2,11): k = 4, Rang = 38, Schranke = 62, frei = 41 -> OK
+  AG(2,11): k = 5, Rang = 45, Schranke = 63, frei = 51 -> OK
+  AG(2,11): k = 6, Rang = 51, Schranke = 63, frei = 61 -> OK
+  AG(2,11): k = 7, Rang = 56, Schranke = 64, frei = 71 -> OK
+  AG(2,11): k = 8, Rang = 60, Schranke = 64, frei = 81 -> OK
+  AG(2,11): k = 9, Rang = 63, Schranke = 65, frei = 91 -> OK
+  AG(2,11): k = 10, Rang = 65, Schranke = 65, frei = 101 -> OK
+  AG(2,11): k = 11, Rang = 66, Schranke = 66, frei = 111 -> OK
+  AG(2,11): k = 12, Rang = 66, Schranke = 66, frei = 121 -> OK
+  Fable Satz 5, p = 11: k = 4, Rang = 39, Schranke = 62, frei = 41 -> OK
+  Fable Satz 5, p = 11: k = 5, Rang = 47, Schranke = 63, frei = 51 -> OK
+  Fable Satz 5, p = 11: k = 6, Rang = 54, Schranke = 63, frei = 61 -> OK
+  Fuenfeck-Code, Schnitt c_0 = 0: k = 4, Rang = 40, Schranke = 62, frei = 41 -> OK
+  Fuenfeck-plus, Schnitt c_0 = 0: k = 5, Rang = 47, Schranke = 63, frei = 51 -> OK
+  Fuenfeck-plus, Schnitt c_5 = 0: k = 5, Rang = 45, Schranke = 63, frei = 51 -> OK
+== Teil 3: Paarfunktionen bei Staerke 4 ==
+p | n | Q-Rang 1+n(p-1)+C(n,2)(p-1)^2 | Schranke (p^4+C(n,2))/2 | erzwungene Relationen
+3 | 4 | 33 | 43 | 0
+3 | 5 | 51 | 45 | 6
+5 | 6 | 265 | 320 | 0
+5 | 7 | 365 | 323 | 42
+7 | 8 | 1057 | 1214 | 0
+7 | 9 | 1351 | 1218 | 133
+11 | 12 | 6721 | 7353 | 0
+11 | 13 | 7931 | 7359 | 572
+13 | 14 | 13273 | 14326 | 0
+13 | 15 | 15301 | 14333 | 968
+  Probe OA(81; 4, 5, 3): Rang der Paarfunktionen ueber F_3 = 40, Schranke = 45, Q-Rang = 51 -> OK
