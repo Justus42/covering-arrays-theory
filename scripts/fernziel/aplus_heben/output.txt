@@ -1,0 +1,82 @@
+== 1. mu(q): mu.c (Dualvektoren) und mu_check.py (Lagrange, andere Informationsmenge)
+  mu(3) = 0   (Nullnebenklasse m=1: 1)
+  q=3: Histogramme beider Programme gleich
+  mu(5) = 2   (Nullnebenklasse m=15: 1)
+  q=5: Histogramme beider Programme gleich
+  mu(7) = 5   (Nullnebenklasse m=70: 1)
+  q=7: Histogramme beider Programme gleich
+  mu(9) = 9   (Nullnebenklasse m=210: 1)
+  q=9: Histogramme beider Programme gleich
+== 2. Lemma 1: (C(q+1,4) - mu)(d + r) >= mu (q^4 - q^3), r = 0
+  q=5: C=15, mu=2: d >= 77  (Dot mit 1: 34; mit Einbettung statt exakt: 36)
+  q=7: C=70, mu=5: d >= 159  (Dot mit 1: 30; mit Einbettung statt exakt: 30)
+  q=9: C=210, mu=9: d >= 262  (Dot mit 1: 28; mit Einbettung statt exakt: 28)
+== 3. Phantome e = 1 / Doppelphantome, Staerke 2 auf 5 Spalten (Reduktion Lemma 3, 4)
+-- Positivkontrollen
+t=2 k=3 q=3 mult=1 pat=(0,) vars=74 clauses=153 -> SAT
+t=2 k=3 q=3 mult=1 pat=(1,) vars=74 clauses=153 -> UNSAT
+t=2 k=3 q=4 mult=2 pat=(0,) vars=192 clauses=445 -> SAT
+t=2 k=3 q=4 mult=2 pat=(1,) vars=192 clauses=445 -> UNSAT
+t=2 k=4 q=7 mult=1 pat=(0, 0) vars=6822 clauses=20260 -> SAT
+k=3 q=3 m=1 pat=(0,) words=26 clauses=249 -> SAT
+k=3 q=5 m=2 pat=(0,) words=124 clauses=1781 -> SAT
+-- q = 5, k = 5, beide Programme
+t=2 k=5 q=5 mult=1 pat=(0, 0, 0) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(0, 0, 0) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(0, 0, 0) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(0, 0, 0) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(0, 0, 1) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(0, 0, 1) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(0, 0, 1) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(0, 0, 1) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(0, 1, 1) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(0, 1, 1) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(0, 1, 1) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(0, 1, 1) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(0, 1, 2) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(0, 1, 2) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(0, 1, 2) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(0, 1, 2) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(1, 1, 1) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(1, 1, 1) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(1, 1, 1) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(1, 1, 1) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(1, 1, 2) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(1, 1, 2) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(1, 1, 2) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(1, 1, 2) words=3124 clauses=2239585 -> UNSAT
+t=2 k=5 q=5 mult=1 pat=(1, 2, 3) vars=4932 clauses=14171 -> UNSAT
+t=2 k=5 q=5 mult=2 pat=(1, 2, 3) vars=5214 clauses=14901 -> UNSAT
+k=5 q=5 m=1 pat=(1, 2, 3) words=3124 clauses=2239585 -> UNSAT
+k=5 q=5 m=2 pat=(1, 2, 3) words=3124 clauses=2239585 -> UNSAT
+-- q = 5, Staerke 3 direkt auf 5 Spalten (Kontrolle der Reduktion)
+t=3 k=5 q=5 mult=1 pat=(0, 0) vars=22902 clauses=66480 -> UNSAT
+t=3 k=5 q=5 mult=1 pat=(0, 1) vars=22902 clauses=66480 -> UNSAT
+t=3 k=5 q=5 mult=1 pat=(1, 1) vars=22902 clauses=66480 -> UNSAT
+t=3 k=5 q=5 mult=1 pat=(1, 2) vars=22902 clauses=66480 -> UNSAT
+-- q = 3, Staerke 3 direkt auf 4 Spalten
+t=3 k=4 q=3 mult=1 pat=(0,) vars=258 clauses=549 -> UNSAT
+t=3 k=4 q=3 mult=1 pat=(1,) vars=258 clauses=549 -> UNSAT
+== 4. Phantom mit e = 3 (Konstruktion) und beide Verifier
+q=3: N=30, CA Staerke 3: True, Exzess je Tripel: 3, private Tupel aller O\r-Zeilen: True, (O\r)+y nie OA: True => kein eingebettetes OA: True
+q=5: N=128, CA Staerke 3: True, Exzess je Tripel: 3, private Tupel aller O\r-Zeilen: True, (O\r)+y nie OA: True => kein eingebettetes OA: True
+VERIFIED: CA(N=128; t=3, k=6, v=5) - all 20 column sets fully cover all 125 tuples
+VERIFIED: CA(N=128; t=3, k=6, v=5) - all 20 column sets cover all 125 tuples (2500 total interactions)
+678dacf1666000dead210cd39f4017ad84499cd2e32f43f3a9de9e863af3b373
+q=7: N=346, CA Staerke 3: True, Exzess je Tripel: 3, private Tupel aller O\r-Zeilen: True, (O\r)+y nie OA: True => kein eingebettetes OA: True
+VERIFIED: CA(N=346; t=3, k=8, v=7) - all 56 column sets fully cover all 343 tuples
+VERIFIED: CA(N=346; t=3, k=8, v=7) - all 56 column sets cover all 343 tuples (19208 total interactions)
+3caf0a185d6fdee283135e193e61d88e2b0cff6335492393857f15a341f3dc6f
+q=9: N=732, CA Staerke 3: True, Exzess je Tripel: 3, private Tupel aller O\r-Zeilen: True, (O\r)+y nie OA: True => kein eingebettetes OA: True
+VERIFIED: CA(N=732; t=3, k=10, v=9) - all 120 column sets fully cover all 729 tuples
+VERIFIED: CA(N=732; t=3, k=10, v=9) - all 120 column sets cover all 729 tuples (87480 total interactions)
+2fe9a37c62cc903efa24fdfcb7dde38eb9b24fa6666cdf3649161dc4413535a1
+== 5. Satz B: Gegenspieler-Rechnung
+q=5: Satz B erzwingt d >= 21  (N >= 646);  C(q,3)-1 = 9
+q=7: Satz B erzwingt d >= 28  (N >= 2429);  C(q,3)-1 = 34
+q=9: Satz B erzwingt d >= 36  (N >= 6597);  C(q,3)-1 = 83
+== 6. Kontrolle Segre-Schritt (Satz B, K1/K3) an RS-Daten
+Testarray: N = 625, d = 0
+Modus roh: geprueft: 1000 exakte Fasern (alle Spaltenpaare), davon mit K1 voll geprueft: 80, alle Kontrollen K1-K4: True
+Testarray: N = 625, d = 0
+Modus roh: geprueft: 1050 exakte Fasern (alle Spaltenpaare), davon mit K1 voll geprueft: 150, alle Kontrollen K1-K4: True
