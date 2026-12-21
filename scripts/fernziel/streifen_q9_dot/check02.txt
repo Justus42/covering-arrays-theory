@@ -1,0 +1,4 @@
+Verschiedene lokale Invarianten in n06k2-02: 1
+Klebung (0, 0, 0, 0, 0, 0, 0, 0, 0) vollständiger OA-Test OK; Schnitte ungleich n06k2-02: 27 erste: (2, 0)
+Klebung (1, 1, 1, 1, 1, 1, 1, 1, 1) vollständiger OA-Test OK; Schnitte ungleich n06k2-02: 27 erste: (2, 0)
+Klebung (2, 2, 2, 2, 2, 2, 2, 2, 2) vollständiger OA-Test OK; Schnitte ungleich n06k2-02: 27 erste: (2, 0)

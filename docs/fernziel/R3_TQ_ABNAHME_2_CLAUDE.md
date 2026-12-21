@@ -2194,3 +2194,37 @@ Abgelegt (Uploads):
   - Die Spektral- und Mehrpunkt-Linie bei `d = 5` ist auf Tripelstufe bereits als blind gerechnet (Nachtrag 158).
   - Kein neuer Auftrag daraus. Ideenvorrat (C).
 - **Dots nächster Vorschlag.** Ein ganzer Ein-Spalten-Streifen als Test: Mehrere Fasern müssen dieselben Außenwörter mit denselben Labels nutzen. Für die Einreichung zählt laut Dot vorrangig die Prüfung der bestehenden Hebeläufe.
+
+## Nachtrag 163 – B4: alle 4-MOLS(9) mit planarem Quadrat (Opus, PR #619), 21.12.2026
+
+Lieferung: [`B4_PLANAR_OPUS.md`](B4_PLANAR_OPUS.md), `scripts/fernziel/b4_planar/`. Kurzabnahme.
+
+- **Ergebnis.** Die Vereinigung aller 4-MOLS(9), die eines der 11 planaren Quadrate enthalten, ergibt **genau die 96 Spezies** (22 maximale, 74 nicht maximale). Das war vorhergesagt, nicht vorausgesetzt. Damit gilt **HP + B4 ⇒ H4**.
+- **Aufwand.** Mit Symmetrie 2,93·10⁷ Knoten über alle `P`, ohne Symmetrie 4,4·10⁸; nativ 1,5 bzw. 6 CPU-Minuten.
+- **Reproduziert.**
+  - `SHA256SUMS` stimmt.
+  - Kompletter `run_all.sh` mit nauty 2.8.8: Alle Zählspalten sind identisch, abweichend sind nur die Zeitspalten.
+  - Zertifikate bytegleich.
+  - `verify_certs.py` (ohne nauty) bestätigt 96/96.
+  - Massenformel = Zählung für alle 11 `P`.
+- **Grenze.** `verify_certs.py` prüft die gefundenen Tripel. Die Vollständigkeit der Suche stützt sich auf `b4.c`, gegengeprüft durch die Massenformel.
+- **Belegart.** B4 ist B-r. HP selbst stammt aus denselben EW-Daten (Nachtrag 158).
+- **Entscheidung bei Justus.** Welche Voraussetzung kommt in den Lean-Satz: H4 (96 Datensätze) oder HP (ein Satz mit 11 Quadraten) plus B4 (Kernel geschätzt 0,4–8 CPU-h)?
+
+## Nachtrag 164 – q = 9: Ein-Spalten-Streifen (Dot, außerhalb der Stufen) und Geminis Gegenlese, 21.12.2026
+
+Lieferung: [`MDS_Q9_STREIFEN_DOT.md`](MDS_Q9_STREIFEN_DOT.md), Prüfer `scripts/fernziel/streifen_q9_dot/` (Upload), [`GEMINI_GEGENLESE_STREIFEN_2026-12-21.md`](GEMINI_GEGENLESE_STREIFEN_2026-12-21.md). Kurzabnahme.
+
+- **Inhalt.** Es gilt H4, also kommen auch die Streifen-Templates aus dem 96er-Katalog.
+  - Ein einziger Streifen (alte Spalte 0, Symbol 0) je Startklasse schließt **88 der 96** aus, darunter 68 der 69 nicht einbettbaren.
+  - Es bleiben genau die 8 erweiterbaren Startklassen aus Nr. 330. Das ist ein **unabhängiger zweiter Rechenweg** für den Ausschlussteil von K7.1: anderes Modell, anderer Algorithmus.
+  - Die Verklebung der einzig verbleibenden nicht einbettbaren Klasse `n06k2-02` liefert genau 3 Codes. Jeder hat eine Verkürzung, die nicht `n06k2-02` ist.
+  - Folge: **Jeder `(7, 9³, 5)`-Code hat eine einbettbare Verkürzung**, also hat jeder hypothetische `(11, 9⁷, 5)`-Code einen einbettbaren Zweierschnitt. Damit ist der nicht einbettbare Zweig von Satz L erledigt.
+- **Reproduziert.** `run.sh` (2 Jobs, 3 min): Die 96 Ergebnisse sind identisch mit `ausgabe.tsv`, die Verklebung liefert 3 Partitionen und 3 Deckungen, der OA-Test ist OK.
+- **Kreuztest Claude** (`abgleich_klassen_claude.py`, Invariante des Datensatzprüfers): Alle 3 verklebten 729-Wort-Codes sind MDS und liegen in der Katalogklasse `n07k3-03` (additiv, nicht linear; die BGL-Punktierung). Das passt zum Katalog.
+- **Kosten.** Der Streifentest braucht für die 88 Ausschlüsse **7,1·10⁹ Knoten**, K7.1 dagegen 1,32·10⁸ DLX-Knoten. Er ist also als Kernel-Zertifikat für den Ausschlussteil nicht von selbst billiger; die Knoten sind leichter, aber 50-mal so viele. Geminis Hoffnung, K7.1 damit zu ersetzen, ist erst nach einer Messung zu bewerten.
+- **Gemini, Gegenlese.**
+  - Die Reduktion in §§1–3 ist von Hand lückenlos.
+  - Die Rechnungen hat Gemini nicht eingesehen.
+  - Zwei Präzisierungen im Text: Ein fester Streifen koppelt 45 F8-Fasern, nicht 15. Mit „27 von 54“ sind die Verkürzungen außerhalb der fixierten Spalte gemeint.
+- **Belegart.** Rechnungen B-r (Reproduktion Claude). Die Reduktion ist C plus Geminis Handprüfung. Kein unabhängiger Gegenleser hat Code und Herleitung zusammen geprüft.

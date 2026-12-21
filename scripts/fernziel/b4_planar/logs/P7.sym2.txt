@@ -1,0 +1,9 @@
+Transversalen: 405
+|G(P)| aus Abschluss: 72, |Stab(Zelle 0)| = 2; Transversalen durch Zelle 0: 39, davon Bahnvertreter 21
+Partner: 5946 (Knoten 50582, 0.01 s)
+A durchlaufen: 5946 (davon mit Tripel 59)
+Knoten B-Stufe 21458, C-Stufe 14399, zusammen 35857
+geordnete (B,C)-Paare im Lauf: 1550
+Tripel im Lauf (je {B,C} einmal): 775; Traces-Aufrufe 775; Spezies gefunden: 44
+Spezies: -10 -13 -16 -17 -19 -20 -22 -23 -25 -28 -29 -33 -34 -35 -36 -37 -41 -43 -46 -47 -48 -49 -52 -53 -54 -58 -60 -61 -62 -63 -65 -70 -72 -73 -75 -76 -80 -82 -83 -84 -89 -93 -94 -95
+Zeit: Tripelsuche 0.86 s, gesamt 0.96 s
