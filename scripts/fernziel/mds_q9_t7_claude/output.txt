@@ -1,0 +1,1 @@
+PRS(10,6)_9: 120 Relationen, Woerter mit Abstand >= 4, d.h. Uebereinstimmung <= k (nach Verschiebung, 6561 geprueft): 0

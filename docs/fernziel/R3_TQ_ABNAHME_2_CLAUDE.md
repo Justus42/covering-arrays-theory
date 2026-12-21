@@ -1733,3 +1733,29 @@ Lieferung: [`R4_APLUS_HEBEN_OPUS.md`](R4_APLUS_HEBEN_OPUS.md), Code unter [`scri
   - Das widerlegt nicht `W = O_C(B)` im Fenster, und es ist kein Gegenbeispiel zur Nabenarmut. Das dichte Paar liegt außerhalb des Fensters.
 - **Nachgerechnet:** `pruefer.py` reproduziert `ausgabe.txt` bytegleich.
 - **Folge für Lemma Z:** Ein Beweis der Nabenarmut muss die getrennten Richtungen über gemischte Momente (Zweikoordinaten-Kontraste) kontrollieren, nicht über Randdichten. Das ist Dots Kandidat. Der Strang bleibt offen, mit niedriger Priorität.
+
+## Nachtrag 139 – `q = 9`, `t = 7`: kein `(11, 9⁷, 5)_9`-Code (Opus), 21.12.2026
+
+Lieferung: [`MDS_Q9_T7_OPUS.md`](MDS_Q9_T7_OPUS.md), Code unter [`scripts/fernziel/mds_q9_t7/`](../../scripts/fernziel/mds_q9_t7/) (PR #584). Opus, Stufe medium: etwa 2 h 20 min Wanduhr, rund 7 CPU-Stunden. Eigene Teilprüfung unter [`scripts/fernziel/mds_q9_t7_claude/`](../../scripts/fernziel/mds_q9_t7_claude/). Kurzabnahme.
+
+- **Nr. 330 (C, B-r beantragt): Es gibt keinen `(11, 9⁷, 5)_9`-Code, also `CAN(7, 11, 9) ≥ 4 782 970`.**
+  - Die Kette läuft über alle 96 Spezies der 4-MOLS(9): 74 nicht maximal und 22 maximal (EW). Stufe 2 → 3 nutzt die Wurzel-Symmetrie unter `Aut(X)`.
+  - Klassenzahlen: 96 → 6 → 6 → 3 → 1 → 0.
+  - Die einzige `(10, 9⁶, 5)_9`-Klasse ist linear, nämlich PRS(10,6), der Dualcode der Normkurve, und hat 0 Kandidaten.
+- **Folge: Mit Nr. 317, 324, 325 sowie MOLS, Bush und Bespalov 2022 ist die nichtlineare MDS-Vermutung für `q = 9` vollständig entschieden.** Über einem Alphabet der Größe 9 gibt es keinen MDS-Code der Länge 11 mit `2 ≤ t ≤ 8`.
+  - Vorbehalte: Gegenlese von Nr. 330, Vollständigkeit der EW-Daten (4- und 5-MOLS), LKT 1991 und Steinke 2000 (betrifft nur die Neuheit, nicht die Gültigkeit).
+- **Nebenbefund (C):** weitere nichtlineare MDS-Codes über 9 Symbolen:
+  - `(7, 9³, 5)_9`: 3 von 6 Klassen;
+  - `(8, 9⁴, 5)_9`: 1 von 6;
+  - `(9, 9⁵, 5)_9`: 1 von 3.
+
+  Sie stammen aus Hall- bzw. dual-Hall-Spezies und einer Spaltenstreichung eines maximalen 5-MOLS(9). Additivität ist ungeprüft. Nach BGL wären sie im Bereich `k ≥ 3`, `d ≥ 4` bis auf `(7, 9³, 5)` nicht additiv, das muss aber geprüft werden.
+- **Kontrollen (Opus):** Bahnformel je Stufe, Breitensuche als Zweitprogramm für den Endschritt, Abgleich der Symmetrie gegen den Lauf ohne Symmetrie (11 Spezies), Abgleich mit den alten Ketten, Vollständigkeitsprobe gegen alle linearen Klassen.
+- **Eigene Prüfung (Claude):**
+  - SHA 40/40 OK.
+  - Endradius mit eigener GF(9)-Arithmetik: PRS(10,6)_9 hat kein Wort mit höchstens 6 Übereinstimmungen (6561 Wörter nach Verschiebung). Das passt zu Dür und Hirschfeld–Storme (10-Bögen in `PG(3, 9)` sind vollständig, `ρ = 3`).
+  - Nicht wiederholt habe ich die Kette (kein nauty/Traces hier, Stufe 2 → 3 über eine Stunde).
+- **Nötig vor jeder Einordnung:**
+  1. Gegenlese mit eigener Kette, gebündelt mit Satz B, durch Gemini.
+  2. Literaturwache speziell zu `t = 7` und zur Gesamtaussage „MDS-Vermutung für `q = 9`“.
+  3. Steinke 2000 im Volltext.
