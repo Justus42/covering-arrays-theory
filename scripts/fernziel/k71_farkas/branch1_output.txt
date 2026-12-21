@@ -1,0 +1,7 @@
+# branch1.py, Tiefe 1 (einzeln gestartet, nicht in run_all.sh), 21.12.2026, Intel Xeon @ 2,10 GHz, 4 Threads, HiGHS 1.16.1
+# Lauf A: python3 branch1.py 600 <i>  (frühere Aufrufform ohne Löserwahl, also HiGHS-Standard "choose"; heute: branch1.py 600 choose <i>). Zeitgrenze 600 s je LP; Format: i r: (Status, Musterbahnen, Kandidatenbahnen unter H, s); je erster Vertreter, dann abgebrochen
+  0 r=0: ('Time limit reached', 12960, 18144, 600.0)
+  6 r=0: ('Time limit reached', 12960, 18144, 640.1)
+  95 r=709: ('Time limit reached', 12960, 19132, 617.7)
+# Lauf B: python3 branch1.py 7000 ipm 95:1 | simplex 95:1 | ipm 6:1  (je erster Vertreter, ohne praktische Zeitgrenze), gestartet 14:27:20 UTC, ohne Ergebnis abgebrochen 14:56 UTC (28 min, drei Läufe parallel auf 4 Threads)
+# Vergleich ohne Fixierung, ohne Symmetrie: lp.py simplex 95 und lp.py ipm 95 (12960 x 19132), nach 27 min ohne Ergebnis abgebrochen
