@@ -1,0 +1,10 @@
+Transversalen: 2241
+Partner: 12445836 (Knoten 324869664, 169.99 s)
+Bahnen der Partner unter G(P): 998
+A durchlaufen: 998 (davon mit Tripel 26)
+Knoten B-Stufe 1302906, C-Stufe 305510, zusammen 1608416
+geordnete (B,C)-Paare im Lauf: 30418
+Tripel {A,B,C} insgesamt (ohne Symmetrie gezaehlt bzw. hochgerechnet): 105956
+Tripel mit A = Bahnvertreter (je {B,C} einmal): 15209; Traces-Aufrufe 15209; Spezies gefunden: 76
+Spezies: -01 -02 -03 -04 -05 -06 -07 -08 -09 -10 -12 -13 -14 -15 -16 -17 -18 -21 -22 -23 -24 -25 -26 -27 -28 -29 -30 -31 -32 -33 -34 -35 -37 -38 -39 -41 -42 -43 -44 -45 -46 -47 -48 -49 -50 -51 -52 -53 -54 -55 -57 -58 -60 -61 -62 -63 -65 -68 -69 -70 -71 -74 -75 -76 -77 -78 -79 -80 -81 -82 -83 -84 -89 -93 -94 -95
+Zeit: Tripelsuche 10.35 s, gesamt 207.97 s

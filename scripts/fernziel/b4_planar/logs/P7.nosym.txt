@@ -1,0 +1,8 @@
+Transversalen: 405
+Partner: 8928 (Knoten 84573, 0.01 s)
+Bahnen der Partner unter G(P): 251
+A durchlaufen: 8928 (davon mit Tripel 111)
+Knoten B-Stufe 38198, C-Stufe 27998, zusammen 66196
+geordnete (B,C)-Paare im Lauf: 3018
+Tripel {A,B,C} insgesamt (ohne Symmetrie gezaehlt bzw. hochgerechnet): 503
+Zeit: Tripelsuche 0.02 s, gesamt 0.12 s
