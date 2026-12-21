@@ -1,0 +1,4 @@
+alle echten Projektionsmultimengen gleich: True | Arrays verschieden: True
+35 Mindestabstand 2
+45+ Mindestabstand 2
+45- Mindestabstand 2

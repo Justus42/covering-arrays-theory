@@ -2126,3 +2126,24 @@ Lieferung: [`H4_MOONSHOT_FABLE.md`](H4_MOONSHOT_FABLE.md), Code `scripts/fernzie
   1. B4 nativ messen.
   2. Danach entscheiden: H4 oder HP + B4 im Lean-Satz.
   3. Die Staffelung (Teile, die nur von den Ebenen abhängen) als eigene Sätze führen.
+
+## Nachtrag 159 – Lemma Z: Streifenkern und gemeinsamer Reparaturpreis (Dot, außerhalb der Stufen), 21.12.2026
+
+Lieferung: [`LEMMA_Z_STREIFEN_REPARATUR_DOT.md`](LEMMA_Z_STREIFEN_REPARATUR_DOT.md), Prüfer und Zeugen unter `scripts/fernziel/streifen_reparatur_dot/` (Upload). Kurzabnahme.
+
+- **Kernaussage (hergeleitet, C).** Sei `S` ein volles `CA(q^q + d; q, q+2, q)` mit `Q = q^{q−2}`. Dann hat jeder Teilkern eines Streifens `S_{u=a}` mit Mindestabstand 3 einen Defekt `h ≥ Q − d/(q−1)`.
+  - Genauer gilt `d ≥ (q−1)(Q − h) + E/q`, mit Schattendefekt `E ≥ 0` (Bilanz (2)).
+  - Folge: Schon **ein** Streifenkern mit `h < (1−ε)Q` erzwingt `d ≥ ε(q−1)Q`. Das wäre ein Ausschluss im Fenster.
+  - Die Einbettung der Gegenmodelle aus Nr. 301 im Fenster ist damit ausgeschlossen, der Einzelstreifen bleibt ein gültiges lokales Gegenbeispiel.
+  - Bei `E = 0` lässt sich der alte Kern eindeutig ergänzen.
+- **Nachgerechnet von Claude:**
+  - Die Algebra von (2) und (3) ist aus der Definition von `E`, `Σs = q²h` und der Flächenzählung nachvollzogen.
+  - Der tragende Schritt (1), die Kopplung über die gemischten Projektionen mit `d` Überschusseinträgen je Richtung, ist gelesen, aber nicht formal gegengelesen.
+- **Zeugen (B-r):**
+  - `pruefer.py` (nur Standardbibliothek, isoliert ausgeführt) liefert bytegleich `ausgabe.txt`.
+  - `verifiers/ca_verify.c` bestätigt `CA(35; 3, 5, 3)` sowie beide `CA(45; 3, 5, 3)`.
+  - Eigene Kontrolle `kontrolle_claude.py`: Plus und Minus haben identische Multimengen in allen echten Projektionen (1–4 Spalten), alle drei haben Mindestabstand 2 (geradeneinfach).
+  - Der Aufpreis am Kreuz ist 1 (35er) bzw. 0 und 2 (45er).
+  - Er ist also nicht aus den Projektionsmultimengen und den Einzeloptima bestimmbar. Das gilt endlich bei `q = 3`, nicht asymptotisch.
+- **Belegart:** Herleitung C, kleine Zeugen B-r. THEOREMS bleibt unverändert.
+- **Nächster Schritt laut Dot:** In einem fast optimalen Streifenkern beide Summen aus (2) zusammen mit den fehlenden Labels der Gegenanker kontrollieren. Ein Verfahren dafür oder ein asymptotisches Gegenmodell gibt es noch nicht.
