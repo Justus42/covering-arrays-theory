@@ -1,0 +1,36 @@
+scripts/fernziel/kriterium_b_naben/modelle/CA_33_3_5_3_s1.txt
+q=3 N=33 BG=270 BZ=540 masks=2 M=0 U=0 B*moment5=0
+  cores=60 one=6 pack=6..6 wins=0/10 blocked=0 max_star=0
+scripts/fernziel/streifen_reparatur_dot/CA35.txt
+q=3 N=35 BG=804 BZ=738 masks=2 M=33 U=139 B*moment5=0
+  cores=60 one=7 pack=5..7 wins=1/10 blocked=3 max_star=2
+scripts/fernziel/streifen_reparatur_dot/CA45-plus.txt
+q=3 N=45 BG=3726 BZ=1404 masks=3 M=162 U=1126 B*moment5=0
+  cores=60 one=11 pack=9..11 wins=2/10 blocked=15 max_star=2
+scripts/fernziel/streifen_reparatur_dot/CA45-minus.txt
+q=3 N=45 BG=3726 BZ=1404 masks=3 M=162 U=1126 B*moment5=0
+  cores=60 one=11 pack=9..11 wins=2/10 blocked=15 max_star=2
+results/phase7/CA_4250_5_7_5.txt
+q=5 N=4250 BG=60312500 BZ=51718750 masks=10 M=13500 U=226750 B*moment5=7562500
+  anchors=0,1 one,pack,blocked,max_star=(1000, 1125, 4375, 3)
+  anchors=0,2 one,pack,blocked,max_star=(1000, 1125, 3500, 3)
+  anchors=0,3 one,pack,blocked,max_star=(750, 1125, 3000, 3)
+  anchors=0,4 one,pack,blocked,max_star=(1000, 1125, 2750, 3)
+  anchors=0,5 one,pack,blocked,max_star=(875, 1050, 625, 2)
+  anchors=0,6 one,pack,blocked,max_star=(1000, 1053, 625, 3)
+  anchors=1,2 one,pack,blocked,max_star=(1000, 1125, 5000, 3)
+  anchors=1,3 one,pack,blocked,max_star=(875, 1125, 3750, 3)
+  anchors=1,4 one,pack,blocked,max_star=(1000, 1125, 4375, 3)
+  anchors=1,5 one,pack,blocked,max_star=(875, 1000, 500, 3)
+  anchors=1,6 one,pack,blocked,max_star=(875, 1125, 1375, 3)
+  anchors=2,3 one,pack,blocked,max_star=(875, 1125, 3125, 3)
+  anchors=2,4 one,pack,blocked,max_star=(1000, 1125, 4125, 3)
+  anchors=2,5 one,pack,blocked,max_star=(875, 1000, 0, 0)
+  anchors=2,6 one,pack,blocked,max_star=(875, 875, 0, 0)
+  anchors=3,4 one,pack,blocked,max_star=(875, 1125, 3000, 3)
+  anchors=3,5 one,pack,blocked,max_star=(1000, 1125, 125, 2)
+  anchors=3,6 one,pack,blocked,max_star=(875, 1066, 375, 3)
+  anchors=4,5 one,pack,blocked,max_star=(875, 1000, 750, 3)
+  anchors=4,6 one,pack,blocked,max_star=(875, 1000, 0, 0)
+  anchors=5,6 one,pack,blocked,max_star=(750, 750, 0, 0)
+  cores=210 one=1000 pack=750..1125 wins=19/21 blocked=41375 max_star=3
