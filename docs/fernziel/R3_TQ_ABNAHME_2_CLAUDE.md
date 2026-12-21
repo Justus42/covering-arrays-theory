@@ -1941,3 +1941,25 @@ Lieferung: [`GEMINI_NETZE_PRIM_2026-12-21.pdf`](GEMINI_NETZE_PRIM_2026-12-21.pdf
 - **Fehler im Bericht:** Ansatzpunkt 5 schlägt eine SAT-Suche nach `OA(11³; 3, 13, 11)` vor. Diese ist nach Bush (`t = 3`, `q` ungerade ⇒ `k ≤ q+1`) bekanntlich unmöglich, der Vorschlag entfällt.
 
 **Folge für das Vorgehen:** Moorhouses Kriterium übersetzt die Engstelle „Netz desarguessch“ in eine lokale Frage, nämlich ob die 3-Teilnetze zyklisch sind. In einem OA hoher Stärke hängen diese 3-Teilnetze über Lateinische Würfel (`OA(p³; 3, 4, p)`-Projektionen) eng zusammen. Daraus ergeben sich zwei Aufträge: eine Datenauswertung an den klassifizierten Codes `q ≤ 9` und ein Theorieversuch über Moorhouse.
+
+## Nachtrag 149 – CA-Stabilität unter der Desargues-Annahme, `p = 7` unbedingt, `q = 10` (Opus), 21.12.2026
+
+Lieferung: [`R4_CA_PRIM_STABIL_OPUS.md`](R4_CA_PRIM_STABIL_OPUS.md), Code unter [`scripts/fernziel/ca_prim_stabil/`](../../scripts/fernziel/ca_prim_stabil/) (PR #600). Opus, Stufe medium, Gesamtlauf 616 s. Kurzabnahme. SHA 8/8 OK, Lauf nicht wiederholt, Beweise nicht gelesen.
+
+- **Nr. 340 (C): Satz S, quantitative Fassung von Nr. 335.**
+  - Annahme: Jede Ebene der Ordnung `p` ist desarguessch.
+  - Dann gilt im Bereich von Nr. 335 `CAN(t, p+2, p) ≥ p^t + c(p, t)`, zum Beispiel `c(11, 4) = 44`, `c(11, 5) = 315`, `c(13, 5) = 442`, `c(17, 5) = 711`. Allgemein ist `c = Ω(p^{⌊t/2⌋})`.
+  - Bausteine:
+    - Lemma E: Exakte Fasern sind RS-Codes, mit Kandidatenschranke.
+    - Lemma A: exakte Schicht mit Ankerspalten, ohne μ.
+    - Satz B_j und Gegenspieler-Reduktionen.
+  - Begrenzend ist der Fall ohne exakte Schicht.
+- **Nr. 341 (C): `p = 7` unbedingt: `CAN(5, 9, 7) ≥ 16 946`**, bisher 16 808 aus KKÖ. Bei `p = 7` gelten die Annahme und die Linearität ohne Vorbehalt. `CAN(4, 9, 7) ≥ 2429` wird reproduziert. Für die CA-Story ist das ein neuer unbedingter Tabellenwert im R4-Inneren.
+- **Nr. 342 (C): `q = 10`.**
+  - Kein `OA(10^t; t, 12, 10)` für `t = 3, 4, 5`. Der Weg: Ein Zweierschnitt ist ein Netz mit Defizienz `t−3 ≤ 2`, das sich nach Bruck in eine Ebene der Ordnung 10 einbetten ließe, die es nach Lam–Thiel–Swiercz nicht gibt.
+  - Stärker: Jede Faser über `t−2` Spalten braucht mindestens 101 Zeilen, also `CAN(t, 12, 10) ≥ 10^t + 10^{t−2}`.
+  - Vermutlich Folklore, Literatur ungeprüft. Ab `t ≥ 6` ist alles an die offene Frage nach `(12−t)`-MOLS(10) gebunden.
+- **μ:** `μ(PRS(p+1, t−1)) = C(p, t−1)/p`, gerechnet für sechs Fälle mit zwei Programmen; allgemein ist das Vermutung V. Für die Hauptschranken wird μ nicht gebraucht.
+- **Nötig:**
+  - Gegenlese von Satz S, Lemma E/A und den Gegenspieler-Reduktionen, durch Dot oder Gemini;
+  - Literaturprüfung der CA-Werte für `p = 7` (Tabellen von Colbourn bzw. CKRS) und der Aussage für `q = 10`.

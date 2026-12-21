@@ -1,0 +1,4 @@
+mu.c p=13 t=5 nmiss=0: X = GRS[14,4], C(14,5) = 2002 t-Mengen, Nebenklassen ausser X: 137858491848 (erwartet 137858491848)
+  kleinste Werte m (Nebenklassen): 55 (2184) 87 (6552) 92 (52416) 95 (26208) 96 (104832)
+  mu = 55
+Laufzeit 1452 s
