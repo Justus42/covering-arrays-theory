@@ -1863,3 +1863,19 @@ Lieferung: [`GEGENLESE_330_326_GEMINI.md`](GEGENLESE_330_326_GEMINI.md), Code un
 - **Registerpflege:**
   - In THEOREMS eingetragen: Nr. 326, 327, 330 (diese Gegenlese) sowie Nr. 331 und 333 (Dot-Gegenlese, Nachtrag 143).
   - Weiter C: Nr. 332 und 334 (nicht gegengelesen), Nr. 335 (bedingter Primzahlsatz), Nr. 336 = Teil B aus Nachtrag 140, `CAN(t, 11, 9) ≥ 9^t + 36/210/729/729`, nachträglich nummeriert, Gegenlese offen.
+
+## Nachtrag 145 – Literaturwache und Reichweite zu Nr. 335 (ChatGPT/Dot), 21.12.2026
+
+Lieferung: [`LITERATURWACHE_335_DOT.md`](LITERATURWACHE_335_DOT.md), Upload, 15 Werke. Kurzabnahme.
+
+- **Priorität: als eigenständige Aussage nicht gefunden, aber aus älteren Methoden rekonstruierbar.**
+  - **`t = 5`** folgt direkt aus Bruck (Defizienz 2), Steinke 2000 (Laguerre-Fastebene mit desarguesscher Ableitung ist punktiert miquelsch), KKÖ III.6 (Hebung) und Ball 2012.
+  - **Allgemein:** Der ganze Bruck–Metsch-Bereich lässt sich ohne Fables Gram-Beweis herleiten, mit dem Tangentenargument von Penttila–Van de Voorde (Lemma 11, mit expliziter Zählung) zusammen mit ABS Cor. 6.6 und KKÖ III.6.
+  - **Folge:** Nr. 335 ist **kein Erstbeweis**. Taugt nur als einheitliche, explizite Formulierung mit Reichweitentabelle.
+- **KKÖ III.6 enthält bereits Fables Folgerung 1** (alle Dreierschnitte linear ⇒ Code linear, über Primkörpern). Neu bleibt nur die stärkere Dreispalten-Fassung von Satz 1 (Nr. 331). Der Vermerk in THEOREMS folgt bei der nächsten Registerpflege.
+- **Reichweite:**
+  - Metsch 1991 (Existenz bei `3p > 8δ³ − 18δ² + 8δ + 4`, `δ = t−3`) verbessert Bruck erst ab `δ ≥ 5`, also ab `p = 199`.
+  - Asymptotisch gilt damit `t_max ≈ (3p/8)^{1/3}`. Für `p = 11, …, 23` bleibt es bei `t = 4, 5`, für `p = 101` bei `t ≤ 7`.
+  - Die Bogengeometrie bremst nicht: Ball–Lavrauw Satz 3 erlaubt `t ≤ ⌊√p + 3/2⌋`.
+- **Engpass:** die Einbettung bzw. Erkennung eines Zweierschnitts. Dots nächste Prüfstelle ist das Netz mit Defizienz 3 bei `p = 17, 19, 23`. Dafür genügt ein einziger desarguesscher Zweierschnitt, und genau das ist die Frage des laufenden Astra-Auftrags.
+- **Einordnung für die Einreichung:** Nr. 335 kommt höchstens als Ausblick mit klarer Zuschreibung in Frage (Formulierungsvorschlag in §1). Der Beitrag des Projekts bleibt `q = 9`.
