@@ -1,0 +1,12 @@
+Ausschnitt 5 3 126 10 2 1
+Ausschnitt 7 3 345 10 6 2
+Ausschnitt 11 3 1334 10 12 3
+Ausschnitt 13 3 2201 10 20 4
+Ausschnitt 7 5 16809 21 6 2
+Verklebung 7 7 57969 84 6 53506
+Stern 5 3 12 3
+Stern 7 5 30 5
+Stern 11 9 90 9
+Stern 13 11 132 11
+Stern 17 15 240 15
+Stern 19 17 306 17

@@ -2307,3 +2307,20 @@ Lieferung: [`P11_SHARDS_OPUS.md`](P11_SHARDS_OPUS.md), Änderungen in `scripts/f
   - `SHA256SUMS` stimmt.
   - Stichprobe `p = 7`, `K = 4, 5` mit `alt` und `liste`: Lösungsmengen und Zähler identisch und gleich `output.txt`.
 - **Belegart.** Infrastruktur B-r. Die Aufträge für die vier Shards und die Zusammenführung stehen im PR-Text von #626. Sie setzen voraus, dass dieser PR gemergt ist.
+
+## Nachtrag 169 – Lemma Z: schwere Fasern, gemeinsame Ankerreparatur, Lückensterne (Dot, außerhalb der Stufen), 21.12.2026
+
+Lieferung: [`LEMMA_Z_LUECKENSTERNE_DOT.md`](LEMMA_Z_LUECKENSTERNE_DOT.md); Prüfer `scripts/fernziel/lemma_z_lueckensterne_dot/pruefer.js` (aus dem Anhang ausgelöst). Kurzabnahme.
+
+- **Inhalt** (Anschluss an Fables Satz 3, Nachtrag 166).
+  1. Eine einzelne schwere Faser mit `m` Zeilen trägt lokal `m(m−1)` unbelastete Ecken bei nur `m−1` Zusatzzeilen.
+  2. Vier überlappende Ausschnitte können denselben Zeugen tragen. Hält man sie fest, kostet jede Vollfortsetzung `(4−o(1))Q`.
+  3. Matching-Schranke für zwei Projektionsfamilien: `d ≥ |D₁| + |D₂| − ν`.
+  4. „Sternregel“: Eine blockierte Gerade erzwingt getrennte Reparaturzeilen. Dazu ein Zeuge mit `q−2` erzwungenen Zeilen für prime `q ≥ 5`.
+- **Einordnung.**
+  - Die Konstruktionen widerlegen einen rein lokalen Zwang, Ecken zu belasten.
+  - Die Sternregel ist eine feldfreie Verstärkungsidee.
+  - Offen bleibt der Kernschritt: In einem hypothetischen Fensterarray müssten genügend disjunkte oder verschieden beschriftete blockierte Sterne mit Gesamtgewicht `ω(Q)` existieren.
+  - Kein Ausschluss, kein Gegenmodell.
+- **Reproduziert.** `node pruefer.js` (1 s), Ausgabe identisch mit dem Anhang. Der Prüfer bestätigt die endlichen Zeugen (Ausschnitte `q = 5…13`, Verklebung `q = 7`, Sterne `q = 5…19`), nicht den asymptotischen Schluss.
+- **Belegart.** Herleitungen C, Zeugen B-r.
