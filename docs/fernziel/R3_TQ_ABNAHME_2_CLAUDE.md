@@ -2228,3 +2228,22 @@ Lieferung: [`MDS_Q9_STREIFEN_DOT.md`](MDS_Q9_STREIFEN_DOT.md), Prüfer `scripts/
   - Die Rechnungen hat Gemini nicht eingesehen.
   - Zwei Präzisierungen im Text: Ein fester Streifen koppelt 45 F8-Fasern, nicht 15. Mit „27 von 54“ sind die Verkürzungen außerhalb der fixierten Spalte gemeint.
 - **Belegart.** Rechnungen B-r (Reproduktion Claude). Die Reduktion ist C plus Geminis Handprüfung. Kein unabhängiger Gegenleser hat Code und Herleitung zusammen geprüft.
+
+## Nachtrag 165 – Moonshot Stärke 4, ungerades q (Astra, PR #622), 21.12.2026
+
+Lieferung: [`T4_MOONSHOT_ASTRA.md`](T4_MOONSHOT_ASTRA.md), Prüfer `scripts/fernziel/t4_moonshot/`. Kurzabnahme.
+
+- **Urteil Astra.** Der allgemeine Ausschluss von `(q+2, q⁴, q−1)_q` bleibt offen, auch bei `q = 11`.
+- **Reduktion (Handbeweis, trägt).** Eine Schicht ist eine Laguerre-Ebene der Ordnung `q`. Ein Außenwort ist genau ein `(q+1)`-Bogen, d. h. eine Transversale mit höchstens drei Punkten je Kreis.
+- **Handbeweise (C, zur Gegenlese).** Gruppenschranken für den Stabilisator `G` eines solchen Bogens:
+  - Bei Nichtquadrat-`q` hat `G_P` ungerade Ordnung.
+  - Für Primzahl `q ≥ 5` teilt `q` nicht `|G|`.
+  - Bei `q = 11` gilt `|G_P| ∈ {1, 5}` und `|G|` teilt 60.
+  - Werkzeuge: Fixunterebenen von Involutionen und die Restgraphen `D_X`, deren Grade nur 0 oder 2 sind.
+  - Den Primzahlteil (B) habe ich nachvollzogen: Ein `p`-Zyklus macht jedes `D_X` leer oder zu einem 2-Faktor, die Kongruenz `e_X ≡ C(p,2) (mod 3)` verbietet beides zugleich. Er trägt.
+- **Rechnung (B-r).** `check.py` reproduziert (SHA OK, Ausgabe `C5 OK 165 55 …`). Ein Zeuge mit `C5`-Wirkung besteht die Tripel- und Restgraphbedingungen an einem Erzeuger. Die Symmetrieschranken schließen den symmetrischen Fall also noch nicht aus.
+- **Literatur (Astra; von Claude nicht im Original geprüft).**
+  - Bisi–Rinaldi 2000: In miquelschen Laguerre-Ebenen ungerader Ordnung `≥ 5` haben Bögen höchstens `q` Punkte.
+  - Alle bekannten Laguerre-Ebenen ungerader Ordnung sind miquelsch.
+  - **Einordnung Claude:** Ein `(q+2, q⁴, q−1)`-Code bei ungeradem `q ≥ 5` bräuchte also lauter **nicht miquelsche** Schichten. Nach Chen–Kaerlein hätte dann keine Schicht eine desarguessche Ableitung. Das ist die bekannte Abhängigkeit von der Ebenen-Klassifikation (vgl. Nr. 335), kein neuer Zugang.
+- **Fazit.** Die Symmetrieschranken sind ein kleines, sauberes Teilresultat, aber kein Hebel auf den allgemeinen Fall. Der Strang `t = 4` endet hier, solange kein neuer Ansatz kommt. Die Literaturwache bei Gemini Deep Research läuft noch.
