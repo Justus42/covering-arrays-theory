@@ -2147,3 +2147,50 @@ Lieferung: [`LEMMA_Z_STREIFEN_REPARATUR_DOT.md`](LEMMA_Z_STREIFEN_REPARATUR_DOT.
   - Er ist also nicht aus den Projektionsmultimengen und den Einzeloptima bestimmbar. Das gilt endlich bei `q = 3`, nicht asymptotisch.
 - **Belegart:** Herleitung C, kleine Zeugen B-r. THEOREMS bleibt unverändert.
 - **Nächster Schritt laut Dot:** In einem fast optimalen Streifenkern beide Summen aus (2) zusammen mit den fehlenden Labels der Gegenanker kontrollieren. Ein Verfahren dafür oder ein asymptotisches Gegenmodell gibt es noch nicht.
+
+## Nachtrag 160 – K7.1 LP/Farkas (Opus, PR #617), 21.12.2026
+
+Lieferung: [`K71_FARKAS_OPUS.md`](K71_FARKAS_OPUS.md), `scripts/fernziel/k71_farkas/`. Kurzabnahme.
+
+- **Ergebnis.** Die LP-Relaxation der exakten Überdeckung ist für **alle 96 Spezies zulässig**, auch für die 88 ohne Lösung. Es gibt also kein Farkas-Zertifikat. Verschärfungen bringen keinen Gewinn: Schichtgleichung, Paritätsschnitte, 20 Runden Cliquen-Schnitte. Tiefe-1-LPs sind offen.
+- **Reproduziert.** `SHA256SUMS` stimmt. `species4.json` neu erzeugt, SHA wie erwartet (`f234b1d5…`). `verify.py` prüft die 96 exakten Zulässigkeitszertifikate ohne Bahnen und ohne `cand2`, 96/96 bestätigt. `neg.py` lehnt alle 3 Negativkontrollen ab. Den kompletten `run_all.sh` (1130 s auf 4 Threads) habe ich nicht wiederholt.
+- **Folge für den Lean-Plan.** Der LP-Zweig fällt weg. K7.1 bleibt beim Suchbaum-Checker (Bauplan §4.4), Stufe 5a läuft dann ohne LP-Teil. Zusammen mit Fables Tripel-Ergebnis (Nachtrag 158) und Dots F8-Pilot (Nachtrag 162) zeigt sich: Lokale und konvexe Relaxationen sind bei q = 9 durchweg blind.
+- **Belegart.** B-r (Zertifikate exakt und unabhängig geprüft).
+
+## Nachtrag 161 – p = 11: zyklisches Tripel im 7-Netz (Opus, PR #618), 21.12.2026
+
+Lieferung: [`P11_ZYKLISCH_7NETZ_OPUS.md`](P11_ZYKLISCH_7NETZ_OPUS.md), `scripts/fernziel/p11_zyklisch/`. Kurzabnahme.
+
+- **Reproduziert.** `run_all.sh` lief hier in 484 s. Die Ausgabe ist bis auf Laufzeiten identisch mit `output.txt`.
+- **Ergebnisse.**
+  - Pilot `p = 7`: jedes 5-Netz mit zyklischem Tripel ist desarguessch, mit zwei Programmen gezählt.
+  - `p = 11`:
+    - Stufen 1–2 vollständig: 37 851 Transversalen, 3 441 durch den Ursprung.
+    - Teilergebnis T (translationsinvariante Partner): 2 Klassen, beide desarguessch.
+    - Teilergebnis O (minimaler Typ ≥ 3): 2 Klassen, beide desarguessch.
+  - Die **Hauptfrage bleibt offen.** Es fehlen die Typen `o = 0, 2`, geschätzt 1,6·10¹⁰ Knoten bzw. ≈ 51 CPU-h.
+- **Belegart.** Pilot `p = 7` B-r. Teilergebnisse T und O B-r, ausdrücklich nur in ihrem Teilbereich.
+- **Entscheidung bei Justus:** (A) Volllauf, z. B. lokal; (B) Suche erst billiger machen; (C) parken.
+
+## Nachtrag 162 – MDS-Dossier (Dot) und Geminis Gegenlese; F8-Pilot (Dot), 21.12.2026
+
+Abgelegt (Uploads):
+- [`MDS_DOSSIER_FUER_GEMINI_DOT.md`](MDS_DOSSIER_FUER_GEMINI_DOT.md), Dots Synthese mit Stand Nachtrag 158;
+- [`GEMINI_GEGENLESE_DOSSIER_2026-12-21.md`](GEMINI_GEGENLESE_DOSSIER_2026-12-21.md);
+- [`GEMINI_STRATEGIE_MDS_2026-12-21.md`](GEMINI_STRATEGIE_MDS_2026-12-21.md);
+- F8-Pilot unter `scripts/fernziel/f8_pilot_dot/`.
+
+- **Gemini, Gegenlese.**
+  - Bestätigt die logische Reduktion auf Länge 11 und die Randfälle `t = 2, 3, 4, 8`.
+  - Bestätigt die Algebra der Gegenbeispiele bei `q = 49` (Nachtrag 154).
+  - Die Hebeläufe hat Gemini **nicht** eingesehen, die GitHub-Abrufe scheiterten. Das ist **keine** neue unabhängige Bestätigung der Suchvollständigkeit.
+- **Literatur-Hinweise (Dot hat nachgeprüft).**
+  - „hexagon 2610.00217“ behandelt digitale Netze niedriger Diskrepanz, nicht MDS. Kein Prioritätstreffer.
+  - Vorob'ev, arXiv:2403.10992 ist eine brauchbare Zusatzquelle für `d = 4`.
+  - Chen–Huang–Zhang, arXiv:2612.20692 beansprucht nur den linearen Fall in Charakteristik ≥ 5. Für `q = 9` und den nichtlinearen Fall ohne Belang.
+- **F8 (Gemini, notwendige Bedingung, Beweis korrekt).** Dot hat alle 116 640 Zweierspalten-Fasern der 96 Spezies exakt geprüft: **Jede Faser enthält die 8-Clique.** F8 schließt also keinen Startfall aus. Reproduziert durch Claude: `run.sh` gegen `data/mds_q9`, Ausgabe bytegleich, 8 s.
+- **Geminis Strategie.** Unterer Rand `t = 4` für alle Primzahlen, oberer Rand `d = 5` spektral, dazu fünf Methodentransfers. Einordnung durch Claude:
+  - `t = 4` bei `p = 11` ist die Frage nach dem Erweitern von Laguerre-Ebenen der Ordnung 11, also eng an die offene Klassifikation gebunden.
+  - Die Spektral- und Mehrpunkt-Linie bei `d = 5` ist auf Tripelstufe bereits als blind gerechnet (Nachtrag 158).
+  - Kein neuer Auftrag daraus. Ideenvorrat (C).
+- **Dots nächster Vorschlag.** Ein ganzer Ein-Spalten-Streifen als Test: Mehrere Fasern müssen dieselben Außenwörter mit denselben Labels nutzen. Für die Einreichung zählt laut Dot vorrangig die Prüfung der bestehenden Hebeläufe.
