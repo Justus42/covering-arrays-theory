@@ -147,3 +147,4 @@ Eine Zeile je Markdown-Dokument direkt in `docs/`, `docs/phase8/`, `docs/phase9/
 | [`fernziel/auftraege/README.md`](fernziel/auftraege/README.md) | aktuell (eine Zeile je Auftrag: Datum, Empfänger, Ziel) |
 | [`fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md`](fernziel/R3_TQ_ZT_ABNAHME_CLAUDE.md) | abgeschlossen mit Nachtrag 38 (Urteile Nr. 58, 60–170) |
 | [`fernziel/R3_TQ_ABNAHME_2_CLAUDE.md`](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md) | aktuell (Fortsetzung ab Nachtrag 39; Zuordnung Nr. 1–170 → Nachtrag → Datei) |
+| [`fernziel/R4_MDS_MOONSHOT_FABLE.md`](fernziel/R4_MDS_MOONSHOT_FABLE.md) | aktuell (20.12., C: Satz A bei `t = 4`, Lemma T, Ansätze und Aufträge zur nichtlinearen MDS-Vermutung) |
