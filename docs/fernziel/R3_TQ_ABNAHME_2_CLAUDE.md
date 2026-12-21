@@ -1653,7 +1653,7 @@ Lieferung: [`MDS_Q9_REST_OPUS.md`](MDS_Q9_REST_OPUS.md), Code unter [`scripts/fe
 
 ## Nachtrag 135 – Literaturwache zu Nr. 324/325 (ChatGPT), 21.12.2026
 
-Lieferung: [`LITERATURWACHE_324_325_CHATGPT.md`](LITERATURWACHE_324_325_CHATGPT.md), Upload. Gerechnet im normalen ChatGPT-Chat, nicht von Dot; der Kopf der Datei sagt „Dot“, korrigiert nach Justus. 15 Quellen. Kurzabnahme.
+Lieferung: [`LITERATURWACHE_324_325_CHATGPT.md`](LITERATURWACHE_324_325_CHATGPT.md), Upload. Erstellt im normalen ChatGPT-Chat mit GPT-6.2 Sol, nicht von Dot. Der Kopf der Datei sagte „Dot“, korrigiert nach Justus. 15 Quellen. Kurzabnahme.
 
 - **Nichtexistenz (Punkte 1, 2): teilweise bekannt.**
   - Für lineare Codes (Hirschfeld–Storme 2001, Tab. 3.7: Bögen in `PG(N, 9)` haben höchstens 10 Punkte) und für GF(3)-additive Codes (Ball–Gamboa–Lavrauw, Thm. 16/7.1) ist die Aussage bekannt.

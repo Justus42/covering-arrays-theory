@@ -1,6 +1,6 @@
 # Literaturwache zu Nr. 324/325: nichtlineare MDS-Codes über neun Symbolen
 
-**21.12.2026 · ChatGPT (normaler Chat, nicht Dot; Korrektur Justus) · Ein Ziel: Prioritätsprüfung.** Nur gelesen, keine Änderung im Repo. Keine Gegenlese der Programme von Opus.
+**21.12.2026 · ChatGPT, normaler Chat mit GPT-6.2 Sol (nicht Dot; Korrektur Justus) · Ein Ziel: Prioritätsprüfung.** Nur gelesen, keine Änderung im Repo. Keine Gegenlese der Programme von Opus.
 
 ## 0. Urteil
 
