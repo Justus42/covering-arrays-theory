@@ -1978,3 +1978,26 @@ Lieferung: [`R4_MOORHOUSE_ASTRA.md`](R4_MOORHOUSE_ASTRA.md), Code unter [`script
 - **Quellenkorrektur:** Moorhouses Rangschranke für ein 4-Netz mit zyklischem Tripel ist in der Konvention der Inzidenzmatrix **`4p − 6`** (Thm. 3.1/3.9). `4p − 3` (so GDR und Nachtrag 148) ist die obere Grenze. Nachtrag 148 ist entsprechend zu lesen.
 - **Einordnung:** Aus „ein Netz desarguessch“ wird damit „zwei zyklische Tripel mit gemeinsamem Paar“. Für `p = 11, 13` ist das scharf. Offen bleibt, ob ein OA solche Tripel erzwingt. Der laufende Opus-Lauf zu 3-Teilnetzen in den klassifizierten Codes liefert dafür Daten.
 - **Gegenlese nötig:** Nr. 343–345 und die Rechnungen.
+
+## Nachtrag 151 – Gegenlese Nr. 340–345 (ChatGPT/Dot), 21.12.2026
+
+Lieferung: [`GEGENLESE_340_345_DOT.md`](GEGENLESE_340_345_DOT.md), Upload. Kurzabnahme.
+
+- **Nr. 341, 343, 344, 345 tragen. Nr. 340 trägt mit Korrektur, Nr. 342 mit Präzisierung.**
+- **Nachgerechnet hat Dot:**
+  - Astras `run.sh` komplett, `diff` leer;
+  - Opus' `bounds.py` und `bounds2.py`;
+  - μ für `(7, 5)` mit beiden Programmen;
+  - alle `7⁴` Nebenklassen für `p = 7`, `t = 5`, `j = 2, 3`;
+  - unabhängig die Arithmetik zu `CAN(5, 9, 7) ≥ 16 946`.
+- **Korrekturen:**
+  - K1: Moorhouses Thm. 1.6(iii) nennt `4p − 3`. Das widerspricht seinen eigenen Sätzen 3.1/3.9, richtig ist `4p − 6` (Astra hat das schon korrigiert).
+  - K8: Der Satz „Fall E ist führend um den Faktor `j` größer“ ist falsch und gestrichen. Die Ordnung `Ω(p^{⌊t/2⌋})` bleibt bestehen.
+  - Nachtrag 149 nannte „sechs μ-Fälle mit zwei Programmen“. Richtig sind fünf, dazu `(13, 5)` mit nur einem Programm.
+  - Ergänzt: `c(p, 4) = 4p − 3` für alle `p ≥ 13`, ohne Tabellenextrapolation.
+  - K10: Für `q = 10` und `6 ≤ t ≤ 9` ist die MOLS-Nichtexistenz hinreichend, nicht notwendig.
+- **Nr. 340–345 → B** (Rechnungen B-r), in THEOREMS eingetragen.
+- **Teil 2:**
+  1. Bei `p = 7`, `t = 5` ist mehr über gekoppelte Ankertripel zu holen.
+  2. Für Astra wären Rangabfälle über denselben Informationssatz der bessere Weg als zusammengezählte zyklische Tripel, siehe die Würfelgrenze.
+  3. Für `q = 10` wären die Stärke-2-Zellen `(11, 10)`, `(10, 10)`, `(9, 10)` der nächste Schritt.
