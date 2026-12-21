@@ -2099,3 +2099,7 @@ Lieferung: [`DATENSATZ_MDS_Q9_OPUS.md`](DATENSATZ_MDS_Q9_OPUS.md), `data/mds_q9/
   - Mein Lauf hat diese vier Zeilen übersprungen; sonst sind alle 219 SHA in Ordnung.
   - Reparatur: Die Erzeugerdateien mit `git add -f` nachreichen, auf frischem Branch mit eigenem PR. Geht das nicht, sind die vier Zeilen zu streichen und die Herkunft im Bericht als nicht reproduzierbar zu kennzeichnen.
 - **Belegart.** Existenz, MDS-Eigenschaft und paarweise Nichtäquivalenz der 215 Vertreter: **B-r**, mit zwei unabhängigen Prüfern (schlanker Python-Prüfer und `ca_verify`). Die Vollständigkeit der Liste beruht unverändert auf Nr. 317–330. THEOREMS bleibt unverändert, die Tabelle ist dort bereits eingetragen.
+
+## Nachtrag 157 – K1 aus Nachtrag 156 behoben (PR #612), 21.12.2026
+
+Die vier Erzeugerdateien unter `data/mds_q9/build/` sind nachgereicht (`git add -f`). Sonst ist nichts geändert. Geprüft durch Claude in einem frischen Checkout: `sha256sum -c SHA256SUMS` 227/227 OK. Damit läuft `run_all.sh` ohne Eingriff durch.
