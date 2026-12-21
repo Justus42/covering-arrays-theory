@@ -1926,3 +1926,18 @@ Lieferung: [`R4_MDS_PRIM_UNBEDINGT_ASTRA.md`](R4_MDS_PRIM_UNBEDINGT_ASTRA.md), C
   4. Rechnung an den Sperrnetzen bei `p = 11` (Fable V2).
   5. Tangentenzählung in nicht-desarguesschen Ebenen.
 - **Weiter:** Zusammenführung mit dem laufenden GDR-Bericht, danach ein gezielter Angriffsauftrag.
+
+## Nachtrag 148 – GDR: Ebenen und Netze von Primzahlordnung, 21.12.2026
+
+Lieferung: [`GEMINI_NETZE_PRIM_2026-12-21.pdf`](GEMINI_NETZE_PRIM_2026-12-21.pdf), Gemini Deep Research, Upload. Ergänzt das Opus-Dossier (Nachtrag 147). Kurzabnahme, Literaturangaben ungeprüft (C).
+
+**Neu gegenüber dem Dossier:**
+- **Moorhouse, Codes von Netzen:** Ein 4-Netz von Primzahlordnung ist genau dann desarguessch, wenn alle vier 3-Teilnetze zyklisch sind, also isotop zur Additionstafel von `Z_p`. Mit einem zyklischen 3-Teilnetz gilt `p`-Rang ≥ 4p − 3, mit Gleichheit genau im desarguesschen Fall. Moorhouses `p`-Rang-Vermutung für `k`-Netze würde die Ebenenvermutung implizieren.
+- **Translationsnetze** von Primzahlordnung sind unbedingt desarguessch.
+- **Evans 1992 / Pott 1993:** Maximale nichtdesarguessche Netze haben `(p+1)/2` Klassen bei `p ≡ 3 (4)` und `(p+3)/2` Klassen bei `p ≡ 1 (4)`, `p ≥ 13`.
+- **Ordnung 11 und 13:** Ebenen mit Involution sind desarguessch (Matulić-Bedenić 1985/1991). `Aut` einer hypothetischen nichtdesarguesschen Ebene ist daher ungerade und auflösbar.
+  - Für `p = 11` gilt: `11² ∣ |G|` ⇒ Elation, `11³ ∣ |G|` ⇒ PG(2, 11) (Ho 1985).
+  - Bright–Keita–Stevens 2025 nennen SAT-Suchen bei Ordnung 11 unter vorgeschriebenen Automorphismen als nächstes Ziel.
+- **Fehler im Bericht:** Ansatzpunkt 5 schlägt eine SAT-Suche nach `OA(11³; 3, 13, 11)` vor. Diese ist nach Bush (`t = 3`, `q` ungerade ⇒ `k ≤ q+1`) bekanntlich unmöglich, der Vorschlag entfällt.
+
+**Folge für das Vorgehen:** Moorhouses Kriterium übersetzt die Engstelle „Netz desarguessch“ in eine lokale Frage, nämlich ob die 3-Teilnetze zyklisch sind. In einem OA hoher Stärke hängen diese 3-Teilnetze über Lateinische Würfel (`OA(p³; 3, 4, p)`-Projektionen) eng zusammen. Daraus ergeben sich zwei Aufträge: eine Datenauswertung an den klassifizierten Codes `q ≤ 9` und ein Theorieversuch über Moorhouse.
