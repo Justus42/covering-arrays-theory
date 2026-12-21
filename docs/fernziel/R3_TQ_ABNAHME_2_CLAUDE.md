@@ -2001,3 +2001,60 @@ Lieferung: [`GEGENLESE_340_345_DOT.md`](GEGENLESE_340_345_DOT.md), Upload. Kurza
   1. Bei `p = 7`, `t = 5` ist mehr über gekoppelte Ankertripel zu holen.
   2. Für Astra wären Rangabfälle über denselben Informationssatz der bessere Weg als zusammengezählte zyklische Tripel, siehe die Würfelgrenze.
   3. Für `q = 10` wären die Stärke-2-Zellen `(11, 10)`, `(10, 10)`, `(9, 10)` der nächste Schritt.
+
+## Nachtrag 152 – Dreiteilnetze (Opus, PR #605), 21.12.2026
+
+Lieferung: [`DREITEILNETZE_DATEN_OPUS.md`](DREITEILNETZE_DATEN_OPUS.md), Code `scripts/fernziel/dreiteilnetze/`. Kurzabnahme.
+
+- **Reproduziert:**
+  - `SHA256SUMS` 11/11.
+  - Kompletter `run_all.sh` auf 2 Kernen (690 s), mit nauty 2.8.8 aus Debian.
+  - `output.txt` ist bis auf Zeiten und die Reihenfolge paralleler Zeilen identisch.
+  - Alle 7 Ergebnis-JSON sind SHA-gleich (`pa9.json` `25b3ae69…`).
+  - Pfad A = Pfad B in 232/232 Klassen.
+- **Nr. 346 (B-r).** Für `q = 9` und `d ≥ 5` gilt:
+  - Bei `k ≥ 3` gibt es kein `Z_9`-Teilnetz.
+  - Die Nicht-Gruppen-Quadrate liegen in genau einer Hauptklasse.
+  - „Alle 3-Teilnetze sind gruppenisotop“ gilt genau bei den additiven Klassen.
+  - Die Ausgangsvermutung „hohe Stärke erzwingt Gruppentafeln“ ist widerlegt.
+- **Nr. 347 (B-r).** Die Evans/Pott-Netze sind bestätigt (4/6/8 Klassen), und Moorhouse 1.6 gilt dort mit `4p − 6`. Das deckt sich mit Dot K1 (Nachtrag 151).
+- **Querbezug zu Nr. 343:**
+  - Die Evans-Größen 4/6/8 liegen genau eins unter Astras Schwellen 5/7/9.
+  - In jedem Evans-Netz gibt es 4-Teilnetze mit drei zyklischen Tripeln, also zwei zyklische Tripel mit gemeinsamem Paar.
+  - Die Evans-Netze sind damit unabhängige Belege für die Schärfe von Nr. 343.
+- **Nicht eingetragen:**
+  - Lemma §4.4 („alle 3-Teilnetze zyklisch ⇒ desarguessch“) ist eine direkte Folge aus Moorhouse 1.6 und wird von Nr. 343 übertroffen.
+  - V1–V3 bleiben Vermutungen (C).
+  - V2 bei Primzahlordnung: Die Richtung „⇒ linear“ folgt vermutlich aus Lemma §4.4 und der Kette zu Nr. 335. Opus selbst wertet das als Umformulierung der MDS-Frage, nicht als neuen Zugang.
+
+## Nachtrag 153 – Lemma Z: Kugelzentren und Kugelblock (ChatGPT, Upload), 21.12.2026
+
+Lieferung: [`LEMMA_Z_KUGELBLOCK_CHATGPT.md`](LEMMA_Z_KUGELBLOCK_CHATGPT.md). Prosa, nicht gegengelesen. Kurzabnahme.
+
+- **Inhalt.** Es ist kein Beweis von Lemma Z, sondern eine Barrierenanalyse.
+  - §1: Die Zentrenzählung liefert nur `O(q³)d`; Lemma Z bräuchte `o(q³)d`.
+  - §2: Ein ganzer Koordinatenblock lässt sich lokal mit höchstens `p − 1` Zusatzzeilen je Ebene erfüllen, für `q = p^k`, `k ≥ 2`. Rein lokale Argumente können Lemma Z damit nicht beweisen.
+  - §3: Eine separierbare Fortsetzung kostet mindestens `(1 − 1/p)q^q − d` Änderungen. Das ist nur ein Abstand zur Vorlage, keine Schranke für CA.
+  - §4: Auf sauberen Querlinien gilt eine Alternative: Entweder eine reine Umordnung (zwei Änderungen) oder mindestens `r + 2` Änderungen.
+- **Stichproben Claude:**
+  - In `F_9` ist `ct³ − st` genau für `s ∉ H` eine Permutation, und `ct² = s` hat für `s ∈ H` genau 2 Lösungen (alle `c`, `s`).
+  - Die Ungleichung der gierigen Wahl gilt: `64 > 55` (`q = 9`) und `676 > 406` (`q = 27`).
+  - `r = q − p − 2` gilt nur für `q = p²`, für `q = 27` ist `r = 13`. Der Text sagt das richtig.
+- **Belegart:** C. Bis zu einer Gegenlese nicht in THEOREMS.
+- **Offene Frage (§4):** Bleiben neue Ankerpaare auf orthogonalen Querlinien überwiegend reine Umordnungen?
+
+## Nachtrag 154 – Korrektur zu Nachtrag 152: V1–V3 allgemein widerlegt (Hinweis Dot), 21.12.2026
+
+Dot hat Gegenbeispiele bei `q = 49` gemeldet. Der Hinweis wurde im Chat weitergereicht. Kurzabnahme.
+
+- **V1, V2:** Polynome vom Grad `≤ 2` über `ℤ/49ℤ`, ausgewertet an `0, …, 6`, ergeben einen `(7, 49³, 5)`-MDS-Code.
+  - Alle 3×3-Vandermonde-Minoren sind Einheiten (von Claude nachgerechnet).
+  - Die 3-Teilnetze sind `ℤ/49ℤ`-isotop, der Code ist nicht `F_7`-additiv.
+- **V3:** Das Produkt zweier 7er-4-Netze (§4.1) mit versetztem nichtzyklischem Tripel hat genau zwei 3-Teilnetze, die isotop zu `(F_7², +)` sind.
+  - Den Baustein der Ordnung 7 hat Dot geprüft.
+  - Das Argument trägt, weil ein Produkt von Quasigruppen genau dann gruppenisotop ist, wenn beide Faktoren es sind.
+- **Folgen:**
+  - In §5 des Berichts steht ein Korrekturkasten.
+  - V1–V3 sind **in allgemeiner Form widerlegt**. Gültig bleiben sie nur als gerechnete Aussagen für `q = 9`, `d ≥ 5` (Nr. 346).
+  - Nr. 346 und Nr. 347 bleiben unverändert B-r.
+  - Lemma §4.4 folgt direkt aus Moorhouse, Satz 3.8.
