@@ -1543,3 +1543,34 @@ Lieferung: [`R1_OBEN_MOONSHOT_OPUS.md`](R1_OBEN_MOONSHOT_OPUS.md), Code und Logs
   - Ein neuer Versuch bräuchte eine Bauidee mit eigener Vorhersage unter der Tabelle oder deutlich mehr Rechenzeit.
 - **Nachgeprüft:** SHA 63/63 OK. Ich habe nichts neu gerechnet, weil es keinen Treffer zu verifizieren gibt.
 - **Folge:** R1-OBEN bleibt geparkt. Lohnt sich höchstens mit einer konkreten Bauidee, etwa dem `G_7`-Vertretersystem nach dem Muster des fraktionalen Zeugen.
+
+## Nachtrag 131 – MDS-Moonshot (Fable), 21.12.2026
+
+Lieferung: [`R4_MDS_MOONSHOT_FABLE.md`](R4_MDS_MOONSHOT_FABLE.md), Kontrollen unter [`scripts/fernziel/mds_moonshot/`](../../scripts/fernziel/mds_moonshot/) (PR #573). Fable, Moonshot-Auftrag. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 320 (C): Satz A, Segre-Abzählung bei `t = 4`.**
+  - Hat ein `(q+2, q⁴, q−1)_q`-Code (`q ≥ 5` ungerade) einen desarguesschen Zweierschnitt, existiert er nicht.
+  - Der Beweis: Codewörter mit `c_1 = a`, `c_2 ≠ b` werden auf `P` zu `(q+1)`-Bögen durch den Fernpunkt der Senkrechten, nach Segre also zu Parabeln. Dasselbe gilt für `c_1 ≠ a`, `c_2 = b`. Das ergibt `2(q−1)q²` Wörter auf nur `(q−1)q²` Parabeln.
+  - Korollare: Für `q = 5, 7` folgt die Nichtexistenz ohne Codeklassifikation, für `q = 9` relativ zu Steinke 1992. Das ist ein zweiter Weg zum bekannten Nr. 317, über Segre statt Dür.
+  - Bedingt gilt `k ≤ q+t−3` für `t ≥ 4`, falls die Laguerre-Ebenen der Ordnung `q` miquelsch bzw. alle Ebenen der Ordnung `q` desarguessch sind.
+  - Den Beweis in §3.2 habe ich gelesen und halte ihn für schlüssig.
+- **Nr. 321 (C): Satz A⁺, `CAN(4, q+2, q) ≥ q⁴ + q` für `q = 5, 7, 9`.**
+  - Werte: 6570 bei `q = 9`, 2408 bei `q = 7`.
+  - Beweis in zwei Fällen. Haben zwei Spalten je ein exaktes Symbol, sind die beiden Schichten Laguerre-Ebenen. Die erste deckt auf `P` alle `q³` Polynome vom Grad ≤ 2 ab, die zweite außerhalb des Schnitts weitere `(q−1)q²` Parabeln. Die `q⁴ − q³` nichtquadratischen Viertupel brauchen eigene Zeilen, also `N ≥ q⁴ + (q−1)q²`. Sonst hat jede andere Spalte nur Symbole mit mindestens `q³+1` Vorkommen, also `N ≥ q⁴ + q`.
+  - Folgerung: `CAN(t, q+t−2, q) ≥ q^t + q^{t−3}`.
+  - Den Beweis in §3.5 habe ich gelesen und halte ihn für schlüssig.
+  - **Einordnung:** die erste CA-Schranke über `Δ ≥ 1` im R4-Inneren (`q = 7, 9`). Für die Story ist das der eigentliche Gewinn dieses Laufs, vorbehaltlich Gegenlese und Literaturwache.
+- **Nr. 322 (C): Lemma T, Tangentenlemma für Abstand 4.**
+  - In jedem `(q+1, q^{q−2}, 4)_q`-Code ist `u ∈ {0, 2}` (`q` ungerade) bzw. `u ∈ {1, q+1}` (`q` gerade), ohne Körper.
+  - An linearen Beispielen gerechnet, Beweis nicht gelesen.
+- **Nr. 323 (C): Satz A′ für `t ≥ 5` unter (D′) und (S).** Bedingt. Für `(5, 11, 9)` fehlt (D′).
+- **Weiteres (Fable §3.7):** Struktur eines hypothetischen `(q+2, q^{q−2}, 5)_q`-Codes mit Füllgrad und Momenten. Das ist ein Werkzeug, kein Satz.
+- **Nachgerechnet:** SHA 2/2 OK. `check.py` reproduziert `output.txt` bytegleich. Geprüft wird dort nur an linearen Beispielen.
+- **Fables Auftrag 2(a)** ist durch die vorhandenen Rechnungen schon erledigt: Ovale je Fahne in den vier Ebenen der Ordnung 9, Schwelle 1296, gezählt dreifach durch Opus, Claude und Gemini, Maximum 648. Damit ist `(4, 11, 9)` über Satz A auch ohne Steinke und Dür belegt, nur mit LKT 1991.
+- **Fables Auftrag 2(b)** (9-Bögen mit zwei Tangenten, für `(5, 11, 9)`) überschneidet sich mit dem laufenden Opus-Auftrag `q = 9`, `t = 5`. Erst nach dessen Rückkehr entscheiden.
+- **Registerpflege:**
+  - Fables C-Zeilen in THEOREMS habe ich wieder entfernt, dort werden nur B-Nummern eingetragen.
+  - Den Konflikt in FERNZIEL §R4 habe ich gelöst: Die Zeile zu `(4, 11, 9)` bleibt „bekannt“, und eine neue Zeile führt Nr. 321.
+- **Nötig:**
+  - Gegenlese von 320–322 durch ein anderes Modell;
+  - Literaturwache zu Satz A⁺: CA-Exzess bei `k = q + 2`, Laguerre- und Benz-Literatur, Steinke im Original.
