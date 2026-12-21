@@ -1,0 +1,6 @@
+Vorberechnung 3.0 s
+Paare von Ursprungsgraphen mit Schnitt nur im Ursprung: 1112086680 von 3140954911
+
+real	0m11.059s
+user	0m10.893s
+sys	0m0.087s
