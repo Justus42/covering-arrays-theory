@@ -1963,3 +1963,18 @@ Lieferung: [`R4_CA_PRIM_STABIL_OPUS.md`](R4_CA_PRIM_STABIL_OPUS.md), Code unter 
 - **Nötig:**
   - Gegenlese von Satz S, Lemma E/A und den Gegenspieler-Reduktionen, durch Dot oder Gemini;
   - Literaturprüfung der CA-Werte für `p = 7` (Tabellen von Colbourn bzw. CKRS) und der Aussage für `q = 10`.
+
+## Nachtrag 150 – Zyklische Tripel und Moorhouse (Codex/Astra), 21.12.2026
+
+Lieferung: [`R4_MOORHOUSE_ASTRA.md`](R4_MOORHOUSE_ASTRA.md), Code unter [`scripts/fernziel/moorhouse_zyklisch/`](../../scripts/fernziel/moorhouse_zyklisch/) (PR #602). Codex/Astra, Stufe high. Kurzabnahme. SHA 5/5 OK, `run.sh` reproduziert `output.txt` bytegleich.
+
+- **Die allgemeine Existenzfrage bleibt offen.**
+- **Nr. 343 (C, mit Rechnung): scharfe Netzschwellen für zwei zyklische Tripel mit gemeinsamem Spaltenpaar.**
+  - Ab `k = 5, 7, 9` Klassen für `p = 7, 11, 13` erzwingen zwei solche Tripel ein desarguessches Netz. Unterhalb der Schwellen gibt es Gegenbeispiele.
+  - Das gilt für einzelne Netze, ohne Annahme über Ebenen.
+  - **Folge:** In jedem Zweierschnitt eines hypothetischen `OA(p^t; t, p+2, p)` mit `p = 11, 13` und `t = 4, 5` bilden die zyklischen Tripel ein partielles Steiner-Tripelsystem, keine zwei teilen ein Spaltenpaar. Bei `t = 6, 7` kommt Fables `R`-Eingang hinzu.
+- **Nr. 344 (C, ohne Rechnung):** Allgemein für Primzahlen genügt eine Familie von Rangabfällen auf Projektionen der Stärke `t` mit demselben Informationssatz. Der Beweis erzeugt eine lineare Schicht und schließt über Nr. 337 aus, ohne `R`.
+- **Nr. 345 (C): Gegenbeispiel zum Würfelansatz.** Bei nur `t+1` Spalten kann jedes einzelne Tripel in allen Zweierschnitten nichtzyklisch sein. Lokal erzwingen die Lateinischen Würfel also keine Zyklizität.
+- **Quellenkorrektur:** Moorhouses Rangschranke für ein 4-Netz mit zyklischem Tripel ist in der Konvention der Inzidenzmatrix **`4p − 6`** (Thm. 3.1/3.9). `4p − 3` (so GDR und Nachtrag 148) ist die obere Grenze. Nachtrag 148 ist entsprechend zu lesen.
+- **Einordnung:** Aus „ein Netz desarguessch“ wird damit „zwei zyklische Tripel mit gemeinsamem Paar“. Für `p = 11, 13` ist das scharf. Offen bleibt, ob ein OA solche Tripel erzwingt. Der laufende Opus-Lauf zu 3-Teilnetzen in den klassifizierten Codes liefert dafür Daten.
+- **Gegenlese nötig:** Nr. 343–345 und die Rechnungen.

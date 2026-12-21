@@ -1,0 +1,22 @@
+orbits p=7 reps=8
+check p=7 k=5 case=0 5 0 0 0
+check p=7 k=5 case=1 14 0 0 0
+check p=7 k=5 case=2 0 20 20 20
+orbits p=11 reps=363
+check p=11 k=7 case=0 9 140532 140172 0
+check p=11 k=7 case=1 3432 528 0 0
+check p=11 k=7 case=2 0 504 504 504
+orbits p=13 reps=6669
+check p=13 k=9 case=0 11 1246320 15252 0
+check p=13 k=9 case=1 79248 24288 6 0
+check p=13 k=9 case=2 0 2772 2772 2772
+Both enumerations agree.
+p=5 affine4_rank=14
+p=7 affine4_rank=22
+p=7 k=4 cyclic=3 four_subnets={3: 1}
+p=11 affine4_rank=38
+p=11 k=6 cyclic=14 four_subnets={1: 4, 3: 6, 4: 5}
+p=13 affine4_rank=46
+p=13 k=8 cyclic=24 four_subnets={0: 23, 1: 12, 3: 32, 4: 3}
+p=5 t=3 n=4 triple_ranks={13: 20}
+p=5 t=4 n=5 triple_ranks={13: 250}
