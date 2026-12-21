@@ -1,0 +1,15 @@
+shard=3
+N=4
+einheiten=554
+knoten=4299370495
+loesungen=0
+cpu_s=12621
+wanduhr_letzter_aufruf_s=3164
+threads=4
+ende=2026-12-21T18:25:40Z
+plan_sha256=cab9c51adc5fa2393fde43dc1803eabcee11d01e0ee345354a55acfffe33c69d
+netz_c_sha256=d1772742912534e94fb6ae881171677adea6b77d47f6ff0d32d3bc457625c1c7
+commit=0a569e96bc341ab87a8146c697e8c1f65bcf6f98
+cpu=Intel(R) Xeon(R) Processor @ 2.30GHz
+gcc=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+befehl=volllauf/shard.sh 3 4
