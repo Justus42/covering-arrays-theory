@@ -1,0 +1,7 @@
+chain_gemini
+arcs_gemini
+indep_final_gemini
+__pycache__/
+nets_m2.txt
+nets_m3.txt
+*.o
