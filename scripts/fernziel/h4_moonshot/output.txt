@@ -1,0 +1,150 @@
+== tripel.py selftest
+selftest n=2 q=3: dim 9, Bloecke 4, Eigenwerte gleich: True
+selftest n=3 q=3: dim 27, Bloecke 6, Eigenwerte gleich: True
+selftest n=4 q=3: dim 81, Bloecke 9, Eigenwerte gleich: True
+selftest n=3 q=4: dim 64, Bloecke 6, Eigenwerte gleich: True
+selftest n=2 q=5: dim 25, Bloecke 4, Eigenwerte gleich: True
+selftest n=3 q=5: dim 125, Bloecke 6, Eigenwerte gleich: True
+selftest n=5 q=2: dim 32, Bloecke 12, Eigenwerte gleich: True
+selftest n=4 q=4: dim 256, Bloecke 9, Eigenwerte gleich: True
+selftest RS(6,2)_5: 8 Gleichungen erfuellt, Rang 2 von 2, 27 Bloecke exakt PSD: True
+selftest RS(6,3)_5: 51 Gleichungen erfuellt, Rang 14 von 15, 31 Bloecke exakt PSD: True
+selftest RS(6,4)_5: 135 Gleichungen erfuellt, Rang 30 von 30, 32 Bloecke exakt PSD: True
+selftest RS(8,3)_7: 51 Gleichungen erfuellt, Rang 14 von 15, 46 Bloecke exakt PSD: True
+selftest RS(8,4)_7: 148 Gleichungen erfuellt, Rang 32 von 34, 49 Bloecke exakt PSD: True
+selftest psd_cut: 200 Zufallsmatrizen bestanden
+== tripel.py table
+Positivkontrollen (Code existiert):
+q= 4 n= 5 k= 3 d= 3 | Bahnen  14 Rang  14 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 4 n= 6 k= 3 d= 4 | Bahnen   6 Rang   6 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 5 n= 6 k= 3 d= 4 | Bahnen  15 Rang  14 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 6.8e-01, 1 Schnitte
+q= 5 n= 6 k= 4 d= 3 | Bahnen  30 Rang  30 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 7 n= 8 k= 3 d= 6 | Bahnen  15 Rang  14 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 4.9e-01, 0 Schnitte
+q= 7 n= 8 k= 4 d= 5 | Bahnen  34 Rang  32 frei 2 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.1e+00, 0 Schnitte
+q= 7 n= 8 k= 5 d= 4 | Bahnen  61 Rang  60 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.0e-01, 2 Schnitte
+q= 7 n= 8 k= 6 d= 3 | Bahnen  88 Rang  88 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 8 n= 9 k= 5 d= 5 | Bahnen  65 Rang  62 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.7e+00, 0 Schnitte
+q= 8 n=10 k= 3 d= 8 | Bahnen   6 Rang   6 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 8 n=10 k= 7 d= 4 | Bahnen 155 Rang 154 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 32 Schnitte
+q= 9 n=10 k= 3 d= 8 | Bahnen  15 Rang  14 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 2.8e-01, 0 Schnitte
+q= 9 n=10 k= 4 d= 7 | Bahnen  35 Rang  32 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.6e-01, 3 Schnitte
+q= 9 n=10 k= 5 d= 6 | Bahnen  68 Rang  62 frei 6 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 4.8e-01, 4 Schnitte
+q= 9 n=10 k= 6 d= 5 | Bahnen 110 Rang 107 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 2.9e-01, 4 Schnitte
+q= 9 n=10 k= 7 d= 4 | Bahnen 155 Rang 154 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.0e+00, 0 Schnitte
+q= 9 n=10 k= 8 d= 3 | Bahnen 194 Rang 194 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+Zellen der Laenge q + 2 (kein Code):
+q= 5 n= 7 k= 3 d= 5 | Bahnen   6 Rang   6 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: unzulaessig (exakt, einziger Punkt)
+q= 5 n= 7 k= 4 d= 4 | Bahnen  33 Rang  32 frei 1 | LP: unzulaessig (exakter Farkas-Beleg) | SDP: -
+q= 7 n= 9 k= 3 d= 7 | Bahnen   6 Rang   6 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 7 n= 9 k= 4 d= 6 | Bahnen  35 Rang  32 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.4e-01, 0 Schnitte
+q= 7 n= 9 k= 5 d= 5 | Bahnen  65 Rang  62 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.4e-01, 5 Schnitte
+q= 7 n= 9 k= 6 d= 4 | Bahnen 101 Rang 100 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 28 Schnitte
+q= 8 n=10 k= 4 d= 7 | Bahnen  35 Rang  32 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 2.5e-01, 0 Schnitte
+q= 8 n=10 k= 5 d= 6 | Bahnen  68 Rang  62 frei 6 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.3e-01, 4 Schnitte
+q= 8 n=10 k= 6 d= 5 | Bahnen 110 Rang 107 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.6e-01, 5 Schnitte
+q= 9 n=11 k= 3 d= 9 | Bahnen   6 Rang   6 frei 0 | LP: zulaessig (exakt, einziger Punkt) | SDP: zulaessig (exakt, einziger Punkt)
+q= 9 n=11 k= 4 d= 8 | Bahnen  35 Rang  32 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 2.0e-01, 0 Schnitte
+q= 9 n=11 k= 5 d= 7 | Bahnen  69 Rang  62 frei 7 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 3.0e-01, 6 Schnitte
+q= 9 n=11 k= 6 d= 6 | Bahnen 117 Rang 110 frei 7 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.6e-01, 6 Schnitte
+q= 9 n=11 k= 7 d= 5 | Bahnen 171 Rang 168 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.0e-01, 7 Schnitte
+q= 9 n=11 k= 8 d= 4 | Bahnen 225 Rang 224 frei 1 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 36 Schnitte
+== tripel.py cell 9 11 7 --punkt
+q= 9 n=11 k= 7 d= 5 | Bahnen 171 Rang 168 frei 3 | LP: zulaessig (exakter Punkt) | SDP: zulaessig (exakter Punkt), Radius 1.0e-01, 7 Schnitte
+  exakter Punkt w = 349798913941383/281474976710656, -2300354249253939/2251799813685248, -6738984332180245/2251799813685248
+== paar.py 5 7 3
+i= 5:   6 Unbekannte, Rang   6, frei  0; fest bestimmt  6; ganzzahlige Loesung: ja
+i= 7:   4 Unbekannte, Rang   4, frei  0; fest bestimmt  4, davon unzulaessig [((0, 0, 0, 0, 7), Fraction(15, 2)), ((0, 0, 0, 2, 5), Fraction(63, 2))]; ganzzahlige Loesung: nein (fest bestimmter Wert negativ oder gebrochen)
+== paar.py 7 9 3
+i= 7:   6 Unbekannte, Rang   6, frei  0; fest bestimmt  6, davon unzulaessig [((0, 0, 2, 0, 7), Fraction(105, 2)), ((0, 0, 2, 2, 5), Fraction(147, 2))]; ganzzahlige Loesung: nein (fest bestimmter Wert negativ oder gebrochen)
+i= 9:   4 Unbekannte, Rang   4, frei  0; fest bestimmt  4; ganzzahlige Loesung: ja
+== paar.py 7 9 5
+i= 5:  48 Unbekannte, Rang  45, frei  3; fest bestimmt  9; ganzzahlige Loesung: ja
+i= 6:  51 Unbekannte, Rang  44, frei  7; fest bestimmt  4; ganzzahlige Loesung: ja
+i= 7:  49 Unbekannte, Rang  40, frei  9; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 8:  41 Unbekannte, Rang  32, frei  9; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 9:  25 Unbekannte, Rang  19, frei  6; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 8 10 6
+i= 5:  69 Unbekannte, Rang  66, frei  3; fest bestimmt 15; ganzzahlige Loesung: ja
+i= 6:  77 Unbekannte, Rang  70, frei  7; fest bestimmt  8; ganzzahlige Loesung: ja
+i= 7:  79 Unbekannte, Rang  66, frei 13; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 8:  74 Unbekannte, Rang  58, frei 16; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 9:  60 Unbekannte, Rang  45, frei 15; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10:  36 Unbekannte, Rang  26, frei 10; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 11 3
+i= 9:   6 Unbekannte, Rang   6, frei  0; fest bestimmt  6; ganzzahlige Loesung: ja
+i=11:   4 Unbekannte, Rang   4, frei  0; fest bestimmt  4, davon unzulaessig [((0, 0, 0, 0, 11), Fraction(189, 2)), ((0, 0, 0, 2, 9), Fraction(385, 2))]; ganzzahlige Loesung: nein (fest bestimmter Wert negativ oder gebrochen)
+== paar.py 9 11 4
+i= 8:  30 Unbekannte, Rang  26, frei  4; fest bestimmt  5; ganzzahlige Loesung: ja
+i= 9:  29 Unbekannte, Rang  25, frei  4; fest bestimmt  4; ganzzahlige Loesung: ja
+i=10:  25 Unbekannte, Rang  21, frei  4; fest bestimmt  0; ganzzahlige Loesung: ja
+i=11:  16 Unbekannte, Rang  13, frei  3; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 11 5
+i= 7:  54 Unbekannte, Rang  45, frei  9; fest bestimmt  5; ganzzahlige Loesung: ja
+i= 8:  54 Unbekannte, Rang  44, frei 10; fest bestimmt  4; ganzzahlige Loesung: ja
+i= 9:  50 Unbekannte, Rang  40, frei 10; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10:  41 Unbekannte, Rang  32, frei  9; fest bestimmt  0; ganzzahlige Loesung: ja
+i=11:  25 Unbekannte, Rang  19, frei  6; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 11 6
+i= 6:  78 Unbekannte, Rang  71, frei  7; fest bestimmt  9; ganzzahlige Loesung: ja
+i= 7:  83 Unbekannte, Rang  70, frei 13; fest bestimmt  4; ganzzahlige Loesung: ja
+i= 8:  83 Unbekannte, Rang  66, frei 17; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 9:  76 Unbekannte, Rang  58, frei 18; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10:  61 Unbekannte, Rang  45, frei 16; fest bestimmt  0; ganzzahlige Loesung: ja
+i=11:  36 Unbekannte, Rang  26, frei 10; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 11 7
+i= 5:  90 Unbekannte, Rang  87, frei  3; fest bestimmt 21; ganzzahlige Loesung: ja
+i= 6: 105 Unbekannte, Rang  98, frei  7; fest bestimmt 14; ganzzahlige Loesung: ja
+i= 7: 113 Unbekannte, Rang 100, frei 13; fest bestimmt  4; ganzzahlige Loesung: ja
+i= 8: 113 Unbekannte, Rang  92, frei 21; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 9: 103 Unbekannte, Rang  79, frei 24; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10:  82 Unbekannte, Rang  60, frei 22; fest bestimmt  0; ganzzahlige Loesung: ja
+i=11:  48 Unbekannte, Rang  34, frei 14; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 11 8
+i= 4:  87 Unbekannte, Rang  86, frei  1; fest bestimmt 33; ganzzahlige Loesung: ja
+i= 5: 110 Unbekannte, Rang 107, frei  3; fest bestimmt 26; ganzzahlige Loesung: ja
+i= 6: 129 Unbekannte, Rang 122, frei  7; fest bestimmt 16; ganzzahlige Loesung: ja
+i= 7: 140 Unbekannte, Rang 128, frei 12; fest bestimmt 10; ganzzahlige Loesung: ja
+i= 8: 140 Unbekannte, Rang 122, frei 18; fest bestimmt  4; ganzzahlige Loesung: ja
+i= 9: 127 Unbekannte, Rang 103, frei 24; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10: 100 Unbekannte, Rang  77, frei 23; fest bestimmt  0; ganzzahlige Loesung: ja
+i=11:  58 Unbekannte, Rang  43, frei 15; fest bestimmt  0; ganzzahlige Loesung: ja
+== paar.py 9 10 6
+i= 5:  69 Unbekannte, Rang  66, frei  3; fest bestimmt 15; ganzzahlige Loesung: ja
+i= 6:  77 Unbekannte, Rang  70, frei  7; fest bestimmt  8; ganzzahlige Loesung: ja
+i= 7:  79 Unbekannte, Rang  66, frei 13; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 8:  74 Unbekannte, Rang  58, frei 16; fest bestimmt  0; ganzzahlige Loesung: ja
+i= 9:  60 Unbekannte, Rang  45, frei 15; fest bestimmt  0; ganzzahlige Loesung: ja
+i=10:  36 Unbekannte, Rang  26, frei 10; fest bestimmt  0; ganzzahlige Loesung: ja
+== loch.py selftest
+selftest Loch RS(5,2)_5: 8 Gleichungen (M) und 117 Kern-Gleichungen erfuellt, 12 Bloecke exakt PSD: True
+selftest Loch RS(5,3)_5: 20 Gleichungen (M) und 260 Kern-Gleichungen erfuellt, 12 Bloecke exakt PSD: True
+selftest Loch RS(7,2)_7: 8 Gleichungen (M) und 167 Kern-Gleichungen erfuellt, 18 Bloecke exakt PSD: True
+selftest Loch RS(7,3)_7: 20 Gleichungen (M) und 396 Kern-Gleichungen erfuellt, 20 Bloecke exakt PSD: True
+== loch.py table
+Positivkontrollen (Schicht hat tiefe Loecher, weil der laengere Code existiert):
+Schicht (5, 5^2, 4)_5 | B(Loch) = 10 5 10 | Bahnen 15 Rang 14 frei 1 | zulaessig (exakter Punkt), Radius 1.5e+00, 0 Schnitte
+Schicht (5, 5^3, 3)_5 | B(Loch) = 10 20 55 40 | Bahnen 37 Rang 37 frei 0 | zulaessig (exakt, einziger Punkt)
+Schicht (7, 7^3, 5)_7 | B(Loch) = 35 42 154 112 | Bahnen 44 Rang 40 frei 4 | zulaessig (exakter Punkt), Radius 9.5e-01, 0 Schnitte
+Schicht (7, 7^4, 4)_7 | B(Loch) = 35 105 504 938 819 | Bahnen 89 Rang 86 frei 3 | zulaessig (exakter Punkt), Radius 7.7e-01, 1 Schnitte
+Schicht (8, 8^4, 5)_8 | B(Loch) = 70 168 868 1576 1414 | Bahnen 97 Rang 90 frei 7 | zulaessig (exakter Punkt), Radius 1.3e+00, 0 Schnitte
+Schicht (9, 9^3, 7)_9 | B(Loch) = 84 72 333 240 | Bahnen 45 Rang 40 frei 5 | zulaessig (exakter Punkt), Radius 7.4e-01, 0 Schnitte
+Schicht (9, 9^5, 5)_9 | B(Loch) = 126 504 3528 11376 23067 20448 | Bahnen 180 Rang 170 frei 10 | zulaessig (exakter Punkt), Radius 7.6e-01, 7 Schnitte
+Schicht (9, 9^6, 4)_9 | B(Loch) = 84 630 5796 30072 103644 207099 184116 | Bahnen 263 Rang 258 frei 5 | zulaessig (exakter Punkt), Radius 3.0e-01, 9 Schnitte
+Schicht (9, 8^2, 8)_8 | B(Loch) = 36 28 | Bahnen 4 Rang 4 frei 0 | zulaessig (exakt, einziger Punkt)
+Schicht (9, 8^6, 4)_8 | B(Loch) = 84 504 4284 19152 57996 101304 78820 | Bahnen 263 Rang 258 frei 5 | zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 14 Schnitte
+Schichten der Laenge q + 1 (kein laengerer Code):
+Schicht (6, 5^2, 5)_5 | B(Loch) = 15 10 | Bahnen 4 Rang 4 frei 0 | zulaessig (exakt, einziger Punkt)
+Schicht (6, 5^3, 4)_5 | B(Loch) = 20 15 60 30 | Bahnen 42 Rang 40 frei 2 | LP: unzulaessig (exakter Farkas-Beleg)
+Schicht (8, 7^2, 7)_7 | B(Loch) = 28 21 | Bahnen 4 Rang 4 frei 0 | zulaessig (exakt, einziger Punkt)
+Schicht (8, 7^3, 6)_7 | B(Loch) = 56 28 168 91 | Bahnen 45 Rang 40 frei 5 | zulaessig (exakter Punkt), Radius 3.7e-01, 0 Schnitte
+Schicht (8, 7^4, 5)_7 | B(Loch) = 70 112 616 896 707 | Bahnen 97 Rang 90 frei 7 | zulaessig (exakter Punkt), Radius 1.1e+00, 1 Schnitte
+Schicht (8, 7^5, 4)_7 | B(Loch) = 56 210 1344 3752 6552 4893 | Bahnen 161 Rang 157 frei 4 | zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 7 Schnitte
+Schicht (9, 8^3, 7)_8 | B(Loch) = 84 36 252 140 | Bahnen 45 Rang 40 frei 5 | zulaessig (exakter Punkt), Radius 2.8e-01, 0 Schnitte
+Schicht (9, 8^4, 6)_8 | B(Loch) = 126 168 1044 1512 1246 | Bahnen 102 Rang 90 frei 12 | zulaessig (exakter Punkt), Radius 6.8e-01, 3 Schnitte
+Schicht (9, 8^5, 5)_8 | B(Loch) = 126 378 2604 7092 12726 9842 | Bahnen 180 Rang 170 frei 10 | zulaessig (exakter Punkt), Radius 3.9e-01, 9 Schnitte
+Schicht (10, 9^2, 9)_9 | B(Loch) = 45 36 | Bahnen 4 Rang 4 frei 0 | zulaessig (exakt, einziger Punkt)
+Schicht (10, 9^3, 8)_9 | B(Loch) = 120 45 360 204 | Bahnen 45 Rang 40 frei 5 | zulaessig (exakter Punkt), Radius 2.2e-01, 0 Schnitte
+Schicht (10, 9^4, 7)_9 | B(Loch) = 210 240 1665 2400 2046 | Bahnen 104 Rang 90 frei 14 | zulaessig (exakter Punkt), Radius 4.2e-01, 9 Schnitte
+Schicht (10, 9^5, 6)_9 | B(Loch) = 252 630 4680 12465 22860 18162 | Bahnen 194 Rang 175 frei 19 | zulaessig (exakter Punkt), Radius 4.2e-01, 10 Schnitte
+Schicht (10, 9^6, 5)_9 | B(Loch) = 210 1008 8820 37920 115335 204480 163668 | Bahnen 299 Rang 286 frei 13 | zulaessig (exakter Punkt), Radius 2.7e-01, 12 Schnitte
+Schicht (10, 9^7, 4)_9 | B(Loch) = 120 1050 11592 75180 345480 1035495 1841160 1472892 | Bahnen 401 Rang 395 frei 6 | zulaessig (exakter Punkt) am Rand, Radius -0.0e+00, 20 Schnitte

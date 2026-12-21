@@ -2103,3 +2103,26 @@ Lieferung: [`DATENSATZ_MDS_Q9_OPUS.md`](DATENSATZ_MDS_Q9_OPUS.md), `data/mds_q9/
 ## Nachtrag 157 – K1 aus Nachtrag 156 behoben (PR #612), 21.12.2026
 
 Die vier Erzeugerdateien unter `data/mds_q9/build/` sind nachgereicht (`git add -f`). Sonst ist nichts geändert. Geprüft durch Claude in einem frischen Checkout: `sha256sum -c SHA256SUMS` 227/227 OK. Damit läuft `run_all.sh` ohne Eingriff durch.
+
+## Nachtrag 158 – H4-Moonshot (Fable, PR #614), 21.12.2026
+
+Lieferung: [`H4_MOONSHOT_FABLE.md`](H4_MOONSHOT_FABLE.md), Code `scripts/fernziel/h4_moonshot/`. Kurzabnahme.
+
+- **Reproduziert:**
+  - `SHA256SUMS` 8/8.
+  - `run_all.sh` in 47 s. Abweichung nur in einer Zeile: Die Koordinaten des Gleitkomma-Vorschlags für den exakten Punkt weichen in den letzten Stellen ab, je nach SciPy/HiGHS-Version. Alle Urteile sind identisch, auch die exakte Prüfung.
+  - `planar.py` ist bytegleich.
+- **Ergebnis: H4 bleibt.**
+  - (a) Drei exakte Relaxationen lassen `(11, 9^t, 12−t)` für `t = 3…8` zu: Tripel von Codewörtern mit allen Design-Gleichungen und SDP, Paar-Ganzzahligkeit, ein einzelnes tiefes Loch. Bei `q = 5` schlagen dieselben Programme dagegen an (Positivkontrolle).
+  - Ein klassifikationsfreier Beweis müsste also mindestens Quadrupel sehen.
+  - (b) Eine Suche nur über Zweierschnitte bringt keinen Gewinn. Die Kosten stecken in der EW-Durchmusterung (≥ 1,6·10⁷ CPU-s), nicht in K7.1.
+- **Neu:**
+  - Auf den EW-Daten enthält jedes der 96 4-MOLS(9) ein planares lateinisches Quadrat (R).
+  - Daraus folgt die listenfreie, echt schwächere Voraussetzung **HP**: Jedes 4-MOLS(9) enthält ein zu einem der 11 planaren Quadrate paratopes Quadrat. HP ersetzt H4 zum Preis der Rechnung **B4**: alle 4-MOLS, die eines der 11 planaren Quadrate enthalten, ergeben genau die 96. B4 ist noch nicht gerechnet.
+  - HP stammt aus derselben Quelle wie H4 und ist deshalb nicht besser abgesichert, aber im Lean-Satz deutlich schlanker formuliert.
+- **Satz L** (Zerlegung H, Daten R aus Nr. 330): Setzt man nur die Klassifikation der Ebenen voraus, hat kein `(11, 9⁷, 5)`-Code einen einbettbaren Zweierschnitt.
+- **Belegart:** Rechnungen B-r (Reproduktion Claude), Zerlegungen und Satz L ungegengelesen (C). THEOREMS bleibt unverändert.
+- **Nächste Schritte:**
+  1. B4 nativ messen.
+  2. Danach entscheiden: H4 oder HP + B4 im Lean-Satz.
+  3. Die Staffelung (Teile, die nur von den Ebenen abhängen) als eigene Sätze führen.
