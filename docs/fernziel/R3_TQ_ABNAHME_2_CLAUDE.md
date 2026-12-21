@@ -2324,3 +2324,22 @@ Lieferung: [`LEMMA_Z_LUECKENSTERNE_DOT.md`](LEMMA_Z_LUECKENSTERNE_DOT.md); Prüf
   - Kein Ausschluss, kein Gegenmodell.
 - **Reproduziert.** `node pruefer.js` (1 s), Ausgabe identisch mit dem Anhang. Der Prüfer bestätigt die endlichen Zeugen (Ausschnitte `q = 5…13`, Verklebung `q = 7`, Sterne `q = 5…19`), nicht den asymptotischen Schluss.
 - **Belegart.** Herleitungen C, Zeugen B-r.
+
+## Nachtrag 170 – Lean MDS q = 9, Stufe 1 + 2 (Opus; combinatorics-lean PR #9, Bericht PR #629), 21.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE12_OPUS.md`](LEAN_MDS_Q9_STUFE12_OPUS.md); Lean in `combinatorics-lean/mds-q9/` (PR #9). Kurzabnahme.
+
+- **Stufe 1 bewiesen.** Satz `mds_q9_of_length_eleven`: Die Endaussage folgt aus „kein `(11, 9^t, 12−t)` für `t = 4…7`“. Bewiesen sind dafür T2, T3 (Theorem D aus `bush-excess`, mit SHA-Prüfung), T8 (Parität), `t ≥ 9` und R0.
+- **Stufe 2 bewiesen.**
+  - Fünf Radiussätze, je einer für jede lineare Klasse der Länge 10: `n10k6 ≤ 3`, `n10k5-01/02 ≤ 4`, `n10k4 ≤ 5`, `n10k3 ≤ 6`.
+  - Neuer Checker mit Korrektheitsbeweis. Er prüft nur die normierten Syndrome ohne Nullkoordinate, also `8^(m−1)` statt `9^m` Einträge.
+  - Kernelzeit 345 s für alle fünf Codes, statt 80–100 min allein für K4.2 laut Bauplan.
+- **Hauptsatz `mds_q9 : HP → MdsConjectureQ9`.** In `Challenge.lean` gestellt, noch offen (pending). Einzige Voraussetzung ist **HP** (11 planare Quadrate, SHA `a3e486f5…`). Die CI kennt dafür einen Pending-Mechanismus: Pending-Sätze dürfen nicht als bewiesen erscheinen.
+- **Geprüft durch Claude.**
+  - Statisch: `sorry` nur an den beiden Aussagen in `Challenge.lean`, kein `native_decide`, kein `axiom`.
+  - `compare_statements.py`: OK.
+  - `gen_radius.py --check`: 31 Dateien bytegleich neu erzeugt (19 s).
+  - `bush-excess`-SHA OK.
+  - Nicht selbst gebaut (Speicher). Grüne CI-Läufe laut Bericht; den CI-Status kann ich von hier aus nicht einsehen.
+- **Offen** (Bericht §5, §7): Lean-Verbindung „Kern von `H` = Klasse des Datensatzes“ (Stufe 3), Stufen 3–5 und B4. `RULES.md` §7 (Ort der Lean-Dateien) ist noch nicht angepasst.
+- **Belegart.** Radiussätze und Stufe-1-Satz **A** (Lean, Kernel), sobald PR #9 gemergt ist. Der Hauptsatz ist offen.
