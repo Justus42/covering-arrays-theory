@@ -1898,3 +1898,31 @@ Lieferung: [`R4_MDS_PRIM_UNBEDINGT_ASTRA.md`](R4_MDS_PRIM_UNBEDINGT_ASTRA.md), C
 - **Nachgerechnet:** SHA 4/4 OK. `run.sh` reproduziert `output.txt` vollständig, die Zählungen beider Programme stimmen überein.
 - **Einordnung:** Saubere Teilresultate, aber kein Durchbruch. Satz 1 eignet sich als elementares Lemma für die Einreichung („keine lineare Schicht“), vorbehaltlich Literaturprüfung. Die allgemeine Aufstiegsfrage bleibt der Engpass, siehe Nachtrag 145.
 - **Gegenlese nötig:** Nr. 337–339, durch Dot oder Opus (anderes Modell als Astra).
+
+## Nachtrag 147 – Gegenlese Nr. 336–339 (ChatGPT/Dot) und Dossier Netze der Primzahlordnung (Opus), 21.12.2026
+
+**Gegenlese.** Lieferung: [`GEGENLESE_336_339_DOT.md`](GEGENLESE_336_339_DOT.md), Upload. Kurzabnahme.
+
+- **Nr. 337, 338 tragen. Nr. 339 trägt mit Präzisierungen K3–K5.**
+  - Die lokalen Tests sind äquivalent zur Einbettbarkeit. Für den Schluss auf Nichtexistenz braucht es zusätzlich `R(p, m)` und Fables Propagation.
+  - Die Schranken `p^{t−3}` gelten nur im Bereich der lokalen Folgerung.
+  - Dot hat beide Zählprogramme bytegleich nachlaufen lassen.
+- **Nr. 336 trägt mit Korrekturen K6–K10.**
+  - Die vier Schranken `9^t + 36/210/729/729` stehen.
+  - `t = 4` kommt ohne Desargues-Annahme aus, weil die Kandidatenschranke über alle 11 Spezies (≤ 648) läuft (K8).
+  - Der Fall ohne exakte Faser ist durch ein kurzes Margenargument erledigt (K9), der Rest durch eine Gegenspielerrechnung (K10). Dot hat die Kandidatenmaxima 648, 1296 und 11 664 mit einem eigenen Präfixprüfer reproduziert.
+  - `+243` bei `t = 5` ist nicht bewiesen.
+  - **K7, Fehler im Prüfer:** `mu.c` überläuft in der Potenztabelle (`9^{10}` in 32 Bit, UBSan). Für die vier Hauptschranken ist μ nicht nötig. Die Reparatur ist vorgemerkt: nur bis `t−1` auffüllen und μ-P1 neu laufen lassen.
+- **Nr. 336–339 → B** (Rechnungen B-r), in THEOREMS eingetragen.
+
+**Dossier.** Lieferung: [`DOSSIER_NETZE_PRIM_OPUS.md`](DOSSIER_NETZE_PRIM_OPUS.md) (PR #597). Opus, Stufe medium, Belegart C.
+
+- **Kernaussage:** Der Engpass der Primzahlkette ist allein die Kante „Netz → desarguessch“. Unterhalb der Rédei/Lovász–Schrijver-Schwelle `(p+1)/2` kennt die Literatur nur Gruppenaussagen. Ebenen und Laguerre-Ebenen der Ordnung 11 und 13 sind unklassifiziert.
+- **Lücken L1–L6.** Bemerkenswert ist L1a: Fables Sperrnetz (Nr. 334) ist affin äquivalent zum Lovász–Schrijver-Graphen. Die Sperre ist also genau die Schärfe von Rédei/LS, kein neues Phänomen.
+- **Fünf Ansatzpunkte, alle als Vermutung:**
+  1. Gács-Fenster: Klassifikation ab `r ≥ p + 1 − ⌊2(p−1)/3⌋` desarguesschen Klassen.
+  2. `p`-Rang der Inzidenzmatrix als Erkennungsmerkmal.
+  3. Ho bzw. Gonçalves–Ho für Gruppen teilerfremder Ordnung, passend zu Nr. 339.
+  4. Rechnung an den Sperrnetzen bei `p = 11` (Fable V2).
+  5. Tangentenzählung in nicht-desarguesschen Ebenen.
+- **Weiter:** Zusammenführung mit dem laufenden GDR-Bericht, danach ein gezielter Angriffsauftrag.
