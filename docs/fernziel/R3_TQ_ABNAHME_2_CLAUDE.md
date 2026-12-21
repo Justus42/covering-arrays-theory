@@ -1848,3 +1848,18 @@ Lieferung: [`R4_GEGENLESE_MDS_PRIM_DOT.md`](R4_GEGENLESE_MDS_PRIM_DOT.md), Uploa
 - **Neuheit ungeprüft.** Nächste Schritte:
   - Literaturwache;
   - Prüfen, ob bessere Einbettungssätze (Metsch u. a.) die Reichweite bis etwa `√p` heben.
+
+## Nachtrag 144 – Gegenlese Nr. 330 und Nr. 326/327 (Gemini); Registerpflege, 21.12.2026
+
+Lieferung: [`GEGENLESE_330_326_GEMINI.md`](GEGENLESE_330_326_GEMINI.md), Code unter [`scripts/fernziel/gegenlese_330_326_gemini/`](../../scripts/fernziel/gegenlese_330_326_gemini/) (PR #591). Gemini 4 Helium, Reasoning high, eigene Programme ohne Opus' Code. SHA 12/12 OK.
+
+- **Nr. 330 trägt (B-r), abhängig von der Vollständigkeit der EW-Daten.**
+  - Die eigene Kette gibt 96 → 6 → 6 → 3 → 1 → 0. Die 22 maximalen 4-MOLS(9) sind geprüft: keine Duplikate, alle maximal, die übrigen 74 erweiterbar.
+  - Die Endklasse ist PRS(10, 6), mit 0 unerreichbaren Syndromen. Eine Meet-in-the-Middle-Gegenprobe bestätigt das.
+- **Nr. 326 (Lemma 1) trägt (B / μ B-r):** `μ = 0, 2, 5, 9` für `q = 3, 5, 7, 9`, also `d ≥ 77, 159, 262`.
+- **Nr. 327 (Satz B) trägt mit Präzisierungen (B / B-r).** K1–K3 sind Formulierungen und Verweise. Die Gegenspieler-Rechnung bestätigt 646, 2429 und, bedingt, 6597.
+- **K5, Additivität:** `t3c3`, also `(7, 9³, 5)`, ist GF(3)-additiv, aber nicht GF(9)-linear; das ist die bekannte BGL-Klasse. `t3c4`, `t3c5`, `t4c5` und `t5c2` sind nicht additiv.
+- **Ergebnis: Die nichtlineare MDS-Vermutung für `q = 9` ist entschieden und doppelt gerechnet**, mit unabhängigen Programmen für `t = 5, 6, 7`. Abhängigkeiten sind LKT 1991 und die Daten von Egan–Wanless. Literatur: Nachträge 135 und 142.
+- **Registerpflege:**
+  - In THEOREMS eingetragen: Nr. 326, 327, 330 (diese Gegenlese) sowie Nr. 331 und 333 (Dot-Gegenlese, Nachtrag 143).
+  - Weiter C: Nr. 332 und 334 (nicht gegengelesen), Nr. 335 (bedingter Primzahlsatz), Nr. 336 = Teil B aus Nachtrag 140, `CAN(t, 11, 9) ≥ 9^t + 36/210/729/729`, nachträglich nummeriert, Gegenlese offen.
