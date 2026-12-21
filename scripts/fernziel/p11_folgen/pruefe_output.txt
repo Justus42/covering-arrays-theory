@@ -1,0 +1,1 @@
+loesungen_des.txt: 4 Codes; je Code OA(343;3,5,7), linear (Schichten = Translate von N auf einer Geraden), alle 140 Zweierschnitt-Tripel zu Z_7 isotop

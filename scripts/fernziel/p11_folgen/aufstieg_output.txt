@@ -1,0 +1,2 @@
+netz=des P=7 optionen=6936 codes=4 knoten=75923436 zeit=516.8s vollstaendig
+netz=fable P=7 optionen=6936 codes=0 knoten=53634174 zeit=390.7s vollstaendig

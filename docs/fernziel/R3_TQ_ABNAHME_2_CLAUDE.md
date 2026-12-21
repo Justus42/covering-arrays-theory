@@ -2372,3 +2372,25 @@ Lieferung: [`LEAN_MDS_Q9_STUFE3_OPUS.md`](LEAN_MDS_Q9_STUFE3_OPUS.md), Exporter 
   - Statisch: `sorry` nur an den beiden Aussagen in `Challenge.lean`, kein `native_decide`.
   - Nicht selbst gebaut. CI grün laut Bericht (Lauf `50875450093`).
 - **Belegart.** Die Teilsätze sind A (Lean), sobald PR #10 gemergt ist.
+
+## Nachtrag 173 – Folgen von Nr. 348 (Opus, PR #637), 21.12.2026
+
+Lieferung: [`P11_FOLGEN_OPUS.md`](P11_FOLGEN_OPUS.md), Code `scripts/fernziel/p11_folgen/`. Nicht gegengelesen. Kurzabnahme.
+
+- **Satz F1.** In einem hypothetischen `(13, 11^t, 14−t)`-Code mit `4 ≤ t ≤ 7` enthält kein Zweierschnitt ein zyklisches Tripel.
+  - Grundlage: Nr. 333 mit `R(11, d+2)` liefert „ein desarguesscher Zweierschnitt ⇒ Widerspruch“. Dazu kommen Nr. 348 und Lovász–Schrijver bzw. Nr. 343.
+  - Belegart: `t = 4, 5` B + Nr. 348; `t = 6` mit B-r; `t = 7` stützt sich bei `R(11, 9)` auf nur ein Programm.
+- **Satz F2.** Für eine projektive Ebene der Ordnung 11 sind gleichwertig: desarguessch ⇔ ein zyklisches Tripel paralleler Klassen ⇔ eine nichttriviale Elation.
+  - Lemma E (Elation ⇒ zyklisches Tripel) gilt für jede Primzahl. Claude hat es nachvollzogen: `E ≅ ℤ_p` wirkt regulär auf die Geraden durch `B` und `C` und fixiert die Geraden durch `V`, also hängt das Quadrat nur von `j − i` ab.
+  - **Folge (B-r via Nr. 348):** Jede Ebene der Ordnung 11 mit einer nichttrivialen Elation ist desarguessch. Ob das bekannt ist, muss eine Literaturwache klären.
+- **K1 und Kalibrierung bei `p = 7`.**
+  - K1: In `t+1` Spalten erzwingt die Kopplung nichts.
+  - Aufstieg zu `(5, 7³, 3)`: Fables nichtdesarguessches 4-Netz liefert 0 Codes, das desarguessche Kontrollnetz 4, alle linear.
+- **Reproduziert.**
+  - `SHA256SUMS` stimmt.
+  - `folgen.py`: Ausgabe identisch.
+  - `aufstieg.c des`/`fable`: Knotenzahlen und Codezahlen identisch, Lösungsdatei bytegleich (517 bzw. 391 s).
+- **Offen.** Kein Mechanismus, der im Code ein zyklisches Tripel erzwingt. Bei `p = 11` wäre ein solcher Satz gleichwertig zur Eindeutigkeit der Ebene der Ordnung 11.
+- **Nächste Schritte.**
+  - Gebündelte Gegenlese des Primzahlabschnitts: Nr. 343–348 und F1/F2/K1.
+  - Literaturwache zu Ebenen der Ordnung 11 mit Elation und zu MOLS mit dem Cayley-Quadrat von `ℤ_p`.

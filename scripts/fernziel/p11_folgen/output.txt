@@ -1,0 +1,33 @@
+seed 20261221
+== Teil A: Satz 3 (Nr. 333) fuer (p+2, p^t, p+3-t), Zweierschnitt mit p+4-t Klassen
+p=11 t= 4 Klassen=11 d=10 m=d+2=12 Lemma-D-Bedingung=ja R(p,m)=Segre                      desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: ja (Nr. 348)
+p=11 t= 5 Klassen=10 d= 9 m=d+2=11 Lemma-D-Bedingung=ja R(p,m)=Segre                      desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: ja (Nr. 348)
+p=11 t= 6 Klassen= 9 d= 8 m=d+2=10 Lemma-D-Bedingung=ja R(p,m)=B-r, zwei Programme        desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: ja (Nr. 348)
+p=11 t= 7 Klassen= 8 d= 7 m=d+2= 9 Lemma-D-Bedingung=ja R(p,m)=B-r, ein Programm          desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: ja (Nr. 348)
+p=11 t= 8 Klassen= 7 d= 6 m=d+2= 8 Lemma-D-Bedingung=ja R(p,m)=offen (nicht gelaufen)     desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: ja (Nr. 348)
+p=11 t= 9 Klassen= 6 d= 5 m=d+2= 7 Lemma-D-Bedingung=nein R(p,m)=offen                      desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: nein: Nr. 347-Netze
+p=13 t= 4 Klassen=13 d=12 m=d+2=14 Lemma-D-Bedingung=ja R(p,m)=Segre                      desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: nur zwei Tripel mit Paar (Nr. 343)
+p=13 t= 5 Klassen=12 d=11 m=d+2=13 Lemma-D-Bedingung=ja R(p,m)=Segre                      desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: nur zwei Tripel mit Paar (Nr. 343)
+p=13 t= 6 Klassen=11 d=10 m=d+2=12 Lemma-D-Bedingung=ja R(p,m)=B-r, zwei Programme        desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: nur zwei Tripel mit Paar (Nr. 343)
+p=13 t= 7 Klassen=10 d= 9 m=d+2=11 Lemma-D-Bedingung=ja R(p,m)=B-r, ein Programm          desarg.ZS=>Widerspruch=ja  zykl.Tripel=>desarg.: nur zwei Tripel mit Paar (Nr. 343)
+p=13 t= 8 Klassen= 9 d= 8 m=d+2=10 Lemma-D-Bedingung=ja R(p,m)=offen (nicht gelaufen)     desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: nur zwei Tripel mit Paar (Nr. 343)
+p=13 t= 9 Klassen= 8 d= 7 m=d+2= 9 Lemma-D-Bedingung=ja R(p,m)=offen                      desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: nein
+p=13 t=10 Klassen= 7 d= 6 m=d+2= 8 Lemma-D-Bedingung=nein R(p,m)=offen                      desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: nein
+p=13 t=11 Klassen= 6 d= 5 m=d+2= 7 Lemma-D-Bedingung=nein R(p,m)=offen                      desarg.ZS=>Widerspruch=nein  zykl.Tripel=>desarg.: nein
+
+== Teil B: Fixstruktur der Elemente der Ordnung p in PGL(3,p) (obere Unitriangularmatrizen = p-Sylow)
+p= 5: 124 Elemente der Ordnung p: {'Elation': 44, 'eine Fixfahne': 80}
+p= 7: 342 Elemente der Ordnung p: {'Elation': 90, 'eine Fixfahne': 252}
+p=11: 1330 Elemente der Ordnung p: {'Elation': 230, 'eine Fixfahne': 1100}
+
+== Teil C: Gruppentest-Kalibrierung und Lemma E in PG(2,p)
+p= 7: 56 Tripel von Richtungen in AG(2,p), alle zu Z_p isotop: True; Zufallsquadrate (Jacobson-Matthews) nicht gruppenisotop: 20/20
+p=11: 220 Tripel von Richtungen in AG(2,p), alle zu Z_p isotop: True; Zufallsquadrate (Jacobson-Matthews) nicht gruppenisotop: 20/20
+
+== Teil D: Kopplung in t+1 Spalten erzwingt nichts (reduzible Quasigruppen)
+p= 7 t=4: Code (5, 7^4, 2), 490 Zweierschnitt-Tripel, davon zu Z_p isotop: 0
+p= 7 t=5: Code (6, 7^5, 2), 6860 Zweierschnitt-Tripel, davon zu Z_p isotop: 0
+p=11 t=4: Code (5, 11^4, 2), 1210 Zweierschnitt-Tripel, davon zu Z_p isotop: 0
+p=11 t=5: Code (6, 11^5, 2), 26620 Zweierschnitt-Tripel, davon zu Z_p isotop: 0
+
+fertig
