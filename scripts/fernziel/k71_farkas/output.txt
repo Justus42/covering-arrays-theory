@@ -1,0 +1,716 @@
+# k71_farkas 2026-12-21T14:29:44Z, Commit a8a32f5
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads
+# HiGHS 1.16.1 | python-flint 0.9.0 | scipy 1.18.1 | numpy 2.5.3
+4-MOLS(9): nicht maximal 74, maximal 22, zusammen 96; davon einbettbar 27 (aus den Ebenen: 27)
+Kandidatenzahlen (benötigt 648): min 17010 max 23328 Summe 1770378 unter 648: 0
+species4.json: f234b1d5b0970bd3723c35d438cd4e675afb97ed19950c29629f0108798eebba (erwartet f234b1d5b0970bd3723c35d438cd4e675afb97ed19950c29629f0108798eebba)
+
+===== python3 build.py =====
+0 desarg:0:81-82-83/-0 Muster 12960 Kandidaten 18144 Einträge 362880
+1 desarg:0:81-82-83/-6 Muster 12960 Kandidaten 23328 Einträge 466560
+2 hall:0:0-9-18/-0 Muster 12960 Kandidaten 18480 Einträge 369600
+3 hall:0:0-9-18/-6 Muster 12960 Kandidaten 19728 Einträge 394560
+4 hall:0:0-9-27/-1 Muster 12960 Kandidaten 19360 Einträge 387200
+5 hall:0:0-9-27/-6 Muster 12960 Kandidaten 18736 Einträge 374720
+6 hall:90:81-82-83/-0 Muster 12960 Kandidaten 18144 Einträge 362880
+7 hall:90:81-82-84/-1 Muster 12960 Kandidaten 19440 Einträge 388800
+8 dualhall:0:0-9-18/-0 Muster 12960 Kandidaten 18704 Einträge 374080
+9 dualhall:0:0-9-18/-6 Muster 12960 Kandidaten 19680 Einträge 393600
+10 dualhall:0:0-9-27/-1 Muster 12960 Kandidaten 19008 Einträge 380160
+11 dualhall:81:0-1-2/-0 Muster 12960 Kandidaten 17928 Einträge 358560
+12 dualhall:81:0-1-2/-6 Muster 12960 Kandidaten 20736 Einträge 414720
+13 dualhall:81:0-1-3/-1 Muster 12960 Kandidaten 20160 Einträge 403200
+14 dualhall:81:0-1-3/-6 Muster 12960 Kandidaten 18504 Einträge 370080
+15 hughes:0:2-10-18/-0 Muster 12960 Kandidaten 18360 Einträge 367200
+16 hughes:0:2-10-35/-1 Muster 12960 Kandidaten 19476 Einträge 389520
+17 hughes:0:2-10-35/-3 Muster 12960 Kandidaten 18432 Einträge 368640
+18 hughes:0:2-10-35/-4 Muster 12960 Kandidaten 19872 Einträge 397440
+19 hughes:0:2-35-43/-2 Muster 12960 Kandidaten 18630 Einträge 372600
+20 hughes:0:2-35-43/-3 Muster 12960 Kandidaten 18630 Einträge 372600
+21 hughes:0:35-43-51/-3 Muster 12960 Kandidaten 17928 Einträge 358560
+22 hughes:0:35-43-59/-4 Muster 12960 Kandidaten 20160 Einträge 403200
+23 hughes:13:3-15-18/-0 Muster 12960 Kandidaten 18798 Einträge 375960
+24 hughes:13:3-15-18/-6 Muster 12960 Kandidaten 19332 Einträge 386640
+25 hughes:13:3-15-34/-1 Muster 12960 Kandidaten 19272 Einträge 385440
+26 hughes:13:3-15-34/-3 Muster 12960 Kandidaten 18570 Einträge 371400
+27 EWmax5:0/-0 Muster 12960 Kandidaten 18594 Einträge 371880
+28 EWmax5:0/-1 Muster 12960 Kandidaten 18468 Einträge 369360
+29 EWmax5:1/-0 Muster 12960 Kandidaten 18306 Einträge 366120
+30 EWmax5:2/-0 Muster 12960 Kandidaten 18144 Einträge 362880
+31 EWmax5:3/-0 Muster 12960 Kandidaten 18144 Einträge 362880
+32 EWmax5:4/-0 Muster 12960 Kandidaten 19440 Einträge 388800
+33 EWmax5:4/-2 Muster 12960 Kandidaten 18630 Einträge 372600
+34 EWmax5:4/-3 Muster 12960 Kandidaten 17766 Einträge 355320
+35 EWmax5:5/-2 Muster 12960 Kandidaten 17820 Einträge 356400
+36 EWmax5:5/-3 Muster 12960 Kandidaten 17388 Einträge 347760
+37 EWmax5:6/-2 Muster 12960 Kandidaten 17010 Einträge 340200
+38 EWmax5:8/-0 Muster 12960 Kandidaten 18216 Einträge 364320
+39 EWmax5:8/-2 Muster 12960 Kandidaten 18360 Einträge 367200
+40 EWmax5:9/-0 Muster 12960 Kandidaten 17802 Einträge 356040
+41 EWmax5:9/-2 Muster 12960 Kandidaten 18900 Einträge 378000
+42 EWmax5:10/-0 Muster 12960 Kandidaten 17784 Einträge 355680
+43 EWmax5:10/-2 Muster 12960 Kandidaten 19170 Einträge 383400
+44 EWmax5:11/-0 Muster 12960 Kandidaten 17514 Einträge 350280
+45 EWmax5:12/-0 Muster 12960 Kandidaten 17640 Einträge 352800
+46 EWmax5:13/-0 Muster 12960 Kandidaten 18900 Einträge 378000
+47 EWmax5:13/-3 Muster 12960 Kandidaten 17739 Einträge 354780
+48 EWmax5:14/-3 Muster 12960 Kandidaten 17550 Einträge 351000
+49 EWmax5:15/-3 Muster 12960 Kandidaten 18036 Einträge 360720
+50 EWmax5:16/-0 Muster 12960 Kandidaten 18630 Einträge 372600
+51 EWmax5:16/-3 Muster 12960 Kandidaten 17847 Einträge 356940
+52 EWmax5:17/-0 Muster 12960 Kandidaten 18900 Einträge 378000
+53 EWmax5:17/-3 Muster 12960 Kandidaten 17658 Einträge 353160
+54 EWmax5:18/-0 Muster 12960 Kandidaten 19092 Einträge 381840
+55 EWmax5:18/-3 Muster 12960 Kandidaten 17982 Einträge 359640
+56 EWmax5:19/-0 Muster 12960 Kandidaten 19284 Einträge 385680
+57 EWmax5:19/-3 Muster 12960 Kandidaten 18306 Einträge 366120
+58 EWmax5:20/-0 Muster 12960 Kandidaten 18117 Einträge 362340
+59 EWmax5:21/-0 Muster 12960 Kandidaten 17982 Einträge 359640
+60 EWmax5:22/-0 Muster 12960 Kandidaten 18171 Einträge 363420
+61 EWmax5:23/-0 Muster 12960 Kandidaten 18408 Einträge 368160
+62 EWmax5:24/-0 Muster 12960 Kandidaten 18456 Einträge 369120
+63 EWmax5:25/-0 Muster 12960 Kandidaten 18474 Einträge 369480
+64 EWmax5:26/-3 Muster 12960 Kandidaten 17955 Einträge 359100
+65 EWmax5:27/-3 Muster 12960 Kandidaten 17739 Einträge 354780
+66 EWmax5:28/-3 Muster 12960 Kandidaten 17631 Einträge 352620
+67 EWmax5:29/-1 Muster 12960 Kandidaten 17694 Einträge 353880
+68 EWmax5:30/-1 Muster 12960 Kandidaten 17775 Einträge 355500
+69 EWmax5:31/-1 Muster 12960 Kandidaten 17667 Einträge 353340
+70 EWmax5:32/-1 Muster 12960 Kandidaten 17748 Einträge 354960
+71 EWmax5:33/-0 Muster 12960 Kandidaten 17703 Einträge 354060
+72 EWmax5:34/-0 Muster 12960 Kandidaten 17784 Einträge 355680
+73 EWmax5:35/-0 Muster 12960 Kandidaten 18594 Einträge 371880
+74 EWmax4:0 Muster 12960 Kandidaten 19224 Einträge 384480
+75 EWmax4:1 Muster 12960 Kandidaten 19752 Einträge 395040
+76 EWmax4:2 Muster 12960 Kandidaten 17892 Einträge 357840
+77 EWmax4:3 Muster 12960 Kandidaten 18018 Einträge 360360
+78 EWmax4:4 Muster 12960 Kandidaten 17892 Einträge 357840
+79 EWmax4:5 Muster 12960 Kandidaten 17640 Einträge 352800
+80 EWmax4:6 Muster 12960 Kandidaten 17640 Einträge 352800
+81 EWmax4:7 Muster 12960 Kandidaten 17514 Einträge 350280
+82 EWmax4:8 Muster 12960 Kandidaten 18144 Einträge 362880
+83 EWmax4:9 Muster 12960 Kandidaten 18144 Einträge 362880
+84 EWmax4:10 Muster 12960 Kandidaten 18144 Einträge 362880
+85 EWmax4:11 Muster 12960 Kandidaten 18144 Einträge 362880
+86 EWmax4:12 Muster 12960 Kandidaten 17934 Einträge 358680
+87 EWmax4:13 Muster 12960 Kandidaten 17976 Einträge 359520
+88 EWmax4:14 Muster 12960 Kandidaten 17724 Einträge 354480
+89 EWmax4:15 Muster 12960 Kandidaten 17808 Einträge 356160
+90 EWmax4:16 Muster 12960 Kandidaten 17864 Einträge 357280
+91 EWmax4:17 Muster 12960 Kandidaten 17920 Einträge 358400
+92 EWmax4:18 Muster 12960 Kandidaten 17794 Einträge 355880
+93 EWmax4:19 Muster 12960 Kandidaten 18900 Einträge 378000
+94 EWmax4:20 Muster 12960 Kandidaten 18720 Einträge 374400
+95 EWmax4:21 Muster 12960 Kandidaten 19132 Einträge 382640
+[Dauer 25.119202137 s]
+
+===== python3 orbit.py 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 =====
+0 4 4 5184
+1 3 2 31104
+2 395 291 48
+3 86 55 288
+4 306 234 64
+5 401 290 48
+6 8 8 2592
+7 6 7 3888
+8 592 432 32
+9 63 45 384
+10 405 291 48
+11 45 38 432
+12 16 9 2592
+13 36 34 576
+14 48 38 432
+15 176 134 108
+16 273 198 72
+17 261 190 72
+18 160 104 144
+19 66 55 324
+20 522 372 36
+21 45 38 432
+22 70 62 288
+23 3154 2200 6
+24 582 380 36
+25 2418 1692 8
+26 3113 2202 6
+27 526 380 36
+28 1026 720 18
+29 176 134 108
+30 172 128 108
+31 172 128 108
+32 120 84 162
+33 62 50 324
+34 169 128 108
+35 59 50 324
+36 166 128 108
+37 5 5 5832
+38 260 192 72
+39 177 135 108
+40 501 372 36
+41 350 246 54
+42 253 192 72
+43 184 135 108
+44 494 372 36
+45 490 360 36
+46 356 258 54
+47 335 256 54
+48 169 134 108
+49 174 134 108
+50 121 95 162
+51 338 256 54
+52 182 135 108
+53 170 134 108
+54 1604 1104 12
+55 1509 1104 12
+56 1619 1104 12
+57 1537 1104 12
+58 342 256 54
+59 173 134 108
+60 343 256 54
+61 1545 1104 12
+62 1549 1104 12
+63 1559 1119 12
+64 339 255 54
+65 992 732 18
+66 334 255 54
+67 498 372 36
+68 994 732 18
+69 988 732 18
+70 500 372 36
+71 990 732 18
+72 127 96 144
+73 3117 2202 6
+74 361 255 54
+75 823 612 24
+76 994 720 18
+77 1001 720 18
+78 994 720 18
+79 980 720 18
+80 251 190 72
+81 251 190 72
+82 255 198 72
+83 257 190 72
+84 255 198 72
+85 257 190 72
+86 2989 2160 6
+87 2996 2160 6
+88 2954 2160 6
+89 2968 2160 6
+90 4466 3240 4
+91 2240 1656 8
+92 2237 1638 8
+93 537 380 36
+94 264 190 72
+95 2400 1692 8
+[Dauer 32.031720955 s]
+
+===== python3 olp.py simplex 1 0 37 7 6 12 13 11 14 21 9 33 35 19 3 22 32 50 72 18 30 31 34 36 15 29 48 49 53 59 39 43 52 17 80 81 83 85 94 38 42 16 82 84 4 41 64 66 74 47 51 58 60 46 5 10 2 45 20 40 44 67 70 24 27 93 8 75 28 76 77 78 79 65 68 69 71 54 55 56 57 61 62 63 92 91 25 95 86 87 88 89 23 26 73 90 =====
+{"i": 1, "grp": "31104", "rows": 2, "cols": 3, "nnz": 6, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 0}
+{"i": 0, "grp": "5184", "rows": 4, "cols": 4, "nnz": 16, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 0}
+{"i": 37, "grp": "5832", "rows": 5, "cols": 5, "nnz": 21, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 3}
+{"i": 7, "grp": "3888", "rows": 7, "cols": 6, "nnz": 37, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 1}
+{"i": 6, "grp": "2592", "rows": 8, "cols": 8, "nnz": 61, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 3}
+{"i": 12, "grp": "2592", "rows": 9, "cols": 16, "nnz": 84, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 8}
+{"i": 13, "grp": "576", "rows": 34, "cols": 36, "nnz": 512, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 25}
+{"i": 11, "grp": "432", "rows": 38, "cols": 45, "nnz": 660, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 30}
+{"i": 14, "grp": "432", "rows": 38, "cols": 48, "nnz": 691, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 30}
+{"i": 21, "grp": "432", "rows": 38, "cols": 45, "nnz": 631, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 33}
+{"i": 9, "grp": "384", "rows": 45, "cols": 63, "nnz": 807, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 42}
+{"i": 33, "grp": "324", "rows": 50, "cols": 62, "nnz": 957, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 49}
+{"i": 35, "grp": "324", "rows": 50, "cols": 59, "nnz": 901, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 45}
+{"i": 19, "grp": "324", "rows": 55, "cols": 66, "nnz": 953, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 57}
+{"i": 3, "grp": "288", "rows": 55, "cols": 86, "nnz": 1106, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 60}
+{"i": 22, "grp": "288", "rows": 62, "cols": 70, "nnz": 1142, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 58}
+{"i": 32, "grp": "162", "rows": 84, "cols": 120, "nnz": 2180, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 106}
+{"i": 50, "grp": "162", "rows": 95, "cols": 121, "nnz": 2039, "solver": "simplex", "status": "Optimal", "sec": 0.0, "iters": 105}
+{"i": 72, "grp": "144", "rows": 96, "cols": 127, "nnz": 2265, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 115}
+{"i": 18, "grp": "144", "rows": 104, "cols": 160, "nnz": 2480, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 119}
+{"i": 30, "grp": "108", "rows": 128, "cols": 172, "nnz": 3208, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 135}
+{"i": 31, "grp": "108", "rows": 128, "cols": 172, "nnz": 3209, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 137}
+{"i": 34, "grp": "108", "rows": 128, "cols": 169, "nnz": 3168, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 131}
+{"i": 36, "grp": "108", "rows": 128, "cols": 166, "nnz": 3091, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 132}
+{"i": 15, "grp": "108", "rows": 134, "cols": 176, "nnz": 3151, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 146}
+{"i": 29, "grp": "108", "rows": 134, "cols": 176, "nnz": 3111, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 164}
+{"i": 48, "grp": "108", "rows": 134, "cols": 169, "nnz": 3006, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 154}
+{"i": 49, "grp": "108", "rows": 134, "cols": 174, "nnz": 3095, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 160}
+{"i": 53, "grp": "108", "rows": 134, "cols": 170, "nnz": 3023, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 152}
+{"i": 59, "grp": "108", "rows": 134, "cols": 173, "nnz": 3105, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 157}
+{"i": 39, "grp": "108", "rows": 135, "cols": 177, "nnz": 3090, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 142}
+{"i": 43, "grp": "108", "rows": 135, "cols": 184, "nnz": 3235, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 143}
+{"i": 52, "grp": "108", "rows": 135, "cols": 182, "nnz": 3196, "solver": "simplex", "status": "Optimal", "sec": 0.01, "iters": 150}
+{"i": 17, "grp": "72", "rows": 190, "cols": 261, "nnz": 4871, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 243}
+{"i": 80, "grp": "72", "rows": 190, "cols": 251, "nnz": 4670, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 213}
+{"i": 81, "grp": "72", "rows": 190, "cols": 251, "nnz": 4586, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 215}
+{"i": 83, "grp": "72", "rows": 190, "cols": 257, "nnz": 4784, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 238}
+{"i": 85, "grp": "72", "rows": 190, "cols": 257, "nnz": 4800, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 252}
+{"i": 94, "grp": "72", "rows": 190, "cols": 264, "nnz": 4939, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 238}
+{"i": 38, "grp": "72", "rows": 192, "cols": 260, "nnz": 4839, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 229}
+{"i": 42, "grp": "72", "rows": 192, "cols": 253, "nnz": 4729, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 240}
+{"i": 16, "grp": "72", "rows": 198, "cols": 273, "nnz": 5199, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 260}
+{"i": 82, "grp": "72", "rows": 198, "cols": 255, "nnz": 4828, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 215}
+{"i": 84, "grp": "72", "rows": 198, "cols": 255, "nnz": 4715, "solver": "simplex", "status": "Optimal", "sec": 0.02, "iters": 241}
+{"i": 4, "grp": "64", "rows": 234, "cols": 306, "nnz": 5612, "solver": "simplex", "status": "Optimal", "sec": 0.03, "iters": 284}
+{"i": 41, "grp": "54", "rows": 246, "cols": 350, "nnz": 6635, "solver": "simplex", "status": "Optimal", "sec": 0.04, "iters": 324}
+{"i": 64, "grp": "54", "rows": 255, "cols": 339, "nnz": 6460, "solver": "simplex", "status": "Optimal", "sec": 0.05, "iters": 327}
+{"i": 66, "grp": "54", "rows": 255, "cols": 334, "nnz": 6343, "solver": "simplex", "status": "Optimal", "sec": 0.05, "iters": 360}
+{"i": 74, "grp": "54", "rows": 255, "cols": 361, "nnz": 6872, "solver": "simplex", "status": "Optimal", "sec": 0.05, "iters": 351}
+{"i": 47, "grp": "54", "rows": 256, "cols": 335, "nnz": 6295, "solver": "simplex", "status": "Optimal", "sec": 0.04, "iters": 320}
+{"i": 51, "grp": "54", "rows": 256, "cols": 338, "nnz": 6339, "solver": "simplex", "status": "Optimal", "sec": 0.04, "iters": 327}
+{"i": 58, "grp": "54", "rows": 256, "cols": 342, "nnz": 6403, "solver": "simplex", "status": "Optimal", "sec": 0.05, "iters": 357}
+{"i": 60, "grp": "54", "rows": 256, "cols": 343, "nnz": 6441, "solver": "simplex", "status": "Optimal", "sec": 0.04, "iters": 359}
+{"i": 46, "grp": "54", "rows": 258, "cols": 356, "nnz": 6569, "solver": "simplex", "status": "Optimal", "sec": 0.04, "iters": 365}
+{"i": 5, "grp": "48", "rows": 290, "cols": 401, "nnz": 7469, "solver": "simplex", "status": "Optimal", "sec": 0.06, "iters": 423}
+{"i": 10, "grp": "48", "rows": 291, "cols": 405, "nnz": 7489, "solver": "simplex", "status": "Optimal", "sec": 0.06, "iters": 396}
+{"i": 2, "grp": "48", "rows": 291, "cols": 395, "nnz": 7298, "solver": "simplex", "status": "Optimal", "sec": 0.06, "iters": 383}
+{"i": 45, "grp": "36", "rows": 360, "cols": 490, "nnz": 9680, "solver": "simplex", "status": "Optimal", "sec": 0.12, "iters": 509}
+{"i": 20, "grp": "36", "rows": 372, "cols": 522, "nnz": 10160, "solver": "simplex", "status": "Optimal", "sec": 0.12, "iters": 508}
+{"i": 40, "grp": "36", "rows": 372, "cols": 501, "nnz": 9709, "solver": "simplex", "status": "Optimal", "sec": 0.12, "iters": 505}
+{"i": 44, "grp": "36", "rows": 372, "cols": 494, "nnz": 9558, "solver": "simplex", "status": "Optimal", "sec": 0.12, "iters": 499}
+{"i": 67, "grp": "36", "rows": 372, "cols": 498, "nnz": 9651, "solver": "simplex", "status": "Optimal", "sec": 0.14, "iters": 564}
+{"i": 70, "grp": "36", "rows": 372, "cols": 500, "nnz": 9691, "solver": "simplex", "status": "Optimal", "sec": 0.11, "iters": 520}
+{"i": 24, "grp": "36", "rows": 380, "cols": 582, "nnz": 10262, "solver": "simplex", "status": "Optimal", "sec": 0.12, "iters": 606}
+{"i": 27, "grp": "36", "rows": 380, "cols": 526, "nnz": 10056, "solver": "simplex", "status": "Optimal", "sec": 0.13, "iters": 555}
+{"i": 93, "grp": "36", "rows": 380, "cols": 537, "nnz": 10033, "solver": "simplex", "status": "Optimal", "sec": 0.13, "iters": 555}
+{"i": 8, "grp": "32", "rows": 432, "cols": 592, "nnz": 11275, "solver": "simplex", "status": "Optimal", "sec": 0.19, "iters": 676}
+{"i": 75, "grp": "24", "rows": 612, "cols": 823, "nnz": 15759, "solver": "simplex", "status": "Optimal", "sec": 0.39, "iters": 974}
+{"i": 28, "grp": "18", "rows": 720, "cols": 1026, "nnz": 20520, "solver": "simplex", "status": "Optimal", "sec": 1.01, "iters": 1250}
+{"i": 76, "grp": "18", "rows": 720, "cols": 994, "nnz": 19880, "solver": "simplex", "status": "Optimal", "sec": 0.79, "iters": 1077}
+{"i": 77, "grp": "18", "rows": 720, "cols": 1001, "nnz": 20020, "solver": "simplex", "status": "Optimal", "sec": 0.84, "iters": 1084}
+{"i": 78, "grp": "18", "rows": 720, "cols": 994, "nnz": 19880, "solver": "simplex", "status": "Optimal", "sec": 0.81, "iters": 1095}
+{"i": 79, "grp": "18", "rows": 720, "cols": 980, "nnz": 19600, "solver": "simplex", "status": "Optimal", "sec": 0.77, "iters": 1096}
+{"i": 65, "grp": "18", "rows": 732, "cols": 992, "nnz": 19530, "solver": "simplex", "status": "Optimal", "sec": 0.98, "iters": 1263}
+{"i": 68, "grp": "18", "rows": 732, "cols": 994, "nnz": 19578, "solver": "simplex", "status": "Optimal", "sec": 1.01, "iters": 1254}
+{"i": 69, "grp": "18", "rows": 732, "cols": 988, "nnz": 19453, "solver": "simplex", "status": "Optimal", "sec": 1.03, "iters": 1382}
+{"i": 71, "grp": "18", "rows": 732, "cols": 990, "nnz": 19496, "solver": "simplex", "status": "Optimal", "sec": 0.95, "iters": 1180}
+{"i": 54, "grp": "12", "rows": 1104, "cols": 1604, "nnz": 31528, "solver": "simplex", "status": "Optimal", "sec": 3.45, "iters": 2073}
+{"i": 55, "grp": "12", "rows": 1104, "cols": 1509, "nnz": 29668, "solver": "simplex", "status": "Optimal", "sec": 3.02, "iters": 1944}
+{"i": 56, "grp": "12", "rows": 1104, "cols": 1619, "nnz": 31847, "solver": "simplex", "status": "Optimal", "sec": 3.48, "iters": 2158}
+{"i": 57, "grp": "12", "rows": 1104, "cols": 1537, "nnz": 30175, "solver": "simplex", "status": "Optimal", "sec": 3.53, "iters": 2038}
+{"i": 61, "grp": "12", "rows": 1104, "cols": 1545, "nnz": 30388, "solver": "simplex", "status": "Optimal", "sec": 2.84, "iters": 1920}
+{"i": 62, "grp": "12", "rows": 1104, "cols": 1549, "nnz": 30433, "solver": "simplex", "status": "Optimal", "sec": 2.64, "iters": 1945}
+{"i": 63, "grp": "12", "rows": 1119, "cols": 1559, "nnz": 30211, "solver": "simplex", "status": "Optimal", "sec": 3.11, "iters": 2077}
+{"i": 92, "grp": "8", "rows": 1638, "cols": 2237, "nnz": 44121, "solver": "simplex", "status": "Optimal", "sec": 12.07, "iters": 3129}
+{"i": 91, "grp": "8", "rows": 1656, "cols": 2240, "nnz": 44010, "solver": "simplex", "status": "Optimal", "sec": 12.69, "iters": 3459}
+{"i": 25, "grp": "8", "rows": 1692, "cols": 2418, "nnz": 47265, "solver": "simplex", "status": "Optimal", "sec": 16.79, "iters": 3739}
+{"i": 95, "grp": "8", "rows": 1692, "cols": 2400, "nnz": 46892, "solver": "simplex", "status": "Optimal", "sec": 12.22, "iters": 3494}
+{"i": 86, "grp": "6", "rows": 2160, "cols": 2989, "nnz": 59780, "solver": "simplex", "status": "Optimal", "sec": 35.37, "iters": 4554}
+{"i": 87, "grp": "6", "rows": 2160, "cols": 2996, "nnz": 59920, "solver": "simplex", "status": "Optimal", "sec": 47.37, "iters": 4840}
+{"i": 88, "grp": "6", "rows": 2160, "cols": 2954, "nnz": 59080, "solver": "simplex", "status": "Optimal", "sec": 49.43, "iters": 4895}
+{"i": 89, "grp": "6", "rows": 2160, "cols": 2968, "nnz": 59360, "solver": "simplex", "status": "Optimal", "sec": 37.62, "iters": 4469}
+{"i": 23, "grp": "6", "rows": 2200, "cols": 3154, "nnz": 62143, "solver": "simplex", "status": "Optimal", "sec": 60.66, "iters": 5456}
+{"i": 26, "grp": "6", "rows": 2202, "cols": 3113, "nnz": 61206, "solver": "simplex", "status": "Optimal", "sec": 48.22, "iters": 5021}
+{"i": 73, "grp": "6", "rows": 2202, "cols": 3117, "nnz": 61297, "solver": "simplex", "status": "Optimal", "sec": 46.52, "iters": 5038}
+{"i": 90, "grp": "4", "rows": 3240, "cols": 4466, "nnz": 89204, "solver": "simplex", "status": "Optimal", "sec": 257.98, "iters": 8293}
+[Dauer 671.877814745 s]
+
+===== python3 exact.py 1 0 37 7 6 12 13 11 14 21 9 33 35 19 3 22 32 50 72 18 30 31 34 36 15 29 48 49 53 59 39 43 52 17 80 81 83 85 94 38 42 16 82 84 4 41 64 66 74 47 51 58 60 46 5 10 2 45 20 40 44 67 70 24 27 93 8 75 28 76 77 78 79 65 68 69 71 54 55 56 57 61 62 63 92 91 25 95 86 87 88 89 23 26 73 90 =====
+{"i": 1, "exact": "zul\u00e4ssig", "support_orbits": 1, "rank": 1, "maxden": 24, "sec": 0.0}
+{"i": 0, "exact": "zul\u00e4ssig", "support_orbits": 1, "rank": 1, "maxden": 8, "sec": 0.0}
+{"i": 37, "exact": "zul\u00e4ssig", "support_orbits": 2, "rank": 2, "maxden": 18, "sec": 0.0}
+{"i": 7, "exact": "zul\u00e4ssig", "support_orbits": 2, "rank": 2, "maxden": 9, "sec": 0.0}
+{"i": 6, "exact": "zul\u00e4ssig", "support_orbits": 3, "rank": 3, "maxden": 16, "sec": 0.0}
+{"i": 12, "exact": "zul\u00e4ssig", "support_orbits": 7, "rank": 7, "maxden": 30, "sec": 0.0}
+{"i": 13, "exact": "zul\u00e4ssig", "support_orbits": 21, "rank": 21, "maxden": 5584, "sec": 0.0}
+{"i": 11, "exact": "zul\u00e4ssig", "support_orbits": 25, "rank": 25, "maxden": 62712, "sec": 0.0}
+{"i": 14, "exact": "zul\u00e4ssig", "support_orbits": 25, "rank": 25, "maxden": 3630102, "sec": 0.0}
+{"i": 21, "exact": "zul\u00e4ssig", "support_orbits": 27, "rank": 27, "maxden": 326472, "sec": 0.0}
+{"i": 9, "exact": "zul\u00e4ssig", "support_orbits": 33, "rank": 33, "maxden": 6696296, "sec": 0.0}
+{"i": 33, "exact": "zul\u00e4ssig", "support_orbits": 35, "rank": 35, "maxden": 5679924, "sec": 0.0}
+{"i": 35, "exact": "zul\u00e4ssig", "support_orbits": 35, "rank": 35, "maxden": 15942972, "sec": 0.0}
+{"i": 19, "exact": "zul\u00e4ssig", "support_orbits": 40, "rank": 40, "maxden": 246979260, "sec": 0.0}
+{"i": 3, "exact": "zul\u00e4ssig", "support_orbits": 42, "rank": 42, "maxden": 443549220, "sec": 0.0}
+{"i": 22, "exact": "zul\u00e4ssig", "support_orbits": 42, "rank": 42, "maxden": 17392284, "sec": 0.0}
+{"i": 32, "exact": "zul\u00e4ssig", "support_orbits": 60, "rank": 60, "maxden": 359822514927, "sec": 0.0}
+{"i": 50, "exact": "zul\u00e4ssig", "support_orbits": 70, "rank": 70, "maxden": 70808309893014, "sec": 0.0}
+{"i": 72, "exact": "zul\u00e4ssig", "support_orbits": 71, "rank": 71, "maxden": 298133790010386, "sec": 0.0}
+{"i": 18, "exact": "zul\u00e4ssig", "support_orbits": 77, "rank": 77, "maxden": 6980975255212, "sec": 0.0}
+{"i": 30, "exact": "zul\u00e4ssig", "support_orbits": 94, "rank": 94, "maxden": 5193308973825500, "sec": 0.0}
+{"i": 31, "exact": "zul\u00e4ssig", "support_orbits": 94, "rank": 94, "maxden": 14130014415763274, "sec": 0.0}
+{"i": 34, "exact": "zul\u00e4ssig", "support_orbits": 94, "rank": 94, "maxden": 35315529988281302, "sec": 0.0}
+{"i": 36, "exact": "zul\u00e4ssig", "support_orbits": 94, "rank": 94, "maxden": 48060101038485022, "sec": 0.0}
+{"i": 15, "exact": "zul\u00e4ssig", "support_orbits": 97, "rank": 97, "maxden": 20214879318207624684, "sec": 0.0}
+{"i": 29, "exact": "zul\u00e4ssig", "support_orbits": 97, "rank": 97, "maxden": 7737959185013963412, "sec": 0.0}
+{"i": 48, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 54022859894785767594, "sec": 0.0}
+{"i": 49, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 29586528942552608901, "sec": 0.0}
+{"i": 53, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 75137302055590638750, "sec": 0.0}
+{"i": 59, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 209762252677622372970, "sec": 0.0}
+{"i": 39, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 98962804616561285136, "sec": 0.0}
+{"i": 43, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 196150455567769417830, "sec": 0.0}
+{"i": 52, "exact": "zul\u00e4ssig", "support_orbits": 99, "rank": 99, "maxden": 41759986547075273646, "sec": 0.0}
+{"i": 17, "exact": "zul\u00e4ssig", "support_orbits": 139, "rank": 139, "maxden": 30918721167124768615360037618, "sec": 0.0}
+{"i": 80, "exact": "zul\u00e4ssig", "support_orbits": 139, "rank": 139, "maxden": 35184908232144050716696265526, "sec": 0.0}
+{"i": 81, "exact": "zul\u00e4ssig", "support_orbits": 142, "rank": 142, "maxden": 501490599114144594407154892448, "sec": 0.0}
+{"i": 83, "exact": "zul\u00e4ssig", "support_orbits": 140, "rank": 140, "maxden": 635197376121788819611369016, "sec": 0.0}
+{"i": 85, "exact": "zul\u00e4ssig", "support_orbits": 139, "rank": 139, "maxden": 3125975189337045935615995700, "sec": 0.0}
+{"i": 94, "exact": "zul\u00e4ssig", "support_orbits": 139, "rank": 139, "maxden": 84614479305765324000705778226, "sec": 0.0}
+{"i": 38, "exact": "zul\u00e4ssig", "support_orbits": 142, "rank": 142, "maxden": 72211785122882906035298753488, "sec": 0.0}
+{"i": 42, "exact": "zul\u00e4ssig", "support_orbits": 142, "rank": 142, "maxden": 37569511900328171129096104914, "sec": 0.0}
+{"i": 16, "exact": "zul\u00e4ssig", "support_orbits": 141, "rank": 141, "maxden": 5061301906243485758178933630, "sec": 0.0}
+{"i": 82, "exact": "zul\u00e4ssig", "support_orbits": 144, "rank": 144, "maxden": 26753253786600723594944475258, "sec": 0.0}
+{"i": 84, "exact": "zul\u00e4ssig", "support_orbits": 147, "rank": 147, "maxden": 32565820573562398385898273916138, "sec": 0.0}
+{"i": 4, "exact": "zul\u00e4ssig", "support_orbits": 166, "rank": 166, "maxden": 1239696804460651819920578904693712, "sec": 0.0}
+{"i": 41, "exact": "zul\u00e4ssig", "support_orbits": 182, "rank": 182, "maxden": 20511596074787759010438260279940099831, "sec": 0.0}
+{"i": 64, "exact": "zul\u00e4ssig", "support_orbits": 194, "rank": 194, "maxden": 563354204906874109110016950263072057766462, "sec": 0.0}
+{"i": 66, "exact": "zul\u00e4ssig", "support_orbits": 194, "rank": 194, "maxden": 25030464866646589952675992032334358406252, "sec": 0.0}
+{"i": 74, "exact": "zul\u00e4ssig", "support_orbits": 193, "rank": 193, "maxden": 6380950977149699843677256529937915801344, "sec": 0.0}
+{"i": 47, "exact": "zul\u00e4ssig", "support_orbits": 195, "rank": 195, "maxden": 72820226497505006955499778458095954556050, "sec": 0.0}
+{"i": 51, "exact": "zul\u00e4ssig", "support_orbits": 195, "rank": 195, "maxden": 55998219873870693746628563447043818240700, "sec": 0.0}
+{"i": 58, "exact": "zul\u00e4ssig", "support_orbits": 193, "rank": 193, "maxden": 1071237501330004612346211215680548296166, "sec": 0.0}
+{"i": 60, "exact": "zul\u00e4ssig", "support_orbits": 191, "rank": 191, "maxden": 298467349930365861181325586057183320586, "sec": 0.0}
+{"i": 46, "exact": "zul\u00e4ssig", "support_orbits": 194, "rank": 194, "maxden": 722708191384698362249663276738508914814, "sec": 0.0}
+{"i": 5, "exact": "zul\u00e4ssig", "support_orbits": 212, "rank": 212, "maxden": 770031458828538624591790261321816158985680750, "sec": 0.1}
+{"i": 10, "exact": "zul\u00e4ssig", "support_orbits": 216, "rank": 216, "maxden": 1057255620991115890537242152501635135720187652, "sec": 0.1}
+{"i": 2, "exact": "zul\u00e4ssig", "support_orbits": 213, "rank": 213, "maxden": 3067872441040901034768234783674379398340924540, "sec": 0.1}
+{"i": 45, "exact": "zul\u00e4ssig", "support_orbits": 271, "rank": 271, "maxden": 4620545625444568393497504424415578141139113747230010437, "sec": 0.1}
+{"i": 20, "exact": "zul\u00e4ssig", "support_orbits": 278, "rank": 278, "maxden": 1394866276166288961845275283611963824824624127124107230352, "sec": 0.1}
+{"i": 40, "exact": "zul\u00e4ssig", "support_orbits": 279, "rank": 279, "maxden": 71393270325039239201330707538462598493600222750469415006, "sec": 0.1}
+{"i": 44, "exact": "zul\u00e4ssig", "support_orbits": 278, "rank": 278, "maxden": 11613142585675207905676839908235757742284002590238378940852, "sec": 0.1}
+{"i": 67, "exact": "zul\u00e4ssig", "support_orbits": 279, "rank": 279, "maxden": 171814049663841698420813726834862861139105892785958279508, "sec": 0.1}
+{"i": 70, "exact": "zul\u00e4ssig", "support_orbits": 279, "rank": 279, "maxden": 694909662366313177998781412561311550104628929207436758728, "sec": 0.1}
+{"i": 24, "exact": "zul\u00e4ssig", "support_orbits": 287, "rank": 287, "maxden": 31676114379008005448538950270083744267512224372856749066724, "sec": 0.1}
+{"i": 27, "exact": "zul\u00e4ssig", "support_orbits": 281, "rank": 281, "maxden": 205283925336535900337185222882294268232739024427182807174, "sec": 0.1}
+{"i": 93, "exact": "zul\u00e4ssig", "support_orbits": 284, "rank": 284, "maxden": 835100233198886565625464085292319365201973218881450490900940, "sec": 0.1}
+{"i": 8, "exact": "zul\u00e4ssig", "support_orbits": 317, "rank": 317, "maxden": 17504748773537813731057234529519029942979388697278618301354319652, "sec": 0.1}
+{"i": 75, "exact": "zul\u00e4ssig", "support_orbits": 442, "rank": 442, "maxden": 69332742038470694330712771311658097842434240026807574958140598119673163614571891584, "sec": 0.2}
+{"i": 28, "exact": "zul\u00e4ssig", "support_orbits": 539, "rank": 539, "maxden": 1284040474904776296172506171151624502211362472749154853596806198819243543995691137499950024052448684703232296705, "sec": 0.4}
+{"i": 76, "exact": "zul\u00e4ssig", "support_orbits": 537, "rank": 537, "maxden": 1628826216342413813756877004074010804925305267440709111786413880908940375840383307860973488458631858984818120, "sec": 0.4}
+{"i": 77, "exact": "zul\u00e4ssig", "support_orbits": 537, "rank": 537, "maxden": 3250100794634156670708708284999009125979577557187618980263693443357638834692765505418655155671253630128146372305, "sec": 0.4}
+{"i": 78, "exact": "zul\u00e4ssig", "support_orbits": 537, "rank": 537, "maxden": 21559065099178182735578102277013650810916433077455137710145571672562371903429301627417105539146084486679705662, "sec": 0.4}
+{"i": 79, "exact": "zul\u00e4ssig", "support_orbits": 537, "rank": 537, "maxden": 69297735077464595133522447870448376560380308143230828606177625327607436924774327118219837825654966758212678932, "sec": 0.4}
+{"i": 65, "exact": "zul\u00e4ssig", "support_orbits": 561, "rank": 561, "maxden": 19788325437790029303470287314895474641157721328750813472485822426693473207294866702242165657496887833310511547750231372, "sec": 0.4}
+{"i": 68, "exact": "zul\u00e4ssig", "support_orbits": 561, "rank": 561, "maxden": 2576840876698724053239766150661982913653499339926964188133208861283081314506954116766997077137006707368574489976935900, "sec": 0.4}
+{"i": 69, "exact": "zul\u00e4ssig", "support_orbits": 561, "rank": 561, "maxden": 560771007514949730102814718791613736058612073683001505025305697624943213760432104640150088993982786640865689871108281282, "sec": 0.4}
+{"i": 71, "exact": "zul\u00e4ssig", "support_orbits": 561, "rank": 561, "maxden": 15416243700421358503496137401205723418210153921449620136406192842607454946231341525601248588911205661114682709850242895828, "sec": 0.4}
+{"i": 54, "exact": "zul\u00e4ssig", "support_orbits": 819, "rank": 819, "maxden": 763565649608504313627414635196576070011609033062019404992913764928052525127829858787362924401615922701733758966272324744175059698377070040644426370679263215791360345280472, "sec": 1.1}
+{"i": 55, "exact": "zul\u00e4ssig", "support_orbits": 820, "rank": 820, "maxden": 1233773607315477989345577488505567794423959346206875406494335853276421132111154678033081245175461882390714103693591736339992269471595282917150194098675712718554788416668254, "sec": 1.1}
+{"i": 56, "exact": "zul\u00e4ssig", "support_orbits": 815, "rank": 815, "maxden": 2933297570295759860174338394392249994145964041777976091880890923594181592223558030669218494757242283217035107498647285369320431299960044058053480299841968138460776782695924, "sec": 1.1}
+{"i": 57, "exact": "zul\u00e4ssig", "support_orbits": 816, "rank": 816, "maxden": 513563161891027963195797378811302120602217984861477765798076552807884530837076118947703057851402969595780808340405528643792726951377496823806840563608201170433065491050370, "sec": 1.1}
+{"i": 61, "exact": "zul\u00e4ssig", "support_orbits": 820, "rank": 820, "maxden": 8559194567902504953550024653366413075737450563149442908536699353775710013706596787231807426738840090878874540961419744174985853129955279896167180180223008014788480300534, "sec": 1.1}
+{"i": 62, "exact": "zul\u00e4ssig", "support_orbits": 816, "rank": 816, "maxden": 74991823531243484546806541734990078177173592984291701475053136598831352680762256995537775708495407371236308266718483957677212171532431452730697564690067439577248941602166, "sec": 1.0}
+{"i": 63, "exact": "zul\u00e4ssig", "support_orbits": 830, "rank": 830, "maxden": 579665918415581581176523311528198123662405569117206711456535063564369826838133710702038039872735076238935495367189482748559904608555084667555310569001483818999925310662, "sec": 1.2}
+{"i": 92, "exact": "zul\u00e4ssig", "support_orbits": 1215, "rank": 1215, "maxden": 1416697537009820923384739564015603262062699329729568272484201596256030568444768552437348852536402952357459160268177930370244197970216310373938262454698074341528238947050893745055768320290757347733505091695807234748706395957319332869406429919781891372677444, "sec": 3.3}
+{"i": 91, "exact": "zul\u00e4ssig", "support_orbits": 1231, "rank": 1231, "maxden": 23367263803637185374706353785547066557201539681041009258949333392081331759263217177247741725606002932709918265637440476847573368681748705357341187151218271831208932360963971779901843140172456420884863512318229793326641481036625824549434237081170646705900343626, "sec": 3.8}
+{"i": 25, "exact": "zul\u00e4ssig", "support_orbits": 1249, "rank": 1249, "maxden": 43478780319176626749370513828768748265344993157307786640850267047492075045289422197185746881643396732559509538411316496064785956253695165601020187961466141583745044606121450098154542667860016005116733621613004483953224737330762397059118171377829113308, "sec": 3.4}
+{"i": 95, "exact": "zul\u00e4ssig", "support_orbits": 1249, "rank": 1249, "maxden": 41844307692892976182922561533560766345530123768441424894832768178646801537971037675001186220028394803527403205696992491814359551638335893798684557910014935699862210741872349919731372157419171379046067951463106069453591147838700734187289956149589424220, "sec": 3.5}
+{"i": 86, "exact": "zul\u00e4ssig", "support_orbits": 1608, "rank": 1608, "maxden": 45352282713741073638740637702041423755379572049609526109380869306803225985142641386860386856343655707976021750345798677687853899714662194929662677380309577639836288178709538144054370460463857264206345148004447452131180258817248163021259345420758345908959714923451347468200959046518895123188347304405040309672912363928499825073283835660699, "sec": 7.8}
+{"i": 87, "exact": "zul\u00e4ssig", "support_orbits": 1608, "rank": 1608, "maxden": 7469575108779893480881403179017627077128439364559265493390769400200367303220294790953027909841805967613880763233471757281654461774163512265686679987594427802259972270802553922205271350137810559233232208805772342994934655520066287975236858048471469986740876331276231951969793689855993840642325325748914553367475538404892795757667110972853, "sec": 7.8}
+{"i": 88, "exact": "zul\u00e4ssig", "support_orbits": 1608, "rank": 1608, "maxden": 475890322482585904267466211353017655537417425640873850745571321466919526892884645992755071220154711532868145743789291397254436521773989701757281491412247171918695106727143772303638313350271791973757490791010482005264078637967254858773321901190716770390736805418269156334973676620368509908820556014178309723257844335533398019166930309996, "sec": 7.3}
+{"i": 89, "exact": "zul\u00e4ssig", "support_orbits": 1608, "rank": 1608, "maxden": 539577866299534046689123886744614921869217969154859294529538071395021738105930097062766164845035388083032569766646268424940794817655121488287345621736620203820286789415428361850375374381553955558492313863224118931965578642288928632262027878491133617788521929637261187203636293587867864854478857484192399661083967122013721560981202723123172, "sec": 7.1}
+{"i": 23, "exact": "zul\u00e4ssig", "support_orbits": 1635, "rank": 1635, "maxden": 1175787631926385004193100292223827420676742144267487516886077680768260841396150019318409265993221878785796046250386969474039668096854135651957908541522042066943031855450523576233144276099306844203916215491295580263702904717088780327009631092270469677607634920840935503790114233801978845032356337501546574689148120551856402027303588420, "sec": 7.2}
+{"i": 26, "exact": "zul\u00e4ssig", "support_orbits": 1637, "rank": 1637, "maxden": 440309128152228847512903787821133960885689217973359816454016603345072283093376101440432407592602668052609501411105789366480134865526419338688479584604319133375513017390702321988157043363934476521365996476497753556336988577956268182005393748409915332453173206769642801928503077196619134617855920302653446211130374971398344264783042878556214892, "sec": 7.0}
+{"i": 73, "exact": "zul\u00e4ssig", "support_orbits": 1637, "rank": 1637, "maxden": 21827509500927689269742794438812956976271517931127001351336840141810565344919374761312947122147155835843143048414593016486107926258740900936056849569116165776730312286194577812903368074150223957563816632366493071782226789224579837987733001037777165208005885997529027562385344383678288697641010773493753839820226648002986825376729939170474688, "sec": 7.4}
+{"i": 90, "exact": "zul\u00e4ssig", "support_orbits": 2401, "rank": 2401, "maxden": 6456293596355931766684722641081605283131105352896777077655374032552265014378633598038337195144824835521166644831408683627080694813942015207476569970359225861742141772900903965791503680677444893030597081946761536243951604736752979196654213110677132206374691630387071559157080518851258153651707825820534516116942365491941695056914924160924385554982730880870484775332529123391554643056599708031769986213185495051043660224331603453772478483459068051748360240562068989271638451033019223057136788462839147177, "sec": 21.3}
+[Dauer 101.267055500 s]
+
+===== python3 cert.py 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 =====
+0 desarg:0:81-82-83/-0 Träger 5184 Bytes 15712
+1 desarg:0:81-82-83/-6 Träger 15552 Bytes 42959
+2 hall:0:0-9-18/-0 Träger 10008 Bytes 59431
+3 hall:0:0-9-18/-6 Träger 10872 Bytes 43851
+4 hall:0:0-9-27/-1 Träger 10464 Bytes 52312
+5 hall:0:0-9-27/-6 Träger 9856 Bytes 59337
+6 hall:90:81-82-83/-0 Träger 7776 Bytes 28709
+7 hall:90:81-82-84/-1 Träger 5832 Bytes 20184
+8 dualhall:0:0-9-18/-0 Träger 10016 Bytes 70426
+9 dualhall:0:0-9-18/-6 Träger 10848 Bytes 41283
+10 dualhall:0:0-9-27/-1 Träger 10128 Bytes 60821
+11 dualhall:81:0-1-2/-0 Träger 10152 Bytes 39423
+12 dualhall:81:0-1-2/-6 Träger 9072 Bytes 32570
+13 dualhall:81:0-1-3/-1 Träger 11808 Bytes 41428
+14 dualhall:81:0-1-3/-6 Träger 9288 Bytes 37701
+15 hughes:0:2-10-18/-0 Träger 10098 Bytes 46945
+16 hughes:0:2-10-35/-1 Träger 10152 Bytes 51605
+17 hughes:0:2-10-35/-3 Träger 9972 Bytes 52356
+18 hughes:0:2-10-35/-4 Träger 9540 Bytes 43539
+19 hughes:0:2-35-43/-2 Träger 12366 Bytes 51246
+20 hughes:0:2-35-43/-3 Träger 9990 Bytes 66895
+21 hughes:0:35-43-51/-3 Träger 11016 Bytes 44057
+22 hughes:0:35-43-59/-4 Träger 12096 Bytes 47094
+23 hughes:13:3-15-18/-0 Träger 9773 Bytes 477994
+24 hughes:13:3-15-18/-6 Träger 9666 Bytes 63772
+25 hughes:13:3-15-34/-1 Träger 9964 Bytes 286725
+26 hughes:13:3-15-34/-3 Träger 9816 Bytes 463605
+27 EWmax5:0/-0 Träger 10098 Bytes 60398
+28 EWmax5:0/-1 Träger 9702 Bytes 93037
+29 EWmax5:1/-0 Träger 10368 Bytes 48368
+30 EWmax5:2/-0 Träger 10098 Bytes 48954
+31 EWmax5:3/-0 Träger 10098 Bytes 49457
+32 EWmax5:4/-0 Träger 9720 Bytes 44018
+33 EWmax5:4/-2 Träger 10692 Bytes 43616
+34 EWmax5:4/-3 Träger 10044 Bytes 46802
+35 EWmax5:5/-2 Träger 10368 Bytes 41990
+36 EWmax5:5/-3 Träger 9990 Bytes 46666
+37 EWmax5:6/-2 Träger 11664 Bytes 35227
+38 EWmax5:8/-0 Träger 10224 Bytes 52279
+39 EWmax5:8/-2 Träger 10260 Bytes 47751
+40 EWmax5:9/-0 Träger 10008 Bytes 63436
+41 EWmax5:9/-2 Träger 9828 Bytes 53165
+42 EWmax5:10/-0 Träger 10224 Bytes 52059
+43 EWmax5:10/-2 Träger 10206 Bytes 48046
+44 EWmax5:11/-0 Träger 9972 Bytes 64052
+45 EWmax5:12/-0 Träger 9756 Bytes 63582
+46 EWmax5:13/-0 Träger 10476 Bytes 57214
+47 EWmax5:13/-3 Träger 10314 Bytes 57472
+48 EWmax5:14/-3 Träger 10368 Bytes 47763
+49 EWmax5:15/-3 Träger 10260 Bytes 47400
+50 EWmax5:16/-0 Träger 11097 Bytes 48210
+51 EWmax5:16/-3 Träger 10314 Bytes 58010
+52 EWmax5:17/-0 Träger 10314 Bytes 48207
+53 EWmax5:17/-3 Träger 10314 Bytes 47677
+54 EWmax5:18/-0 Träger 9816 Bytes 184671
+55 EWmax5:18/-3 Träger 9816 Bytes 143688
+56 EWmax5:19/-0 Träger 9774 Bytes 180174
+57 EWmax5:19/-3 Träger 9792 Bytes 172265
+58 EWmax5:20/-0 Träger 10206 Bytes 58052
+59 EWmax5:21/-0 Träger 10368 Bytes 50263
+60 EWmax5:22/-0 Träger 10071 Bytes 58046
+61 EWmax5:23/-0 Träger 9840 Bytes 154341
+62 EWmax5:24/-0 Träger 9792 Bytes 151407
+63 EWmax5:25/-0 Träger 9858 Bytes 157376
+64 EWmax5:26/-3 Träger 10341 Bytes 57944
+65 EWmax5:27/-3 Träger 10089 Bytes 99526
+66 EWmax5:28/-3 Träger 10233 Bytes 57231
+67 EWmax5:29/-1 Träger 10008 Bytes 68631
+68 EWmax5:30/-1 Träger 10089 Bytes 103952
+69 EWmax5:31/-1 Träger 10089 Bytes 108112
+70 EWmax5:32/-1 Träger 10008 Bytes 65905
+71 EWmax5:33/-0 Träger 10089 Bytes 105700
+72 EWmax5:34/-0 Träger 10080 Bytes 46737
+73 EWmax5:35/-0 Träger 9813 Bytes 492420
+74 EWmax4:0 Träger 10287 Bytes 59663
+75 EWmax4:1 Träger 10608 Bytes 82562
+76 EWmax4:2 Träger 9666 Bytes 96366
+77 EWmax4:3 Träger 9666 Bytes 97665
+78 EWmax4:4 Träger 9666 Bytes 93566
+79 EWmax4:5 Träger 9666 Bytes 94157
+80 EWmax4:6 Träger 10008 Bytes 51074
+81 EWmax4:7 Träger 10188 Bytes 51409
+82 EWmax4:8 Träger 10368 Bytes 52404
+83 EWmax4:9 Träger 10080 Bytes 51777
+84 EWmax4:10 Träger 10584 Bytes 52837
+85 EWmax4:11 Träger 9972 Bytes 51115
+86 EWmax4:12 Träger 9648 Bytes 376419
+87 EWmax4:13 Träger 9648 Bytes 390105
+88 EWmax4:14 Träger 9648 Bytes 397921
+89 EWmax4:15 Träger 9648 Bytes 402910
+90 EWmax4:16 Träger 9604 Bytes 770239
+91 EWmax4:17 Träger 9848 Bytes 267400
+92 EWmax4:18 Träger 9716 Bytes 262065
+93 EWmax4:19 Träger 10053 Bytes 67277
+94 EWmax4:20 Träger 9972 Bytes 53167
+95 EWmax4:21 Träger 9948 Bytes 289581
+[Dauer 9.301772247 s]
+
+===== python3 verify.py 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71 72 73 74 75 76 77 78 79 80 81 82 83 84 85 86 87 88 89 90 91 92 93 94 95 =====
+0 desarg:0:81-82-83/-0: LP zulässig bestätigt (Träger 5184 Kandidaten, exakt)
+1 desarg:0:81-82-83/-6: LP zulässig bestätigt (Träger 15552 Kandidaten, exakt)
+2 hall:0:0-9-18/-0: LP zulässig bestätigt (Träger 10008 Kandidaten, exakt)
+3 hall:0:0-9-18/-6: LP zulässig bestätigt (Träger 10872 Kandidaten, exakt)
+4 hall:0:0-9-27/-1: LP zulässig bestätigt (Träger 10464 Kandidaten, exakt)
+5 hall:0:0-9-27/-6: LP zulässig bestätigt (Träger 9856 Kandidaten, exakt)
+6 hall:90:81-82-83/-0: LP zulässig bestätigt (Träger 7776 Kandidaten, exakt)
+7 hall:90:81-82-84/-1: LP zulässig bestätigt (Träger 5832 Kandidaten, exakt)
+8 dualhall:0:0-9-18/-0: LP zulässig bestätigt (Träger 10016 Kandidaten, exakt)
+9 dualhall:0:0-9-18/-6: LP zulässig bestätigt (Träger 10848 Kandidaten, exakt)
+10 dualhall:0:0-9-27/-1: LP zulässig bestätigt (Träger 10128 Kandidaten, exakt)
+11 dualhall:81:0-1-2/-0: LP zulässig bestätigt (Träger 10152 Kandidaten, exakt)
+12 dualhall:81:0-1-2/-6: LP zulässig bestätigt (Träger 9072 Kandidaten, exakt)
+13 dualhall:81:0-1-3/-1: LP zulässig bestätigt (Träger 11808 Kandidaten, exakt)
+14 dualhall:81:0-1-3/-6: LP zulässig bestätigt (Träger 9288 Kandidaten, exakt)
+15 hughes:0:2-10-18/-0: LP zulässig bestätigt (Träger 10098 Kandidaten, exakt)
+16 hughes:0:2-10-35/-1: LP zulässig bestätigt (Träger 10152 Kandidaten, exakt)
+17 hughes:0:2-10-35/-3: LP zulässig bestätigt (Träger 9972 Kandidaten, exakt)
+18 hughes:0:2-10-35/-4: LP zulässig bestätigt (Träger 9540 Kandidaten, exakt)
+19 hughes:0:2-35-43/-2: LP zulässig bestätigt (Träger 12366 Kandidaten, exakt)
+20 hughes:0:2-35-43/-3: LP zulässig bestätigt (Träger 9990 Kandidaten, exakt)
+21 hughes:0:35-43-51/-3: LP zulässig bestätigt (Träger 11016 Kandidaten, exakt)
+22 hughes:0:35-43-59/-4: LP zulässig bestätigt (Träger 12096 Kandidaten, exakt)
+23 hughes:13:3-15-18/-0: LP zulässig bestätigt (Träger 9773 Kandidaten, exakt)
+24 hughes:13:3-15-18/-6: LP zulässig bestätigt (Träger 9666 Kandidaten, exakt)
+25 hughes:13:3-15-34/-1: LP zulässig bestätigt (Träger 9964 Kandidaten, exakt)
+26 hughes:13:3-15-34/-3: LP zulässig bestätigt (Träger 9816 Kandidaten, exakt)
+27 EWmax5:0/-0: LP zulässig bestätigt (Träger 10098 Kandidaten, exakt)
+28 EWmax5:0/-1: LP zulässig bestätigt (Träger 9702 Kandidaten, exakt)
+29 EWmax5:1/-0: LP zulässig bestätigt (Träger 10368 Kandidaten, exakt)
+30 EWmax5:2/-0: LP zulässig bestätigt (Träger 10098 Kandidaten, exakt)
+31 EWmax5:3/-0: LP zulässig bestätigt (Träger 10098 Kandidaten, exakt)
+32 EWmax5:4/-0: LP zulässig bestätigt (Träger 9720 Kandidaten, exakt)
+33 EWmax5:4/-2: LP zulässig bestätigt (Träger 10692 Kandidaten, exakt)
+34 EWmax5:4/-3: LP zulässig bestätigt (Träger 10044 Kandidaten, exakt)
+35 EWmax5:5/-2: LP zulässig bestätigt (Träger 10368 Kandidaten, exakt)
+36 EWmax5:5/-3: LP zulässig bestätigt (Träger 9990 Kandidaten, exakt)
+37 EWmax5:6/-2: LP zulässig bestätigt (Träger 11664 Kandidaten, exakt)
+38 EWmax5:8/-0: LP zulässig bestätigt (Träger 10224 Kandidaten, exakt)
+39 EWmax5:8/-2: LP zulässig bestätigt (Träger 10260 Kandidaten, exakt)
+40 EWmax5:9/-0: LP zulässig bestätigt (Träger 10008 Kandidaten, exakt)
+41 EWmax5:9/-2: LP zulässig bestätigt (Träger 9828 Kandidaten, exakt)
+42 EWmax5:10/-0: LP zulässig bestätigt (Träger 10224 Kandidaten, exakt)
+43 EWmax5:10/-2: LP zulässig bestätigt (Träger 10206 Kandidaten, exakt)
+44 EWmax5:11/-0: LP zulässig bestätigt (Träger 9972 Kandidaten, exakt)
+45 EWmax5:12/-0: LP zulässig bestätigt (Träger 9756 Kandidaten, exakt)
+46 EWmax5:13/-0: LP zulässig bestätigt (Träger 10476 Kandidaten, exakt)
+47 EWmax5:13/-3: LP zulässig bestätigt (Träger 10314 Kandidaten, exakt)
+48 EWmax5:14/-3: LP zulässig bestätigt (Träger 10368 Kandidaten, exakt)
+49 EWmax5:15/-3: LP zulässig bestätigt (Träger 10260 Kandidaten, exakt)
+50 EWmax5:16/-0: LP zulässig bestätigt (Träger 11097 Kandidaten, exakt)
+51 EWmax5:16/-3: LP zulässig bestätigt (Träger 10314 Kandidaten, exakt)
+52 EWmax5:17/-0: LP zulässig bestätigt (Träger 10314 Kandidaten, exakt)
+53 EWmax5:17/-3: LP zulässig bestätigt (Träger 10314 Kandidaten, exakt)
+54 EWmax5:18/-0: LP zulässig bestätigt (Träger 9816 Kandidaten, exakt)
+55 EWmax5:18/-3: LP zulässig bestätigt (Träger 9816 Kandidaten, exakt)
+56 EWmax5:19/-0: LP zulässig bestätigt (Träger 9774 Kandidaten, exakt)
+57 EWmax5:19/-3: LP zulässig bestätigt (Träger 9792 Kandidaten, exakt)
+58 EWmax5:20/-0: LP zulässig bestätigt (Träger 10206 Kandidaten, exakt)
+59 EWmax5:21/-0: LP zulässig bestätigt (Träger 10368 Kandidaten, exakt)
+60 EWmax5:22/-0: LP zulässig bestätigt (Träger 10071 Kandidaten, exakt)
+61 EWmax5:23/-0: LP zulässig bestätigt (Träger 9840 Kandidaten, exakt)
+62 EWmax5:24/-0: LP zulässig bestätigt (Träger 9792 Kandidaten, exakt)
+63 EWmax5:25/-0: LP zulässig bestätigt (Träger 9858 Kandidaten, exakt)
+64 EWmax5:26/-3: LP zulässig bestätigt (Träger 10341 Kandidaten, exakt)
+65 EWmax5:27/-3: LP zulässig bestätigt (Träger 10089 Kandidaten, exakt)
+66 EWmax5:28/-3: LP zulässig bestätigt (Träger 10233 Kandidaten, exakt)
+67 EWmax5:29/-1: LP zulässig bestätigt (Träger 10008 Kandidaten, exakt)
+68 EWmax5:30/-1: LP zulässig bestätigt (Träger 10089 Kandidaten, exakt)
+69 EWmax5:31/-1: LP zulässig bestätigt (Träger 10089 Kandidaten, exakt)
+70 EWmax5:32/-1: LP zulässig bestätigt (Träger 10008 Kandidaten, exakt)
+71 EWmax5:33/-0: LP zulässig bestätigt (Träger 10089 Kandidaten, exakt)
+72 EWmax5:34/-0: LP zulässig bestätigt (Träger 10080 Kandidaten, exakt)
+73 EWmax5:35/-0: LP zulässig bestätigt (Träger 9813 Kandidaten, exakt)
+74 EWmax4:0: LP zulässig bestätigt (Träger 10287 Kandidaten, exakt)
+75 EWmax4:1: LP zulässig bestätigt (Träger 10608 Kandidaten, exakt)
+76 EWmax4:2: LP zulässig bestätigt (Träger 9666 Kandidaten, exakt)
+77 EWmax4:3: LP zulässig bestätigt (Träger 9666 Kandidaten, exakt)
+78 EWmax4:4: LP zulässig bestätigt (Träger 9666 Kandidaten, exakt)
+79 EWmax4:5: LP zulässig bestätigt (Träger 9666 Kandidaten, exakt)
+80 EWmax4:6: LP zulässig bestätigt (Träger 10008 Kandidaten, exakt)
+81 EWmax4:7: LP zulässig bestätigt (Träger 10188 Kandidaten, exakt)
+82 EWmax4:8: LP zulässig bestätigt (Träger 10368 Kandidaten, exakt)
+83 EWmax4:9: LP zulässig bestätigt (Träger 10080 Kandidaten, exakt)
+84 EWmax4:10: LP zulässig bestätigt (Träger 10584 Kandidaten, exakt)
+85 EWmax4:11: LP zulässig bestätigt (Träger 9972 Kandidaten, exakt)
+86 EWmax4:12: LP zulässig bestätigt (Träger 9648 Kandidaten, exakt)
+87 EWmax4:13: LP zulässig bestätigt (Träger 9648 Kandidaten, exakt)
+88 EWmax4:14: LP zulässig bestätigt (Träger 9648 Kandidaten, exakt)
+89 EWmax4:15: LP zulässig bestätigt (Träger 9648 Kandidaten, exakt)
+90 EWmax4:16: LP zulässig bestätigt (Träger 9604 Kandidaten, exakt)
+91 EWmax4:17: LP zulässig bestätigt (Träger 9848 Kandidaten, exakt)
+92 EWmax4:18: LP zulässig bestätigt (Träger 9716 Kandidaten, exakt)
+93 EWmax4:19: LP zulässig bestätigt (Träger 10053 Kandidaten, exakt)
+94 EWmax4:20: LP zulässig bestätigt (Träger 9972 Kandidaten, exakt)
+95 EWmax4:21: LP zulässig bestätigt (Träger 9948 Kandidaten, exakt)
+[Dauer 171.932765508 s]
+
+===== python3 table.py =====
+| # | Spezies | Lösungen (Kette) | Kandidaten | \|Aut(X)\| | Bahnen-LP (Muster × Kandidaten) | LP | Simplex s | Träger | Nenner (Stellen) | Zertifikat (Bytes, gz) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 0 | `desarg:0:81-82-83/-0` | ja | 18144 | 5184 | 4 × 4 | zulässig | 0.0 | 5184 | 1 | 15712 |
+| 1 | `desarg:0:81-82-83/-6` | ja | 23328 | 31104 | 2 × 3 | zulässig | 0.0 | 15552 | 2 | 42959 |
+| 2 | `hall:0:0-9-18/-0` | nein | 18480 | 48 | 291 × 395 | zulässig | 0.06 | 10008 | 46 | 59431 |
+| 3 | `hall:0:0-9-18/-6` | nein | 19728 | 288 | 55 × 86 | zulässig | 0.0 | 10872 | 9 | 43851 |
+| 4 | `hall:0:0-9-27/-1` | nein | 19360 | 64 | 234 × 306 | zulässig | 0.03 | 10464 | 34 | 52312 |
+| 5 | `hall:0:0-9-27/-6` | nein | 18736 | 48 | 290 × 401 | zulässig | 0.06 | 9856 | 45 | 59337 |
+| 6 | `hall:90:81-82-83/-0` | nein | 18144 | 2592 | 8 × 8 | zulässig | 0.0 | 7776 | 2 | 28709 |
+| 7 | `hall:90:81-82-84/-1` | ja | 19440 | 3888 | 7 × 6 | zulässig | 0.0 | 5832 | 1 | 20184 |
+| 8 | `dualhall:0:0-9-18/-0` | nein | 18704 | 32 | 432 × 592 | zulässig | 0.19 | 10016 | 65 | 70426 |
+| 9 | `dualhall:0:0-9-18/-6` | nein | 19680 | 384 | 45 × 63 | zulässig | 0.0 | 10848 | 7 | 41283 |
+| 10 | `dualhall:0:0-9-27/-1` | nein | 19008 | 48 | 291 × 405 | zulässig | 0.06 | 10128 | 46 | 60821 |
+| 11 | `dualhall:81:0-1-2/-0` | ja | 17928 | 432 | 38 × 45 | zulässig | 0.0 | 10152 | 5 | 39423 |
+| 12 | `dualhall:81:0-1-2/-6` | ja | 20736 | 2592 | 9 × 16 | zulässig | 0.0 | 9072 | 2 | 32570 |
+| 13 | `dualhall:81:0-1-3/-1` | ja | 20160 | 576 | 34 × 36 | zulässig | 0.0 | 11808 | 4 | 41428 |
+| 14 | `dualhall:81:0-1-3/-6` | ja | 18504 | 432 | 38 × 48 | zulässig | 0.0 | 9288 | 7 | 37701 |
+| 15 | `hughes:0:2-10-18/-0` | nein | 18360 | 108 | 134 × 176 | zulässig | 0.01 | 10098 | 20 | 46945 |
+| 16 | `hughes:0:2-10-35/-1` | nein | 19476 | 72 | 198 × 273 | zulässig | 0.02 | 10152 | 28 | 51605 |
+| 17 | `hughes:0:2-10-35/-3` | nein | 18432 | 72 | 190 × 261 | zulässig | 0.02 | 9972 | 29 | 52356 |
+| 18 | `hughes:0:2-10-35/-4` | nein | 19872 | 144 | 104 × 160 | zulässig | 0.01 | 9540 | 13 | 43539 |
+| 19 | `hughes:0:2-35-43/-2` | nein | 18630 | 324 | 55 × 66 | zulässig | 0.0 | 12366 | 9 | 51246 |
+| 20 | `hughes:0:2-35-43/-3` | nein | 18630 | 36 | 372 × 522 | zulässig | 0.12 | 9990 | 58 | 66895 |
+| 21 | `hughes:0:35-43-51/-3` | nein | 17928 | 432 | 38 × 45 | zulässig | 0.0 | 11016 | 6 | 44057 |
+| 22 | `hughes:0:35-43-59/-4` | nein | 20160 | 288 | 62 × 70 | zulässig | 0.0 | 12096 | 8 | 47094 |
+| 23 | `hughes:13:3-15-18/-0` | nein | 18798 | 6 | 2200 × 3154 | zulässig | 60.66 | 9773 | 334 | 477994 |
+| 24 | `hughes:13:3-15-18/-6` | nein | 19332 | 36 | 380 × 582 | zulässig | 0.12 | 9666 | 59 | 63772 |
+| 25 | `hughes:13:3-15-34/-1` | nein | 19272 | 8 | 1692 × 2418 | zulässig | 16.79 | 9964 | 251 | 286725 |
+| 26 | `hughes:13:3-15-34/-3` | nein | 18570 | 6 | 2202 × 3113 | zulässig | 48.22 | 9816 | 342 | 463605 |
+| 27 | `EWmax5:0/-0` | nein | 18594 | 36 | 380 × 526 | zulässig | 0.13 | 10098 | 57 | 60398 |
+| 28 | `EWmax5:0/-1` | nein | 18468 | 18 | 720 × 1026 | zulässig | 1.01 | 9702 | 112 | 93037 |
+| 29 | `EWmax5:1/-0` | nein | 18306 | 108 | 134 × 176 | zulässig | 0.01 | 10368 | 19 | 48368 |
+| 30 | `EWmax5:2/-0` | nein | 18144 | 108 | 128 × 172 | zulässig | 0.01 | 10098 | 16 | 48954 |
+| 31 | `EWmax5:3/-0` | nein | 18144 | 108 | 128 × 172 | zulässig | 0.01 | 10098 | 17 | 49457 |
+| 32 | `EWmax5:4/-0` | nein | 19440 | 162 | 84 × 120 | zulässig | 0.01 | 9720 | 12 | 44018 |
+| 33 | `EWmax5:4/-2` | nein | 18630 | 324 | 50 × 62 | zulässig | 0.0 | 10692 | 7 | 43616 |
+| 34 | `EWmax5:4/-3` | nein | 17766 | 108 | 128 × 169 | zulässig | 0.01 | 10044 | 17 | 46802 |
+| 35 | `EWmax5:5/-2` | nein | 17820 | 324 | 50 × 59 | zulässig | 0.0 | 10368 | 8 | 41990 |
+| 36 | `EWmax5:5/-3` | nein | 17388 | 108 | 128 × 166 | zulässig | 0.01 | 9990 | 17 | 46666 |
+| 37 | `EWmax5:6/-2` | ja | 17010 | 5832 | 5 × 5 | zulässig | 0.0 | 11664 | 2 | 35227 |
+| 38 | `EWmax5:8/-0` | nein | 18216 | 72 | 192 × 260 | zulässig | 0.02 | 10224 | 29 | 52279 |
+| 39 | `EWmax5:8/-2` | nein | 18360 | 108 | 135 × 177 | zulässig | 0.01 | 10260 | 20 | 47751 |
+| 40 | `EWmax5:9/-0` | nein | 17802 | 36 | 372 × 501 | zulässig | 0.12 | 10008 | 56 | 63436 |
+| 41 | `EWmax5:9/-2` | nein | 18900 | 54 | 246 × 350 | zulässig | 0.04 | 9828 | 38 | 53165 |
+| 42 | `EWmax5:10/-0` | nein | 17784 | 72 | 192 × 253 | zulässig | 0.02 | 10224 | 29 | 52059 |
+| 43 | `EWmax5:10/-2` | nein | 19170 | 108 | 135 × 184 | zulässig | 0.01 | 10206 | 21 | 48046 |
+| 44 | `EWmax5:11/-0` | nein | 17514 | 36 | 372 × 494 | zulässig | 0.12 | 9972 | 59 | 64052 |
+| 45 | `EWmax5:12/-0` | nein | 17640 | 36 | 360 × 490 | zulässig | 0.12 | 9756 | 55 | 63582 |
+| 46 | `EWmax5:13/-0` | nein | 18900 | 54 | 258 × 356 | zulässig | 0.04 | 10476 | 39 | 57214 |
+| 47 | `EWmax5:13/-3` | nein | 17739 | 54 | 256 × 335 | zulässig | 0.04 | 10314 | 41 | 57472 |
+| 48 | `EWmax5:14/-3` | nein | 17550 | 108 | 134 × 169 | zulässig | 0.01 | 10368 | 20 | 47763 |
+| 49 | `EWmax5:15/-3` | nein | 18036 | 108 | 134 × 174 | zulässig | 0.01 | 10260 | 20 | 47400 |
+| 50 | `EWmax5:16/-0` | nein | 18630 | 162 | 95 × 121 | zulässig | 0.0 | 11097 | 14 | 48210 |
+| 51 | `EWmax5:16/-3` | nein | 17847 | 54 | 256 × 338 | zulässig | 0.04 | 10314 | 41 | 58010 |
+| 52 | `EWmax5:17/-0` | nein | 18900 | 108 | 135 × 182 | zulässig | 0.01 | 10314 | 20 | 48207 |
+| 53 | `EWmax5:17/-3` | nein | 17658 | 108 | 134 × 170 | zulässig | 0.01 | 10314 | 20 | 47677 |
+| 54 | `EWmax5:18/-0` | nein | 19092 | 12 | 1104 × 1604 | zulässig | 3.45 | 9816 | 171 | 184671 |
+| 55 | `EWmax5:18/-3` | nein | 17982 | 12 | 1104 × 1509 | zulässig | 3.02 | 9816 | 172 | 143688 |
+| 56 | `EWmax5:19/-0` | nein | 19284 | 12 | 1104 × 1619 | zulässig | 3.48 | 9774 | 172 | 180174 |
+| 57 | `EWmax5:19/-3` | nein | 18306 | 12 | 1104 × 1537 | zulässig | 3.53 | 9792 | 171 | 172265 |
+| 58 | `EWmax5:20/-0` | nein | 18117 | 54 | 256 × 342 | zulässig | 0.05 | 10206 | 40 | 58052 |
+| 59 | `EWmax5:21/-0` | nein | 17982 | 108 | 134 × 173 | zulässig | 0.01 | 10368 | 21 | 50263 |
+| 60 | `EWmax5:22/-0` | nein | 18171 | 54 | 256 × 343 | zulässig | 0.04 | 10071 | 39 | 58046 |
+| 61 | `EWmax5:23/-0` | nein | 18408 | 12 | 1104 × 1545 | zulässig | 2.84 | 9840 | 169 | 154341 |
+| 62 | `EWmax5:24/-0` | nein | 18456 | 12 | 1104 × 1549 | zulässig | 2.64 | 9792 | 170 | 151407 |
+| 63 | `EWmax5:25/-0` | nein | 18474 | 12 | 1119 × 1559 | zulässig | 3.11 | 9858 | 168 | 157376 |
+| 64 | `EWmax5:26/-3` | nein | 17955 | 54 | 255 × 339 | zulässig | 0.05 | 10341 | 42 | 57944 |
+| 65 | `EWmax5:27/-3` | nein | 17739 | 18 | 732 × 992 | zulässig | 0.98 | 10089 | 119 | 99526 |
+| 66 | `EWmax5:28/-3` | nein | 17631 | 54 | 255 × 334 | zulässig | 0.05 | 10233 | 41 | 57231 |
+| 67 | `EWmax5:29/-1` | nein | 17694 | 36 | 372 × 498 | zulässig | 0.14 | 10008 | 57 | 68631 |
+| 68 | `EWmax5:30/-1` | nein | 17775 | 18 | 732 × 994 | zulässig | 1.01 | 10089 | 118 | 103952 |
+| 69 | `EWmax5:31/-1` | nein | 17667 | 18 | 732 × 988 | zulässig | 1.03 | 10089 | 120 | 108112 |
+| 70 | `EWmax5:32/-1` | nein | 17748 | 36 | 372 × 500 | zulässig | 0.11 | 10008 | 57 | 65905 |
+| 71 | `EWmax5:33/-0` | nein | 17703 | 18 | 732 × 990 | zulässig | 0.95 | 10089 | 122 | 105700 |
+| 72 | `EWmax5:34/-0` | nein | 17784 | 144 | 96 × 127 | zulässig | 0.01 | 10080 | 15 | 46737 |
+| 73 | `EWmax5:35/-0` | nein | 18594 | 6 | 2202 × 3117 | zulässig | 46.52 | 9813 | 341 | 492420 |
+| 74 | `EWmax4:0` | nein | 19224 | 54 | 255 × 361 | zulässig | 0.05 | 10287 | 40 | 59663 |
+| 75 | `EWmax4:1` | nein | 19752 | 24 | 612 × 823 | zulässig | 0.39 | 10608 | 83 | 82562 |
+| 76 | `EWmax4:2` | nein | 17892 | 18 | 720 × 994 | zulässig | 0.79 | 9666 | 109 | 96366 |
+| 77 | `EWmax4:3` | nein | 18018 | 18 | 720 × 1001 | zulässig | 0.84 | 9666 | 112 | 97665 |
+| 78 | `EWmax4:4` | nein | 17892 | 18 | 720 × 994 | zulässig | 0.81 | 9666 | 110 | 93566 |
+| 79 | `EWmax4:5` | nein | 17640 | 18 | 720 × 980 | zulässig | 0.77 | 9666 | 110 | 94157 |
+| 80 | `EWmax4:6` | nein | 17640 | 72 | 190 × 251 | zulässig | 0.02 | 10008 | 29 | 51074 |
+| 81 | `EWmax4:7` | nein | 17514 | 72 | 190 × 251 | zulässig | 0.02 | 10188 | 30 | 51409 |
+| 82 | `EWmax4:8` | nein | 18144 | 72 | 198 × 255 | zulässig | 0.02 | 10368 | 29 | 52404 |
+| 83 | `EWmax4:9` | nein | 18144 | 72 | 190 × 257 | zulässig | 0.02 | 10080 | 27 | 51777 |
+| 84 | `EWmax4:10` | nein | 18144 | 72 | 198 × 255 | zulässig | 0.02 | 10584 | 32 | 52837 |
+| 85 | `EWmax4:11` | nein | 18144 | 72 | 190 × 257 | zulässig | 0.02 | 9972 | 28 | 51115 |
+| 86 | `EWmax4:12` | nein | 17934 | 6 | 2160 × 2989 | zulässig | 35.37 | 9648 | 338 | 376419 |
+| 87 | `EWmax4:13` | nein | 17976 | 6 | 2160 × 2996 | zulässig | 47.37 | 9648 | 337 | 390105 |
+| 88 | `EWmax4:14` | nein | 17724 | 6 | 2160 × 2954 | zulässig | 49.43 | 9648 | 336 | 397921 |
+| 89 | `EWmax4:15` | nein | 17808 | 6 | 2160 × 2968 | zulässig | 37.62 | 9648 | 339 | 402910 |
+| 90 | `EWmax4:16` | nein | 17864 | 4 | 3240 × 4466 | zulässig | 257.98 | 9604 | 502 | 770239 |
+| 91 | `EWmax4:17` | nein | 17920 | 8 | 1656 × 2240 | zulässig | 12.69 | 9848 | 260 | 267400 |
+| 92 | `EWmax4:18` | nein | 17794 | 8 | 1638 × 2237 | zulässig | 12.07 | 9716 | 256 | 262065 |
+| 93 | `EWmax4:19` | nein | 18900 | 36 | 380 × 537 | zulässig | 0.13 | 10053 | 60 | 67277 |
+| 94 | `EWmax4:20` | nein | 18720 | 72 | 190 × 264 | zulässig | 0.02 | 9972 | 29 | 53167 |
+| 95 | `EWmax4:21` | nein | 19132 | 8 | 1692 × 2400 | zulässig | 12.22 | 9948 | 251 | 289581 |
+
+Spezies mit Lösungen: 8; LP zulässig (exakt): 96 von 96; Simplex zusammen 670 s
+[Dauer .258017784 s]
+
+===== python3 neg.py =====
+(a) Gewicht verdoppelt: abgelehnt (AssertionError: )
+(b) Eintrag gestrichen: abgelehnt (AssertionError: )
+(c) Wort aus X statt Kandidat: abgelehnt (AssertionError: kein Kandidat)
+Positiv: 95 EWmax4:21: LP zulässig bestätigt (Träger 9948 Kandidaten, exakt)
+[Dauer 11.504550050 s]
+
+===== python3 cuts.py 30 95 =====
+{"i": 95, "name": "EWmax4:21", "log": ["Runde 0: Träger 9948, verletzte Cliquen 12, max Gewicht 1.1252", "Runde 1: Träger 10052, verletzte Cliquen 11, max Gewicht 1.0662", "Runde 2: Träger 10096, verletzte Cliquen 14, max Gewicht 1.0968", "Runde 3: Träger 10128, verletzte Cliquen 10, max Gewicht 1.2390", "Runde 4: Träger 10164, verletzte Cliquen 8, max Gewicht 1.0262", "Runde 5: Träger 10176, verletzte Cliquen 6, max Gewicht 1.0443", "Runde 6: Träger 10172, verletzte Cliquen 5, max Gewicht 1.0140", "Runde 7: Träger 10184, verletzte Cliquen 5, max Gewicht 1.0042", "Runde 8: Träger 10200, verletzte Cliquen 5, max Gewicht 1.0448", "Runde 9: Träger 10220, verletzte Cliquen 2, max Gewicht 1.0017", "Runde 10: Träger 10220, verletzte Cliquen 1, max Gewicht 1.0006", "Runde 11: Träger 10236, verletzte Cliquen 1, max Gewicht 1.0005", "Runde 12: Träger 10220, verletzte Cliquen 1, max Gewicht 1.0006", "Runde 13: Träger 10228, verletzte Cliquen 1, max Gewicht 1.0003", "Runde 14: Träger 10228, verletzte Cliquen 1, max Gewicht 1.0004", "Runde 15: Träger 10236, verletzte Cliquen 1, max Gewicht 1.0002", "Runde 16: Träger 10228, verletzte Cliquen 1, max Gewicht 1.0005", "Runde 17: Träger 10236, verletzte Cliquen 1, max Gewicht 1.0003", "Runde 18: Träger 10236, verletzte Cliquen 1, max Gewicht 1.0003", "Runde 19: Träger 10244, verletzte Cliquen 1, max Gewicht 1.0002", "Runde 20: Träger 10220, verletzte Cliquen 0, max Gewicht 0.0000"], "sec": 100.3}
+[Dauer 100.594256682 s]
+
+# Gesamtdauer 1130 s
