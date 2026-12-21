@@ -1,0 +1,25 @@
+# Zusammenführung Volllauf p=11, K=4, o in (0, 2); Plan cab9c51adc5fa239…, N=4 Shards, netz.c d1772742912534e9…
+[2] Python, unabhängig: Transversalen 37851, Ursprung 3441, H_0-Bahnlängen [(3, 1), (6, 3), (30, 4), (60, 55)]; Einheiten o=0: 1215, o=2: 1097, gesamt 2312
+    Plan = unabhängig aufgezählte Einheitenmenge: ja
+[1] Shard 0: SHA256SUMS ok, netz.c/Plan gleich, Einheiten 536/536, Lösungen 0, Wanduhr 2848 s, Threads 4, Intel(R) Xeon(R) Processor @ 2.10GHz
+[1] Shard 1: SHA256SUMS ok, netz.c/Plan gleich, Einheiten 590/590, Lösungen 0, Wanduhr 2595 s, Threads 4, Intel(R) Xeon(R) Processor @ 2.10GHz
+[1] Shard 2: SHA256SUMS ok, netz.c/Plan gleich, Einheiten 632/632, Lösungen 0, Wanduhr 2762 s, Threads 4, Intel(R) Xeon(R) Processor @ 2.30GHz
+[1] Shard 3: SHA256SUMS ok, netz.c/Plan gleich, Einheiten 554/554, Lösungen 0, Wanduhr 3164 s, Threads 4, Intel(R) Xeon(R) Processor @ 2.30GHz
+[2] Abdeckung: alle 2312 Einheiten genau einmal
+[3] Summen je o (Knoten, Lösungen, CPU-s) und Plan-Schätzung:
+    o=0: Knoten 11771378816, Lösungen 0, CPU 31200 s, Schätzung 1.176e+10 (Verhältnis 1.001), 2.65 µs/Knoten
+    o=2: Knoten 5415724703, Lösungen 0, CPU 14127 s, Schätzung 5.409e+09 (Verhältnis 1.001), 2.61 µs/Knoten
+    gesamt: Knoten 17187103519, Lösungen 0, CPU 45327 s (12.6 CPU-h)
+[4] Lösungen o in {0, 2}: 0, sha256 (sortiert) e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+--- Volllauf o in {0, 2}: 0 Netze (mit Wiederholungen bis auf H) ---
+
+--- [5] Gesamtbild: o in {0, 2} (Volllauf) und o >= 3 (Teillauf): 56 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 56/56
+Isomorphieklassen: 2
+  Klasse 0: k=7 |Aut|=2420 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=46 Rang 56 Tripelrang ok True Hash=abdf27a6a8
+  Klasse 1: k=7 |Aut|=12100 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=10 Rang 56 Tripelrang ok True Hash=1ddc177e7d
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (7, True, 35, True): 2
+Nicht desarguessche Klassen (D1): 0; Klassen ohne Paarzwang: 0
+Ergebnis: Jedes 7-Netz der Ordnung 11 mit zyklischem Tripel ist desarguessch (Rechnung; ein Suchprogramm, Netze unabhängig geprüft; Vollständigkeit nach Satz §1 im Bericht P11_ZYKLISCH_7NETZ_OPUS.md).
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  loesungen_o0_2.txt
