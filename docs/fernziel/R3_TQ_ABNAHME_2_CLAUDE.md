@@ -1805,3 +1805,24 @@ Lieferung: [`R4_MDS_PRIM_FABLE.md`](R4_MDS_PRIM_FABLE.md), Kontrollcode unter [`
 - **Nötig:**
   - Gegenlese von Satz 1–5, bevorzugt Dot oder Gemini;
   - Literaturwache zu Satz 1/2 (Hebung für Primkörper, Linearität aus Dreierschnitten).
+
+## Nachtrag 142 – Literaturwache zu Nr. 330 und zur MDS-Vermutung für `q = 9` (ChatGPT), 21.12.2026
+
+Lieferung: [`LITERATURWACHE_330_DOT.md`](LITERATURWACHE_330_DOT.md), Upload, 13 Quellen. Kurzabnahme.
+
+- **`t = 7` unbeschränkt: keine Fundstelle.** Additiv, und damit auch linear, ist der Fall durch BGL Thm. 7.1 erledigt.
+- **Gesamtaussage „MDS-Vermutung für jedes Alphabet der Größe 9“: nicht gefunden.**
+  - Adriaensen–Ball (FFA 2023) nennen als verifizierten nichtlinearen Bereich ausdrücklich Alphabete bis zur Größe 8. Das stützt die Neuheit, ist aber keine wörtliche Aussage „`q = 9` offen“.
+  - Die Arbeiten von 2026 (Fan; Deng–Feng–Vasil'ev; Genkin) sind enger gefasst.
+- **Nichtlineare Zwischencodes:**
+  - `(7, 9³, 5)_9` ist bekannt (BGL, additiv-nichtlinear).
+  - `(8, 9⁴, 5)_9` und `(9, 9⁵, 5)_9` sind nicht gefunden. Nach BGL wären sie nicht additiv, das ist ein Neuheitskandidat.
+- **Steinke 2000 ist jetzt geklärt**, über Penttila–Van de Voorde, Satz 10 mit Verweis [25]. Eine Laguerre-Fastebene ungerader Ordnung `q ≥ 7` mit einem Punkt, dessen Ableitung sich desarguessch ergänzen lässt, vervollständigt sich eindeutig zur miquelschen Laguerre-Ebene.
+  - Das ist eine **bedingte** Aussage zu `(9, 9³, 7)_9`. Unsere unbedingte Eindeutigkeit und die Fälle `t = 5, 6, 7` deckt sie nicht ab.
+  - Der Vorbehalt aus den Nachträgen 135 und 139 ist damit weitgehend ausgeräumt. Das Original selbst ist weiter ungelesen.
+- **Für die Einreichung:** Die Formulierung aus §4 übernehmen, Titelvorschlag „Die MDS-Vermutung für ein Alphabet der Größe neun ohne Linearitätsannahme“.
+  - Neu beanspruchen: `t = 5, 6, 7` unbeschränkt.
+  - Als Zuschreibung führen: `t = 2, 3, 4, 8`, die Radien und `(7, 9³, 5)`.
+  - Bis zur unabhängigen Prüfung schreiben „das Programm liefert …“.
+  - Für die nichtadditiven Codes `(8, 9⁴, 5)` und `(9, 9⁵, 5)` Codewort-Zertifikate und Nichtäquivalenzbelege beilegen.
+- **Offen vor der Einreichung:** Geminis Gegenlese von Nr. 330 mit eigener Kette.
