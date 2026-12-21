@@ -221,6 +221,12 @@ Bei `q = 9` scheitert das Lemma in zwei Stufen:
 
 ## 5. Vermutungen (Vermutungen, nicht bewiesen)
 
+> **Korrektur (Abnahme Claude nach Hinweis Dot, 21.12.2026, [Nachtrag 154](R3_TQ_ABNAHME_2_CLAUDE.md)).** V1–V3 sind **in der allgemeinen Form unten widerlegt**, und zwar durch Gegenbeispiele bei `q = 49`:
+> - **V1, V2:** Man wertet die Polynome vom Grad `≤ 2` über `ℤ/49ℤ` an `0, …, 6` aus. Alle Vandermonde-Differenzen sind Einheiten, also entsteht ein `(7, 49³, 5)`-MDS-Code. Alle 3-Teilnetze seiner Zweierschnitte sind gruppenisotop, aber zu `ℤ/49ℤ`, nicht zu `(F_49, +)`. Der Code ist nicht `F_7`-additiv.
+> - **V3:** Man bildet das koordinatenweise Produkt zweier Kopien des 7er-4-Netzes aus §4.1. Beide haben je drei zyklische Tripel, aber das nichtzyklische Tripel liegt an verschiedenen Stellen. Im Produkt sind genau zwei 3-Teilnetze `≅ (F_7², +)`-isotop.
+>
+> Die Zählungen für `q = 9` (§2, Nr. 346) und Teil B (Nr. 347) sind davon nicht betroffen. V1/V2 bleiben als **gerechnete Aussagen für `q = 9`, `d ≥ 5`** stehen. Lemma §4.4 folgt direkt aus [Moorhouse, Satz 3.8](https://ericmoorhouse.org/pub/4nets.pdf#page=9).
+
 **V1 (Gruppen-Teilnetze sind elementar abelsch).** Sei `C` ein `(n, q^k, n−k+1)_q`-MDS-Code mit `k ≥ 3` und `d ≥ 5`. Dann ist jedes gruppenisotope 3-Teilnetz jedes Zweierschnitts isotop zu `(F_q, +)`.
 - *Datenbasis:*
   - `q = 9`: alle 30 Klassen mit `k ≥ 3`, 38,9 Mio. gruppenisotope Quadrate, kein `Z_9`.

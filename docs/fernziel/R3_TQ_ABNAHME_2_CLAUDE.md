@@ -2042,3 +2042,19 @@ Lieferung: [`LEMMA_Z_KUGELBLOCK_CHATGPT.md`](LEMMA_Z_KUGELBLOCK_CHATGPT.md). Pro
   - `r = q − p − 2` gilt nur für `q = p²`, für `q = 27` ist `r = 13`. Der Text sagt das richtig.
 - **Belegart:** C. Bis zu einer Gegenlese nicht in THEOREMS.
 - **Offene Frage (§4):** Bleiben neue Ankerpaare auf orthogonalen Querlinien überwiegend reine Umordnungen?
+
+## Nachtrag 154 – Korrektur zu Nachtrag 152: V1–V3 allgemein widerlegt (Hinweis Dot), 21.12.2026
+
+Dot hat Gegenbeispiele bei `q = 49` gemeldet. Der Hinweis wurde im Chat weitergereicht. Kurzabnahme.
+
+- **V1, V2:** Polynome vom Grad `≤ 2` über `ℤ/49ℤ`, ausgewertet an `0, …, 6`, ergeben einen `(7, 49³, 5)`-MDS-Code.
+  - Alle 3×3-Vandermonde-Minoren sind Einheiten (von Claude nachgerechnet).
+  - Die 3-Teilnetze sind `ℤ/49ℤ`-isotop, der Code ist nicht `F_7`-additiv.
+- **V3:** Das Produkt zweier 7er-4-Netze (§4.1) mit versetztem nichtzyklischem Tripel hat genau zwei 3-Teilnetze, die isotop zu `(F_7², +)` sind.
+  - Den Baustein der Ordnung 7 hat Dot geprüft.
+  - Das Argument trägt, weil ein Produkt von Quasigruppen genau dann gruppenisotop ist, wenn beide Faktoren es sind.
+- **Folgen:**
+  - In §5 des Berichts steht ein Korrekturkasten.
+  - V1–V3 sind **in allgemeiner Form widerlegt**. Gültig bleiben sie nur als gerechnete Aussagen für `q = 9`, `d ≥ 5` (Nr. 346).
+  - Nr. 346 und Nr. 347 bleiben unverändert B-r.
+  - Lemma §4.4 folgt direkt aus Moorhouse, Satz 3.8.
