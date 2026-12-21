@@ -1,0 +1,858 @@
+# mds_q9_rest Gesamtlauf 2026-12-21T02:05:46Z, Commit c96f8ed
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads; Nauty&Traces version 2.8081 (64 bits)
+# EW-Daten: 8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599  data/maxMOLS9.5.txt 0128ba744c2b6a9f48429baeba41d3b0ac1f03ee76cef0bbab7d4c83e197532e  data/maxMOLS9.4.txt 
+color.c: In function 'main':
+color.c:81:53: warning: argument 1 range [18446744071562067968, 18446744073709551615] exceeds maximum object size 9223372036854775807 [-Walloc-size-larger-than=]
+   81 |     adj = malloc(sizeof(int) * 2 * ne); int *fill = calloc(n, sizeof(int));
+      |                                                     ^~~~~~~~~~~~~~~~~~~~~~
+In file included from color.c:8:
+/usr/include/stdlib.h:675:14: note: in a call to allocation function 'calloc' declared here
+  675 | extern void *calloc (size_t __nmemb, size_t __size)
+      |              ^~~~~~
+
+===== python3 nets.py 9 1 =====
+q=9 m=1 Ebene desarg: |Aut|=84913920, Bahnen=1, Längen=[910]
+q=9 m=1 Ebene hall: |Aut|=311040, Bahnen=3, Längen=[10, 90, 810]
+q=9 m=1 Ebene dualhall: |Aut|=311040, Bahnen=3, Längen=[10, 90, 810]
+q=9 m=1 Ebene hughes: |Aut|=33696, Bahnen=4, Längen=[52, 78, 78, 702]
+q=9 m=1: 11 Bahnen, 11 paarweise nicht äquivalente Netz-Codes
+[Dauer .233873030 s]
+
+===== python3 nets.py 9 2 =====
+q=9 m=2 Ebene desarg: |Aut|=84913920, Bahnen=1, Längen=[4095]
+q=9 m=2 Ebene hall: |Aut|=311040, Bahnen=4, Längen=[5, 40, 810, 3240]
+q=9 m=2 Ebene dualhall: |Aut|=311040, Bahnen=4, Längen=[90, 360, 405, 3240]
+q=9 m=2 Ebene hughes: |Aut|=33696, Bahnen=6, Längen=[78, 78, 117, 312, 702, 2808]
+q=9 m=2: 15 Bahnen, 15 paarweise nicht äquivalente Netz-Codes
+[Dauer .325205689 s]
+
+===== python3 nets.py 9 3 =====
+q=9 m=3 Ebene desarg: |Aut|=84913920, Bahnen=1, Längen=[10920]
+q=9 m=3 Ebene hall: |Aut|=311040, Bahnen=5, Längen=[40, 80, 1080, 3240, 6480]
+q=9 m=3 Ebene dualhall: |Aut|=311040, Bahnen=5, Längen=[120, 360, 720, 3240, 6480]
+q=9 m=3 Ebene hughes: |Aut|=33696, Bahnen=9, Längen=[26, 52, 234, 312, 468, 468, 936, 2808, 5616]
+q=9 m=3: 20 Bahnen, 20 paarweise nicht äquivalente Netz-Codes
+[Dauer .629919726 s]
+
+===== python3 nets.py 9 4 =====
+q=9 m=4 Ebene desarg: |Aut|=84913920, Bahnen=2, Längen=[2730, 16380]
+q=9 m=4 Ebene hall: |Aut|=311040, Bahnen=7, Längen=[10, 80, 120, 1080, 4860, 6480, 6480]
+q=9 m=4 Ebene dualhall: |Aut|=311040, Bahnen=7, Längen=[120, 540, 720, 720, 810, 6480, 9720]
+q=9 m=4 Ebene hughes: |Aut|=33696, Bahnen=13, Längen=[13, 78, 104, 117, 234, 312, 468, 468, 936, 936, 4212, 5616, 5616]
+  Doppelt: hall l=90 M=(81, 82, 83, 90) isomorph zu desarg:0:(81, 82, 83, 90)
+  Doppelt: hughes l=0 M=(2, 10, 18, 83) isomorph zu dualhall:81:(0, 1, 2, 90)
+q=9 m=4: 29 Bahnen, 27 paarweise nicht äquivalente Netz-Codes
+[Dauer 1.052593167 s]
+
+===== python3 ew_mols.py =====
+data/maxMOLS9.5.txt 36 Mengen
+data/maxMOLS9.4.txt 22 Mengen
+[Dauer .028220204 s]
+
+===== python3 chain.py 7 2 color =====
+Stufe t=2: (6, 7^2, 5)_7: 1 Klassen
+ Schicht desarg:0:49-50:
+    Kandidaten: 588 (benötigt 294); cand: q=7 k=6 N=49 T=2 found=588 nodes=4173
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=5880 rows=588 solutions=2 nodes=589
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=11025 Lösungen=1 Knoten=311)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=11025 Lösungen=1 Knoten=313)
+Stufe t=3: (7, 7^3, 5)_7: 1 Klassen  [0.0 s]
+ Schicht t3c0:
+    Kandidaten: 2058 (benötigt 2058); cand: q=7 k=7 N=343 T=3 found=2058 nodes=14806
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=72030 rows=2058 solutions=1 nodes=2059
+    U: Partitionen (Färbung): 1 (color: n=2058 L=6 T=2 Kanten(mit Vielfachheit)=180075 Lösungen=1 Knoten=2067)
+Stufe t=4: (8, 7^4, 5)_7: 1 Klassen  [0.1 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 14406); cand: q=7 k=8 N=2401 T=4 found=0 nodes=60425
+Stufe t=5: (9, 7^5, 5)_7: 0 Klassen  [0.1 s]
+[Dauer .313938049 s]
+
+===== python3 chain.py 8 2 color =====
+Stufe t=2: (7, 8^2, 6)_8: 1 Klassen
+ Schicht desarg:0:64-65:
+    Kandidaten: 4480 (benötigt 448); cand: q=8 k=7 N=64 T=2 found=4480 nodes=17545
+    Vereinigungen U (exakte Überdeckungen): 10; dlx: cols=15680 rows=4480 solutions=10 nodes=4714
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=461)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=488)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=466)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=458)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=475)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=455)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=458)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=471)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=510)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=28224 Lösungen=1 Knoten=543)
+Stufe t=3: (8, 8^3, 6)_8: 2 Klassen  [0.3 s]
+ Schicht t3c0:
+    Kandidaten: 0 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=0 nodes=40009
+ Schicht t3c1:
+    Kandidaten: 3584 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=3584 nodes=43593
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=250880 rows=3584 solutions=1 nodes=3585
+    U: Partitionen (Färbung): 1 (color: n=3584 L=7 T=2 Kanten(mit Vielfachheit)=602112 Lösungen=1 Knoten=3594)
+Stufe t=4: (9, 8^4, 6)_8: 1 Klassen  [0.5 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 28672); cand: q=8 k=9 N=4096 T=4 found=0 nodes=234057
+Stufe t=5: (10, 8^5, 6)_8: 0 Klassen  [0.4 s]
+[Dauer 1.249807297 s]
+
+===== python3 chain.py 9 2 color =====
+Stufe t=2: (8, 9^2, 7)_9: 15 Klassen
+ Schicht desarg:0:81-82:
+    Kandidaten: 1296 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=1296 nodes=43507
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=36288 rows=1296 solutions=2 nodes=1297
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=63504 Lösungen=1 Knoten=660)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=63504 Lösungen=1 Knoten=666)
+ Schicht hall:0:0-9:
+    Kandidaten: 384 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=384 nodes=43859
+ Schicht hall:0:0-81:
+    Kandidaten: 408 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=408 nodes=43883
+ Schicht hall:90:81-82:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=40915
+ Schicht hall:90:81-90:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=40915
+ Schicht dualhall:0:0-9:
+    Kandidaten: 384 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=384 nodes=43587
+ Schicht dualhall:0:0-81:
+    Kandidaten: 192 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=192 nodes=43395
+ Schicht dualhall:81:0-1:
+    Kandidaten: 432 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=432 nodes=42571
+ Schicht dualhall:81:0-90:
+    Kandidaten: 1080 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=1080 nodes=43219
+    Vereinigungen U (exakte Überdeckungen): 0; dlx übersprungen: 4608 t-Muster ohne Kandidat
+ Schicht hughes:0:2-10:
+    Kandidaten: 324 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=324 nodes=43399
+ Schicht hughes:0:2-35:
+    Kandidaten: 270 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=270 nodes=43525
+ Schicht hughes:0:35-43:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=43399
+ Schicht hughes:0:35-59:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=43561
+ Schicht hughes:13:3-15:
+    Kandidaten: 192 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=192 nodes=43873
+ Schicht hughes:13:3-18:
+    Kandidaten: 84 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=84 nodes=43471
+Stufe t=3: (9, 9^3, 7)_9: 1 Klassen  [0.3 s]
+ Schicht t3c0:
+    Kandidaten: 5832 (benötigt 5832); cand: q=9 k=9 N=729 T=3 found=5832 nodes=129124
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=734832 rows=5832 solutions=1 nodes=5833
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1714608 Lösungen=1 Knoten=5847)
+Stufe t=4: (10, 9^4, 7)_9: 1 Klassen  [1.3 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 52488); cand: q=9 k=10 N=6561 T=4 found=0 nodes=584749
+Stufe t=5: (11, 9^5, 7)_9: 0 Klassen  [1.3 s]
+[Dauer 3.255415319 s]
+
+===== python3 chain.py 7 2 =====
+Stufe t=2: (6, 7^2, 5)_7: 1 Klassen
+ Schicht desarg:0:49-50:
+    Kandidaten: 588 (benötigt 294); cand: q=7 k=6 N=49 T=2 found=588 nodes=4173
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=5880 rows=588 solutions=2 nodes=589
+    U: 6 Teilschichten (dlx: cols=735 rows=294 solutions=6 nodes=323); Partitionen: 1 (dlx: cols=294 rows=6 solutions=1 nodes=7)
+    U: 6 Teilschichten (dlx: cols=735 rows=294 solutions=6 nodes=322); Partitionen: 1 (dlx: cols=294 rows=6 solutions=1 nodes=7)
+Stufe t=3: (7, 7^3, 5)_7: 1 Klassen  [0.0 s]
+ Schicht t3c0:
+    Kandidaten: 2058 (benötigt 2058); cand: q=7 k=7 N=343 T=3 found=2058 nodes=14806
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=72030 rows=2058 solutions=1 nodes=2059
+    U: 6 Teilschichten (dlx: cols=12005 rows=2058 solutions=6 nodes=2083); Partitionen: 1 (dlx: cols=2058 rows=6 solutions=1 nodes=7)
+Stufe t=4: (8, 7^4, 5)_7: 1 Klassen  [0.2 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 14406); cand: q=7 k=8 N=2401 T=4 found=0 nodes=60425
+Stufe t=5: (9, 7^5, 5)_7: 0 Klassen  [0.1 s]
+[Dauer .370503558 s]
+
+===== python3 chain.py 8 2 =====
+Stufe t=2: (7, 8^2, 6)_8: 1 Klassen
+ Schicht desarg:0:64-65:
+    Kandidaten: 4480 (benötigt 448); cand: q=8 k=7 N=64 T=2 found=4480 nodes=17545
+    Vereinigungen U (exakte Überdeckungen): 10; dlx: cols=15680 rows=4480 solutions=10 nodes=4714
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=477); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=477); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=483); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=479); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=476); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=484); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=478); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=476); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=477); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+    U: 7 Teilschichten (dlx: cols=1344 rows=448 solutions=7 nodes=475); Partitionen: 1 (dlx: cols=448 rows=7 solutions=1 nodes=8)
+Stufe t=3: (8, 8^3, 6)_8: 2 Klassen  [0.4 s]
+ Schicht t3c0:
+    Kandidaten: 0 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=0 nodes=40009
+ Schicht t3c1:
+    Kandidaten: 3584 (benötigt 3584); cand: q=8 k=8 N=512 T=3 found=3584 nodes=43593
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=250880 rows=3584 solutions=1 nodes=3585
+    U: 7 Teilschichten (dlx: cols=28672 rows=3584 solutions=7 nodes=3622); Partitionen: 1 (dlx: cols=3584 rows=7 solutions=1 nodes=8)
+Stufe t=4: (9, 8^4, 6)_8: 1 Klassen  [0.6 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 28672); cand: q=8 k=9 N=4096 T=4 found=0 nodes=234057
+Stufe t=5: (10, 8^5, 6)_8: 0 Klassen  [0.4 s]
+[Dauer 1.412266852 s]
+
+===== python3 chain.py 9 2 =====
+Stufe t=2: (8, 9^2, 7)_9: 15 Klassen
+ Schicht desarg:0:81-82:
+    Kandidaten: 1296 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=1296 nodes=43507
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=36288 rows=1296 solutions=2 nodes=1297
+    U: 8 Teilschichten (dlx: cols=2268 rows=648 solutions=8 nodes=686); Partitionen: 1 (dlx: cols=648 rows=8 solutions=1 nodes=9)
+    U: 8 Teilschichten (dlx: cols=2268 rows=648 solutions=8 nodes=688); Partitionen: 1 (dlx: cols=648 rows=8 solutions=1 nodes=9)
+ Schicht hall:0:0-9:
+    Kandidaten: 384 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=384 nodes=43859
+ Schicht hall:0:0-81:
+    Kandidaten: 408 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=408 nodes=43883
+ Schicht hall:90:81-82:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=40915
+ Schicht hall:90:81-90:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=40915
+ Schicht dualhall:0:0-9:
+    Kandidaten: 384 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=384 nodes=43587
+ Schicht dualhall:0:0-81:
+    Kandidaten: 192 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=192 nodes=43395
+ Schicht dualhall:81:0-1:
+    Kandidaten: 432 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=432 nodes=42571
+ Schicht dualhall:81:0-90:
+    Kandidaten: 1080 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=1080 nodes=43219
+    Vereinigungen U (exakte Überdeckungen): 0; dlx übersprungen: 4608 t-Muster ohne Kandidat
+ Schicht hughes:0:2-10:
+    Kandidaten: 324 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=324 nodes=43399
+ Schicht hughes:0:2-35:
+    Kandidaten: 270 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=270 nodes=43525
+ Schicht hughes:0:35-43:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=43399
+ Schicht hughes:0:35-59:
+    Kandidaten: 0 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=0 nodes=43561
+ Schicht hughes:13:3-15:
+    Kandidaten: 192 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=192 nodes=43873
+ Schicht hughes:13:3-18:
+    Kandidaten: 84 (benötigt 648); cand: q=9 k=8 N=81 T=2 found=84 nodes=43471
+Stufe t=3: (9, 9^3, 7)_9: 1 Klassen  [0.3 s]
+ Schicht t3c0:
+    Kandidaten: 5832 (benötigt 5832); cand: q=9 k=9 N=729 T=3 found=5832 nodes=129124
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=734832 rows=5832 solutions=1 nodes=5833
+    U: 8 Teilschichten (dlx: cols=61236 rows=5832 solutions=8 nodes=5874); Partitionen: 1 (dlx: cols=5832 rows=8 solutions=1 nodes=9)
+Stufe t=4: (10, 9^4, 7)_9: 1 Klassen  [1.6 s]
+ Schicht t4c0:
+    Kandidaten: 0 (benötigt 52488); cand: q=9 k=10 N=6561 T=4 found=0 nodes=584749
+Stufe t=5: (11, 9^5, 7)_9: 0 Klassen  [1.4 s]
+[Dauer 3.703471122 s]
+
+===== python3 analyze_chain.py 7 2 =====
+Stufe t=2 (6, 7^2, 5)_7: 1 Klassen, |Aut| = [3528]
+Stufe t=3 (7, 7^3, 5)_7: 1 Klassen, |Aut| = [86436]
+Stufe t=4 (8, 7^4, 5)_7: 1 Klassen, |Aut| = [4840416]
+Stufe t=5 (9, 7^5, 5)_7: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:49-50': 49}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:49-50': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c0': 56}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c0': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=7 m=2: Bahnformel gesamt BESTANDEN
+[Dauer .427444891 s]
+
+===== python3 analyze_chain.py 8 2 =====
+Stufe t=2 (7, 8^2, 6)_8: 1 Klassen, |Aut| = [18816]
+Stufe t=3 (8, 8^3, 6)_8: 2 Klassen, |Aut| = [602112, 150528]
+Stufe t=4 (9, 8^4, 6)_8: 1 Klassen, |Aut| = [43352064]
+Stufe t=5 (10, 8^5, 6)_8: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:64-65': 64}
+  Klasse t3c1: Verkürzungen je Vorgängerklasse {'desarg:0:64-65': 64}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:64-65': (10, '10')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c1': 72}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c1': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=8 m=2: Bahnformel gesamt BESTANDEN
+[Dauer .940143576 s]
+
+===== python3 analyze_chain.py 9 2 =====
+Stufe t=2 (8, 9^2, 7)_9: 15 Klassen, |Aut| = [62208, 20736, 7776, 3456, 864, 768, 432, 432, 384, 288, 108, 96, 96, 48, 12]
+Stufe t=3 (9, 9^3, 7)_9: 1 Klassen, |Aut| = [839808]
+Stufe t=4 (10, 9^4, 7)_9: 1 Klassen, |Aut| = [75582720]
+Stufe t=5 (11, 9^5, 7)_9: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:81-82': 81}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:81-82': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c0': 90}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c0': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=9 m=2: Bahnformel gesamt BESTANDEN
+[Dauer 1.277522375 s]
+
+===== python3 linear_check.py 7 2 =====
+t=3 (7, 7^3, 5)_7: 1 Klassen, davon linear 1 ['t3c0']; lineare Klassen insgesamt 1 (aus 20 Bögen), nicht in der Kette: 0
+t=4 (8, 7^4, 5)_7: 1 Klassen, davon linear 1 ['t4c0']; lineare Klassen insgesamt 1 (aus 20 Bögen), nicht in der Kette: 0
+[Dauer .740258009 s]
+
+===== python3 linear_check.py 8 2 =====
+t=3 (8, 8^3, 6)_8: 2 Klassen, davon linear 2 ['t3c0', 't3c1']; lineare Klassen insgesamt 2 (aus 150 Bögen), nicht in der Kette: 0
+t=4 (9, 8^4, 6)_8: 1 Klassen, davon linear 1 ['t4c0']; lineare Klassen insgesamt 1 (aus 30 Bögen), nicht in der Kette: 0
+[Dauer 2.894932798 s]
+
+===== python3 linear_check.py 9 2 =====
+t=3 (9, 9^3, 7)_9: 1 Klassen, davon linear 1 ['t3c0']; lineare Klassen insgesamt 1 (aus 42 Bögen), nicht in der Kette: 0
+t=4 (10, 9^4, 7)_9: 1 Klassen, davon linear 1 ['t4c0']; lineare Klassen insgesamt 1 (aus 42 Bögen), nicht in der Kette: 0
+[Dauer 4.750321698 s]
+
+===== python3 indep_rest.py 7 =====
+(a) geometrische Kandidatenzahlen je Netzspezies (Stufe 2 -> 3):
+    desarg:0:49-50: 588
+(b) [7,3,5] Kegelschnitt-ohne-Punkt in Stufe-3-Klassen [0] von 1; [8,4,5] Normkurve in Stufe-4-Klassen [0] von 1
+(c) Wörter mit <= 4 Übereinstimmungen zu allen Wörtern des Normkurven-Codes [8,4,5]: 0 von 2401 geprüften
+    Gegenprobe Stufe 3->4: Wörter mit <= 3 Übereinstimmungen zum [7,3,5]-Code: 6 von 2401 (je Nebenklasse; gesamt 6*343 = 2058, benötigt 2058)
+(d) desarg:0:49-50: 588 Kandidaten, Vereinigungen 2, markierte Codes 2 (chain.py: 2)
+[Dauer 1.312668699 s]
+
+===== python3 indep_rest.py 8 =====
+(a) geometrische Kandidatenzahlen je Netzspezies (Stufe 2 -> 3):
+    desarg:0:64-65: 4480
+(b) [8,3,6] Kegelschnitt-ohne-Punkt in Stufe-3-Klassen [1] von 2; [9,4,6] Normkurve in Stufe-4-Klassen [0] von 1
+(c) Wörter mit <= 4 Übereinstimmungen zu allen Wörtern des Normkurven-Codes [9,4,6]: 0 von 32768 geprüften
+    Gegenprobe Stufe 3->4: Wörter mit <= 3 Übereinstimmungen zum [8,3,6]-Code: 7 von 32768 (je Nebenklasse; gesamt 7*512 = 3584, benötigt 3584)
+(d) desarg:0:64-65: 4480 Kandidaten, Vereinigungen 10, markierte Codes 10 (chain.py: 10)
+[Dauer 14.365125969 s]
+
+===== python3 indep_rest.py 9 =====
+(a) geometrische Kandidatenzahlen je Netzspezies (Stufe 2 -> 3):
+    desarg:0:81-82: 1296
+    hall:0:0-9: 384
+    hall:0:0-81: 408
+    hall:90:81-82: 0
+    hall:90:81-90: 0
+    dualhall:0:0-9: 384
+    dualhall:0:0-81: 192
+    dualhall:81:0-1: 432
+    dualhall:81:0-90: 1080
+    hughes:0:2-10: 324
+    hughes:0:2-35: 270
+    hughes:0:35-43: 0
+    hughes:0:35-59: 0
+    hughes:13:3-15: 192
+    hughes:13:3-18: 84
+(b) [9,3,7] Kegelschnitt-ohne-Punkt in Stufe-3-Klassen [0] von 1; [10,4,7] Normkurve in Stufe-4-Klassen [0] von 1
+(c) Wörter mit <= 4 Übereinstimmungen zu allen Wörtern des Normkurven-Codes [10,4,7]: 0 von 531441 geprüften
+    Gegenprobe Stufe 3->4: Wörter mit <= 3 Übereinstimmungen zum [9,3,7]-Code: 8 von 531441 (je Nebenklasse; gesamt 8*729 = 5832, benötigt 5832)
+(d) desarg:0:81-82: 1296 Kandidaten, Vereinigungen 2, markierte Codes 2 (chain.py: 2)
+(d) dualhall:81:0-90: 1080 Kandidaten, 4608 Tripelmuster ohne Kandidat -> keine Vereinigung
+[Dauer 91.734718691 s]
+
+===== python3 indep_final.py 7 2 =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=7, m=2:
+    desarg:0:49-50: 588
+(p) Positivprobe Stufe t=3 Klasse t3c0: Kandidaten 2058 (benötigt 2058)
+(e) letzte Stufe t=4 Klasse t4c0: Wörter mit <= 4 Übereinstimmungen zu allen Codewörtern: 0  [0 s]
+[Dauer .258889127 s]
+
+===== python3 indep_final.py 8 2 =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=8, m=2:
+    desarg:0:64-65: 4480
+(p) Positivprobe Stufe t=3 Klasse t3c0: Kandidaten 0 (benötigt 3584)
+(e) letzte Stufe t=4 Klasse t4c0: Wörter mit <= 4 Übereinstimmungen zu allen Codewörtern: 0  [1 s]
+[Dauer .939527243 s]
+
+===== python3 indep_final.py 9 2 =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=9, m=2:
+    desarg:0:81-82: 1296
+    hall:0:0-9: 384
+    hall:0:0-81: 408
+    hall:90:81-82: 0
+    hall:90:81-90: 0
+    dualhall:0:0-9: 384
+    dualhall:0:0-81: 192
+    dualhall:81:0-1: 432
+    dualhall:81:0-90: 1080
+    hughes:0:2-10: 324
+    hughes:0:2-35: 270
+    hughes:0:35-43: 0
+    hughes:0:35-59: 0
+    hughes:13:3-15: 192
+    hughes:13:3-18: 84
+(p) Positivprobe Stufe t=3 Klasse t3c0: Kandidaten 5832 (benötigt 5832)
+(e) letzte Stufe t=4 Klasse t4c0: Wörter mit <= 4 Übereinstimmungen zu allen Codewörtern: 0  [3 s]
+[Dauer 6.601853864 s]
+
+===== python3 chain.py 7 3 color =====
+Stufe t=2: (5, 7^2, 4)_7: 1 Klassen
+ Schicht desarg:0:49-50-51:
+    Kandidaten: 2058 (benötigt 294); cand: q=7 k=5 N=49 T=2 found=2058 nodes=3585
+    Vereinigungen U (exakte Überdeckungen): 7; dlx: cols=2940 rows=2058 solutions=7 nodes=2931
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=431)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=671)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=463)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=380)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=528)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=578)
+    U: Partitionen (Färbung): 1 (color: n=294 L=6 T=1 Kanten(mit Vielfachheit)=7350 Lösungen=1 Knoten=466)
+Stufe t=3: (6, 7^3, 4)_7: 3 Klassen  [0.1 s]
+ Schicht t3c0:
+    Kandidaten: 4116 (benötigt 2058); cand: q=7 k=6 N=343 T=3 found=4116 nodes=12748
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=30870 rows=4116 solutions=2 nodes=4117
+    U: Partitionen (Färbung): 1 (color: n=2058 L=6 T=2 Kanten(mit Vielfachheit)=102900 Lösungen=1 Knoten=2400)
+    U: Partitionen (Färbung): 1 (color: n=2058 L=6 T=2 Kanten(mit Vielfachheit)=102900 Lösungen=1 Knoten=2336)
+ Schicht t3c1:
+    Kandidaten: 0 (benötigt 2058); cand: q=7 k=6 N=343 T=3 found=0 nodes=8632
+ Schicht t3c2:
+    Kandidaten: 0 (benötigt 2058); cand: q=7 k=6 N=343 T=3 found=0 nodes=8632
+Stufe t=4: (7, 7^4, 4)_7: 1 Klassen  [0.2 s]
+ Schicht t4c0:
+    Kandidaten: 14406 (benötigt 14406); cand: q=7 k=7 N=2401 T=4 found=14406 nodes=60425
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=302526 rows=14406 solutions=1 nodes=14407
+    U: Partitionen (Färbung): 1 (color: n=14406 L=6 T=3 Kanten(mit Vielfachheit)=1260525 Lösungen=1 Knoten=14547)
+Stufe t=5: (8, 7^5, 4)_7: 1 Klassen  [1.1 s]
+ Schicht t5c0:
+    Kandidaten: 0 (benötigt 100842); cand: q=7 k=8 N=16807 T=5 found=0 nodes=221292
+Stufe t=6: (9, 7^6, 4)_7: 0 Klassen  [2.1 s]
+[Dauer 3.515621320 s]
+
+===== python3 chain.py 8 3 color =====
+Stufe t=2: (6, 8^2, 5)_8: 1 Klassen
+ Schicht desarg:0:64-65-66:
+    Kandidaten: 4480 (benötigt 448); cand: q=8 k=6 N=64 T=2 found=4480 nodes=13065
+    Vereinigungen U (exakte Überdeckungen): 10; dlx: cols=8960 rows=4480 solutions=10 nodes=5280
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=686)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=733)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=680)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=568)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=678)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=607)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=626)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=634)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=636)
+    U: Partitionen (Färbung): 1 (color: n=448 L=7 T=1 Kanten(mit Vielfachheit)=20160 Lösungen=1 Knoten=631)
+Stufe t=3: (7, 8^3, 5)_8: 2 Klassen  [0.2 s]
+ Schicht t3c0:
+    Kandidaten: 0 (benötigt 3584); cand: q=8 k=7 N=512 T=3 found=0 nodes=32841
+ Schicht t3c1:
+    Kandidaten: 7168 (benötigt 3584); cand: q=8 k=7 N=512 T=3 found=7168 nodes=40009
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=125440 rows=7168 solutions=2 nodes=7169
+    U: Partitionen (Färbung): 1 (color: n=3584 L=7 T=2 Kanten(mit Vielfachheit)=376320 Lösungen=1 Knoten=3773)
+    U: Partitionen (Färbung): 1 (color: n=3584 L=7 T=2 Kanten(mit Vielfachheit)=376320 Lösungen=1 Knoten=3824)
+Stufe t=4: (8, 8^4, 5)_8: 1 Klassen  [0.6 s]
+ Schicht t4c0:
+    Kandidaten: 28672 (benötigt 28672); cand: q=8 k=8 N=4096 T=4 found=28672 nodes=234057
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=1605632 rows=28672 solutions=1 nodes=28673
+    U: Partitionen (Färbung): 1 (color: n=28672 L=7 T=3 Kanten(mit Vielfachheit)=6021120 Lösungen=1 Knoten=28758)
+Stufe t=5: (9, 8^5, 5)_8: 1 Klassen  [4.3 s]
+ Schicht t5c0:
+    Kandidaten: 0 (benötigt 229376); cand: q=8 k=9 N=32768 T=5 found=0 nodes=1184329
+Stufe t=6: (10, 8^6, 5)_8: 0 Klassen  [17.8 s]
+[Dauer 23.071013326 s]
+
+===== python3 chain.py 9 3 color data/maxMOLS9.5.txt =====
+Ergänzt: 36 maximale Netze aus data/maxMOLS9.5.txt; zusammen 56 paarweise verschiedene Spezies
+Stufe t=2: (7, 9^2, 6)_9: 56 Klassen
+ Schicht desarg:0:81-82-83:
+    Kandidaten: 5832 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=5832 nodes=47395
+    Vereinigungen U (exakte Überdeckungen): 9; dlx: cols=22680 rows=5832 solutions=9 nodes=5995
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1010)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=895)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1096)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=891)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=811)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=901)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1085)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1085)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=909)
+ Schicht hall:0:0-9-18:
+    Kandidaten: 6120 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6120 nodes=44083
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6120 solutions=0 nodes=22
+ Schicht hall:0:0-9-27:
+    Kandidaten: 7088 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7088 nodes=44059
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7088 solutions=0 nodes=33
+ Schicht hall:0:0-9-81:
+    Kandidaten: 6504 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6504 nodes=43475
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6504 solutions=0 nodes=8
+ Schicht hall:90:81-82-83:
+    Kandidaten: 4536 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=4536 nodes=46099
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=4536 solutions=0 nodes=6
+ Schicht hall:90:81-82-84:
+    Kandidaten: 9720 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=9720 nodes=46099
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=9720 solutions=0 nodes=630
+ Schicht dualhall:0:0-9-18:
+    Kandidaten: 6264 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6264 nodes=44179
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6264 solutions=0 nodes=16
+ Schicht dualhall:0:0-9-27:
+    Kandidaten: 7080 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7080 nodes=44019
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7080 solutions=0 nodes=8
+ Schicht dualhall:81:0-1-2:
+    Kandidaten: 10584 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=10584 nodes=49555
+    Vereinigungen U (exakte Überdeckungen): 9; dlx: cols=22680 rows=10584 solutions=9 nodes=6201
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1039)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1182)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=957)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=959)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1154)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1041)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=927)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1376)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=877)
+ Schicht dualhall:81:0-1-3:
+    Kandidaten: 7200 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7200 nodes=43939
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=22680 rows=7200 solutions=2 nodes=1297
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=805)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=936)
+ Schicht dualhall:81:0-1-90:
+    Kandidaten: 5400 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=5400 nodes=42139
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=5400 solutions=0 nodes=25
+ Schicht hughes:0:2-10-18:
+    Kandidaten: 6480 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6480 nodes=45451
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6480 solutions=0 nodes=21
+ Schicht hughes:0:2-10-35:
+    Kandidaten: 6588 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6588 nodes=43183
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6588 solutions=0 nodes=22
+ Schicht hughes:0:2-35-43:
+    Kandidaten: 6534 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6534 nodes=44245
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6534 solutions=0 nodes=15
+ Schicht hughes:0:2-35-59:
+    Kandidaten: 6696 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6696 nodes=44803
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6696 solutions=0 nodes=23
+ Schicht hughes:0:35-43-51:
+    Kandidaten: 8424 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8424 nodes=45289
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8424 solutions=0 nodes=366
+ Schicht hughes:0:35-43-59:
+    Kandidaten: 6480 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6480 nodes=43345
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6480 solutions=0 nodes=20
+ Schicht hughes:13:3-15-18:
+    Kandidaten: 6354 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6354 nodes=43921
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6354 solutions=0 nodes=21
+ Schicht hughes:13:3-15-34:
+    Kandidaten: 6606 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6606 nodes=43411
+    Vereinigungen U (exakte Überdeckungen): 0; dlx übersprungen: 3 t-Muster ohne Kandidat
+ Schicht hughes:13:3-15-87:
+    Kandidaten: 6876 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6876 nodes=43681
+    Vereinigungen U (exakte Überdeckungen): 0; dlx übersprungen: 12 t-Muster ohne Kandidat
+ Schicht EWmax5:0:
+    Kandidaten: 7272 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7272 nodes=45379
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7272 solutions=0 nodes=29
+ Schicht EWmax5:1:
+    Kandidaten: 7668 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7668 nodes=44209
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7668 solutions=0 nodes=16
+ Schicht EWmax5:2:
+    Kandidaten: 5400 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=5400 nodes=41779
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=5400 solutions=0 nodes=34
+ Schicht EWmax5:3:
+    Kandidaten: 4968 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=4968 nodes=41347
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=4968 solutions=0 nodes=3
+ Schicht EWmax5:4:
+    Kandidaten: 9072 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=9072 nodes=45073
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=9072 solutions=0 nodes=190
+ Schicht EWmax5:5:
+    Kandidaten: 8424 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8424 nodes=44047
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8424 solutions=0 nodes=284
+ Schicht EWmax5:6:
+    Kandidaten: 7776 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7776 nodes=43021
+    Vereinigungen U (exakte Überdeckungen): 3; dlx: cols=22680 rows=7776 solutions=3 nodes=2553
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1012)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1042)
+    U: Partitionen (Färbung): 1 (color: n=648 L=8 T=1 Kanten(mit Vielfachheit)=47628 Lösungen=1 Knoten=1009)
+ Schicht EWmax5:7:
+    Kandidaten: 7776 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7776 nodes=43021
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7776 solutions=0 nodes=461
+ Schicht EWmax5:8:
+    Kandidaten: 7992 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7992 nodes=44047
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7992 solutions=0 nodes=454
+ Schicht EWmax5:9:
+    Kandidaten: 8208 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8208 nodes=44263
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8208 solutions=0 nodes=207
+ Schicht EWmax5:10:
+    Kandidaten: 8640 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8640 nodes=45505
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8640 solutions=0 nodes=212
+ Schicht EWmax5:11:
+    Kandidaten: 8640 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8640 nodes=44389
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8640 solutions=0 nodes=181
+ Schicht EWmax5:12:
+    Kandidaten: 8856 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8856 nodes=44731
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8856 solutions=0 nodes=163
+ Schicht EWmax5:13:
+    Kandidaten: 8505 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8505 nodes=44479
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8505 solutions=0 nodes=194
+ Schicht EWmax5:14:
+    Kandidaten: 8586 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8586 nodes=44371
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8586 solutions=0 nodes=234
+ Schicht EWmax5:15:
+    Kandidaten: 8262 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8262 nodes=44533
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8262 solutions=0 nodes=317
+ Schicht EWmax5:16:
+    Kandidaten: 8343 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8343 nodes=44425
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8343 solutions=0 nodes=164
+ Schicht EWmax5:17:
+    Kandidaten: 8424 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8424 nodes=44317
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8424 solutions=0 nodes=296
+ Schicht EWmax5:18:
+    Kandidaten: 7794 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7794 nodes=44011
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7794 solutions=0 nodes=30
+ Schicht EWmax5:19:
+    Kandidaten: 7164 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7164 nodes=43705
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7164 solutions=0 nodes=25
+ Schicht EWmax5:20:
+    Kandidaten: 9126 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=9126 nodes=45478
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=9126 solutions=0 nodes=40
+ Schicht EWmax5:21:
+    Kandidaten: 9396 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=9396 nodes=45613
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=9396 solutions=0 nodes=15
+ Schicht EWmax5:22:
+    Kandidaten: 7938 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7938 nodes=44344
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7938 solutions=0 nodes=7
+ Schicht EWmax5:23:
+    Kandidaten: 6120 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6120 nodes=42763
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6120 solutions=0 nodes=7
+ Schicht EWmax5:24:
+    Kandidaten: 5760 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=5760 nodes=42451
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=5760 solutions=0 nodes=11
+ Schicht EWmax5:25:
+    Kandidaten: 6768 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=6768 nodes=43477
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=6768 solutions=0 nodes=17
+ Schicht EWmax5:26:
+    Kandidaten: 8181 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8181 nodes=44371
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8181 solutions=0 nodes=208
+ Schicht EWmax5:27:
+    Kandidaten: 8505 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8505 nodes=44479
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8505 solutions=0 nodes=129
+ Schicht EWmax5:28:
+    Kandidaten: 8667 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8667 nodes=44533
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8667 solutions=0 nodes=136
+ Schicht EWmax5:29:
+    Kandidaten: 8370 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8370 nodes=45505
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8370 solutions=0 nodes=211
+ Schicht EWmax5:30:
+    Kandidaten: 8451 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8451 nodes=45586
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8451 solutions=0 nodes=178
+ Schicht EWmax5:31:
+    Kandidaten: 8613 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8613 nodes=45748
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8613 solutions=0 nodes=169
+ Schicht EWmax5:32:
+    Kandidaten: 8694 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8694 nodes=45829
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8694 solutions=0 nodes=292
+ Schicht EWmax5:33:
+    Kandidaten: 8559 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8559 nodes=45694
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8559 solutions=0 nodes=174
+ Schicht EWmax5:34:
+    Kandidaten: 8640 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=8640 nodes=45775
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=8640 solutions=0 nodes=220
+ Schicht EWmax5:35:
+    Kandidaten: 7164 (benötigt 648); cand: q=9 k=7 N=81 T=2 found=7164 nodes=43993
+    Vereinigungen U (exakte Überdeckungen): 0; dlx: cols=22680 rows=7164 solutions=0 nodes=20
+Stufe t=3: (8, 9^3, 6)_9: 5 Klassen  [9.8 s]
+ Schicht t3c0:
+    Kandidaten: 11664 (benötigt 5832); cand: q=9 k=8 N=729 T=3 found=11664 nodes=129124
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=408240 rows=11664 solutions=2 nodes=11665
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=6118)
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=6183)
+ Schicht t3c1:
+    Kandidaten: 11664 (benötigt 5832); cand: q=9 k=8 N=729 T=3 found=11664 nodes=99964
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=408240 rows=11664 solutions=2 nodes=11665
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=5999)
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=6037)
+ Schicht t3c2:
+    Kandidaten: 11664 (benötigt 5832); cand: q=9 k=8 N=729 T=3 found=11664 nodes=102556
+    Vereinigungen U (exakte Überdeckungen): 2; dlx: cols=408240 rows=11664 solutions=2 nodes=11665
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=5976)
+    U: Partitionen (Färbung): 1 (color: n=5832 L=8 T=2 Kanten(mit Vielfachheit)=1143072 Lösungen=1 Knoten=5965)
+ Schicht t3c3:
+    Kandidaten: 0 (benötigt 5832); cand: q=9 k=8 N=729 T=3 found=0 nodes=81172
+ Schicht t3c4:
+    Kandidaten: 0 (benötigt 5832); cand: q=9 k=8 N=729 T=3 found=0 nodes=73720
+Stufe t=4: (9, 9^4, 6)_9: 3 Klassen  [5.2 s]
+ Schicht t4c0:
+    Kandidaten: 52488 (benötigt 52488); cand: q=9 k=9 N=6561 T=4 found=52488 nodes=427285
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=6613488 rows=52488 solutions=1 nodes=52489
+    U: Partitionen (Färbung): 1 (color: n=52488 L=8 T=3 Kanten(mit Vielfachheit)=23147208 Lösungen=1 Knoten=52622)
+ Schicht t4c1:
+    Kandidaten: 52488 (benötigt 52488); cand: q=9 k=9 N=6561 T=4 found=52488 nodes=584749
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=6613488 rows=52488 solutions=1 nodes=52489
+    U: Partitionen (Färbung): 1 (color: n=52488 L=8 T=3 Kanten(mit Vielfachheit)=23147208 Lösungen=1 Knoten=52638)
+ Schicht t4c2:
+    Kandidaten: 52488 (benötigt 52488); cand: q=9 k=9 N=6561 T=4 found=52488 nodes=485605
+    Vereinigungen U (exakte Überdeckungen): 1; dlx: cols=6613488 rows=52488 solutions=1 nodes=52489
+    U: Partitionen (Färbung): 1 (color: n=52488 L=8 T=3 Kanten(mit Vielfachheit)=23147208 Lösungen=1 Knoten=52594)
+Stufe t=5: (10, 9^5, 6)_9: 3 Klassen  [49.4 s]
+ Schicht t5c0:
+    Kandidaten: 0 (benötigt 472392); cand: q=9 k=10 N=59049 T=5 found=0 nodes=1955998
+ Schicht t5c1:
+    Kandidaten: 0 (benötigt 472392); cand: q=9 k=10 N=59049 T=5 found=0 nodes=3373174
+ Schicht t5c2:
+    Kandidaten: 0 (benötigt 472392); cand: q=9 k=10 N=59049 T=5 found=0 nodes=2060974
+Stufe t=6: (11, 9^6, 6)_9: 0 Klassen  [223.9 s]
+[Dauer 289.808765634 s]
+
+===== python3 analyze_chain.py 7 3 _color =====
+Stufe t=2 (5, 7^2, 4)_7: 1 Klassen, |Aut| = [1764]
+Stufe t=3 (6, 7^3, 4)_7: 3 Klassen, |Aut| = [74088, 24696, 24696]
+Stufe t=4 (7, 7^4, 4)_7: 1 Klassen, |Aut| = [605052]
+Stufe t=5 (8, 7^5, 4)_7: 1 Klassen, |Aut| = [33882912]
+Stufe t=6 (9, 7^6, 4)_7: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:49-50-51': 42}
+  Klasse t3c1: Verkürzungen je Vorgängerklasse {'desarg:0:49-50-51': 42}
+  Klasse t3c2: Verkürzungen je Vorgängerklasse {'desarg:0:49-50-51': 42}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:49-50-51': (7, '7')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c0': 49}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c0': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t5c0: Verkürzungen je Vorgängerklasse {'t4c0': 56}
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {'t4c0': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=5->6: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=7 m=3: Bahnformel gesamt BESTANDEN
+[Dauer 2.280162410 s]
+
+===== python3 analyze_chain.py 8 3 _color =====
+Stufe t=2 (6, 8^2, 5)_8: 1 Klassen, |Aut| = [8064]
+Stufe t=3 (7, 8^3, 5)_8: 2 Klassen, |Aut| = [150528, 64512]
+Stufe t=4 (8, 8^4, 5)_8: 1 Klassen, |Aut| = [4816896]
+Stufe t=5 (9, 8^5, 5)_8: 1 Klassen, |Aut| = [346816512]
+Stufe t=6 (10, 8^6, 5)_8: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:64-65-66': 56}
+  Klasse t3c1: Verkürzungen je Vorgängerklasse {'desarg:0:64-65-66': 56}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:64-65-66': (10, '10')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c1': 64}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c1': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t5c0: Verkürzungen je Vorgängerklasse {'t4c0': 72}
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {'t4c0': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=5->6: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=8 m=3: Bahnformel gesamt BESTANDEN
+[Dauer 4.448028135 s]
+
+===== python3 analyze_chain.py 9 3 _color_full =====
+Stufe t=2 (7, 9^2, 6)_9: 56 Klassen, |Aut| = [11664, 7776, 7776, 3888, 2592, 1296, 972, 864, 648, 648, 648, 648, 648, 432, 432, 324, 324, 324, 324, 324, 324, 324, 288, 216, 216, 162, 162, 162, 162, 144, 108, 108, 108, 108, 108, 108, 96, 96, 72, 72, 72, 72, 72, 72, 54, 54, 54, 54, 48, 48, 36, 36, 36, 36, 12, 6]
+Stufe t=3 (8, 9^3, 6)_9: 5 Klassen, |Aut| = [279936, 186624, 93312, 20736, 15552]
+Stufe t=4 (9, 9^4, 6)_9: 3 Klassen, |Aut| = [7558272, 3779136, 839808]
+Stufe t=5 (10, 9^5, 6)_9: 3 Klassen, |Aut| = [680244480, 340122240, 75582720]
+Stufe t=6 (11, 9^6, 6)_9: 0 Klassen, |Aut| = []
+  Klasse t3c0: Verkürzungen je Vorgängerklasse {'desarg:0:81-82-83': 72}
+  Klasse t3c1: Verkürzungen je Vorgängerklasse {'desarg:0:81-82-83': 72}
+  Klasse t3c2: Verkürzungen je Vorgängerklasse {'dualhall:81:0-1-2': 72}
+  Klasse t3c3: Verkürzungen je Vorgängerklasse {'dualhall:81:0-1-3': 72}
+  Klasse t3c4: Verkürzungen je Vorgängerklasse {'EWmax5:6': 72}
+  Bahnformel t=2->3: (L_X dlx, Formel) ungleich 0: {'desarg:0:81-82-83': (9, '9'), 'dualhall:81:0-1-2': (9, '9'), 'dualhall:81:0-1-3': (2, '2'), 'EWmax5:6': (3, '3')}; übrige 0/0; BESTANDEN
+  Klasse t4c0: Verkürzungen je Vorgängerklasse {'t3c0': 81}
+  Klasse t4c1: Verkürzungen je Vorgängerklasse {'t3c1': 81}
+  Klasse t4c2: Verkürzungen je Vorgängerklasse {'t3c2': 81}
+  Bahnformel t=3->4: (L_X dlx, Formel) ungleich 0: {'t3c0': (2, '2'), 't3c1': (2, '2'), 't3c2': (2, '2')}; übrige 0/0; BESTANDEN
+  Klasse t5c0: Verkürzungen je Vorgängerklasse {'t4c0': 90}
+  Klasse t5c1: Verkürzungen je Vorgängerklasse {'t4c1': 90}
+  Klasse t5c2: Verkürzungen je Vorgängerklasse {'t4c2': 90}
+  Bahnformel t=4->5: (L_X dlx, Formel) ungleich 0: {'t4c0': (1, '1'), 't4c1': (1, '1'), 't4c2': (1, '1')}; übrige 0/0; BESTANDEN
+  Bahnformel t=5->6: (L_X dlx, Formel) ungleich 0: {}; übrige 0/0; BESTANDEN
+q=9 m=3: Bahnformel gesamt BESTANDEN
+[Dauer 33.033553996 s]
+
+===== python3 linear_check.py 7 3 _color =====
+t=3 (6, 7^3, 4)_7: 3 Klassen, davon linear 3 ['t3c0', 't3c1', 't3c2']; lineare Klassen insgesamt 3 (aus 70 Bögen), nicht in der Kette: 0
+t=4 (7, 7^4, 4)_7: 1 Klassen, davon linear 1 ['t4c0']; lineare Klassen insgesamt 1 (aus 60 Bögen), nicht in der Kette: 0
+t=5 (8, 7^5, 4)_7: 1 Klassen, davon linear 1 ['t5c0']; lineare Klassen insgesamt 1 (aus 60 Bögen), nicht in der Kette: 0
+[Dauer 20.726001253 s]
+
+===== python3 linear_check.py 8 3 _color =====
+t=3 (7, 8^3, 5)_8: 2 Klassen, davon linear 2 ['t3c0', 't3c1']; lineare Klassen insgesamt 2 (aus 200 Bögen), nicht in der Kette: 0
+t=4 (8, 8^4, 5)_8: 1 Klassen, davon linear 1 ['t4c0']; lineare Klassen insgesamt 1 (aus 120 Bögen), nicht in der Kette: 0
+t=5 (9, 8^5, 5)_8: 1 Klassen, davon linear 1 ['t5c0']; lineare Klassen insgesamt 1 (aus 120 Bögen), nicht in der Kette: 0
+[Dauer 82.033522876 s]
+
+===== python3 linear_check.py 9 3 _color_full =====
+t=3 (8, 9^3, 6)_9: 5 Klassen, davon linear 2 ['t3c0', 't3c1']; lineare Klassen insgesamt 2 (aus 315 Bögen), nicht in der Kette: 0
+t=4 (9, 9^4, 6)_9: 3 Klassen, davon linear 2 ['t4c0', 't4c1']; lineare Klassen insgesamt 2 (aus 630 Bögen), nicht in der Kette: 0
+t=5 (10, 9^5, 6)_9: 3 Klassen, davon linear 2 ['t5c0', 't5c1']; lineare Klassen insgesamt 2 (aus 630 Bögen), nicht in der Kette: 0
+[Dauer 880.225868638 s]
+
+===== python3 indep_final.py 7 3 _color =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=7, m=3:
+    desarg:0:49-50-51: 2058
+(p) Positivprobe Stufe t=4 Klasse t4c0: Kandidaten 14406 (benötigt 14406)
+(e) letzte Stufe t=5 Klasse t5c0: Wörter mit <= 5 Übereinstimmungen zu allen Codewörtern: 0  [0 s]
+[Dauer .659369331 s]
+
+===== python3 indep_final.py 8 3 _color =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=8, m=3:
+    desarg:0:64-65-66: 4480
+(p) Positivprobe Stufe t=4 Klasse t4c0: Kandidaten 28672 (benötigt 28672)
+(e) letzte Stufe t=5 Klasse t5c0: Wörter mit <= 5 Übereinstimmungen zu allen Codewörtern: 0  [9 s]
+[Dauer 9.980149077 s]
+
+===== python3 indep_final.py 9 3 _color_full =====
+(a) geometrische Kandidatenzahlen (Stufe 2 -> 3), q=9, m=3:
+    desarg:0:81-82-83: 5832
+    hall:0:0-9-18: 6120
+    hall:0:0-9-27: 7088
+    hall:0:0-9-81: 6504
+    hall:90:81-82-83: 4536
+    hall:90:81-82-84: 9720
+    dualhall:0:0-9-18: 6264
+    dualhall:0:0-9-27: 7080
+    dualhall:81:0-1-2: 10584
+    dualhall:81:0-1-3: 7200
+    dualhall:81:0-1-90: 5400
+    hughes:0:2-10-18: 6480
+    hughes:0:2-10-35: 6588
+    hughes:0:2-35-43: 6534
+    hughes:0:2-35-59: 6696
+    hughes:0:35-43-51: 8424
+    hughes:0:35-43-59: 6480
+    hughes:13:3-15-18: 6354
+    hughes:13:3-15-34: 6606
+    hughes:13:3-15-87: 6876
+    EWmax5:0: 7272
+    EWmax5:1: 7668
+    EWmax5:2: 5400
+    EWmax5:3: 4968
+    EWmax5:4: 9072
+    EWmax5:5: 8424
+    EWmax5:6: 7776
+    EWmax5:7: 7776
+    EWmax5:8: 7992
+    EWmax5:9: 8208
+    EWmax5:10: 8640
+    EWmax5:11: 8640
+    EWmax5:12: 8856
+    EWmax5:13: 8505
+    EWmax5:14: 8586
+    EWmax5:15: 8262
+    EWmax5:16: 8343
+    EWmax5:17: 8424
+    EWmax5:18: 7794
+    EWmax5:19: 7164
+    EWmax5:20: 9126
+    EWmax5:21: 9396
+    EWmax5:22: 7938
+    EWmax5:23: 6120
+    EWmax5:24: 5760
+    EWmax5:25: 6768
+    EWmax5:26: 8181
+    EWmax5:27: 8505
+    EWmax5:28: 8667
+    EWmax5:29: 8370
+    EWmax5:30: 8451
+    EWmax5:31: 8613
+    EWmax5:32: 8694
+    EWmax5:33: 8559
+    EWmax5:34: 8640
+    EWmax5:35: 7164
+(p) Positivprobe Stufe t=4 Klasse t4c0: Kandidaten 52488 (benötigt 52488)
+(e) letzte Stufe t=5 Klasse t5c0: Wörter mit <= 5 Übereinstimmungen zu allen Codewörtern: 0  [12 s]
+(e) letzte Stufe t=5 Klasse t5c1: Wörter mit <= 5 Übereinstimmungen zu allen Codewörtern: 0  [46 s]
+(e) letzte Stufe t=5 Klasse t5c2: Wörter mit <= 5 Übereinstimmungen zu allen Codewörtern: 0  [12 s]
+[Dauer 76.879530213 s]
+
+===== python3 species4.py =====
+4-MOLS(9): nicht maximal 74, maximal 22, zusammen 96; davon einbettbar 27 (aus den Ebenen: 27)
+Kandidatenzahlen (benötigt 648): min 17010 max 23328 Summe 1770378 unter 648: 0
+[Dauer 5.035896386 s]
+
+===== python3 measure_t7.py 0 80 =====
+desarg:0:81-82-83/-0: Kandidaten 18144; dlx: cols=12960 rows=18144 solutions=28 nodes=2685079; 197 s
+EWmax4:6: Kandidaten 17640; dlx: cols=12960 rows=17640 solutions=0 nodes=1923752; 150 s
+[Dauer 346.599429866 s]
+
+# Gesamtdauer 1917 s
+FERTIG 0
+
+===== python3 class_table.py 9 3 _color_full ===== (nach dem Gesamtlauf separat auf denselben Daten gelaufen; in run_all.sh nachgetragen)
+t=3 (8, 9^3, 6)_9 t3c0: |Aut| = 93312, linear: ja, Schicht (Spalte 8, Symbol 0): desarg:0:81-82-83
+t=3 (8, 9^3, 6)_9 t3c1: |Aut| = 186624, linear: ja, Schicht (Spalte 8, Symbol 0): desarg:0:81-82-83
+t=3 (8, 9^3, 6)_9 t3c2: |Aut| = 20736, linear: nein, Schicht (Spalte 8, Symbol 0): dualhall:81:0-1-2
+t=3 (8, 9^3, 6)_9 t3c3: |Aut| = 15552, linear: nein, Schicht (Spalte 8, Symbol 0): dualhall:81:0-1-3
+t=3 (8, 9^3, 6)_9 t3c4: |Aut| = 279936, linear: nein, Schicht (Spalte 8, Symbol 0): EWmax5:6
+t=4 (9, 9^4, 6)_9 t4c0: |Aut| = 3779136, linear: ja, Schicht (Spalte 9, Symbol 0): t3c0
+t=4 (9, 9^4, 6)_9 t4c1: |Aut| = 7558272, linear: ja, Schicht (Spalte 9, Symbol 0): t3c1
+t=4 (9, 9^4, 6)_9 t4c2: |Aut| = 839808, linear: nein, Schicht (Spalte 9, Symbol 0): t3c2
+t=5 (10, 9^5, 6)_9 t5c0: |Aut| = 340122240, linear: ja, Schicht (Spalte 10, Symbol 0): t4c0
+t=5 (10, 9^5, 6)_9 t5c1: |Aut| = 680244480, linear: ja, Schicht (Spalte 10, Symbol 0): t4c1
+t=5 (10, 9^5, 6)_9 t5c2: |Aut| = 75582720, linear: nein, Schicht (Spalte 10, Symbol 0): t4c2
+t=6: keine Klassen
+
+real	14m52.398s
+user	13m53.007s
+sys	1m15.787s
