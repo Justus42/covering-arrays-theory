@@ -1826,3 +1826,25 @@ Lieferung: [`LITERATURWACHE_330_DOT.md`](LITERATURWACHE_330_DOT.md), Upload, 13 
   - Bis zur unabhängigen Prüfung schreiben „das Programm liefert …“.
   - Für die nichtadditiven Codes `(8, 9⁴, 5)` und `(9, 9⁵, 5)` Codewort-Zertifikate und Nichtäquivalenzbelege beilegen.
 - **Offen vor der Einreichung:** Geminis Gegenlese von Nr. 330 mit eigener Kette.
+
+## Nachtrag 143 – Gegenlese Fable MDS-Prim und bedingter Primzahlsatz (ChatGPT/Dot), 21.12.2026
+
+Lieferung: [`R4_GEGENLESE_MDS_PRIM_DOT.md`](R4_GEGENLESE_MDS_PRIM_DOT.md), Upload. Kurzabnahme.
+
+- **Urteil zu den einzelnen Aussagen:**
+  - Lemma S und Satz 1 (Hebung) tragen.
+  - Satz 3 trägt mit Präzisierungen (K2/K3; das Längenverbot nach Ball braucht `t ≤ p`).
+  - Satz 4 trägt mit Korrektur (K4: Zählung der gelöschten Gram-Terme; K5: Segre-Bereich und Indexierung, für `m = p−1` mit Ball–Lavrauw, Kor. 8).
+- **Folgen für die Nummern:**
+  - Nr. 331 (Hebung) → **B**.
+  - Nr. 333 (Satz 3/4) → **B mit K2–K5**.
+  - Nr. 332 (Reduktion) und Nr. 334 (Sperre) bleiben C, sie waren nicht Gegenstand dieser Gegenlese.
+- **Nr. 335 (C, Gegenlese ausstehend): bedingter Satz für alle Primzahlen.**
+  - Aussage: Sei `p ≥ 7` prim und jede projektive Ebene der Ordnung `p` desarguessch. Dann gibt es kein `OA(p^t; t, p+2, p)` mit Index 1, sofern `t ≥ 4` und `p > p_B(t−4)`.
+  - Der Beweis verbindet Bruck (Einbettung des Zweierschnitts), Ball–Lavrauw Satz 3 (Bögen ab `p − √p + 7/2` liegen auf Kegelschnitten), Satz 3/4 und Ball 2012.
+  - Reichweite: `t = 4, 5` für `11 ≤ p ≤ 23`, `t ≤ 7` für `p = 101`, asymptotisch etwa `t ≲ 4 + (2p)^{1/4}`.
+  - Der Engpass ist Brucks Einbettung, nicht die Bogengeometrie.
+  - `t = 4` ist unter dieser Annahme schon aus Chen–Kaerlein und Dür bekannt. Neu wäre der Fall ab `t = 5`.
+- **Neuheit ungeprüft.** Nächste Schritte:
+  - Literaturwache;
+  - Prüfen, ob bessere Einbettungssätze (Metsch u. a.) die Reichweite bis etwa `√p` heben.
