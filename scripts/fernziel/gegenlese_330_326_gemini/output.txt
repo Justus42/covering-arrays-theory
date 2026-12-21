@@ -1,0 +1,476 @@
+====================================================================
+GEGENLESE Nr. 330 und Nr. 326/327 - Verbatim-Gesamtprotokoll (Gemini)
+====================================================================
+
+--- TEIL B.1: check_mu_gemini.c (Lemma 1, Nr. 326) ---
+=== check_mu_gemini.c (GF(9)=F_3[w]/(w^2+w+2)) ===
+q=3  C(q+1,4)=1  Nebenklassen=3  info={0,1,3}  mu(3)=0  d_lb(r=0)=0 (N>=81)  circle_check=OK
+  Zeuge w=( 0 0 1 0 ) m=0 (Kreise=0)
+  Kleinste/alle Histogramm-Eintraege:
+    m=  0 : 2
+    m=  1 : 1
+  Summe Nebenklassen=3 (OK), Nullnebenklasse m=1: 1
+q=5  C(q+1,4)=15  Nebenklassen=125  info={1,4,5}  mu(5)=2  d_lb(r=0)=77 (N>=702)  circle_check=OK
+  Zeuge w=( 1 0 1 0 0 0 ) m=2 (Kreise=2)
+  Kleinste/alle Histogramm-Eintraege:
+    m=  2 : 60
+    m=  3 : 40
+    m=  5 : 24
+    m= 15 : 1
+  Summe Nebenklassen=125 (OK), Nullnebenklasse m=15: 1
+q=7  C(q+1,4)=70  Nebenklassen=16807  info={1,4,7}  mu(7)=5  d_lb(r=0)=159 (N>=2560)  circle_check=OK
+  Zeuge w=( 5 0 3 1 0 1 0 0 ) m=5 (Kreise=5)
+  Kleinste/alle Histogramm-Eintraege:
+    m=  5 : 504
+    m=  7 : 2016
+    m=  8 : 2184
+    m=  9 : 1932
+    m= 10 : 5418
+    m= 70 : 1
+  Summe Nebenklassen=16807 (OK), Nullnebenklasse m=70: 1
+q=9  C(q+1,4)=210  Nebenklassen=4782969  info={1,4,9}  mu(9)=9  d_lb(r=0)=262 (N>=6823)  circle_check=OK
+  Zeuge w=( 5 0 4 5 0 1 4 1 0 0 ) m=9 (Kreise=9)
+  Kleinste/alle Histogramm-Eintraege:
+    m=  9 : 640
+    m= 12 : 80
+    m= 14 : 11520
+    m= 15 : 30720
+    m= 16 : 51840
+    m=210 : 1
+  Summe Nebenklassen=4782969 (OK), Nullnebenklasse m=210: 1
+MU_CHECK_DONE 0
+
+--- TEIL B.2: check_satz_b_gemini.py (Satz B, §2.3, Nr. 327) ---
+=== check_satz_b_gemini.py (verlustfreie exakte Charakterisierung) ===
+
+--- q=5, (q-1)q^2=100, C(q,3)-1=9 ---
+  d=18 (N= 643): s_min=10, #Part=  141, wins=False
+  d=19 (N= 644): s_min= 9, #Part=  164, wins=False
+  d=20 (N= 645): s_min= 9, #Part=  192, wins=False
+  d=21 (N= 646): s_min= 9, #Part=  221, wins=True
+    Zeuge e=(6, 6, 3, 3, 3), f=(6, 6, 3, 3, 3)
+    E=[[6, 0, 0, 0, 0], [0, 6, 0, 0, 0], [0, 0, 1, 1, 1], [0, 0, 1, 1, 1], [0, 0, 1, 1, 1]]
+    #exakt=14, min(e_a+e'_b)=9, Satz-B-Schranke=19 <= d=21
+  d=22 (N= 647): s_min= 9, #Part=  255, wins=True
+  Kreuzcheck gegen naive O(|P|^2)-Aufzaehlung fuer q=5, d=0..22: BESTANDEN!
+  Geprueft alle d=0..20: alle False. d_min=21 (N>=646)
+
+--- q=7, (q-1)q^2=294, C(q,3)-1=34 ---
+  d=25 (N=2426): s_min= 8, #Part=  860, wins=False
+  d=26 (N=2427): s_min= 8, #Part= 1009, wins=False
+  d=27 (N=2428): s_min= 8, #Part= 1175, wins=False
+  d=28 (N=2429): s_min= 8, #Part= 1367, wins=True
+    Zeuge e=(4, 4, 4, 4, 4, 4, 4), f=(4, 4, 4, 4, 4, 4, 4)
+    E=[[4, 0, 0, 0, 0, 0, 0], [0, 4, 0, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0, 0], [0, 0, 0, 4, 0, 0, 0], [0, 0, 0, 0, 4, 0, 0], [0, 0, 0, 0, 0, 4, 0], [0, 0, 0, 0, 0, 0, 4]]
+    #exakt=42, min(e_a+e'_b)=8, Satz-B-Schranke=22 <= d=28
+  d=29 (N=2430): s_min= 8, #Part= 1579, wins=True
+  Geprueft alle d=0..27: alle False. d_min=28 (N>=2429)
+
+--- q=9, (q-1)q^2=648, C(q,3)-1=83 ---
+  d=33 (N=6594): s_min= 8, #Part= 4904, wins=False
+  d=34 (N=6595): s_min= 8, #Part= 5708, wins=False
+  d=35 (N=6596): s_min= 8, #Part= 6615, wins=False
+  d=36 (N=6597): s_min= 8, #Part= 7657, wins=True
+    Zeuge e=(4, 4, 4, 4, 4, 4, 4, 4, 4), f=(4, 4, 4, 4, 4, 4, 4, 4, 4)
+    E=[[4, 0, 0, 0, 0, 0, 0, 0, 0], [0, 4, 0, 0, 0, 0, 0, 0, 0], [0, 0, 4, 0, 0, 0, 0, 0, 0], [0, 0, 0, 4, 0, 0, 0, 0, 0], [0, 0, 0, 0, 4, 0, 0, 0, 0], [0, 0, 0, 0, 0, 4, 0, 0, 0], [0, 0, 0, 0, 0, 0, 4, 0, 0], [0, 0, 0, 0, 0, 0, 0, 4, 0], [0, 0, 0, 0, 0, 0, 0, 0, 4]]
+    #exakt=72, min(e_a+e'_b)=8, Satz-B-Schranke=-16 <= d=36
+  d=37 (N=6598): s_min= 8, #Part= 8824, wins=True
+  Geprueft alle d=0..35: alle False. d_min=36 (N>=6597)
+
+SATZ_B_BOUND_CHECK_DONE 0 (2.31 s)
+
+--- TEIL A.1: nets4_gemini.py (4 Ebenen, EW 5-MOLS(9), EW 4-MOLS(9)) ---
+=== nets4_gemini.py ===
+SHA256 planes_q9.txt   : 586b1b447f467d9c50c45c9686d077bc3014b90222a04eb4e27a39f8ee0c227c
+SHA256 maxMOLS9.5.txt  : 8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599
+SHA256 maxMOLS9.4.txt  : 0128ba744c2b6a9f48429baeba41d3b0ac1f03ee76cef0bbab7d4c83e197532e
+Axiome OK fuer desarguesian: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer dual_hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hughes: 91 Punkte, 91 Geraden, Ordnung 9.
+
+--- Ebene desarguesian: elation_lines=91, elation_pts=91 ---
+  m=3: 1 Bahn [10920]
+  m=4: 1 Bahn? Achtung: PGL(2,9) ist scharf 3-transitiv, also 2 Bahnen auf 4-Mengen (Doppelverhaeltnis/Frobenius)!
+  desarguesian m=4 (explizit PGammaL(2,9) auf P^1(F_9)): 2 Bahnen, Laengen=[2730, 16380]
+
+--- Ebene hall: elation_lines=1, elation_pts=0 ---
+  |Aut|=311040, BSGS=[81, 80, 6, 8]
+  m=3: 5 Bahnen, Laengen=[40, 80, 1080, 3240, 6480]
+  m=4: 7 Bahnen, Laengen=[10, 80, 120, 1080, 4860, 6480, 6480]
+
+--- Ebene dual_hall: elation_lines=0, elation_pts=1 ---
+  |Aut|=311040, BSGS=[90, 8, 72, 6]
+  m=3: 5 Bahnen, Laengen=[120, 360, 720, 3240, 6480]
+  m=4: 7 Bahnen, Laengen=[120, 540, 720, 720, 810, 6480, 9720]
+
+--- Ebene hughes: elation_lines=0, elation_pts=0 ---
+  |Aut|=33696, BSGS=[78, 9, 4, 3, 2, 2]
+  m=3: 9 Bahnen, Laengen=[26, 52, 234, 312, 468, 468, 936, 2808, 5616]
+  m=4: 13 Bahnen, Laengen=[13, 78, 104, 117, 234, 312, 468, 468, 936, 936, 4212, 5616, 5616]
+
+=== Pruefung maxMOLS9.5.txt ===
+EW 5-MOLS(9): 36 Mengen, Latin=180/180, Orth=360/360
+
+Nicht-maximale 4-MOLS(9)-Kandidaten (56 * 7): 392
+
+=== Pruefung maxMOLS9.4.txt ===
+EW 4-MOLS(9): 22 Mengen, Latin=88/88, Orth=132/132
+
+Exportiert: /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/gegenlese_330_326_gemini/nets_m4_cands.txt (414 Netze), /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/gegenlese_330_326_gemini/nets_m4_emb.txt (237 Netze)
+Fertig in 23.58 s.
+
+--- TEIL A.2: nets4_check.c (96 = 74 + 22 Spezies, Maximalitaet) ---
+=== nets4_check.c ===
+Geladen: 414 Kandidaten (392 nicht-max + 22 EW), 237 einbettbare Bahnen
+Spezies gesamt: 96 = 74 nicht-maximal + 22 EW-maximal (EW-Duplikate: 0)
+Paarweise Gegenprobe: 4560 Paare, Duplikate: 0 -> 96 paarweise verschiedene Spezies.
+Einbettbare 4-MOLS(9)-Spezies aus 4 Ebenen: 27 (erwartet 27), fehlend=0, in_EWmax=0.
+
+--- Maximalitaetstest der 22 EW-4-MOLS(9) ---
+  EWmax4:0         |Aut|=   54  trans=    0  erweiterbar=nein
+  EWmax4:1         |Aut|=   24  trans=    0  erweiterbar=nein
+  EWmax4:2         |Aut|=   18  trans=    0  erweiterbar=nein
+  EWmax4:3         |Aut|=   18  trans=    0  erweiterbar=nein
+  EWmax4:4         |Aut|=   18  trans=    0  erweiterbar=nein
+  EWmax4:5         |Aut|=   18  trans=    0  erweiterbar=nein
+  EWmax4:6         |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:7         |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:8         |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:9         |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:10        |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:11        |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:12        |Aut|=    6  trans=    0  erweiterbar=nein
+  EWmax4:13        |Aut|=    6  trans=    0  erweiterbar=nein
+  EWmax4:14        |Aut|=    6  trans=    0  erweiterbar=nein
+  EWmax4:15        |Aut|=    6  trans=    0  erweiterbar=nein
+  EWmax4:16        |Aut|=    4  trans=    0  erweiterbar=nein
+  EWmax4:17        |Aut|=    8  trans=    0  erweiterbar=nein
+  EWmax4:18        |Aut|=    8  trans=    0  erweiterbar=nein
+  EWmax4:19        |Aut|=   36  trans=    6  erweiterbar=nein
+  EWmax4:20        |Aut|=   72  trans=    0  erweiterbar=nein
+  EWmax4:21        |Aut|=    8  trans=    0  erweiterbar=nein
+Maximalitaet EW 4-MOLS(9): 22 geprueft, 0 erweiterbar (erwartet 0).
+Positivkontrolle (74 nicht-maximale): 74 geprueft, 0 nicht erweiterbar (erwartet 0).
+
+|Aut(net)| sortiert (96 Spezies, absteigend):
+  [31104, 5832, 5184, 3888, 2592, 2592, 576, 432, 432, 432, 384, 324, 324, 324, 288, 288, 162, 162, 144, 144, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 108, 72, 72, 72, 72, 72, 72, 72, 72, 72, 72, 72, 64, 54, 54, 54, 54, 54, 54, 54, 54, 54, 48, 48, 48, 36, 36, 36, 36, 36, 36, 36, 36, 36, 32, 24, 18, 18, 18, 18, 18, 18, 18, 18, 18, 12, 12, 12, 12, 12, 12, 12, 8, 8, 8, 8, 6, 6, 6, 6, 6, 6, 6, 4]
+
+Exportiert: scripts/fernziel/gegenlese_330_326_gemini/nets_m4_96.txt (96 Spezies) in 60.06 s.
+
+--- TEIL A.3: stage23_sym_gemini.c Symmetrie-Gegenprobe (idx 8: sym=1, sym=2, sym=0) ---
+=== stage23_sym_gemini: sym=1 threads=4 ===
+Vorbereitung: 1 Spezies aktiv, Summe Kandidaten=17928, Arbeitspakete=6 (0.05 s)
+  [ 8/96] dual_hall:l81:M0-1-2/-0    |Aut|=  432 cands=17928 items=  6 nodes=    288383 L_X= 15 (raw= 3) cpu=  56.60s
+
+=== FERTIG stage23_sym_gemini ===
+Spezies aktiv: 1, Kandidaten-Summe: 17928
+DLX-Knoten: 288383, CPU: 56.60 s, Wanduhr: 15.65 s (Rate: 5095 Knoten/s CPU)
+Roh-Loesungen: 3, Gewichtete Summe L_X: 15 -> /tmp/test8_sym1.txt
+=== stage23_sym_gemini: sym=2 threads=4 ===
+Vorbereitung: 1 Spezies aktiv, Summe Kandidaten=17928, Arbeitspakete=6 (0.05 s)
+  [ 8/96] dual_hall:l81:M0-1-2/-0    |Aut|=  432 cands=17928 items=  6 nodes=    288383 L_X= 15 (raw= 3) cpu=  59.08s
+
+=== FERTIG stage23_sym_gemini ===
+Spezies aktiv: 1, Kandidaten-Summe: 17928
+DLX-Knoten: 288383, CPU: 59.08 s, Wanduhr: 17.23 s (Rate: 4881 Knoten/s CPU)
+Roh-Loesungen: 3, Gewichtete Summe L_X: 15 -> /tmp/test8_sym2.txt
+=== stage23_sym_gemini: sym=0 threads=4 ===
+Vorbereitung: 1 Spezies aktiv, Summe Kandidaten=17928, Arbeitspakete=1 (0.05 s)
+  [ 8/96] dual_hall:l81:M0-1-2/-0    |Aut|=  432 cands=17928 items=  1 nodes=   1513921 L_X= 15 (raw=15) cpu= 288.65s
+
+=== FERTIG stage23_sym_gemini ===
+Spezies aktiv: 1, Kandidaten-Summe: 17928
+DLX-Knoten: 1513921, CPU: 288.65 s, Wanduhr: 288.71 s (Rate: 5245 Knoten/s CPU)
+Roh-Loesungen: 15, Gewichtete Summe L_X: 15 -> /tmp/test8_sym0.txt
+
+--- TEIL A.4: stage23_sym_gemini.c Vollständige Zusammenfassung aller 96 Spezies ---
+  [ 0/96] desarg:l0:M1-10-19/-0    |Aut|=31104 cands=23328 items=138 nodes= 26883858 L_X=36 (raw= 8) cpu=3271.41s
+  [ 1/96] desarg:l0:M1-10-19/-1    |Aut|= 5184 cands=18144 items= 14 nodes=   546302 L_X=28 (raw=14) cpu=  53.12s
+  [ 2/96] hall:l90:M81-82-83/-0    |Aut|= 2592 cands=18144 items= 12 nodes=   586734 L_X= 0 (raw= 0) cpu=  56.24s
+  [ 3/96] hall:l90:M81-82-84/-1    |Aut|= 3888 cands=19440 items= 12 nodes=  1219490 L_X= 3 (raw= 1) cpu= 135.31s
+  [ 4/96] hall:l0:M0-9-18/-0       |Aut|=   48 cands=18480 items= 10 nodes=   152759 L_X= 0 (raw= 0) cpu=  15.30s
+  [ 5/96] hall:l0:M0-9-18/-6       |Aut|=  288 cands=19728 items= 14 nodes=  2212601 L_X= 0 (raw= 0) cpu= 241.04s
+  [ 6/96] hall:l0:M0-9-81/-1       |Aut|=   48 cands=18736 items= 19 nodes=   825843 L_X= 0 (raw= 0) cpu=  81.05s
+  [ 7/96] hall:l0:M0-9-27/-1       |Aut|=   64 cands=19360 items= 12 nodes=  1355775 L_X= 0 (raw= 0) cpu= 133.62s
+  [ 8/96] dual_hall:l81:M0-1-2/-0  |Aut|=  432 cands=17928 items=  6 nodes=   301021 L_X=15 (raw= 3) cpu=  27.93s
+  [ 9/96] dual_hall:l81:M0-1-2/-6  |Aut|= 2592 cands=20736 items=  6 nodes=  2252156 L_X= 9 (raw= 2) cpu= 249.80s
+  [10/96] dual_hall:l81:M0-1-90/-1 |Aut|=  432 cands=18504 items= 11 nodes=   318873 L_X= 2 (raw= 1) cpu=  31.91s
+  [11/96] dual_hall:l81:M0-1-3/-1  |Aut|=  576 cands=20160 items=  7 nodes=  1399247 L_X= 8 (raw= 2) cpu= 158.78s
+  [12/96] dual_hall:l0:M0-9-18/-0  |Aut|=   32 cands=18704 items= 12 nodes=   734341 L_X= 0 (raw= 0) cpu=  72.60s
+  [13/96] dual_hall:l0:M0-9-18/-6  |Aut|=  384 cands=19680 items= 13 nodes=  2544519 L_X= 0 (raw= 0) cpu= 258.00s
+  [14/96] dual_hall:l0:M0-9-27/-1  |Aut|=   48 cands=19008 items=  9 nodes=   234875 L_X= 0 (raw= 0) cpu=  23.11s
+  [15/96] hughes:l0:M45-53-61/-0   |Aut|=  324 cands=18630 items= 20 nodes=   366226 L_X= 0 (raw= 0) cpu=  36.61s
+  [16/96] hughes:l0:M45-53-61/-4   |Aut|=  432 cands=17928 items= 11 nodes=   143330 L_X= 0 (raw= 0) cpu=  14.06s
+  [17/96] hughes:l0:M3-12-20/-1    |Aut|=  108 cands=18360 items=  5 nodes=   324232 L_X= 0 (raw= 0) cpu=  33.08s
+  [18/96] hughes:l0:M45-53-69/-0   |Aut|=   36 cands=18630 items= 13 nodes=   989877 L_X= 0 (raw= 0) cpu= 104.51s
+  [19/96] hughes:l0:M45-53-69/-5   |Aut|=  288 cands=20160 items=  7 nodes=  1836222 L_X= 0 (raw= 0) cpu= 186.48s
+  [20/96] hughes:l0:M3-45-53/-0    |Aut|=   72 cands=19476 items= 12 nodes=  1734898 L_X= 0 (raw= 0) cpu= 179.19s
+  [21/96] hughes:l0:M3-12-45/-4    |Aut|=  144 cands=19872 items= 13 nodes=  2013558 L_X= 0 (raw= 0) cpu= 213.54s
+  [22/96] hughes:l0:M3-12-45/-5    |Aut|=   72 cands=18432 items= 13 nodes=   812143 L_X= 0 (raw= 0) cpu=  99.90s
+  [23/96] hughes:l13:M7-27-33/-0   |Aut|=   36 cands=19332 items= 19 nodes=  1210707 L_X= 0 (raw= 0) cpu= 126.04s
+  [24/96] hughes:l13:M7-27-33/-1   |Aut|=    6 cands=18570 items= 18 nodes=   761026 L_X= 0 (raw= 0) cpu=  91.13s
+  [25/96] hughes:l13:M7-12-27/-1   |Aut|=    6 cands=18798 items=  5 nodes=   466985 L_X= 0 (raw= 0) cpu=  46.70s
+  [26/96] hughes:l13:M7-27-37/-2   |Aut|=    8 cands=19272 items=  6 nodes=   576657 L_X= 0 (raw= 0) cpu=  57.60s
+  [27/96] EWmax5:0/-0              |Aut|=   36 cands=18594 items= 13 nodes=   756666 L_X= 0 (raw= 0) cpu=  79.17s
+  [28/96] EWmax5:0/-1              |Aut|=   18 cands=18468 items= 22 nodes=  1460616 L_X= 0 (raw= 0) cpu= 170.07s
+  [29/96] EWmax5:1/-0              |Aut|=  108 cands=18306 items= 12 nodes=   594712 L_X= 0 (raw= 0) cpu=  73.10s
+  [30/96] EWmax5:2/-0              |Aut|=  108 cands=18144 items= 19 nodes=   734766 L_X= 0 (raw= 0) cpu=  72.74s
+  [31/96] EWmax5:3/-0              |Aut|=  108 cands=18144 items= 24 nodes=  1068049 L_X= 0 (raw= 0) cpu= 114.78s
+  [32/96] EWmax5:4/-0              |Aut|=  162 cands=19440 items= 10 nodes=  1790137 L_X= 0 (raw= 0) cpu= 196.99s
+  [33/96] EWmax5:4/-2              |Aut|=  324 cands=18630 items= 13 nodes=   586057 L_X= 0 (raw= 0) cpu=  60.66s
+  [34/96] EWmax5:4/-3              |Aut|=  108 cands=17766 items= 23 nodes=   884008 L_X= 0 (raw= 0) cpu=  88.74s
+  [35/96] EWmax5:5/-2              |Aut|=  324 cands=17820 items=  5 nodes=   164342 L_X= 0 (raw= 0) cpu=  19.62s
+  [36/96] EWmax5:5/-3              |Aut|=  108 cands=17388 items= 22 nodes=   626299 L_X= 0 (raw= 0) cpu=  78.77s
+  [37/96] EWmax5:6/-2              |Aut|= 5832 cands=17010 items=  5 nodes=   131269 L_X= 6 (raw= 2) cpu=  11.59s
+  [38/96] EWmax5:8/-0              |Aut|=   72 cands=18216 items= 13 nodes=   660965 L_X= 0 (raw= 0) cpu=  65.30s
+  [39/96] EWmax5:8/-2              |Aut|=  108 cands=18360 items= 26 nodes=   600641 L_X= 0 (raw= 0) cpu=  62.76s
+  [40/96] EWmax5:9/-0              |Aut|=   36 cands=17802 items= 23 nodes=   887989 L_X= 0 (raw= 0) cpu=  99.70s
+  [41/96] EWmax5:9/-2              |Aut|=   54 cands=18900 items= 24 nodes=  2834084 L_X= 0 (raw= 0) cpu= 300.31s
+  [42/96] EWmax5:10/-0             |Aut|=   72 cands=17784 items= 13 nodes=   483720 L_X= 0 (raw= 0) cpu=  61.46s
+  [43/96] EWmax5:10/-2             |Aut|=  108 cands=19170 items= 13 nodes=  1706480 L_X= 0 (raw= 0) cpu= 210.99s
+  [44/96] EWmax5:11/-0             |Aut|=   36 cands=17514 items= 13 nodes=   432581 L_X= 0 (raw= 0) cpu=  58.60s
+  [45/96] EWmax5:12/-0             |Aut|=   36 cands=17640 items= 21 nodes=   791880 L_X= 0 (raw= 0) cpu= 102.78s
+  [46/96] EWmax5:13/-0             |Aut|=   54 cands=18900 items= 13 nodes=  1352524 L_X= 0 (raw= 0) cpu= 177.01s
+  [47/96] EWmax5:13/-3             |Aut|=   54 cands=17739 items= 13 nodes=   420349 L_X= 0 (raw= 0) cpu=  52.65s
+  [48/96] EWmax5:14/-3             |Aut|=  108 cands=17550 items=  8 nodes=   270399 L_X= 0 (raw= 0) cpu=  38.23s
+  [49/96] EWmax5:15/-3             |Aut|=  108 cands=18036 items= 11 nodes=   142775 L_X= 0 (raw= 0) cpu=  17.66s
+  [50/96] EWmax5:16/-0             |Aut|=  162 cands=18630 items=  5 nodes=   408117 L_X= 0 (raw= 0) cpu=  53.09s
+  [51/96] EWmax5:16/-3             |Aut|=   54 cands=17847 items=  8 nodes=   360863 L_X= 0 (raw= 0) cpu=  38.19s
+  [52/96] EWmax5:17/-0             |Aut|=  108 cands=18900 items= 13 nodes=   772965 L_X= 0 (raw= 0) cpu= 115.30s
+  [53/96] EWmax5:17/-3             |Aut|=  108 cands=17658 items= 10 nodes=   117985 L_X= 0 (raw= 0) cpu=  11.78s
+  [54/96] EWmax5:18/-0             |Aut|=   12 cands=19092 items= 24 nodes=  1674629 L_X= 0 (raw= 0) cpu= 244.51s
+  [55/96] EWmax5:18/-3             |Aut|=   12 cands=17982 items= 10 nodes=   437068 L_X= 0 (raw= 0) cpu=  52.04s
+  [56/96] EWmax5:19/-0             |Aut|=   12 cands=19284 items= 19 nodes=  1164641 L_X= 0 (raw= 0) cpu= 165.40s
+  [57/96] EWmax5:19/-3             |Aut|=   12 cands=18306 items= 18 nodes=   595432 L_X= 0 (raw= 0) cpu=  70.57s
+  [58/96] EWmax5:20/-0             |Aut|=   54 cands=18117 items= 14 nodes=   806850 L_X= 0 (raw= 0) cpu=  87.97s
+  [59/96] EWmax5:21/-0             |Aut|=  108 cands=17982 items=  5 nodes=   278007 L_X= 0 (raw= 0) cpu=  31.27s
+  [60/96] EWmax5:22/-0             |Aut|=   54 cands=18171 items=  6 nodes=   297583 L_X= 0 (raw= 0) cpu=  31.48s
+  [61/96] EWmax5:23/-0             |Aut|=   12 cands=18408 items= 16 nodes=   632852 L_X= 0 (raw= 0) cpu=  68.39s
+  [62/96] EWmax5:24/-0             |Aut|=   12 cands=18456 items= 13 nodes=   744618 L_X= 0 (raw= 0) cpu=  75.30s
+  [63/96] EWmax5:25/-0             |Aut|=   12 cands=18474 items= 16 nodes=   452845 L_X= 0 (raw= 0) cpu=  46.18s
+  [64/96] EWmax5:26/-3             |Aut|=   54 cands=17955 items= 13 nodes=   632892 L_X= 0 (raw= 0) cpu=  67.79s
+  [65/96] EWmax5:27/-3             |Aut|=   18 cands=17739 items= 11 nodes=   447212 L_X= 0 (raw= 0) cpu=  47.25s
+  [66/96] EWmax5:28/-3             |Aut|=   54 cands=17631 items= 21 nodes=   619500 L_X= 0 (raw= 0) cpu=  57.56s
+  [67/96] EWmax5:29/-1             |Aut|=   36 cands=17694 items= 11 nodes=   349477 L_X= 0 (raw= 0) cpu=  36.62s
+  [68/96] EWmax5:30/-1             |Aut|=   18 cands=17775 items= 13 nodes=   431183 L_X= 0 (raw= 0) cpu=  44.86s
+  [69/96] EWmax5:31/-1             |Aut|=   18 cands=17667 items= 18 nodes=   419123 L_X= 0 (raw= 0) cpu=  41.27s
+  [70/96] EWmax5:32/-1             |Aut|=   36 cands=17748 items= 18 nodes=   341421 L_X= 0 (raw= 0) cpu=  33.48s
+  [71/96] EWmax5:33/-0             |Aut|=   18 cands=17703 items= 11 nodes=   518798 L_X= 0 (raw= 0) cpu=  49.78s
+  [72/96] EWmax5:34/-0             |Aut|=  144 cands=17784 items= 23 nodes=   889664 L_X= 0 (raw= 0) cpu=  83.39s
+  [73/96] EWmax5:35/-0             |Aut|=    6 cands=18594 items= 12 nodes=   751750 L_X= 0 (raw= 0) cpu=  74.09s
+  [74/96] EWmax4:0                 |Aut|=   54 cands=19224 items= 25 nodes=  1622518 L_X= 0 (raw= 0) cpu= 167.26s
+  [75/96] EWmax4:1                 |Aut|=   24 cands=19752 items=  5 nodes=   725369 L_X= 0 (raw= 0) cpu=  84.14s
+  [76/96] EWmax4:2                 |Aut|=   18 cands=17892 items= 22 nodes=   829241 L_X= 0 (raw= 0) cpu=  82.07s
+  [77/96] EWmax4:3                 |Aut|=   18 cands=18018 items= 23 nodes=   975869 L_X= 0 (raw= 0) cpu=  95.89s
+  [78/96] EWmax4:4                 |Aut|=   18 cands=17892 items= 21 nodes=   917214 L_X= 0 (raw= 0) cpu=  86.76s
+  [79/96] EWmax4:5                 |Aut|=   18 cands=17640 items= 21 nodes=   621699 L_X= 0 (raw= 0) cpu=  59.03s
+  [80/96] EWmax4:6                 |Aut|=   72 cands=17640 items= 23 nodes=   716442 L_X= 0 (raw= 0) cpu=  67.47s
+  [81/96] EWmax4:7                 |Aut|=   72 cands=17514 items= 23 nodes=   658863 L_X= 0 (raw= 0) cpu=  60.11s
+  [82/96] EWmax4:8                 |Aut|=   72 cands=18144 items= 11 nodes=   404247 L_X= 0 (raw= 0) cpu=  40.16s
+  [83/96] EWmax4:9                 |Aut|=   72 cands=18144 items= 24 nodes=  1298173 L_X= 0 (raw= 0) cpu= 130.61s
+  [84/96] EWmax4:10                |Aut|=   72 cands=18144 items= 24 nodes=  1166795 L_X= 0 (raw= 0) cpu= 110.35s
+  [85/96] EWmax4:11                |Aut|=   72 cands=18144 items= 13 nodes=   696062 L_X= 0 (raw= 0) cpu=  65.00s
+  [86/96] EWmax4:12                |Aut|=    6 cands=17934 items= 21 nodes=   809742 L_X= 0 (raw= 0) cpu=  73.48s
+  [87/96] EWmax4:13                |Aut|=    6 cands=17976 items= 21 nodes=   818079 L_X= 0 (raw= 0) cpu=  75.52s
+  [88/96] EWmax4:14                |Aut|=    6 cands=17724 items= 21 nodes=   824114 L_X= 0 (raw= 0) cpu=  77.01s
+  [89/96] EWmax4:15                |Aut|=    6 cands=17808 items= 21 nodes=   774729 L_X= 0 (raw= 0) cpu=  70.56s
+  [90/96] EWmax4:16                |Aut|=    4 cands=17864 items= 21 nodes=   755595 L_X= 0 (raw= 0) cpu=  68.46s
+  [91/96] EWmax4:17                |Aut|=    8 cands=17920 items= 21 nodes=   680460 L_X= 0 (raw= 0) cpu=  62.29s
+  [92/96] EWmax4:18                |Aut|=    8 cands=17794 items= 21 nodes=   660479 L_X= 0 (raw= 0) cpu=  61.40s
+  [93/96] EWmax4:19                |Aut|=   36 cands=18900 items= 22 nodes=  1144332 L_X= 0 (raw= 0) cpu= 119.90s
+  [94/96] EWmax4:20                |Aut|=   72 cands=18720 items= 13 nodes=   802099 L_X= 0 (raw= 0) cpu=  79.77s
+  [95/96] EWmax4:21                |Aut|=    8 cands=19132 items= 11 nodes=   817223 L_X= 0 (raw= 0) cpu=  85.12s
+SUMME 96/96: cands=1770378, nodes=105050382, raw=33, L_X=107, cpu=11661.66s (9008 nodes/s CPU)
+Spezies mit L_X > 0: 8; mit L_X == 0: 88 (darunter alle 22 maximalen 4-MOLS(9), idx 74..95)
+
+--- TEIL A.5: run_s3_s7_fast.c (Stufen 3->4, 4->5 bis t4c4, sowie t4c5->t5c2->t6c0->0) ---
+[Lauf task-411 (Stufe 2->3 Bahnformel, Stufe 3->4, Stufe 4->5 t4c0..t4c4)]
+total 1.7M
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:31 t3c0.txt
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:31 t3c1.txt
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:33 t3c2.txt
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:41 t3c3.txt
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:41 t3c4.txt
+-rw-r--r-- 1 antigravity antigravity  10K Dec 21 08:41 t3c5.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c0.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c1.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c2.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c3.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c4.txt
+-rw-r--r-- 1 antigravity antigravity 103K Dec 21 09:18 t4c5.txt
+-rw-r--r-- 1 antigravity antigravity 1.1M Dec 21 09:18 t5c0.txt
+=== run_s3_s7_fast ===
+
+--- Stufe 3 ((7,9^3,5)_9): 6 Klassen geladen ---
+  t3c0 (|Aut|= 11664): cands=34992, m_sp= 0:9 1:54
+  t3c1 (|Aut|=244944): cands=46656, m_sp= 0:63
+  t3c2 (|Aut|= 69984): cands=29160, m_sp= 0:9 1:54
+  t3c3 (|Aut|= 34992): cands=    0, m_sp= 3:27 37:36
+  t3c4 (|Aut|=  1944): cands= 6480, m_sp= 8:27 10:9 11:27
+  t3c5 (|Aut|=  2592): cands=13608, m_sp= 8:54 9:9
+  Bahnformel 2->3 sp= 0 desarg:l0:M1-10-19/-0   : L_X=36, Formel=36.000000 OK
+  Bahnformel 2->3 sp= 1 desarg:l0:M1-10-19/-1   : L_X=28, Formel=28.000000 OK
+  Bahnformel 2->3 sp= 3 hall:l90:M81-82-84/-1   : L_X= 3, Formel=3.000000 OK
+  Bahnformel 2->3 sp= 8 dual_hall:l81:M0-1-2/-0 : L_X=15, Formel=15.000000 OK
+  Bahnformel 2->3 sp= 9 dual_hall:l81:M0-1-2/-6 : L_X= 9, Formel=9.000000 OK
+  Bahnformel 2->3 sp=10 dual_hall:l81:M0-1-90/-1: L_X= 2, Formel=2.000000 OK
+  Bahnformel 2->3 sp=11 dual_hall:l81:M0-1-3/-1 : L_X= 8, Formel=8.000000 OK
+  Bahnformel 2->3 sp=37 EWmax5:6/-2             : L_X= 6, Formel=6.000000 OK
+  -> Alle 8 Bahnformel-Checks Stufe 2->3 BESTANDEN!
+
+--- Stufe 3 -> 4: (7,9^3,5)_9 -> (8,9^4,5)_9 ---
+  t3c0: cands=34992, zc=    0, unions= 6 (dlx=34993, 0.54s)
+    union 0: edges=714420, color_nodes=22, parts=1
+    NEUE KLASSE t4c0: parent=t3c0, cands_next=     0, m3=[72,0,0,0,0,0]
+    union 1: edges=714420, color_nodes=38, parts=1
+    union 2: edges=714420, color_nodes=27, parts=1
+    NEUE KLASSE t4c1: parent=t3c0, cands_next=     0, m3=[54,9,9,0,0,0]
+    union 3: edges=714420, color_nodes=37, parts=1
+    union 4: edges=714420, color_nodes=14, parts=1
+    NEUE KLASSE t4c2: parent=t3c0, cands_next= 52488, m3=[72,0,0,0,0,0]
+    union 5: edges=714420, color_nodes=15, parts=1
+  t3c1: cands=46656, zc=    0, unions= 8 (dlx=46717, 0.95s)
+    union 0: edges=714420, color_nodes=17, parts=1
+    union 1: edges=714420, color_nodes=41, parts=1
+    union 2: edges=714420, color_nodes=36, parts=1
+    union 3: edges=714420, color_nodes=69, parts=1
+    union 4: edges=714420, color_nodes=20, parts=1
+    NEUE KLASSE t4c3: parent=t3c1, cands_next=     0, m3=[0,72,0,0,0,0]
+    union 5: edges=714420, color_nodes=13, parts=1
+    union 6: edges=714420, color_nodes=34, parts=1
+    union 7: edges=714420, color_nodes=67, parts=1
+  t3c2: cands=29160, zc=    0, unions= 5 (dlx=29225, 0.35s)
+    union 0: edges=714420, color_nodes=20, parts=1
+    NEUE KLASSE t4c4: parent=t3c2, cands_next=104976, m3=[0,0,72,0,0,0]
+    union 1: edges=714420, color_nodes=57, parts=1
+    union 2: edges=714420, color_nodes=30, parts=1
+    union 3: edges=714420, color_nodes=25, parts=1
+    union 4: edges=714420, color_nodes=19, parts=1
+  t3c3: cands=    0, zc=    0, unions= 0 (dlx=0, 0.01s)
+  t3c4: cands= 6480, zc=87480, unions= 0 (dlx=0, 0.01s)
+  t3c5: cands=13608, zc=    0, unions= 2 (dlx=11665, 0.07s)
+    union 0: edges=714420, color_nodes=22, parts=1
+    NEUE KLASSE t4c5: parent=t3c5, cands_next= 52488, m3=[0,0,0,0,0,72]
+    union 1: edges=714420, color_nodes=48, parts=1
+Stufe 4 ((8,9^4,5)_9): 6 Klassen (Beobachtungen je Klasse: t4c0=2 t4c1=11 t4c2=2 t4c3=1 t4c4=3 t4c5=2)
+
+--- Stufe 4 -> 5: (8,9^4,5)_9 -> (9,9^5,5)_9 ---
+  t4c0: cands=     0, zc=     0, unions= 0 (dlx=0, 0.05s)
+  t4c1: cands=     0, zc=     0, unions= 0 (dlx=0, 0.06s)
+  t4c2: cands= 52488, zc=     0, unions= 1 (dlx=1, 0.08s)
+    union 0: edges=12859560, color_nodes=16, parts=1
+    NEUE KLASSE t5c0: parent=t4c2, cands_next=     0, m4=[0,0,81,0,0,0]
+  t4c3: cands=     0, zc=     0, unions= 0 (dlx=0, 0.05s)
+  t4c4: cands=104976, zc=     0, unions= 2 (dlx=104977, 5.15s)
+    union 0: edges=12859560, color_nodes=27, parts=1
+    NEUE KLASSE t5c1: parent=t4c4, cands_next=472392, m4=[0,0,0,0,81,0]
+    union 1: edges=12859560, color_nodes=23, parts=1
+  t4c5: cands= 52488, zc=     0, unions= 1 (dlx=1, 0.10s)
+    union 0: edges=12859560, color_nodes=21, parts=1
+
+[Lauf task-435 (--finish-s5-s7: t4c5->t5c2, Stufe 5->6, Stufe 6->7)]
+=== run_s3_s7_fast ===
+
+--- Stufe 3 ((7,9^3,5)_9): 6 Klassen geladen ---
+  t3c0 (|Aut|= 11664): cands=34992, m_sp= 0:9 1:54
+  t3c1 (|Aut|=244944): cands=46656, m_sp= 0:63
+  t3c2 (|Aut|= 69984): cands=29160, m_sp= 0:9 1:54
+  t3c3 (|Aut|= 34992): cands=    0, m_sp= 3:27 37:36
+  t3c4 (|Aut|=  1944): cands= 6480, m_sp= 8:27 10:9 11:27
+  t3c5 (|Aut|=  2592): cands=13608, m_sp= 8:54 9:9
+  Bahnformel 2->3 sp= 0 desarg:l0:M1-10-19/-0   : L_X=36, Formel=36.000000 OK
+  Bahnformel 2->3 sp= 1 desarg:l0:M1-10-19/-1   : L_X=28, Formel=28.000000 OK
+  Bahnformel 2->3 sp= 3 hall:l90:M81-82-84/-1   : L_X= 3, Formel=3.000000 OK
+  Bahnformel 2->3 sp= 8 dual_hall:l81:M0-1-2/-0 : L_X=15, Formel=15.000000 OK
+  Bahnformel 2->3 sp= 9 dual_hall:l81:M0-1-2/-6 : L_X= 9, Formel=9.000000 OK
+  Bahnformel 2->3 sp=10 dual_hall:l81:M0-1-90/-1: L_X= 2, Formel=2.000000 OK
+  Bahnformel 2->3 sp=11 dual_hall:l81:M0-1-3/-1 : L_X= 8, Formel=8.000000 OK
+  Bahnformel 2->3 sp=37 EWmax5:6/-2             : L_X= 6, Formel=6.000000 OK
+  -> Alle 8 Bahnformel-Checks Stufe 2->3 BESTANDEN!
+
+=== --finish-s5-s7: Lade t4c5, t5c0, t5c1 und schliesse Kette ab ===
+  t4c5: cands=52488, zc=0, unions=1 (dlx=1, 0.10s)
+    union 0: edges=12859560, color_nodes=21, parts=1
+    NEUE KLASSE t5c2: parent=t4c5, OA(59049;5,9,9) OK, cands_next=0
+
+--- Stufe 5 -> 6: (9,9^5,5)_9 -> (10,9^6,5)_9 ---
+  t5c0: cands=0
+  t5c2: cands=0
+  t5c1: cands=472392, zc=0, unions=1 (dlx=1, 1.34s)
+    union 0: edges=208324872, color_nodes=15, parts=1 (74.51s)
+    NEUE KLASSE t6c0: parent=t5c1, OA(531441;6,10,9) OK
+
+--- Stufe 6 -> 7: (10,9^6,5)_9 -> (11,9^7,5)_9 ---
+  t6c0: cands=0 (nodes=4849399, 8.58s)
+Stufe 7 ((11,9^7,5)_9): 0 Klassen (KEIN CODE EXISTIERT)
+FINISH_S5_S7_DONE 0 (198.13 s)
+
+--- TEIL A.6: Roh-Vereinigungen u=1..22 (task-393) & u=23..33 (Python-OA+IC) ---
+  u= 1/33 sp= 0 desarg:l0:M1-10-19/-0    w= 6 parts=1 (color_nodes=30, dlx_s=-1/-1, 0.01s) classes=[0]
+  u= 2/33 sp= 0 desarg:l0:M1-10-19/-0    w= 2 parts=1 (color_nodes=14, dlx_s=-1/-1, 0.01s) classes=[1]
+  u= 3/33 sp= 0 desarg:l0:M1-10-19/-0    w= 6 parts=1 (color_nodes=15, dlx_s=-1/-1, 0.00s) classes=[0]
+  u= 4/33 sp= 0 desarg:l0:M1-10-19/-0    w= 6 parts=1 (color_nodes=16, dlx_s=-1/-1, 0.01s) classes=[1]
+  u= 5/33 sp= 0 desarg:l0:M1-10-19/-0    w= 6 parts=1 (color_nodes=30, dlx_s=-1/-1, 0.01s) classes=[0]
+  u= 6/33 sp= 0 desarg:l0:M1-10-19/-0    w= 6 parts=1 (color_nodes=17, dlx_s=-1/-1, 0.00s) classes=[0]
+  u= 7/33 sp= 0 desarg:l0:M1-10-19/-0    w= 1 parts=1 (color_nodes=21, dlx_s=-1/-1, 0.01s) classes=[2]
+  u= 8/33 sp= 0 desarg:l0:M1-10-19/-0    w= 3 parts=1 (color_nodes=23, dlx_s=-1/-1, 0.01s) classes=[2]
+  u= 9/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=13, dlx_s=-1/-1, 0.00s) classes=[0]
+  u=10/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=43, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=11/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=17, dlx_s=-1/-1, 0.01s) classes=[2]
+  u=12/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=17, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=13/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=24, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=14/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=40, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=15/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=22, dlx_s=-1/-1, 0.00s) classes=[0]
+  u=16/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=17, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=17/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=9, dlx_s=-1/-1, 0.00s) classes=[2]
+  u=18/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=20, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=19/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=20, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=20/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=29, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=21/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=17, dlx_s=-1/-1, 0.01s) classes=[0]
+  u=22/33 sp= 1 desarg:l0:M1-10-19/-1    w= 2 parts=1 (color_nodes=14, dlx_s=-1/-1, 0.01s) classes=[0]
+  (u=23..33: alle 11 parts=1, OA(729;3,7,9)=OK; u=23: t3c3 (w=3); u=24,29,30,31: t3c4 (w=6+2+4+4=16); u=25,26,27,28: t3c5 (w=3+6+3+6=18); u=32,33: t3c3 (w=3+3=6))
+
+--- TEIL A.7: indep_final7_gemini.c (Meet-in-the-Middle Endschritt + Positivkontrolle) ---
+=== indep_final7_gemini: /tmp/t7_codes/t5c1.txt (K=9, T=5, N=59049) split=(4,5) ===
+Kandidaten gefunden: 472392 (erwartet 472392) in 3.20 s -> BESTANDEN
+=== indep_final7_gemini: /tmp/t7_codes/t6c0.txt (K=10, T=6, N=531441) split=(5,5) ===
+Kandidaten gefunden: 0 (erwartet 0) in 44.53 s -> BESTANDEN
+
+--- TEIL A.8: Nichtlinearitaet / Nicht-Additivitaet & PRS(10,6)_9-Aequivalenz ---
+[t3c0..5 Interkalate/Z_3^2 (task-348)]
+t3c0: ics=[(0, 1260)], sq3=[(36, 1260)], non_Z3^2_loops=0/1260
+t3c1: ics=[(0, 1260)], sq3=[(36, 1260)], non_Z3^2_loops=0/1260
+t3c2: ics=[(0, 1260)], sq3=[(36, 1260)], non_Z3^2_loops=0/1260
+t3c3: ics=[(0, 1260)], sq3=[(36, 1260)], non_Z3^2_loops=0/1260
+t3c4: ics=[(0, 648), (72, 612)], sq3=[(0, 612), (36, 648)], non_Z3^2_loops=612/1260
+t3c5: ics=[(0, 612), (72, 648)], sq3=[(0, 648), (36, 612)], non_Z3^2_loops=648/1260
+[t3c0..3 exakte F_3-Additivitaet / GF(9)-Linearitaet]
+  t3c0: is_z32=True, F3-additive=True, comm=True, |subalg|=9, GF(9)-linear=True
+  t3c1: is_z32=True, F3-additive=True, comm=True, |subalg|=9, GF(9)-linear=True
+  t3c2: is_z32=True, F3-additive=True, comm=True, |subalg|=9, GF(9)-linear=True
+  t3c3: is_z32=True, F3-additive=True, comm=False, |subalg|=81, GF(9)-linear=False (28/36 Paare S(i,j) nicht kommutativ; Zeuge S(1,4)=((2,2),(2,0)), S(1,5)=((2,1),(1,0)))
+[t4c0..5 & t5c0..1 (task-439)]
+t4c0   ( 8,9^4,5)_9: ics=[(0, 280)], sq3=[(36, 280)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t4c1   ( 8,9^4,5)_9: ics=[(0, 280)], sq3=[(36, 280)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t4c2   ( 8,9^4,5)_9: ics=[(0, 280)], sq3=[(36, 280)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t4c3   ( 8,9^4,5)_9: ics=[(0, 280)], sq3=[(36, 280)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t4c4   ( 8,9^4,5)_9: ics=[(0, 280)], sq3=[(36, 280)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t4c5   ( 8,9^4,5)_9: ics=[(0, 129), (72, 151)], sq3=[(0, 151), (36, 129)], non-Z3^2
+t5c0   ( 9,9^5,5)_9: ics=[(0, 840)], sq3=[(36, 840)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+t5c1   ( 9,9^5,5)_9: ics=[(0, 840)], sq3=[(36, 840)], F3-add=True, comm=True, |subalg|=9, GF9-lin=True
+[t5c2, t6c0 ~= PRS(10,6)_9 & GF(9)-Syndromtest (task-453)]
+=== check_t5c2_and_t6c0 ===
+  t5c2       (k=9, t=5): ic_hist=[(0, 816), (72, 864)], sq3_hist=[(0, 864), (36, 816)], all_Z3sq=False -> NICHT GF(3)-additiv (und nicht linear)!
+
+=== Direkter Aequivalenztest t6c0 ~= PRS(10, 6)_9 ===
+  1) t6c0 ist EXAKT F_3-additiv auf allen 531.441 Wörtern (alle 4 Pruefspalten = Summe von f_i(x_i))!
+  2) Zentralisator-/Endomorphismen-Algebra der Pruefabbildungen: kommutativ = JA, Groesse = 9 (= GF(9)!)
+  3) Alle 8 von Null verschiedenen Elemente der Algebra sind invertierbar -> t6c0 ist EXAKT GF(9)-linear [10,6,5]_9!
+  4) Mit arcs_gemini (1 Klasse 10-Boegen in PG(3,9)): t6c0 ~= PRS(10, 6)_9 = Dual(NRC [10,4,7]_9) (BESTANDEN).
+
+=== Unabhaengiger GF(9)-Syndrom-Test: PRS(10, 6)_9 = Dual(NRC [10, 4, 7]_9) ===
+  Alle 210 4x4-Minoren von H (NRC [10,4,7]_9) haben vollen Rang 4 (OK).
+  Syndrome Gewicht <= 3 erreichbar: 6561 / 6561, unerreichbar: 0 (erwartet 0)
+  Positivkontrolle PRS(9,5)_9 (9 Spalten): unerreichbare Syndrome = 8 (x 9^5 = 472392, erwartet 472392)
+T5C2_T6C0_CHECK_DONE 0
