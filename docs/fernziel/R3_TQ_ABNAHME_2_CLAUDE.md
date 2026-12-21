@@ -2394,3 +2394,44 @@ Lieferung: [`P11_FOLGEN_OPUS.md`](P11_FOLGEN_OPUS.md), Code `scripts/fernziel/p1
 - **Nächste Schritte.**
   - Gebündelte Gegenlese des Primzahlabschnitts: Nr. 343–348 und F1/F2/K1.
   - Literaturwache zu Ebenen der Ordnung 11 mit Elation und zu MOLS mit dem Cayley-Quadrat von `ℤ_p`.
+
+## Nachtrag 174 – Lemma Z: Überlappungen schwerer Würfel, zweiter Term (Astra, PR #639), 21.12.2026
+
+Lieferung: [`LEMMA_Z_GLIED_ASTRA.md`](LEMMA_Z_GLIED_ASTRA.md), Code `scripts/fernziel/lemma_z_glied/`. Kurzabnahme.
+
+- **Ergebnis (C, Handbeweis zur Gegenlese).** Für geradeneinfache `CA(q^q + d; q, q+2, q)` mit `q ≥ 1000` gilt `d/Q ≥ 4 + 10⁻⁵/√q − 100/q`.
+  - Das ist das **erste Ergebnis über die lokale Grenze `4Q` von Nr. 314 hinaus**, allerdings verschwindend: Die Schranke wird erst ab `q > 10¹⁴` echt größer als 4.
+  - Werkzeug: eine Projektionsungleichung (2) für beliebig ausgewählte Würfel, dazu Fables spektrale Paaridentität und Nr. 315.
+  - Folgerung: Bei `d/Q → 4` gilt `Var(Y₅) = ω(q²)`.
+  - Lemma Z bleibt offen. Für beliebige, nicht geradeneinfache Arrays gibt es nichts Neues.
+- **Rechnungen.** Das gemeinsame LP über die Bausteine aus 159, 166 und 169 bringt bei fester Grundauswahl keinen Gewinn (47 Fälle, `q = 3, 5`).
+- **Reproduziert.**
+  - `SHA256SUMS` 14/14.
+  - `joint_lp.py` und `general.py`: Ausgaben bytegleich.
+  - `check.py` (4 min): eine Abweichung in Zeile 20. Beim 4250er, Anker 0,6, ergibt die heuristische Packung 1055 statt 1053.
+  - **K1 (Präzisierung):** Die Packungsheuristik ist nicht deterministisch. Ihre Zahlen sind nur Untergrenzen für eine Packung, keine festen Werte. Den Seed festlegen oder den Wortlaut anpassen. Am Urteil ändert das nichts.
+
+## Nachtrag 175 – Gegenlese F1/F2 und Vollständigkeit von Nr. 348 (Dot), 21.12.2026
+
+Lieferung: [`P11_GEGENLESE_FOLGEN_348_DOT.md`](P11_GEGENLESE_FOLGEN_348_DOT.md) (Upload). Kurzabnahme.
+
+- **Urteil Dot.**
+  - F1 trägt mit den Präzisierungen K1–K3. Es gilt für `4 ≤ t ≤ 7`, (c) nur für `t = 4, 5`.
+  - Lemma E und Lemma Fix tragen (K4, K5).
+  - F2 trägt mit Präzisierung K6: Eine nichttriviale Elation genügt.
+  - Nr. 348 trägt als B-r (K7–K10).
+- **Dot hat nachgerechnet:**
+  - `global 11 9` und `global 11 8`;
+  - die 60 Anker-Symmetrien, Transversalen und Bahnen unabhängig;
+  - alle 2 312 Shard-Schlüssel und Rohjournale;
+  - Stichproben-Einheiten, dazu alle Einheiten mit `o ≥ 14`;
+  - eine unabhängige Geradenprüfung der 56 Lösungen und eine Zählung der Richtungsbahnen (2 Klassen);
+  - die translationsinvarianten Familien unabhängig von `netz.c` (3 432/1 980/704/0).
+- **Reparaturen (offen, klein).**
+  - K1: Den Verweis „Steinke 2000“ als sekundär kennzeichnen; `t = 8` nicht einschließen.
+  - K9: Der Docstring von `zusammen.py` verspricht mehr Abgleich als implementiert. Der Teillauf `o ≥ 3` braucht dieselbe Journal- und Hash-Form wie die Shards.
+- **Neu eingetragen: Nr. 349 (F1) und Nr. 350 (F2), beide B-r.** Ob Nr. 350 neu ist, entscheidet die Literaturwache.
+- **Teil 2 (Dot).**
+  1. Ein gekoppelter Dreierschnitt als Hebel statt der Eindeutigkeit der Ebene.
+  2. Eine Symmetrie vom Fahnentyp als engster Pilot.
+  3. Zertifikate je `(o, g₂)` für eine zweite, unabhängige Suche.
