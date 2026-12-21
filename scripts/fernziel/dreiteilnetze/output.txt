@@ -1,0 +1,719 @@
+# dreiteilnetze 2026-12-21T11:48:51Z, Commit c96aa1d
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads; Nauty&Traces version 2.8081 (64 bits)
+# EW-Daten: 0128ba744c2b6a9f48429baeba41d3b0ac1f03ee76cef0bbab7d4c83e197532e  maxMOLS9.4.txt 8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599  maxMOLS9.5.txt 
+
+===== python3 gen_classes.py =====
+k=2, n=10: 7 Spezies  [0 s]
+k=2, n=9: 11 Spezies  [1 s]
+k=2, n=8: 15 Spezies  [1 s]
+k=2, n=7: 56 Spezies  [2 s]
+4-MOLS(9): nicht maximal 74, maximal 22, zusammen 96; davon einbettbar 27 (aus den Ebenen: 27)
+k=2, n=6: 96 Spezies  [6 s]
+Stufe t=2: (9, 9^2, 8)_9: 11 Klassen
+  hall:0:81: Kandidaten 216, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hall:0:0: Kandidaten 96, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hall:90:81: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:0:0: Kandidaten 96, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:81:0: Kandidaten 216, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:81:90: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:0:35: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:0:2: Kandidaten 54, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:13:3: Kandidaten 36, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:13:18: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  desarg:0:81: Kandidaten 648, U 1, Partitionen 1, Klassen 1; dlx2: cols=54432 rows=648 solutions=1 nodes=649 [0.1 s]
+Stufe t=3: (10, 9^3, 8)_9: 1 Klassen  [0.1 s Wanduhr]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+Stufe t=4: (11, 9^4, 8)_9: 0 Klassen  [0.0 s Wanduhr]
+Kette m=1 fertig  [7 s]
+Stufe t=2: (8, 9^2, 7)_9: 15 Klassen
+  hall:0:0-81: Kandidaten 408, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hall:0:0-9: Kandidaten 384, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hall:90:81-82: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hall:90:81-90: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:0:0-9: Kandidaten 384, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:81:0-1: Kandidaten 432, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:0:0-81: Kandidaten 192, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:0:2-10: Kandidaten 324, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:0:2-35: Kandidaten 270, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:0:35-43: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  dualhall:81:0-90: Kandidaten 1080, U 0, Partitionen 0, Klassen 0; dlx2: 4608 offene t-Muster ohne Kandidat; dlx2: cols=31680 rows=1080 solutions=0 nodes=0 [0.0 s]
+  hughes:0:35-59: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:13:3-15: Kandidaten 192, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  hughes:13:3-18: Kandidaten 84, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  desarg:0:81-82: Kandidaten 1296, U 2, Partitionen 2, Klassen 1; dlx2: cols=36288 rows=1296 solutions=2 nodes=1297 [0.1 s]
+Stufe t=3: (9, 9^3, 7)_9: 1 Klassen  [0.1 s Wanduhr]
+  t3c0: Kandidaten 5832, U 1, Partitionen 1, Klassen 1; dlx2: cols=734832 rows=5832 solutions=1 nodes=5833 [0.5 s]
+Stufe t=4: (10, 9^4, 7)_9: 1 Klassen  [0.6 s Wanduhr]
+  t4c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.2 s]
+Stufe t=5: (11, 9^5, 7)_9: 0 Klassen  [0.2 s Wanduhr]
+Kette m=2 fertig  [9 s]
+Stufe t=2: (7, 9^2, 6)_9: 56 Klassen
+  hall:0:0-9-81: Kandidaten 6504, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6504 solutions=0 nodes=8 [0.0 s]
+  hall:0:0-9-18: Kandidaten 6120, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6120 solutions=0 nodes=22 [0.1 s]
+  hall:0:0-9-27: Kandidaten 7088, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7088 solutions=0 nodes=33 [0.1 s]
+  hall:90:81-82-83: Kandidaten 4536, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=4536 solutions=0 nodes=6 [0.0 s]
+  dualhall:0:0-9-18: Kandidaten 6264, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6264 solutions=0 nodes=16 [0.0 s]
+  dualhall:0:0-9-27: Kandidaten 7080, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7080 solutions=0 nodes=8 [0.0 s]
+  hall:90:81-82-84: Kandidaten 9720, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=9720 solutions=0 nodes=630 [0.1 s]
+  dualhall:81:0-1-90: Kandidaten 5400, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=5400 solutions=0 nodes=25 [0.0 s]
+  dualhall:81:0-1-3: Kandidaten 7200, U 2, Partitionen 2, Klassen 1; dlx2: cols=22680 rows=7200 solutions=2 nodes=1297 [0.1 s]
+  hughes:0:2-10-18: Kandidaten 6480, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6480 solutions=0 nodes=21 [0.0 s]
+  hughes:0:2-10-35: Kandidaten 6588, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6588 solutions=0 nodes=22 [0.0 s]
+  hughes:0:2-35-43: Kandidaten 6534, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6534 solutions=0 nodes=15 [0.0 s]
+  hughes:0:2-35-59: Kandidaten 6696, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6696 solutions=0 nodes=23 [0.0 s]
+  desarg:0:81-82-83: Kandidaten 5832, U 9, Partitionen 9, Klassen 2; dlx2: cols=22680 rows=5832 solutions=9 nodes=5995 [0.4 s]
+  hughes:0:35-43-59: Kandidaten 6480, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6480 solutions=0 nodes=20 [0.0 s]
+  hughes:0:35-43-51: Kandidaten 8424, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8424 solutions=0 nodes=366 [0.1 s]
+  hughes:13:3-15-18: Kandidaten 6354, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6354 solutions=0 nodes=21 [0.0 s]
+  hughes:13:3-15-34: Kandidaten 6606, U 0, Partitionen 0, Klassen 0; dlx2: 3 offene t-Muster ohne Kandidat; dlx2: cols=22677 rows=6606 solutions=0 nodes=0 [0.0 s]
+  hughes:13:3-15-87: Kandidaten 6876, U 0, Partitionen 0, Klassen 0; dlx2: 12 offene t-Muster ohne Kandidat; dlx2: cols=22668 rows=6876 solutions=0 nodes=0 [0.0 s]
+  EWmax5:0: Kandidaten 7272, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7272 solutions=0 nodes=29 [0.1 s]
+  EWmax5:1: Kandidaten 7668, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7668 solutions=0 nodes=16 [0.1 s]
+  EWmax5:2: Kandidaten 5400, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=5400 solutions=0 nodes=34 [0.0 s]
+  EWmax5:3: Kandidaten 4968, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=4968 solutions=0 nodes=3 [0.0 s]
+  EWmax5:4: Kandidaten 9072, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=9072 solutions=0 nodes=190 [0.1 s]
+  EWmax5:5: Kandidaten 8424, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8424 solutions=0 nodes=284 [0.1 s]
+  dualhall:81:0-1-2: Kandidaten 10584, U 9, Partitionen 9, Klassen 1; dlx2: cols=22680 rows=10584 solutions=9 nodes=6201 [0.5 s]
+  EWmax5:7: Kandidaten 7776, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7776 solutions=0 nodes=461 [0.1 s]
+  EWmax5:9: Kandidaten 8208, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8208 solutions=0 nodes=207 [0.1 s]
+  EWmax5:8: Kandidaten 7992, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7992 solutions=0 nodes=454 [0.1 s]
+  EWmax5:10: Kandidaten 8640, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8640 solutions=0 nodes=212 [0.1 s]
+  EWmax5:11: Kandidaten 8640, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8640 solutions=0 nodes=181 [0.1 s]
+  EWmax5:6: Kandidaten 7776, U 3, Partitionen 3, Klassen 1; dlx2: cols=22680 rows=7776 solutions=3 nodes=2553 [0.3 s]
+  EWmax5:12: Kandidaten 8856, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8856 solutions=0 nodes=163 [0.1 s]
+  EWmax5:13: Kandidaten 8505, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8505 solutions=0 nodes=194 [0.1 s]
+  EWmax5:14: Kandidaten 8586, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8586 solutions=0 nodes=234 [0.1 s]
+  EWmax5:16: Kandidaten 8343, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8343 solutions=0 nodes=164 [0.1 s]
+  EWmax5:15: Kandidaten 8262, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8262 solutions=0 nodes=317 [0.1 s]
+  EWmax5:18: Kandidaten 7794, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7794 solutions=0 nodes=30 [0.1 s]
+  EWmax5:17: Kandidaten 8424, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8424 solutions=0 nodes=296 [0.1 s]
+  EWmax5:19: Kandidaten 7164, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7164 solutions=0 nodes=25 [0.0 s]
+  EWmax5:20: Kandidaten 9126, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=9126 solutions=0 nodes=40 [0.1 s]
+  EWmax5:21: Kandidaten 9396, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=9396 solutions=0 nodes=15 [0.1 s]
+  EWmax5:23: Kandidaten 6120, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6120 solutions=0 nodes=7 [0.0 s]
+  EWmax5:22: Kandidaten 7938, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7938 solutions=0 nodes=7 [0.0 s]
+  EWmax5:24: Kandidaten 5760, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=5760 solutions=0 nodes=11 [0.0 s]
+  EWmax5:25: Kandidaten 6768, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=6768 solutions=0 nodes=17 [0.0 s]
+  EWmax5:27: Kandidaten 8505, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8505 solutions=0 nodes=129 [0.0 s]
+  EWmax5:26: Kandidaten 8181, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8181 solutions=0 nodes=208 [0.1 s]
+  EWmax5:29: Kandidaten 8370, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8370 solutions=0 nodes=211 [0.1 s]
+  EWmax5:28: Kandidaten 8667, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8667 solutions=0 nodes=136 [0.1 s]
+  EWmax5:30: Kandidaten 8451, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8451 solutions=0 nodes=178 [0.1 s]
+  EWmax5:31: Kandidaten 8613, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8613 solutions=0 nodes=169 [0.1 s]
+  EWmax5:32: Kandidaten 8694, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8694 solutions=0 nodes=292 [0.1 s]
+  EWmax5:34: Kandidaten 8640, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8640 solutions=0 nodes=220 [0.1 s]
+  EWmax5:33: Kandidaten 8559, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=8559 solutions=0 nodes=174 [0.1 s]
+  EWmax5:35: Kandidaten 7164, U 0, Partitionen 0, Klassen 0; dlx2: cols=22680 rows=7164 solutions=0 nodes=20 [0.0 s]
+Stufe t=3: (8, 9^3, 6)_9: 5 Klassen  [1.2 s Wanduhr]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c2: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c4: Kandidaten 11664, U 2, Partitionen 2, Klassen 1; dlx2: cols=408240 rows=11664 solutions=2 nodes=11665 [0.8 s]
+  t3c1: Kandidaten 11664, U 2, Partitionen 2, Klassen 1; dlx2: cols=408240 rows=11664 solutions=2 nodes=11665 [0.9 s]
+  t3c3: Kandidaten 11664, U 2, Partitionen 2, Klassen 1; dlx2: cols=408240 rows=11664 solutions=2 nodes=11665 [0.9 s]
+Stufe t=4: (9, 9^4, 6)_9: 3 Klassen  [0.9 s Wanduhr]
+  t4c0: Kandidaten 52488, U 1, Partitionen 1, Klassen 1; dlx2: cols=6613488 rows=52488 solutions=1 nodes=52489 [8.2 s]
+  t4c1: Kandidaten 52488, U 1, Partitionen 1, Klassen 1; dlx2: cols=6613488 rows=52488 solutions=1 nodes=52489 [8.5 s]
+  t4c2: Kandidaten 52488, U 1, Partitionen 1, Klassen 1; dlx2: cols=6613488 rows=52488 solutions=1 nodes=52489 [9.3 s]
+Stufe t=5: (10, 9^5, 6)_9: 3 Klassen  [9.6 s Wanduhr]
+  t5c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.4 s]
+  t5c1: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.8 s]
+  t5c2: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [1.8 s]
+Stufe t=6: (11, 9^6, 6)_9: 0 Klassen  [1.9 s Wanduhr]
+Kette m=3 fertig  [31 s]
+linear [7,3,5]_9: 3 Klassen  [33 s]
+linear [8,4,5]_9: 5 Klassen  [56 s]
+linear [9,5,5]_9: 2 Klassen  [87 s]
+linear [10,6,5]_9: 1 Klassen  [162 s]
+  EWmax5:6/-2: markiert 6, Klassen 1 [10.6 s]
+  dualhall:81:0-1-2/-0: markiert 15, Klassen 2 [38.0 s]
+  (7, 9^3, 5): t3c0f6fbdb114 nichtlinear
+  (7, 9^3, 5): t3c3ff6542536 nichtlinear
+  (7, 9^3, 5): t3cb24fb89843 nichtlinear
+  (8, 9^4, 5): t4cee4ce6bf15 nichtlinear
+  (9, 9^5, 5): t5c94850ae1a9 nichtlinear
+Kette m=4 (nichtlinear) bis (9, 9^5) fertig  [218 s]
+Zellen: {'(6,2)': 96, '(7,2)': 56, '(7,3)': 6, '(8,2)': 15, '(8,3)': 5, '(8,4)': 6, '(9,2)': 11, '(9,3)': 1, '(9,4)': 3, '(9,5)': 3, '(10,2)': 7, '(10,3)': 1, '(10,4)': 1, '(10,5)': 3, '(10,6)': 1}
+[gen_classes 222 s]
+[Dauer 221.960283657 s]
+
+===== python3 gen_kontrollen.py =====
+Stufe t=2: (7, 7^2, 6)_7: 1 Klassen
+  desarg:0:49: Kandidaten 294, U 1, Partitionen 1, Klassen 1; dlx2: cols=10290 rows=294 solutions=1 nodes=295 [0.0 s]
+Stufe t=3: (8, 7^3, 6)_7: 1 Klassen  [0.1 s Wanduhr]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+Stufe t=4: (9, 7^4, 6)_7: 0 Klassen  [0.0 s Wanduhr]
+Stufe t=2: (6, 7^2, 5)_7: 1 Klassen
+  desarg:0:49-50: Kandidaten 588, U 2, Partitionen 2, Klassen 1; dlx2: cols=5880 rows=588 solutions=2 nodes=589 [0.1 s]
+Stufe t=3: (7, 7^3, 5)_7: 1 Klassen  [0.1 s Wanduhr]
+  t3c0: Kandidaten 2058, U 1, Partitionen 1, Klassen 1; dlx2: cols=72030 rows=2058 solutions=1 nodes=2059 [0.1 s]
+Stufe t=4: (8, 7^4, 5)_7: 1 Klassen  [0.1 s Wanduhr]
+  t4c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+Stufe t=5: (9, 7^5, 5)_7: 0 Klassen  [0.0 s Wanduhr]
+q=7: Zellen {'(6,2)': 1, '(7,2)': 1, '(7,3)': 1, '(8,3)': 1, '(8,4)': 1} [0 s]
+Stufe t=2: (8, 8^2, 7)_8: 1 Klassen
+  desarg:0:64: Kandidaten 4480, U 10, Partitionen 10, Klassen 2; dlx2: cols=25088 rows=4480 solutions=10 nodes=4680 [0.4 s]
+Stufe t=3: (9, 8^3, 7)_8: 2 Klassen  [0.4 s Wanduhr]
+  t3c1: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+Stufe t=4: (10, 8^4, 7)_8: 0 Klassen  [0.0 s Wanduhr]
+Stufe t=2: (7, 8^2, 6)_8: 1 Klassen
+  desarg:0:64-65: Kandidaten 4480, U 10, Partitionen 10, Klassen 2; dlx2: cols=15680 rows=4480 solutions=10 nodes=4714 [0.3 s]
+Stufe t=3: (8, 8^3, 6)_8: 2 Klassen  [0.3 s Wanduhr]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c1: Kandidaten 3584, U 1, Partitionen 1, Klassen 1; dlx2: cols=250880 rows=3584 solutions=1 nodes=3585 [0.2 s]
+Stufe t=4: (9, 8^4, 6)_8: 1 Klassen  [0.3 s Wanduhr]
+  t4c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.1 s]
+Stufe t=5: (10, 8^5, 6)_8: 0 Klassen  [0.1 s Wanduhr]
+Stufe t=2: (6, 8^2, 5)_8: 1 Klassen
+  desarg:0:64-65-66: Kandidaten 4480, U 10, Partitionen 10, Klassen 2; dlx2: cols=8960 rows=4480 solutions=10 nodes=5280 [0.2 s]
+Stufe t=3: (7, 8^3, 5)_8: 2 Klassen  [0.3 s Wanduhr]
+  t3c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.0 s]
+  t3c1: Kandidaten 7168, U 2, Partitionen 2, Klassen 1; dlx2: cols=125440 rows=7168 solutions=2 nodes=7169 [0.4 s]
+Stufe t=4: (8, 8^4, 5)_8: 1 Klassen  [0.4 s Wanduhr]
+  t4c0: Kandidaten 28672, U 1, Partitionen 1, Klassen 1; dlx2: cols=1605632 rows=28672 solutions=1 nodes=28673 [2.2 s]
+Stufe t=5: (9, 8^5, 5)_8: 1 Klassen  [2.5 s Wanduhr]
+  t5c0: Kandidaten 0, U 0, Partitionen 0, Klassen 0;  [0.3 s]
+Stufe t=6: (10, 8^6, 5)_8: 0 Klassen  [0.4 s Wanduhr]
+q=8: Zellen {'(6,2)': 1, '(7,2)': 1, '(7,3)': 2, '(8,2)': 1, '(8,3)': 2, '(8,4)': 1, '(9,3)': 2, '(9,4)': 1, '(9,5)': 1} [7 s]
+[Dauer 6.809051002 s]
+
+===== python3 kontrollen.py =====
+  q=8 Z8: Pfad B Z8, Pfad A Z8  ok
+  q=8 Z4xZ2: Pfad B Z4xZ2, Pfad A Z4xZ2  ok
+  q=8 Z2^3: Pfad B Z2^3, Pfad A Z2^3  ok
+  q=8 D4: Pfad B D4, Pfad A D4  ok
+  q=8 Q8: Pfad B Q8, Pfad A Q8  ok
+  q=9 Z9: Pfad B Z9, Pfad A Z9  ok
+  q=9 Z3^2: Pfad B Z3^2, Pfad A Z3^2  ok
+  Nicht-Gruppe: Pfad B 'keine', Pfad A 'keine'
+  4-Netz phi = Jordanblock [[2,1],[0,2]]: Pfad B desarg 0, transl 1; Pfad A desarg 0
+  4-Netz phi = Mult. mit i: [[0,2],[1,0]]: Pfad B desarg 1, transl 1; Pfad A desarg 1
+  4-Netz phi = diag(1,1) = 1·I: Pfad B desarg 1, transl 1; Pfad A desarg 1
+Kontrollen bestanden
+[Dauer .612255333 s]
+
+===== python3 pfad_a.py 7 pa7.json classes_q7.json =====
+q=7: Gruppen ['Z7']; AG(2,7): 2 Isomorphieklassen von 4-Teilnetzen; 2 Klassen von Translations-4-Netzen; 3-Teilnetz von AG = Z7  [0 s]
+  2 Spezies analysiert  [0 s]
+  Verkürzungen von 3 Klassen  [1 s]
+  fertig  [1 s]
+[Dauer .578719727 s]
+
+===== python3 pfad_b_run.py 7 pa7.json classes_q7.json =====
+  q=7 (6, 7^2) cb7dc80c11: Pfad A = Pfad B: ja
+  q=7 (7, 7^2) c0a2259b91: Pfad A = Pfad B: ja
+  q=7 (7, 7^3) 4060dc40c7: Pfad A = Pfad B: ja
+  q=7 (8, 7^3) ff51a49dbf: Pfad A = Pfad B: ja
+  q=7 (8, 7^4) b355311a8a: Pfad A = Pfad B: ja
+q=7: 5 Klassen verglichen, Abweichungen: 0  [0 s]
+[Dauer .188427375 s]
+
+===== python3 pfad_a.py 8 pa8.json classes_q8.json =====
+q=8: Gruppen ['Z8', 'Z4xZ2', 'Z2^3', 'D4', 'Q8']; AG(2,8): 1 Isomorphieklassen von 4-Teilnetzen; 1 Klassen von Translations-4-Netzen; 3-Teilnetz von AG = Z2^3  [1 s]
+  3 Spezies analysiert  [1 s]
+  Verkürzungen von 9 Klassen  [3 s]
+  fertig  [3 s]
+[Dauer 2.890413823 s]
+
+===== python3 pfad_b_run.py 8 pa8.json classes_q8.json =====
+  q=8 (6, 8^2) 46cc0c4e54: Pfad A = Pfad B: ja
+  q=8 (7, 8^2) 376ee4a86c: Pfad A = Pfad B: ja
+  q=8 (8, 8^2) d134096252: Pfad A = Pfad B: ja
+  q=8 (7, 8^3) 273d442391: Pfad A = Pfad B: ja
+  q=8 (7, 8^3) e82f2586d0: Pfad A = Pfad B: ja
+  q=8 (8, 8^3) 46751f5556: Pfad A = Pfad B: ja
+  q=8 (8, 8^3) 6050961087: Pfad A = Pfad B: ja
+  q=8 (9, 8^3) 2f6d03d7fb: Pfad A = Pfad B: ja
+  q=8 (9, 8^3) 73a579ad94: Pfad A = Pfad B: ja
+  q=8 (8, 8^4) ec708964b5: Pfad A = Pfad B: ja
+  q=8 (9, 8^4) 93ca16339c: Pfad A = Pfad B: ja
+  q=8 (9, 8^5) 17f0366d89: Pfad A = Pfad B: ja
+q=8: 12 Klassen verglichen, Abweichungen: 0  [5 s]
+[Dauer 4.826944390 s]
+
+===== python3 pfad_a.py 9 pa9.json classes.json =====
+q=9: Gruppen ['Z9', 'Z3^2']; AG(2,9): 2 Isomorphieklassen von 4-Teilnetzen; 3 Klassen von Translations-4-Netzen; 3-Teilnetz von AG = Z3^2  [2 s]
+  185 Spezies analysiert  [16 s]
+  Verkürzungen von 30 Klassen  [77 s]
+  fertig  [77 s]
+[Dauer 77.415091423 s]
+
+===== python3 pfad_b_run.py 9 pa9.json classes.json =====
+  q=9 (6, 9^2) 25e842c5d0: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 707d3bf149: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 3f2ca40cc3: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) ff898eec22: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) edbab4f8d8: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) ede791894f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) dc4c311d73: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 678a247c10: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 12e0d9913d: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 91f46664e9: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 92f98193e4: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 0c1c5c00b5: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) a83abbd099: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) a37eda900b: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) d4de0d5038: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 3f3ce495fd: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 0922271c36: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) fd515dddfe: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) acfd68267b: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 89020e6395: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b68f4d7f09: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 982e530c0e: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) e85e334f66: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 5ffda5dcd3: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 99d091b08f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 77aa8afbcb: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 8f2670c1c8: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 5e9c715729: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 1973186fb6: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 1829a65c1f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) cc6c7f9bcb: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 40279fb5ac: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 87cf1739db: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 126862253d: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) e79b90acf6: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) f430bc7d7f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 1adf8aa3f6: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 7eb6a5b327: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 7c7b271951: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) f86302c7a3: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 3ae844562e: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 5e9b27f4fa: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) c7bcacefe9: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 6800438bb7: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b668c752ad: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 283925b92d: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 3deaa70e8b: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 0edec94bdf: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) ed825308f7: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 28b672f2f9: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 0c8381502c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 6bd0cec2de: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 9f4a1296e8: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) f3bc11c5f5: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) ad7e7c2622: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 26e56367b9: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 9f6195a549: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 88315e8e0c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 784cfa5f8e: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b22dc24575: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) a648642b58: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b2caf5ff19: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 47d91bf03c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 0fa9cc8417: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 050a4138dd: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) a4b6dc930b: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 62eb1054b5: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) a7513315d2: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 923bf78658: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 516ad0e7fb: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) e2daf5a05c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 78fbe2cb5c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 1fb8aba2c2: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 777e885845: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) e07b83dae1: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 4974f5144c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 66189d368d: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 84a45a799e: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 8009373925: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 98fda8df76: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 32204cfa79: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 356cc6391b: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 8cc6599793: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 11de9433a3: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 839f11ca2c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 193333969f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 5417d54cb4: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) cf117be343: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 6730e4361c: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 05a0ecbd8f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) f951f9880f: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b5b6e39eae: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) b923847642: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 72ed66d7e9: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) 4bb742daa0: Pfad A = Pfad B: ja
+  q=9 (6, 9^2) c4825d3173: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 913131e5f1: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) fa6ce13c5d: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e6cbff58d1: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e0226389dc: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 8d06bf8eef: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 56307102af: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) aad6d1531a: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 0b2bd35b27: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) fe3349f88c: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 53d34f26dd: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 3b3a233c9b: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 7f2e66bb63: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 4f9c62f86d: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 51e1a66f1b: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) d00ef3ff30: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 3a7475d7d4: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e65f9f1605: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 4533a1e5fa: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 0af677a25a: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e5d06faa6d: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 5f85d71482: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 197f52ab68: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 05fab1d69f: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 8877f00280: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) c7ba8a5412: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 38b6661edc: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) ff6a926e1e: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 3f5f65247a: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) ebea24de90: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 5d8f33c7f3: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) bdded6415a: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e33cdf4c17: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 05cf85e0f1: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 2d418a9b2d: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 307e3e498f: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) fcda49bbb3: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 499f6538cf: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e9ff31f6c8: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 8fa3476881: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) e302e7f178: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 0f25ee2734: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) aba7698967: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) f886e6ed5b: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 01ba88dc00: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) ca4886bedd: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 96e7842edb: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 556b01cbea: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) f6bf8a1a17: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 132d79165c: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 97f937cac5: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 44fb143a51: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 2e1d4cef7b: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 24b1c28013: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) a5f472b3a5: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 3dc447d226: Pfad A = Pfad B: ja
+  q=9 (7, 9^2) 93b37ab51f: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) 2749d4cde0: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) ee28788161: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) a65134839c: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) c2f12225e3: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) dbae6385ad: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) ee046c5af6: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) f410a7c044: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) ac9a6adeb1: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) d56f57adec: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) 01baa7b806: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) f958036d8d: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) 11c6f49a20: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) b8dff07ca1: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) 0ceca99498: Pfad A = Pfad B: ja
+  q=9 (8, 9^2) 1547f1a28c: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) 227e9d8013: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) 22e893d860: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) f571f3a1d4: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) b9abeebb77: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) ce68ee7c84: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) 51f9189f73: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) bfd442954a: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) dbe49a7c2a: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) 89d03ecd66: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) e8a9cf01f3: Pfad A = Pfad B: ja
+  q=9 (9, 9^2) 59cfd427e7: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) 3d547bdd49: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) 3b56094c36: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) fe668d64b8: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) b308b083dd: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) 93088827d8: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) f214c4d070: Pfad A = Pfad B: ja
+  q=9 (10, 9^2) dba2104421: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) 06a1b1c960: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) 236078658c: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) 4c2c6cb2c2: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) 0f6fbdb114: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) 3ff6542536: Pfad A = Pfad B: ja
+  q=9 (7, 9^3) b24fb89843: Pfad A = Pfad B: ja
+  q=9 (8, 9^3) 11f69bd2b7: Pfad A = Pfad B: ja
+  q=9 (8, 9^3) 133976d459: Pfad A = Pfad B: ja
+  q=9 (8, 9^3) 368be9f710: Pfad A = Pfad B: ja
+  q=9 (8, 9^3) 40ad0649db: Pfad A = Pfad B: ja
+  q=9 (8, 9^3) 74482a0da8: Pfad A = Pfad B: ja
+  q=9 (9, 9^3) f634b2839f: Pfad A = Pfad B: ja
+  q=9 (10, 9^3) c9b447437f: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) 0cc8a0c61c: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) 67d405aab9: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) c28013f45b: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) e68ea12511: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) f1c48b3667: Pfad A = Pfad B: ja
+  q=9 (8, 9^4) ee4ce6bf15: Pfad A = Pfad B: ja
+  q=9 (9, 9^4) 522053a9c6: Pfad A = Pfad B: ja
+  q=9 (9, 9^4) c93444394b: Pfad A = Pfad B: ja
+  q=9 (9, 9^4) d846aec1a6: Pfad A = Pfad B: ja
+  q=9 (10, 9^4) 4df30762af: Pfad A = Pfad B: ja
+  q=9 (9, 9^5) 78bca9ec02: Pfad A = Pfad B: ja
+  q=9 (9, 9^5) ce80e9a6f3: Pfad A = Pfad B: ja
+  q=9 (9, 9^5) 94850ae1a9: Pfad A = Pfad B: ja
+  q=9 (10, 9^5) 1e4747493c: Pfad A = Pfad B: ja
+  q=9 (10, 9^5) 4b8418d2a1: Pfad A = Pfad B: ja
+  q=9 (10, 9^5) ddd1f2abcd: Pfad A = Pfad B: ja
+  q=9 (10, 9^6) 1d2b903cac: Pfad A = Pfad B: ja
+q=9: 215 Klassen verglichen, Abweichungen: 0  [222 s]
+[Dauer 222.317194691 s]
+
+===== python3 bericht.py =====
+## Tabelle q = 9, k >= 3 (alle Klassen)
+
+| Zelle | Klasse | Typ | Schnitte | 3-Teilnetze | Z3² | Z9 | keine Gruppe | 4-Teilnetze | desarguessch | Translationsnetz | #Z3²-Teilnetze je 4-Netz (0/1/2/3/4) |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| (7, 9^3, 5) | `0f6fbdb114` | additiv, nichtlinear | 63 | 1260 | 100.0 % | 0 | 0.0 % | 945 | 51.4 % | 100.0 % | 0/0/0/0/945 |
+| (7, 9^3, 5) | `06a1b1c960` | linear | 63 | 1260 | 100.0 % | 0 | 0.0 % | 945 | 100.0 % | 100.0 % | 0/0/0/0/945 |
+| (7, 9^3, 5) | `236078658c` | linear | 63 | 1260 | 100.0 % | 0 | 0.0 % | 945 | 100.0 % | 100.0 % | 0/0/0/0/945 |
+| (7, 9^3, 5) | `4c2c6cb2c2` | linear | 63 | 1260 | 100.0 % | 0 | 0.0 % | 945 | 100.0 % | 100.0 % | 0/0/0/0/945 |
+| (7, 9^3, 5) | `3ff6542536` | nicht additiv | 63 | 1260 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 945 | 5.7 % | 5.7 % | 243/162/0/486/54 |
+| (7, 9^3, 5) | `b24fb89843` | nicht additiv | 63 | 1260 | 51.4 % | 0 | 48.6 % (`a14a8601b8`) | 945 | 8.6 % | 8.6 % | 162/243/0/459/81 |
+| (8, 9^3, 6) | `368be9f710` | additiv, nichtlinear | 72 | 2520 | 100.0 % | 0 | 0.0 % | 2520 | 51.4 % | 100.0 % | 0/0/0/0/2520 |
+| (8, 9^3, 6) | `133976d459` | linear | 72 | 2520 | 100.0 % | 0 | 0.0 % | 2520 | 100.0 % | 100.0 % | 0/0/0/0/2520 |
+| (8, 9^3, 6) | `74482a0da8` | linear | 72 | 2520 | 100.0 % | 0 | 0.0 % | 2520 | 100.0 % | 100.0 % | 0/0/0/0/2520 |
+| (8, 9^3, 6) | `11f69bd2b7` | nicht additiv | 72 | 2520 | 51.4 % | 0 | 48.6 % (`a14a8601b8`) | 2520 | 8.6 % | 8.6 % | 432/648/0/1224/216 |
+| (8, 9^3, 6) | `40ad0649db` | nicht additiv | 72 | 2520 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 2520 | 5.7 % | 5.7 % | 648/432/0/1296/144 |
+| (9, 9^3, 7) | `f634b2839f` | linear | 81 | 4536 | 100.0 % | 0 | 0.0 % | 5670 | 100.0 % | 100.0 % | 0/0/0/0/5670 |
+| (10, 9^3, 8) | `c9b447437f` | linear | 90 | 7560 | 100.0 % | 0 | 0.0 % | 11340 | 100.0 % | 100.0 % | 0/0/0/0/11340 |
+| (8, 9^4, 5) | `0cc8a0c61c` | linear | 2268 | 45360 | 100.0 % | 0 | 0.0 % | 34020 | 100.0 % | 100.0 % | 0/0/0/0/34020 |
+| (8, 9^4, 5) | `67d405aab9` | linear | 2268 | 45360 | 100.0 % | 0 | 0.0 % | 34020 | 100.0 % | 100.0 % | 0/0/0/0/34020 |
+| (8, 9^4, 5) | `c28013f45b` | linear | 2268 | 45360 | 100.0 % | 0 | 0.0 % | 34020 | 100.0 % | 100.0 % | 0/0/0/0/34020 |
+| (8, 9^4, 5) | `e68ea12511` | linear | 2268 | 45360 | 100.0 % | 0 | 0.0 % | 34020 | 100.0 % | 100.0 % | 0/0/0/0/34020 |
+| (8, 9^4, 5) | `f1c48b3667` | linear | 2268 | 45360 | 100.0 % | 0 | 0.0 % | 34020 | 100.0 % | 100.0 % | 0/0/0/0/34020 |
+| (8, 9^4, 5) | `ee4ce6bf15` | nicht additiv | 2268 | 45360 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 34020 | 5.7 % | 5.7 % | 8748/5832/0/17496/1944 |
+| (9, 9^4, 6) | `522053a9c6` | linear | 2916 | 102060 | 100.0 % | 0 | 0.0 % | 102060 | 100.0 % | 100.0 % | 0/0/0/0/102060 |
+| (9, 9^4, 6) | `c93444394b` | linear | 2916 | 102060 | 100.0 % | 0 | 0.0 % | 102060 | 100.0 % | 100.0 % | 0/0/0/0/102060 |
+| (9, 9^4, 6) | `d846aec1a6` | nicht additiv | 2916 | 102060 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 102060 | 5.7 % | 5.7 % | 26244/17496/0/52488/5832 |
+| (10, 9^4, 7) | `4df30762af` | linear | 3645 | 204120 | 100.0 % | 0 | 0.0 % | 255150 | 100.0 % | 100.0 % | 0/0/0/0/255150 |
+| (9, 9^5, 5) | `78bca9ec02` | linear | 61236 | 1224720 | 100.0 % | 0 | 0.0 % | 918540 | 100.0 % | 100.0 % | 0/0/0/0/918540 |
+| (9, 9^5, 5) | `ce80e9a6f3` | linear | 61236 | 1224720 | 100.0 % | 0 | 0.0 % | 918540 | 100.0 % | 100.0 % | 0/0/0/0/918540 |
+| (9, 9^5, 5) | `94850ae1a9` | nicht additiv | 61236 | 1224720 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 918540 | 5.7 % | 5.7 % | 236196/157464/0/472392/52488 |
+| (10, 9^5, 6) | `1e4747493c` | linear | 87480 | 3061800 | 100.0 % | 0 | 0.0 % | 3061800 | 100.0 % | 100.0 % | 0/0/0/0/3061800 |
+| (10, 9^5, 6) | `ddd1f2abcd` | linear | 87480 | 3061800 | 100.0 % | 0 | 0.0 % | 3061800 | 100.0 % | 100.0 % | 0/0/0/0/3061800 |
+| (10, 9^5, 6) | `4b8418d2a1` | nicht additiv | 87480 | 3061800 | 48.6 % | 0 | 51.4 % (`a14a8601b8`) | 3061800 | 5.7 % | 5.7 % | 787320/524880/0/1574640/174960 |
+| (10, 9^6, 5) | `1d2b903cac` | linear | 1377810 | 27556200 | 100.0 % | 0 | 0.0 % | 20667150 | 100.0 % | 100.0 % | 0/0/0/0/20667150 |
+
+## Spezies (k = 2) je Zelle
+
+| n | Spezies | nur Gruppen | mit Z9 | ohne jede Gruppe | 4-Netz mit 4 Z3²-Teilnetzen, nicht Translationsnetz | in Zweierschnitten mit k >= 3 |
+|---|---|---|---|---|---|---|
+| 6 | 96 | 5 | 12 | 18 | 2 (EWmax5:16/-3, EWmax5:22/-0) | 8 (EWmax5:6/-2, desarg:0:81-82-83/-0, desarg:0:81-82-83/-6, dualhall:81:0-1-2/-0, dualhall:81:0-1-2/-6, dualhall:81:0-1-3/-1, dualhall:81:0-1-3/-6, hall:90:81-82-84/-1) |
+| 7 | 56 | 4 | 6 | 7 | 2 (EWmax5:16, EWmax5:22) | 4 (EWmax5:6, desarg:0:81-82-83, dualhall:81:0-1-2, dualhall:81:0-1-3) |
+| 8 | 15 | 3 | 0 | 4 | 0 (–) | 1 (desarg:0:81-82) |
+| 9 | 11 | 2 | 0 | 3 | 0 (–) | 1 (desarg:0:81) |
+| 10 | 7 | 2 | 0 | 2 | 0 (–) | 0 () |
+
+## Maximale MOLS-Spezies (EW): Kurzprofil
+
+| Spezies | n | 3-Teilnetze: Z3² / Z9 / keine | 4-Netze desarguessch | #Z3²-Teilnetze je 4-Netz (0/1/2/3/4) | #Gruppen-Teilnetze je 4-Netz (0/1/2/3/4) |
+|---|---|---|---|---|---|
+| EWmax4:0 | 6 | 1 / 0 / 19 | 0/15 | 12/3/0/0/0 | 12/3/0/0/0 |
+| EWmax4:1 | 6 | 2 / 0 / 18 | 0/15 | 9/6/0/0/0 | 9/6/0/0/0 |
+| EWmax4:2 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:3 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:4 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:5 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:6 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:7 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:8 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:9 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:10 | 6 | 4 / 2 / 14 | 1/15 | 6/8/0/0/1 | 1/12/1/0/1 |
+| EWmax4:11 | 6 | 4 / 0 / 16 | 1/15 | 6/8/0/0/1 | 6/8/0/0/1 |
+| EWmax4:12 | 6 | 1 / 0 / 19 | 0/15 | 12/3/0/0/0 | 12/3/0/0/0 |
+| EWmax4:13 | 6 | 1 / 2 / 17 | 0/15 | 12/3/0/0/0 | 7/7/1/0/0 |
+| EWmax4:14 | 6 | 1 / 0 / 19 | 0/15 | 12/3/0/0/0 | 12/3/0/0/0 |
+| EWmax4:15 | 6 | 1 / 2 / 17 | 0/15 | 12/3/0/0/0 | 7/7/1/0/0 |
+| EWmax4:16 | 6 | 0 / 2 / 18 | 0/15 | 15/0/0/0/0 | 10/4/1/0/0 |
+| EWmax4:17 | 6 | 0 / 4 / 16 | 0/15 | 15/0/0/0/0 | 5/8/2/0/0 |
+| EWmax4:18 | 6 | 0 / 0 / 20 | 0/15 | 15/0/0/0/0 | 15/0/0/0/0 |
+| EWmax4:19 | 6 | 0 / 0 / 20 | 0/15 | 15/0/0/0/0 | 15/0/0/0/0 |
+| EWmax4:20 | 6 | 0 / 0 / 20 | 0/15 | 15/0/0/0/0 | 15/0/0/0/0 |
+| EWmax4:21 | 6 | 0 / 0 / 20 | 0/15 | 15/0/0/0/0 | 15/0/0/0/0 |
+| EWmax5:0 | 7 | 0 / 0 / 35 | 0/35 | 35/0/0/0/0 | 35/0/0/0/0 |
+| EWmax5:1 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:2 | 7 | 20 / 0 / 15 | 15/35 | 0/20/0/0/15 | 0/20/0/0/15 |
+| EWmax5:3 | 7 | 20 / 0 / 15 | 15/35 | 0/20/0/0/15 | 0/20/0/0/15 |
+| EWmax5:4 | 7 | 20 / 0 / 15 | 6/35 | 0/20/0/0/15 | 0/20/0/0/15 |
+| EWmax5:5 | 7 | 20 / 0 / 15 | 6/35 | 0/20/0/0/15 | 0/20/0/0/15 |
+| EWmax5:6 | 7 | 35 / 0 / 0 | 18/35 | 0/0/0/0/35 | 0/0/0/0/35 |
+| EWmax5:7 | 7 | 20 / 0 / 15 | 9/35 | 0/20/0/0/15 | 0/20/0/0/15 |
+| EWmax5:8 | 7 | 10 / 0 / 25 | 3/35 | 10/20/0/0/5 | 10/20/0/0/5 |
+| EWmax5:9 | 7 | 10 / 2 / 23 | 3/35 | 10/20/0/0/5 | 3/26/1/0/5 |
+| EWmax5:10 | 7 | 10 / 0 / 25 | 3/35 | 10/20/0/0/5 | 10/20/0/0/5 |
+| EWmax5:11 | 7 | 10 / 0 / 25 | 0/35 | 10/20/0/0/5 | 10/20/0/0/5 |
+| EWmax5:12 | 7 | 10 / 2 / 23 | 0/35 | 10/20/0/0/5 | 3/26/1/0/5 |
+| EWmax5:13 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:14 | 7 | 5 / 0 / 30 | 0/35 | 18/16/0/0/1 | 18/16/0/0/1 |
+| EWmax5:15 | 7 | 5 / 0 / 30 | 0/35 | 18/16/0/0/1 | 18/16/0/0/1 |
+| EWmax5:16 | 7 | 5 / 0 / 30 | 0/35 | 18/16/0/0/1 | 18/16/0/0/1 |
+| EWmax5:17 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:18 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:19 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:20 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:21 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:22 | 7 | 8 / 0 / 27 | 0/35 | 9/24/0/0/2 | 9/24/0/0/2 |
+| EWmax5:23 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:24 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:25 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:26 | 7 | 5 / 0 / 30 | 0/35 | 18/16/0/0/1 | 18/16/0/0/1 |
+| EWmax5:27 | 7 | 2 / 0 / 33 | 0/35 | 27/8/0/0/0 | 27/8/0/0/0 |
+| EWmax5:28 | 7 | 5 / 0 / 30 | 0/35 | 18/16/0/0/1 | 18/16/0/0/1 |
+| EWmax5:29 | 7 | 4 / 2 / 29 | 0/35 | 22/12/0/0/1 | 15/18/1/0/1 |
+| EWmax5:30 | 7 | 4 / 2 / 29 | 0/35 | 22/12/0/0/1 | 15/18/1/0/1 |
+| EWmax5:31 | 7 | 4 / 2 / 29 | 0/35 | 22/12/0/0/1 | 15/18/1/0/1 |
+| EWmax5:32 | 7 | 4 / 2 / 29 | 0/35 | 22/12/0/0/1 | 15/18/1/0/1 |
+| EWmax5:33 | 7 | 1 / 0 / 34 | 0/35 | 31/4/0/0/0 | 31/4/0/0/0 |
+| EWmax5:34 | 7 | 1 / 0 / 34 | 0/35 | 31/4/0/0/0 | 31/4/0/0/0 |
+| EWmax5:35 | 7 | 0 / 0 / 35 | 0/35 | 35/0/0/0/0 | 35/0/0/0/0 |
+
+## Zusammenfassungen q = 9
+
+- Klassen: 215 (185 Spezies, 30 mit k >= 3).
+- 3-Teilnetze gesamt (mit Vielfachheit): 41236960; 4-Teilnetze: 33416206.
+- k >= 3: 3-Teilnetze 41230476, davon gruppenisotop 38946384; 4-Teilnetze 33408900.
+- k = 2, n = 6: 46 verschiedene Nicht-Gruppen-Hauptklassen
+- k = 2, n = 7: 32 verschiedene Nicht-Gruppen-Hauptklassen
+- k = 2, n = 8: 10 verschiedene Nicht-Gruppen-Hauptklassen
+- k = 2, n = 9: 10 verschiedene Nicht-Gruppen-Hauptklassen
+- k = 2, n = 10: 10 verschiedene Nicht-Gruppen-Hauptklassen
+- Z9 in Klassen mit k >= 3: 0; Spezies mit Z9: 18.
+- Zahl 2 zyklischer (Z3²) 3-Teilnetze in einem 4-Netz: 0 mal (alle Klassen).
+- Zahl 2 gruppenisotoper 3-Teilnetze in einem 4-Netz: 18 mal, nur in Spezies mit Z9: True.
+- Klassen, in denen alle 3-Teilnetze gruppenisotop sind: 38 (k = 2: 16, k >= 3: 22).
+- Nicht-Gruppen-Hauptklassen in Zweierschnitten mit k >= 3: ['a14a8601b8']; mit Info {'a14a8601b8': {'aut': '432', 'interkalate': 72}}.
+- Schnitt-Spezies der Klassen mit k >= 3: 14: EWmax5:6/-2, desarg:0:81-82-83/-0, desarg:0:81-82-83/-6, dualhall:81:0-1-2/-0, dualhall:81:0-1-2/-6, dualhall:81:0-1-3/-1, dualhall:81:0-1-3/-6, hall:90:81-82-84/-1, EWmax5:6, desarg:0:81-82-83, dualhall:81:0-1-2, dualhall:81:0-1-3, desarg:0:81-82, desarg:0:81
+- Spezies, die diese Hauptklasse enthalten: 45: EWmax4:20, EWmax5:0/-0, EWmax5:0/-1, EWmax5:1/-0, EWmax5:20/-0, EWmax5:21/-0, EWmax5:22/-0, EWmax5:23/-0, EWmax5:24/-0, dualhall:81:0-1-2/-0, dualhall:81:0-1-2/-6, dualhall:81:0-1-3/-1, dualhall:81:0-1-3/-6, hughes:0:2-10-18/-0, hughes:0:2-10-35/-1, hughes:0:2-10-35/-3, hughes:0:2-10-35/-4, hughes:0:2-35-43/-3, EWmax5:0, EWmax5:1, EWmax5:20, EWmax5:21, EWmax5:22, EWmax5:23, EWmax5:24, dualhall:81:0-1-2, dualhall:81:0-1-3, dualhall:81:0-1-90, hughes:0:2-10-18, hughes:0:2-10-35, hughes:0:2-35-43, hughes:0:2-35-59, hughes:0:35-43-59, dualhall:81:0-1, dualhall:81:0-90, hughes:0:2-10, hughes:0:2-35, hughes:0:35-43, hughes:0:35-59, dualhall:81:0, dualhall:81:90, hughes:0:2, hughes:0:35, dualhall:81:, hughes:0:
+
+## Kontrollen q = 7, 8
+
+| q | Zelle | Klasse | 3-Teilnetze | Typen | 4-Teilnetze | desarguessch |
+|---|---|---|---|---|---|---|
+| 7 | (6, 7^2, 5) | `cb7dc80c11` | 20 | {'Z7': 20} | 15 | 100.0 % |
+| 7 | (7, 7^2, 6) | `c0a2259b91` | 35 | {'Z7': 35} | 35 | 100.0 % |
+| 7 | (7, 7^3, 5) | `4060dc40c7` | 980 | {'Z7': 980} | 735 | 100.0 % |
+| 7 | (8, 7^3, 6) | `ff51a49dbf` | 1960 | {'Z7': 1960} | 1960 | 100.0 % |
+| 7 | (8, 7^4, 5) | `b355311a8a` | 27440 | {'Z7': 27440} | 20580 | 100.0 % |
+| 8 | (6, 8^2, 5) | `46cc0c4e54` | 20 | {'Z2^3': 20} | 15 | 100.0 % |
+| 8 | (7, 8^2, 6) | `376ee4a86c` | 35 | {'Z2^3': 35} | 35 | 100.0 % |
+| 8 | (8, 8^2, 7) | `d134096252` | 56 | {'Z2^3': 56} | 70 | 100.0 % |
+| 8 | (7, 8^3, 5) | `273d442391` | 1120 | {'Z2^3': 1120} | 840 | 100.0 % |
+| 8 | (7, 8^3, 5) | `e82f2586d0` | 1120 | {'Z2^3': 1120} | 840 | 100.0 % |
+| 8 | (8, 8^3, 6) | `46751f5556` | 2240 | {'Z2^3': 2240} | 2240 | 100.0 % |
+| 8 | (8, 8^3, 6) | `6050961087` | 2240 | {'Z2^3': 2240} | 2240 | 100.0 % |
+| 8 | (9, 8^3, 7) | `2f6d03d7fb` | 4032 | {'Z2^3': 4032} | 5040 | 100.0 % |
+| 8 | (9, 8^3, 7) | `73a579ad94` | 4032 | {'Z2^3': 4032} | 5040 | 100.0 % |
+| 8 | (8, 8^4, 5) | `ec708964b5` | 35840 | {'Z2^3': 35840} | 26880 | 100.0 % |
+| 8 | (9, 8^4, 6) | `93ca16339c` | 80640 | {'Z2^3': 80640} | 80640 | 100.0 % |
+| 8 | (9, 8^5, 5) | `17f0366d89` | 860160 | {'Z2^3': 860160} | 645120 | 100.0 % |
+
+## Hauptklasse `a14a8601b8`: Eigenschaften der 81 Hauptloops (Zahl der Loops mit Eigenschaft)
+
+- {'kommutativ': 0, 'links-IP': 0, 'rechts-IP': 0, 'flexibel': 0, 'Bol(links)': 0, 'Moufang': 0, 'potenzassoziativ (x·x)·x = x·(x·x)': 9}
+- (|linker|, |mittlerer|, |rechter| Kern) über alle 81 Hauptloops: [(1, 1, 1)]
+[Dauer 1.375353545 s]
+
+===== python3 evans.py =====
+p = 7: 21 maximale Cliquen, davon 20 mit nichtlinearer Abbildung; Klassenzahlen (nichtlinear): {4: 18, 8: 2}; lineare maximale Clique: [8] Klassen  [0 s]
+ p = 7, 8 Klassen (inklusionsmaximale Cliquen): 1 Isomorphieklassen
+  p7/8/41c966e740 S=[(1, 2), (2, 4), (3, 6), (4, 1), (5, 3), (6, 5)]: 8 Klassen, |Aut| = 98784; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z7': 56}; 4-Teilnetze desarguessch: 70/70; zyklische 3-Teilnetze je 4-Teilnetz: {4: 70}
+    Pfad B: schnitte 1 quadrate 56 Zp 56 interkalate_nichtgruppe 0 vier 70 desarg 70 ea_vert 0,0,0,0,70 desarg_nach_ea 0,0,0,0,70 grp_vert 0,0,0,0,70 transl 70  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {18: 56}, 4-Teilnetze {22: 70}, ganzes Netz {28: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {19: 56}, 4-Teilnetze {23: 70}, ganzes Netz {29: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+ p = 7, 4 Klassen (inklusionsmaximale Cliquen): 1 Isomorphieklassen
+  p7/4/a6ede93ba2 S=[(4, 4), (5, 6)]: 4 Klassen, |Aut| = 126; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z7': 3, 'L:2c9ac036d1': 1}; 4-Teilnetze desarguessch: 0/1; zyklische 3-Teilnetze je 4-Teilnetz: {3: 1}
+    Pfad B: schnitte 1 quadrate 4 keine 1 Zp 3 interkalate_nichtgruppe 42 vier 1 desarg 0 ea_vert 0,0,0,1,0 desarg_nach_ea 0,0,0,0,0 grp_vert 0,0,0,1,0 transl 0  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {18: 3, 19: 1}, 4-Teilnetze {23: 1}, ganzes Netz {23: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {19: 3, 20: 1}, 4-Teilnetze {24: 1}, ganzes Netz {24: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p7/desarg4 (Kontrolle): 4 Klassen, |Aut| = 2352; Transversalen 28, erweiterbar: ja
+    3-Teilnetze: {'Z7': 4}; 4-Teilnetze desarguessch: 1/1; zyklische 3-Teilnetze je 4-Teilnetz: {4: 1}
+    Pfad B: schnitte 1 quadrate 4 Zp 4 interkalate_nichtgruppe 0 vier 1 desarg 1 ea_vert 0,0,0,0,1 desarg_nach_ea 0,0,0,0,1 grp_vert 0,0,0,0,1 transl 1  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {18: 4}, 4-Teilnetze {22: 1}, ganzes Netz {22: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {19: 4}, 4-Teilnetze {23: 1}, ganzes Netz {23: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+p = 11: 805 maximale Cliquen, davon 804 mit nichtlinearer Abbildung; Klassenzahlen (nichtlinear): {6: 800, 12: 4}; lineare maximale Clique: [12] Klassen  [5 s]
+ p = 11, 12 Klassen (inklusionsmaximale Cliquen): 1 Isomorphieklassen
+  p11/12/763a88b732 S=[(1, 5), (2, 10), (3, 4), (4, 9), (5, 3), (6, 8), (7, 2), (8, 7), (9, 1), (10, 6)]: 12 Klassen, |Aut| = 1597200; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z11': 220}; 4-Teilnetze desarguessch: 495/495; zyklische 3-Teilnetze je 4-Teilnetz: {4: 495}
+    Pfad B: schnitte 1 quadrate 220 Zp 220 interkalate_nichtgruppe 0 vier 495 desarg 495 ea_vert 0,0,0,0,495 desarg_nach_ea 0,0,0,0,495 grp_vert 0,0,0,0,495 transl 495  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 220}, 4-Teilnetze {38: 495}, ganzes Netz {66: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 220}, 4-Teilnetze {39: 495}, ganzes Netz {67: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+ p = 11, 6 Klassen (inklusionsmaximale Cliquen): 4 Isomorphieklassen
+  p11/6/0cfc4df049 S=[(1, 9), (3, 4), (6, 2), (8, 8)]: 6 Klassen, |Aut| = 110; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z11': 14, 'L:921d72136d': 3, 'L:980192918d': 3}; 4-Teilnetze desarguessch: 5/15; zyklische 3-Teilnetze je 4-Teilnetz: {1: 4, 3: 6, 4: 5}
+    Pfad B: schnitte 1 quadrate 20 keine 6 Zp 14 interkalate_nichtgruppe 0 vier 15 desarg 5 ea_vert 0,4,0,6,5 desarg_nach_ea 0,0,0,0,5 grp_vert 0,4,0,6,5 transl 5  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 14, 31: 6}, 4-Teilnetze {38: 5, 39: 6, 40: 4}, ganzes Netz {54: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 14, 32: 6}, 4-Teilnetze {39: 5, 40: 6, 41: 4}, ganzes Netz {55: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p11/6/2a8ddb0569 S=[(2, 6), (3, 4), (4, 5), (8, 8)]: 6 Klassen, |Aut| = 550; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z11': 10, 'L:921d72136d': 5, 'L:980192918d': 5}; 4-Teilnetze desarguessch: 0/15; zyklische 3-Teilnetze je 4-Teilnetz: {0: 5, 3: 10}
+    Pfad B: schnitte 1 quadrate 20 keine 10 Zp 10 interkalate_nichtgruppe 0 vier 15 desarg 0 ea_vert 5,0,0,10,0 desarg_nach_ea 0,0,0,0,0 grp_vert 5,0,0,10,0 transl 0  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 10, 31: 10}, 4-Teilnetze {39: 10, 40: 5}, ganzes Netz {55: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 10, 32: 10}, 4-Teilnetze {40: 10, 41: 5}, ganzes Netz {56: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p11/6/5c9c50f161 S=[(3, 4), (6, 2), (7, 7), (8, 8)]: 6 Klassen, |Aut| = 110; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z11': 12, 'L:980192918d': 4, 'L:921d72136d': 4}; 4-Teilnetze desarguessch: 2/15; zyklische 3-Teilnetze je 4-Teilnetz: {0: 1, 1: 4, 3: 8, 4: 2}
+    Pfad B: schnitte 1 quadrate 20 keine 8 Zp 12 interkalate_nichtgruppe 0 vier 15 desarg 2 ea_vert 1,4,0,8,2 desarg_nach_ea 0,0,0,0,2 grp_vert 1,4,0,8,2 transl 2  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 12, 31: 8}, 4-Teilnetze {38: 2, 39: 8, 40: 5}, ganzes Netz {55: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 12, 32: 8}, 4-Teilnetze {39: 2, 40: 8, 41: 5}, ganzes Netz {56: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p11/6/80e4ac2457 S=[(3, 4), (4, 5), (6, 2), (8, 8)]: 6 Klassen, |Aut| = 110; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z11': 12, 'L:921d72136d': 4, 'L:980192918d': 4}; 4-Teilnetze desarguessch: 2/15; zyklische 3-Teilnetze je 4-Teilnetz: {0: 1, 1: 4, 3: 8, 4: 2}
+    Pfad B: schnitte 1 quadrate 20 keine 8 Zp 12 interkalate_nichtgruppe 0 vier 15 desarg 2 ea_vert 1,4,0,8,2 desarg_nach_ea 0,0,0,0,2 grp_vert 1,4,0,8,2 transl 2  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 12, 31: 8}, 4-Teilnetze {38: 2, 39: 8, 40: 5}, ganzes Netz {55: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 12, 32: 8}, 4-Teilnetze {39: 2, 40: 8, 41: 5}, ganzes Netz {56: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p11/desarg6 (Kontrolle): 6 Klassen, |Aut| = 4840; Transversalen 66, erweiterbar: ja
+    3-Teilnetze: {'Z11': 20}; 4-Teilnetze desarguessch: 15/15; zyklische 3-Teilnetze je 4-Teilnetz: {4: 15}
+    Pfad B: schnitte 1 quadrate 20 Zp 20 interkalate_nichtgruppe 0 vier 15 desarg 15 ea_vert 0,0,0,0,15 desarg_nach_ea 0,0,0,0,15 grp_vert 0,0,0,0,15 transl 15  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {30: 20}, 4-Teilnetze {38: 15}, ganzes Netz {51: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {31: 20}, 4-Teilnetze {39: 15}, ganzes Netz {52: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+p = 13: 510 maximale Cliquen, davon 509 mit nichtlinearer Abbildung; Klassenzahlen (nichtlinear): {8: 504, 14: 5}; lineare maximale Clique: [14] Klassen  [75 s]
+ p = 13, 14 Klassen (inklusionsmaximale Cliquen): 1 Isomorphieklassen
+  p13/14/0d5880ee62 S=[(1, 9), (2, 5), (3, 1), (4, 10), (5, 6), (6, 2), (7, 11), (8, 7), (9, 3), (10, 12), (11, 8), (12, 4)]: 14 Klassen, |Aut| = 4429152; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z13': 364}; 4-Teilnetze desarguessch: 1001/1001; zyklische 3-Teilnetze je 4-Teilnetz: {4: 1001}
+    Pfad B: schnitte 1 quadrate 364 Zp 364 interkalate_nichtgruppe 0 vier 1001 desarg 1001 ea_vert 0,0,0,0,1001 desarg_nach_ea 0,0,0,0,1001 grp_vert 0,0,0,0,1001 transl 1001  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {36: 364}, 4-Teilnetze {46: 1001}, ganzes Netz {91: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {37: 364}, 4-Teilnetze {47: 1001}, ganzes Netz {92: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+ p = 13, 8 Klassen (inklusionsmaximale Cliquen): 3 Isomorphieklassen
+  p13/8/1da2972d16 S=[(4, 12), (7, 11), (8, 8), (10, 10), (11, 7), (12, 4)]: 8 Klassen, |Aut| = 468; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z13': 27, 'L:90caeeee85': 12, 'L:8442bdac96': 12, 'L:c7cf848212': 5}; 4-Teilnetze desarguessch: 6/70; zyklische 3-Teilnetze je 4-Teilnetz: {0: 11, 1: 24, 3: 29, 4: 6}
+    Pfad B: schnitte 1 quadrate 56 keine 29 Zp 27 interkalate_nichtgruppe 1716 vier 70 desarg 6 ea_vert 11,24,0,29,6 desarg_nach_ea 0,0,0,0,6 grp_vert 11,24,0,29,6 transl 6  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {36: 27, 37: 29}, 4-Teilnetze {46: 6, 47: 31, 48: 33}, ganzes Netz {82: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {37: 27, 38: 29}, 4-Teilnetze {47: 6, 48: 31, 49: 33}, ganzes Netz {83: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p13/8/3d2c6bd4ac S=[(1, 10), (4, 9), (6, 2), (8, 8), (11, 7), (12, 4)]: 8 Klassen, |Aut| = 936; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z13': 24, 'L:c7cf848212': 8, 'L:8442bdac96': 12, 'L:90caeeee85': 12}; 4-Teilnetze desarguessch: 3/70; zyklische 3-Teilnetze je 4-Teilnetz: {0: 23, 1: 12, 3: 32, 4: 3}
+    Pfad B: schnitte 1 quadrate 56 keine 32 Zp 24 interkalate_nichtgruppe 2184 vier 70 desarg 3 ea_vert 23,12,0,32,3 desarg_nach_ea 0,0,0,0,3 grp_vert 23,12,0,32,3 transl 3  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {36: 24, 37: 32}, 4-Teilnetze {46: 3, 47: 34, 48: 33}, ganzes Netz {82: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {37: 24, 38: 32}, 4-Teilnetze {47: 3, 48: 34, 49: 33}, ganzes Netz {83: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p13/8/7d76fcd864 S=[(3, 1), (6, 2), (7, 11), (8, 8), (11, 7), (12, 4)]: 8 Klassen, |Aut| = 312; Transversalen 0, erweiterbar: nein
+    3-Teilnetze: {'Z13': 32, 'L:90caeeee85': 12, 'L:c7cf848212': 4, 'L:8442bdac96': 8}; 4-Teilnetze desarguessch: 16/70; zyklische 3-Teilnetze je 4-Teilnetz: {0: 6, 1: 24, 3: 24, 4: 16}
+    Pfad B: schnitte 1 quadrate 56 keine 24 Zp 32 interkalate_nichtgruppe 1560 vier 70 desarg 16 ea_vert 6,24,0,24,16 desarg_nach_ea 0,0,0,0,16 grp_vert 6,24,0,24,16 transl 16  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {36: 32, 37: 24}, 4-Teilnetze {46: 16, 47: 26, 48: 28}, ganzes Netz {80: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {37: 32, 38: 24}, 4-Teilnetze {47: 16, 48: 26, 49: 28}, ganzes Netz {81: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+  p13/desarg8 (Kontrolle): 8 Klassen, |Aut| = 4056; Transversalen 78, erweiterbar: ja
+    3-Teilnetze: {'Z13': 56}; 4-Teilnetze desarguessch: 70/70; zyklische 3-Teilnetze je 4-Teilnetz: {4: 70}
+    Pfad B: schnitte 1 quadrate 56 Zp 56 interkalate_nichtgruppe 0 vier 70 desarg 70 ea_vert 0,0,0,0,70 desarg_nach_ea 0,0,0,0,70 grp_vert 0,0,0,0,70 transl 70  -> gleich: ja
+    p-Rang affin (Gauß = sympy): 3-Teilnetze {36: 56}, 4-Teilnetze {46: 70}, ganzes Netz {76: 1}
+    p-Rang projektiv vervollständigt: 3-Teilnetze {37: 56}, 4-Teilnetze {47: 70}, ganzes Netz {77: 1}
+    Moorhouse-Kontrolle (alle 4-Teilnetze): Verstöße keine
+[evans 274 s]
+[Dauer 273.761819166 s]
+371d9c80722f6984cb861cddb44b05eff48ddbf252468a0cc032407f799d4813  pa7.json
+135cb0be023d06b8f321ad06e7319687476ba969fa1a22eaa519c7f4cc712702  pa8.json
+25b3ae692b31f70400890d9adfd7183ab615383940f39bacc28a82378c9e4b21  pa9.json
+ccf3128d032f769210bc0eb4a55b2213d40ebcf569b73c30df5fbeb472fec34c  evans.json
+3c47295f81b136a74b54eae60ac24c5c1451e5028ce12c8659ae8d1a22528322  classes.json
+85564b8164f324183ad1487c1141373dd1afc8ef4d59c894fb995a4c65dc5943  classes_q7.json
+dca0651f9e2af133066f0f91a28e324d8c55b9c721537dac989a8971624cc041  classes_q8.json
+
+# Gesamtdauer 814 s
