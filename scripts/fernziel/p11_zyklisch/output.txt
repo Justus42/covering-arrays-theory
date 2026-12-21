@@ -1,0 +1,559 @@
+# p11_zyklisch 2026-12-21T15:17:17Z, Commit e9ae53a
+# Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads; gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0; Python 3.13.18
+
+===== work/netz info 7 =====
+p=7 Transversalen=133 Ursprung=19 davon linear=5 |H_0|=36 Bahnen(H_0)=4
+Bahnen (Nr:Laenge:Vertreter h(0..p-1):minTyp): 0:12:0135264:0 1:3:0123456:1 2:2:0245163:0 3:2:0246135:3
+Transversalen je minTyp: 0:98 1:21 3:14
+[Dauer .004145417 s]
+
+===== work/netz info 11 =====
+p=11 Transversalen=37851 Ursprung=3441 davon linear=9 |H_0|=60 Bahnen(H_0)=63
+Bahnen (Nr:Laenge:Vertreter h(0..p-1):minTyp): 0:60:012357496A8:0 1:60:012457839A6:0 2:60:012457A3689:2 3:60:012459638A7:3 4:60:0124638597A:0 5:60:0124673A859:5 6:60:012469358A7:6 7:60:012485379A6:3 8:60:012485396A7:6 9:60:0124853A679:5 10:60:01256489A37:3 11:60:01256739A84:3 12:60:0125673A894:3 13:60:0125693A478:2 14:60:0125A463897:14 15:60:0125A463978:0 16:60:0135629748A:5 17:60:0135648A792:17 18:60:01356497A82:17 19:60:01356792A84:5 20:60:01356A82497:17 21:60:0135824796A:6 22:60:01358942A67:5 23:60:01358A42697:3 24:60:0135A742968:24 25:60:013625974A8:25 26:60:01362748A59:6 27:60:013629457A8:6 28:60:0136458A792:3 29:60:01364597A82:3 30:60:0136478A295:6 31:60:0136479A258:2 32:60:01364A85297:5 33:60:013682479A5:2 34:60:0136824A759:6 35:60:0136A245789:2 36:60:013724956A8:6 37:60:0137592A468:5 38:60:0137842A695:25 39:60:0137A425968:6 40:60:01394582A67:25 41:60:01396427A85:3 42:60:0139642A758:5 43:60:0145A739268:6 44:60:01468923A75:5 45:60:0146A395278:6 46:60:0147392586A:0 47:60:014953A7268:25 48:60:01536A82479:3 49:60:01538A42679:17 50:60:01564A89237:17 51:60:0156839A274:25 52:60:01568A23974:5 53:60:023157469A8:3 54:60:0237841A569:5 55:30:0134672895A:0 56:30:0134692578A:2 57:30:02315746A89:17 58:30:023784169A5:25 59:6:017345A8692:14 60:6:02468A13579:60 61:6:02568A41973:24 62:3:0123456789A:62
+Transversalen je minTyp: 0:3630 2:3630 3:7260 5:7260 6:7260 14:726 17:3630 24:726 25:3630 60:66 62:33
+[Dauer .083566021 s]
+
+===== work/partner_schaetzer 7 exakt =====
+Bahn  0 (Laenge  3): Partner je Ursprungsgraph = 15
+Bahn  1 (Laenge 12): Partner je Ursprungsgraph = 39
+Bahn  2 (Laenge  2): Partner je Ursprungsgraph = 39
+Bahn  3 (Laenge  2): Partner je Ursprungsgraph = 22
+p=7: Partner insgesamt = 635, Mittel je Ursprungsgraph 33.42; Bahnen 4; CPU 0.0 s
+[Dauer .003980075 s]
+
+===== work/netz pairs 7 =====
+Paare von Ursprungsgraphen mit Schnitt nur im Ursprung: 47 von 171
+[Dauer .004826826 s]
+
+===== work/netz run 7 1 1 work/p7k1.txt =====
+Vorberechnung 0 s, W=3
+[0 s] o=3 vollstaendig: Knoten 8 Loesungen 1
+[0 s] o=1 vollstaendig: Knoten 8 Loesungen 1
+[0 s] o=0 vollstaendig: Knoten 206 Loesungen 39
+p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0  Wanduhr 0 s, Threads 1
+[Dauer .004703328 s]
+
+===== work/netz run 7 2 1 work/p7k2.txt =====
+Vorberechnung 0 s, W=3
+[0 s] o=3 vollstaendig: Knoten 16 Loesungen 1
+[0 s] o=1 vollstaendig: Knoten 64 Loesungen 4
+[0 s] o=0 vollstaendig: Knoten 20 Loesungen 0
+p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9  Wanduhr 0 s, Threads 1
+[Dauer .004495703 s]
+
+===== work/netz run 7 3 1 work/p7k3.txt =====
+Vorberechnung 0 s, W=3
+[0 s] o=3 vollstaendig: Knoten 3 Loesungen 0
+[0 s] o=1 vollstaendig: Knoten 132 Loesungen 6
+[0 s] o=0 vollstaendig: Knoten 12 Loesungen 0
+p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6  Wanduhr 0 s, Threads 1
+[Dauer .004268367 s]
+
+===== work/netz run 7 4 1 work/p7k4.txt =====
+Vorberechnung 0 s, W=3
+[0 s] o=3 vollstaendig: Knoten 3 Loesungen 0
+[0 s] o=1 vollstaendig: Knoten 122 Loesungen 4
+[0 s] o=0 vollstaendig: Knoten 12 Loesungen 0
+p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4  Wanduhr 0 s, Threads 1
+[Dauer .004268449 s]
+
+===== work/netz run 7 5 1 work/p7k5.txt =====
+Vorberechnung 0 s, W=3
+[0 s] o=3 vollstaendig: Knoten 3 Loesungen 0
+[0 s] o=1 vollstaendig: Knoten 54 Loesungen 1
+[0 s] o=0 vollstaendig: Knoten 12 Loesungen 0
+p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1  Wanduhr 0 s, Threads 1
+[Dauer .004542686 s]
+
+===== python3 analyse.py pilot7 1=work/p7k1.txt 2=work/p7k2.txt 3=work/p7k3.txt 4=work/p7k4.txt 5=work/p7k5.txt =====
+Python, unabhängig: Transversalen 133, durch den Ursprung 19
+Partner (Zerlegungen in 7 disjunkte Transversalen): 635
+orthogonale Partnerpaare: 10
+normierte Netze mit Ankern (Cliquen der Größe K): K=1: 635, K=2: 10, K=3: 10, K=4: 5, K=5: 1
+4-Netze (K=1) ohne orthogonalen Partner (maximal als Netz mit Ankern): 630 von 635
+K=1: Isomorphieklassen (canon.c) 5; Python-Form = C-Form und |Aut| gleich für alle Vertreter: True
+K=2: Isomorphieklassen (canon.c) 1; Python-Form = C-Form und |Aut| gleich für alle Vertreter: True
+K=3: Isomorphieklassen (canon.c) 1; Python-Form = C-Form und |Aut| gleich für alle Vertreter: True
+K=4: Isomorphieklassen (canon.c) 1; Python-Form = C-Form und |Aut| gleich für alle Vertreter: True
+K=5: Isomorphieklassen (canon.c) 1; Python-Form = C-Form und |Aut| gleich für alle Vertreter: True
+Abgleich K=1: C-Suche (bis auf H) 41 Lösungen, 5 Isomorphieklassen; gleich der Python-Aufzählung: True
+Abgleich K=2: C-Suche (bis auf H) 5 Lösungen, 1 Isomorphieklassen; gleich der Python-Aufzählung: True
+Abgleich K=3: C-Suche (bis auf H) 6 Lösungen, 1 Isomorphieklassen; gleich der Python-Aufzählung: True
+Abgleich K=4: C-Suche (bis auf H) 4 Lösungen, 1 Isomorphieklassen; gleich der Python-Aufzählung: True
+Abgleich K=5: C-Suche (bis auf H) 1 Lösungen, 1 Isomorphieklassen; gleich der Python-Aufzählung: True
+--- p=7: maximale 4-Netze (Anker + ein Partner ohne orthogonalen Partner): 630 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 630/630
+Isomorphieklassen: 3
+  Klasse 0: k=4 |Aut|=6 zyklisch 1/4 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=294 Rang 24 Tripelrang ok True Hash=89df710f18
+  Klasse 1: k=4 |Aut|=126 zyklisch 3/4 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=42 Rang 23 Tripelrang ok True Hash=e5cd22701c
+  Klasse 2: k=4 |Aut|=6 zyklisch 1/4 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=294 Rang 24 Tripelrang ok True Hash=ce3fd92c3a
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (4, False, 1, False): 2
+  (4, False, 3, True): 1
+--- p=7: alle Netze mit Ankern und K=1 weiteren Klassen (Python-Aufzählung): 635 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 635/635
+Isomorphieklassen: 5
+  Klasse 0: k=4 |Aut|=2352 zyklisch 4/4 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=3 Rang 22 Tripelrang ok True Hash=e53f712250
+  Klasse 1: k=4 |Aut|=6 zyklisch 1/4 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=294 Rang 24 Tripelrang ok True Hash=89df710f18
+  Klasse 2: k=4 |Aut|=126 zyklisch 3/4 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=42 Rang 23 Tripelrang ok True Hash=e5cd22701c
+  Klasse 3: k=4 |Aut|=6 zyklisch 1/4 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=294 Rang 24 Tripelrang ok True Hash=ce3fd92c3a
+  Klasse 4: k=4 |Aut|=3528 zyklisch 4/4 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=2 Rang 22 Tripelrang ok True Hash=5d36af9806
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (4, False, 1, False): 2
+  (4, False, 3, True): 1
+  (4, True, 4, True): 2
+--- p=7: alle Netze mit Ankern und K=2 weiteren Klassen (Python-Aufzählung): 10 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 10/10
+Isomorphieklassen: 1
+  Klasse 0: k=5 |Aut|=1764 zyklisch 10/10 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=10 Rang 25 Tripelrang ok True Hash=6c83aeedb4
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (5, True, 10, True): 1
+--- p=7: alle Netze mit Ankern und K=3 weiteren Klassen (Python-Aufzählung): 10 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 10/10
+Isomorphieklassen: 1
+  Klasse 0: k=6 |Aut|=3528 zyklisch 20/20 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=10 Rang 27 Tripelrang ok True Hash=0c82a31048
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (6, True, 20, True): 1
+--- p=7: alle Netze mit Ankern und K=4 weiteren Klassen (Python-Aufzählung): 5 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 5/5
+Isomorphieklassen: 1
+  Klasse 0: k=7 |Aut|=12348 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=5 Rang 28 Tripelrang ok True Hash=5737686580
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (7, True, 35, True): 1
+--- p=7: alle Netze mit Ankern und K=5 weiteren Klassen (Python-Aufzählung): 1 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 1/1
+Isomorphieklassen: 1
+  Klasse 0: k=8 |Aut|=98784 zyklisch 56/56 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=1 Rang 28 Tripelrang ok True Hash=cc4dbd2bd8
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (8, True, 56, True): 1
+[Dauer 7.668393540 s]
+
+===== python3 analyse.py ag 7 =====
+--- Kontrolle AG(2,7) (8 Klassen): 1 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 1/1
+Isomorphieklassen: 1
+  Klasse 0: k=8 |Aut|=98784 zyklisch 56/56 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=1 Rang 28 Tripelrang ok True Hash=cc4dbd2bd8
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (8, True, 56, True): 1
+[Dauer .149902164 s]
+
+===== python3 analyse.py ag 11 =====
+--- Kontrolle AG(2,11) (12 Klassen): 1 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 1/1
+Isomorphieklassen: 1
+  Klasse 0: k=12 |Aut|=1597200 zyklisch 220/220 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=1 Rang 66 Tripelrang ok True Hash=d9b38351a2
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (12, True, 220, True): 1
+[Dauer 2.597243237 s]
+
+===== python3 analyse.py pgl 7 5 =====
+PGL(2,7)-Bahnen auf 5-Teilmengen von PG(1,7): 1
+[Dauer .055720299 s]
+
+===== python3 analyse.py pgl 11 7 =====
+PGL(2,11)-Bahnen auf 7-Teilmengen von PG(1,11): 2
+[Dauer .122940804 s]
+
+===== python3 analyse.py evans 7 work/ev7.txt =====
+Evans/Pott p=7: inklusionsmaximale Cliquen 21, größte nichtlineare Netze mit 4 Klassen: 18
+--- Negativkontrolle Evans/Pott p=7: 18 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 18/18
+Isomorphieklassen: 1
+  Klasse 0: k=4 |Aut|=126 zyklisch 3/4 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=18 Rang 23 Tripelrang ok True Hash=e5cd22701c
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (4, False, 3, True): 1
+[Dauer .095278391 s]
+
+===== python3 analyse.py evans 11 work/ev11.txt =====
+Evans/Pott p=11: inklusionsmaximale Cliquen 805, größte nichtlineare Netze mit 6 Klassen: 800
+--- Negativkontrolle Evans/Pott p=11: 800 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 800/800
+Isomorphieklassen: 4
+  Klasse 0: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=250 Rang 55 Tripelrang ok True Hash=cc850866bb
+  Klasse 1: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=250 Rang 55 Tripelrang ok True Hash=8815289387
+  Klasse 2: k=6 |Aut|=110 zyklisch 14/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=250 Rang 54 Tripelrang ok True Hash=4e069284fd
+  Klasse 3: k=6 |Aut|=550 zyklisch 10/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=50 Rang 55 Tripelrang ok True Hash=6e9be68eab
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (6, False, 10, True): 1
+  (6, False, 12, True): 2
+  (6, False, 14, True): 1
+[Dauer 35.791756438 s]
+
+===== work/netz fix 11 3 work/fix0.txt 0925316784A 057493A8612 071A6239485 =====
+Vorberechnung 10 s, W=592
+fix p=11 K=3: Knoten 391373 Loesungen 3
+[Dauer 13.647587722 s]
+
+===== work/netz fix 11 3 work/fix1.txt 0925316784A 057493A8612 01A34582796 =====
+Vorberechnung 11 s, W=592
+fix p=11 K=3: Knoten 263791 Loesungen 3
+[Dauer 13.161154948 s]
+
+===== work/netz fix 11 3 work/fix2.txt 0925316784A 057493A8612 063728951A4 =====
+Vorberechnung 10 s, W=592
+fix p=11 K=3: Knoten 476608 Loesungen 3
+[Dauer 14.026130803 s]
+
+===== work/netz fix 11 3 work/fix3.txt 0925316784A 0461597A238 071A6239485 =====
+Vorberechnung 9 s, W=592
+fix p=11 K=3: Knoten 230257 Loesungen 1
+[Dauer 11.485732128 s]
+
+===== python3 analyse.py fixcheck 11 work/ev11.txt work/fix0.txt work/fix1.txt work/fix2.txt work/fix3.txt =====
+Bündel 0925316784A 057493A8612 071A6239485: 3 Lösungen, Evans-Netz darunter: True; normiertes Evans-Netz gültig: True
+Bündel 0925316784A 057493A8612 01A34582796: 3 Lösungen, Evans-Netz darunter: True; normiertes Evans-Netz gültig: True
+Bündel 0925316784A 057493A8612 063728951A4: 3 Lösungen, Evans-Netz darunter: True; normiertes Evans-Netz gültig: True
+Bündel 0925316784A 0461597A238 071A6239485: 1 Lösungen, Evans-Netz darunter: True; normiertes Evans-Netz gültig: True
+[Dauer .057870740 s]
+
+===== python3 analyse.py netze 11 work/fix_alle.txt p=11: Lösungen der Suche ab den vier Evans-Büscheln (K=3) =====
+--- p=11: Lösungen der Suche ab den vier Evans-Büscheln (K=3): 10 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 10/10
+Isomorphieklassen: 4
+  Klasse 0: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=3 Hash=cc850866bb
+  Klasse 1: k=6 |Aut|=550 zyklisch 10/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=2 Hash=6e9be68eab
+  Klasse 2: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=3 Hash=8815289387
+  Klasse 3: k=6 |Aut|=110 zyklisch 14/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=2 Hash=4e069284fd
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (6, False, 10, True): 1
+  (6, False, 12, True): 2
+  (6, False, 14, True): 1
+[Dauer .543312040 s]
+
+===== work/netz pairs 11 =====
+Paare von Ursprungsgraphen mit Schnitt nur im Ursprung: 2079705 von 5918520
+[Dauer .104487883 s]
+
+===== work/partner_schaetzer 11 schaetz 2000 1 =====
+Bahn  0 (Laenge  3): Partner je Ursprungsgraph ~ 2.458e+09 (SE 4.9e+08)
+Bahn  1 (Laenge 60): Partner je Ursprungsgraph ~ 2.298e+09 (SE 4.5e+08)
+Bahn  2 (Laenge 60): Partner je Ursprungsgraph ~ 2.355e+09 (SE 4.9e+08)
+Bahn  3 (Laenge 60): Partner je Ursprungsgraph ~ 2.708e+09 (SE 5.4e+08)
+Bahn  4 (Laenge 60): Partner je Ursprungsgraph ~ 2.639e+09 (SE 5.4e+08)
+Bahn  5 (Laenge 60): Partner je Ursprungsgraph ~ 2.278e+09 (SE 5e+08)
+Bahn  6 (Laenge 60): Partner je Ursprungsgraph ~ 2.149e+09 (SE 4.7e+08)
+Bahn  7 (Laenge 60): Partner je Ursprungsgraph ~ 2.865e+09 (SE 5.7e+08)
+Bahn  8 (Laenge 60): Partner je Ursprungsgraph ~ 2.657e+09 (SE 4.7e+08)
+Bahn  9 (Laenge 60): Partner je Ursprungsgraph ~ 2.412e+09 (SE 5.2e+08)
+Bahn 10 (Laenge 60): Partner je Ursprungsgraph ~ 2.059e+09 (SE 4.9e+08)
+Bahn 11 (Laenge 60): Partner je Ursprungsgraph ~ 3.014e+09 (SE 5.7e+08)
+Bahn 12 (Laenge 60): Partner je Ursprungsgraph ~ 1.415e+09 (SE 3.3e+08)
+Bahn 13 (Laenge 60): Partner je Ursprungsgraph ~ 2.545e+09 (SE 5.3e+08)
+Bahn 14 (Laenge 60): Partner je Ursprungsgraph ~ 2.328e+09 (SE 4.5e+08)
+Bahn 15 (Laenge 60): Partner je Ursprungsgraph ~ 2.527e+09 (SE 5.2e+08)
+Bahn 16 (Laenge 60): Partner je Ursprungsgraph ~ 2.395e+09 (SE 6.3e+08)
+Bahn 17 (Laenge 30): Partner je Ursprungsgraph ~ 2.503e+09 (SE 5.4e+08)
+Bahn 18 (Laenge 30): Partner je Ursprungsgraph ~ 1.357e+09 (SE 3.7e+08)
+Bahn 19 (Laenge 60): Partner je Ursprungsgraph ~ 1.668e+09 (SE 4e+08)
+Bahn 20 (Laenge 60): Partner je Ursprungsgraph ~ 2.041e+09 (SE 4.9e+08)
+Bahn 21 (Laenge 60): Partner je Ursprungsgraph ~ 1.931e+09 (SE 4.9e+08)
+Bahn 22 (Laenge 60): Partner je Ursprungsgraph ~ 2.04e+09 (SE 4.5e+08)
+Bahn 23 (Laenge 60): Partner je Ursprungsgraph ~ 1.4e+09 (SE 3.5e+08)
+Bahn 24 (Laenge 60): Partner je Ursprungsgraph ~ 2.01e+09 (SE 4.4e+08)
+Bahn 25 (Laenge 60): Partner je Ursprungsgraph ~ 2.161e+09 (SE 4.6e+08)
+Bahn 26 (Laenge 60): Partner je Ursprungsgraph ~ 2.511e+09 (SE 5.1e+08)
+Bahn 27 (Laenge 60): Partner je Ursprungsgraph ~ 1.985e+09 (SE 4.3e+08)
+Bahn 28 (Laenge 60): Partner je Ursprungsgraph ~ 1.223e+09 (SE 3.2e+08)
+Bahn 29 (Laenge 60): Partner je Ursprungsgraph ~ 1.177e+09 (SE 3.5e+08)
+Bahn 30 (Laenge 60): Partner je Ursprungsgraph ~ 2.879e+09 (SE 5.5e+08)
+Bahn 31 (Laenge 60): Partner je Ursprungsgraph ~ 2.063e+09 (SE 4.9e+08)
+Bahn 32 (Laenge 60): Partner je Ursprungsgraph ~ 1.321e+09 (SE 3.5e+08)
+Bahn 33 (Laenge 60): Partner je Ursprungsgraph ~ 1.684e+09 (SE 4.1e+08)
+Bahn 34 (Laenge 60): Partner je Ursprungsgraph ~ 2.489e+09 (SE 5.8e+08)
+Bahn 35 (Laenge 60): Partner je Ursprungsgraph ~ 1.768e+09 (SE 3.9e+08)
+Bahn 36 (Laenge 60): Partner je Ursprungsgraph ~ 2.52e+09 (SE 5.1e+08)
+Bahn 37 (Laenge 60): Partner je Ursprungsgraph ~ 1.386e+09 (SE 3.7e+08)
+Bahn 38 (Laenge 60): Partner je Ursprungsgraph ~ 2.412e+09 (SE 5.3e+08)
+Bahn 39 (Laenge 60): Partner je Ursprungsgraph ~ 2.062e+09 (SE 4.7e+08)
+Bahn 40 (Laenge 60): Partner je Ursprungsgraph ~ 1.694e+09 (SE 3.9e+08)
+Bahn 41 (Laenge 60): Partner je Ursprungsgraph ~ 2.64e+09 (SE 6e+08)
+Bahn 42 (Laenge 60): Partner je Ursprungsgraph ~ 2.109e+09 (SE 4.3e+08)
+Bahn 43 (Laenge 60): Partner je Ursprungsgraph ~ 1.539e+09 (SE 3.7e+08)
+Bahn 44 (Laenge 60): Partner je Ursprungsgraph ~ 1.694e+09 (SE 3.8e+08)
+Bahn 45 (Laenge 60): Partner je Ursprungsgraph ~ 1.669e+09 (SE 3.9e+08)
+Bahn 46 (Laenge 60): Partner je Ursprungsgraph ~ 2.235e+09 (SE 4.7e+08)
+Bahn 47 (Laenge 60): Partner je Ursprungsgraph ~ 2.831e+09 (SE 6.4e+08)
+Bahn 48 (Laenge 60): Partner je Ursprungsgraph ~ 2.048e+09 (SE 4.9e+08)
+Bahn 49 (Laenge 60): Partner je Ursprungsgraph ~ 2.031e+09 (SE 4.1e+08)
+Bahn 50 (Laenge 60): Partner je Ursprungsgraph ~ 1.739e+09 (SE 3.9e+08)
+Bahn 51 (Laenge 60): Partner je Ursprungsgraph ~ 1.785e+09 (SE 4.9e+08)
+Bahn 52 (Laenge 60): Partner je Ursprungsgraph ~ 2.724e+09 (SE 5.5e+08)
+Bahn 53 (Laenge 60): Partner je Ursprungsgraph ~ 1.954e+09 (SE 4.5e+08)
+Bahn 54 (Laenge 60): Partner je Ursprungsgraph ~ 2.445e+09 (SE 4.7e+08)
+Bahn 55 (Laenge 60): Partner je Ursprungsgraph ~ 2.715e+09 (SE 6.5e+08)
+Bahn 56 (Laenge  6): Partner je Ursprungsgraph ~ 2.113e+09 (SE 5.3e+08)
+Bahn 57 (Laenge 60): Partner je Ursprungsgraph ~ 2.674e+09 (SE 5.5e+08)
+Bahn 58 (Laenge 30): Partner je Ursprungsgraph ~ 2.377e+09 (SE 4.8e+08)
+Bahn 59 (Laenge 30): Partner je Ursprungsgraph ~ 1.421e+09 (SE 4e+08)
+Bahn 60 (Laenge 60): Partner je Ursprungsgraph ~ 2.316e+09 (SE 4.6e+08)
+Bahn 61 (Laenge  6): Partner je Ursprungsgraph ~ 2.562e+09 (SE 5.5e+08)
+Bahn 62 (Laenge  6): Partner je Ursprungsgraph ~ 2.44e+09 (SE 5.4e+08)
+p=11: Partner insgesamt ~ 7.373e+12 (SE 2.1e+11), Mittel je Ursprungsgraph 2.143e+09; Bahnen 63; CPU 65.5 s
+[Dauer 66.164265915 s]
+
+===== work/netz est 11 4 1000 1 =====
+Vorberechnung 11 s, W=592
+  o= 0 (Laenge 60, minTyp(rep)=0): Knoten 1.1e+10 (SE 5.3e+08)  Bueschel K: 7.59e+06
+  o= 1 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 2 (Laenge 60, minTyp(rep)=2): Knoten 5.147e+09 (SE 2.6e+08)  Bueschel K: 5.5e+06
+  o= 3 (Laenge 60, minTyp(rep)=3): Knoten 2.271e+09 (SE 1.2e+08)  Bueschel K: 3.96e+06
+  o= 4 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 5 (Laenge 60, minTyp(rep)=5): Knoten 3.185e+08 (SE 1.6e+07)  Bueschel K: 1.79e+06
+  o= 6 (Laenge 60, minTyp(rep)=6): Knoten 3.007e+07 (SE 1.5e+06)  Bueschel K: 5.58e+05
+  o= 7 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 8 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 9 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=10 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=11 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=12 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=13 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=14 (Laenge 60, minTyp(rep)=14): Knoten 1.021e+06 (SE 4.8e+04)  Bueschel K: 1.08e+05
+  o=15 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=16 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=17 (Laenge 60, minTyp(rep)=17): Knoten 5.93e+05 (SE 3e+04)  Bueschel K: 7.35e+04
+  o=18 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=19 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=20 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=21 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=22 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=23 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=24 (Laenge 60, minTyp(rep)=24): Knoten 4.641e+04 (SE 2.2e+03)  Bueschel K: 1.24e+04
+  o=25 (Laenge 60, minTyp(rep)=25): Knoten 1.737e+04 (SE 1.1e+03)  Bueschel K: 4.88e+03
+  o=26 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=27 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=28 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=29 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=30 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=31 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=32 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=33 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=34 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=35 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=36 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=37 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=38 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=39 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=40 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=41 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=42 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=43 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=44 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=45 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=46 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=47 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=48 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=49 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=50 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=51 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=52 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=53 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=54 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=55 (Laenge 30, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=56 (Laenge 30, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=57 (Laenge 30, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=58 (Laenge 30, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=59 (Laenge  6, minTyp(rep)=14): Knoten 0 (SE 0)  Bueschel K: 0
+  o=60 (Laenge  6, minTyp(rep)=60): Knoten 2339 (SE 1.1e+02)  Bueschel K: 54.8
+  o=61 (Laenge  6, minTyp(rep)=24): Knoten 0 (SE 0)  Bueschel K: 0
+  o=62 (Laenge  3, minTyp(rep)=62): Knoten 3.992 (SE 0.032)  Bueschel K: 0
+p=11 K=4 S=1000 je o: Summe Knoten 1.877e+10 (SE 6e+08), Loesungen 54.83, Bueschel j=1..K: 11 5.34e+03 7.11e+05 1.96e+07  Zeit je Knoten 29.1 us
+[Dauer 13.265363017 s]
+
+===== work/netz est 11 4 1000 2 =====
+Vorberechnung 10 s, W=592
+  o= 0 (Laenge 60, minTyp(rep)=0): Knoten 1.172e+10 (SE 5.8e+08)  Bueschel K: 7.93e+06
+  o= 1 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 2 (Laenge 60, minTyp(rep)=2): Knoten 5.363e+09 (SE 2.7e+08)  Bueschel K: 5.67e+06
+  o= 3 (Laenge 60, minTyp(rep)=3): Knoten 2.237e+09 (SE 1.1e+08)  Bueschel K: 3.87e+06
+  o= 4 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 5 (Laenge 60, minTyp(rep)=5): Knoten 3.156e+08 (SE 1.6e+07)  Bueschel K: 1.82e+06
+  o= 6 (Laenge 60, minTyp(rep)=6): Knoten 2.966e+07 (SE 1.4e+06)  Bueschel K: 5.63e+05
+  o= 7 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 8 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o= 9 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=10 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=11 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=12 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=13 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=14 (Laenge 60, minTyp(rep)=14): Knoten 1.013e+06 (SE 5.5e+04)  Bueschel K: 1.02e+05
+  o=15 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=16 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=17 (Laenge 60, minTyp(rep)=17): Knoten 5.664e+05 (SE 3e+04)  Bueschel K: 7.08e+04
+  o=18 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=19 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=20 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=21 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=22 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=23 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=24 (Laenge 60, minTyp(rep)=24): Knoten 4.23e+04 (SE 2e+03)  Bueschel K: 1.12e+04
+  o=25 (Laenge 60, minTyp(rep)=25): Knoten 1.893e+04 (SE 1.2e+03)  Bueschel K: 5.36e+03
+  o=26 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=27 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=28 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=29 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=30 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=31 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=32 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=33 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=34 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=35 (Laenge 60, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=36 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=37 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=38 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=39 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=40 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=41 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=42 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=43 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=44 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=45 (Laenge 60, minTyp(rep)=6): Knoten 0 (SE 0)  Bueschel K: 0
+  o=46 (Laenge 60, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=47 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=48 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=49 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=50 (Laenge 60, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=51 (Laenge 60, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=52 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=53 (Laenge 60, minTyp(rep)=3): Knoten 0 (SE 0)  Bueschel K: 0
+  o=54 (Laenge 60, minTyp(rep)=5): Knoten 0 (SE 0)  Bueschel K: 0
+  o=55 (Laenge 30, minTyp(rep)=0): Knoten 0 (SE 0)  Bueschel K: 0
+  o=56 (Laenge 30, minTyp(rep)=2): Knoten 0 (SE 0)  Bueschel K: 0
+  o=57 (Laenge 30, minTyp(rep)=17): Knoten 0 (SE 0)  Bueschel K: 0
+  o=58 (Laenge 30, minTyp(rep)=25): Knoten 0 (SE 0)  Bueschel K: 0
+  o=59 (Laenge  6, minTyp(rep)=14): Knoten 0 (SE 0)  Bueschel K: 0
+  o=60 (Laenge  6, minTyp(rep)=60): Knoten 2450 (SE 1.1e+02)  Bueschel K: 57.4
+  o=61 (Laenge  6, minTyp(rep)=24): Knoten 0 (SE 0)  Bueschel K: 0
+  o=62 (Laenge  3, minTyp(rep)=62): Knoten 3.966 (SE 0.032)  Bueschel K: 0
+p=11 K=4 S=1000 je o: Summe Knoten 1.967e+10 (SE 6.5e+08), Loesungen 57.42, Bueschel j=1..K: 11 5.34e+03 7.24e+05 2e+07  Zeit je Knoten 25.3 us
+[Dauer 11.820992907 s]
+
+===== work/netz trans 11 2 work/t11k2.txt =====
+Vorberechnung 10 s, W=592
+Translationsinvariante Partner: 11229 (je Richtung bei erster Fundstelle: (1,0):3441 (1,1):0 (1,2):154 (1,3):154 (1,4):154 (1,5):0 (1,6):154 (1,7):154 (1,8):154 (1,9):0 (1,10):3432 (0,1):3432)
+Orthogonale Paare: 7428
+Cliquen orthogonaler translationsinvarianter Partner (Groesse bis K=2): 1:11229 2:7428 3:0 4:0; Cliquen der Groesse K = (3+K)-Netze mit Ankern nach Datei
+[Dauer 10.501465353 s]
+
+===== work/netz trans 11 3 work/t11k3.txt =====
+Vorberechnung 10 s, W=592
+Translationsinvariante Partner: 11229 (je Richtung bei erster Fundstelle: (1,0):3441 (1,1):0 (1,2):154 (1,3):154 (1,4):154 (1,5):0 (1,6):154 (1,7):154 (1,8):154 (1,9):0 (1,10):3432 (0,1):3432)
+Orthogonale Paare: 7428
+Cliquen orthogonaler translationsinvarianter Partner (Groesse bis K=3): 1:11229 2:7428 3:2724 4:0; Cliquen der Groesse K = (3+K)-Netze mit Ankern nach Datei
+[Dauer 10.404225775 s]
+
+===== work/netz trans 11 4 work/t11k4.txt =====
+Vorberechnung 10 s, W=592
+Translationsinvariante Partner: 11229 (je Richtung bei erster Fundstelle: (1,0):3441 (1,1):0 (1,2):154 (1,3):154 (1,4):154 (1,5):0 (1,6):154 (1,7):154 (1,8):154 (1,9):0 (1,10):3432 (0,1):3432)
+Orthogonale Paare: 7428
+Cliquen orthogonaler translationsinvarianter Partner (Groesse bis K=4): 1:11229 2:7428 3:2724 4:126; Cliquen der Groesse K = (3+K)-Netze mit Ankern nach Datei
+[Dauer 10.218436226 s]
+
+===== python3 analyse.py nichtdesarg 11 work/t11k2.txt Teilergebnis T, K=2 (5-Netze) =====
+Teilergebnis T, K=2 (5-Netze): 7428 Netze, davon nicht desarguessch nach D1: 7392; desarguessch nach D1: 36
+  Kontrolle D2 (alle Tripel zyklisch, Zeuge W): 36 Netze; gleich D1: True
+--- Teilergebnis T, K=2 (5-Netze), nicht desarguessch: 7392 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 7392/7392
+Isomorphieklassen: 8
+  Klasse 0: k=5 |Aut|=22 zyklisch 7/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=2310 Rang 47 Tripelrang ok True Hash=a39b388d46
+  Klasse 1: k=5 |Aut|=22 zyklisch 7/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=2310 Rang 47 Tripelrang ok True Hash=d0b1aadbb4
+  Klasse 2: k=5 |Aut|=110 zyklisch 6/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=396 Rang 47 Tripelrang ok True Hash=6fc1255286
+  Klasse 3: k=5 |Aut|=55 zyklisch 7/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=924 Rang 47 Tripelrang ok True Hash=5edb333a6b
+  Klasse 4: k=5 |Aut|=55 zyklisch 7/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=924 Rang 47 Tripelrang ok True Hash=b23c2c57cc
+  Klasse 5: k=5 |Aut|=110 zyklisch 4/10 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=264 Rang 48 Tripelrang ok True Hash=c8cedf822a
+  Klasse 6: k=5 |Aut|=110 zyklisch 2/10 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=132 Rang 49 Tripelrang ok True Hash=7c60a77db8
+  Klasse 7: k=5 |Aut|=110 zyklisch 2/10 desarg D1=False D2=False Paarzwang=False (am Anker False) Treffer=132 Rang 49 Tripelrang ok True Hash=68fe3cfe1c
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (5, False, 2, False): 2
+  (5, False, 4, True): 1
+  (5, False, 6, True): 1
+  (5, False, 7, True): 4
+[Dauer 131.800277176 s]
+
+===== python3 analyse.py nichtdesarg 11 work/t11k3.txt Teilergebnis T, K=3 (6-Netze) =====
+Teilergebnis T, K=3 (6-Netze): 2724 Netze, davon nicht desarguessch nach D1: 2640; desarguessch nach D1: 84
+  Kontrolle D2 (alle Tripel zyklisch, Zeuge W): 84 Netze; gleich D1: True
+--- Teilergebnis T, K=3 (6-Netze), nicht desarguessch: 2640 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 2640/2640
+Isomorphieklassen: 4
+  Klasse 0: k=6 |Aut|=550 zyklisch 10/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=132 Rang 55 Tripelrang ok True Hash=6e9be68eab
+  Klasse 1: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=792 Rang 55 Tripelrang ok True Hash=8815289387
+  Klasse 2: k=6 |Aut|=110 zyklisch 12/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=792 Rang 55 Tripelrang ok True Hash=cc850866bb
+  Klasse 3: k=6 |Aut|=110 zyklisch 14/20 desarg D1=False D2=False Paarzwang=True (am Anker True) Treffer=924 Rang 54 Tripelrang ok True Hash=4e069284fd
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (6, False, 10, True): 1
+  (6, False, 12, True): 2
+  (6, False, 14, True): 1
+[Dauer 117.745716304 s]
+
+===== python3 analyse.py netze 11 work/t11k4.txt Teilergebnis T, K=4 (7-Netze) rang =====
+--- Teilergebnis T, K=4 (7-Netze): 126 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 126/126
+Isomorphieklassen: 2
+  Klasse 0: k=7 |Aut|=12100 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=21 Rang 56 Tripelrang ok True Hash=1ddc177e7d
+  Klasse 1: k=7 |Aut|=2420 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=105 Rang 56 Tripelrang ok True Hash=abdf27a6a8
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (7, True, 35, True): 2
+[Dauer 17.588182778 s]
+
+===== work/netz run 11 4 4 work/o14.txt 14 62 =====
+Vorberechnung 10 s, W=592
+[0 s] o=62 vollstaendig: Knoten 7 Loesungen 0
+[0 s] o=60 vollstaendig: Knoten 2404 Loesungen 56
+[0 s] o=25 vollstaendig: Knoten 18523 Loesungen 0
+[0 s] o=24 vollstaendig: Knoten 43442 Loesungen 0
+[2 s] o=17 vollstaendig: Knoten 568109 Loesungen 0
+[5 s] o=14 vollstaendig: Knoten 1021676 Loesungen 0
+p=11 K=4 o=14..62 Einheiten 809: Knoten 1654161 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686  Wanduhr 5 s, Threads 4
+[Dauer 14.629689314 s]
+
+===== python3 analyse.py netze 11 work/o14.txt Teilergebnis O, o >= 14 (nachgerechnet) =====
+--- Teilergebnis O, o >= 14 (nachgerechnet): 56 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 56/56
+Isomorphieklassen: 2
+  Klasse 0: k=7 |Aut|=2420 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=46 Hash=abdf27a6a8
+  Klasse 1: k=7 |Aut|=12100 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=10 Hash=1ddc177e7d
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (7, True, 35, True): 2
+[Dauer 8.202584284 s]
+
+===== Teillauf o = 3..62 (teillauf.sh, Protokoll) =====
+# Teillauf gestartet 2026-12-21T12:56:38Z mit netz.c sha256 74e65f711f01318078c1e89f6e311575667187afb5a9e613c667a1591b9d5026 (identisch mit netz.c in diesem Verzeichnis)
+# Befehl: netz run 11 4 4 loes_o3.txt 3 62 (siehe teillauf.sh); Hardware: Model name: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads
+Vorberechnung 11 s, W=592
+[0 s] o=62 vollstaendig: Knoten 7 Loesungen 0
+[0 s] o=60 vollstaendig: Knoten 2404 Loesungen 56
+[0 s] o=25 vollstaendig: Knoten 18523 Loesungen 0
+[0 s] o=24 vollstaendig: Knoten 43442 Loesungen 0
+[2 s] o=17 vollstaendig: Knoten 568109 Loesungen 0
+[5 s] o=14 vollstaendig: Knoten 1021676 Loesungen 0
+[79 s] o=6 vollstaendig: Knoten 30011565 Loesungen 0
+[1085 s] Einheit 2000/3029 (o=5)
+[1085 s] o=5 vollstaendig: Knoten 322605146 Loesungen 0
+[7551 s] o=3 vollstaendig: Knoten 2292002769 Loesungen 0
+p=11 K=4 o=3..62 Einheiten 3029: Knoten 2646273641 Loesungen 56 Bueschel B1=3029 B2=3029 B3=300777 B4=6532362  Wanduhr 7551 s, Threads 4
+Lösungen (sortiert) sha256: cd1ee326d0ed39e6a15f29bc510bded8c159d0d5390fa88291ed4413be5b7e4f
+
+===== python3 analyse.py netze 11 teillauf/loes_o3.txt Teilergebnis O, o >= 3 (Teillauf) rang =====
+--- Teilergebnis O, o >= 3 (Teillauf): 56 Netze (mit Wiederholungen bis auf H) ---
+Gültigkeit (Klassen sind Zerlegungen, Linien verschiedener Klassen treffen sich genau einmal): 56/56
+Isomorphieklassen: 2
+  Klasse 0: k=7 |Aut|=2420 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=46 Rang 56 Tripelrang ok True Hash=abdf27a6a8
+  Klasse 1: k=7 |Aut|=12100 zyklisch 35/35 desarg D1=True D2=True Paarzwang=True (am Anker True) Treffer=10 Rang 56 Tripelrang ok True Hash=1ddc177e7d
+Zusammenfassung (k, desarguessch, #zyklische Tripel, Paarzwang): Anzahl Klassen
+  (7, True, 35, True): 2
+[Dauer 8.308343353 s]
+Lösungen o >= 14 hier gleich Teillauf (als Menge)?
+ja
+
+6421e508cf56c89ac636b3363be1d29b2fd38c47be6861e3725047b002fbfaf6  work/p7k1.txt
+66f799c019c5cbeb754902abc63b3a35f122ee8598f106167e9c2d3932f14928  work/p7k2.txt
+b31f46f93eed24b827412ed99d733f311ef4c433316a7fd315278a5479efc6d3  work/p7k3.txt
+faaf84add12a591ea5f070806ba62dfaded2357e70b808a44c258a6386268764  work/p7k4.txt
+6f027c8a3ed4d61559f13e056159bedbe9641ea3811c3bacca4666a8be0cce45  work/p7k5.txt
+fe443abb17e7cf21c8150eee7951661b6acb0b61c934d7404cdb979d5f1d6d29  work/t11k2.txt
+41fd927272f7db11097a528d64eaae055c559a64a61d75be266d049816ceee9a  work/t11k3.txt
+db17f0bcf46c5996d85f60593823fb28b2aab4b53295ce73b3539bbbfa6d1b43  work/t11k4.txt
+cd1ee326d0ed39e6a15f29bc510bded8c159d0d5390fa88291ed4413be5b7e4f  work/o14.txt
+15ce1962bc49fba9c1f27e0fb429da49ce789b36ee2a9a2601a2cce88602d280  work/fix_alle.txt
+
+# Gesamtdauer 522 s
