@@ -1,0 +1,12 @@
+q=4, ausgeduennt=False, N=1022, d=766, |Differenz|=64, alle Projektionen auf 4 und 5 Spalten gleich
+  tuple: I, W_angrenzend, W_getrennt, W_Fokus, Summe_T, T_Fokus
+  Schwelle 4 plus (6096, 12120, 3034, 1012, 2196724, 146450) minus (6096, 12120, 3033, 1011, 2196723, 146449)
+  Fokus-Labeldelta {(0, 0): 1}
+q=4, ausgeduennt=True, N=544, d=288, |Differenz|=64, alle Projektionen auf 4 und 5 Spalten gleich
+  tuple: I, W_angrenzend, W_getrennt, W_Fokus, Summe_T, T_Fokus
+  Schwelle 2 plus (2786, 4747, 1186, 388, 189217, 13068) minus (2786, 4747, 1186, 388, 189269, 13116)
+  Fokus-Labeldelta {}
+  Schwelle 3 plus (1750, 1820, 481, 175, 189217, 13068) minus (1750, 1820, 478, 175, 189269, 13116)
+  Fokus-Labeldelta {(2, 0): 1, (2, 2): -1}
+  Schwelle 4 plus (520, 127, 40, 13, 189217, 13068) minus (520, 127, 40, 13, 189269, 13116)
+  Fokus-Labeldelta {}

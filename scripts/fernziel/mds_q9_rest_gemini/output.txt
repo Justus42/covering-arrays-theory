@@ -1,0 +1,344 @@
+# mds_q9_rest_gemini Gesamtlauf 2026-12-21T03:32:02Z
+# CPU: Intel(R) Xeon(R) CPU @ 2.00GHz, 4 Threads
+# GCC: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0, Python: Python 3.12.16
+586b1b447f467d9c50c45c9686d077bc3014b90222a04eb4e27a39f8ee0c227c  /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/../mds_4_11_9_gemini/planes_q9.txt
+8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599  /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/data/maxMOLS9.5.txt
+
+===== python3 nets_gemini.py =====
+=== nets_gemini.py ===
+SHA256 planes_q9.txt   : 586b1b447f467d9c50c45c9686d077bc3014b90222a04eb4e27a39f8ee0c227c
+SHA256 maxMOLS9.5.txt  : 8ed69084222b6efa8783bdf4ced4d878a18fc4a42ee20ae8defbc3fe90a0d599
+Axiome OK fuer desarguesian: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer dual_hall: 91 Punkte, 91 Geraden, Ordnung 9.
+Axiome OK fuer hughes: 91 Punkte, 91 Geraden, Ordnung 9.
+
+--- Ebene desarguesian: elation_lines=91, elation_pts=91 ---
+desarguesian: |Aut|=84913920 (PGL(2,9) scharf 3-transitiv auf l_inf)
+  m=2: 1 Bahn, Laenge [4095] (91*C(10,2)=4095)
+  m=3: 1 Bahn, Laenge [10920] (91*C(10,3)=10920)
+
+--- Ebene hall: elation_lines=1, elation_pts=0 ---
+hall: 171 Erzeuger, |<G>| = 311040 (erwartet 311040), BSGS=[81, 80, 6, 8]
+  m=2: 4 Bahnen, Laengen=[5, 40, 810, 3240]
+  m=3: 5 Bahnen, Laengen=[40, 80, 1080, 3240, 6480]
+
+--- Ebene dual_hall: elation_lines=0, elation_pts=1 ---
+dual_hall stimmt punkt-/geradenweise mit build_dual(hall) ueberein.
+dual_hall: 171 Erzeuger, |<G>| = 311040 (erwartet 311040), BSGS=[90, 8, 72, 6]
+  m=2: 4 Bahnen, Laengen=[90, 360, 405, 3240]
+  m=3: 5 Bahnen, Laengen=[120, 360, 720, 3240, 6480]
+    dual_hall m=3 orb len= 120 l=81 M=(0, 1, 2) ep=90 on_linf=True in_M=False
+    dual_hall m=3 orb len= 360 l=81 M=(0, 1, 90) ep=90 on_linf=True in_M=True
+    dual_hall m=3 orb len= 720 l=81 M=(0, 1, 3) ep=90 on_linf=True in_M=False
+    dual_hall m=3 orb len=3240 l= 0 M=(0, 9, 18) ep=90 on_linf=False in_M=False
+    dual_hall m=3 orb len=6480 l= 0 M=(0, 9, 27) ep=90 on_linf=False in_M=False
+
+--- Ebene hughes: elation_lines=0, elation_pts=0 ---
+hughes: 29 Erzeuger, |<G>| = 33696 (erwartet 33696), BSGS=[78, 9, 4, 3, 2, 2]
+  m=2: 6 Bahnen, Laengen=[78, 78, 117, 312, 702, 2808]
+  m=3: 9 Bahnen, Laengen=[26, 52, 234, 312, 468, 468, 936, 2808, 5616]
+
+=== Zusammenfassung Bahnen aus 4 Ebenen ===
+m=2 (6-MOLS(9)): 15 Bahnen (erwartet 15)
+m=3 (5-MOLS(9)): 20 Bahnen (erwartet 20)
+
+=== Pruefung maxMOLS9.5.txt ===
+EW sets: 36, Latin squares checked: 180, orthogonal pairs checked: 360
+m=3 gesamt (einbettbar + EW): 56 (erwartet 56)
+Exportiert: /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/nets_m2.txt, /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/nets_m3.txt
+Fertig in 12.48 s.
+
+===== chain_gemini test_nets nets_m2.txt 0 =====
+=== Pruefung Netzdatei /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/nets_m2.txt (15 Netze, k=8) ===
+|Aut(net)| sortiert: [62208, 20736, 7776, 3456, 864, 768, 432, 432, 384, 288, 108, 96, 96, 48, 12]
+Paarweise geprueft: 105 Paare, Duplikate: 0 -> 15 paarweise verschiedene Spezies.
+Fertig in 2.34 s.
+
+===== chain_gemini test_nets nets_m3.txt 1 =====
+=== Pruefung Netzdatei /home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/mds_q9_rest_gemini/nets_m3.txt (56 Netze, k=7) ===
+|Aut(net)| sortiert: [11664, 7776, 7776, 3888, 2592, 1296, 972, 864, 648, 648, 648, 648, 648, 432, 432, 324, 324, 324, 324, 324, 324, 324, 288, 216, 216, 162, 162, 162, 162, 144, 108, 108, 108, 108, 108, 108, 96, 96, 72, 72, 72, 72, 72, 72, 54, 54, 54, 54, 48, 48, 36, 36, 36, 36, 12, 6]
+Paarweise geprueft: 1540 Paare, Duplikate: 0 -> 56 paarweise verschiedene Spezies.
+Maximalitaet EW-5-MOLS(9): 36 geprueft, 0 erweiterbar (erwartet 0).
+  [Struktur] dual_hall:l81:M0-1-2         |Aut|=2592 |fix_all_cls|= 72 (hits=72) pure_trans= 8 fpf=608
+  [Struktur] dual_hall:l81:M0-1-90        |Aut|= 864 |fix_all_cls|= 72 (hits=72) pure_trans= 8 fpf=256
+  [Struktur] dual_hall:l81:M0-1-3         |Aut|= 432 |fix_all_cls|= 72 (hits=72) pure_trans= 8 fpf= 80
+  [Struktur] dual_hall:l0:M0-9-18         |Aut|=  96 |fix_all_cls|=  2 (hits= 2) pure_trans= 0 fpf=  0
+  [Struktur] dual_hall:l0:M0-9-27         |Aut|=  48 |fix_all_cls|=  2 (hits= 2) pure_trans= 0 fpf=  0
+  [Struktur] EWmax5:6                     |Aut|=11664 |fix_all_cls|=162 (hits=81) pure_trans=80 fpf=4544
+Fertig in 2.28 s.
+
+===== chain_gemini chain nets_m2.txt 2 <scratch> 1 =====
+=== chain_gemini: m=2, Start 15 Netze (k=8, t=2) ===
+
+--- Stufe 2 -> 3: (k=8, t=2) -> (k=9, t=3) ---
+     [DLX-Gegenprobe] single_layers=8, partitions_dlx=1 == color=1
+     [DLX-Gegenprobe] single_layers=8, partitions_dlx=1 == color=1
+   0 desarg:l0:M1-10              cands= 1296 unions= 2 parts= 2 [dlx_nodes=1297]
+   1 hall:l90:M81-90              cands=    0 (< 648) [nodes=12727]
+   2 hall:l90:M81-82              cands=    0 (< 648) [nodes=15319]
+   3 hall:l0:M0-81                cands=  408 (< 648) [nodes=16267]
+   4 hall:l0:M0-9                 cands=  384 (< 648) [nodes=15547]
+   5 dual_hall:l81:M0-90          cands= 1080 unions=0 (zero_cols=4608/36288, dlx_nodes=0)
+   6 dual_hall:l81:M0-1           cands=  432 (< 648) [nodes=15715]
+   7 dual_hall:l0:M0-81           cands=  192 (< 648) [nodes=15183]
+   8 dual_hall:l0:M0-9            cands=  384 (< 648) [nodes=16073]
+   9 hughes:l0:M3-12              cands=  324 (< 648) [nodes=16723]
+  10 hughes:l0:M45-53             cands=    0 (< 648) [nodes=17227]
+  11 hughes:l0:M45-69             cands=    0 (< 648) [nodes=16003]
+  12 hughes:l0:M3-45              cands=  270 (< 648) [nodes=15049]
+  13 hughes:l13:M7-12             cands=   84 (< 648) [nodes=15266]
+  14 hughes:l13:M7-27             cands=  192 (< 648) [nodes=15759]
+
+Stufe 3 Klassen: 1
+  t3c0: |Aut|=839808 (orb=81, stab=10368), parent=desarg:l0:M1-10, Verkuerzungen: desarg:l0:M1-10:81 
+Bahnformel t=2 -> 3:
+  desarg:l0:M1-10              L_X(dlx)=2, Formel=2.000000 -> OK
+
+--- Stufe 3 -> 4: (k=9, t=3) -> (k=10, t=4) ---
+  t3c0 cands= 5832 unions=1 (forced=1, zc=0, dlx_nodes=1)
+     [DLX-Gegenprobe] single_layers=8, partitions_dlx=1 == color=1
+     union 0: color_parts=1 (edges_mult=1714608, color_nodes=5851)
+
+Stufe 4 Klassen (vor globaler Zusammenlegung): 1
+  t4c0: parent=t3c0, Verkuerzungen_in_parent=90/90, ext_stab=10368/10368, |Aut(t4)|=75582720 (falls trans. auf parent), L_X(dlx)=1
+
+--- Stufe 4 -> 5: (k=10, t=4) -> (k=11, t=5) ---
+  t4c0: cands=0 (benoetigt 52488) [nodes=59869, 0.03 s]
+
+Stufe 5 Klassen: 0
+ERGEBNIS t=5: 0 Kandidaten fuer alle 1 Klassen -> KEIN (11, 9^5, 7)_9-Code!
+
+Gesamtdauer: 2.56 s.
+
+===== chain_gemini chain nets_m3.txt 3 <scratch> 0 =====
+=== chain_gemini: m=3, Start 56 Netze (k=7, t=2) ===
+
+--- Stufe 2 -> 3: (k=7, t=2) -> (k=8, t=3) ---
+   0 desarg:l0:M1-10-19           cands= 5832 unions= 9 parts= 9 [dlx_nodes=5888]
+   1 hall:l90:M81-82-83           cands= 4536 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+   2 hall:l90:M81-82-84           cands= 9720 unions=0 (zero_cols=0/22680, dlx_nodes=279)
+   3 hall:l0:M0-9-18              cands= 6120 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+   4 hall:l0:M0-9-81              cands= 6504 unions=0 (zero_cols=0/22680, dlx_nodes=5)
+   5 hall:l0:M0-9-27              cands= 7088 unions=0 (zero_cols=0/22680, dlx_nodes=7)
+   6 dual_hall:l81:M0-1-2         cands=10584 unions= 9 parts= 9 [dlx_nodes=5988]
+   7 dual_hall:l81:M0-1-90        cands= 5400 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+   8 dual_hall:l81:M0-1-3         cands= 7200 unions= 2 parts= 2 [dlx_nodes=1297]
+   9 dual_hall:l0:M0-9-18         cands= 6264 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+  10 dual_hall:l0:M0-9-27         cands= 7080 unions=0 (zero_cols=0/22680, dlx_nodes=2)
+  11 hughes:l0:M45-53-61          cands= 8424 unions=0 (zero_cols=0/22680, dlx_nodes=110)
+  12 hughes:l0:M3-12-20           cands= 6480 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+  13 hughes:l0:M45-53-69          cands= 6480 unions=0 (zero_cols=0/22680, dlx_nodes=7)
+  14 hughes:l0:M3-45-53           cands= 6534 unions=0 (zero_cols=0/22680, dlx_nodes=10)
+  15 hughes:l0:M3-12-45           cands= 6588 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+  16 hughes:l0:M3-45-69           cands= 6696 unions=0 (zero_cols=0/22680, dlx_nodes=7)
+  17 hughes:l13:M7-27-33          cands= 6876 unions=0 (zero_cols=12/22680, dlx_nodes=0)
+  18 hughes:l13:M7-12-27          cands= 6354 unions=0 (zero_cols=0/22680, dlx_nodes=6)
+  19 hughes:l13:M7-27-37          cands= 6606 unions=0 (zero_cols=3/22680, dlx_nodes=0)
+  20 EWmax5:0                     cands= 7272 unions=0 (zero_cols=0/22680, dlx_nodes=15)
+  21 EWmax5:1                     cands= 7668 unions=0 (zero_cols=0/22680, dlx_nodes=15)
+  22 EWmax5:2                     cands= 5400 unions=0 (zero_cols=0/22680, dlx_nodes=10)
+  23 EWmax5:3                     cands= 4968 unions=0 (zero_cols=0/22680, dlx_nodes=3)
+  24 EWmax5:4                     cands= 9072 unions=0 (zero_cols=0/22680, dlx_nodes=106)
+  25 EWmax5:5                     cands= 8424 unions=0 (zero_cols=0/22680, dlx_nodes=113)
+  26 EWmax5:6                     cands= 7776 unions= 3 parts= 3 [dlx_nodes=2254]
+  27 EWmax5:7                     cands= 7776 unions=0 (zero_cols=0/22680, dlx_nodes=152)
+  28 EWmax5:8                     cands= 7992 unions=0 (zero_cols=0/22680, dlx_nodes=151)
+  29 EWmax5:9                     cands= 8208 unions=0 (zero_cols=0/22680, dlx_nodes=102)
+  30 EWmax5:10                    cands= 8640 unions=0 (zero_cols=0/22680, dlx_nodes=95)
+  31 EWmax5:11                    cands= 8640 unions=0 (zero_cols=0/22680, dlx_nodes=88)
+  32 EWmax5:12                    cands= 8856 unions=0 (zero_cols=0/22680, dlx_nodes=84)
+  33 EWmax5:13                    cands= 8505 unions=0 (zero_cols=0/22680, dlx_nodes=86)
+  34 EWmax5:14                    cands= 8586 unions=0 (zero_cols=0/22680, dlx_nodes=96)
+  35 EWmax5:15                    cands= 8262 unions=0 (zero_cols=0/22680, dlx_nodes=108)
+  36 EWmax5:16                    cands= 8343 unions=0 (zero_cols=0/22680, dlx_nodes=67)
+  37 EWmax5:17                    cands= 8424 unions=0 (zero_cols=0/22680, dlx_nodes=101)
+  38 EWmax5:18                    cands= 7794 unions=0 (zero_cols=0/22680, dlx_nodes=13)
+  39 EWmax5:19                    cands= 7164 unions=0 (zero_cols=0/22680, dlx_nodes=14)
+  40 EWmax5:20                    cands= 9126 unions=0 (zero_cols=0/22680, dlx_nodes=27)
+  41 EWmax5:21                    cands= 9396 unions=0 (zero_cols=0/22680, dlx_nodes=10)
+  42 EWmax5:22                    cands= 7938 unions=0 (zero_cols=0/22680, dlx_nodes=4)
+  43 EWmax5:23                    cands= 6120 unions=0 (zero_cols=0/22680, dlx_nodes=3)
+  44 EWmax5:24                    cands= 5760 unions=0 (zero_cols=0/22680, dlx_nodes=3)
+  45 EWmax5:25                    cands= 6768 unions=0 (zero_cols=0/22680, dlx_nodes=7)
+  46 EWmax5:26                    cands= 8181 unions=0 (zero_cols=0/22680, dlx_nodes=70)
+  47 EWmax5:27                    cands= 8505 unions=0 (zero_cols=0/22680, dlx_nodes=84)
+  48 EWmax5:28                    cands= 8667 unions=0 (zero_cols=0/22680, dlx_nodes=87)
+  49 EWmax5:29                    cands= 8370 unions=0 (zero_cols=0/22680, dlx_nodes=83)
+  50 EWmax5:30                    cands= 8451 unions=0 (zero_cols=0/22680, dlx_nodes=70)
+  51 EWmax5:31                    cands= 8613 unions=0 (zero_cols=0/22680, dlx_nodes=77)
+  52 EWmax5:32                    cands= 8694 unions=0 (zero_cols=0/22680, dlx_nodes=75)
+  53 EWmax5:33                    cands= 8559 unions=0 (zero_cols=0/22680, dlx_nodes=81)
+  54 EWmax5:34                    cands= 8640 unions=0 (zero_cols=0/22680, dlx_nodes=63)
+  55 EWmax5:35                    cands= 7164 unions=0 (zero_cols=0/22680, dlx_nodes=10)
+
+Stufe 3 Klassen: 5
+  t3c0: |Aut|=186624 (orb=72, stab=2592), parent=desarg:l0:M1-10-19, Verkuerzungen: desarg:l0:M1-10-19:72 
+  t3c1: |Aut|=93312 (orb=72, stab=1296), parent=desarg:l0:M1-10-19, Verkuerzungen: desarg:l0:M1-10-19:72 
+  t3c2: |Aut|=20736 (orb=72, stab=288), parent=dual_hall:l81:M0-1-2, Verkuerzungen: dual_hall:l81:M0-1-2:72 
+  t3c3: |Aut|=15552 (orb=72, stab=216), parent=dual_hall:l81:M0-1-3, Verkuerzungen: dual_hall:l81:M0-1-3:72 
+  t3c4: |Aut|=279936 (orb=72, stab=3888), parent=EWmax5:6, Verkuerzungen: EWmax5:6:72 
+Bahnformel t=2 -> 3:
+  desarg:l0:M1-10-19           L_X(dlx)=9, Formel=9.000000 -> OK
+  dual_hall:l81:M0-1-2         L_X(dlx)=9, Formel=9.000000 -> OK
+  dual_hall:l81:M0-1-3         L_X(dlx)=2, Formel=2.000000 -> OK
+  EWmax5:6                     L_X(dlx)=3, Formel=3.000000 -> OK
+
+--- Stufe 3 -> 4: (k=8, t=3) -> (k=9, t=4) ---
+  t3c0 cands=11664 unions=2 (forced=0, zc=0, dlx_nodes=11665)
+     union 0: color_parts=1 (edges_mult=1143072, color_nodes=7093)
+     union 1: color_parts=1 (edges_mult=1143072, color_nodes=6938)
+  t3c1 cands=11664 unions=2 (forced=0, zc=0, dlx_nodes=11665)
+     union 0: color_parts=1 (edges_mult=1143072, color_nodes=6611)
+     union 1: color_parts=1 (edges_mult=1143072, color_nodes=6102)
+  t3c2 cands=11664 unions=2 (forced=0, zc=0, dlx_nodes=11665)
+     union 0: color_parts=1 (edges_mult=1143072, color_nodes=7036)
+     union 1: color_parts=1 (edges_mult=1143072, color_nodes=6057)
+  t3c3 cands=    0 (< 5832) [nodes=29332]
+  t3c4 cands=    0 (< 5832) [nodes=27064]
+
+Stufe 4 Klassen (vor globaler Zusammenlegung): 3
+  t4c0: parent=t3c0, Verkuerzungen_in_parent=81/81, ext_stab=1296/2592, |Aut(t4)|=7558272 (falls trans. auf parent), L_X(dlx)=2
+  t4c1: parent=t3c1, Verkuerzungen_in_parent=81/81, ext_stab=648/1296, |Aut(t4)|=3779136 (falls trans. auf parent), L_X(dlx)=2
+  t4c2: parent=t3c2, Verkuerzungen_in_parent=81/81, ext_stab=144/288, |Aut(t4)|=839808 (falls trans. auf parent), L_X(dlx)=2
+
+--- Stufe 4 -> 5: (k=9, t=4) -> (k=10, t=5) ---
+  t4c0: cands=52488 (benoetigt 52488) [nodes=269821, 0.13 s]
+     unions=1 (forced=1, zc=0, dlx_nodes=1)
+     color_parts=1 (edges_mult=23147208, color_nodes=52658, 1.41 s)
+  t4c1: cands=52488 (benoetigt 52488) [nodes=269821, 0.13 s]
+     unions=1 (forced=1, zc=0, dlx_nodes=1)
+     color_parts=1 (edges_mult=23147208, color_nodes=52620, 1.53 s)
+  t4c2: cands=52488 (benoetigt 52488) [nodes=269821, 0.13 s]
+     unions=1 (forced=1, zc=0, dlx_nodes=1)
+     color_parts=1 (edges_mult=23147208, color_nodes=52591, 1.42 s)
+
+Stufe 5 Klassen: 3
+
+--- Stufe 5 -> 6: (k=10, t=5) -> (k=11, t=6) ---
+  t5c0 (parent=t4c0->t3c0->desarg:l0:M1-10-19): 1-Verk.OK=90/90, 3-Verk.(0,0,0) desarg=120 nondesarg=0
+  t5c0 -> Stufe 6: cands=0 (benoetigt 472392) [nodes=538822, 0.34 s]
+  t5c1 (parent=t4c1->t3c1->desarg:l0:M1-10-19): 1-Verk.OK=90/90, 3-Verk.(0,0,0) desarg=120 nondesarg=0
+  t5c1 -> Stufe 6: cands=0 (benoetigt 472392) [nodes=538822, 0.28 s]
+  t5c2 (parent=t4c2->t3c2->dual_hall:l81:M0-1-2): 1-Verk.OK=90/90, 3-Verk.(0,0,0) desarg=0 nondesarg=120
+  t5c2 -> Stufe 6: cands=0 (benoetigt 472392) [nodes=538822, 0.30 s]
+ERGEBNIS t=6: 0 Kandidaten fuer alle 3 Klassen -> KEIN (11, 9^6, 6)_9-Code!
+
+Gesamtdauer: 75.79 s.
+
+===== arcs_gemini <scratch> =====
+=== arcs_gemini: Aufzaehlung linearer [k,s,k-s+1]_9-Klassen ===
+
+--- Glynn-10-Boegen in PG(4,9) (Hirschfeld-Storme Thm. 3.2) ---
+  eta=0: 10-Bogen OK! aequiv zur NRC: ja
+  eta=3: 10-Bogen OK! aequiv zur NRC: NEIN (Glynn!)
+  eta=4: 10-Bogen OK! aequiv zur NRC: NEIN (Glynn!)
+  eta=6: 10-Bogen OK! aequiv zur NRC: NEIN (Glynn!)
+  eta=8: 10-Bogen OK! aequiv zur NRC: NEIN (Glynn!)
+  PG(2,9) k=8: 42 gueltige Einzelpunkte neben Standardrahmen (s+1=4, noch 4)
+  -> PG(2,9) k=8: 315 Boegen, 2 PGammaL-Klassen (Groessen: 210, 105)
+  PG(2,9) k=9: 42 gueltige Einzelpunkte neben Standardrahmen (s+1=4, noch 5)
+  -> PG(2,9) k=9: 42 Boegen, 1 PGammaL-Klassen (Groessen: 42)
+  PG(3,9) k=9: 210 gueltige Einzelpunkte neben Standardrahmen (s+1=5, noch 4)
+  -> PG(3,9) k=9: 630 Boegen, 2 PGammaL-Klassen (Groessen: 420, 210)
+  PG(3,9) k=10: 210 gueltige Einzelpunkte neben Standardrahmen (s+1=5, noch 5)
+  -> PG(3,9) k=10: 42 Boegen, 1 PGammaL-Klassen (Groessen: 42)
+     Klasse 0 ~= NRC(PG(3,9)): JA
+  PG(4,9) k=10: 840 gueltige Einzelpunkte neben Standardrahmen (s+1=6, noch 4)
+  -> PG(4,9) k=10: 630 Boegen, 2 PGammaL-Klassen (Groessen: 210, 420)
+     Klasse 0: ~= NRC: JA, ~= Glynn: nein
+     Klasse 1: ~= NRC: nein, ~= Glynn: JA
+Fertig in 49.66 s.
+
+===== indep_final_gemini (Positivkontrollen & Endschritte) =====
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m2_t3c0.txt ( 9, 9^3,  7)_9: found=5832 nodes=53308 (0.06 s) -> OK (erwartet 5832)
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m2_t4c0.txt (10, 9^4,  7)_9: found=0 nodes=59869 (0.71 s) -> OK (erwartet 0)
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m3_t4c2.txt ( 9, 9^4,  6)_9: found=52488 nodes=269821 (1.10 s) -> OK (erwartet 52488)
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m3_t5c0.txt (10, 9^5,  6)_9: found=0 nodes=538822 (31.15 s) -> OK (erwartet 0)
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m3_t5c1.txt (10, 9^5,  6)_9: found=0 nodes=538822 (31.11 s) -> OK (erwartet 0)
+indep_final_gemini /home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/365b11a2-3385-47c0-919b-6c1330544250/scratch/codes/m3_t5c2.txt (10, 9^5,  6)_9: found=0 nodes=538822 (31.29 s) -> OK (erwartet 0)
+
+===== python3 check_codes_gemini.py <scratch> =====
+=== check_codes_gemini.py ===
+
+--- 1. Unabhaengige Paritaetskontrolle (Ueberdeckungsradius ueber GF(9)) ---
+  [Paritaet] NRC [9,3,7]_9 (Gegenprobe): [k=9, s=3, d=7], max_agree=3 (<= 5 Spalten von H), Syndrome=531441, unerreichbar (Kandidaten-Nebenklassen)=8 (gesamt Woerter=5832)
+  [Paritaet] NRC [10,4,7]_9 (t=5 Ende): [k=10, s=4, d=7], max_agree=4 (<= 5 Spalten von H), Syndrome=531441, unerreichbar (Kandidaten-Nebenklassen)=0 (gesamt Woerter=0)
+  [Paritaet] NRC [10,5,6]_9 (t=6 Ende): [k=10, s=5, d=6], max_agree=5 (<= 4 Spalten von H), Syndrome=59049, unerreichbar (Kandidaten-Nebenklassen)=0 (gesamt Woerter=0)
+  [Paritaet] Glynn(eta=3=w) [10,5,6]_9 (t=6 Ende): [k=10, s=5, d=6], max_agree=5 (<= 4 Spalten von H), Syndrome=59049, unerreichbar (Kandidaten-Nebenklassen)=0 (gesamt Woerter=0)
+
+--- 2. Unabhaengige OA/MDS-Pruefung der Kette ---
+  m2_t3c0.txt     : (9, 9^3, 7)_9 -> OK (84 3-subsets)
+  m2_t4c0.txt     : (10, 9^4, 7)_9 -> OK (210 4-subsets)
+  m3_t3c0.txt     : (8, 9^3, 6)_9 -> OK (56 3-subsets)
+  m3_t3c1.txt     : (8, 9^3, 6)_9 -> OK (56 3-subsets)
+  m3_t3c2.txt     : (8, 9^3, 6)_9 -> OK (56 3-subsets)
+  m3_t3c3.txt     : (8, 9^3, 6)_9 -> OK (56 3-subsets)
+  m3_t3c4.txt     : (8, 9^3, 6)_9 -> OK (56 3-subsets)
+  m3_t4c0.txt     : (9, 9^4, 6)_9 -> OK (126 4-subsets)
+  m3_t4c1.txt     : (9, 9^4, 6)_9 -> OK (126 4-subsets)
+  m3_t4c2.txt     : (9, 9^4, 6)_9 -> OK (126 4-subsets)
+  m3_t5c0.txt     : (10, 9^5, 6)_9 -> OK (252 5-subsets)
+  m3_t5c1.txt     : (10, 9^5, 6)_9 -> OK (252 5-subsets)
+  m3_t5c2.txt     : (10, 9^5, 6)_9 -> OK (252 5-subsets)
+
+--- 3. Nichtlinearitaetsbeweis & Struktur der (10, 9^5, 6)_9-Klassen ---
+  Referenz NRC [10,5,6]_9     Verk(0,1,2=0): 2x2-Interkalate=0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  Referenz Glynn [10,5,6]_9   Verk(0,1,2=0): 2x2-Interkalate=0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t5c0.txt  Verk(7,8,9=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t5c0.txt  Verk(0,1,2=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t5c1.txt  Verk(7,8,9=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t5c1.txt  Verk(0,1,2=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t5c2.txt  Verk(7,8,9=0): 2x2-IC=1296 [(0, 17), (72, 18)], 3x3-UQ= 612 [(0, 18), (36, 17)]
+  m3_t5c2.txt  Verk(0,1,2=0): 2x2-IC=1296 [(0, 17), (72, 18)], 3x3-UQ= 612 [(0, 18), (36, 17)]
+
+  m3_t5c2: 2x2-Interkalat-Summe ueber ALLE 120 Tripel (a,b,c=0): [(1296, 120)]
+
+--- 4. Stufe-3-Klassen (8, 9^3, 6)_9 Kurzprofil ---
+  m3_t3c0.txt  Verk(7=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t3c1.txt  Verk(7=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+  m3_t3c2.txt  Verk(7=0): 2x2-IC=1296 [(0, 17), (72, 18)], 3x3-UQ= 612 [(0, 18), (36, 17)]
+  m3_t3c3.txt  Verk(7=0): 2x2-IC=1224 [(0, 18), (72, 17)], 3x3-UQ= 648 [(0, 17), (36, 18)]
+  m3_t3c4.txt  Verk(7=0): 2x2-IC=   0 [(0, 35)], 3x3-UQ=1260 [(36, 35)]
+
+Fertig in 126.62 s.
+
+===== python3 extra_struct_gemini.py =====
+=== extra_struct_gemini.py ===
+dh Linie 81: (0, 1, 2, 3, 4, 5, 6, 7, 8, 90) (Elationspunkt ep=90), 9 restliche Punkte: [0, 1, 2, 3, 4, 5, 6, 7, 8]
+Gesamtbahn von (81, (0,1,2)): 120, davon auf Linie 81: 12
+  (0, 1, 2)
+  (0, 3, 6)
+  (0, 4, 8)
+  (0, 5, 7)
+  (1, 3, 8)
+  (1, 4, 7)
+  (1, 5, 6)
+  (2, 3, 7)
+  (2, 4, 6)
+  (2, 5, 8)
+  (3, 4, 5)
+  (6, 7, 8)
+Ist (dh_pts9, triples_81) ein STS(9) = AG(2,3)? True
+Parallelklassen in AG(2,3): 4
+  Klasse 0: [(0, 1, 2), (3, 4, 5), (6, 7, 8)]
+  Klasse 1: [(0, 3, 6), (1, 4, 7), (2, 5, 8)]
+  Klasse 2: [(0, 4, 8), (1, 5, 6), (2, 3, 7)]
+  Klasse 3: [(0, 5, 7), (1, 3, 8), (2, 4, 6)]
+
+In Hall-Ebene (dual von dual_hall):
+  hall[0] = (0, 9, 18, 27, 36, 45, 54, 63, 72, 81)
+  hall[1] = (1, 10, 19, 28, 37, 46, 55, 64, 73, 81)
+  hall[2] = (2, 11, 20, 29, 38, 47, 56, 65, 74, 81)
+  hall[3] = (3, 12, 21, 30, 39, 48, 57, 66, 75, 81)
+Bilden die Translationen hall[0] -> {hall[0], hall[1], hall[2]} eine Untergruppe (Ord. 27)? True
+Gegenprobe M=(0,1,3): Untergruppe (Ord. 27)? False
+
+--- Nicht-Additivitaet ueber |Aut| (GF(3)-additiv => 9^s | |Aut|) ---
+  t3c2 (8,9^3,6)_9    : |Aut|=   20736 = 2^8 * 3^4 * 5^0 (rest=1), 9^3=3^6 teilt |Aut|? False
+  t3c3 (8,9^3,6)_9    : |Aut|=   15552 = 2^6 * 3^5 * 5^0 (rest=1), 9^3=3^6 teilt |Aut|? False
+  t3c4 (8,9^3,6)_9    : |Aut|=  279936 = 2^7 * 3^7 * 5^0 (rest=1), 9^3=3^6 teilt |Aut|? True
+  t4c2 (9,9^4,6)_9    : |Aut|=  839808 = 2^7 * 3^8 * 5^0 (rest=1), 9^4=3^8 teilt |Aut|? True
+  t5c2 (10,9^5,6)_9   : |Aut|=75582720 = 2^8 * 3^10 * 5^1 (rest=1), 9^5=3^10 teilt |Aut|? True
+
+FERTIG 0
