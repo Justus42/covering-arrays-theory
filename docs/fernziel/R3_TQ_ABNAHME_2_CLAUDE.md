@@ -2343,3 +2343,32 @@ Lieferung: [`LEAN_MDS_Q9_STUFE12_OPUS.md`](LEAN_MDS_Q9_STUFE12_OPUS.md); Lean in
   - Nicht selbst gebaut (Speicher). Grüne CI-Läufe laut Bericht; den CI-Status kann ich von hier aus nicht einsehen.
 - **Offen** (Bericht §5, §7): Lean-Verbindung „Kern von `H` = Klasse des Datensatzes“ (Stufe 3), Stufen 3–5 und B4. `RULES.md` §7 (Ort der Lean-Dateien) ist noch nicht angepasst.
 - **Belegart.** Radiussätze und Stufe-1-Satz **A** (Lean, Kernel), sobald PR #9 gemergt ist. Der Hauptsatz ist offen.
+
+## Nachtrag 171 – p = 11: Volllauf abgeschlossen (Shards #631–#634, Zusammenführung Claude), 21.12.2026
+
+Lieferung: Shards 0–3 (je ≈ 45–53 min, 0 Lösungen). Die Zusammenführung habe ich selbst gemacht: [`P11_VOLLLAUF_CLAUDE.md`](P11_VOLLLAUF_CLAUDE.md), `volllauf/zusammen.txt`.
+
+- **Ergebnis (Nr. 348, B-r).** Jedes 7-Netz der Ordnung 11 mit zyklischem Tripel ist desarguessch.
+  - Abdeckung: 2 312/2 312 Einheiten, unabhängig gegen eine Aufzählung in Python geprüft.
+  - Knotenzahlen: 1,72·10¹⁰, Verhältnis zur Schätzung 1,001.
+  - Lösungen bei `o ∈ {0, 2}`: keine. Insgesamt 2 Klassen, beide desarguessch.
+  - Mit Nr. 343 gilt das für alle Netze mit ≥ 7 Klassen.
+- **Folge für MDS bei p = 11, t = 4, 5.** Zweierschnitte mit zyklischem Tripel sind desarguessch. Ob das über R(p, d+2) schon einen Widerspruch gibt, bleibt zu prüfen (C).
+- **Literaturwache nötig:** MOLS(p) mit Cayley-Quadrat von ℤ_p (Evans u. a.).
+
+## Nachtrag 172 – Lean Stufe 3, Teil 1: K4 unter B7 (Opus; combinatorics-lean PR #10, Bericht PR #635), 21.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE3_OPUS.md`](LEAN_MDS_Q9_STUFE3_OPUS.md), Exporter `scripts/fernziel/lean_export/`. Kurzabnahme.
+
+- **Bewiesen in Lean.**
+  - `no_code_eleven_t4_of_B7`: Gilt B7 (Klassifikation der 7-MOLS(9) in 11 Vertreter), gibt es keinen `(11, 9⁴, 8)`-Code.
+  - Dazu `radius_t3_of_B7` und `isCode_rep7`, letzteres unbedingt.
+  - `linCode K42.H 7 =` Wortliste `n10k3-01`.
+  - Infrastruktur: Schichtlemma, Invarianz, Kandidaten-, Färbungs- und Iso-Checker, Export-Pipeline.
+- **Offen.** B7 ist vorerst eine eigene Voraussetzung; laut Bauplan Stufe 4 wird sie aus HP abgeleitet. K5 fehlt, der Folgeauftrag liegt vor.
+- **Geprüft durch Claude.**
+  - `export.py k4`: `k4.json` bytegleich.
+  - In `combinatorics-lean` PR #10: `compare_statements` OK, `gen_chain.py --check` (14 Dateien) OK.
+  - Statisch: `sorry` nur an den beiden Aussagen in `Challenge.lean`, kein `native_decide`.
+  - Nicht selbst gebaut. CI grün laut Bericht (Lauf `50875450093`).
+- **Belegart.** Die Teilsätze sind A (Lean), sobald PR #10 gemergt ist.
