@@ -1848,3 +1848,53 @@ Lieferung: [`R4_GEGENLESE_MDS_PRIM_DOT.md`](R4_GEGENLESE_MDS_PRIM_DOT.md), Uploa
 - **Neuheit ungeprüft.** Nächste Schritte:
   - Literaturwache;
   - Prüfen, ob bessere Einbettungssätze (Metsch u. a.) die Reichweite bis etwa `√p` heben.
+
+## Nachtrag 144 – Gegenlese Nr. 330 und Nr. 326/327 (Gemini); Registerpflege, 21.12.2026
+
+Lieferung: [`GEGENLESE_330_326_GEMINI.md`](GEGENLESE_330_326_GEMINI.md), Code unter [`scripts/fernziel/gegenlese_330_326_gemini/`](../../scripts/fernziel/gegenlese_330_326_gemini/) (PR #591). Gemini 4 Helium, Reasoning high, eigene Programme ohne Opus' Code. SHA 12/12 OK.
+
+- **Nr. 330 trägt (B-r), abhängig von der Vollständigkeit der EW-Daten.**
+  - Die eigene Kette gibt 96 → 6 → 6 → 3 → 1 → 0. Die 22 maximalen 4-MOLS(9) sind geprüft: keine Duplikate, alle maximal, die übrigen 74 erweiterbar.
+  - Die Endklasse ist PRS(10, 6), mit 0 unerreichbaren Syndromen. Eine Meet-in-the-Middle-Gegenprobe bestätigt das.
+- **Nr. 326 (Lemma 1) trägt (B / μ B-r):** `μ = 0, 2, 5, 9` für `q = 3, 5, 7, 9`, also `d ≥ 77, 159, 262`.
+- **Nr. 327 (Satz B) trägt mit Präzisierungen (B / B-r).** K1–K3 sind Formulierungen und Verweise. Die Gegenspieler-Rechnung bestätigt 646, 2429 und, bedingt, 6597.
+- **K5, Additivität:** `t3c3`, also `(7, 9³, 5)`, ist GF(3)-additiv, aber nicht GF(9)-linear; das ist die bekannte BGL-Klasse. `t3c4`, `t3c5`, `t4c5` und `t5c2` sind nicht additiv.
+- **Ergebnis: Die nichtlineare MDS-Vermutung für `q = 9` ist entschieden und doppelt gerechnet**, mit unabhängigen Programmen für `t = 5, 6, 7`. Abhängigkeiten sind LKT 1991 und die Daten von Egan–Wanless. Literatur: Nachträge 135 und 142.
+- **Registerpflege:**
+  - In THEOREMS eingetragen: Nr. 326, 327, 330 (diese Gegenlese) sowie Nr. 331 und 333 (Dot-Gegenlese, Nachtrag 143).
+  - Weiter C: Nr. 332 und 334 (nicht gegengelesen), Nr. 335 (bedingter Primzahlsatz), Nr. 336 = Teil B aus Nachtrag 140, `CAN(t, 11, 9) ≥ 9^t + 36/210/729/729`, nachträglich nummeriert, Gegenlese offen.
+
+## Nachtrag 145 – Literaturwache und Reichweite zu Nr. 335 (ChatGPT/Dot), 21.12.2026
+
+Lieferung: [`LITERATURWACHE_335_DOT.md`](LITERATURWACHE_335_DOT.md), Upload, 15 Werke. Kurzabnahme.
+
+- **Priorität: als eigenständige Aussage nicht gefunden, aber aus älteren Methoden rekonstruierbar.**
+  - **`t = 5`** folgt direkt aus Bruck (Defizienz 2), Steinke 2000 (Laguerre-Fastebene mit desarguesscher Ableitung ist punktiert miquelsch), KKÖ III.6 (Hebung) und Ball 2012.
+  - **Allgemein:** Der ganze Bruck–Metsch-Bereich lässt sich ohne Fables Gram-Beweis herleiten, mit dem Tangentenargument von Penttila–Van de Voorde (Lemma 11, mit expliziter Zählung) zusammen mit ABS Cor. 6.6 und KKÖ III.6.
+  - **Folge:** Nr. 335 ist **kein Erstbeweis**. Taugt nur als einheitliche, explizite Formulierung mit Reichweitentabelle.
+- **KKÖ III.6 enthält bereits Fables Folgerung 1** (alle Dreierschnitte linear ⇒ Code linear, über Primkörpern). Neu bleibt nur die stärkere Dreispalten-Fassung von Satz 1 (Nr. 331). Der Vermerk in THEOREMS folgt bei der nächsten Registerpflege.
+- **Reichweite:**
+  - Metsch 1991 (Existenz bei `3p > 8δ³ − 18δ² + 8δ + 4`, `δ = t−3`) verbessert Bruck erst ab `δ ≥ 5`, also ab `p = 199`.
+  - Asymptotisch gilt damit `t_max ≈ (3p/8)^{1/3}`. Für `p = 11, …, 23` bleibt es bei `t = 4, 5`, für `p = 101` bei `t ≤ 7`.
+  - Die Bogengeometrie bremst nicht: Ball–Lavrauw Satz 3 erlaubt `t ≤ ⌊√p + 3/2⌋`.
+- **Engpass:** die Einbettung bzw. Erkennung eines Zweierschnitts. Dots nächste Prüfstelle ist das Netz mit Defizienz 3 bei `p = 17, 19, 23`. Dafür genügt ein einziger desarguesscher Zweierschnitt, und genau das ist die Frage des laufenden Astra-Auftrags.
+- **Einordnung für die Einreichung:** Nr. 335 kommt höchstens als Ausblick mit klarer Zuschreibung in Frage (Formulierungsvorschlag in §1). Der Beitrag des Projekts bleibt `q = 9`.
+
+## Nachtrag 146 – Primzahl-MDS ohne Ebenenannahme, Symmetrien (Codex/Astra), 21.12.2026
+
+Lieferung: [`R4_MDS_PRIM_UNBEDINGT_ASTRA.md`](R4_MDS_PRIM_UNBEDINGT_ASTRA.md), Code unter [`scripts/fernziel/mds_prim_unbedingt/`](../../scripts/fernziel/mds_prim_unbedingt/) (PR #595). Codex/Astra, offener Auftrag. Kurzabnahme.
+
+- **Die Hauptfrage bleibt offen.** Einen desarguesschen Zweierschnitt allein aus der Codestruktur zu erzwingen, gelang nicht.
+- **Nr. 337 (C), Satz 1: affiner (t−1)-Raum ⇒ linearer MDS-Code.**
+  - Enthält ein `(p+2, p^t)`-MDS-Code in irgendwelchen Symbolkoordinaten einen affinen `(t−1)`-Raum `U`, so hat `U + ⟨w⟩` für jedes weitere Codewort `w` Mindestabstand `d`. Das widerspricht Ball 2012.
+  - **Folge:** Ein hypothetisches `OA(p^t; t, p+2, p)` hat keine einzige lineare Schicht.
+  - Den Beweis habe ich gelesen und halte ihn für schlüssig: Die Hamming-Abstände bleiben unter spaltenweisen Umbenennungen erhalten, und `λw + u′ = λ(w − u)`.
+  - Neuheit unklar. ABS (lineare Codes erweitern sich nur linear) ist verwandt.
+- **Nr. 338 (C), Korollar 1:** Der `p`-Anteil der spaltentreuen Automorphismengruppe ist höchstens `p^{t−2}`, der der vollen Gruppe höchstens `p^{t−1}`. Ein Code mit großer `p`-Symmetrie ist damit ausgeschlossen.
+- **Nr. 339 (C):**
+  - Ein lokales Zentralisatorkriterium in einem Zweierschnitt, schon auf einem Teilnetz mit `(p+1)/2` Klassen, genügt im Bereich der Konikmethode.
+  - Mit Rechnung: Für `p = 11, 13` und `t = 5` muss jeder Zweierschnitt eine spaltentreue Automorphismengruppe von zu `p` teilerfremder Ordnung haben. Global sinkt die Schranke auf `p^{t−3}`.
+  - Bei `p = 13` gibt es ein nichtdesarguessches Netz mit 8 Klassen und Symmetrie der Ordnung `p`. Die lokale Methode stößt also an eine echte Grenze.
+- **Nachgerechnet:** SHA 4/4 OK. `run.sh` reproduziert `output.txt` vollständig, die Zählungen beider Programme stimmen überein.
+- **Einordnung:** Saubere Teilresultate, aber kein Durchbruch. Satz 1 eignet sich als elementares Lemma für die Einreichung („keine lineare Schicht“), vorbehaltlich Literaturprüfung. Die allgemeine Aufstiegsfrage bleibt der Engpass, siehe Nachtrag 145.
+- **Gegenlese nötig:** Nr. 337–339, durch Dot oder Opus (anderes Modell als Astra).
