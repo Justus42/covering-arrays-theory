@@ -1,0 +1,1 @@
+EWmax5:16/-3 17847 LP status 1 Time limit reached. (HiGHS Status 13: model_status is Time l 951.3s
