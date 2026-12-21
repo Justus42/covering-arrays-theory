@@ -1,0 +1,9 @@
+# 2026-12-21T17:32:52Z Start/Wiederaufnahme Shard 2, 4 Threads
+Vorberechnung 8 s, W=592
+Journal volllauf/shard_2/journal.txt: 0 Einheiten erledigt, 632 offen
+[2193 s] Einheit 200/632 (o=0)
+[2739 s] Einheit 400/632 (o=2)
+[2753 s] o=0 vollstaendig: Knoten 3049783551 Loesungen 0
+[2753 s] Einheit 600/632 (o=2)
+[2754 s] o=2 vollstaendig: Knoten 1246113033 Loesungen 0
+Zaehlweg liste, Wanduhr 2754.09 s, Durchsatz 1.56e+06 Knoten/s
