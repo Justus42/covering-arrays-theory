@@ -1676,3 +1676,60 @@ Lieferung: [`LITERATURWACHE_324_325_CHATGPT.md`](LITERATURWACHE_324_325_CHATGPT.
   2. Gegenlese der Kette einschließlich EW-Daten und Färbung;
   3. Steinke 2000 im Volltext;
   4. erst dann eine Einreichung.
+
+## Nachtrag 136 – Gegenlese Nr. 324/325 (Gemini), 21.12.2026
+
+Lieferung: [`MDS_GEGENLESE_324_325_GEMINI.md`](MDS_GEGENLESE_324_325_GEMINI.md), Code unter [`scripts/fernziel/mds_q9_rest_gemini/`](../../scripts/fernziel/mds_q9_rest_gemini/) (PR #581). Gemini 4 Helium, Reasoning high. Eigene Kette ohne Opus' Code und ohne nauty.
+
+- **Nr. 324 trägt, B-r gerechtfertigt.** Die eigene Kette für `t = 5` gibt 15 → 1 → 1 → 0.
+- **Nr. 325 trägt mit Präzisierungen, B-r gerechtfertigt** (auf LKT 1991 und EW 2016). Die eigene Kette für `t = 6` gibt 56 → 5 → 3 → 3 → 0. Alle 36 EW-Netze sind auf Latinität, Orthogonalität, paarweise Verschiedenheit und Maximalität geprüft.
+- **Befunde:**
+  - K1: Die zweite lineare Klasse bei Länge 10 ist Glynns 10-Bogen (bestätigt).
+  - K2: Die nichtlinearen Klassen sind **zu keinem GF(3)-additiven Code äquivalent**, doppelt gezeigt. Das betrifft `(8, 9³, 6)` (zwei Klassen) sowie `(9, 9⁴, 6)` und `(10, 9⁵, 6)` (je eine).
+  - K3–K7 sind redaktionell: Quellenstand Bruck, Reduktion auf `t = 7` korrekt, Labeltausch, Knotenzahlen im Endschritt (538 822 in beiden Gemini-Programmen, Opus zählt anders) und PR-Stand.
+- **Teil 2:** Die nichtlineare Klasse `t5c2` stammt aus der dual-Hall-Ebene und hat eine explizite Beschreibung über `AG(2, 3)`. `t3c4` (aus EWmax5:6) ist ein Translationsnetz.
+- **Nachgeprüft:** SHA 9/9 OK.
+- **Nr. 324 und 325 → B-r** und in THEOREMS eingetragen. Die nichtlineare MDS-Vermutung für `q = 9` hängt damit nur noch an `t = 7` (Opus-Lauf läuft).
+- **Story:** Das ist nach heutigem Suchstand (Nachtrag 135) der stärkste Kandidat für einen eigenständigen Beitrag: die unbeschränkte Klassifikation und Nichtexistenz bei `q = 9` für `t = 5, 6`, mit nichtadditiven nichtlinearen MDS-Codes der Länge `q + 1`. Vorbehalt: Steinke 2000 im Volltext.
+
+## Nachtrag 137 – Satz A⁺ gehoben (Opus), 21.12.2026
+
+Lieferung: [`R4_APLUS_HEBEN_OPUS.md`](R4_APLUS_HEBEN_OPUS.md), Code unter [`scripts/fernziel/aplus_heben/`](../../scripts/fernziel/aplus_heben/) (PR #580). Opus, Stufe medium. Kurzabnahme, keine Gegenlese.
+
+- **Nr. 326 (C): Lemma 1, „enthält“ genügt, mit `μ` statt 1.**
+  - Enthält eine Schicht eine miquelsche Laguerre-Ebene bis auf `r` Kreise, gilt `(C(q+1,4) − μ)(d + r) ≥ μ(q⁴ − q³)`.
+  - `μ = 2, 5, 9` für `q = 5, 7, 9`, mit zwei Programmen über alle Nebenklassen bestimmt.
+  - Daraus folgt `d ≥ 77, 159, 262`, statt Dots Werten 34, 30, 28.
+- **Nr. 327 (C): Satz B, Zweischichtschranke ohne exakte Schichten.**
+  - Ist die Faser `W_ab` exakt (`q²` Zeilen) und ihre Ebene desarguessch, gilt `d ≥ (q−1)q² − (C(q,3) − 1)(e_a + e′_b)`.
+  - Zusammen mit „keine exakte Faser ⇒ `d ≥ q²`“ und einer endlichen Gegenspieler-Rechnung folgt **`CAN(4, 7, 5) ≥ 646`** und **`CAN(4, 9, 7) ≥ 2429`** (bisher 630 und 2408).
+  - Für `q = 9` gilt 6597 nur, falls exakte Fasern desarguessch sind. Unbedingt bleibt es bei 6570.
+- **Nr. 328 (C): `c₀`.**
+  - `c₀(q) ≤ 3` für alle `q ≥ 4`, per Konstruktion; mit beiden Verifiern geprüft für `q = 5, 7, 9`.
+  - `c₀(5) = 3`, per SAT mit zwei Programmen.
+  - `c₀(7)` und `c₀(9)` sind offen. Der Weg über `c₀` bringt bei `q = 7, 9` nichts über `d ≥ q` hinaus. Satz B macht ihn entbehrlich.
+- **Nachgeprüft:** SHA 10/10 OK. Den Gesamtlauf (rund 10 min) habe ich nicht wiederholt.
+- **Plausibilitätsblick:** Die Bilanz 646 = 625 + 21 und 2429 = 2401 + 28 entspricht der Tabelle der Gegenspieler-Rechnung. Den Beweis von Satz B habe ich nicht gelesen.
+- **Einordnung:** Für `q = 7` ist das eine kleine, aber unbedingte Verbesserung von Nr. 321. Der Gewinn ist eher methodisch: Satz B braucht keine exakte Schicht mehr.
+- **Gegenlese nötig** für Satz B und Lemma 1, insbesondere die Bad-Mengen in §2.1 und die Gegenspieler-Rechnung in §2.3.
+
+## Nachtrag 138 – Obere Kante `t = q − 2` bei `q = 7` (Opus) und Ankerpilot (Dot), 21.12.2026
+
+**Obere Kante.** Lieferung: [`R4_OBERE_KANTE_Q7_OPUS.md`](R4_OBERE_KANTE_Q7_OPUS.md), Code unter [`scripts/fernziel/obere_kante_q7/`](../../scripts/fernziel/obere_kante_q7/) (PR #582). Opus, Stufe medium. SHA 8/8 OK.
+
+- **Nr. 329 (C), Methodentest:**
+  - Rein lokal ist Radius 1 bei `q = 7` im Budget **nicht entschieden** (Kissat 66 min).
+  - Mit einer linearen Verkürzung auf 6 Stellen wird er UNSAT (DRAT, Kern 1783 Klauseln). Gebraucht wird dafür nur die Packungsbedingung aus Lemma F (1) mit lateinischen Spalten.
+  - Mit Bruck 1963 und der Eindeutigkeit der Ebene der Ordnung 7 folgt Radius 2 UNSAT.
+  - Fables Strukturbausteine (Lemma T, Kreise, Hüllen, Momente) tragen den Widerspruch nicht.
+  - Für `q = 9, 11` lässt sich das nicht übertragen, weil der Linearitätsschritt fehlt.
+- **Folge:** Weg A3 bleibt ohne neue Idee für die Theorie wirkungslos. Der Widerspruch braucht eine globale Zutat, die Linearität eines Schnitts. Nicht weiterverfolgen.
+
+**Ankerpilot (Dot).** Lieferung: [`R3_TQ_ANKER_PILOT_DOT.md`](R3_TQ_ANKER_PILOT_DOT.md), Prüfer unter [`scripts/fernziel/anker_pilot_dot/`](../../scripts/fernziel/anker_pilot_dot/) (Upload, ZIP). Außerhalb der Stufen, Lemma-Z-Strang.
+
+- **Befund (C):**
+  - Zwei vollständige, geradeneinfache CA bei geradem `q ≥ 4`, `t = q`, `k = q + 2`, haben dieselben echten Projektionsmultimengen, aber verschiedene schwer–schwer-Schnitte. Konstruiert ist das durch einen Paritätstausch auf einem Binärwürfel.
+  - Damit ist der getrennte Schnittterm `W`, und sogar `η` aus Nr. 304, aus Randdaten **nicht identifizierbar**. Angrenzende Schnitte sind dagegen durch die `(q+1)`-Projektionen festgelegt.
+  - Das widerlegt nicht `W = O_C(B)` im Fenster, und es ist kein Gegenbeispiel zur Nabenarmut. Das dichte Paar liegt außerhalb des Fensters.
+- **Nachgerechnet:** `pruefer.py` reproduziert `ausgabe.txt` bytegleich.
+- **Folge für Lemma Z:** Ein Beweis der Nabenarmut muss die getrennten Richtungen über gemischte Momente (Zweikoordinaten-Kontraste) kontrollieren, nicht über Randdichten. Das ist Dots Kandidat. Der Strang bleibt offen, mit niedriger Priorität.
