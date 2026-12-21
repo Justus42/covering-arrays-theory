@@ -1574,3 +1574,40 @@ Lieferung: [`R4_MDS_MOONSHOT_FABLE.md`](R4_MDS_MOONSHOT_FABLE.md), Kontrollen un
 - **Nötig:**
   - Gegenlese von 320–322 durch ein anderes Modell;
   - Literaturwache zu Satz A⁺: CA-Exzess bei `k = q + 2`, Laguerre- und Benz-Literatur, Steinke im Original.
+
+## Nachtrag 132 – Literaturwache zu Satz A und A⁺ (ChatGPT/Dot), 21.12.2026
+
+Lieferung: [`LITERATURWACHE_320_321_DOT.md`](LITERATURWACHE_320_321_DOT.md), Upload. Kurzabnahme.
+
+- **Satz A (Nr. 320): Die Aussage ist bekannt.**
+  - Sie folgt aus Chen–Kaerlein 1973 (desarguessche Ableitung ⇒ miquelsch) und Dür 1994 (Radius `q − 3` von PRS(q+1, 3)) für alle ungeraden `q ≥ 5`.
+  - Fables Segre-Doppelzählung ist so nicht gefunden. Sie zählt als elementarer Alternativbeweis.
+  - Steinkes Satz A (1992) ist etwas anderes, nämlich der Ausschluss nicht-desarguesscher Ableitungen bei Ordnung 9.
+- **Satz A⁺ (Nr. 321): nicht gefunden.**
+  - Für `q = 7, 9` ist keine gleich starke CA-Schranke belegt. CKRS 2010 führen bei `q = 7` nur 2401.
+  - Belastbar ist die Formulierung „in der geprüften Literatur nicht gefunden“, „erstmals“ ist nicht abgesichert.
+  - Exzess über 1 im Streifen gibt es schon anderswo: `CAN(4, 8, 6) ≥ 1332` bei CKRS 2010, und über Bruck–Ryser bei Alphabeten ohne Ebene (z. B. `q = 21`). Die Formulierung „erste Verbesserung im ganzen R4-Inneren“ ist also falsch.
+- **Dots eigene Ergänzung (C, hergeleitet):**
+  - Eine einzelne exakte miquelsche Schicht gibt schon `d·C(q+1, 4) ≥ (q−1)q³`, also `d ≥ 34, 30, 28` für `q = 5, 7, 9`.
+  - Ich habe das kurz geprüft und halte es für schlüssig: Jede Außenzeile stimmt wegen `ρ = q−3` an vier Stellen mit einer Schichtzeile überein und belegt damit ein Doppelvorkommen in einer Viererprojektion.
+  - Am Gesamtminimum `q` ändert das nichts, denn ohne exakte Schicht greift nur die Spaltenbilanz. Bei `N = q⁴ + q` folgt aber: Jedes Symbol kommt genau `q³ + 1`-mal vor.
+- **Formulierung für die Einreichung:** Dots §4 übernehmen. A⁺ und die Zweischichtschranke sind der Beitrag, Satz A ist Vorwissen mit Alternativbeweis.
+
+## Nachtrag 133 – Gegenlese Nr. 320–322 (Gemini), 21.12.2026
+
+Lieferung: [`R4_GEGENLESE_320_322_GEMINI.md`](R4_GEGENLESE_320_322_GEMINI.md), Prüfcode unter [`scripts/fernziel/gegenlese_320_322/`](../../scripts/fernziel/gegenlese_320_322/) (PR #575). Gemini 4 Helium, Reasoning high.
+
+- **Urteil: alle drei tragen mit Korrektur, ohne Lücke.**
+  - K1: Korollar A2 braucht `q ≥ 5`; für `q = 3` existiert `OA(3⁴; 4, 5, 3)`.
+  - K2: Das Symbol `N` ist doppelt belegt (Zeilenzahl und Schnittmenge).
+  - K3: Die Begründung für `G′ ∖ M` war zu knapp.
+  - K4: Quellenangaben zu Steinke.
+  - K5: Der Existenzhinweis gilt nur für Primzahlpotenzen.
+  - K6: Ein ausgelassener Einzeiler, `d(y, E) ≤ 3`.
+  - K7: Docstring-Reste im Prüfcode.
+  - K8: Die Folgerung `CAN(t, q+t−2, q) ≥ q^t + q^{t−3}` ist bei `q = 5, t = 5` mit 3150 schwächer als der bekannte Wert 3430.
+- **Probe am Existenzfall:** Am RS-Code `[q+1, 4]_q` (`k = q + 1`) geht die Bilanz von A⁺ exakt auf, `q⁴ = q⁴`.
+- **Lemma T** ist unabhängig direkt geprüft (`q = 3, 4, 5`), über Syndrome bis `q = 13` und an einem 9-Bogen ohne Kegelschnitt in `PG(2, 8)`.
+- **Nachgeprüft:** SHA 2/2 OK.
+- **Nr. 320, 321, 322 → B.** In THEOREMS eingetragen, mit dem Vermerk, dass die Aussage von Nr. 320 bekannt ist. FERNZIEL und STATUS sind ergänzt.
+- **Story:** Im R4-Inneren haben wir jetzt eine gegengelesene CA-Schranke `CAN(4, q+2, q) ≥ q⁴ + q` für `q = 7, 9`, mit Zweischichtverstärkung, in der Literatur nicht gefunden. Satz A dient als Werkzeug und Alternativbeweis.

@@ -1,0 +1,38 @@
+=== 1. Laguerre-Ebene & abgeleitete affine Ebene (PRS(q+1, 3)_q) ===
+  q=3: OK (|C|=27, |N|=9, alle Axiome erfuellt)
+  q=4: OK (|C|=64, |N|=16, alle Axiome erfuellt)
+  q=5: OK (|C|=125, |N|=25, alle Axiome erfuellt)
+  q=7: OK (|C|=343, |N|=49, alle Axiome erfuellt)
+  q=9: OK (|C|=729, |N|=81, alle Axiome erfuellt)
+=== 2. Grenzfall q = 3: OA(3^4; 4, 5, 3) existiert ===
+  OA(81; 4, 5, 3): |C|=81, |N|=9, Sort1=Sort2=18, Schnitt=18 (=> q>=5 noetig)
+=== 3. Segre-Zaehlung: Kegelschnitte durch V=[0:1:0] mit fester Tangente ===
+  q=3: Tangente Z=0: 18, Tangente X=0: 18 (erwartet je 18)
+  q=5: Tangente Z=0: 100, Tangente X=0: 100 (erwartet je 100)
+  q=7: Tangente Z=0: 294, Tangente X=0: 294 (erwartet je 294)
+=== 4. Satz A+: Bilanzprobe am Existenzfall RS[q+1, 4]_q (k = q+1) ===
+  q=5: |G|=125, |G'\N|=100, |P2_4|=125, |Hyp_4|=100, |P2 cap Hyp|=0, missing=400, balance=625 == q^4=625
+  q=7: |G|=343, |G'\N|=294, |P2_4|=343, |Hyp_4|=294, |P2 cap Hyp|=0, missing=1764, balance=2401 == q^4=2401
+  q=9: |G|=729, |G'\N|=648, |P2_4|=729, |Hyp_4|=648, |P2 cap Hyp|=0, missing=5184, balance=6561 == q^4=6561
+  Schrankenwerte CAN(t, q+t-2, q) >= q^t + q^(t-3) und Exakt-Fall q^4 + (q-1)q^2:
+  q=5: t=4: 630, t=5: 3150, t=6: 15750; Exakt-Fall (t=4): 725
+  q=7: t=4: 2408, t=5: 16856, t=6: 117992; Exakt-Fall (t=4): 2695
+  q=9: t=4: 6570, t=5: 59130, t=6: 532170; Exakt-Fall (t=4): 7209
+=== 5. Lemma T (eigene Koerperpolynome GF(8): x^3+x^2+1, GF(9): x^2+x+2) ===
+  5a. Direktpruefung (alle q^(q+1) Woerter), T1 & T2:
+    q=3: u={0: 18, 2: 36}, d-Verteilung={0: 3, 1: 24, 2: 54}, T1 (|F|,|H|,|F u H|)=(3, 6, 9)
+    q=4: u={1: 720, 5: 48}, d-Verteilung={0: 16, 1: 240, 2: 720, 3: 48}
+    q=5: u={0: 5000, 2: 7500}, d-Verteilung={0: 125, 1: 3000, 2: 12500}, T1 (|F|,|H|,|F u H|)=(125, 500, 625)
+  5b. Syndrompruefung q = 3, 4, 5, 7, 8, 9, 11, 13:
+    q=3: {0: 6, 2: 12}  E[u]=4/3  E[u(u-2)]=0
+    q=4: {1: 45, 5: 3}  E[u]=5/4  E[u(u-2)]=0
+    q=5: {0: 40, 2: 60}  E[u]=6/5  E[u(u-2)]=0
+    q=7: {0: 126, 2: 168}  E[u]=8/7  E[u(u-2)]=0
+    q=8: {1: 441, 9: 7}  E[u]=9/8  E[u(u-2)]=0
+    q=9: {0: 288, 2: 360}  E[u]=10/9  E[u(u-2)]=0
+    q=11: {0: 550, 2: 660}  E[u]=12/11  E[u(u-2)]=0
+    q=13: {0: 936, 2: 1092}  E[u]=14/13  E[u(u-2)]=0
+  5c. Nicht-Kegelschnitt-9-Bogen in PG(2, 8):
+    Rang(6-Monome)=6 (kein Kegelschnitt): u={1: 441, 9: 7}  E[u]=9/8  E[u(u-2)]=0
+  5d. Negativkontrolle (nicht-MDS):
+    FAIL wie erwartet: Keine MDS-Matrix!
