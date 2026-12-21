@@ -9,7 +9,7 @@ q=5 R1 Lemma T aus  (... --norule)                  | 3361 | 37649 | kissat + dr
 q=7 R1 Lemma T an   (encode.py --q 7 --R 1 --cnf)   | 335665 | 2119873 | CaDiCaL (pysat)  | ~10 min     | abgebrochen, offen
                                                     |        |         | kissat           | 1631 s      | abgebrochen, offen
 q=7 R1 Lemma T aus  (... --norule)                  | 45361  | 1512049 | CaDiCaL (pysat)  | ~10 min     | abgebrochen, offen
-                                                    |        |         | kissat           | KISSAT_R1N
+                                                    |        |         | kissat           | 3962 s      | Zeitlimit, offen
 q=7 R1 Skalar-Ansatz, Lemma T an (--ansatz)         | 335665 | 2210593 | CaDiCaL          | 31 s        | UNSAT (nur Suchhilfe)
 q=7 R1 Skalar-Ansatz, Lemma T aus                   | 45361  | 1602769 | CaDiCaL          | 67 s        | UNSAT (nur Suchhilfe)
 q=7 R1 + V={0..5} linear (vlinear.py)               | 45361  | 1512865 | CaDiCaL          | 0,1 s       | UNSAT
@@ -20,8 +20,8 @@ q=8-Kontrolle n=8 R1 + V linear                     |        |         | CaDiCaL
 q=7 R1 + RS auf Traegern ohne 8 / ohne 7,8          |        |         | CaDiCaL          | <1 s        | UNSAT (n=8-Analog: SAT)
 q=7 R2 CEGAR, Lemma T an  (--R 2)                   | 1989793 | 7154833 | CaDiCaL         | 25 min      | erste Loesung nicht erreicht, abgebrochen
 q=7 R2 CEGAR, Lemma T aus (--R 2 --norule)          | 1699489 | 6547009 | CaDiCaL         | 15 min      | erste Loesung nicht erreicht, abgebrochen
-q=7 R1 + OA(49) auf V={0..5}, Lemma T aus (oa_v.py) | 65053  | 1571989 | kissat           | KISSAT_OAV
-q=7 R1 + OA(49) auf V={0..5}, Lemma T an            | 355357 | 2179813 | kissat           | KISSAT_OAVR
+q=7 R1 + OA(49) auf V={0..5}, Lemma T aus (oa_v.py) | 65053  | 1571989 | kissat           | 2389 s      | Zeitlimit, offen
+q=7 R1 + OA(49) auf V={0..5}, Lemma T an            | 355357 | 2179813 | kissat           | 2389 s      | Zeitlimit, offen
 run_all.py (Teile 1-7, output.txt)                  |        |         | CaDiCaL          | ca. 15 min (parallel zu 3 kissat-Laeufen)
 
-Rechenzeit gesamt (Kernstunden, grob): KERNSTUNDEN
+Rechenzeit gesamt (Kernstunden, grob): 02:25-03:45 UTC, 1 h 20 min Wanduhr auf 4 Kernen, rund 4,5 Kernstunden

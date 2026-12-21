@@ -6,10 +6,10 @@ Testfall: ein hypothetischer `(9, 7⁵, 5)_7`-Code, also ein `OA(7⁵; 5, 9, 7)`
 
 | Ergebnis | Belegart | Abschnitt |
 |---|---|---|
-| **Radius 1, ohne jede Zusatzannahme** (Umgebung von `c₀`, mit und ohne Lemma T): nicht entschieden. Kissat lief 60 bzw. 37 Minuten ohne Ergebnis. | Zeitlimit, kein Befund | §5.1 |
+| **Radius 1, ohne jede Zusatzannahme** (Umgebung von `c₀`, mit und ohne Lemma T): nicht entschieden. Kissat lief 66 bzw. 27 Minuten ohne Ergebnis. | Zeitlimit, kein Befund | §5.1 |
 | **Radius 1, ohne Lemma T, dazu eine Annahme:** Die 36 Gewicht-5-Wörter auf einer 6-Menge `V` haben RS-Gestalt. Unter dieser Annahme **UNSAT**. Der Kern hat 1783 Klauseln und 9 Träger. Gebraucht wird nur die Packungsbedingung aus Lemma F (1) mit lateinischen Spalten. Bei `n = 8` ist dieselbe Festlegung erfüllbar (Kontrolle). | **DRAT** (Kissat + drat-trim `VERIFIED`) | §5.2, §6 |
 | **Radius 2 (und damit 3): UNSAT, bedingt auf Literatur.** Die Verkürzung auf drei Nullen ist ein `OA(49; 2, 6, 7)`, also nach Bruck (1963) und der Eindeutigkeit der Ebene der Ordnung 7 linear. Damit ist die Annahme oben ohne Einschränkung erfüllt. | DRAT + Literatur (Bruck 1963; Ebene der Ordnung 7 desarguessch, wie in Korollar A1 benutzt) | §5.3 |
-| Radius 1 plus OA-Vervollständigung **einer** Verkürzung, ohne Literatur: SIEHE §5.4 | | §5.4 |
+| Radius 1 plus OA-Vervollständigung **einer** Verkürzung (`OA(49)` auf `V`), ohne Literatur: nicht entschieden (Kissat 40 min je Variante) | Zeitlimit, kein Befund | §5.4 |
 | Fables lokale Axiome (Lemma T, Kreise, Hüllen, Momente) **werden für den Widerspruch nicht gebraucht**. Einzeln und je Spaltenpaar sind sie erfüllbar (Stufe 0). | gerechnet | §6 |
 | Kontrollen: Wiederholungscode `(5, 3, 5)_3` (gleiche Parameterlinie) erfüllt alle Bedingungen. RS `[8, 4, 5]_7` erfüllt die Code-Axiome aller Radien, und die Nachschlage-Literale sind in beiden Richtungen korrekt. `q = 5` ist schon bei Radius 1 UNSAT, mit und ohne Lemma T (DRAT). | gerechnet, DRAT | §4 |
 | Übertrag auf `q = 9, 11`: nicht über diesen Weg. Der Linearitätsschritt bricht (Brucks Schranke `p(3) = 81 > 9`, vier Ebenen der Ordnung 9). | Einschätzung | §7 |
@@ -76,10 +76,10 @@ Hardware: Intel Xeon 2,30 GHz, 4 Kerne, 15 GB. Ein Löser je Kern.
 
 | Formel | Größe | Löser | Ergebnis |
 |---|---|---|---|
-| Radius 1, ohne Lemma T | 45 361 Var., 1 512 049 Kl. | Kissat | **offen** nach SIEHE `laeufe.txt` |
-| Radius 1, mit Lemma T | 335 665 Var., 2 119 873 Kl. | Kissat 36 min, CaDiCaL 10 min | **offen** (abgebrochen) |
+| Radius 1, ohne Lemma T | 45 361 Var., 1 512 049 Kl. | Kissat 66 min, CaDiCaL 10 min | **offen** (Zeitlimit) |
+| Radius 1, mit Lemma T | 335 665 Var., 2 119 873 Kl. | Kissat 27 min, CaDiCaL 10 min | **offen** (abgebrochen) |
 | Radius 1, Skalar-Ansatz (Ball invariant unter `w ↦ λw`; nur Suchhilfe) | wie oben + 90 720 Kl. | CaDiCaL | UNSAT in 28 s (mit Lemma T) bzw. 65 s (ohne). Es gibt also keinen „linearen“ Zeugen. Kein Befund für den allgemeinen Fall. |
-| Stufe 0: ein Spaltenpaar allein (35 Permutationen, Lemma F + Lemma T) | 24 618 Kl. | CaDiCaL | SAT (Zellgrößen 7/6/5). Ohne Verklebung kein Widerspruch. |
+| Stufe 0: ein Spaltenpaar allein (35 Permutationen, Lemma F + Lemma T) | klein | CaDiCaL | SAT (Zellgrößen 7/6/5). Ohne Verklebung kein Widerspruch. |
 
 Zeugen gibt es für keine `q = 7`-Formel. Zu (d): Die Erfüllbarkeit ist nicht gezeigt, also gibt es auch keinen Zeugen zu beschreiben.
 
@@ -106,7 +106,14 @@ Direkte Radius-2-Läufe (CaDiCaL im Nachladeverfahren, erste Lösung) blieben na
 
 ### 5.4 Radius 1 plus OA an einer Dreiermenge, ohne Literatur
 
-SIEHE `laeufe.txt`.
+Die Formel ([`oa_v.py`](../../scripts/fernziel/obere_kante_q7/oa_v.py)) enthält Radius 1 und dazu die Bedingung, dass die 49 Codewörter mit Nullen auf `{6, 7, 8}` auf `V` ein `OA(49; 2, 6, 7)` bilden (Schale-6-Träger `V`, je Stellenpaar jedes Wertepaar genau einmal). Das ist eine Teilmenge der Radius-2-Bedingungen, ohne Linearität und ohne Literatur.
+
+| Formel | Größe | Löser | Ergebnis |
+|---|---|---|---|
+| ohne Lemma T | 65 053 Var., 1 571 989 Kl. | Kissat, 40 min | **offen** (Zeitlimit) |
+| mit Lemma T | 355 357 Var., 2 179 813 Kl. | Kissat, 40 min | **offen** (Zeitlimit) |
+
+Der Löser findet hier also selbst die Linearität nicht. Wahrscheinlich müsste er dafür Brucks Ergänzungsargument nachbauen. Die unbedingte Aussage für Radius 2 bleibt damit an der Literatur hängen (§5.3).
 
 ## 6. Was der Widerspruch braucht
 
@@ -140,12 +147,12 @@ SIEHE `laeufe.txt`.
 
 ## 8. Laufzeiten und Reproduktion
 
-Siehe [`laeufe.txt`](../../scripts/fernziel/obere_kante_q7/laeufe.txt) für alle Läufe (Befehl, Laufzeit, Ergebnis). Schnelle Rechnungen:
+Siehe [`laeufe.txt`](../../scripts/fernziel/obere_kante_q7/laeufe.txt) für alle Läufe (Formel, Laufzeit, Ergebnis). Rechenzeit: 02:25–03:45 UTC, also 1 h 20 min Wanduhr auf 4 Kernen (rund 4,5 Kernstunden), davon der größte Teil in den drei offenen Kissat-Läufen. Schnelle Rechnungen:
 
 ```bash
 cd scripts/fernziel/obere_kante_q7
 sha256sum -c SHA256SUMS
-python3 run_all.py | diff -u output.txt -          # ca. 3 min, ein Kern; braucht python-sat, numpy
+python3 run_all.py | diff -u output.txt -          # ca. 10–15 min, ein Kern; braucht python-sat, numpy
 python3 vlinear.py /tmp/vlin.cnf /tmp/vlin_n8.txt   # Formel aus §5.2
 sha256sum /tmp/vlin.cnf                             # 3e41772182e4...
 kissat --no-binary /tmp/vlin.cnf /tmp/vlin.drat && drat-trim /tmp/vlin.cnf /tmp/vlin.drat   # s VERIFIED
