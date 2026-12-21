@@ -2058,3 +2058,29 @@ Dot hat Gegenbeispiele bei `q = 49` gemeldet. Der Hinweis wurde im Chat weiterge
   - V1–V3 sind **in allgemeiner Form widerlegt**. Gültig bleiben sie nur als gerechnete Aussagen für `q = 9`, `d ≥ 5` (Nr. 346).
   - Nr. 346 und Nr. 347 bleiben unverändert B-r.
   - Lemma §4.4 folgt direkt aus Moorhouse, Satz 3.8.
+
+## Nachtrag 155 – Lean-Bauplan Stufe 0, MDS q = 9 (Opus, PR #608; Pilot combinatorics-lean PR #8), 21.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_BAUPLAN_OPUS.md`](LEAN_MDS_Q9_BAUPLAN_OPUS.md). Pilot in `combinatorics-lean/mds-q9-pilot/` (PR #8). Kurzabnahme.
+
+- **Urteil (b):** Ein Lean-Satz ist machbar, mit genau einer benannten Voraussetzung.
+  - **H4:** Die 96 Spezies der 4-MOLS(9) nach Egan–Wanless sind vollständig.
+  - Vertrauensbasis ist nur der Kernel (`decide +kernel`, kein `native_decide`).
+  - Lam–Kolesova–Thiel, Bruck, die EW-Daten zu 5-MOLS und Steinke/Dür (`t = 4`) lassen sich alle aus H4 durch eigene geprüfte Rechnung ersetzen.
+  - `t = 3` liegt schon in Lean vor (`bush-excess` `theoremD`).
+- **Pilot:**
+  - `prs_10_6_radius_le_three` ist der Endschritt von `t = 7`: 6561 Nebenklassen, Kernel 39 s, 6,8 GiB.
+  - Skalierung auf `t = 5` (531 441 Nebenklassen): 514 s, 3,2 GiB je Datei, dabei noch mit einem Checker ohne Korrektheitsbeweis.
+  - Statisch geprüft durch Claude: kein `sorry`, kein `native_decide`, kein `axiom`.
+  - Nicht selbst gebaut, weil der Spitzenspeicher die 7 GiB hier übersteigt.
+  - Der Pilot steht nicht in der CI-Matrix. Bis zu einem CI-Lauf in Stufe 1/2 gilt er als **B-r** (Opus' Build), nicht als A.
+- **Hauptrisiko:** K7.1, der Schichtschritt von Stufe 2 nach 3 bei `t = 7`.
+  - 1,32·10⁸ DLX-Knoten, im Kernel geschätzt 0,5–5 CPU-Tage (C, Faktor 3–10).
+  - Kurze Zertifikate (triviale Belege) gibt es nicht.
+  - Ob die LP-Relaxation unzulässig ist, bleibt offen; HiGHS brach nach 900 s ab.
+- **Aufwand:** 9–13 Agentenwochen (C).
+- **Palomar:** Erst nach Abschluss von `bush-excess` möglich (ein Eintrag je Repo). Ob bedingte Aussagen mit eingebetteter Datenliste angenommen werden, ist offen.
+- **Entscheidungen bei Justus:**
+  1. H4 akzeptieren?
+  2. Reihenfolge der Stufen; Empfehlung Claude: erst die LP/Farkas-Erkundung zu K7.1, dann Stufe 5a vorziehen.
+  3. `RULES.md` §7 (Ort der Lean-Dateien) an `combinatorics-lean` anpassen.
