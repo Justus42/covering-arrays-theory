@@ -1,0 +1,105 @@
+=== (a) real object: code {x in Z_3^5 : sum x = 0}, q=3
+   F1 pencils (all 12 points): ok;  F2 one tangent per pencil, 648 (Y,pencil,E) cases: ok
+   15 layers (all Laguerre planes: axioms, F3 at all points, Lemma V(a)-(d) at all points checked)
+   3240 cases (layer, outer word K, P in K)
+     Ta_le2                : ok
+     Ta_size               : ok
+     Ta_one_per_u          : ok
+     Tb_pairs_meet_twice   : ok
+     Tb_no3_concurrent     : ok
+     P_parity              : ok
+     k_mom                 : ok
+     t_mom                 : ok
+     tk                    : ok
+     arc_k_le3             : ok
+     t_le3                 : ok
+     sum_sq                : ok
+   joint distributions {(k,t): count} seen:
+     3240 cases: {(0, 0): 2, (0, 2): 3, (1, 1): 9, (2, 0): 3, (3, 3): 1}
+=== (b) miquelian Laguerre plane, q=5
+   OA strength 3 index 1 and |C∩C'|<=2: ok
+   F1 pencils (all 30 points): ok;  F2 one tangent per pencil, 15000 (Y,pencil,E) cases: ok
+   F3 at 30 points P, all pairs E!=E' not through P (148500 pairs): ok; histogram #common tangents through P: {0: 51000, 1: 52500, 2: 45000}
+   Lemma V at 30 points P: (a) ok; (b) 7500 pairs ok (touching pairs give 0); (c) 30000 admissible triples ok [7500 concurrent triples all give 0: ok]; (d) all 18750 (C,u) ok
+   100 parabolas K_O (all alpha!=0, beta, gamma), P=(inf,0):
+     Ta_le2                : ok
+     Ta_size               : ok
+     Ta_one_per_u          : ok
+     Tb_pairs_meet_twice   : ok
+     Tb_no3_concurrent     : ok
+     P_parity              : ok
+     k_mom                 : ok
+     t_mom                 : ok
+     tk                    : ok
+     max t over E: [5], max k over E: [5] (parabola itself is a circle: not an arc)
+     distinct joint (k,t) tables: 1
+       100 parabolas: {(0, 0): 14, (0, 2): 20, (1, 1): 35, (2, 0): 20, (2, 2): 10, (5, 5): 1}
+=== (b) miquelian Laguerre plane, q=7
+   OA strength 3 index 1 and |C∩C'|<=2: ok
+   F1 pencils (all 56 points): ok;  F2 one tangent per pencil, 115248 (Y,pencil,E) cases: ok
+   F3 at 56 points P, all pairs E!=E' not through P (2411976 pairs): ok; histogram #common tangents through P: {0: 913752, 1: 633864, 2: 864360}
+   Lemma V at 56 points P: (a) ok; (b) 57624 pairs ok (touching pairs give 0); (c) 576240 admissible triples ok [96040 concurrent triples all give 0: ok]; (d) all 134456 (C,u) ok
+   294 parabolas K_O (all alpha!=0, beta, gamma), P=(inf,0):
+     Ta_le2                : ok
+     Ta_size               : ok
+     Ta_one_per_u          : ok
+     Tb_pairs_meet_twice   : ok
+     Tb_no3_concurrent     : ok
+     P_parity              : ok
+     k_mom                 : ok
+     t_mom                 : ok
+     tk                    : ok
+     max t over E: [7], max k over E: [7] (parabola itself is a circle: not an arc)
+     distinct joint (k,t) tables: 1
+       294 parabolas: {(0, 0): 48, (0, 2): 63, (1, 1): 77, (2, 0): 63, (2, 2): 42, (7, 7): 1}
+=== (b) miquelian Laguerre plane, q=9
+   OA strength 3 index 1 and |C∩C'|<=2: ok
+   F1 pencils (all 90 points): ok;  F2 one tangent per pencil, 524880 (Y,pencil,E) cases: ok
+   F3 at 90 points P, all pairs E!=E' not through P (18866520 pairs): ok; histogram #common tangents through P: {0: 7581600, 1: 3936600, 2: 7348320}
+   Lemma V at 1 points P: (a) ok; (b) 2916 pairs ok (touching pairs give 0); (c) 54432 admissible triples ok [6804 concurrent triples all give 0: ok]; (d) all 6561 (C,u) ok
+   648 parabolas K_O (all alpha!=0, beta, gamma), P=(inf,0):
+     Ta_le2                : ok
+     Ta_size               : ok
+     Ta_one_per_u          : ok
+     Tb_pairs_meet_twice   : ok
+     Tb_no3_concurrent     : ok
+     P_parity              : ok
+     k_mom                 : ok
+     t_mom                 : ok
+     tk                    : ok
+     max t over E: [9], max k over E: [9] (parabola itself is a circle: not an arc)
+     distinct joint (k,t) tables: 1
+=== (b) miquelian Laguerre plane, q=11
+   OA strength 3 index 1 and |C∩C'|<=2: ok
+   F1 pencils (all 132 points): ok;  F2 one tangent per pencil, 1756920 (Y,pencil,E) cases: ok
+   F3 at 4 points P, all pairs E!=E' not through P (2925780 pairs): ok; histogram #common tangents through P: {0: 1222100, 1: 505780, 2: 1197900}
+   Lemma V at 1 points P: (a) ok; (b) 6655 pairs ok (touching pairs give 0); (c) 199650 admissible triples ok [19965 concurrent triples all give 0: ok]; (d) all 14641 (C,u) ok
+   1210 parabolas K_O (all alpha!=0, beta, gamma), P=(inf,0):
+     Ta_le2                : ok
+     Ta_size               : ok
+     Ta_one_per_u          : ok
+     Tb_pairs_meet_twice   : ok
+     Tb_no3_concurrent     : ok
+     P_parity              : ok
+     k_mom                 : ok
+     t_mom                 : ok
+     tk                    : ok
+     max t over E: [11], max k over E: [11] (parabola itself is a circle: not an arc)
+     distinct joint (k,t) tables: 1
+=== control (test has teeth): q=4 even, miquelian
+   axioms: True
+   F2 violated in 3840 of 3840 cases (expected: fails for even q)
+   F3 histogram at P=(inf,0): {0: 864, 4: 264}
+=== arithmetic (Schritte 1,3,5) for odd q <= 199, exact integers
+   n_j formulas, sum f = 0, f(0..3)=0, f(t)<0 for 4<=t<2000, contradiction iff q>=7 (also with the exact transport optimum 8(min(n0,n2)+min(n1,n3))): ok
+     q=3: required sum(t-k)^2 = 24, upper bound 8*C(q+1,3) = 32
+     q=5: required sum(t-k)^2 = 160, upper bound 8*C(q+1,3) = 160
+     q=7: required sum(t-k)^2 = 504, upper bound 8*C(q+1,3) = 448
+     q=9: required sum(t-k)^2 = 1152, upper bound 8*C(q+1,3) = 960
+     q=11: required sum(t-k)^2 = 2200, upper bound 8*C(q+1,3) = 1760
+=== TOTAL FAILURES: 0
+q=9: Lemma V at 90 points: {'a': True, 'b': True, 'c': True, 'd': True, 'c_conc0': True}, admissible triples 4898880
+q=11: F3 at all 132 points: ok hist {0: 40329300, 1: 16690740, 2: 39530700}
+q=11: Lemma V at 1 points: {'a': True, 'b': True, 'c': True, 'd': True, 'c_conc0': True}, admissible triples 199650
+q=13: Lemma V at 1 points: {'a': True, 'b': True, 'c': True, 'd': True, 'c_conc0': True}, admissible triples 580008
+failures: 0
