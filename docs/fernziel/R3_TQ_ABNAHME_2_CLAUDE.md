@@ -2802,3 +2802,32 @@ Lieferung: [`T4_GEGENLESE_BUENDEL_DOT.md`](T4_GEGENLESE_BUENDEL_DOT.md) (Upload)
   1. Ein zyklisches Tripel in der **neuen** X-Ebene erzwingen. Nr. 350 widerspräche dann §3a, und die Kopplung über `N_i` liefert zusätzliche Einschränkungen.
   2. Ein Rechentest mit zwei Fixpunkten und den Zweiertreffer-Ebenen.
   3. Eine Inzidenzbedingung, die die Semibiplane und die X-Ebenen gemeinsam erfasst und (S) erzwingt oder ersetzt.
+
+## Nachtrag 195 – Lean MDS q = 9, Stufe 5a: Messungen für t = 7 (Opus, PR #665), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE5A_OPUS.md`](LEAN_MDS_Q9_STUFE5A_OPUS.md), Messgerüst `scripts/fernziel/lean_mds_q9_stufe5a/`. Kein Lean-Paket. Kurzabnahme.
+
+- **Ergebnisse (gemessen; lokal ohne Mathlib, Werte an Stufe 4b geeicht).**
+  - **Zählschritt für `t = 7` trägt.** Die drei `(9, 9⁵, 5)`-Klassen haben 472 392, 0 und 0 Kandidaten, die Schranke `9⁶ − 9⁵` hält. Damit entfallen K7.4 und K7.5. Die CI-Kosten liegen bei geschätzt 2,3–2,6 Stunden.
+  - **K7.1:**
+    - mit dem heutigen Checker 5,2–6,6 ms je Knoten;
+    - mit gepackten Konfliktzählern 2,0–2,3 ms;
+    - hochgerechnet mit Wurzelsymmetrie **3,9–4,4 CPU-Tage (43–48 Runner-Stunden)**.
+  - **K7.2 und K7.3 bilden Ketten.** Ein Segment braucht höchstens 2,05 GiB.
+  - Mit `Elab.async false` sinkt der Speicherbedarf (RSS) von 4,06 auf 0,74 GiB.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `count_nodes.py` lief 1,6 min. Ergebnis: 472 392 / 0 / 0 Kandidaten und 3 373 083 / 1 955 907 / 2 060 883 Knoten, wie berichtet.
+  - `k7chain.py 2` lief 1 min, `results/k72.jsonl` ist bytegleich.
+  - Nicht nachgelaufen: K7.3 (35 min) und die Kernelmessungen.
+- **Entscheidungen E1–E6 (Bericht §7).**
+  - E1 (Zählschritt) und E4 (`Elab.async false`) sind unstrittig.
+  - E3: K7.1 nur mit gepacktem Checker und Wurzelsymmetrie.
+  - E5 (Workflow) hängt mit dem laufenden Auftrag „CI aufteilen“ zusammen, siehe unten.
+- **K1 (Abstimmung mit dem CI-Auftrag).**
+  - Der CI-Auftrag verlangt Artefakte nur innerhalb eines Laufs, ohne Cache zwischen Läufen. Opus' W2 sieht einen Shard-Cache über Läufe hinweg vor, damit unveränderte Shards von K7.1 nicht jedes Mal 4 CPU-Tage neu rechnen.
+  - **Claudes Einschätzung:**
+    - Die Traces von Lake binden jedes Olean an die Hashes seiner Quellen und Importe. Ein veraltetes Olean wird neu gebaut, nicht stillschweigend übernommen.
+    - Ein Shard-Cache mit `lake build --no-build` im Abschluss-Job als harte Prüfung ist daher vertretbar. Zusätzlich sollte ein manuell auslösbarer Volllauf ganz ohne Cache vorgesehen werden, vor jeder Einreichung verpflichtend.
+    - Für K4–K6 und 5b-1 bleibt die strengere Variante (nur Artefakte) möglich.
+- **Risiko Palomar (Bericht §6, Punkt 6).** Wer prüft, muss etwa 4 CPU-Tage nachrechnen. Ob Palomar das annimmt, ist offen. Vor 5b-2 (K7.1) sollte das geklärt sein.
