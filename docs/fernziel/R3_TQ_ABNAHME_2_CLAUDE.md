@@ -3054,3 +3054,20 @@ Lieferung: [`SATZ_K_PRIORITAET_NACHSUCHE_DOT.md`](SATZ_K_PRIORITAET_NACHSUCHE_DO
   - Halder–Heise 1975
   - Willems 1983 sowie Willems–Thas 1983
 - **Folge für die Palomar-Metadaten:** Sonnino 1995, Maneri–Silverman 1966 und Heise 1978 als Hintergrundquellen ergänzen. Die Terminologie „Laguerre 2-structures“ kommt in die README. Die Restlücken werden offen benannt.
+
+## Nachtrag 208 – Literaturwache zu (E): Ergänzbarkeit ungerader Laguerre-Fastebenen (Gemini Deep Research), 22.12.2026
+
+Lieferung: [`GDR_LITERATURWACHE_ERGAENZBARKEIT_E.pdf`](GDR_LITERATURWACHE_ERGAENZBARKEIT_E.pdf) (28 S.). Kurzabnahme; Literaturangaben teils nur aus Referaten (im Bericht je Quelle ausgewiesen).
+
+- **(E) ist ab q = 9 allgemein offen:** ohne desarguessche Ableitung und ohne Additivität kein Beweis und kein Gegenbeispiel.
+- **Bekannt ist (E) in folgenden Fällen:**
+  - q ≤ 7 (Steinke 2000);
+  - ungerades q ≥ 7 mit einer desarguesschen Ableitung (Steinke 2000);
+  - der lineare Fall (Segre);
+  - der additive Fall für q = 9 (Ball–Gamboa–Lavrauw 2021) und für Primzahlordnungen.
+- **Gegenbeispiele gibt es nur bei q = 4:** 4 von 5 Klassen sind nicht ergänzbar.
+- **Bezug zum Repo:** Nr. 324 (B-r, rechnergestützt, zwei Programme) entscheidet (E) für q = 9 im unbeschränkten Fall, weil (9, 9³, 7)_9 eine einzige, lineare Klasse hat. Laut Bericht liegt dazu keine Klassifikation in der Literatur vor. Nr. 324 geht hier also über den Literaturstand hinaus. Das ist für eine spätere Einreichung zu notieren.
+- **Wichtig für die Weiterarbeit an Nr. 358 (Stärke 5):**
+  - Paar-Distanz-Momente sind blind für die Ergänzbarkeit. Die Distanzverteilung ist universell, alle 5 Klassen bei q = 4 haben dieselbe.
+  - Die lokale q-Bogen-Zählung (Qvist–Martin) versagt ab q = 9, denn in der Hall- und der Hughes-Ebene gibt es vollständige 9-Bögen.
+  - Ein Weg zu (E) braucht Tripel-Invarianten oder eine globale Kopplung über die q² Ableitungen. Das deckt sich mit Dots Teil 2, Punkt 2.
