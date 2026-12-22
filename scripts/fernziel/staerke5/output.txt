@@ -1,0 +1,46 @@
+A Zertifikat (t-k)^2 <= a(k)+b(t) fuer k<=4, t<=3000, gleiche Paritaet: ok
+A   scharf in (k,t) = [(0, 0), (0, 2), (0, 4), (1, 1), (1, 3), (2, 0), (3, 1), (4, 0)]
+A   q= 3  x >=    0 (Zaehlung)   x <=    0 (Tripelpackung)   kein Widerspruch
+A   q= 5  x >=    0 (Zaehlung)   x <=    1 (Tripelpackung)   kein Widerspruch
+A   q= 7  x >=    2 (Zaehlung)   x <=    4 (Tripelpackung)   kein Widerspruch
+A   q= 9  x >=    4 (Zaehlung)   x <=    8 (Tripelpackung)   kein Widerspruch
+A   q=11  x >=   10 (Zaehlung)   x <=   13 (Tripelpackung)   kein Widerspruch
+A   q=13  x >=   18 (Zaehlung)   x <=   20 (Tripelpackung)   kein Widerspruch
+A   q=15  x >=   30 (Zaehlung)   x <=   28 (Tripelpackung)   Widerspruch
+A   q=17  x >=   46 (Zaehlung)   x <=   37 (Tripelpackung)   Widerspruch
+A   q=19  x >=   67 (Zaehlung)   x <=   48 (Tripelpackung)   Widerspruch
+A   q=21  x >=   94 (Zaehlung)   x <=   60 (Tripelpackung)   Widerspruch
+A   q=23  x >=  127 (Zaehlung)   x <=   73 (Tripelpackung)   Widerspruch
+A   q=25  x >=  167 (Zaehlung)   x <=   88 (Tripelpackung)   Widerspruch
+A   q=27  x >=  215 (Zaehlung)   x <=  104 (Tripelpackung)   Widerspruch
+A   q=29  x >=  271 (Zaehlung)   x <=  121 (Tripelpackung)   Widerspruch
+A   q=31  x >=  336 (Zaehlung)   x <=  140 (Tripelpackung)   Widerspruch
+A Widerspruch fuer alle ungeraden q mit 15 <= q < 1000
+B q= 5 miquelsch: 24 Faelle (P, E0), K_O Oval ohne Bogen: T, Paritaet, alle Momente, Sum tk, Sum (t-k)^2, Sum g(t) = Sum g(k): ok
+B q= 7 miquelsch: 36 Faelle (P, E0), K_O Oval ohne Bogen: T, Paritaet, alle Momente, Sum tk, Sum (t-k)^2, Sum g(t) = Sum g(k): ok
+B q=11 miquelsch: 60 Faelle (P, E0), K_O Oval ohne Bogen: T, Paritaet, alle Momente, Sum tk, Sum (t-k)^2, Sum g(t) = Sum g(k): ok
+B q=13 miquelsch: 72 Faelle (P, E0), K_O Oval ohne Bogen: T, Paritaet, alle Momente, Sum tk, Sum (t-k)^2, Sum g(t) = Sum g(k): ok
+C q= 5 P=(5, 0) P'=(0, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 500 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 50, 'omega': 50} Paaren
+C q= 5 P=(0, 0) P'=(1, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 500 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 50, 'omega': 50} Paaren
+C q= 5 P=(0, 0) P'=(1, 2): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 500 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 50, 'omega': 50} Paaren
+C q= 7 P=(7, 0) P'=(0, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 2058 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 147, 'omega': 147} Paaren
+C q= 7 P=(0, 0) P'=(1, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 2058 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 147, 'omega': 147} Paaren
+C q=11 P=(11, 0) P'=(0, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 13310 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 17, 'omega': 24} Paaren
+C q=11 P=(0, 0) P'=(1, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 13310 Faellen (E, A)
+C   theta = 4 N_4 - (q-1)(q-2)(q-5); theta = (q-1)^2 auf der omega-Klasse, 2(q-1) auf der Bueschelklasse: geprueft an {'Bueschel': 23, 'omega': 18} Paaren
+C q=13 P=(13, 0) P'=(0, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 3770 Faellen (E, A)
+C q=17 P=(17, 0) P'=(0, 0): Ergaenzungen TD(3,q+1,q) ok; Z hat genau zwei Zusatzklassen (Jet in P, Jet in P'), verschieden; Bueschelklasse von L_P in P' = Jetklasse von P'; Tangenten: Lambda = (q^2-1)/2, Punkt mit q-1 Tangenten auf der omega_P-Geraden; (i) erfuellt in 0 von 1921 Faellen (E, A)
+D q=3: lateinische Wuerfel: 24  verschiedene Zerlegungen (Ergaenzungen von [3]^3): 4
+D   Schubfach: Zahl der Koinzidenz-Ecken je Wahl der drei Ergaenzungen: {1: 48, 3: 16}
+D   Koinzidenz an der Ecke Y: K = E_J + P' + A ist in allen 576 Faellen ein 4-Bogen von L_P mit (i); Identitaeten von Satz K' mit x = 0: ok
+E q= 5: (q+2, q^q, 3): q^q * (1 + (q+2)(q-1)) = q^q * 29 > q^(q+2) = q^q * 25: True
+E q= 7: (q+2, q^q, 3): q^q * (1 + (q+2)(q-1)) = q^q * 55 > q^(q+2) = q^q * 49: True
+E q= 9: (q+2, q^q, 3): q^q * (1 + (q+2)(q-1)) = q^q * 89 > q^(q+2) = q^q * 81: True
+E q=11: (q+2, q^q, 3): q^q * (1 + (q+2)(q-1)) = q^q * 131 > q^(q+2) = q^q * 121: True
+FERTIG

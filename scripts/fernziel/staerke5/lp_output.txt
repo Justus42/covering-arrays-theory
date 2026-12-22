@@ -1,0 +1,19 @@
+q= 5  LP min x =    0.000  Hand q(q-1)(q-5)/72 =    0.000  x_max =   1  kein Widerspruch
+q= 7  LP min x =    1.167  Hand q(q-1)(q-5)/72 =    1.167  x_max =   4  kein Widerspruch
+q= 9  LP min x =    4.000  Hand q(q-1)(q-5)/72 =    4.000  x_max =   8  kein Widerspruch
+q=11  LP min x =    9.167  Hand q(q-1)(q-5)/72 =    9.167  x_max =  13  kein Widerspruch
+q=13  LP min x =   17.333  Hand q(q-1)(q-5)/72 =   17.333  x_max =  20  kein Widerspruch
+q=15  LP min x =   29.167  Hand q(q-1)(q-5)/72 =   29.167  x_max =  28  Widerspruch
+q=17  LP min x =   45.333  Hand q(q-1)(q-5)/72 =   45.333  x_max =  37  Widerspruch
+q=19  LP min x =   66.500  Hand q(q-1)(q-5)/72 =   66.500  x_max =  48  Widerspruch
+q=21  LP min x =   93.333  Hand q(q-1)(q-5)/72 =   93.333  x_max =  60  Widerspruch
+q=23  LP min x =  126.500  Hand q(q-1)(q-5)/72 =  126.500  x_max =  73  Widerspruch
+q=25  LP min x =  166.667  Hand q(q-1)(q-5)/72 =  166.667  x_max =  88  Widerspruch
+q=27  LP min x =  214.500  Hand q(q-1)(q-5)/72 =  214.500  x_max = 104  Widerspruch
+q=29  LP min x =  270.667  Hand q(q-1)(q-5)/72 =  270.667  x_max = 121  Widerspruch
+q=31  LP min x =  335.833  Hand q(q-1)(q-5)/72 =  335.833  x_max = 140  Widerspruch
+q=33  LP min x =  410.667  Hand q(q-1)(q-5)/72 =  410.667  x_max = 160  Widerspruch
+q=35  LP min x =  495.833  Hand q(q-1)(q-5)/72 =  495.833  x_max = 181  Widerspruch
+q=37  LP min x =  592.000  Hand q(q-1)(q-5)/72 =  592.000  x_max = 204  Widerspruch
+q=39  LP min x =  699.833  Hand q(q-1)(q-5)/72 =  699.833  x_max = 228  Widerspruch
+q=41  LP min x =  820.000  Hand q(q-1)(q-5)/72 =  820.000  x_max = 253  Widerspruch

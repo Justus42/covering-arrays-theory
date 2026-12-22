@@ -1,0 +1,51 @@
+== Teil 1: Zertifikat, Arithmetik, Schwelle ==
+  Zertifikat (3): 1253 Paare (k,t) geprueft, Verletzungen: 0
+  Gleichheit in (3) bei (k,t): [(0, 0), (0, 2), (0, 4), (1, 1), (1, 3), (2, 0), (3, 1), (4, 0)]
+  (Information) Verletzungen bei ungleicher Paritaet, t<=500: 4 z. B. [(0, 1), (0, 3), (1, 0), (3, 0)]
+  n_4=x, n_3=C(q,3)-4x, n_2=C(q,2)+6x, n_1=q^2(q-1)/2-4x erfuellen die Momente;
+  Sum a(k) = Sum b(t) = 4C(q+1,3)+24x; Sum a + Sum b - 2q(q-1)^2 = 48x - (2/3)q(q-1)(q-5): ok (q ungerade < 400)
+  q        :    7    9   11   13   15   17   19
+  verlangt :    2    4   10   18   30   46   67
+  moeglich :    4    8   13   20   28   37   48
+  ceil(q(q-1)(q-5)/72) > floor((q-1)(q-3)/6): kleinste q [15, 17, 19, 21] ; kein Widerspruch fuer q in [3, 5, 7, 9, 11, 13]
+  reell: q^2-17q+36 <= 0 fuer q in [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+== Teil 2: miquelsche Laguerre-Ebenen, Oval ohne Bogen ==
+  q= 5: 3000 Faelle (P, E0) [30 Punkte P], alle Gleichungen: ok
+        Soll: |T|=5, Sum t=Sum k=100, Sum C(.,2)=40, Sum C(.,3)=10, Sum tk=100, Sum (t-k)^2=160, Sum g(t)=Sum g(k)=g(5)=24; max t=5
+        gemeinsame Verteilung (k,t):anzahl ueber alle Faelle: (0,0):42000 (0,2):60000 (1,1):105000 (2,0):60000 (2,2):30000 (5,5):3000
+  q= 7: 1176 Faelle (P, E0) [4 Punkte P], alle Gleichungen: ok
+        Soll: |T|=7, Sum t=Sum k=294, Sum C(.,2)=126, Sum C(.,3)=35, Sum tk=294, Sum (t-k)^2=504, Sum g(t)=Sum g(k)=g(7)=104; max t=7
+        gemeinsame Verteilung (k,t):anzahl ueber alle Faelle: (0,0):56448 (0,2):74088 (1,1):90552 (2,0):74088 (2,2):49392 (7,7):1176
+  q=11:   90 Faelle (P, E0) [3 Punkte P], alle Gleichungen: ok
+        Soll: |T|=11, Sum t=Sum k=1210, Sum C(.,2)=550, Sum C(.,3)=165, Sum tk=1210, Sum (t-k)^2=2200, Sum g(t)=Sum g(k)=g(11)=560; max t=11
+        gemeinsame Verteilung (k,t):anzahl ueber alle Faelle: (0,0):20700 (0,2):24750 (1,1):18810 (2,0):24750 (2,2):19800 (11,11):90
+== Teil 3: RS-Modell (kubische Polynome auf F_q und Spalte oo) ==
+  q= 5: D ist OA(q^4;4,q+1,q): ja; (alpha) Fastebene N_P ist OA(q^3;3,q,q) und N_P + Jet ist OA(q^3;3,q+1,q) fuer 30 Punkte P: ja
+        750 Paare (P,P'): Grad im Graphen 'unverbunden' [8] (Soll 8); q-Cliquen [10] (Soll 10); Zerlegungen [2] (Soll 2)
+        (beta) die beiden gefundenen Zerlegungen = Jetklassen von P und P', verschieden: ja; Bueschelklasse von L_P in P' = Jetklasse von P': ja
+        (gamma) Paare (E,A): 375000, davon mit (i) in P': 0; K ohne A stets q-Bogen von N_P: ja
+  q= 7: D ist OA(q^4;4,q+1,q): ja; (alpha) Fastebene N_P ist OA(q^3;3,q,q) und N_P + Jet ist OA(q^3;3,q+1,q) fuer 56 Punkte P: ja
+        147 Paare (P,P'): Grad im Graphen 'unverbunden' [12] (Soll 12); q-Cliquen [14] (Soll 14); Zerlegungen [2] (Soll 2)
+        (beta) die beiden gefundenen Zerlegungen = Jetklassen von P und P', verschieden: ja; Bueschelklasse von L_P in P' = Jetklasse von P': ja
+        (gamma) Paare (E,A): 302526, davon mit (i) in P': 0; K ohne A stets q-Bogen von N_P: ja
+  q=11: D ist OA(q^4;4,q+1,q): ja; (alpha) Fastebene N_P ist OA(q^3;3,q,q) und N_P + Jet ist OA(q^3;3,q+1,q) fuer 5 Punkte P: ja
+        10 Paare (P,P'): Grad im Graphen 'unverbunden' [20] (Soll 20); q-Cliquen [22] (Soll 22); Zerlegungen [2] (Soll 2)
+        (beta) die beiden gefundenen Zerlegungen = Jetklassen von P und P', verschieden: ja; Bueschelklasse von L_P in P' = Jetklasse von P': ja
+        (gamma) Paare (E,A): 133100, davon mit (i) in P': 0; K ohne A stets q-Bogen von N_P: ja
+== Teil 5: Lemma Lambda im RS-Modell ==
+  q= 5: 750 Paare (P,P'), 75000 Boegen: Tangentenzahl [8] (Soll 8), Lambda [12] (Soll 12), t(Q) in [1, 3], Tangenten durch den omega-Punkt des Bogens [4] (Soll 4), Zaehlidentitaeten des Beweises: ok
+        unverbundene Paare durch P': [100] (Soll 100); theta auf der omega-Klasse [16] (Soll 16), auf der Bueschelklasse [8] (Soll 8); Mittel = (q^2-1)/2 = 12
+  q= 7: 21 Paare (P,P'), 6174 Boegen: Tangentenzahl [12] (Soll 12), Lambda [24] (Soll 24), t(Q) in [1, 3], Tangenten durch den omega-Punkt des Bogens [6] (Soll 6), Zaehlidentitaeten des Beweises: ok
+        unverbundene Paare durch P': [294] (Soll 294); theta auf der omega-Klasse [36] (Soll 36), auf der Bueschelklasse [12] (Soll 12); Mittel = (q^2-1)/2 = 24
+  q=11: 4 Paare (P,P'), 4840 Boegen: Tangentenzahl [20] (Soll 20), Lambda [60] (Soll 60), t(Q) in [1, 3], Tangenten durch den omega-Punkt des Bogens [10] (Soll 10), Zaehlidentitaeten des Beweises: ok
+        unverbundene Paare durch P': [1210] (Soll 1210); theta auf der omega-Klasse [100] (Soll 100), auf der Bueschelklasse [20] (Soll 20); Mittel = (q^2-1)/2 = 60
+== Teil 4: q = 3, C = [3]^5 ==
+  Ergaenzungsspalten von [3]^3 (Suche): 24, als Zerlegungen: 4 (je [6] Benennungen)
+  270 Dreierschnitte (X,Y,W): jede Fastebene ist [3]^3: ja; Z hat genau 2 Zerlegungen (Suche) und jede Ergaenzung induziert eine davon: ja
+  je Dreierschnitt 4^3 = 64 Wahlen der Ergaenzungen; Zahl uebereinstimmender Paare -> Anzahl Wahlen (Summe ueber alle Dreierschnitte): {1: 12960, 3: 4320}
+  je Dreierschnitt: {1: 48, 3: 16} ; mindestens zwei der drei stimmen stets ueberein: ja
+== Teil 6 (Zusatz): q = 3, Konstruktion aus Lemma NC unter Koinzidenz, D = [3]^4 ==
+  Paare benannter Ergaenzungsspalten (omega_P, omega_P'): 288 mit Koinzidenz auf Z, 288 ohne
+  Faelle (Koinzidenz, Wort E): 5184; (i) in P' gilt stets: ja; (ii) gilt stets: ja; Zahl x der Vierpunktkreise -> Faelle: {0: 5184}; Lemma T, Paritaet, Momente, Sum tk, (1), (2): ok
+== Ergebnis ==
+alle Pruefungen bestanden
