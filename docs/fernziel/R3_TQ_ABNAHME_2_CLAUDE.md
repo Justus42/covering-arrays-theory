@@ -2874,3 +2874,44 @@ Lieferung: [`T4_X_EBENE_FABLE.md`](T4_X_EBENE_FABLE.md), Code `scripts/fernziel/
   1. eine vollständige Gegenlese durch eine andere Modellfamilie (Dot), mit Schwerpunkt auf Lemma V(c), Lemma P und Schritt 4 (Fables Teil 2, Punkt 1);
   2. einen Falsifikationstest an **nichtmiquelschen** Laguerre-Ebenen ungerader Ordnung (Flock-Ebenen, etwa FTW bei `q = 11`). Gibt es dort einen `(q+1)`-Bogen, ist Satz K falsch. Dazu gehört eine Prüfung, welche Lemmata ohne Bogen gelten, an genau diesen Ebenen;
   3. eine Literaturwache: Verbesserungen der Bush-Schranke für Stärke 4, Bögen in Laguerre-Ebenen (Bisi–Rinaldi im Original), Payne–Thas.
+
+## Nachtrag 198 – Gegenlese Satz K (Dot), 22.12.2026
+
+Lieferung: [`T4_GEGENLESE_SATZ_K_DOT.md`](T4_GEGENLESE_SATZ_K_DOT.md) (Upload). Dots Prüfer liegt unter `scripts/fernziel/t4_gegenlese_satz_k_dot/` (mit `SHA256SUMS`). Kurzabnahme.
+
+- **Urteil Dot: Satz K trägt.** In §§1–4 gibt es keine Lücke. Der Beweis ist rein inzidenzkombinatorisch, ohne Miquel, Desargues oder Körper.
+  - Die drei Risikostellen halten:
+    - V(c): Injektion; der fehlende Büschelkreis wird über den Qvist-Nachweis ausgeschlossen, der feldfrei ausgeschrieben ist.
+    - Lemma P: beide Sonderfälle, direkt ausgezählt.
+    - Schritt 4: `Σ tk = q²(q−1)` aus V(d), mit beiden Fällen gleich `q − 1`.
+  - Dot hat F3, also Astras Regeln (3) und (4), für **jede** Laguerre-Ebene ungerader Ordnung aus F1, F2 und Index 1 zurückgewonnen. Eine zusätzliche Schichtannahme ist nicht nötig.
+  - Die Bilanz ist unabhängig nachgerechnet: minimale Kreuzsumme `n₁ + 5n₃`, Lücke `q(q−1)(q−5)/3`, also 28, 96 und 220 bei `q = 7, 9, 11`.
+- **Präzisierungen.**
+  - K1: F2 liefert zuerst „mindestens“; die globale Zählung macht daraus „genau“.
+  - K2: Lemma T(b), parallele Tangenten über Qvist.
+  - K3: Die Schranke `q + t − 3` gilt für ungerades `q ≥ 5` und `t ≥ 4` (für `q = 5` mit Kokkala–Krotov–Östergård, Cor. III.8, im Original gelesen), nicht für `q = 3`.
+- **Reproduziert.** Dots Prüfer lief 6 s, die Ausgabe ist identisch mit Dots Referenz. Er prüft:
+  - an miquelschen Ebenen `q = 5, 7` alle F1–F3 und V(a)–(d);
+  - Parabel-Kontrollen ohne Bogen;
+  - den Code `q = 3` (3 240 Fälle);
+  - die Bilanz.
+- **Neu eingetragen: Nr. 357 (B).** Die Zeile nennt ausdrücklich, was noch fehlt: den Falsifikationstest an nichtmiquelschen Ebenen (Opus) und die Literaturwache (GDR).
+- **Einordnung.** Hält Satz K auch diesen beiden stand, ist die nichtlineare MDS-Vermutung für Stärke 4 bei allen ungeraden `q` bewiesen. Die Bush-Schranke für `t ≥ 4` und ungerades `q ≥ 5` verbessert sich um 1. Das wäre das bislang stärkste Ergebnis des Projekts. Es gehört dann nach Lean: Laut Fable und Dot ist es endliche Kombinatorik, nach Abschätzung eher klein.
+- **Teil 2 (Dot).**
+  1. `q = 5` rein kombinatorisch schließen.
+  2. Stärke 5 ohne Verlust einer Spalte.
+  3. Gerades `q` gezielt untersuchen.
+
+## Nachtrag 199 – Lean-CI in mehrere Jobs geteilt (Opus, PR #672, combinatorics-lean #14), 22.12.2026
+
+Lieferung: [`LEAN_CI_AUFTEILUNG_OPUS.md`](LEAN_CI_AUFTEILUNG_OPUS.md), Build-Logs unter `versuche/`. Kurzabnahme.
+
+- **Ergebnis laut Bericht.** Der längste Job dauert 13 statt 87 min.
+  - Der Frisch-Lauf ist grün.
+  - Im Cache-Lauf haben alle 7 Shards 0 Module gebaut, `lake build --no-build` ging ohne Neubau durch. Damit trägt W2.
+  - Die Negativkontrolle ist rot.
+  - Axiom- und Sorry-Ausgaben sowie die Statement-Prüfung sind gleich wie im alten Lauf.
+- **Abweichung (begründet).** K4 und die Radiusmodule liegen in `base`, weil `Chain.Step` sie über `T4` importiert.
+  - Alternativen (a) bis (c) stehen in §2. Empfehlung Claude: (a) so lassen, bis `base` deutlich wächst.
+  - (c), also `Step` ohne `T4` als eigenes Lean-Modul, kann in einem späteren Lean-Paket mitlaufen.
+- **Nicht gesehen:** die CI von combinatorics-lean #14, kein API-Zugriff. Geprüft habe ich nur, dass der PR in covering-arrays-theory Bericht und Logs enthält. Die beiden Log-Archive sind lesbar.
