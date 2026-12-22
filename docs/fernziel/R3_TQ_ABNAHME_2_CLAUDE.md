@@ -2506,3 +2506,31 @@ Lieferung: [`GDR_LITERATURWACHE_P11_ELATION.pdf`](GDR_LITERATURWACHE_P11_ELATION
 - **Muster `k₀(p)`.** `k₀(p) = (p+3)/2` für `p ≡ 3 (mod 4)` und `(p+5)/2` für `p ≡ 1 (mod 4)`; das ergibt 5, 7, 9, 11 für `p = 7, 11, 13, 17`. Nach Evans 1992 und Pott 1993 ist `k₀ − 1` nicht hinreichend. Nr. 348 trifft also genau die Schwelle bei `p = 11`.
 - **K1 (Abgleich nötig).** Dot zählte in Nachtrag 175, K6, translationsinvariante Familien mit mindestens einer nichtlinearen Funktion: 3 432, 1 980, 704, 0 für `K = 4…7`. GDR liest Lazebnik–Thomason als „max2 = 3“, also höchstens 3 Orthomorphismen in einer nichtlinearen Clique. Beides passt nur zusammen, wenn `K` anders zählt, zum Beispiel einschließlich der Normierungsfunktionen, oder wenn GDR die Größe `max2` anders deutet. Für Nr. 348 selbst ist das unerheblich, weil Nr. 348 auf der Vollsuche beruht. Die Frage gehört aber in die nächste Gegenlese, bevor etwas nach außen geht.
 - **Literaturtabelle.** In THEOREMS ist sie bei Nr. 350 vermerkt. Die Abgrenzung gegen Lazebnik–Thomason 2004 und Evans–McFarland 1984 ist für eine Einreichung Pflicht.
+
+## Nachtrag 181 – Gegenlese Tripelzwang und Abgleich Lazebnik–Thomason (Dot), 22.12.2026
+
+Lieferung: [`P11_GEGENLESE_TRIPELZWANG_DOT.md`](P11_GEGENLESE_TRIPELZWANG_DOT.md) (Upload). Dots Prüfprogramme liegen unter `scripts/fernziel/p11_tripelzwang/gegenlese_dot/` (mit `SHA256SUMS`). Kurzabnahme.
+
+- **Urteil Dot:** Alle Sätze tragen, zum Teil mit Präzisierungen (K1–K10).
+  - Satz T, Lemma Q, Satz 5E, Lemma 0, Lemma N und Satz R tragen.
+  - K1: Der Quantor in T.1 lautet „es gibt kurze Differenzwörter“.
+  - K4: Die Aussage „genau eine Relation“ stützt sich auf den gerechneten Rang 40 für 55 von 55 Schichten.
+  - K5: Stufe sechs ist die **erste** offene Stufe, nicht die einzige hinreichende.
+- **Satz 5E ist substanziell.** Die Fünfeck-Codes sind **nicht zu linearen äquivalent**. Das ist mehr als „nichtlinear“.
+- **Satz R ist nicht neu.** Er ist ein elementares Gram-Korollar, dieselbe Gram-Matrix steht schon bei Peeters 1993/1995. Satz R wird daher mit Verweis auf Peeters geführt und nicht als eigenes Ergebnis.
+- **Abgleich mit Lazebnik–Thomason (K11) ist aufgelöst.** Mein K1 in Nachtrag 180 ist damit erledigt.
+  - Dots `K` ist der Netzgrad, die LT-Clique hat `r = K − 3`. Daher entspricht `max2 = 3` genau `K ≤ 6`.
+  - Dots Zahlen aus Nachtrag 175 bleiben richtig.
+  - Abgrenzung für eine Einreichung: Der Elationsschluss ist ein bekannter Kontrollschluss. Neu ist nur die Verstärkung ohne Translationsannahme.
+- **Literatur (K12).** Für den Fünfeck-Code oder einen zyklenfreien `(5, p³, 3)`-Code fand Dot keine frühere Fundstelle. Das heißt nicht, dass er neu ist. Den Volltext von Ji–Yin 2010 konnte Dot nicht prüfen.
+- **Reproduziert.** Dots Programme C1–C3 habe ich nachlaufen lassen:
+  - Zyklenzahl 0/220, 440/660 und 0/620.
+  - Sechste Spalte: 33 Netze, genau eine Zerlegung, kein Netz durch das Nullwort im erweiterten Code. Das sind Dots Ausgaben, Zeile für Zeile.
+  - Orthomorphismengraph: 3 441 Knoten, 2 016 Kanten, nichtlineare Cliquen bis `K = 6`.
+- **THEOREMS.**
+  - Nr. 351: Die Familie ist jetzt **B**, nicht mehr C.
+  - Nr. 352: Die Eindeutigkeit der sechsten Spalte ist mit einem zweiten, vollständigen Programm belegt.
+- **Teil 2 (Dot).**
+  1. Stufe sechs `Z_3(11, 6)`. Das läuft schon als Opus-Auftrag `p11-stufe6`.
+  2. Peeters' Komplement-Rangidentität für die Rangroute (zyklenfreie 8-Netze mit Rang ≥ 65).
+  3. Weitere Mengen mit wenigen Richtungen außerhalb von `p ≡ 1 (mod 5)` als Falsifikationstest.
