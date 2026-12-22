@@ -1,0 +1,11 @@
+Fourier q= 3 miss= 8 axis= 2
+Fourier q= 5 miss= 4 axis= 4
+Fourier q= 7 miss= 6 axis= 6
+Fourier q= 9 miss= 8 axis= 8
+Fourier q= 11 miss= 10 axis= 10
+Fourier q= 13 miss= 12 axis= 12
+local q= 3 Desarguesian shear confirmed [((0, 0), 9), ((1, 1), 27)]
+local q= 5 Desarguesian shear confirmed [((0, 0), 50), ((1, 1), 250)]
+local q= 7 Desarguesian shear confirmed [((0, 0), 147), ((1, 1), 1029)]
+local q= 9 Desarguesian shear confirmed [((0, 0), 324), ((1, 1), 2916)]
+local q= 11 Desarguesian shear confirmed [((0, 0), 605), ((1, 1), 6655)]
