@@ -1,0 +1,196 @@
+### netz.py (Selbsttest: desarguessche Netze, Identitaeten, Satz R und R+)
+5 3 {'k': 3, 'd': 12, 'v': 1, 'iso': True, 'rank_MMt': 9, 'rank_MMt_soll': 9, 'dimq': 4, 'dimq_soll': 4, 'disc_ok': True} R 14 R+ 13 OK
+5 4 {'k': 4, 'd': 14, 'v': 3, 'iso': True, 'rank_MMt': 8, 'rank_MMt_soll': 8, 'dimq': 1, 'dimq_soll': 1, 'disc_ok': True} R 14 R+ 14 OK
+5 5 {'k': 5, 'd': 15, 'v': 6, 'iso': True, 'rank_MMt': 5, 'rank_MMt_soll': 5, 'dimq': 0, 'dimq_soll': 0, 'disc_ok': True} R 15 R+ 15 OK
+7 3 {'k': 3, 'd': 18, 'v': 1, 'iso': True, 'rank_MMt': 15, 'rank_MMt_soll': 15, 'dimq': 16, 'dimq_soll': 16, 'disc_ok': True} R 26 R+ 25 OK
+7 4 {'k': 4, 'd': 22, 'v': 3, 'iso': True, 'rank_MMt': 16, 'rank_MMt_soll': 16, 'dimq': 9, 'dimq_soll': 9, 'disc_ok': True} R 26 R+ 26 OK
+7 5 {'k': 5, 'd': 25, 'v': 6, 'iso': True, 'rank_MMt': 15, 'rank_MMt_soll': 15, 'dimq': 4, 'dimq_soll': 4, 'disc_ok': True} R 27 R+ 27 OK
+7 6 {'k': 6, 'd': 27, 'v': 10, 'iso': True, 'rank_MMt': 12, 'rank_MMt_soll': 12, 'dimq': 1, 'dimq_soll': 1, 'disc_ok': True} R 27 R+ 27 OK
+7 7 {'k': 7, 'd': 28, 'v': 15, 'iso': True, 'rank_MMt': 7, 'rank_MMt_soll': 7, 'dimq': 0, 'dimq_soll': 0, 'disc_ok': True} R 28 R+ 28 OK
+11 3 {'k': 3, 'd': 30, 'v': 1, 'iso': True, 'rank_MMt': 27, 'rank_MMt_soll': 27, 'dimq': 64, 'dimq_soll': 64, 'disc_ok': True} R 62 R+ 62 OK
+11 4 {'k': 4, 'd': 38, 'v': 3, 'iso': True, 'rank_MMt': 32, 'rank_MMt_soll': 32, 'dimq': 49, 'dimq_soll': 49, 'disc_ok': True} R 62 R+ 62 OK
+11 5 {'k': 5, 'd': 45, 'v': 6, 'iso': True, 'rank_MMt': 35, 'rank_MMt_soll': 35, 'dimq': 36, 'dimq_soll': 36, 'disc_ok': True} R 63 R+ 63 OK
+11 6 {'k': 6, 'd': 51, 'v': 10, 'iso': True, 'rank_MMt': 36, 'rank_MMt_soll': 36, 'dimq': 25, 'dimq_soll': 25, 'disc_ok': True} R 63 R+ 63 OK
+11 7 {'k': 7, 'd': 56, 'v': 15, 'iso': True, 'rank_MMt': 35, 'rank_MMt_soll': 35, 'dimq': 16, 'dimq_soll': 16, 'disc_ok': True} R 64 R+ 64 OK
+11 8 {'k': 8, 'd': 60, 'v': 21, 'iso': True, 'rank_MMt': 32, 'rank_MMt_soll': 32, 'dimq': 9, 'dimq_soll': 9, 'disc_ok': True} R 64 R+ 64 OK
+11 9 {'k': 9, 'd': 63, 'v': 28, 'iso': True, 'rank_MMt': 27, 'rank_MMt_soll': 27, 'dimq': 4, 'dimq_soll': 4, 'disc_ok': True} R 65 R+ 64 OK
+11 10 {'k': 10, 'd': 65, 'v': 36, 'iso': True, 'rank_MMt': 20, 'rank_MMt_soll': 20, 'dimq': 1, 'dimq_soll': 1, 'disc_ok': True} R 65 R+ 65 OK
+11 11 {'k': 11, 'd': 66, 'v': 45, 'iso': True, 'rank_MMt': 11, 'rank_MMt_soll': 11, 'dimq': 0, 'dimq_soll': 0, 'disc_ok': True} R 66 R+ 66 OK
+13 3 {'k': 3, 'd': 36, 'v': 1, 'iso': True, 'rank_MMt': 33, 'rank_MMt_soll': 33, 'dimq': 100, 'dimq_soll': 100, 'disc_ok': True} R 86 R+ 85 OK
+13 4 {'k': 4, 'd': 46, 'v': 3, 'iso': True, 'rank_MMt': 40, 'rank_MMt_soll': 40, 'dimq': 81, 'dimq_soll': 81, 'disc_ok': True} R 86 R+ 86 OK
+13 5 {'k': 5, 'd': 55, 'v': 6, 'iso': True, 'rank_MMt': 45, 'rank_MMt_soll': 45, 'dimq': 64, 'dimq_soll': 64, 'disc_ok': True} R 87 R+ 87 OK
+13 6 {'k': 6, 'd': 63, 'v': 10, 'iso': True, 'rank_MMt': 48, 'rank_MMt_soll': 48, 'dimq': 49, 'dimq_soll': 49, 'disc_ok': True} R 87 R+ 87 OK
+13 7 {'k': 7, 'd': 70, 'v': 15, 'iso': True, 'rank_MMt': 49, 'rank_MMt_soll': 49, 'dimq': 36, 'dimq_soll': 36, 'disc_ok': True} R 88 R+ 87 OK
+13 8 {'k': 8, 'd': 76, 'v': 21, 'iso': True, 'rank_MMt': 48, 'rank_MMt_soll': 48, 'dimq': 25, 'dimq_soll': 25, 'disc_ok': True} R 88 R+ 88 OK
+13 9 {'k': 9, 'd': 81, 'v': 28, 'iso': True, 'rank_MMt': 45, 'rank_MMt_soll': 45, 'dimq': 16, 'dimq_soll': 16, 'disc_ok': True} R 89 R+ 88 OK
+13 10 {'k': 10, 'd': 85, 'v': 36, 'iso': True, 'rank_MMt': 40, 'rank_MMt_soll': 40, 'dimq': 9, 'dimq_soll': 9, 'disc_ok': True} R 89 R+ 89 OK
+13 11 {'k': 11, 'd': 88, 'v': 45, 'iso': True, 'rank_MMt': 33, 'rank_MMt_soll': 33, 'dimq': 4, 'dimq_soll': 4, 'disc_ok': True} R 90 R+ 90 OK
+13 12 {'k': 12, 'd': 90, 'v': 55, 'iso': True, 'rank_MMt': 24, 'rank_MMt_soll': 24, 'dimq': 1, 'dimq_soll': 1, 'disc_ok': True} R 90 R+ 90 OK
+13 13 {'k': 13, 'd': 91, 'v': 66, 'iso': True, 'rank_MMt': 13, 'rank_MMt_soll': 13, 'dimq': 0, 'dimq_soll': 0, 'disc_ok': True} R 91 R+ 91 OK
+### tabelle.py
+== 1: Rangschranken ==
+p | k | frei | R | R+ | erzwungen (R+) | Moorhouse zyklenfrei >= | Luft
+7 | 4 | 25 | 26 | 26 | 0 | 23 | 3
+7 | 5 | 31 | 27 | 27 | 4 | 26 | 1
+7 | 6 | 37 | 27 | 27 | 10 | 28 | -1
+7 | 7 | 43 | 28 | 28 | 15 | 29 | -1
+11 | 4 | 41 | 62 | 62 | 0 | 39 | 23
+11 | 5 | 51 | 63 | 63 | 0 | 46 | 17
+11 | 6 | 61 | 63 | 63 | 0 | 52 | 11
+11 | 7 | 71 | 64 | 64 | 7 | 57 | 7
+11 | 8 | 81 | 64 | 64 | 17 | 61 | 3
+11 | 9 | 91 | 65 | 64 | 27 | 64 | 0
+11 | 10 | 101 | 65 | 65 | 36 | 66 | -1
+11 | 11 | 111 | 66 | 66 | 45 | 67 | -1
+13 | 4 | 49 | 86 | 86 | 0 | 47 | 39
+13 | 5 | 61 | 87 | 87 | 0 | 56 | 31
+13 | 6 | 73 | 87 | 87 | 0 | 64 | 23
+13 | 7 | 85 | 88 | 87 | 0 | 71 | 16
+13 | 8 | 97 | 88 | 88 | 9 | 77 | 11
+13 | 9 | 109 | 89 | 88 | 21 | 82 | 6
+13 | 10 | 121 | 89 | 89 | 32 | 86 | 3
+13 | 11 | 133 | 90 | 90 | 43 | 89 | 1
+13 | 12 | 145 | 90 | 90 | 55 | 91 | -1
+13 | 13 | 157 | 91 | 91 | 66 | 92 | -1
+== 2: Teilnetze einer hypothetischen nichtdesarguesschen Ebene der Ordnung 11 ==
+k | Komplement k' | d_k | v_k | erzwungen (R+)
+7 | 5 | 62 - v_5' | 9 + v_5' | 7
+8 | 4 | 63 - v_4' | 18 + v_4' | 17
+9 | 3 | 64 | 27 | 27
+10 | 2 | 65 | 36 | 36
+== 3: Kopplung durch eine Gerade (p = 11, n = 13) ==
+t | k | Relationen je Netz >= | dim Lambda = (k-2)(p-2) | Netze durch die Gerade | kleinstes m mit m*r > dim Lambda | Ueberschuss bei m
+4 | 11 | 45 | 81 | 3 | 2 | 9
+5 | 10 | 36 | 72 | 4 | 3 | 36
+6 | 9 | 27 | 63 | 5 | 3 | 18
+7 | 8 | 17 | 54 | 6 | 4 | 14
+== 4: Gram-bestimmte Systeme (p = 11, n = 13) ==
+-- Sterne: Kern t-2s, Blaetter s; je Schnitt n' = n-t+2s Spalten --
+t | s | n' | Q-Dimension | Schranke (p^(2s) + C(n',s))/2 | erzwungen
+4 | 1 | 11 | 111 | 66 | 45
+4 | 2 | 13 | 7931 | 7359 | 572
+5 | 1 | 10 | 101 | 65 | 36
+5 | 2 | 12 | 6721 | 7353 | 0
+6 | 1 | 9 | 91 | 65 | 26
+6 | 2 | 11 | 5611 | 7348 | 0
+6 | 3 | 13 | 293931 | 885923 | 0
+7 | 1 | 8 | 81 | 64 | 17
+7 | 2 | 10 | 4601 | 7343 | 0
+7 | 3 | 12 | 226721 | 885890 | 0
+-- gleichmaessige Familien: a-Mengen, Schnitt >= 2a-t; noetig |F| > p^(t-a)/2 --
+t | a | groesste Familie (AK) | p^(t-a)/2 | moeglich
+4 | 1 | 13 | 665.5 | nein
+4 | 2 | 78 | 60.5 | ja
+4 | 3 | 11 | 5.5 | ja
+5 | 1 | 13 | 7320.5 | nein
+5 | 2 | 78 | 665.5 | nein
+5 | 3 | 66 | 60.5 | ja
+5 | 4 | 10 | 5.5 | ja
+6 | 1 | 13 | 80525.5 | nein
+6 | 2 | 78 | 7320.5 | nein
+6 | 3 | 286 | 665.5 | nein
+6 | 4 | 55 | 60.5 | nein
+6 | 5 | 9 | 5.5 | ja
+7 | 1 | 13 | 885780.5 | nein
+7 | 2 | 78 | 80525.5 | nein
+7 | 3 | 286 | 7320.5 | nein
+7 | 4 | 220 | 665.5 | nein
+7 | 5 | 45 | 60.5 | nein
+7 | 6 | 8 | 5.5 | ja
+### familie_z.py
+p | k | Netz | zyklische Tripel | Rang d | v | floor((k-2)^2/4) | frei | R | R+ | Identitaeten
+7 | 3 | ja | 0 von 1 | 19 | 0 | 0 | 19 | 26 | 25 | OK
+   v_T nach Groesse |T|: {3: {0: 1}}
+11 | 5 | ja | 0 von 10 | 49 | 2 | 2 | 51 | 63 | 63 | OK
+   v_T nach Groesse |T|: {3: {0: 10}, 4: {1: 5}, 5: {2: 1}}
+13 | 6 | ja | 0 von 20 | 69 | 4 | 4 | 73 | 87 | 87 | OK
+   v_T nach Groesse |T|: {3: {0: 20}, 4: {1: 15}, 5: {2: 6}, 6: {4: 1}}
+17 | 8 | ja | 0 von 56 | 120 | 9 | 9 | 129 | 148 | 148 | OK
+   v_T nach Groesse |T|: {3: {0: 56}, 4: {1: 70}, 5: {2: 56}, 6: {4: 28}, 7: {6: 8}, 8: {9: 1}}
+19 | 9 | ja | 0 von 84 | 151 | 12 | 12 | 163 | 185 | 184 | OK
+   v_T nach Groesse |T|: {3: {0: 84}, 4: {1: 126}, 5: {2: 126}, 6: {4: 84}, 7: {6: 36}, 8: {9: 9}, 9: {12: 1}}
+23 | 11 | ja | 0 von 165 | 223 | 20 | 20 | 243 | 270 | 270 | OK
+### p7_netze (vollstaendig, sechs Teile)
+reduzierte Quadrate: 16942080
+davon mit mindestens 7 Transversalen: 16939140
+4-Netze (L reduziert, mit Vielfachheit): 342480
+5-Netze (mit Vielfachheit): 2400
+Art | zyklische Tripel | v | Anzahl (mit Vielfachheit)
+4-Netz | 0 | 1 | 52920
+4-Netz | 1 | 1 | 282240
+4-Netz | 3 | 2 | 6720
+4-Netz | 4 | 3 | 600
+5-Netz | 10 | 6 | 2400
+p7_zeugen.txt reproduziert
+### p7_probe.py (zweites Programm, Stichprobe)
+Stichprobe: erste 20000 reduzierte Quadrate; Python {(0, 1): 20, (1, 1): 286, (3, 2): 24}; C {(0, 1): 20, (1, 1): 286, (3, 2): 24}; gleich
+Z_7: Transversalen 133 (bekannt: 133), Zerlegungen in 7 Transversalen 635
+### komplement.py
+p = 7: 15 Klassenmengen, Komplement-Identitaet und Bausteine OK; p-Netz: Rang 28
+p = 11: 27 Klassenmengen, Komplement-Identitaet und Bausteine OK; p-Netz: Rang 66
+p = 13: 33 Klassenmengen, Komplement-Identitaet und Bausteine OK; p-Netz: Rang 91
+### translation.py
+p = 7: normierte Orthomorphismen 19, davon linear 5
+  r = 1 (k = 3): Cliquen 19, mit nichtlinearer Abbildung 14, zyklenfreie y-Netze 14, v-Histogramm {0: 14}
+  r = 2 (k = 4): Cliquen 10, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 3 (k = 5): Cliquen 10, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 4 (k = 6): Cliquen 5, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 5 (k = 7): Cliquen 1, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+p = 11: normierte Orthomorphismen 3441, davon linear 9
+  r = 1 (k = 3): Cliquen 3441, mit nichtlinearer Abbildung 3432, zyklenfreie y-Netze 3432, v-Histogramm {0: 3432}
+  r = 2 (k = 4): Cliquen 2016, mit nichtlinearer Abbildung 1980, zyklenfreie y-Netze 132, v-Histogramm {1: 132}
+  r = 3 (k = 5): Cliquen 788, mit nichtlinearer Abbildung 704, zyklenfreie y-Netze 44, v-Histogramm {2: 44}
+  r = 4 (k = 6): Cliquen 126, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 5 (k = 7): Cliquen 126, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 6 (k = 8): Cliquen 84, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 7 (k = 9): Cliquen 36, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 8 (k = 10): Cliquen 9, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+  r = 9 (k = 11): Cliquen 1, mit nichtlinearer Abbildung 0, zyklenfreie y-Netze 0, v-Histogramm {}
+### erweiterung.py
+k = 4: 132 zyklenfreie y-Netze (normiert)
+  132 Netze: Transversalen 88, Erweiterungen 4, zyklische Tripel je Erweiterung [0, 2, 2, 6]
+k = 5: 44 zyklenfreie y-Netze (normiert)
+  44 Netze: Transversalen 33, Erweiterungen 1, zyklische Tripel je Erweiterung [10]
+### typen.py
+p = 7, Zeuge der Aufzaehlung: 1 Netze mit v = 1; Relationen bis auf Skalar: 1 x 0 bijektiv (Autokorrelationen gleich)
+p = 11, Fuenfeck-Schnitte: 55 Netze mit v = 1; Relationen bis auf Skalar: 1 x 4 bijektiv
+p = 11, 4-Teilnetze von Z(11): 5 Netze mit v = 1; Relationen bis auf Skalar: 1 x 4 bijektiv
+p = 13, 4-Teilnetze von Z(13): 15 Netze mit v = 1; Relationen bis auf Skalar: 1 x 4 bijektiv
+p = 17, 4-Teilnetze von Z(17): 70 Netze mit v = 1; Relationen bis auf Skalar: 1 x 4 bijektiv
+p = 13, Evans/Pott-Clique [(1, 1), (4, 10), (5, 11), (7, 6), (9, 12), (11, 5)] (mit 0):
+p = 13, zyklenfreie 4-Teilnetze dieses y-Netzes: 4 Netze mit v = 1; Relationen bis auf Skalar: 1 x 4 bijektiv
+p = 13, zyklenfreie 4-Teilnetze dieses y-Netzes: 2 Netze mit v = 2; Relationen bis auf Skalar: 13 x 0 bijektiv (Autokorrelationen gleich), 1 x 4 bijektiv
+### kopplung.py
+p | m | k = m-1 | v | dim Lambda = (m-3)(p-2) | erzwungen | gemessen dim(U n U') | globale Relationen auf C
+7 | 6 | 5 | 6 | 15 | 0 | 4 | 1
+7 | 7 | 6 | 10 | 20 | 0 | 6 | 2
+7 | 8 | 7 | 15 | 25 | 5 | 9 | 4
+11 | 8 | 7 | 15 | 45 | 0 | 9 | 4
+11 | 9 | 8 | 21 | 54 | 0 | 12 | 6
+11 | 10 | 9 | 28 | 63 | 0 | 16 | 9
+11 | 11 | 10 | 36 | 72 | 0 | 20 | 12
+11 | 12 | 11 | 45 | 81 | 9 | 25 | 16
+### bekannte.py
+== A: Evans/Pott-Netze (maximale Cliquen mit nichtlinearer Abbildung) ==
+p | Anzahl | volles Netz: k, d, v, zykl. Tripel | y-Netz: k, d, v, zykl. Tripel | groesstes zyklenfreies Teilnetz: Klassen, (v: Anzahl)
+7 | 18 | 4, 23, 2, 3 | 3, 19, 0, 0 | 3, {0: 1}
+7 | 2 | 8, 28, 21, 56 | 7, 28, 15, 35 | 0, {}
+11 | 250 | 6, 54, 7, 14 | 5, 48, 3, 4 | 3, {0: 6}
+11 | 50 | 6, 55, 6, 10 | 5, 49, 2, 0 | 5, {2: 1}
+11 | 500 | 6, 55, 6, 12 | 5, 49, 2, 2 | 4, {1: 1}
+11 | 4 | 12, 66, 55, 220 | 11, 66, 45, 165 | 0, {}
+13 | 252 | 8, 80, 17, 32 | 7, 74, 11, 11 | 4, {1: 4, 2: 2}
+13 | 84 | 8, 82, 15, 24 | 7, 76, 9, 3 | 6, {4: 1}
+13 | 168 | 8, 82, 15, 27 | 7, 76, 9, 6 | 4, {1: 9, 2: 2}
+13 | 5 | 14, 91, 78, 364 | 13, 91, 66, 286 | 0, {}
+== B: Zeugen aus Nr. 339 (y-symmetrische Netze, K-1 Klassen) ==
+7 | volles Netz: k = 4, d = 23, v = 2, zykl. Tripel 3 | y-Netz: k = 3, d = 19, v = 0, zykl. Tripel 0 | groesstes zyklenfreies Teilnetz: 3 Klassen, v-Histogramm {0: 1}
+11 | volles Netz: k = 6, d = 54, v = 7, zykl. Tripel 14 | y-Netz: k = 5, d = 48, v = 3, zykl. Tripel 4 | groesstes zyklenfreies Teilnetz: 3 Klassen, v-Histogramm {0: 6}
+13 | volles Netz: k = 8, d = 82, v = 15, zykl. Tripel 24 | y-Netz: k = 7, d = 76, v = 9, zykl. Tripel 3 | groesstes zyklenfreies Teilnetz: 6 Klassen, v-Histogramm {4: 1}
+== C: Zweierschnitte des Fuenfeck-Codes (5 Spalten) und seiner Erweiterung (6 Spalten), p = 11 ==
+fuenfeck_11.txt: 55 Schnitte mit k = 4, d = 40, v = 1, zyklische Tripel 0
+fuenfeck_plus_11.txt: 11 Schnitte mit k = 5, d = 45, v = 6, zyklische Tripel 10
+fuenfeck_plus_11.txt: 55 Schnitte mit k = 5, d = 47, v = 4, zyklische Tripel 6
+### normierung.py
+p = 11: Normierungen von Z(11): 44; aufgezaehlte zyklenfreie 5-Netze: 44; gleich: True
+p = 11: Normierungen der 4-Teilnetze von Z(11): 132; aufgezaehlte zyklenfreie 4-Netze: 132; gleich: True
