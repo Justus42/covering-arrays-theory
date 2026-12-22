@@ -2635,3 +2635,37 @@ Lieferung: [`LEMMA_Z_MOONSHOT_2_FABLE.md`](LEMMA_Z_MOONSHOT_2_FABLE.md), Prüfer
   1. **Stapelhöhe als endlicher Test:** Kugel vom Radius 3 um eine Zeile bei `q = 5, 7`, als SAT- oder ganzzahliges Problem. Unlösbarkeit gäbe mit (2) und (R) einen festen Abstand.
   2. **Vermutung `2V ≤ (q+1)Jd`:** Sie ergäbe in der geradeneinfachen Klasse `N ≥ 298` bei `q = 4` und `N ≥ 3493` bei `q = 5`.
   3. **Dritte Momente:** eine Identität für `Σ C(t_w, 3)`.
+
+## Nachtrag 187 – Gebündelte Gegenlese p = 11: Stufe 6, Rangroute, Symmetrie Ordnung 5 (Dot), 22.12.2026
+
+Lieferung: [`P11_GEGENLESE_BUENDEL_DOT.md`](P11_GEGENLESE_BUENDEL_DOT.md) (Upload). Dots Programme liegen unter `scripts/fernziel/p11_gegenlese_buendel_dot/` (mit `SHA256SUMS`). Kurzabnahme.
+
+- **Urteil Dot:** Alles trägt, teils mit Präzisierungen K1–K7. Ein Ausschluss einer der vier Zielzellen folgt daraus nicht.
+- **C – Symmetrie Ordnung 5 (Nr. 354):**
+  - **Zweite vollständige Suche** (`phase.cpp`, Phasenformulierung, ohne Punktmengenschnitte). Für `k = 7`: 52 Lösungen an 162 Vertretern, gewichtet 2520. Für `k = 8`: 36 Lösungen an 333 Vertretern, gewichtet 2520. Das entspricht der affinen Untergrenze, damit ist **Nr. 354 mit zwei Programmen belegt**.
+  - Die Folgen in §§4–6 tragen. Für den Ausschluss des Fixdreiecks (K7) gibt es nur einen Literaturverweis (Hiramine 2001), die Originalquelle ist nicht aufgelöst. Er gilt deshalb nicht als selbst nachgeprüft.
+- **A – Stufe 6 (Nr. 353):**
+  - Lemma 1, Satz K (K1: gilt für `F_11^{n−1}`, ein Ursprungsschritt ist ergänzt), Satz 8 und Nr. 10 tragen.
+  - Satz 8 übernimmt die vollständige Aufzählung für `n = 5` als Eingang. Dot hat sie nicht neu gerechnet.
+  - **K2, ein echter Fehler, repariert:** Bei `A⁺` liegt das *Nullwort* in allen sechs Netzen. In keinem Netz liegt das Wort mit **Index 1**, `(0,0,1,1,2,2)`. `output.txt` hatte das schon richtig. Den Text von `P11_STUFE6_OPUS.md` (Tabelle §3 und Satz in §4) habe ich in diesem PR korrigiert. Am Ergebnis „keine siebte Spalte“ ändert sich nichts.
+  - Mein Prüfskript in Nachtrag 182 hatte sinngemäß dasselbe gezeigt: 6 Netze, 0 Zerlegungen.
+- **B – Rangroute:**
+  - R⁺ trägt. K3: nur für ungerade `p` (Diskriminantenargument).
+  - Lemma G trägt.
+  - **Die Komplement-Identität ist bekannt** (Peeters 1993, Theorem 12, sogar allgemeiner).
+  - **Lemma F ist bekannt** (Moorhouse 2010, Lemma 3.5).
+  - Z(p) trägt (K5). Dot hat die sechs Ränge unabhängig nachgerechnet.
+  - Das Kopplungslemma trägt (K6): Es erzwingt keine positive Schnittdimension.
+  - K4: Die strategische Aussage in Fables §3 ist zu stark formuliert. Kopplungsbedingungen können Zweierschnitte eines globalen Codes durchaus von bloßen Teilnetzen einer Ebene trennen.
+  - **Neuer Literaturbefund:** Moorhouses Katalog der 4-Netze der Ordnung 11 enthält vollständig die Netze mit einer Relation vom Typ (X,X,X,X). Darunter ist nur 4₂ zyklenfrei, mit `v = 1`. Ein zyklenfreies 4-Netz mit `v = 2` hat also keine Relation mit vier Bijektionen.
+- **Reproduziert.**
+  - `cone_check.cpp` und `zcheck.py` geben dieselben Ausgaben wie bei Dot.
+  - `phase 7` lief 7,1 min: `raw 52 weighted 2520`, gleich wie bei Dot.
+- **THEOREMS.**
+  - Nr. 354: zwei Programme, Folgerungen gegengelesen.
+  - Nr. 353: Lemma 1, Satz K, Satz 8 und Nr. 10 gegengelesen.
+- **Teil 2 (Dot).**
+  1. Die Rangroute über Relationen mit 0 oder 3 Bijektionen neu zuschneiden.
+  2. Eine gemeinsame Symmetrie über gekoppelte Schnitte erzwingen statt weiterer Klassifikation einzelner Netze.
+  3. Stufe 7 mit Translation.
+- **Lage p = 11.** Dieser Abschnitt ist abgeschlossen und gegengelesen. Der Strang ruht bis zu einer neuen Idee (siehe Nachtrag 183).
