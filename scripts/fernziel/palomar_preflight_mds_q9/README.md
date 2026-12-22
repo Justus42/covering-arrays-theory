@@ -12,9 +12,9 @@ Gehört zu [`docs/fernziel/PALOMAR_PREFLIGHT_MDS_Q9_OPUS.md`](../../../docs/fern
 | `measure.sh ENTRY…` | lokaler Nachbau der Kernel-Phasen: Bau, `leanexport` mit Palomars Zielliste, optional `COMP=1` Comparator, con-ron `--jobs=2` |
 | `timed.py CMD…` | Wandzeit, user/sys und maxrss der Kindprozesse (ersetzt `/usr/bin/time`) |
 | `part_times.py LOG` | summiert die Lean-Modulzeiten (`Built … (Ns)`) eines Lake-Logs je Kettenschritt |
-| `local/measure.log` | lokale con-ron-Läufe (s1, k4, k5, k6, t6) |
-| `local/k{4,5}.conleche.log`, `local/k{4,6}.leanchecker.log` | con-leche (v4.37.0-rc2) und `leanchecker --from-export` (v4.35.0), lokal |
-| `local/localbuild.log` | lokaler Vollbau `lake build Solution Additional` (Grundlage von `part_times.py`) |
+| `local/measure.txt` | lokale con-ron-Läufe (s1, k4, k5, k6, t6) |
+| `local/k{4,5}.conleche.txt`, `local/k{4,6}.leanchecker.txt` | con-leche (v4.37.0-rc2) und `leanchecker --from-export` (v4.35.0), lokal |
+| `local/localbuild.txt` | lokaler Vollbau `lake build Solution Additional` (Grundlage von `part_times.py`) |
 
 ## Nachlauf
 

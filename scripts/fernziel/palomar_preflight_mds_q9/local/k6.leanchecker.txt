@@ -1,0 +1,1 @@
+leanchecker --silent --from-export k6.export (251,3 MB): gestartet ca. 21:59 UTC, nach 7 200 s Wanduhr ohne Ergebnis beendet (Zeitgrenze der Session für Hintergrundbefehle), RSS ca. 1,0 GiB. Untere Schranke lokal: > 7 200 s.
