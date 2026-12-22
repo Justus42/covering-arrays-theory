@@ -1,6 +1,6 @@
 # Stärke 5, q + 2 Spalten: das ergänzbare Dreieck. Synchronisationssatz und Negativbefunde
 
-22.12.2026 · STAERKE5-DREIECK · Fable (Claude Code) · Basis `842d66b` · Handbeweise **nicht von einer anderen Modellfamilie gegengelesen (C)**, Rechnungen mit Befehl in §8.
+22.12.2026 · STAERKE5-DREIECK · Fable (Claude Code) · Basis `842d66b` · Handbeweise **nicht von einer anderen Modellfamilie gegengelesen (C)**, eigenfamiliär gegengelesen (§8), Rechnungen mit Befehl in §8.
 
 Grundlage: [Stärke 5 (Fable)](STAERKE5_FABLE.md), [Gegenlese (Dot)](STAERKE5_GEGENLESE_DOT.md), [Satz K](T4_X_EBENE_FABLE.md), [THEOREMS](../THEOREMS.md) Nr. 357, 358, [Literaturwache zu (E)](GDR_LITERATURWACHE_ERGAENZBARKEIT_E.pdf).
 Code: [`scripts/fernziel/staerke5_dreieck/`](../../scripts/fernziel/staerke5_dreieck/), [Ausgabe](../../scripts/fernziel/staerke5_dreieck/output.txt), [Prüfsummen](../../scripts/fernziel/staerke5_dreieck/SHA256SUMS).
@@ -54,7 +54,9 @@ In jeder Fastebene gilt $2n_2+n_1=q-2$: $c_1$ hat außer $P$ noch $q-2$ zu $P'$ 
 
 *(Büschel, Büschel).* $c_1$ berührt $c$ in $P$, also $P'\notin c_1$. Nach (F2) enthält das Büschel $L'$ genau einen Kreis, der $c_1$ berührt, und das ist $c$. Jeder andere Kreis von $L'$ trifft $c_1$ in $\mathfrak L$ in 0 oder 2 Punkten. $L'$ überdeckt die $q$ zu $P'$ nicht parallelen Punkte von $c_1$ genau einmal, $c$ nimmt $P$, die übrigen $q-1$ Punkte liegen paarweise auf $(q-1)/2$ Kreisen. Genau eines dieser Paare enthält den ω-Punkt von $c_1$. Der zugehörige Kreis hat in $N$ einen gemeinsamen Punkt mit $c_1$, die anderen $(q-3)/2$ haben zwei.
 
-*(Büschel, ω).* $c_1$ berührt $c$ in $P$, die Kreise $c_2\in L'$ gehen durch $P'$ und $\Omega=\omega(c)$, und $\Omega\notin c_1$. Die $q-1$ zu $P'$ und $\Omega$ nicht parallelen Punkte von $c_1$ liegen auf je einem Kreis durch $P',\Omega$. $c$ nimmt $P$. In der Ableitung bei $P'$ ist $c_1$ mit dem Fernpunkt ein Oval und $\Omega$ ein Punkt außerhalb, durch den die Tangente $c$ geht. Nach Qvist geht genau eine weitere Tangente durch $\Omega$. Sie trägt einen Punkt, die übrigen $q-3$ Punkte liegen paarweise auf $(q-3)/2$ Kreisen. Kein Schnittpunkt liegt auf dem neuen Erzeuger. *(ω, Büschel)* ist derselbe Fall mit vertauschten Rollen. $\square$
+*(Büschel, ω).* $c_1$ berührt $c$ in $P$, die Kreise $c_2\in L'$ gehen durch $P'$ und $\Omega=\omega(c)$, und $\Omega\notin c_1$. Die $q-1$ zu $P'$ und $\Omega$ nicht parallelen Punkte von $c_1$ liegen auf je einem Kreis durch $P',\Omega$. $c$ nimmt $P$. In der Ableitung bei $P'$ ist $c_1$ mit dem Fernpunkt ein Oval und $\Omega$ ein Punkt außerhalb, durch den die Tangente $c$ geht. Nach Qvist geht genau eine weitere Tangente durch $\Omega$. Sie ist ein Kreis, denn der neue Erzeuger durch $\Omega$ ist eine Sekante ($V$ und der ω-Punkt von $c_1$). Sie trägt einen Punkt, die übrigen $q-3$ Punkte liegen paarweise auf $(q-3)/2$ Kreisen. Kein Schnittpunkt liegt auf dem neuen Erzeuger.
+
+*(ω, Büschel).* $c_1$ geht durch $P$ und $\Omega$, also $P'\notin c_1$. Nach (F2) berührt genau ein Kreis $d$ des Büschels $L'$ den Kreis $c_1$, und $d\ne c$ wegen $c\cap c_1=\{P,\Omega\}$. $L'$ überdeckt die $q$ zu $P'$ nicht parallelen Punkte von $c_1$ genau einmal: $c$ nimmt $P$ und $\Omega$, $d$ einen, die übrigen $q-3$ liegen paarweise. Alle liegen in $N$, weil der ω-Punkt von $c_1$ auf $c$ liegt. $\square$
 
 Gerechnet: an allen $(c,P,P')$ der miquelschen Fastebene für $q=5$ (1 250 Fälle) und $q=7$ (7 203), Stichprobe $q=11$.
 
@@ -108,7 +110,7 @@ Für $q=3$ ist (FL) leer (512 Wahlen), (SY) lässt genau die 4 Ergänzungen übr
 
 *Beweis.* Zu jedem der $q-1$ zu $W$ nicht parallelen Punkte $U$ von $K$ enthält die $\sigma_U$-Linie von $K$ genau einen Kreis $c_U$ durch $W$. (SY) $\Rightarrow$ (TB): $c_U\sim_UK\sim_{U'}c_{U'}$, die beiden haben $W$ gemeinsam, also $c_U\sim_Wc_{U'}$. (TB) $\Rightarrow$ (SY): Sei $c_1\sim_Wc\sim_UK$. Dann ist $c=c_U$, und die $\sigma_W$-Linie von $c$ besteht aus den $q-1$ Kreisen $c_{U'}$ und einem weiteren Kreis $d$. Die $c_{U'}$ überdecken die $q-1$ zu $W$ nicht parallelen Punkte von $K$, also trifft $d$ den Kreis $K$ nicht. Der Kreis $c_1$ ist ein $c_{U'}$ mit $U'\ne U$ (ein gemeinsamer Punkt, und $c_1\sim_{U'}K$) oder $d$ (keiner). $\square$
 
-In der Ebene über $Z_W$ ist $K$ mit dem Fernpunkt $V$ ein $q$-Bogen. (TB) sagt, dass er einen Punkt $R$ mit $q-1$ Tangenten hat, dass $R$ auf der Geraden der Klasse $\sigma_W$ liegt und dass diese Tangenten gerade die σ-Tangenten sind. Ein solcher Punkt ist eindeutig: Zwei Punkte mit je $q-1$ Tangenten gäben zwei Ovale $K\cup\{R\}$, $K\cup\{R'\}$, und durch $R'$ gingen mindestens $q-2$ Tangenten des ersten, gegen Qvist ($q\ge5$). Lemma Λ (Nr. 358) ist die über $K$ gemittelte, notwendige Fassung.
+In der Ebene über $Z_W$ ist $K$ mit dem Fernpunkt $V$ ein $q$-Bogen. (TB) sagt, dass er einen Punkt $R$ mit $q-1$ Tangenten hat, dass $R$ auf der Geraden der Klasse $\sigma_W$ liegt und dass diese Tangenten gerade die σ-Tangenten sind. Die Ebene über $Z_W$ gibt es mit einer Ergänzung oder nach Bruck. Für ungerades $q\ge5$ ist ein solcher Punkt eindeutig: Ein Punkt mit $q-1$ Tangenten liegt auf einer der beiden Zusatzgeraden durch $V$ (sonst läge er mit $V$ und einem Punkt von $K$ auf einem Erzeuger), und $K\cup\{V,R\}$ ist ein Oval. Durch einen zweiten solchen Punkt $R'$ gingen mindestens $q-2>2$ Tangenten dieses Ovals, gegen Qvist. Bei $q=4$ gibt es zwei, passend zu den zwei Ergänzungen. Lemma Λ (Nr. 358) ist die über $K$ gemittelte, notwendige Fassung.
 
 **Lesart.** Der **flache Graph** $\mathfrak G(N)$ hat die $2q^2$ Paare (Punkt, Klasse) als Ecken und die flachen Paare an nicht parallelen Punkten als Kanten. Ob $((P,\kappa),(P',\kappa'))$ flach ist, entscheidet die Abwesenheit eines Tripels $(c,c_1,c_2)$ mit den Schnittzahlen $(1,1,2)$: $c_1$ auf der κ-Linie von $c$ an $P$, $c_2$ auf der κ′-Linie von $c$ an $P'$. In einer ergänzbaren Fastebene ist $\mathfrak G$ der vollständige $q$-partite Graph auf den $q^2$ ω-Ecken und sonst leer. Eine nicht ergänzbare Fastebene ungerader Ordnung hat nach Steinke 2000 lauter nicht desarguessche Ableitungen, und nach SY′ hat ihr flacher Graph keine volle Auswahl. Das ist prüfbar, sobald jemand einen Kandidaten hat, mit $O(q^7)$ Vergleichen.
 
@@ -151,7 +153,7 @@ Satz K lebt von (F2) und (F3): Parität plus Mittelwert legen die Berührzahlen 
 
 $$z_p(A,B)\equiv\lvert A\cap B\setminus g\rvert\pmod2,\qquad\sum_{B\ne A}z_p(A,B)=2(q-1)(2q-3).$$
 
-In der Laguerre-Ebene steht rechts $q(q-1)$ bei $q(q-1)$ Kreisen $B$ mit ungeradem $z$, also $z\in\{0,1\}$ (Regel 3). In der Fastebene stehen $(q-1)^2$ Kreise mit ungeradem $z$ gegen die Summe $2(q-1)(2q-3)$, es bleibt ein Überschuss von $(q-1)(3q-5)$, und nichts legt seine Verteilung fest. In der miquelschen Fastebene ist $z=q-1$ für ω-gleiche $B$, $z=2$ für berührende $B$ und $z\in\{1,3\}$ für verbundene $B$ ($q=7,11$; gerechnet). Der Überschuss **ist** die Information „welche der zwei Klassen ist die ω-Klasse“. Bei Stärke 4 mit $q+2$ Spalten hat der Zweierschnitt Defizienz 1 und keine Wahl, deshalb trägt dort die Zählung. Bei Stärke 5 ist jede Zählung in einer Fastebene so lange unbestimmt, bis die $q^2$ Bits gesetzt sind. Das ist die Stelle, an der (E) sitzt, und Satz SY sagt, dass dort **nur** diese Bits sitzen.
+In der Laguerre-Ebene steht rechts $q(q-1)$ bei $q(q-1)$ Kreisen $B$ mit ungeradem $z$, also $z\in\{0,1\}$ (Regel 3). In der Fastebene stehen $(q-1)^2$ Kreise mit ungeradem $z$ gegen die Summe $2(q-1)(2q-3)$, es bleibt ein Überschuss von $(q-1)(3q-5)$, und nichts legt seine Verteilung fest. In der miquelschen Fastebene ist $z=q-1$ für ω-gleiche $B$. Für berührende $B$ ist $z=2$ bei $q=7,11$ und $z\in\{0,4\}$ bei $q=5,13$ (nach der Gegenlese allgemein 2 für $q\equiv3$, $\{0,4\}$ für $q\equiv1\pmod4$). Für verbundene $B$ ist $z\in\{1,3\}$ bei $q=5,7,11$ und $z\in\{1,3,5\}$ bei $q=13$ (gerechnet). Der Überschuss **ist** die Information „welche der zwei Klassen ist die ω-Klasse“. Bei Stärke 4 mit $q+2$ Spalten hat der Zweierschnitt Defizienz 1 und keine Wahl, deshalb trägt dort die Zählung. Bei Stärke 5 ist jede Zählung in einer Fastebene so lange unbestimmt, bis die $q^2$ Bits gesetzt sind. Das ist die Stelle, an der (E) sitzt, und Satz SY sagt, dass dort **nur** diese Bits sitzen.
 
 #### 6.3 Extremalgraph (Negativ N3)
 
@@ -192,6 +194,7 @@ Allen dreien fehlt dieselbe Zutat: eine Aussage, die Tangenten **sammelt**. Die 
 cd scripts/fernziel/staerke5_dreieck
 sha256sum -c SHA256SUMS
 ./run_all.sh | diff -u output.txt -
+gegenlese/run.sh | diff -u gegenlese/output.txt -     # Exit-Code 1 von ref.py ist erwartet, siehe unten
 ```
 
 - [`fastebene.py`](../../scripts/fernziel/staerke5_dreieck/fastebene.py): Fastebenen als Wortlisten; Linien und Klassen durch Suche (Cliquen, exakte Überdeckung), (FL), (SY), alle Klassenwahlen, Ergänzungen durch Färbung des Zweipunkt-Graphen; miquelsche Fastebene; reduzierte lateinische Würfel.
@@ -204,6 +207,8 @@ sha256sum -c SHA256SUMS
   - Teil F: $z_p(A,B)$ in der miquelschen Fastebene, $q=5,7,11$.
 
 Lauf STAERKE5-DREIECK, 22.12.2026. Ziel: $OA(q^5;5,q+2,q)$, hier Prüfung von Lemmata an Modellen, kein Suchlauf. Deterministisch, kein Seed. Python 3.13.18, Intel Xeon 2,10 GHz, 4 Kerne, ein Thread. Laufzeit 5 s. Keine Moves, kein Bestwert. Belegart: Rechnung für die Modelle und das LP; Handbeweis ohne fremde Gegenlese (C) für Lemma PR, U, M, Satz SY, SY′, (TB).
+
+**Gegenlese bisher.** Ein frischer Agent derselben Modellfamilie hat §1 bis §4, §6.1 und §6.2 Schritt für Schritt gelesen und mit einem eigenen Programm geprüft, ohne `check.py`, `fastebene.py`, `momente.py` zu lesen ([`gegenlese/ref.py`](../../scripts/fernziel/staerke5_dreieck/gegenlese/ref.py), [Ausgabe](../../scripts/fernziel/staerke5_dreieck/gegenlese/output.txt), 3 s). Urteil: kein Fehler gefunden; Lemma PR, U, M, Satz SY (beide Teile, alle vier Schritte), SY′ und (SY) ⇔ (TB) tragen. Eingearbeitet sind seine drei Befunde: der Fall (ω, Büschel) in Lemma PR war nur durch Rollentausch begründet, der die transponierte Zählung gibt, jetzt direkt bewiesen; die Eindeutigkeit des Vollpunkts braucht ungerades $q$ (bei $q=4$ gibt es zwei); die Werte von $z$ in §6.2 hängen von $q$ modulo 4 ab. Sein Programm: 74 Prüfungen bestanden, 2 als FAIL gemeldet, Exit-Code 1. Die zwei sind seine eigenen Zusatzprüfungen der $z$-Werte bei $q=5$ und $q=13$, also der Aussage, die hier jetzt berichtigt ist. Sie bleiben im Programm unverändert stehen. Es prüft zusätzlich (SY) ⇔ (TB) an allen 512 Klassenwahlen von $[3]^3$ und allen 65 536 des ergänzbaren Würfels der Ordnung 4, Lemma M für alle 294 kubischen $F$ bei $q=7$, und dass in der miquelschen Fastebene ($q=5,7$) zu jedem Paar (Kreis, Punkt außerhalb) genau eine Linie $q-1$ Tangenten trägt, eine ω-Linie. Nicht geprüft hat er F1 bis F3, Lemma V, Lemma Z2, Bruck, §5, §6.3 bis §6.5 und das LP. Das ist eigenfamiliär und ersetzt keine Gegenlese durch Dot, Astra oder Gemini.
 
 **Was die Rechnungen nicht prüfen.** Satz SY (b) ist nur an Objekten geprüft, an denen eine Ergänzung existiert oder schon die Klassen fehlen. Die Richtung „(SY) gibt eine Ergänzung“ steht allein auf dem Handbeweis. Der Abgleich bei $q=4$ stimmt mit der [Literaturwache](GDR_LITERATURWACHE_ERGAENZBARKEIT_E.pdf) überein (64 reduzierte Würfel, einer ergänzbar; Ableitungsprofile 16 V, 8 V + 8 C, 16 C mit 1, 42, 21 Würfeln).
 
@@ -236,3 +241,36 @@ Alles hier ist an ergänzbaren Fastebenen geeicht. Ein einziges nicht ergänzbar
 ## Credit
 
 Synchronisation der zwei Zusatzklassen längs Dreierzyklen, „(E) nur für ein Dreieck“, Extremalgraph: Vorschläge von Dot ([Gegenlese](STAERKE5_GEGENLESE_DOT.md), Teil 2). Warnung vor Paar-Momenten und lokaler Bogen-Zählung, $q=4$-Tabelle: Literaturwache (GDR). Laguerre-Fastebenen: Steinke. Satz K′, Lemma NC, Satz S5, Lemma Λ: Fable (Nr. 358). Lemma PR, U, M, Satz SY, SY′, (TB), die Negativbefunde und die Rechnungen hier: Fable.
+
+## HANDOVER
+
+~~~
+branch: claude/kind-tesla-qlvdw0 (von main 842d66b)
+commit: siehe PR
+target: OA(q^5; 5, q+2, q), q ungerade; ergaenzbares Dreieck N(X,Y), N(X,W), N(Y,W)
+ergebnis: Ziel nicht erreicht. Kein ergaenzbares Dreieck erzwungen, (E) nicht umgangen. Satz SY: (E) <=> Klassenwahl mit
+  Dreierketten-Bedingung; q ungerade >= 5: "flach" genuegt, Ergaenzung eindeutig (Lemma U, PR). Lemma M (exakte Gleichung
+  fuer Lambda_b). Negativ: Momentgleichungen erzwingen keine Konzentration (LP), keine Starrheit bei Defizienz 2,
+  Mantel braucht ueber die Haelfte, q = 4 scheitert schon an den Klassen, Weg der Laenge 2 nicht ausschliessbar.
+live_record: keiner
+run_log (letzte 3, unveraendert): LIT-SATZ-K-DOT | LIT-SATZ-K-DOT-2 | LIT-E-GDR
+gate_status: verifiers SHA 3/3, test_verifiers 23/23, git diff main -- verifiers/ leer, Repro-SHA 8/8, kein CA-Kandidat
+files: 10 neu (1 Bericht, 9 unter scripts/fernziel/staerke5_dreieck/) / 1 geaendert (docs/ANSAETZE.md, Zeile STAERKE5) / geschuetzte Pfade leer
+deviations: THEOREMS, RUN_LOG, STATUS, FERNZIEL laut Auftrag nicht geaendert (weicht von AGENTS.md §2 ab);
+  Sitzungsbranch statt eigenem Branchnamen; kein Suchlauf; Budget 5 s + 3 s Erstlauf, gleiche Zeit Repro, keine Rechnung ueber 1 h;
+  gegenlese/ref.py endet mit Exit-Code 1 (2 Zusatzpruefungen ausserhalb der Behauptung, unveraendert belassen);
+  Weg "direkt (E) fuer q >= 11" nur umformuliert, nicht angegriffen; (3,3,4)-Tripel ueber Viererschnitt nicht ausgefuehrt
+unverified: Lemma PR, U, M, Satz SY, Folgerung SY', (TB), Mantel-Folgerung, Negativ N2, N5 (Handbeweis C, nur eigenfamiliaer
+  gegengelesen); alles haengt an Nr. 357, 358 (B); Satz SY (b) rechnerisch nur an ergaenzbaren Objekten und an q = 4
+  (dort fehlen schon Klassen); Folgerung SY' benutzt Bruck 1963 (Gedaechtnis); N1 sind Verteilungen, keine Geometrien;
+  RS-Flachheit bei Defizienz 3 (Teil 2, Handrechnung, nicht gerechnet); Neuheit nicht geprueft
+repro: cd scripts/fernziel/staerke5_dreieck && sha256sum -c SHA256SUMS && ./run_all.sh | diff -u output.txt - && gegenlese/run.sh | diff -u gegenlese/output.txt -
+sha256 (output.txt): 3ac20c56974ff5508cbed2c4bcedbb79241430bdd68e74042b2dc2b46ad5503e
+decision_question: Was zuerst?
+  Option A (Gegenlese Satz SY, Lemma U, PR, M durch Dot): bei Bestand "(E) <=> flache Auswahl im Graphen auf 2 q^2 Ecken,
+    Ergaenzung eindeutig"; keine Formel fuer CAN, kein Tabellenwert betroffen (nicht abgerufen).
+  Option B ((3,3,4)-Tripel ueber einem Viererschnitt zaehlen, Teil 2 Punkt 2): einzige offene Kopplung ueber alle drei D;
+    Vorhersage keine; bei Erfolg (K1) oder (K3) und damit CAN(5, q+2, q) >= q^5 + 1 fuer ungerades q >= 15.
+  Option C (Testobjekt suchen: nicht RS-artiges OA(q^4; 4, q+1, q) oder nicht ergaenzbare Fastebene ungerader Ordnung):
+    kein bekannter Einstieg unter q = 25.
+~~~
