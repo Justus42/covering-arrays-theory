@@ -1,0 +1,18 @@
+p=7 k=4 pencils=13 representatives=4
+line_orbits=576 masks=444
+processed=4 pairs=82 nodes=82 solutions=82 weighted=240
+p=7 k=5 pencils=56 representatives=6
+line_orbits=576 masks=444
+processed=6 pairs=26 nodes=36 solutions=10 weighted=60
+p=11 k=8 pencils=72720 representatives=333
+line_orbits=972400 masks=65520
+processed=333 pairs=284674 nodes=284910 solutions=36 weighted=2520
+p=11 k=7 pencils=27024 representatives=162
+line_orbits=972400 masks=65520
+processed=162 pairs=495533 nodes=495844 solutions=52 weighted=2520
+p=7 k=4 affine=30 remaining=210
+p=7 k=5 affine=60 remaining=0
+p=11 k=8 affine=2520 remaining=0
+p=11 k=7 affine=2520 remaining=0
+p=7 example k=4 a=3 b=5 slopes=[0, 1]
+p=11 example k=6 a=2 b=6 slopes=[0, 1, 7, 8]
