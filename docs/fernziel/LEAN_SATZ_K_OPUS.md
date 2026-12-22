@@ -27,7 +27,7 @@
   - Die Schritte 3 und 5 brauchen nur **Ungleichungen** zwischen den Momenten. Die Gleichheit folgt dann aus der Kette (§3).
   - Statt V(c) („genau ein“ gemeinsamer Berührer dreier Tangenten) genügt „höchstens einer“, und das folgt direkt aus F3.
   - **Qvist und die zweite Hälfte von T(b) werden nicht gebraucht.**
-- **CI:** vier Pakete, je ein Commit, je ein Lauf. Stand der Läufe in §4.
+- **CI:** vier Pakete, je ein Commit, je ein Lauf, **alle vier grün** (§4).
 - **Zusatz erledigt:** `lean.yml` hat die Auslöser `pull_request` und `push` (auf main). `workflow_dispatch` mit `negative_control` und `fresh` ist unverändert, Gates und Shard-Logik ebenso (§5).
 - **Regeln:**
   - THEOREMS, RUN_LOG, STATUS und FERNZIEL sind unverändert.
@@ -153,12 +153,12 @@ Die Werte aus Schritt 1 machen daraus `4 C(q,3) ≤ C(q,2)(q−1)`, also `q ≤ 
 
 **Läufe** (Workflow `lean.yml`, Auslöser `pull_request`, je Paket ein Push):
 
-| Paket | Commit | Lauf | Ergebnis |
+| Paket | Commit | Lauf | Ergebnis (Wanduhr mit Warteschlange) |
 |---|---|---|---|
-| 1 | `e34b936` | 51146459415 | läuft (Nachtrag folgt) |
-| 2 | `2496cdd` | 51149036219 | läuft (Nachtrag folgt) |
-| 3 | `fc02036` | 51151931190 | läuft (Nachtrag folgt) |
-| 4 | `950a2bd` | 51152265499 | läuft (Nachtrag folgt) |
+| 1 | `e34b936` | 51146459415 | grün (40 min, `final (laguerre-arcs)` 2 min) |
+| 2 | `2496cdd` | 51149036219 | grün (35 min) |
+| 3 | `fc02036` | 51151931190 | grün (27 min) |
+| 4 | `950a2bd` | 51152265499 | grün (28 min); maßgeblich |
 
 **Axiome** (`Checks.lean`, maßgeblicher Lauf, identisch im lokalen Lauf):
 
@@ -175,7 +175,10 @@ Die Werte aus Schritt 1 machen daraus `4 C(q,3) ≤ C(q,2)(q−1)`, also `q ≤ 
 **Build-Logs (RULES §7):**
 
 - Lauf 1 (lokal, sauberer Neubau des Projekts, Mathlib aus `cache.mathlib.org`, Commit `950a2bd`): `versuche/lean-satz-k-lauf1-build.txt.gz`, SHA-256 `832646744c6f6c1a7ff661e9e62a0aafb4ee0b3420840df359cd03ce86410c17`. Enthält `lake build -v`, die Axiomlisten, `compare_statements.py` mit Selbsttest und die Suche nach `sorry`/`native_decide` außerhalb von `Challenge.lean` (keine Treffer).
-- Lauf 2 (CI, maßgeblich): `build.txt` des Abschlussjobs von Lauf 51152265499, Nachtrag folgt.
+- Lauf 2 (CI, maßgeblich, Lauf 51152265499 auf `950a2bd`, Job `final (laguerre-arcs)`):
+  - `versuche/lean-satz-k-lauf2-build.txt.gz`: das `build.txt` des Jobs (`lake build --no-build` nach dem Bauen, 13 Zeilen mit Axiomlisten), SHA-256 der Datei `6312fa00743d7ff1af095fcead115d1de24d5cb01c768b990b38750d8830ef7c`; ausgepackt SHA-256 `00760ca67d5118f58a7a9ab3f06aa1a95d7bc077edaa1fa71a370c822ac8b5e6`, wie im Joblog ausgegeben.
+  - `versuche/lean-satz-k-lauf2-job.txt.gz`: das ganze Joblog (Quellregeln, `compare_statements.py` mit Selbsttest, Bau mit allen Meldungen, Axiom- und sorry-Gate, `check-replay`), SHA-256 `36350058e37d3cf444af77f6bbd06c98d9e61115601e7e2883c5ec0c008fe0ef`.
+  - Das Artefakt `build-txt-laguerre-arcs` (ID 17589323110) war aus dieser Umgebung nicht ladbar (Blob-Host gesperrt); `build.txt` stammt aus der base64-Kopie im Joblog.
 
 ## 5. Workflow-Zusatz
 
@@ -231,14 +234,14 @@ ergebnis: Sanity q = 3 bewiesen (Voraussetzungen erfüllbar, no_oa_four für q =
 ergebnis: Schritte 3/5 nur mit Momentungleichungen; V(c) -> "höchstens einer" aus F3; Qvist entfällt
 live_record: kein Palomar-Eintrag (nichts eingereicht; laguerre-arcs kein Registry-Eintrag)
 run_log_last3: (unverändert, Auftrag) 2026-12-22 T4-X-EBENE | 2026-12-22 GEGENLESE-SATZ-K | 2026-12-22 LEAN-CI-AUFTEILUNG
-gate_status: lokal grün (Build, Axiome, Statement-Vergleich, Selbsttest); CI-Läufe siehe §4
+gate_status: CI grün in allen vier Paketläufen (51146459415, 51149036219, 51151931190, 51152265499); Axiom- und sorry-Gate grün
 files: combinatorics-lean neu laguerre-arcs/ (12 Lean-Module, Challenge/Solution/Additional/Checks, tools/, README, formalization.yaml)
 files: combinatorics-lean geändert README.md, .github/workflows/lean.yml (Auslöser), .github/lean-shards.json (Eintrag)
-files: covering-arrays-theory neu docs/fernziel/LEAN_SATZ_K_OPUS.md, versuche/lean-satz-k-lauf*-build.txt.gz; geschützte Pfade: leer
+files: covering-arrays-theory neu docs/fernziel/LEAN_SATZ_K_OPUS.md, versuche/lean-satz-k-lauf1-build.txt.gz, -lauf2-build.txt.gz, -lauf2-job.txt.gz; geschützte Pfade: leer
 deviations: V(a)/V(d) nur <=, V(b) nur >=, V(c) ersetzt, Qvist und T(b) Teil 2 nicht formalisiert (nicht nötig); Pencil in Oval.lean
 deviations: Folgerungen für q >= 7 (q = 5 nach K3 aus der Literatur, nicht Teil); Budget: eine Sitzung
 unverified: Entsprechung Challenge.lean <-> Satz K (Lesevergleich, keine Abnahme)
-repro: cd combinatorics-lean/laguerre-arcs && lake exe cache get && lake build && python3 tools/compare_statements.py --self-test
+repro: cd combinatorics-lean/laguerre-arcs && lake exe cache get && lake build && python3 tools/compare_statements.py --self-test (CI build.txt sha256 00760ca67d5118f58a7a9ab3f06aa1a95d7bc077edaa1fa71a370c822ac8b5e6)
 decision_question: THEOREMS Nr. 357 Belegart B -> Lean nach Abnahme und Merge von #14/#15?
 decision_question: Palomar-Eintrag für Satz K (laguerre-arcs) später: ja/nein, nach bush-excess?
 ```
