@@ -471,6 +471,16 @@ def sim_ec_np(W, n, ec, admissible, sols, k_conf):
     return steps
 
 
+def skey(e, n):
+    """Order of the depth-first search of the Lean checker `dfsS`: digit 0 first."""
+    return tuple(e // 9 ** j % 9 for j in range(n))
+
+
+def cand_list_s(X, s):
+    n = len(X[0])
+    return sorted((enc(c) for c in candidates(X, s)), key=lambda e: skey(e, n))
+
+
 def k6a():
     """K6.1: (7, 9^2, 6) -> (8, 9^3, 6) under the classification of 5-MOLS(9) (56 species)."""
     import time
@@ -490,7 +500,7 @@ def k6a():
         t0 = time.time()
         X, sha = words(cid, cl)
         X = sorted(X, key=enc)
-        L = cand_list(X, 2)
+        L = cand_list_s(X, 2)
         hit = {tuple((j, x[j]) for j in T) for x in X for T in trip7}
 
         def okP(P, hit=hit):
@@ -519,7 +529,7 @@ def k6a():
     return {
         "step": "k6a",
         "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
-                    "candidate lists ordered by (e % 81, e)",
+                    "candidate lists in the order of the depth-first search (digit 0 first)",
         "reps": reps,
         "cands": cands,
         "union": unions,

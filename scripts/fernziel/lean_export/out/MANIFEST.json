@@ -13,8 +13,8 @@
  },
  "k6a.json": {
   "command": "python3 scripts/fernziel/lean_export/export.py k6a",
-  "exporter_sha256": "7420755ccdc19d086fdc74953abfd6e7bea27b589b07a085dcc38ebaef8ecee6",
+  "exporter_sha256": "139595f9e778cea89c1e012f64b96bc8fb989aea926be864067bb14cadb89e49",
   "inputs": "data/mds_q9 (classes.json, codes/*.txt.gz)",
-  "sha256": "9d38fd1fa3d627aeab5111394493d1e5ef199c3c4f946817c28faac3e59715b1"
+  "sha256": "6111f012a1f6bfaba56f052e25f7f3c25f153aab82931fb9b5736d00aff492ef"
  }
 }
