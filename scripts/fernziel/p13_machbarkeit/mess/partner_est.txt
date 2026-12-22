@@ -1,0 +1,8 @@
+o=0: Knoten 2.451e+21 (SE 6e+19) Loesungen 0
+p=13 K=1 S=400 je o: Summe Knoten 2.451e+21 (SE 6e+19), Loesungen 0, Bueschel j=1..K: 0  Zeit je Knoten 897 us
+o=0: Knoten 2.387e+21 (SE 5.8e+19) Loesungen 2.43e+18
+p=13 K=1 S=400 je o: Summe Knoten 2.387e+21 (SE 5.8e+19), Loesungen 2.427e+18, Bueschel j=1..K: 0  Zeit je Knoten 930 us
+o=0: Knoten 2.108e+11 (SE 6e+09) Loesungen 1.54e+09
+p=11 K=1 S=400 je o: Summe Knoten 2.108e+11 (SE 6e+09), Loesungen 1.537e+09, Bueschel j=1..K: 0  Zeit je Knoten 29.4 us
+o=0: Knoten 2.108e+11 (SE 6e+09) Loesungen 1.54e+09
+p=11 K=1 S=400 je o: Summe Knoten 2.108e+11 (SE 6e+09), Loesungen 1.537e+09, Bueschel j=1..K: 0  Zeit je Knoten 33.8 us

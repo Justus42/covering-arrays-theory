@@ -1,0 +1,352 @@
+# netz13 est 13 6 2000 3 <o> --detail, 2026-12-21T21:52:02Z
+o=0: Knoten 1.103e+20 (SE 1.5e+19) Loesungen 0
+D o=0 Bueschel 1 2.809e+04 1.283e+08 1.108e+11 1.801e+13 5.487e+14 | Arbeit 1.968e+23 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.81e+04 3:1.28e+08 4:1.11e+11 5:1.8e+13 6:1.1e+15 7:8.71e+16 8:4.07e+18 9:4.59e+19 10:6.03e+19
+p=13 K=6 S=2000 je o: Summe Knoten 1.103e+20 (SE 1.5e+19), Loesungen 0, Bueschel j=1..K: 1 2.81e+04 1.28e+08 1.11e+11 1.8e+13 5.49e+14  Zeit je Knoten 2.95e+03 us
+o=1: Knoten 8.828e+19 (SE 1.3e+19) Loesungen 0
+D o=1 Bueschel 1 2.794e+04 1.292e+08 1.132e+11 1.786e+13 4.397e+14 | Arbeit 1.519e+23 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.79e+04 3:1.29e+08 4:1.13e+11 5:1.79e+13 6:8.79e+14 7:6.92e+16 8:3.15e+18 9:3.41e+19 10:5.09e+19
+p=13 K=6 S=2000 je o: Summe Knoten 8.828e+19 (SE 1.3e+19), Loesungen 0, Bueschel j=1..K: 1 2.79e+04 1.29e+08 1.13e+11 1.79e+13 4.4e+14  Zeit je Knoten 2.66e+03 us
+o=2: Knoten 7.712e+19 (SE 9.9e+18) Loesungen 0
+D o=2 Bueschel 1 2.754e+04 1.208e+08 1.021e+11 1.572e+13 4.344e+14 | Arbeit 1.363e+23 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.75e+04 3:1.21e+08 4:1.02e+11 5:1.57e+13 6:8.69e+14 7:6.74e+16 8:3.01e+18 9:3.33e+19 10:4.07e+19
+p=13 K=6 S=2000 je o: Summe Knoten 7.712e+19 (SE 9.9e+18), Loesungen 0, Bueschel j=1..K: 1 2.75e+04 1.21e+08 1.02e+11 1.57e+13 4.34e+14  Zeit je Knoten 2.57e+03 us
+o=3: Knoten 7.067e+19 (SE 9.4e+18) Loesungen 0
+D o=3 Bueschel 1 2.738e+04 1.212e+08 1.021e+11 1.543e+13 4.232e+14 | Arbeit 1.25e+23 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.74e+04 3:1.21e+08 4:1.02e+11 5:1.54e+13 6:8.46e+14 7:6.48e+16 8:2.88e+18 9:3.03e+19 10:3.74e+19
+p=13 K=6 S=2000 je o: Summe Knoten 7.067e+19 (SE 9.4e+18), Loesungen 0, Bueschel j=1..K: 1 2.74e+04 1.21e+08 1.02e+11 1.54e+13 4.23e+14  Zeit je Knoten 2.61e+03 us
+o=4: Knoten 5.586e+19 (SE 7.3e+18) Loesungen 0
+D o=4 Bueschel 1 2.727e+04 1.186e+08 1.005e+11 1.534e+13 3.556e+14 | Arbeit 9.985e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.73e+04 3:1.19e+08 4:1e+11 5:1.53e+13 6:7.11e+14 7:5.4e+16 8:2.37e+18 9:2.47e+19 10:2.87e+19
+p=13 K=6 S=2000 je o: Summe Knoten 5.586e+19 (SE 7.3e+18), Loesungen 0, Bueschel j=1..K: 1 2.73e+04 1.19e+08 1e+11 1.53e+13 3.56e+14  Zeit je Knoten 2.73e+03 us
+o=5: Knoten 7.142e+19 (SE 9.2e+18) Loesungen 0
+D o=5 Bueschel 1 2.697e+04 1.207e+08 1.023e+11 1.622e+13 4.609e+14 | Arbeit 1.234e+23 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.7e+04 3:1.21e+08 4:1.02e+11 5:1.62e+13 6:9.22e+14 7:6.9e+16 8:2.99e+18 9:3e+19 10:3.84e+19
+p=13 K=6 S=2000 je o: Summe Knoten 7.142e+19 (SE 9.2e+18), Loesungen 0, Bueschel j=1..K: 1 2.7e+04 1.21e+08 1.02e+11 1.62e+13 4.61e+14  Zeit je Knoten 2.38e+03 us
+o=7: Knoten 4.934e+19 (SE 6.3e+18) Loesungen 0
+D o=7 Bueschel 1 2.66e+04 1.145e+08 9.11e+10 1.388e+13 3.433e+14 | Arbeit 8.603e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.66e+04 3:1.15e+08 4:9.11e+10 5:1.39e+13 6:6.87e+14 7:5.04e+16 8:2.12e+18 9:2.16e+19 10:2.56e+19
+p=13 K=6 S=2000 je o: Summe Knoten 4.934e+19 (SE 6.3e+18), Loesungen 0, Bueschel j=1..K: 1 2.66e+04 1.15e+08 9.11e+10 1.39e+13 3.43e+14  Zeit je Knoten 2.44e+03 us
+o=8: Knoten 4.917e+19 (SE 6.8e+18) Loesungen 0
+D o=8 Bueschel 1 2.648e+04 1.112e+08 8.924e+10 1.395e+13 3.401e+14 | Arbeit 8.499e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.65e+04 3:1.11e+08 4:8.92e+10 5:1.39e+13 6:6.8e+14 7:4.96e+16 8:2.11e+18 9:2.14e+19 10:2.56e+19
+p=13 K=6 S=2000 je o: Summe Knoten 4.917e+19 (SE 6.8e+18), Loesungen 0, Bueschel j=1..K: 1 2.65e+04 1.11e+08 8.92e+10 1.39e+13 3.4e+14  Zeit je Knoten 2.22e+03 us
+o=11: Knoten 3.8e+19 (SE 5.4e+18) Loesungen 0
+D o=11 Bueschel 1 2.619e+04 1.077e+08 8.525e+10 1.244e+13 3.046e+14 | Arbeit 6.805e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.62e+04 3:1.08e+08 4:8.52e+10 5:1.24e+13 6:6.09e+14 7:4.42e+16 8:1.82e+18 9:1.78e+19 10:1.83e+19
+p=13 K=6 S=2000 je o: Summe Knoten 3.8e+19 (SE 5.4e+18), Loesungen 0, Bueschel j=1..K: 1 2.62e+04 1.08e+08 8.52e+10 1.24e+13 3.05e+14  Zeit je Knoten 2.82e+03 us
+o=13: Knoten 3.318e+19 (SE 5.1e+18) Loesungen 0
+D o=13 Bueschel 1 2.595e+04 1.071e+08 8.322e+10 1.166e+13 2.817e+14 | Arbeit 6.006e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.6e+04 3:1.07e+08 4:8.32e+10 5:1.17e+13 6:5.63e+14 7:4.02e+16 8:1.68e+18 9:1.6e+19 10:1.54e+19
+p=13 K=6 S=2000 je o: Summe Knoten 3.318e+19 (SE 5.1e+18), Loesungen 0, Bueschel j=1..K: 1 2.6e+04 1.07e+08 8.32e+10 1.17e+13 2.82e+14  Zeit je Knoten 2.68e+03 us
+o=16: Knoten 3.682e+19 (SE 4e+18) Loesungen 0
+D o=16 Bueschel 1 2.573e+04 1.062e+08 8.517e+10 1.301e+13 3.071e+14 | Arbeit 6.461e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.57e+04 3:1.06e+08 4:8.52e+10 5:1.3e+13 6:6.14e+14 7:4.37e+16 8:1.79e+18 9:1.69e+19 10:1.81e+19
+p=13 K=6 S=2000 je o: Summe Knoten 3.682e+19 (SE 4e+18), Loesungen 0, Bueschel j=1..K: 1 2.57e+04 1.06e+08 8.52e+10 1.3e+13 3.07e+14  Zeit je Knoten 2.49e+03 us
+o=17: Knoten 3.452e+19 (SE 5.2e+18) Loesungen 0
+D o=17 Bueschel 1 2.513e+04 1.014e+08 8.372e+10 1.215e+13 2.863e+14 | Arbeit 6e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.51e+04 3:1.01e+08 4:8.37e+10 5:1.21e+13 6:5.73e+14 7:4.05e+16 8:1.66e+18 9:1.58e+19 10:1.7e+19
+p=13 K=6 S=2000 je o: Summe Knoten 3.452e+19 (SE 5.2e+18), Loesungen 0, Bueschel j=1..K: 1 2.51e+04 1.01e+08 8.37e+10 1.21e+13 2.86e+14  Zeit je Knoten 2.59e+03 us
+o=20: Knoten 3.62e+19 (SE 4.6e+18) Loesungen 0
+D o=20 Bueschel 1 2.545e+04 1.057e+08 8.598e+10 1.3e+13 3.451e+14 | Arbeit 6.522e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.54e+04 3:1.06e+08 4:8.6e+10 5:1.3e+13 6:6.9e+14 7:4.79e+16 8:1.93e+18 9:1.83e+19 10:1.6e+19
+p=13 K=6 S=2000 je o: Summe Knoten 3.62e+19 (SE 4.6e+18), Loesungen 0, Bueschel j=1..K: 1 2.54e+04 1.06e+08 8.6e+10 1.3e+13 3.45e+14  Zeit je Knoten 2.44e+03 us
+o=21: Knoten 2.29e+19 (SE 3e+18) Loesungen 0
+D o=21 Bueschel 1 2.498e+04 9.906e+07 7.411e+10 1.047e+13 2.259e+14 | Arbeit 3.989e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.5e+04 3:9.91e+07 4:7.41e+10 5:1.05e+13 6:4.52e+14 7:3.07e+16 8:1.2e+18 9:1.09e+19 10:1.08e+19
+p=13 K=6 S=2000 je o: Summe Knoten 2.29e+19 (SE 3e+18), Loesungen 0, Bueschel j=1..K: 1 2.5e+04 9.91e+07 7.41e+10 1.05e+13 2.26e+14  Zeit je Knoten 2.37e+03 us
+o=23: Knoten 2.308e+19 (SE 3e+18) Loesungen 0
+D o=23 Bueschel 1 2.402e+04 9.337e+07 6.726e+10 9.59e+12 2.499e+14 | Arbeit 4.087e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.4e+04 3:9.34e+07 4:6.73e+10 5:9.59e+12 6:5e+14 7:3.33e+16 8:1.29e+18 9:1.16e+19 10:1.02e+19
+p=13 K=6 S=2000 je o: Summe Knoten 2.308e+19 (SE 3e+18), Loesungen 0, Bueschel j=1..K: 1 2.4e+04 9.34e+07 6.73e+10 9.59e+12 2.5e+14  Zeit je Knoten 2.2e+03 us
+o=24: Knoten 2.531e+19 (SE 3.3e+18) Loesungen 0
+D o=24 Bueschel 1 2.41e+04 9.295e+07 6.866e+10 9.575e+12 2.874e+14 | Arbeit 4.514e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.41e+04 3:9.29e+07 4:6.87e+10 5:9.57e+12 6:5.75e+14 7:3.83e+16 8:1.47e+18 9:1.3e+19 10:1.08e+19
+p=13 K=6 S=2000 je o: Summe Knoten 2.531e+19 (SE 3.3e+18), Loesungen 0, Bueschel j=1..K: 1 2.41e+04 9.29e+07 6.87e+10 9.57e+12 2.87e+14  Zeit je Knoten 2.45e+03 us
+o=31: Knoten 1.779e+19 (SE 2.7e+18) Loesungen 0
+D o=31 Bueschel 1 2.426e+04 9.343e+07 6.694e+10 8.77e+12 2.223e+14 | Arbeit 3.173e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.43e+04 3:9.34e+07 4:6.69e+10 5:8.77e+12 6:4.45e+14 7:2.91e+16 8:1.08e+18 9:9.21e+18 10:7.46e+18
+p=13 K=6 S=2000 je o: Summe Knoten 1.779e+19 (SE 2.7e+18), Loesungen 0, Bueschel j=1..K: 1 2.43e+04 9.34e+07 6.69e+10 8.77e+12 2.22e+14  Zeit je Knoten 1.99e+03 us
+o=34: Knoten 1.186e+19 (SE 1.4e+18) Loesungen 0
+D o=34 Bueschel 1 2.395e+04 9.249e+07 6.678e+10 8.737e+12 1.514e+14 | Arbeit 2.126e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.39e+04 3:9.25e+07 4:6.68e+10 5:8.74e+12 6:3.03e+14 7:1.97e+16 8:7.33e+17 9:6.26e+18 10:4.85e+18
+p=13 K=6 S=2000 je o: Summe Knoten 1.186e+19 (SE 1.4e+18), Loesungen 0, Bueschel j=1..K: 1 2.39e+04 9.25e+07 6.68e+10 8.74e+12 1.51e+14  Zeit je Knoten 1.9e+03 us
+o=44: Knoten 1.208e+19 (SE 1.6e+18) Loesungen 0
+D o=44 Bueschel 1 2.333e+04 8.702e+07 6.134e+10 7.623e+12 1.745e+14 | Arbeit 2.225e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.33e+04 3:8.7e+07 4:6.13e+10 5:7.62e+12 6:3.49e+14 7:2.24e+16 8:8.12e+17 9:6.7e+18 10:4.55e+18
+p=13 K=6 S=2000 je o: Summe Knoten 1.208e+19 (SE 1.6e+18), Loesungen 0, Bueschel j=1..K: 1 2.33e+04 8.7e+07 6.13e+10 7.62e+12 1.75e+14  Zeit je Knoten 2.79e+03 us
+o=46: Knoten 8.401e+18 (SE 1.3e+18) Loesungen 0
+D o=46 Bueschel 1 2.295e+04 8.407e+07 5.814e+10 7.067e+12 1.29e+14 | Arbeit 1.518e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.29e+04 3:8.41e+07 4:5.81e+10 5:7.07e+12 6:2.58e+14 7:1.63e+16 8:5.73e+17 9:4.63e+18 10:3.18e+18
+p=13 K=6 S=2000 je o: Summe Knoten 8.401e+18 (SE 1.3e+18), Loesungen 0, Bueschel j=1..K: 1 2.29e+04 8.41e+07 5.81e+10 7.07e+12 1.29e+14  Zeit je Knoten 2.05e+03 us
+o=49: Knoten 1.086e+19 (SE 1.6e+18) Loesungen 0
+D o=49 Bueschel 1 2.274e+04 8.378e+07 5.797e+10 8.059e+12 1.832e+14 | Arbeit 1.99e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.27e+04 3:8.38e+07 4:5.8e+10 5:8.06e+12 6:3.66e+14 7:2.26e+16 8:7.97e+17 9:6.16e+18 10:3.88e+18
+p=13 K=6 S=2000 je o: Summe Knoten 1.086e+19 (SE 1.6e+18), Loesungen 0, Bueschel j=1..K: 1 2.27e+04 8.38e+07 5.8e+10 8.06e+12 1.83e+14  Zeit je Knoten 2.42e+03 us
+o=52: Knoten 1.139e+19 (SE 1.6e+18) Loesungen 0
+D o=52 Bueschel 1 2.359e+04 8.78e+07 6.07e+10 8.101e+12 1.897e+14 | Arbeit 2.057e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.36e+04 3:8.78e+07 4:6.07e+10 5:8.1e+12 6:3.79e+14 7:2.33e+16 8:8.11e+17 9:6.34e+18 10:4.22e+18
+p=13 K=6 S=2000 je o: Summe Knoten 1.139e+19 (SE 1.6e+18), Loesungen 0, Bueschel j=1..K: 1 2.36e+04 8.78e+07 6.07e+10 8.1e+12 1.9e+14  Zeit je Knoten 2.19e+03 us
+o=57: Knoten 5.711e+18 (SE 7.3e+17) Loesungen 0
+D o=57 Bueschel 1 2.242e+04 8.003e+07 5.279e+10 6.244e+12 1.091e+14 | Arbeit 1.07e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.24e+04 3:8e+07 4:5.28e+10 5:6.24e+12 6:2.18e+14 7:1.32e+16 8:4.55e+17 9:3.41e+18 10:1.84e+18
+p=13 K=6 S=2000 je o: Summe Knoten 5.711e+18 (SE 7.3e+17), Loesungen 0, Bueschel j=1..K: 1 2.24e+04 8e+07 5.28e+10 6.24e+12 1.09e+14  Zeit je Knoten 2.04e+03 us
+o=60: Knoten 8.256e+18 (SE 9e+17) Loesungen 0
+D o=60 Bueschel 1 2.198e+04 7.978e+07 5.432e+10 7.273e+12 1.638e+14 | Arbeit 1.541e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.2e+04 3:7.98e+07 4:5.43e+10 5:7.27e+12 6:3.28e+14 7:1.93e+16 8:6.53e+17 9:5.03e+18 10:2.56e+18
+p=13 K=6 S=2000 je o: Summe Knoten 8.256e+18 (SE 9e+17), Loesungen 0, Bueschel j=1..K: 1 2.2e+04 7.98e+07 5.43e+10 7.27e+12 1.64e+14  Zeit je Knoten 2.73e+03 us
+o=61: Knoten 5.954e+18 (SE 7.6e+17) Loesungen 0
+D o=61 Bueschel 1 2.162e+04 7.544e+07 5.08e+10 6.624e+12 1.258e+14 | Arbeit 1.075e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.16e+04 3:7.54e+07 4:5.08e+10 5:6.62e+12 6:2.52e+14 7:1.47e+16 8:4.87e+17 9:3.49e+18 10:1.97e+18
+p=13 K=6 S=2000 je o: Summe Knoten 5.954e+18 (SE 7.6e+17), Loesungen 0, Bueschel j=1..K: 1 2.16e+04 7.54e+07 5.08e+10 6.62e+12 1.26e+14  Zeit je Knoten 2.03e+03 us
+o=62: Knoten 5.684e+18 (SE 7.9e+17) Loesungen 0
+D o=62 Bueschel 1 2.153e+04 7.366e+07 4.939e+10 6.135e+12 1.372e+14 | Arbeit 1.058e+22 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.15e+04 3:7.37e+07 4:4.94e+10 5:6.13e+12 6:2.74e+14 7:1.58e+16 8:5.01e+17 9:3.51e+18 10:1.66e+18
+p=13 K=6 S=2000 je o: Summe Knoten 5.684e+18 (SE 7.9e+17), Loesungen 0, Bueschel j=1..K: 1 2.15e+04 7.37e+07 4.94e+10 6.13e+12 1.37e+14  Zeit je Knoten 1.7e+03 us
+o=63: Knoten 4.169e+18 (SE 5.1e+17) Loesungen 0
+D o=63 Bueschel 1 2.088e+04 7.055e+07 4.489e+10 5.506e+12 1.043e+14 | Arbeit 7.677e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.09e+04 3:7.05e+07 4:4.49e+10 5:5.51e+12 6:2.09e+14 7:1.18e+16 8:3.74e+17 9:2.56e+18 10:1.22e+18
+p=13 K=6 S=2000 je o: Summe Knoten 4.169e+18 (SE 5.1e+17), Loesungen 0, Bueschel j=1..K: 1 2.09e+04 7.05e+07 4.49e+10 5.51e+12 1.04e+14  Zeit je Knoten 1.92e+03 us
+o=64: Knoten 3.437e+18 (SE 4.4e+17) Loesungen 0
+D o=64 Bueschel 1 2.067e+04 6.702e+07 4.061e+10 4.749e+12 9.764e+13 | Arbeit 6.549e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.07e+04 3:6.7e+07 4:4.06e+10 5:4.75e+12 6:1.95e+14 7:1.07e+16 8:3.32e+17 9:2.28e+18 10:8.14e+17
+p=13 K=6 S=2000 je o: Summe Knoten 3.437e+18 (SE 4.4e+17), Loesungen 0, Bueschel j=1..K: 1 2.07e+04 6.7e+07 4.06e+10 4.75e+12 9.76e+13  Zeit je Knoten 1.74e+03 us
+o=65: Knoten 3.745e+18 (SE 5e+17) Loesungen 0
+D o=65 Bueschel 1 2.081e+04 6.965e+07 4.513e+10 5.439e+12 1.228e+14 | Arbeit 7.209e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.08e+04 3:6.97e+07 4:4.51e+10 5:5.44e+12 6:2.46e+14 7:1.32e+16 8:3.97e+17 9:2.51e+18 10:8.24e+17
+p=13 K=6 S=2000 je o: Summe Knoten 3.745e+18 (SE 5e+17), Loesungen 0, Bueschel j=1..K: 1 2.08e+04 6.97e+07 4.51e+10 5.44e+12 1.23e+14  Zeit je Knoten 1.98e+03 us
+o=66: Knoten 3.436e+18 (SE 4.6e+17) Loesungen 0
+D o=66 Bueschel 1 2.049e+04 6.695e+07 4.223e+10 5.273e+12 1.119e+14 | Arbeit 6.483e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.05e+04 3:6.7e+07 4:4.22e+10 5:5.27e+12 6:2.24e+14 7:1.2e+16 8:3.57e+17 9:2.3e+18 10:7.66e+17
+p=13 K=6 S=2000 je o: Summe Knoten 3.436e+18 (SE 4.6e+17), Loesungen 0, Bueschel j=1..K: 1 2.05e+04 6.7e+07 4.22e+10 5.27e+12 1.12e+14  Zeit je Knoten 1.76e+03 us
+o=67: Knoten 1.997e+18 (SE 2.9e+17) Loesungen 0
+D o=67 Bueschel 1 2.003e+04 6.349e+07 3.927e+10 4.179e+12 7.179e+13 | Arbeit 3.846e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:2e+04 3:6.35e+07 4:3.93e+10 5:4.18e+12 6:1.44e+14 7:7.56e+15 8:2.2e+17 9:1.4e+18 10:3.67e+17
+p=13 K=6 S=2000 je o: Summe Knoten 1.997e+18 (SE 2.9e+17), Loesungen 0, Bueschel j=1..K: 1 2e+04 6.35e+07 3.93e+10 4.18e+12 7.18e+13  Zeit je Knoten 1.79e+03 us
+o=70: Knoten 1.983e+18 (SE 3.1e+17) Loesungen 0
+D o=70 Bueschel 1 1.973e+04 6.142e+07 3.574e+10 3.885e+12 7.601e+13 | Arbeit 3.724e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.97e+04 3:6.14e+07 4:3.57e+10 5:3.89e+12 6:1.52e+14 7:7.81e+15 8:2.2e+17 9:1.34e+18 10:4.15e+17
+p=13 K=6 S=2000 je o: Summe Knoten 1.983e+18 (SE 3.1e+17), Loesungen 0, Bueschel j=1..K: 1 1.97e+04 6.14e+07 3.57e+10 3.89e+12 7.6e+13  Zeit je Knoten 1.72e+03 us
+o=71: Knoten 1.427e+18 (SE 1.8e+17) Loesungen 0
+D o=71 Bueschel 1 1.919e+04 6.052e+07 3.669e+10 3.918e+12 6.114e+13 | Arbeit 2.774e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.92e+04 3:6.05e+07 4:3.67e+10 5:3.92e+12 6:1.22e+14 7:6.2e+15 8:1.74e+17 9:1.03e+18 10:2.12e+17
+p=13 K=6 S=2000 je o: Summe Knoten 1.427e+18 (SE 1.8e+17), Loesungen 0, Bueschel j=1..K: 1 1.92e+04 6.05e+07 3.67e+10 3.92e+12 6.11e+13  Zeit je Knoten 1.39e+03 us
+o=72: Knoten 1.752e+18 (SE 2.2e+17) Loesungen 0
+D o=72 Bueschel 1 1.89e+04 5.865e+07 3.374e+10 3.969e+12 8.369e+13 | Arbeit 3.364e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.89e+04 3:5.87e+07 4:3.37e+10 5:3.97e+12 6:1.67e+14 7:8.2e+15 8:2.22e+17 9:1.27e+18 10:2.53e+17
+p=13 K=6 S=2000 je o: Summe Knoten 1.752e+18 (SE 2.2e+17), Loesungen 0, Bueschel j=1..K: 1 1.89e+04 5.87e+07 3.37e+10 3.97e+12 8.37e+13  Zeit je Knoten 1.33e+03 us
+o=73: Knoten 1.175e+18 (SE 1.5e+17) Loesungen 0
+D o=73 Bueschel 1 1.827e+04 5.284e+07 2.979e+10 3.247e+12 6.566e+13 | Arbeit 2.297e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.83e+04 3:5.28e+07 4:2.98e+10 5:3.25e+12 6:1.31e+14 7:6.23e+15 8:1.63e+17 9:8.76e+17 10:1.3e+17
+p=13 K=6 S=2000 je o: Summe Knoten 1.175e+18 (SE 1.5e+17), Loesungen 0, Bueschel j=1..K: 1 1.83e+04 5.28e+07 2.98e+10 3.25e+12 6.57e+13  Zeit je Knoten 1.61e+03 us
+o=75: Knoten 8.514e+17 (SE 1.1e+17) Loesungen 0
+D o=75 Bueschel 1 1.81e+04 5.256e+07 2.9e+10 2.927e+12 5.268e+13 | Arbeit 1.649e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.81e+04 3:5.26e+07 4:2.9e+10 5:2.93e+12 6:1.05e+14 7:4.88e+15 8:1.24e+17 9:6.2e+17 10:1.03e+17
+p=13 K=6 S=2000 je o: Summe Knoten 8.514e+17 (SE 1.1e+17), Loesungen 0, Bueschel j=1..K: 1 1.81e+04 5.26e+07 2.9e+10 2.93e+12 5.27e+13  Zeit je Knoten 1.45e+03 us
+o=76: Knoten 7.274e+17 (SE 1.1e+17) Loesungen 0
+D o=76 Bueschel 1 1.846e+04 5.371e+07 3.012e+10 2.972e+12 4.872e+13 | Arbeit 1.433e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.85e+04 3:5.37e+07 4:3.01e+10 5:2.97e+12 6:9.74e+13 7:4.47e+15 8:1.12e+17 9:5.48e+17 10:6.31e+16
+p=13 K=6 S=2000 je o: Summe Knoten 7.274e+17 (SE 1.1e+17), Loesungen 0, Bueschel j=1..K: 1 1.85e+04 5.37e+07 3.01e+10 2.97e+12 4.87e+13  Zeit je Knoten 1.66e+03 us
+o=77: Knoten 6.31e+17 (SE 7.7e+16) Loesungen 0
+D o=77 Bueschel 1 1.742e+04 4.838e+07 2.578e+10 2.733e+12 4.514e+13 | Arbeit 1.241e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.74e+04 3:4.84e+07 4:2.58e+10 5:2.73e+12 6:9.03e+13 7:4.01e+15 8:9.83e+16 9:4.88e+17 10:4.08e+16
+p=13 K=6 S=2000 je o: Summe Knoten 6.31e+17 (SE 7.7e+16), Loesungen 0, Bueschel j=1..K: 1 1.74e+04 4.84e+07 2.58e+10 2.73e+12 4.51e+13  Zeit je Knoten 1.16e+03 us
+o=79: Knoten 5.373e+17 (SE 6.1e+16) Loesungen 0
+D o=79 Bueschel 1 1.755e+04 4.968e+07 2.753e+10 2.791e+12 4.37e+13 | Arbeit 1.066e+21 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.76e+04 3:4.97e+07 4:2.75e+10 5:2.79e+12 6:8.74e+13 7:3.76e+15 8:8.91e+16 9:4.21e+17 10:2.34e+16
+p=13 K=6 S=2000 je o: Summe Knoten 5.373e+17 (SE 6.1e+16), Loesungen 0, Bueschel j=1..K: 1 1.76e+04 4.97e+07 2.75e+10 2.79e+12 4.37e+13  Zeit je Knoten 1.19e+03 us
+o=80: Knoten 4.876e+17 (SE 5.8e+16) Loesungen 0
+D o=80 Bueschel 1 1.717e+04 4.776e+07 2.456e+10 2.383e+12 4.023e+13 | Arbeit 9.682e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.72e+04 3:4.78e+07 4:2.46e+10 5:2.38e+12 6:8.05e+13 7:3.47e+15 8:8.27e+16 9:3.84e+17 10:1.78e+16
+p=13 K=6 S=2000 je o: Summe Knoten 4.876e+17 (SE 5.8e+16), Loesungen 0, Bueschel j=1..K: 1 1.72e+04 4.78e+07 2.46e+10 2.38e+12 4.02e+13  Zeit je Knoten 1.46e+03 us
+o=81: Knoten 4.116e+17 (SE 4.7e+16) Loesungen 0
+D o=81 Bueschel 1 1.701e+04 4.544e+07 2.382e+10 2.389e+12 3.811e+13 | Arbeit 8.12e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.7e+04 3:4.54e+07 4:2.38e+10 5:2.39e+12 6:7.62e+13 7:3.22e+15 8:7.32e+16 9:3.23e+17 10:1.26e+16
+p=13 K=6 S=2000 je o: Summe Knoten 4.116e+17 (SE 4.7e+16), Loesungen 0, Bueschel j=1..K: 1 1.7e+04 4.54e+07 2.38e+10 2.39e+12 3.81e+13  Zeit je Knoten 1.2e+03 us
+o=82: Knoten 4.443e+17 (SE 5.7e+16) Loesungen 0
+D o=82 Bueschel 1 1.663e+04 4.441e+07 2.322e+10 2.453e+12 4.334e+13 | Arbeit 8.526e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.66e+04 3:4.44e+07 4:2.32e+10 5:2.45e+12 6:8.67e+13 7:3.55e+15 8:7.9e+16 9:3.41e+17 10:2.12e+16
+p=13 K=6 S=2000 je o: Summe Knoten 4.443e+17 (SE 5.7e+16), Loesungen 0, Bueschel j=1..K: 1 1.66e+04 4.44e+07 2.32e+10 2.45e+12 4.33e+13  Zeit je Knoten 1.27e+03 us
+o=84: Knoten 2.451e+17 (SE 3.3e+16) Loesungen 0
+D o=84 Bueschel 1 1.585e+04 4.066e+07 1.996e+10 1.694e+12 2.579e+13 | Arbeit 4.665e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.58e+04 3:4.07e+07 4:2e+10 5:1.69e+12 6:5.16e+13 7:2.07e+15 8:4.46e+16 9:1.85e+17 10:1.34e+16
+p=13 K=6 S=2000 je o: Summe Knoten 2.451e+17 (SE 3.3e+16), Loesungen 0, Bueschel j=1..K: 1 1.58e+04 4.07e+07 2e+10 1.69e+12 2.58e+13  Zeit je Knoten 1.25e+03 us
+o=85: Knoten 2.334e+17 (SE 3e+16) Loesungen 0
+D o=85 Bueschel 1 1.567e+04 3.979e+07 1.942e+10 1.693e+12 2.616e+13 | Arbeit 4.635e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.57e+04 3:3.98e+07 4:1.94e+10 5:1.69e+12 6:5.23e+13 7:2.12e+15 8:4.55e+16 9:1.85e+17 10:4.75e+14
+p=13 K=6 S=2000 je o: Summe Knoten 2.334e+17 (SE 3e+16), Loesungen 0, Bueschel j=1..K: 1 1.57e+04 3.98e+07 1.94e+10 1.69e+12 2.62e+13  Zeit je Knoten 1.2e+03 us
+o=90: Knoten 2.353e+17 (SE 3.2e+16) Loesungen 0
+D o=90 Bueschel 1 1.608e+04 4.086e+07 2.019e+10 1.784e+12 2.689e+13 | Arbeit 4.604e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.61e+04 3:4.09e+07 4:2.02e+10 5:1.78e+12 6:5.38e+13 7:2.13e+15 8:4.58e+16 9:1.87e+17 10:7.93e+14
+p=13 K=6 S=2000 je o: Summe Knoten 2.353e+17 (SE 3.2e+16), Loesungen 0, Bueschel j=1..K: 1 1.61e+04 4.09e+07 2.02e+10 1.78e+12 2.69e+13  Zeit je Knoten 1.28e+03 us
+o=92: Knoten 1.568e+17 (SE 2e+16) Loesungen 0
+D o=92 Bueschel 1 1.512e+04 3.726e+07 1.699e+10 1.367e+12 1.862e+13 | Arbeit 2.974e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.51e+04 3:3.73e+07 4:1.7e+10 5:1.37e+12 6:3.72e+13 7:1.45e+15 8:3.03e+16 9:1.21e+17 10:4.39e+15
+p=13 K=6 S=2000 je o: Summe Knoten 1.568e+17 (SE 2e+16), Loesungen 0, Bueschel j=1..K: 1 1.51e+04 3.73e+07 1.7e+10 1.37e+12 1.86e+13  Zeit je Knoten 1.01e+03 us
+o=93: Knoten 2.257e+17 (SE 2.9e+16) Loesungen 0
+D o=93 Bueschel 1 1.571e+04 3.962e+07 1.948e+10 1.799e+12 3.17e+13 | Arbeit 4.323e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.57e+04 3:3.96e+07 4:1.95e+10 5:1.8e+12 6:6.34e+13 7:2.38e+15 8:4.74e+16 9:1.73e+17 10:2.56e+15
+p=13 K=6 S=2000 je o: Summe Knoten 2.257e+17 (SE 2.9e+16), Loesungen 0, Bueschel j=1..K: 1 1.57e+04 3.96e+07 1.95e+10 1.8e+12 3.17e+13  Zeit je Knoten 1.01e+03 us
+o=95: Knoten 9.879e+16 (SE 1.1e+16) Loesungen 0
+D o=95 Bueschel 1 1.473e+04 3.476e+07 1.501e+10 1.241e+12 1.586e+13 | Arbeit 1.887e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.47e+04 3:3.48e+07 4:1.5e+10 5:1.24e+12 6:3.17e+13 7:1.15e+15 8:2.18e+16 9:7.46e+16 10:1.18e+15
+p=13 K=6 S=2000 je o: Summe Knoten 9.879e+16 (SE 1.1e+16), Loesungen 0, Bueschel j=1..K: 1 1.47e+04 3.48e+07 1.5e+10 1.24e+12 1.59e+13  Zeit je Knoten 1.39e+03 us
+o=96: Knoten 1.131e+17 (SE 1.6e+16) Loesungen 0
+D o=96 Bueschel 1 1.476e+04 3.51e+07 1.623e+10 1.349e+12 1.897e+13 | Arbeit 2.125e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.48e+04 3:3.51e+07 4:1.62e+10 5:1.35e+12 6:3.79e+13 7:1.35e+15 8:2.54e+16 9:8.63e+16
+p=13 K=6 S=2000 je o: Summe Knoten 1.131e+17 (SE 1.6e+16), Loesungen 0, Bueschel j=1..K: 1 1.48e+04 3.51e+07 1.62e+10 1.35e+12 1.9e+13  Zeit je Knoten 1.07e+03 us
+o=97: Knoten 7.91e+16 (SE 9.4e+15) Loesungen 0
+D o=97 Bueschel 1 1.411e+04 3.239e+07 1.406e+10 1.132e+12 1.511e+13 | Arbeit 1.483e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.41e+04 3:3.24e+07 4:1.41e+10 5:1.13e+12 6:3.02e+13 7:1.05e+15 8:1.87e+16 9:5.93e+16
+p=13 K=6 S=2000 je o: Summe Knoten 7.91e+16 (SE 9.4e+15), Loesungen 0, Bueschel j=1..K: 1 1.41e+04 3.24e+07 1.41e+10 1.13e+12 1.51e+13  Zeit je Knoten 1.02e+03 us
+o=100: Knoten 8.631e+16 (SE 1.1e+16) Loesungen 0
+D o=100 Bueschel 1 1.384e+04 3.024e+07 1.238e+10 1.046e+12 1.644e+13 | Arbeit 1.61e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.38e+04 3:3.02e+07 4:1.24e+10 5:1.05e+12 6:3.29e+13 7:1.13e+15 8:2.02e+16 9:6.5e+16
+p=13 K=6 S=2000 je o: Summe Knoten 8.631e+16 (SE 1.1e+16), Loesungen 0, Bueschel j=1..K: 1 1.38e+04 3.02e+07 1.24e+10 1.05e+12 1.64e+13  Zeit je Knoten 780 us
+o=114: Knoten 7.166e+16 (SE 9.6e+15) Loesungen 0
+D o=114 Bueschel 1 1.379e+04 3.113e+07 1.317e+10 1.067e+12 1.428e+13 | Arbeit 1.325e+20 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.38e+04 3:3.11e+07 4:1.32e+10 5:1.07e+12 6:2.86e+13 7:9.7e+14 8:1.7e+16 9:5.36e+16
+p=13 K=6 S=2000 je o: Summe Knoten 7.166e+16 (SE 9.6e+15), Loesungen 0, Bueschel j=1..K: 1 1.38e+04 3.11e+07 1.32e+10 1.07e+12 1.43e+13  Zeit je Knoten 1.24e+03 us
+o=125: Knoten 4.926e+16 (SE 5.4e+15) Loesungen 0
+D o=125 Bueschel 1 1.329e+04 2.889e+07 1.201e+10 9.479e+11 1.168e+13 | Arbeit 9.108e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.33e+04 3:2.89e+07 4:1.2e+10 5:9.48e+11 6:2.34e+13 7:7.58e+14 8:1.26e+16 9:3.58e+16
+p=13 K=6 S=2000 je o: Summe Knoten 4.926e+16 (SE 5.4e+15), Loesungen 0, Bueschel j=1..K: 1 1.33e+04 2.89e+07 1.2e+10 9.48e+11 1.17e+13  Zeit je Knoten 880 us
+o=131: Knoten 3.618e+16 (SE 4.2e+15) Loesungen 0
+D o=131 Bueschel 1 1.291e+04 2.732e+07 1.131e+10 8.289e+11 9.822e+12 | Arbeit 6.676e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.29e+04 3:2.73e+07 4:1.13e+10 5:8.29e+11 6:1.96e+13 7:6.14e+14 8:9.89e+15 9:2.57e+16
+p=13 K=6 S=2000 je o: Summe Knoten 3.618e+16 (SE 4.2e+15), Loesungen 0, Bueschel j=1..K: 1 1.29e+04 2.73e+07 1.13e+10 8.29e+11 9.82e+12  Zeit je Knoten 1.11e+03 us
+o=139: Knoten 3.634e+16 (SE 5.2e+15) Loesungen 0
+D o=139 Bueschel 1 1.296e+04 2.688e+07 1.09e+10 8.649e+11 1.164e+13 | Arbeit 6.767e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.3e+04 3:2.69e+07 4:1.09e+10 5:8.65e+11 6:2.33e+13 7:7.05e+14 8:1.08e+16 9:2.48e+16
+p=13 K=6 S=2000 je o: Summe Knoten 3.634e+16 (SE 5.2e+15), Loesungen 0, Bueschel j=1..K: 1 1.3e+04 2.69e+07 1.09e+10 8.65e+11 1.16e+13  Zeit je Knoten 702 us
+o=182: Knoten 2.138e+16 (SE 3.2e+15) Loesungen 0
+D o=182 Bueschel 1 1.243e+04 2.451e+07 9.082e+09 6.056e+11 6.535e+12 | Arbeit 3.939e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.24e+04 3:2.45e+07 4:9.08e+09 5:6.06e+11 6:1.31e+13 7:3.97e+14 8:6.16e+15 9:1.48e+16
+p=13 K=6 S=2000 je o: Summe Knoten 2.138e+16 (SE 3.2e+15), Loesungen 0, Bueschel j=1..K: 1 1.24e+04 2.45e+07 9.08e+09 6.06e+11 6.53e+12  Zeit je Knoten 770 us
+o=183: Knoten 3.298e+16 (SE 4.1e+15) Loesungen 0
+D o=183 Bueschel 1 1.259e+04 2.587e+07 1.029e+10 7.364e+11 1.027e+13 | Arbeit 5.975e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.26e+04 3:2.59e+07 4:1.03e+10 5:7.36e+11 6:2.05e+13 7:6.15e+14 8:9.37e+15 9:2.3e+16
+p=13 K=6 S=2000 je o: Summe Knoten 3.298e+16 (SE 4.1e+15), Loesungen 0, Bueschel j=1..K: 1 1.26e+04 2.59e+07 1.03e+10 7.36e+11 1.03e+13  Zeit je Knoten 762 us
+o=184: Knoten 2.16e+16 (SE 2.9e+15) Loesungen 0
+D o=184 Bueschel 1 1.223e+04 2.357e+07 8.624e+09 6.026e+11 7.768e+12 | Arbeit 3.92e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.22e+04 3:2.36e+07 4:8.62e+09 5:6.03e+11 6:1.55e+13 7:4.42e+14 8:6.56e+15 9:1.46e+16
+p=13 K=6 S=2000 je o: Summe Knoten 2.16e+16 (SE 2.9e+15), Loesungen 0, Bueschel j=1..K: 1 1.22e+04 2.36e+07 8.62e+09 6.03e+11 7.77e+12  Zeit je Knoten 787 us
+o=185: Knoten 1.548e+16 (SE 2.1e+15) Loesungen 0
+D o=185 Bueschel 1 1.174e+04 2.234e+07 7.958e+09 5.438e+11 6.109e+12 | Arbeit 2.77e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.17e+04 3:2.23e+07 4:7.96e+09 5:5.44e+11 6:1.22e+13 7:3.39e+14 8:4.77e+15 9:1.04e+16
+p=13 K=6 S=2000 je o: Summe Knoten 1.548e+16 (SE 2.1e+15), Loesungen 0, Bueschel j=1..K: 1 1.17e+04 2.23e+07 7.96e+09 5.44e+11 6.11e+12  Zeit je Knoten 679 us
+o=186: Knoten 1.588e+16 (SE 2e+15) Loesungen 0
+D o=186 Bueschel 1 1.202e+04 2.306e+07 8.521e+09 6.067e+11 7.17e+12 | Arbeit 2.792e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.2e+04 3:2.31e+07 4:8.52e+09 5:6.07e+11 6:1.43e+13 7:3.81e+14 8:5.11e+15 9:1.04e+16
+p=13 K=6 S=2000 je o: Summe Knoten 1.588e+16 (SE 2e+15), Loesungen 0, Bueschel j=1..K: 1 1.2e+04 2.31e+07 8.52e+09 6.07e+11 7.17e+12  Zeit je Knoten 749 us
+o=187: Knoten 1.04e+16 (SE 1.4e+15) Loesungen 0
+D o=187 Bueschel 1 1.126e+04 2.029e+07 6.92e+09 4.458e+11 5.239e+12 | Arbeit 1.856e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.13e+04 3:2.03e+07 4:6.92e+09 5:4.46e+11 6:1.05e+13 7:2.71e+14 8:3.55e+15 9:6.57e+15
+p=13 K=6 S=2000 je o: Summe Knoten 1.04e+16 (SE 1.4e+15), Loesungen 0, Bueschel j=1..K: 1 1.13e+04 2.03e+07 6.92e+09 4.46e+11 5.24e+12  Zeit je Knoten 818 us
+o=188: Knoten 6.105e+15 (SE 7.1e+14) Loesungen 0
+D o=188 Bueschel 1 1.059e+04 1.826e+07 6.047e+09 3.773e+11 3.797e+12 | Arbeit 1.111e+19 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.06e+04 3:1.83e+07 4:6.05e+09 5:3.77e+11 6:7.59e+12 7:1.88e+14 8:2.31e+15 9:3.6e+15
+p=13 K=6 S=2000 je o: Summe Knoten 6.105e+15 (SE 7.1e+14), Loesungen 0, Bueschel j=1..K: 1 1.06e+04 1.83e+07 6.05e+09 3.77e+11 3.8e+12  Zeit je Knoten 645 us
+o=190: Knoten 4.589e+15 (SE 6.6e+14) Loesungen 0
+D o=190 Bueschel 1 1.063e+04 1.771e+07 5.601e+09 3.481e+11 3.473e+12 | Arbeit 8.363e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.06e+04 3:1.77e+07 4:5.6e+09 5:3.48e+11 6:6.95e+12 7:1.63e+14 8:1.87e+15 9:2.55e+15
+p=13 K=6 S=2000 je o: Summe Knoten 4.589e+15 (SE 6.6e+14), Loesungen 0, Bueschel j=1..K: 1 1.06e+04 1.77e+07 5.6e+09 3.48e+11 3.47e+12  Zeit je Knoten 619 us
+o=192: Knoten 3.607e+15 (SE 4.7e+14) Loesungen 0
+D o=192 Bueschel 1 1.029e+04 1.678e+07 5.415e+09 3.265e+11 2.856e+12 | Arbeit 6.454e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.03e+04 3:1.68e+07 4:5.42e+09 5:3.27e+11 6:5.71e+12 7:1.32e+14 8:1.47e+15 9:1.99e+15
+p=13 K=6 S=2000 je o: Summe Knoten 3.607e+15 (SE 4.7e+14), Loesungen 0, Bueschel j=1..K: 1 1.03e+04 1.68e+07 5.42e+09 3.27e+11 2.86e+12  Zeit je Knoten 532 us
+o=195: Knoten 2.585e+15 (SE 3.6e+14) Loesungen 0
+D o=195 Bueschel 1 9953 1.571e+07 4.764e+09 2.636e+11 2.226e+12 | Arbeit 4.512e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.95e+03 3:1.57e+07 4:4.76e+09 5:2.64e+11 6:4.45e+12 7:9.9e+13 8:1.05e+15 9:1.43e+15
+p=13 K=6 S=2000 je o: Summe Knoten 2.585e+15 (SE 3.6e+14), Loesungen 0, Bueschel j=1..K: 1 9.95e+03 1.57e+07 4.76e+09 2.64e+11 2.23e+12  Zeit je Knoten 688 us
+o=200: Knoten 1.733e+15 (SE 2.4e+14) Loesungen 0
+D o=200 Bueschel 1 9365 1.395e+07 3.942e+09 1.886e+11 1.783e+12 | Arbeit 2.995e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.36e+03 3:1.39e+07 4:3.94e+09 5:1.89e+11 6:3.57e+12 7:7.41e+13 8:7.34e+14 9:9.21e+14
+p=13 K=6 S=2000 je o: Summe Knoten 1.733e+15 (SE 2.4e+14), Loesungen 0, Bueschel j=1..K: 1 9.36e+03 1.39e+07 3.94e+09 1.89e+11 1.78e+12  Zeit je Knoten 728 us
+o=203: Knoten 2.257e+15 (SE 3e+14) Loesungen 0
+D o=203 Bueschel 1 9730 1.508e+07 4.471e+09 2.38e+11 2.63e+12 | Arbeit 4.073e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.73e+03 3:1.51e+07 4:4.47e+09 5:2.38e+11 6:5.26e+12 7:1.07e+14 8:1.05e+15 9:1.09e+15
+p=13 K=6 S=2000 je o: Summe Knoten 2.257e+15 (SE 3e+14), Loesungen 0, Bueschel j=1..K: 1 9.73e+03 1.51e+07 4.47e+09 2.38e+11 2.63e+12  Zeit je Knoten 609 us
+o=204: Knoten 1.11e+15 (SE 1.5e+14) Loesungen 0
+D o=204 Bueschel 1 9096 1.301e+07 3.685e+09 1.893e+11 1.606e+12 | Arbeit 2.032e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.1e+03 3:1.3e+07 4:3.68e+09 5:1.89e+11 6:3.21e+12 7:6.16e+13 8:5.58e+14 9:4.88e+14
+p=13 K=6 S=2000 je o: Summe Knoten 1.11e+15 (SE 1.5e+14), Loesungen 0, Bueschel j=1..K: 1 9.1e+03 1.3e+07 3.68e+09 1.89e+11 1.61e+12  Zeit je Knoten 530 us
+o=208: Knoten 1.279e+15 (SE 1.6e+14) Loesungen 0
+D o=208 Bueschel 1 9137 1.308e+07 3.623e+09 2.048e+11 1.774e+12 | Arbeit 2.342e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.14e+03 3:1.31e+07 4:3.62e+09 5:2.05e+11 6:3.55e+12 7:6.97e+13 8:6.45e+14 9:5.61e+14
+p=13 K=6 S=2000 je o: Summe Knoten 1.279e+15 (SE 1.6e+14), Loesungen 0, Bueschel j=1..K: 1 9.14e+03 1.31e+07 3.62e+09 2.05e+11 1.77e+12  Zeit je Knoten 649 us
+o=210: Knoten 1.011e+15 (SE 1.4e+14) Loesungen 0
+D o=210 Bueschel 1 8886 1.254e+07 3.4e+09 1.838e+11 1.355e+12 | Arbeit 1.816e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:8.89e+03 3:1.25e+07 4:3.4e+09 5:1.84e+11 6:2.71e+12 7:5.33e+13 8:4.93e+14 9:4.62e+14
+p=13 K=6 S=2000 je o: Summe Knoten 1.011e+15 (SE 1.4e+14), Loesungen 0, Bueschel j=1..K: 1 8.89e+03 1.25e+07 3.4e+09 1.84e+11 1.36e+12  Zeit je Knoten 675 us
+o=212: Knoten 7.671e+14 (SE 9.3e+13) Loesungen 0
+D o=212 Bueschel 1 8477 1.147e+07 2.967e+09 1.478e+11 1.219e+12 | Arbeit 1.42e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:8.48e+03 3:1.15e+07 4:2.97e+09 5:1.48e+11 6:2.44e+12 7:4.63e+13 8:4e+14 9:3.18e+14
+p=13 K=6 S=2000 je o: Summe Knoten 7.671e+14 (SE 9.3e+13), Loesungen 0, Bueschel j=1..K: 1 8.48e+03 1.15e+07 2.97e+09 1.48e+11 1.22e+12  Zeit je Knoten 646 us
+o=224: Knoten 1.032e+15 (SE 1.6e+14) Loesungen 0
+D o=224 Bueschel 1 9161 1.387e+07 3.81e+09 1.941e+11 1.77e+12 | Arbeit 1.913e+18 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.16e+03 3:1.39e+07 4:3.81e+09 5:1.94e+11 6:3.54e+12 7:6.59e+13 8:5.53e+14 9:4.1e+14
+p=13 K=6 S=2000 je o: Summe Knoten 1.032e+15 (SE 1.6e+14), Loesungen 0, Bueschel j=1..K: 1 9.16e+03 1.39e+07 3.81e+09 1.94e+11 1.77e+12  Zeit je Knoten 498 us
+o=227: Knoten 4.812e+14 (SE 6.3e+13) Loesungen 0
+D o=227 Bueschel 1 8328 1.12e+07 2.832e+09 1.239e+11 9.275e+11 | Arbeit 8.655e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:8.33e+03 3:1.12e+07 4:2.83e+09 5:1.24e+11 6:1.86e+12 7:3.2e+13 8:2.57e+14 9:1.9e+14
+p=13 K=6 S=2000 je o: Summe Knoten 4.812e+14 (SE 6.3e+13), Loesungen 0, Bueschel j=1..K: 1 8.33e+03 1.12e+07 2.83e+09 1.24e+11 9.28e+11  Zeit je Knoten 637 us
+o=230: Knoten 3.525e+14 (SE 4.9e+13) Loesungen 0
+D o=230 Bueschel 1 8261 1.095e+07 2.659e+09 1.182e+11 8.884e+11 | Arbeit 6.743e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:8.26e+03 3:1.09e+07 4:2.66e+09 5:1.18e+11 6:1.78e+12 7:2.95e+13 8:2.11e+14 9:1.1e+14
+p=13 K=6 S=2000 je o: Summe Knoten 3.525e+14 (SE 4.9e+13), Loesungen 0, Bueschel j=1..K: 1 8.26e+03 1.09e+07 2.66e+09 1.18e+11 8.88e+11  Zeit je Knoten 540 us
+o=233: Knoten 3.473e+14 (SE 4.4e+13) Loesungen 0
+D o=233 Bueschel 1 8246 1.098e+07 2.719e+09 1.234e+11 9.516e+11 | Arbeit 6.667e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:8.25e+03 3:1.1e+07 4:2.72e+09 5:1.23e+11 6:1.9e+12 7:3.03e+13 8:2.16e+14 9:9.89e+13
+p=13 K=6 S=2000 je o: Summe Knoten 3.473e+14 (SE 4.4e+13), Loesungen 0, Bueschel j=1..K: 1 8.25e+03 1.1e+07 2.72e+09 1.23e+11 9.52e+11  Zeit je Knoten 569 us
+o=234: Knoten 2.321e+14 (SE 3.2e+13) Loesungen 0
+D o=234 Bueschel 1 7877 9.718e+06 2.363e+09 1.061e+11 7.199e+11 | Arbeit 4.551e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:7.88e+03 3:9.72e+06 4:2.36e+09 5:1.06e+11 6:1.44e+12 7:2.22e+13 8:1.54e+14 9:5.46e+13
+p=13 K=6 S=2000 je o: Summe Knoten 2.321e+14 (SE 3.2e+13), Loesungen 0, Bueschel j=1..K: 1 7.88e+03 9.72e+06 2.36e+09 1.06e+11 7.2e+11  Zeit je Knoten 560 us
+o=240: Knoten 1.804e+14 (SE 2.3e+13) Loesungen 0
+D o=240 Bueschel 1 7894 1.001e+07 2.382e+09 1.011e+11 7.423e+11 | Arbeit 3.766e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:7.89e+03 3:1e+07 4:2.38e+09 5:1.01e+11 6:1.48e+12 7:2.15e+13 8:1.34e+14 9:2.31e+13
+p=13 K=6 S=2000 je o: Summe Knoten 1.804e+14 (SE 2.3e+13), Loesungen 0, Bueschel j=1..K: 1 7.89e+03 1e+07 2.38e+09 1.01e+11 7.42e+11  Zeit je Knoten 481 us
+o=245: Knoten 1.374e+14 (SE 1.7e+13) Loesungen 0
+D o=245 Bueschel 1 7647 9.346e+06 2.233e+09 9.528e+10 6.248e+11 | Arbeit 2.819e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:7.65e+03 3:9.35e+06 4:2.23e+09 5:9.53e+10 6:1.25e+12 7:1.72e+13 8:1.01e+14 9:1.76e+13
+p=13 K=6 S=2000 je o: Summe Knoten 1.374e+14 (SE 1.7e+13), Loesungen 0, Bueschel j=1..K: 1 7.65e+03 9.35e+06 2.23e+09 9.53e+10 6.25e+11  Zeit je Knoten 524 us
+o=251: Knoten 8.402e+13 (SE 1.4e+13) Loesungen 0
+D o=251 Bueschel 1 7076 8.1e+06 1.702e+09 6.978e+10 4.039e+11 | Arbeit 1.728e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:7.08e+03 3:8.1e+06 4:1.7e+09 5:6.98e+10 6:8.08e+11 7:1.11e+13 8:6.3e+13 9:9.05e+12
+p=13 K=6 S=2000 je o: Summe Knoten 8.402e+13 (SE 1.4e+13), Loesungen 0, Bueschel j=1..K: 1 7.08e+03 8.1e+06 1.7e+09 6.98e+10 4.04e+11  Zeit je Knoten 525 us
+o=280: Knoten 7.863e+13 (SE 1.2e+13) Loesungen 0
+D o=280 Bueschel 1 6802 7.547e+06 1.598e+09 6.428e+10 4.663e+11 | Arbeit 1.608e+17 | ab_voller_Klasse 0 | Tiefe 1:1 2:6.8e+03 3:7.55e+06 4:1.6e+09 5:6.43e+10 6:9.33e+11 7:1.16e+13 8:5.98e+13 9:6.3e+12
+p=13 K=6 S=2000 je o: Summe Knoten 7.863e+13 (SE 1.2e+13), Loesungen 0, Bueschel j=1..K: 1 6.8e+03 7.55e+06 1.6e+09 6.43e+10 4.66e+11  Zeit je Knoten 394 us
+o=281: Knoten 2.949e+13 (SE 4.1e+12) Loesungen 0
+D o=281 Bueschel 1 6355 6.776e+06 1.289e+09 4.228e+10 2.003e+11 | Arbeit 5.97e+16 | ab_voller_Klasse 0 | Tiefe 1:1 2:6.36e+03 3:6.78e+06 4:1.29e+09 5:4.23e+10 6:4.01e+11 7:4.67e+12 8:2.22e+13 9:2.13e+12
+p=13 K=6 S=2000 je o: Summe Knoten 2.949e+13 (SE 4.1e+12), Loesungen 0, Bueschel j=1..K: 1 6.36e+03 6.78e+06 1.29e+09 4.23e+10 2e+11  Zeit je Knoten 460 us
+o=286: Knoten 1.882e+13 (SE 2.6e+12) Loesungen 0
+D o=286 Bueschel 1 5790 5.323e+06 9.076e+08 2.914e+10 1.645e+11 | Arbeit 3.846e+16 | ab_voller_Klasse 0 | Tiefe 1:1 2:5.79e+03 3:5.32e+06 4:9.08e+08 5:2.91e+10 6:3.29e+11 7:3.59e+12 8:1.48e+13 9:1.16e+11
+p=13 K=6 S=2000 je o: Summe Knoten 1.882e+13 (SE 2.6e+12), Loesungen 0, Bueschel j=1..K: 1 5.79e+03 5.32e+06 9.08e+08 2.91e+10 1.64e+11  Zeit je Knoten 445 us
+o=291: Knoten 1.472e+13 (SE 2.3e+12) Loesungen 0
+D o=291 Bueschel 1 5604 5.041e+06 8.397e+08 2.652e+10 1.586e+11 | Arbeit 2.984e+16 | ab_voller_Klasse 0 | Tiefe 1:1 2:5.6e+03 3:5.04e+06 4:8.4e+08 5:2.65e+10 6:3.17e+11 7:3.17e+12 8:1.12e+13 9:1.91e+10
+p=13 K=6 S=2000 je o: Summe Knoten 1.472e+13 (SE 2.3e+12), Loesungen 0, Bueschel j=1..K: 1 5.6e+03 5.04e+06 8.4e+08 2.65e+10 1.59e+11  Zeit je Knoten 368 us
+o=293: Knoten 1.146e+13 (SE 1.4e+12) Loesungen 0
+D o=293 Bueschel 1 5433 4.72e+06 7.57e+08 2.32e+10 1.24e+11 | Arbeit 2.317e+16 | ab_voller_Klasse 0 | Tiefe 1:1 2:5.43e+03 3:4.72e+06 4:7.57e+08 5:2.32e+10 6:2.48e+11 7:2.45e+12 8:8.74e+12
+p=13 K=6 S=2000 je o: Summe Knoten 1.146e+13 (SE 1.4e+12), Loesungen 0, Bueschel j=1..K: 1 5.43e+03 4.72e+06 7.57e+08 2.32e+10 1.24e+11  Zeit je Knoten 360 us
+o=300: Knoten 1.066e+13 (SE 1.7e+12) Loesungen 0
+D o=300 Bueschel 1 5408 4.775e+06 7.908e+08 2.486e+10 1.401e+11 | Arbeit 2.054e+16 | ab_voller_Klasse 0 | Tiefe 1:1 2:5.41e+03 3:4.77e+06 4:7.91e+08 5:2.49e+10 6:2.8e+11 7:2.41e+12 8:7.94e+12
+p=13 K=6 S=2000 je o: Summe Knoten 1.066e+13 (SE 1.7e+12), Loesungen 0, Bueschel j=1..K: 1 5.41e+03 4.77e+06 7.91e+08 2.49e+10 1.4e+11  Zeit je Knoten 362 us
+o=303: Knoten 5.002e+12 (SE 7.4e+11) Loesungen 0
+D o=303 Bueschel 1 5049 4.019e+06 6.136e+08 1.789e+10 8.14e+10 | Arbeit 9.865e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:5.05e+03 3:4.02e+06 4:6.14e+08 5:1.79e+10 6:1.63e+11 7:1.32e+12 8:3.5e+12
+p=13 K=6 S=2000 je o: Summe Knoten 5.002e+12 (SE 7.4e+11), Loesungen 0, Bueschel j=1..K: 1 5.05e+03 4.02e+06 6.14e+08 1.79e+10 8.14e+10  Zeit je Knoten 402 us
+o=305: Knoten 4.492e+12 (SE 6.2e+11) Loesungen 0
+D o=305 Bueschel 1 4957 3.916e+06 6.07e+08 1.635e+10 7.998e+10 | Arbeit 8.676e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:4.96e+03 3:3.92e+06 4:6.07e+08 5:1.64e+10 6:1.6e+11 7:1.24e+12 8:3.08e+12
+p=13 K=6 S=2000 je o: Summe Knoten 4.492e+12 (SE 6.2e+11), Loesungen 0, Bueschel j=1..K: 1 4.96e+03 3.92e+06 6.07e+08 1.64e+10 8e+10  Zeit je Knoten 380 us
+o=319: Knoten 1.691e+12 (SE 2.4e+11) Loesungen 0
+D o=319 Bueschel 1 4551 3.274e+06 4.439e+08 1.01e+10 3.864e+10 | Arbeit 3.339e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:4.55e+03 3:3.27e+06 4:4.44e+08 5:1.01e+10 6:7.73e+10 7:5.45e+11 8:1.06e+12
+p=13 K=6 S=2000 je o: Summe Knoten 1.691e+12 (SE 2.4e+11), Loesungen 0, Bueschel j=1..K: 1 4.55e+03 3.27e+06 4.44e+08 1.01e+10 3.86e+10  Zeit je Knoten 317 us
+o=328: Knoten 1.438e+12 (SE 2.1e+11) Loesungen 0
+D o=328 Bueschel 1 4166 2.722e+06 3.505e+08 8.279e+09 3.599e+10 | Arbeit 2.752e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:4.17e+03 3:2.72e+06 4:3.5e+08 5:8.28e+09 6:7.2e+10 7:4.62e+11 8:8.95e+11
+p=13 K=6 S=2000 je o: Summe Knoten 1.438e+12 (SE 2.1e+11), Loesungen 0, Bueschel j=1..K: 1 4.17e+03 2.72e+06 3.5e+08 8.28e+09 3.6e+10  Zeit je Knoten 267 us
+o=333: Knoten 1.28e+12 (SE 1.8e+11) Loesungen 0
+D o=333 Bueschel 1 4200 2.833e+06 3.551e+08 8.532e+09 3.429e+10 | Arbeit 2.508e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:4.2e+03 3:2.83e+06 4:3.55e+08 5:8.53e+09 6:6.86e+10 7:4.37e+11 8:7.66e+11
+p=13 K=6 S=2000 je o: Summe Knoten 1.28e+12 (SE 1.8e+11), Loesungen 0, Bueschel j=1..K: 1 4.2e+03 2.83e+06 3.55e+08 8.53e+09 3.43e+10  Zeit je Knoten 381 us
+o=344: Knoten 6.001e+11 (SE 8.5e+10) Loesungen 0
+D o=344 Bueschel 1 3943 2.423e+06 2.907e+08 5.859e+09 1.976e+10 | Arbeit 1.2e+15 | ab_voller_Klasse 0 | Tiefe 1:1 2:3.94e+03 3:2.42e+06 4:2.91e+08 5:5.86e+09 6:3.95e+10 7:2.25e+11 8:3.29e+11
+p=13 K=6 S=2000 je o: Summe Knoten 6.001e+11 (SE 8.5e+10), Loesungen 0, Bueschel j=1..K: 1 3.94e+03 2.42e+06 2.91e+08 5.86e+09 1.98e+10  Zeit je Knoten 293 us
+o=350: Knoten 2.374e+11 (SE 3.9e+10) Loesungen 0
+D o=350 Bueschel 1 3390 1.828e+06 1.808e+08 3.298e+09 1.061e+10 | Arbeit 4.918e+14 | ab_voller_Klasse 0 | Tiefe 1:1 2:3.39e+03 3:1.83e+06 4:1.81e+08 5:3.3e+09 6:2.12e+10 7:1.07e+11 8:1.06e+11
+p=13 K=6 S=2000 je o: Summe Knoten 2.374e+11 (SE 3.9e+10), Loesungen 0, Bueschel j=1..K: 1 3.39e+03 1.83e+06 1.81e+08 3.3e+09 1.06e+10  Zeit je Knoten 244 us
+o=362: Knoten 4.129e+11 (SE 6.6e+10) Loesungen 0
+D o=362 Bueschel 1 3773 2.265e+06 2.592e+08 5.537e+09 2.06e+10 | Arbeit 8.336e+14 | ab_voller_Klasse 0 | Tiefe 1:1 2:3.77e+03 3:2.26e+06 4:2.59e+08 5:5.54e+09 6:4.12e+10 7:1.87e+11 8:1.79e+11
+p=13 K=6 S=2000 je o: Summe Knoten 4.129e+11 (SE 6.6e+10), Loesungen 0, Bueschel j=1..K: 1 3.77e+03 2.26e+06 2.59e+08 5.54e+09 2.06e+10  Zeit je Knoten 190 us
+o=363: Knoten 1.077e+11 (SE 1.7e+10) Loesungen 0
+D o=363 Bueschel 1 3282 1.647e+06 1.58e+08 2.83e+09 8.41e+09 | Arbeit 2.376e+14 | ab_voller_Klasse 0 | Tiefe 1:1 2:3.28e+03 3:1.65e+06 4:1.58e+08 5:2.83e+09 6:1.68e+10 7:5.83e+10 8:2.96e+10
+p=13 K=6 S=2000 je o: Summe Knoten 1.077e+11 (SE 1.7e+10), Loesungen 0, Bueschel j=1..K: 1 3.28e+03 1.65e+06 1.58e+08 2.83e+09 8.41e+09  Zeit je Knoten 191 us
+o=390: Knoten 3.673e+10 (SE 5.8e+09) Loesungen 0
+D o=390 Bueschel 1 2739 1.209e+06 9.714e+07 1.451e+09 3.954e+09 | Arbeit 8.824e+13 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.74e+03 3:1.21e+06 4:9.71e+07 5:1.45e+09 6:7.91e+09 7:2.26e+10 8:4.67e+09
+p=13 K=6 S=2000 je o: Summe Knoten 3.673e+10 (SE 5.8e+09), Loesungen 0, Bueschel j=1..K: 1 2.74e+03 1.21e+06 9.71e+07 1.45e+09 3.95e+09  Zeit je Knoten 152 us
+o=401: Knoten 1.125e+10 (SE 1.8e+09) Loesungen 0
+D o=401 Bueschel 1 2355 8.734e+05 5.94e+07 7.467e+08 1.559e+09 | Arbeit 2.952e+13 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.36e+03 3:8.73e+05 4:5.94e+07 5:7.47e+08 6:3.12e+09 7:6.74e+09 8:5.83e+08
+p=13 K=6 S=2000 je o: Summe Knoten 1.125e+10 (SE 1.8e+09), Loesungen 0, Bueschel j=1..K: 1 2.36e+03 8.73e+05 5.94e+07 7.47e+08 1.56e+09  Zeit je Knoten 159 us
+o=417: Knoten 3.704e+09 (SE 5e+08) Loesungen 0
+D o=417 Bueschel 1 2134 7.046e+05 4.274e+07 4.673e+08 5.855e+08 | Arbeit 1.111e+13 | ab_voller_Klasse 0 | Tiefe 1:1 2:2.13e+03 3:7.05e+05 4:4.27e+07 5:4.67e+08 6:1.17e+09 7:2.02e+09 8:5.06e+06
+p=13 K=6 S=2000 je o: Summe Knoten 3.704e+09 (SE 5e+08), Loesungen 0, Bueschel j=1..K: 1 2.13e+03 7.05e+05 4.27e+07 4.67e+08 5.85e+08  Zeit je Knoten 136 us
+o=470: Knoten 2.228e+09 (SE 3.6e+08) Loesungen 0
+D o=470 Bueschel 1 1832 5.426e+05 2.835e+07 2.614e+08 4.765e+08 | Arbeit 5.581e+12 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.83e+03 3:5.43e+05 4:2.84e+07 5:2.61e+08 6:9.53e+08 7:9.84e+08
+p=13 K=6 S=2000 je o: Summe Knoten 2.228e+09 (SE 3.6e+08), Loesungen 0, Bueschel j=1..K: 1 1.83e+03 5.43e+05 2.84e+07 2.61e+08 4.76e+08  Zeit je Knoten 133 us
+o=476: Knoten 1.972e+08 (SE 3.4e+07) Loesungen 0
+D o=476 Bueschel 1 1329 2.562e+05 8.968e+06 5.651e+07 4.103e+07 | Arbeit 7.033e+11 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.33e+03 3:2.56e+05 4:8.97e+06 5:5.65e+07 6:8.21e+07 7:4.94e+07
+p=13 K=6 S=2000 je o: Summe Knoten 1.972e+08 (SE 3.4e+07), Loesungen 0, Bueschel j=1..K: 1 1.33e+03 2.56e+05 8.97e+06 5.65e+07 4.1e+07  Zeit je Knoten 106 us
+o=484: Knoten 2.914e+08 (SE 4.7e+07) Loesungen 0
+D o=484 Bueschel 1 1427 3.196e+05 1.336e+07 8.503e+07 6.347e+07 | Arbeit 9.516e+11 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.43e+03 3:3.2e+05 4:1.34e+07 5:8.5e+07 6:1.27e+08 7:6.58e+07
+p=13 K=6 S=2000 je o: Summe Knoten 2.914e+08 (SE 4.7e+07), Loesungen 0, Bueschel j=1..K: 1 1.43e+03 3.2e+05 1.34e+07 8.5e+07 6.35e+07  Zeit je Knoten 86.6 us
+o=496: Knoten 1.666e+08 (SE 2.8e+07) Loesungen 0
+D o=496 Bueschel 1 1278 2.533e+05 8.778e+06 5.301e+07 3.332e+07 | Arbeit 5.925e+11 | ab_voller_Klasse 0 | Tiefe 1:1 2:1.28e+03 3:2.53e+05 4:8.78e+06 5:5.3e+07 6:6.66e+07 7:3.79e+07
+p=13 K=6 S=2000 je o: Summe Knoten 1.666e+08 (SE 2.8e+07), Loesungen 0, Bueschel j=1..K: 1 1.28e+03 2.53e+05 8.78e+06 5.3e+07 3.33e+07  Zeit je Knoten 75.2 us
+o=530: Knoten 2.526e+07 (SE 2.8e+06) Loesungen 0
+D o=530 Bueschel 1 923 1.336e+05 3.488e+06 1.81e+07 1.179e+06 | Arbeit 1.575e+11 | ab_voller_Klasse 0 | Tiefe 1:1 2:923 3:1.34e+05 4:3.49e+06 5:1.81e+07 6:2.36e+06 7:1.18e+06
+p=13 K=6 S=2000 je o: Summe Knoten 2.526e+07 (SE 2.8e+06), Loesungen 0, Bueschel j=1..K: 1 923 1.34e+05 3.49e+06 1.81e+07 1.18e+06  Zeit je Knoten 77.7 us
+o=535: Knoten 1.46e+07 (SE 9.6e+05) Loesungen 0
+D o=535 Bueschel 1 916 1.263e+05 2.842e+06 1.135e+07 9.331e+04 | Arbeit 8.434e+10 | ab_voller_Klasse 0 | Tiefe 1:1 2:916 3:1.26e+05 4:2.84e+06 5:1.13e+07 6:1.87e+05 7:9.33e+04
+p=13 K=6 S=2000 je o: Summe Knoten 1.46e+07 (SE 9.6e+05), Loesungen 0, Bueschel j=1..K: 1 916 1.26e+05 2.84e+06 1.13e+07 9.33e+04  Zeit je Knoten 53.9 us
+o=609: Knoten 7.779e+06 (SE 6.2e+05) Loesungen 0
+D o=609 Bueschel 1 793 9.237e+04 1.813e+06 5.873e+06 0 | Arbeit 4.254e+10 | ab_voller_Klasse 0 | Tiefe 1:1 2:793 3:9.24e+04 4:1.81e+06 5:5.87e+06
+p=13 K=6 S=2000 je o: Summe Knoten 7.779e+06 (SE 6.2e+05), Loesungen 0, Bueschel j=1..K: 1 793 9.24e+04 1.81e+06 5.87e+06 0  Zeit je Knoten 66.9 us
+o=610: Knoten 2.876e+06 (SE 4.1e+05) Loesungen 0
+D o=610 Bueschel 1 640 5.707e+04 8.473e+05 1.971e+06 0 | Arbeit 1.582e+10 | ab_voller_Klasse 0 | Tiefe 1:1 2:640 3:5.71e+04 4:8.47e+05 5:1.97e+06
+p=13 K=6 S=2000 je o: Summe Knoten 2.876e+06 (SE 4.1e+05), Loesungen 0, Bueschel j=1..K: 1 640 5.71e+04 8.47e+05 1.97e+06 0  Zeit je Knoten 56.6 us
+o=721: Knoten 6.553e+05 (SE 4.2e+04) Loesungen 0
+D o=721 Bueschel 1 592 4.86e+04 5.74e+05 3.213e+04 0 | Arbeit 5.868e+09 | ab_voller_Klasse 0 | Tiefe 1:1 2:592 3:4.86e+04 4:5.74e+05 5:3.21e+04
+p=13 K=6 S=2000 je o: Summe Knoten 6.553e+05 (SE 4.2e+04), Loesungen 0, Bueschel j=1..K: 1 592 4.86e+04 5.74e+05 3.21e+04 0  Zeit je Knoten 39.1 us
+o=722: Knoten 2.965e+05 (SE 1.3e+04) Loesungen 0
+D o=722 Bueschel 1 476 3.229e+04 2.637e+05 0 0 | Arbeit 2.361e+09 | ab_voller_Klasse 0 | Tiefe 1:1 2:476 3:3.23e+04 4:2.64e+05
+p=13 K=6 S=2000 je o: Summe Knoten 2.965e+05 (SE 1.3e+04), Loesungen 0, Bueschel j=1..K: 1 476 3.23e+04 2.64e+05 0 0  Zeit je Knoten 32.9 us
+o=723: Knoten 1.193e+05 (SE 5.5e+03) Loesungen 0
+D o=723 Bueschel 1 344 1.645e+04 1.023e+05 221.4 0 | Arbeit 6.806e+08 | ab_voller_Klasse 0 | Tiefe 1:1 2:344 3:1.65e+04 4:1.02e+05 5:221
+p=13 K=6 S=2000 je o: Summe Knoten 1.193e+05 (SE 5.5e+03), Loesungen 0, Bueschel j=1..K: 1 344 1.65e+04 1.02e+05 221 0  Zeit je Knoten 24.1 us
+o=752: Knoten 1.018e+04 (SE 4.2e+02) Loesungen 0
+D o=752 Bueschel 1 257 7418 2507 0 0 | Arbeit 1.072e+08 | ab_voller_Klasse 0 | Tiefe 1:1 2:257 3:7.42e+03 4:2.51e+03
+p=13 K=6 S=2000 je o: Summe Knoten 1.018e+04 (SE 4.2e+02), Loesungen 0, Bueschel j=1..K: 1 257 7.42e+03 2.51e+03 0 0  Zeit je Knoten 18 us
+o=808: Knoten 1840 (SE 50) Loesungen 0
+D o=808 Bueschel 1 106.9 1586 146.7 0 0 | Arbeit 1.123e+07 | ab_voller_Klasse 0 | Tiefe 1:1 2:107 3:1.59e+03 4:147
+p=13 K=6 S=2000 je o: Summe Knoten 1840 (SE 50), Loesungen 0, Bueschel j=1..K: 1 107 1.59e+03 147 0 0  Zeit je Knoten 10.1 us
+o=838: Knoten 298.7 (SE 8.2) Loesungen 0
+D o=838 Bueschel 1 61.24 236.5 0 0 0 | Arbeit 1.444e+06 | ab_voller_Klasse 0 | Tiefe 1:1 2:61.2 3:237
+p=13 K=6 S=2000 je o: Summe Knoten 298.7 (SE 8.2), Loesungen 0, Bueschel j=1..K: 1 61.2 237 0 0 0  Zeit je Knoten 7.76 us
+o=1092: Knoten 52.35 (SE 0.59) Loesungen 0
+D o=1092 Bueschel 1 51.35 0 0 0 0 | Arbeit 4.132e+05 | ab_voller_Klasse 0 | Tiefe 1:1 2:51.4
+p=13 K=6 S=2000 je o: Summe Knoten 52.35 (SE 0.59), Loesungen 0, Bueschel j=1..K: 1 51.4 0 0 0 0  Zeit je Knoten 3.85 us
+o=1093: Knoten 19.65 (SE 0.5) Loesungen 0
+D o=1093 Bueschel 1 18.65 0 0 0 0 | Arbeit 2.098e+05 | ab_voller_Klasse 0 | Tiefe 1:1 2:18.7
+p=13 K=6 S=2000 je o: Summe Knoten 19.65 (SE 0.5), Loesungen 0, Bueschel j=1..K: 1 18.7 0 0 0 0  Zeit je Knoten 2.86 us
+o=1132: Knoten 59.12 (SE 2.3) Loesungen 0
+D o=1132 Bueschel 1 9.04 21.23 20.73 7.11 0 | Arbeit 2.688e+04 | ab_voller_Klasse 0 | Tiefe 1:1 2:9.04 3:21.2 4:20.7 5:7.11
+p=13 K=6 S=2000 je o: Summe Knoten 59.12 (SE 2.3), Loesungen 0, Bueschel j=1..K: 1 9.04 21.2 20.7 7.11 0  Zeit je Knoten 1.03 us
+o=1158: Knoten 2.029e+04 (SE 2.5e+03) Loesungen 269
+D o=1158 Bueschel 1 10 44.24 118.8 204.3 269 | Arbeit 1.575e+06 | ab_voller_Klasse 1.641e+04 | Tiefe 1:1 2:10 3:44.2 4:119 5:204 6:538 7:269 8:269 9:269 10:269 11:269 12:269 13:269 14:269 15:269 16:269 17:269 18:269 19:269 20:269 21:269 22:269 23:269 24:269 25:269 26:269 27:269 28:269 29:269 30:269 31:269 32:269 33:269 34:269 35:269 36:269 37:269 38:269 39:269 40:269 41:269 42:269 43:269 44:269 45:269 46:269 47:269 48:269 49:269 50:269 51:269 52:269 53:269 54:269 55:269 56:269 57:269 58:269 59:269 60:269 61:269 62:269 63:269 64:269 65:269 66:269 67:269 68:269 69:269 70:269 71:269 72:269 73:269 74:269 75:269 76:269 77:269 78:269
+p=13 K=6 S=2000 je o: Summe Knoten 2.029e+04 (SE 2.5e+03), Loesungen 269, Bueschel j=1..K: 1 10 44.2 119 204 269  Zeit je Knoten 0.439 us
+o=1160: Knoten 16.03 (SE 0.3) Loesungen 0
+D o=1160 Bueschel 1 4 6.062 4.012 0.96 0 | Arbeit 2022 | ab_voller_Klasse 0 | Tiefe 1:1 2:4 3:6.06 4:4.01 5:0.96
+p=13 K=6 S=2000 je o: Summe Knoten 16.03 (SE 0.3), Loesungen 0, Bueschel j=1..K: 1 4 6.06 4.01 0.96 0  Zeit je Knoten 0.385 us
+o=1162: Knoten 2 (SE 0) Loesungen 0
+D o=1162 Bueschel 1 1 0 0 0 0 | Arbeit 61 | ab_voller_Klasse 0 | Tiefe 1:1 2:1
+p=13 K=6 S=2000 je o: Summe Knoten 2 (SE 0), Loesungen 0, Bueschel j=1..K: 1 1 0 0 0 0  Zeit je Knoten 0.339 us

@@ -1,0 +1,44 @@
+# gleichheit13.sh 2026-12-21T22:00:47Z, Commit 34cb4ab, netz13.c 483cf6ab811bf937, netz.c d1772742912534e9
+# Hardware: Intel(R) Xeon(R) Processor @ 2.30GHz, 4 Threads; gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+
+===== 1. info p = 7, 11 (erste Zeile) =====
+p=7: p=7 Transversalen=133 Ursprung=19 davon linear=5 |H_0|=36 Bahnen(H_0)=4
+p=11: p=11 Transversalen=37851 Ursprung=3441 davon linear=9 |H_0|=60 Bahnen(H_0)=63
+
+===== 2. Schaetzer est p = 11, K = 4 (Saat 1, S = 100), K = 5, 6 (Saat 3, S = 200) =====
+K=4 gleich: p=11 K=4 S=100 je o: Summe Knoten 1.872e+10 (SE 1.9e+09), Loesungen 55.68, Bueschel j=1..K: 11 5.34e+03 7.32e+05 1.92e+07  
+K=5 gleich: p=11 K=5 S=200 je o: Summe Knoten 2.312e+09 (SE 4.3e+08), Loesungen 61.64, Bueschel j=1..K: 11 5.34e+03 7.05e+05 1.99e+07 8.52e+07  
+K=6 gleich: p=11 K=6 S=200 je o: Summe Knoten 3.068e+08 (SE 6.4e+07), Loesungen 68.64, Bueschel j=1..K: 11 5.34e+03 7.13e+05 1.93e+07 9.03e+07 5.36e+07  
+
+===== 3. p = 7, K = 1..5, alle o: Summen und Loesungsmengen =====
+K=1: p=7 K=1 o=0..3 Einheiten 3: Knoten 222 Loesungen 41 Bueschel B1=0
+K=2: p=7 K=2 o=0..3 Einheiten 9: Knoten 100 Loesungen 5 Bueschel B1=9 B2=9
+K=3: p=7 K=3 o=0..3 Einheiten 9: Knoten 147 Loesungen 6 Bueschel B1=9 B2=9 B3=6
+K=4: p=7 K=4 o=0..3 Einheiten 9: Knoten 137 Loesungen 4 Bueschel B1=9 B2=9 B3=6 B4=4
+K=5: p=7 K=5 o=0..3 Einheiten 9: Knoten 69 Loesungen 1 Bueschel B1=9 B2=9 B3=6 B4=4 B5=1
+
+===== 4. p = 11, o = 14..62, K = 4, 5, 6: je Einheit; K = 4 gegen teillauf/loes_o3.txt =====
+K=4: p=11 K=4 o=14..62 Einheiten 809: Knoten 1654161 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686; 809 Einheiten je Einheit gleich
+K=5: p=11 K=5 o=14..62 Einheiten 809: Knoten 367927 Loesungen 70 Bueschel B1=809 B2=809 B3=28036 B4=190686 B5=47761; 809 Einheiten je Einheit gleich
+K=6: p=11 K=6 o=14..62 Einheiten 809: Knoten 272382 Loesungen 56 Bueschel B1=809 B2=809 B3=28036 B4=190686 B5=47761 B6=56; 809 Einheiten je Einheit gleich
+K=4: die 56 Loesungen gleich teillauf/loes_o3.txt (Teilergebnis O, P11_ZYKLISCH_7NETZ_OPUS.md §5.2)
+
+===== 5. p = 11, o in {0, 2}, K = 4, Stichprobe jede 145. Einheit (wie p11 gleichheit.sh) =====
+p=11 K=4 o=0..2 Einheiten 16: Knoten 116814824 Loesungen 0 Bueschel B1=16 B2=16 B3=2903 B4=94061; je Einheit gleich
+ja02: 2.789 us je Knoten und Thread
+jb02: 2.432 us je Knoten und Thread
+Abgleich mit volllauf/shard_*/einheiten.txt (Volllauf Nr. 348):
+16 Einheiten verglichen, abweichend: 0
+
+===== 6. p = 13, K = 6, o >= 1092 vollstaendig (Positivkontrolle: desarguessche 9-Netze, erwartet C(10,5) = 252) =====
+p=13 K=6 o=1092..1162 Einheiten 135: Knoten 19445 Loesungen 252 Bueschel B1=135 B2=95 B3=72 B4=143 B5=217 B6=252
+o=1162 vollstaendig: Knoten 3 Loesungen 0
+o=1160 vollstaendig: Knoten 23 Loesungen 0
+o=1093 vollstaendig: Knoten 109 Loesungen 0
+o=1092 vollstaendig: Knoten 182 Loesungen 0
+o=1132 vollstaendig: Knoten 75 Loesungen 0
+o=1158 vollstaendig: Knoten 19053 Loesungen 252
+Python-Pruefung: 252 Netze, gueltig und alle Linien affine Geraden: 252; verschiedene Steigungsmengen: 252
+252 verschiedene Loesungen; sha256 sortiert 5e9e0f6fb8f53f14
+
+ALLES GLEICH
