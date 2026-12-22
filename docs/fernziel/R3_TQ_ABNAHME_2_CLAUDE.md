@@ -2915,3 +2915,67 @@ Lieferung: [`LEAN_CI_AUFTEILUNG_OPUS.md`](LEAN_CI_AUFTEILUNG_OPUS.md), Build-Log
   - Alternativen (a) bis (c) stehen in §2. Empfehlung Claude: (a) so lassen, bis `base` deutlich wächst.
   - (c), also `Step` ohne `T4` als eigenes Lean-Modul, kann in einem späteren Lean-Paket mitlaufen.
 - **Nicht gesehen:** die CI von combinatorics-lean #14, kein API-Zugriff. Geprüft habe ich nur, dass der PR in covering-arrays-theory Bericht und Logs enthält. Die beiden Log-Archive sind lesbar.
+
+## Nachtrag 200 – Satz K in Lean (Opus, PR #675, combinatorics-lean #15), 22.12.2026
+
+Lieferung: [`LEAN_SATZ_K_OPUS.md`](LEAN_SATZ_K_OPUS.md) (kommt mit #675), Build-Log `versuche/lean-satz-k-lauf1-build.txt.gz`. Kurzabnahme.
+
+- **Aussagen selbst gelesen** (`laguerre-arcs/LaguerreArcs/Challenge.lean`, #15):
+  - `IsOA t C` heißt: für jede Spaltenmenge der Größe `t` und jedes Wort genau ein passendes Codewort.
+  - `IsArc L K` heißt: `K` stimmt mit jedem Wort von `L` in höchstens 3 Koordinaten überein.
+  - `no_arc`: ungerades `q`, `IsOA 3 L` auf `q+1` Spalten, Bogen `K` ⇒ `q ≤ 5`.
+  - `no_oa_four`: ungerades `q ≥ 7` ⇒ kein `IsOA 4` auf `q+2` Spalten.
+  - `oa_length_le`: ungerades `q ≥ 7`, `t ≥ 4` ⇒ `n ≤ q + t − 3`.
+  - Das entspricht Nr. 357 samt Folgerungen 1 und 3.
+- **Diff von #15 durchsucht:** `sorry` nur in den drei Aussagen von `Challenge.lean`. Kein `native_decide` (ein CI-Gate verbietet es), kein `axiom`, `admit` oder `implemented_by`.
+- **Lokales Build-Log (Lauf 1) gelesen:**
+  - Build erfolgreich, 9067 Jobs.
+  - Alle Hauptsätze hängen nur an `propext`, `Classical.choice`, `Quot.sound`.
+  - Der Selbsttest des Statement-Vergleichs schlägt wie verlangt an.
+  - Die Suche nach `sorry`/`native_decide` außerhalb von `Challenge.lean` ist leer.
+- **Abweichung vom Plan:** V(c) ist durch „höchstens einer“ aus F3 ersetzt, Qvist wird nicht gebraucht. Das ist schlanker als der Handbeweis und ändert die Aussage nicht.
+- **Offen: CI-Lauf 2** (Lauf 51152265499, maßgeblich), Nachtrag durch Opus im PR #675. #675 ist deshalb **nicht** in dieser Abnahme enthalten, damit der Nachtrag nicht verloren geht.
+- **Workflow:** #15 enthält #14. `lean.yml` läuft dort auch bei `push` und `pull_request`, die Läufe erscheinen also als Checks am PR.
+
+## Nachtrag 201 – Falsifikationstest Satz K (Opus, PR #676), 22.12.2026
+
+Lieferung: [`T4_SATZ_K_FALSIFIKATION_OPUS.md`](T4_SATZ_K_FALSIFIKATION_OPUS.md), `scripts/fernziel/t4_satz_k_falsifikation/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` byte-identisch zu `output.txt` (4 min, ein Thread). `run_sat.sh` habe ich nicht wiederholt (cadical/drat-trim, etwa 5 min laut Skript).
+- **Ergebnis:** Der Test an nichtmiquelschen Ebenen ist nicht durchführbar, weil es keine gibt.
+  - Jede bekannte endliche Laguerre-Ebene ungerader Ordnung ist miquelsch.
+  - Flocks sind Zerlegungen der miquelschen Ebene und liefern keine neue Ebene ungerader Ordnung.
+- **Kalibrierung:**
+  - In L(q) gibt es keinen (q+1)-Bogen für q = 5, 7, 9, 11, 13; bei q = 3 sind es 54. Das zeigen zwei Suchprogramme, für q ≤ 11 zusätzlich SAT-UNSAT mit DRAT-Beweis.
+  - Alle bogenfreien Lemmata bestehen bei q = 3…13.
+  - Die Kontrollen gerader Ordnung schlagen wie erwartet an, auch an zwei nichtmiquelschen Ebenen der Ordnung 8.
+- **Folge:** Satz K gilt für q = 5, 7, 9 schon nach Literatur und Rechnung. Neu ist er für hypothetische nicht-elation Ebenen ab q = 11. Die Folgerung für MDS-Codes ist trotzdem neu, weil ein Code keine miquelsche Ebene voraussetzt.
+
+## Nachtrag 202 – Stärke 5 (Fable, PR #677), 22.12.2026
+
+Lieferung: [`STAERKE5_FABLE.md`](STAERKE5_FABLE.md), `scripts/fernziel/staerke5/`, eine Zeile in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` (11 s) und `gegenlese/run.sh` beide identisch zur Referenz.
+- **Ergebnis (Belegart C, nicht entschieden):**
+  - Satz K′ ist Satz K mit Fehlerterm.
+  - Lemma NC.
+  - Satz S5: Unter (E) gibt es keinen `(q+2, q⁵, q−2)_q`-Code für ungerades q ≥ 15. Für t ≥ 5 folgen dann höchstens q + t − 4 Spalten.
+- **(E):** Jede Laguerre-Fastebene ungerader Ordnung ist ergänzbar. Bekannt ist das nur für q ≤ 9, ab q = 11 ist es offen.
+- **Einordnung:** Kein THEOREMS-Eintrag (C). Der Engpass ist jetzt (E), eine reine Frage der endlichen Geometrie.
+  - Vor einer Weiterarbeit braucht es eine Fremdgegenlese von K′, NC und S5 (Dot).
+  - Gesondert zu prüfen: Gibt es zu (E) Literatur über Steinke 2000 hinaus?
+
+## Nachtrag 203 – Literaturwache Satz K (Gemini Deep Research), 22.12.2026
+
+Lieferung: [`GDR_LITERATURWACHE_SATZ_K.pdf`](GDR_LITERATURWACHE_SATZ_K.pdf) (16 S.), SHA-256 `c8748ef8…ab3c81`.
+
+- **Urteil zur Priorität:** Der Bericht kennt kein Ergebnis wie Satz K. Er nennt die Nichtexistenz von `OA(q⁴;4,q+2,q)` für ungerades q ≥ 11 im nichtlinearen Fall ausdrücklich offen. Das deckt sich mit Dots Prioritätsprüfung.
+- **Stand laut Bericht:**
+  - q = 5: Kounias–Petros.
+  - q = 7: Kokkala–Krotov–Östergård.
+  - q = 9: mittelbar ausgeschlossen über Steinke (Eindeutigkeit), Segre und Hirschfeld.
+  - Miquelsche Ebenen ungerader Ordnung q ≥ 5 haben keinen (q+1)-Bogen.
+  - Ein Gegenbeispiel bräuchte eine nichtmiquelsche Ebene mit lauter nicht-desarguesschen Ableitungen (Chen–Kaerlein). Davon ist kein Beispiel bekannt.
+  - Das stimmt mit Opus' Befund in Nachtrag 201 überein.
+- **Vorbehalt:** Bisi–Rinaldi 2000 (PU.M.A.) behandelt laut Bericht Bögen in Laguerre-Ebenen. Der Volltext ist nicht verifiziert, nach Referat geht es nur um miquelsche Ebenen.
+- **Nr. 357** wird aktualisiert: Falsifikationstest und Literaturwache sind erledigt. Lean ist lokal grün, die CI steht noch aus.
