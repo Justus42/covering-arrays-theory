@@ -1,0 +1,7 @@
+name = "kmeas"
+defaultTargets = ["KDefs"]
+[[lean_lib]]
+name = "KDefs"
+[[lean_lib]]
+name = "Meas"
+globs = ["Meas.+"]
