@@ -1,0 +1,70 @@
+# Erkundung Lemma Z, Radius 4 (Messungen, nicht in run_all.sh, nicht bytegleich wiederholt)
+# 22.12.2026. Hardware: 4 Kerne (Intel Xeon 2,10 GHz), 16 GB; meist 4 Laeufe gleichzeitig.
+# Solver: CaDiCaL 3.1.1 (601d873) ohne Beweis, Kissat 4.0.5 (33c079a); Zeiten Wanduhr.
+# Alle Laeufe: q = 5, Radius 4, Abschluss (--closure), T = 2 mit (M), wenn nicht anders gesagt.
+# "OFFEN" = Zeitlimit ohne Entscheidung, kein Befund.
+# "UNSAT (Sym.)" = unerfuellbar unter erzwungener Symmetrie (--sym): keine Aussage ueber das volle Problem.
+# "UNSAT (Relax.)" kommt nicht vor; Relaxierungen (--sub, --slab, --outer) waren alle erfuellbar oder offen.
+#
+# Kennung | Aufruf r4_cnf.py (q = 5 --T 2 --mbound --closure, ausser angegeben) | Solver | Ergebnis | Zeit
+#
+# 1. Abschluss ohne Stapel (k = 0)
+e01 | --heavy 2 | Kissat | OFFEN | 3600 s
+e02 | --heavy 2,3 | Kissat | OFFEN | 3600 s
+e03 | --heavy 2 --nabe | Kissat | OFFEN | 1800 s
+e04 | --heavy 2 --sym cyc,scal | CaDiCaL | SAT (Hauptlauf r4q5-B2-s0) | 6 s
+e05 | --heavy 2,3 --sym cyc,scal | CaDiCaL | SAT | 5 s
+e06 | --heavy 3 --sym cyc,scal | CaDiCaL | UNSAT (Sym.) | 55 s
+e07 | --heavy 2 / 2,3 --sym cyc,neg | CaDiCaL | SAT / SAT | 19 s / 14 s
+e08 | --heavy 3 --sym cyc,neg | CaDiCaL | UNSAT (Sym.) | 85 s
+e09 | --heavy 3 --sym scal | CaDiCaL | OFFEN | 900 s
+e10 | --heavy 3 --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | CaDiCaL | UNSAT (Sym.) | 10 s
+e11 | --heavy 3 --sb | CaDiCaL | OFFEN | 900 s
+#
+# 2. Stapel k = 1
+e20 | --heavy 2 --stack 1 | CaDiCaL | OFFEN | 1200 s
+e21 | --heavy 2 --stack 1 --sb | CaDiCaL | OFFEN | 1200 s
+e22 | --heavy 2,3 --stack 1 --sb | CaDiCaL | OFFEN | 1200 s
+e23 | --heavy 2 --stack 1 --sb3 --fix faelle/g2-00..03.fix (4 Laeufe) | CaDiCaL | OFFEN (alle 4) | je 1500 s
+e24 | --heavy 2 --stack 1 --sb3 --sbcol --fix faelle/g2-00.fix | Kissat | OFFEN | 1200 s
+e25 | --heavy 2 --stack 1 --sb3 --sbcol --fix faelle/g2-02.fix | CaDiCaL | OFFEN | 1200 s
+e26 | --heavy 2 --stack 1 --outer 3 | CaDiCaL / Kissat | OFFEN / OFFEN | je 1200 s
+e27 | --heavy 2 --stack 1 --outer 2 | CaDiCaL | SAT | 23 s
+e28 | --heavy 2 --stack 1 --sub 0123 / 01234 / 012345, --slab 34 / 345 / 3456 | CaDiCaL | alle SAT | <= 9 s
+e29 | --heavy 2 --stack 1 --sym scal,swap01 / cyc3 / cyc3,scal / neg | CaDiCaL | UNSAT (Sym.) | 1-3 s
+#     (scal, neg: eine schwere Ebene x_c = a != 0 kann nicht unter v -> 2v bzw. v -> -v invariant sein;
+#      cyc3: Punkte des Stapelwuerfels sind fest, ihre vier Aussenachsen zyklisch vertauscht, also leer)
+e30 | --heavy 2 --stack 1 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | CaDiCaL | SAT (Hauptlauf r4q5-B2-s1) | 678 s
+e31 | --heavy 2 --stack 1 --fix faelle/g2-01.fix --sym gen=0.2.1.4.3.6.5:01324.01234.01234.01234.01234.01234.01234 | CaDiCaL | OFFEN | 900 s
+e32 | --heavy 2 --stack 1 --fix faelle/g2-02.fix --sym gen=1.0.2.4.3.6.5:01234.01234.01243.01234.01234.01234.01234 | CaDiCaL | OFFEN | 900 s
+e33 | --heavy 2 --stack 1 --fix faelle/g2-04.fix --sym gen=2.1.0.4.3.6.5:01423.01243.01342.01234.01234.01234.01234 | CaDiCaL | OFFEN | 900 s
+#
+# 3. Stapel k = 2
+e40 | --heavy 2 --stack 2 --sym gen=0.1.3.2.5.6.4 / 1.0.3.2.5.6.4 / 0.1.3.2.4.5.6 (Werte fest) | CaDiCaL | UNSAT (Sym.) | je 1 s
+e41 | --heavy 2 --stack 2 --sym gen=1.0.3.2.5.4.6 (Werte fest) | CaDiCaL | OFFEN | 1500 s
+e42 | --heavy 2 --stack 2 --fix faelle/g2-02/00/03.fix --sym gen=1.0.2.3.5.6.4:..(Automorphismus).. | CaDiCaL | UNSAT (Sym.) | je 1 s
+e43 | --heavy 2 --stack 2 --outer 0 / 1 --core 0123; --outer 1; --outer 2 | CaDiCaL | SAT | <= 21 s
+e44 | --heavy 2 --stack 2 --outer 2 --core 0123 | CaDiCaL | OFFEN | 500 s
+#     k = 2 entschieden durch Umbenennung des Zeugen k = 1 (Hauptlauf r4q5-B2-s2), nicht durch Suche.
+#
+# 4. Stapel k = 3, 4, 5
+e50 | --heavy 2 --stack 3 / 4 / 5 --sym (zyklisch auf den Stapelspalten, Werte 02341 in Spalten 0, 1) | CaDiCaL | UNSAT (Sym.) | 0-1 s
+e51 | --heavy 2 --stack 5 --sym gen=1.0.6.2.3.4.5 (Werte fest) | CaDiCaL | UNSAT (Sym.) | 0 s
+e52 | --heavy 2 --stack 3 --fix (Teile des Zeugen k = 2: Traeger in {0,1,2,3}; die zwei Stapelwuerfel; dazu Abstand <= 2; dazu eine Aussenspalte) | CaDiCaL | OFFEN (alle 4) | je 1200 s
+e53 | --heavy 2 --cubes 012,016,046,056 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | CaDiCaL | SAT (Hauptlauf r4q5-B2-w4: Stapel der Hoehe 4 ueber {0,6}) | 530 s
+e54 | dasselbe mit --cubes 012,036,046,056 / 036,046,056 / 016,046,056 | CaDiCaL | abgebrochen nach e53 | je 560 s
+e55 | k = 5 ueber {0,6} mit derselben Symmetrie: --cubes 012,016,026,036,046,056 (--heavy 2 und 2,3, mit --fix g2-00), --cubes 016,026,036,046,056, --cubes 012,013,014,015,016 | CaDiCaL | OFFEN (alle 4) | je 2400 s
+e56 | --heavy 2 --stack 5 --fix (Teile des Zeugen k = 4: x_6 = 0; vier Stapelwuerfel; dazu Abstand <= 2; x_6 = 0 und Abstand <= 3) | CaDiCaL | OFFEN (alle 4) | je 1200 s
+#
+# 5. Nebenfragen (Bericht §7)
+e60 | --heavy 2 --stack 1 --tmin 3 --fix faelle/g2-00.fix --sym gen=(wie e30) | CaDiCaL | OFFEN | 900 s
+e61 | q = 7: 7 --T 2 --mbound --heavy 3 --closure --sym cyc,scal (2 423 356 Var., 13 013 836 Klauseln, Erzeugung 22 s, 1,6 GB) | CaDiCaL | OFFEN | 1800 s
+#
+# 6. Unbedeckte Punkte (--tmin R: t_w >= 1 fuer alle Punkte bis Abstand R; dort zaehlen alle n Achsen)
+e62 | --heavy 2 --tmin 3 --sym cyc,scal | CaDiCaL | SAT (Hauptlauf r4q5-N3-s0) | 4 s
+e63 | --heavy 2 --stack 1 --tmin 3 --fix faelle/g2-00/01/02/04.fix --sym gen=(Automorphismus wie e30-e33) | CaDiCaL | OFFEN (alle 4; g2-00 Fortsetzung von e60) | je 1800 s
+e64 | --heavy 2 --stack 1 --tmin 2 --fix faelle/g2-00/01/02/04.fix --sym gen=(wie e63) | CaDiCaL | g2-00 SAT (Hauptlauf r4q5-N2-s1), die drei anderen danach abgebrochen | je 424 s
+e65 | --heavy 2 --cubes 012,016,046 --tmin 2 --fix faelle/g2-00.fix --sym gen=(wie e30) | CaDiCaL | SAT (Hauptlauf r4q5-N2-w3: Stapel der Hoehe 3 ueber {0,6}) | 209 s
+e66 | --heavy 2 --cubes 012,016,046,056 --tmin 2 (Stapel 4) / --cubes 012,016,046 --tmin 3 (Stapel 3), sonst wie e65 | CaDiCaL | OFFEN / OFFEN | je 1800 s
+#
+# Summe der Erkundung (Solverzeit, Summe ueber Laeufe): rund 67 700 s = 18,8 Thread-h.
