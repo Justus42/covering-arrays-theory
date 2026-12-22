@@ -16,6 +16,7 @@ Außerhalb der Stufen, ungeprüft, kein Status.
 | **Zerfall:** In der Kugel mit Nabe liegt jede Zeile `≠ s` im Abstand 3, also in genau einem Würfel durch `s`. Die Deckung folgt aus den Würfelbedingungen. Die einzige Kopplung zwischen Würfeln sind die `t_w`-Schranken. | hergeleitet (§5); an allen Zeugen gezählt | Kugel Radius 3 |
 | Abschluss im Radius 4 (jeder Würfel der Kugel lateinisch oder Grenzprofil), `q = 3`: Stapel höchstens 2 (`k = 3` und Kugel unlösbar); mit Nabe schon `k = 1` unlösbar | LRAT (zwei Prüfer) und SAT mit Zeugen | `q = 3`, `T = 3` und `T` frei |
 | Abschluss im Radius 4, `q = 5`, `T` frei, schwere Ebenen 2 oder 3: lösbar bis `k = 5 = q` | SAT mit Zeugen (Erkundung, `pruefe_zeuge` OK) | `q = 5` |
+| Abschluss im Radius 4, `q = 5`, `T = 3`: ohne Stapel lösbar, `k = 5` nach 30 min offen | SAT mit Zeuge (Erkundung) bzw. Messung | `q = 5` |
 | Abschluss im Radius 4, `q = 5`, `T = 2`: schon ohne Stapel nicht entschieden (3 × 20 min, 1 × 60 min) | Messung, kein Befund | `q = 5` |
 | Bedingte Folgerung: Gilt für die Ausnahme-Stapelhöhe `Στ² ≤ K·Στ` und ist `T` beschränkt, dann `d/Q ≥ 4 + c(K, T) − 100/q` | Überschlag mit Astras Konstanten (§7), nicht gegengelesen | geradeneinfach, `q ≥ 1000` |
 
@@ -118,13 +119,14 @@ Die Bedingung (A) ist stärker als Fables Test: Sie verbietet jeden anderen Wür
 | 3 | A3 (`T = 3`) | SAT | SAT | SAT | **UNSAT** | **UNSAT** | UNSAT | UNSAT ab `k = 1` |
 | 3 | A∞ | SAT | SAT | SAT | **UNSAT** | **UNSAT** | UNSAT | UNSAT ab `k = 1` |
 | 5 | `g ∈ {2,3}`, `T` frei | SAT | SAT | SAT | SAT | SAT (`k = 5`) | offen (30 min) | `k = 5` SAT |
-| 5 | `g ∈ {2,3}`, `T = 3` | läuft | | | | läuft | | |
-| 5 | `g = 2`, `g = 3`, `g ∈ {2,3}`; `T = 2` | offen (je 20 min; `g ∈ {2,3}` zusätzlich 60 min, läuft) | | | | | | |
+| 5 | `g ∈ {2,3}`, `T = 3` | SAT | | | | offen (30 min) | | |
+| 5 | `g = 2`, `g = 3`, `g ∈ {2,3}`; `T = 2` | offen (je 20 min; `g ∈ {2,3}` zusätzlich 60 min) | | | | | | |
 
 Belegart: `q = 3` mit LRAT (zwei Prüfer) bzw. geprüftem Zeugen (Hauptläufe `q3-R4*`). `q = 5` ist Erkundung ohne Beweis ([`erkundung.txt`](../../scripts/fernziel/lemma_z_stapelhoehe/erkundung.txt)): Die SAT-Zeugen liegen unter `zeugen/erkundung/` und sind mit `pruefe_zeuge.py` geprüft; „offen“ heißt Zeitlimit ohne Entscheidung, kein Befund.
 
 - **`q = 3`:** Mit Abschluss ist der Stapel höchstens 2. Eine Nabe (alle Flächen durch `s` einfach belegt) ist nicht einmal in einem Würfel Streuner. Bei `q = 3` liegt der Abschluss nahe am Gleichheitsfall des 33ers, und der 33er hat keine Streuner (§3).
 - **`q = 5`, `T` frei:** Leer und `k = 1, 2, 3, 5` sind lösbar, `k = 5` auch als Nabe. Der volle Stapel verträgt sich also mit dem Abschluss. Die Zeugen haben `max t_w = 4` (ohne Nabe) bzw. 5 (Nabe) und 536–564 Zeilen. Die Bindung, die bei `q = 3` greift, fehlt hier.
+- **`q = 5`, `T = 3`:** Das lokale Grenzprofil vom Radius 4 ohne Stapel existiert (Zeuge mit 547 Zeilen, `max t_w = 3`, alle 595 Würfel der Kugel vom Grenzprofiltyp, keiner lateinisch). Der volle Stapel `k = 5` ist nach 30 min nicht entschieden.
 - **`q = 5`, `T = 2`:** Schon die leere Kugel (Abschluss ohne Stapel) ist nicht entschieden (1,37–1,44 Mio. Variablen, 6,4–6,9 Mio. Klauseln). Ob es das lokale Grenzprofil vom Radius 4 mit `t_w ≤ 2` bei `q = 5` überhaupt gibt, ist damit offen.
 
 ### 7. Einordnung
@@ -219,7 +221,7 @@ deviations:  RUN_LOG/STATUS nicht geändert (Auftrag), Kurzzeile in §8; q = 4 n
              Budget Erstlauf ≈ 1,5 Thread-h, Repro 2 × 0,8 Thread-h, Erkundung ≈ 4,5, gesamt ≈ 8 von 30
 unverified:  §7 Überschlag (C, nicht gegengelesen); Zentrumslemma allgemein (hergeleitet, LRAT nur
              q = 3, 5, 7); Erkundung q = 5 Radius 4 (SAT-Zeugen geprüft, UNSAT nicht belegt);
-             q = 5, T = 2 Abschluss offen (Messung, kein Befund)
+             q = 5 Abschluss offen: T = 2 ohne Stapel, T = 3 bei k = 5 (Messung, kein Befund)
 repro:       cd scripts/fernziel/lemma_z_stapelhoehe && ./run_all.sh
              output.txt sha256 bf845bbb93c27e83971e8cb168f0565f55ed3ae507c11591da2c4332043289d2
 decision_question: Welcher nächste Test?
