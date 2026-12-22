@@ -1,0 +1,2 @@
+neg_skel7_s4_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1778 cpu=0.12 wall=0 lrat_sha256=3d2b45ecf907c09a23058158cf16d753ce327db5e3437312a6d6690645fcbb62 xz_bytes=215072
+drat-trim neg_skel7_s4_c0: s VERIFIED

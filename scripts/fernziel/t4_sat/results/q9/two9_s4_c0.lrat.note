@@ -1,0 +1,1 @@
+ungültig: solve_cert.sh wurde während des Laufs geändert; der Nachlauf des Skripts hat Hash und xz mit leerem Strom überschrieben. Lauf ohne Ergebnis (Budget erschöpft), daher ohne Belang.
