@@ -1,0 +1,1 @@
+skel9_s4_c2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=18923624 cpu=7696.17 wall=8797 lrat_sha256=n/a xz_bytes=n/a

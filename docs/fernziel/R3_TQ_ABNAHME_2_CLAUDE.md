@@ -2435,3 +2435,74 @@ Lieferung: [`P11_GEGENLESE_FOLGEN_348_DOT.md`](P11_GEGENLESE_FOLGEN_348_DOT.md) 
   1. Ein gekoppelter Dreierschnitt als Hebel statt der Eindeutigkeit der Ebene.
   2. Eine Symmetrie vom Fahnentyp als engster Pilot.
   3. Zertifikate je `(o, g₂)` für eine zweite, unabhängige Suche.
+
+## Nachtrag 176 – Machbarkeit Nr. 348 bei p = 13 (Opus, PR #641), 22.12.2026
+
+Lieferung: [`P13_MACHBARKEIT_OPUS.md`](P13_MACHBARKEIT_OPUS.md), Code `scripts/fernziel/p13_machbarkeit/`. Kurzabnahme.
+
+- **Ergebnis (Rechnung).** Ein Volllauf für 9-Netze bei `p = 13` ist **nicht tragbar**.
+  - Geschätzt sind etwa `9·10²⁰` Knoten, rund `10¹²` Thread-Stunden.
+  - Engpass ist die Büschelphase. Symmetrie, Nr. 343 als Abschneideregel und klassenweise Normierung bringen nichts Wesentliches.
+  - Tragbar wäre nur eine Teilklasse, etwa `o ≥ 401` mit rund 61 Thread-h.
+- **Werkzeug.** `netz13.c` ist mit `netz.c` gleichwertig.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `gleichheit13.sh` lief bei mir mit 2 Threads in 10,7 min mit rc 0 und „ALLES GLEICH“. Die Positivkontrolle ergab 252 desarguessche 9-Netze.
+- **Folge.** Der Primzahlstrang bleibt bei `p = 11`. Bei `p = 13` geht es nur über Theorie (Nr. 343, GDR-Muster `k₀(p)`), nicht über Suche.
+
+## Nachtrag 177 – Lean MDS q = 9, Stufe 3 Teil 2: K5 unter B6 (Opus, PR #642), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE3B_OPUS.md`](LEAN_MDS_Q9_STUFE3B_OPUS.md). Lean liegt in combinatorics-lean PR #11. Kurzabnahme.
+
+- **Ergebnis.** `no_code_eleven_t5_of_B6` besagt: Unter B6 gibt es keinen `(11, 9⁵, 7)`-Code.
+  - B6 ist die Klassifikation der 6-MOLS(9) mit 15 Vertretern.
+  - Die Axiome sind nur die drei Standardaxiome, nach Bericht.
+- **Reproduziert.**
+  - `export.py k5` und `export.py k4` sind bytegleich (SHA `3d18cb20…`, `b7c40e3f…`).
+  - Den Diff von combinatorics-lean #11 habe ich gelesen. Er führt kein neues `sorry`, `native_decide`, `axiom`, `admit` und keine `implemented_by`-Zeile ein.
+  - **Nicht gesehen** habe ich die CI. Diese Sitzung hat keinen API-Zugriff auf combinatorics-lean. Justus prüft vor dem Merge, dass der Lauf grün ist.
+- **Stand Lean.** Stufen 1 und 2 sind fertig. K4 ist unter B7 bewiesen, K5 unter B6. Als Nächstes folgt Stufe 4 Teil 1: K6 unter B5. Der Folgeauftrag steht im Bericht.
+
+## Nachtrag 178 – P11-Tripelzwang (Fable, PR #643), 22.12.2026
+
+Lieferung: [`P11_TRIPELZWANG_FABLE.md`](P11_TRIPELZWANG_FABLE.md), Code `scripts/fernziel/p11_tripelzwang/`. Kurzabnahme.
+
+- **Ergebnis.** Fable findet keinen Mechanismus. Dafür liefert der Bericht ein Gegenmodell eine Stufe über Satz K1 und benennt die erste offene Stufe.
+  - **Fünfeck-Code:** ein `(5, 11³, 3)`-Code ohne zyklisches Tripel. Er ist das erste Teil einer Familie für `p ≡ 1 (mod 5)`.
+  - **Die Bauart endet bei fünf Spalten.** Die einzige sechste Spalte gibt viele zyklische Tripel, eine siebte gibt es nicht.
+  - **Satz R:** Der `p`-Rang eines `k`-Netzes ist höchstens `(p² + k)/2`. Moorhouses Vermutung reicht damit nur für `t = 4, 5`.
+  - **Offen ist jetzt genau:** `Z_3(11, 6)` (jeder `(6, 11³, 4)`-Code hat ein zyklisches Tripel) oder `Z_4(11, 6)`. Jede der beiden Aussagen gäbe mit Nr. 349 alle vier Zellen `t = 4…7`.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh` lief 4,2 min, `diff output.txt` war leer.
+- **Neu eingetragen: Nr. 351 und Nr. 352, beide B-r** (rechnerischer Teil). Satz T, Satz 5E, Lemma Q und Satz R bleiben Handbeweise ohne Gegenlese. Satz R ist vermutlich bekannt, Moorhouse prüfen. Sie bekommen keine eigene Zeile, bis sie gegengelesen sind.
+
+## Nachtrag 179 – t = 4: SAT mit Budget (Opus, PR #644), 22.12.2026
+
+Lieferung: [`T4_SAT_OPUS.md`](T4_SAT_OPUS.md), Code und Zertifikate `scripts/fernziel/t4_sat/`. Kurzabnahme.
+
+- **Ergebnis (Rechnung).** Bei keinem `q` gibt es ein SAT.
+  - `q = 4, 5, 7, 8`: beide Modelle UNSAT, mit LRAT und DRAT geprüft.
+  - `q = 9`: `two` ist in 4 von 7 Fällen UNSAT, `skel` in 1 von 3. Die übrigen Fälle erschöpften das Budget von 4 h. Die **Kalibrierung ist nicht entschieden**.
+  - `q = 11`: `two` ist in 7 von 12 Fällen UNSAT. 2 Fälle erschöpften das Budget, 3 Fälle und `skel` 0–3 sind nicht gestartet.
+  - Nebenbefund: Das Paarwortskelett mit Disjunkt-Paar-Regel ist bei `q = 7` erfüllbar. Die `x_T` werden also gebraucht.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - Neu erzeugte CNF-Dateien sind bytegleich mit den Angaben in `results` (`two` 11 Fälle 1 und 4, `skel` 9 Fall 2).
+  - `two` 11 Fälle 1 und 4 habe ich mit CaDiCaL (gepinnte Version) neu gelöst und mit drat-trim geprüft: `s VERIFIED`, beide UNSAT.
+- **K1 (Hinweis).** Vier Hash-Werte bei `q = 9` stehen auf `n/a`, weil während der Läufe ein Skript geändert wurde (Teil 5 des Berichts). Die betroffenen UNSAT-Fälle sind schnell, ein Nachlauf genügt.
+- **Bewertung.** Fortschritt gibt es nur in den 2-Kreis-Fällen. Die harten Fälle (C1-Typ) sind bei `q = 9` mit 4 h pro Fall nicht zu knacken. Noch mehr Budget lohnt sich erst, wenn die Kodierung schärfer ist, zum Beispiel durch Würfel/Cubes (`cubes.py` liegt bei) oder durch einen Astra-Ansatz.
+
+## Nachtrag 180 – Literaturwache (GDR): Ebenen der Ordnung 11 mit Elation, MOLS über ℤ₁₁, 22.12.2026
+
+Lieferung: [`GDR_LITERATURWACHE_P11_ELATION.pdf`](GDR_LITERATURWACHE_P11_ELATION.pdf) (Upload). Kurzabnahme. Die Quellen habe ich nicht einzeln nachgeprüft.
+
+- **Bekannt.**
+  - **Elation ⇒ desarguessch bei Ordnung 11:** Das ist rechnerisch seit Langem bekannt. Eine Elation entspricht einer vollständigen Orthomorphismenmenge von ℤ₁₁, und diese ist eindeutig (Johnson–Dulmage–Mendelsohn 1961, laut Evans 2015; Cates–Killgrove 1981; Evans–McFarland 1984; Lazebnik–Thomason 2004). Für `p = 13` gilt das ebenso. Ab `p ≥ 17` ist es offen.
+  - **Die translationsinvariante Teilaussage von Nr. 348** ist ebenfalls bekannt: Nach Lazebnik–Thomason 2004 ist jede Orthomorphismen-Clique der Größe ≥ 4 über F₁₁ linear.
+  - **Nr. 350 ist damit teilweise bekannt.** Der Elationsteil ist es, die Äquivalenz mit dem zyklischen Tripel nach GDR nicht.
+- **Vermutlich neu.**
+  - **Nr. 348 im uneingeschränkten Suchraum**, also beliebige Transversalen-Zerlegungen ohne Translationsannahme.
+  - **Die Folgerung aus Nr. 350:** Jede Ebene der Ordnung 11 mit einem zyklischen 3-Teilnetz ist desarguessch, ganz ohne Kollineation.
+  - GDR fordert, die Vollständigkeit im uneingeschränkten Raum zu belegen. Das ist mit Dots Gegenlese erledigt: K7–K9 sowie Nachtrag 175 decken alle 37 851 Transversalen ab, nicht nur die 3 441 Orthomorphismen.
+- **Muster `k₀(p)`.** `k₀(p) = (p+3)/2` für `p ≡ 3 (mod 4)` und `(p+5)/2` für `p ≡ 1 (mod 4)`; das ergibt 5, 7, 9, 11 für `p = 7, 11, 13, 17`. Nach Evans 1992 und Pott 1993 ist `k₀ − 1` nicht hinreichend. Nr. 348 trifft also genau die Schwelle bei `p = 11`.
+- **K1 (Abgleich nötig).** Dot zählte in Nachtrag 175, K6, translationsinvariante Familien mit mindestens einer nichtlinearen Funktion: 3 432, 1 980, 704, 0 für `K = 4…7`. GDR liest Lazebnik–Thomason als „max2 = 3“, also höchstens 3 Orthomorphismen in einer nichtlinearen Clique. Beides passt nur zusammen, wenn `K` anders zählt, zum Beispiel einschließlich der Normierungsfunktionen, oder wenn GDR die Größe `max2` anders deutet. Für Nr. 348 selbst ist das unerheblich, weil Nr. 348 auf der Vollsuche beruht. Die Frage gehört aber in die nächste Gegenlese, bevor etwas nach außen geht.
+- **Literaturtabelle.** In THEOREMS ist sie bei Nr. 350 vermerkt. Die Abgrenzung gegen Lazebnik–Thomason 2004 und Evans–McFarland 1984 ist für eine Einreichung Pflicht.
