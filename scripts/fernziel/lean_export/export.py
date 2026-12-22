@@ -27,6 +27,11 @@ Step k4 (no (11, 9^4, 8)_9 code, chain of Nr. 317, under the classification of 7
 Step k5 (no (11, 9^5, 7)_9 code, chain MDS_Q9_REST_OPUS.md, under the classification of
 6-MOLS(9)): see `k5` below.
 
+Step k6a (K6.1, (7, 9^2, 6) -> (8, 9^3, 6) under the classification of 5-MOLS(9)): see `k6a`.
+
+Step k6m (measurements for K6.2 - K6.4 and the coloring question, no certificates): see `k6m`.
+Needs numpy and pynauty.
+
 Every number in the output is checked again here (agreements, colors, iso); the Lean kernel
 checks them independently. Deterministic: same input, same bytes.
 """
@@ -221,7 +226,7 @@ def dec(e, n):
 
 
 def popcount(x):
-    return bin(x).count("1")
+    return x.bit_count()
 
 
 def ec_search(W, n, k, admissible):
@@ -407,8 +412,336 @@ def k5():
     }
 
 
+# ---------------------------------------------------------------- step k6a (K6.1)
+
+def nauty_graph(C):
+    import pynauty
+    n = len(C[0])
+    N = len(C)
+    adj = {i: [] for i in range(N + 9 * n + n)}
+    for i, w in enumerate(C):
+        for j, v in enumerate(w):
+            adj[i].append(N + 9 * j + v)
+    for j in range(n):
+        for v in range(9):
+            adj[N + 9 * j + v].append(N + 9 * n + j)
+    parts = [set(range(N)), set(range(N, N + 9 * n)), set(range(N + 9 * n, N + 10 * n))]
+    return pynauty.Graph(len(adj), adjacency_dict=adj, vertex_coloring=parts)
+
+
+def code_cert(C):
+    import pynauty
+    return pynauty.certificate(nauty_graph(C))
+
+
+def sim_ec_np(W, n, ec, admissible, sols, k_conf):
+    """Independent re-run of a search-tree certificate (semantics of `ecRun`), with conflicts from
+    an agreement matrix (numpy) instead of masks: u, v conflict iff they agree in >= k_conf
+    coordinates (which is the same as sharing a pattern on some k_conf-set of columns)."""
+    import numpy as np
+    N = len(W)
+    A_ = np.array([dec(e, n) for e in W], dtype=np.int8)
+    sols = set(sols)
+    conf_cache = {}
+
+    def confm(u):
+        if u not in conf_cache:
+            ag = (A_ == A_[u]).sum(axis=1) >= k_conf
+            conf_cache[u] = int("".join("1" if b else "0" for b in ag[::-1]), 2)
+        return conf_cache[u]
+
+    def hits(P):
+        m = np.ones(N, dtype=bool)
+        for j, v in P:
+            m &= A_[:, j] == v
+        return [int(i) for i in np.nonzero(m)[0]]
+
+    cs = ec["records"]
+    st = [(0, (1 << N) - 1)]
+    pos = steps = 0
+    while st:
+        S, A = st.pop(0)
+        steps += 1
+        if A == 0 and S in sols:
+            continue
+        P, us = cs[pos]
+        pos += 1
+        P = [tuple(p) for p in P]
+        assert admissible(P)
+        HP = hits(P)
+        assert not any(S >> u & 1 for u in HP)
+        assert [u for u in HP if A >> u & 1] == sorted(us)
+        st = [(S | 1 << u, A & ~confm(u)) for u in us] + st
+    assert pos == len(cs)
+    return steps
+
+
+def skey(e, n):
+    """Order of the depth-first search of the Lean checker `dfsS`: digit 0 first."""
+    return tuple(e // 9 ** j % 9 for j in range(n))
+
+
+def cand_list_s(X, s):
+    n = len(X[0])
+    return sorted((enc(c) for c in candidates(X, s)), key=lambda e: skey(e, n))
+
+
+def k6a():
+    """K6.1: (7, 9^2, 6) -> (8, 9^3, 6) under the classification of 5-MOLS(9) (56 species)."""
+    import time
+    cl = classes()
+    rep_ids = [f"n07k2-{i:02d}" for i in range(1, 57)]
+    t3_ids = [f"n08k3-{i:02d}" for i in range(1, 6)]
+    t3, t3certs = [], []
+    for cid in t3_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        t3.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+        t3certs.append(code_cert(D))
+    assert len(set(t3certs)) == 5
+    trip7 = list(itertools.combinations(range(7), 3))
+    reps, cands, unions = [], [], []
+    for p, cid in enumerate(rep_ids):
+        t0 = time.time()
+        X, sha = words(cid, cl)
+        X = sorted(X, key=enc)
+        L = cand_list_s(X, 2)
+        hit = {tuple((j, x[j]) for j in T) for x in X for T in trip7}
+
+        def okP(P, hit=hit):
+            P = tuple(tuple(q) for q in P)
+            return (len(P) == 3 and len({j for j, _ in P}) == 3 and all(j < 7 and v < 9 for j, v in P)
+                    and P not in hit)
+        un = ec_search(L, 7, 3, lambda P, hit=hit: P not in hit)
+        assert all(popcount(m) == 648 for m in un["sols"])
+        sim_ec_np(L, 7, un, okP, un["sols"], 3)
+        split = []
+        for m in un["sols"]:
+            U = [e for i, e in enumerate(L) if m >> i & 1]
+            ec, colors = layer_ec(U, 7, 2)
+            sim_ec_np(U, 7, ec, lambda P: len(P) == 2 and P[0][0] < P[1][0] < 7 and all(v < 9 for _, v in P),
+                      ec["sols"], 2)
+            Yg = [x + (0,) for x in X] + [dec(e, 7) + (c,) for e, c in zip(U, colors)]
+            q = t3certs.index(code_cert(Yg))
+            split.append({"mask": m, "records": ec["records"], "layers": ec["sols"], "colors": colors,
+                          "nodes": ec["nodes"], "cls": q, "iso": iso_to(t3[q]["D"], Yg)})
+        reps.append({"id": cid, "sha256_words": sha, "words": [enc(x) for x in X]})
+        cands.append(L)
+        unions.append({"records": un["records"], "sols": un["sols"], "nodes": un["nodes"], "split": split})
+        print(f"k6a {cid}: {len(L)} candidates, union nodes {un['nodes']}, solutions {len(un['sols'])}, "
+              f"classes {[s['cls'] for s in split]}, layer nodes {[s['nodes'] for s in split]}, "
+              f"{time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    return {
+        "step": "k6a",
+        "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
+                    "candidate lists in the order of the depth-first search (digit 0 first)",
+        "reps": reps,
+        "cands": cands,
+        "union": unions,
+        "t3": [{k: v for k, v in c.items() if k != "D"} for c in t3],
+    }
+
+
+# ---------------------------------------------------------------- step k6m (measurements)
+
+def cand_levels_np(X, t):
+    """Candidates (agreement <= t with every word) of an MDS code X of strength t, by a
+    level-wise depth-first search: a prefix of length j + 1 survives if for no t-set T of the
+    first j columns the codeword determined by T agrees in column j. Returns the candidates and
+    the number of surviving prefixes per level (the nodes of the search)."""
+    import numpy as np
+    X = np.array(X, dtype=np.int64)
+    N, n = X.shape
+    assert N == 9 ** t
+    look = {}
+    for T in itertools.combinations(range(n), t):
+        key = sum(X[:, j] * 9 ** i for i, j in enumerate(T))
+        tab = np.full(9 ** t, -1, dtype=np.int64)
+        tab[key] = np.arange(N)
+        assert (tab >= 0).all()
+        look[T] = tab
+    P = np.zeros((1, 0), dtype=np.int64)
+    sizes = []
+    for j in range(n):
+        P = np.repeat(P, 9, axis=0)
+        P = np.hstack([P, np.tile(np.arange(9), len(P) // 9)[:, None]])
+        ok = np.ones(len(P), bool)
+        for T in itertools.combinations(range(j), t):
+            key = sum(P[:, a] * 9 ** i for i, a in enumerate(T))
+            ok &= X[look[T][key], j] != P[:, j]
+        P = P[ok]
+        sizes.append(int(len(P)))
+    return P, sizes
+
+
+def pat_ids(C, k):
+    import numpy as np
+    n = C.shape[1]
+    Ts = list(itertools.combinations(range(n), k))
+    P = np.empty((len(C), len(Ts)), dtype=np.int64)
+    for ti, T in enumerate(Ts):
+        P[:, ti] = ti * 9 ** k + sum(C[:, j] * 9 ** (k - 1 - i) for i, j in enumerate(T))
+    return P, len(Ts) * 9 ** k
+
+
+def ec_np(C, k, adm=None):
+    """Exact cover of the k-patterns (admissible ones) by words of C, numpy version of
+    `ec_search` (pattern with the fewest available hitters, all of them as children).
+    Returns nodes, solutions (lists of indices), dead nodes, largest branching."""
+    import numpy as np
+    import threading
+    N = len(C)
+    PID, NP = pat_ids(C, k)
+    if adm is None:
+        adm = np.ones(NP, bool)
+    order = np.argsort(PID.ravel(), kind="stable")
+    owners = order // PID.shape[1]
+    starts = np.searchsorted(PID.ravel()[order], np.arange(NP + 1))
+    avail = np.ones(N, bool)
+    cnt = np.bincount(PID.ravel(), minlength=NP).astype(np.int64)
+    hit = np.zeros(NP, bool)
+    st = {"nodes": 0, "sols": [], "dead": 0, "maxus": 0}
+    chosen = []
+
+    def rec():
+        st["nodes"] += 1
+        m = np.where(adm & ~hit, cnt, 1 << 40)
+        i = int(np.argmin(m))
+        if m[i] == 1 << 40:
+            st["sols"].append(sorted(chosen))
+            return
+        del m
+        us = [int(u) for u in owners[starts[i]:starts[i + 1]] if avail[u]]
+        st["maxus"] = max(st["maxus"], len(us))
+        st["dead"] += not us
+        for u in us:
+            av = np.nonzero(avail)[0]
+            conf = av[(C[av] == C[u]).sum(1) >= k]
+            del av
+            avail[conf] = False
+            np.subtract.at(cnt, PID[conf].ravel(), 1)
+            new = PID[u][~hit[PID[u]]]
+            hit[new] = True
+            chosen.append(u)
+            rec()
+            chosen.pop()
+            hit[new] = False
+            np.add.at(cnt, PID[conf].ravel(), 1)
+            avail[conf] = True
+
+    sys.setrecursionlimit(1000000)
+    threading.stack_size(1 << 29)
+    th = threading.Thread(target=rec)
+    th.start()
+    th.join()
+    return st
+
+
+def propagation_np(U, t, max_groups=None):
+    """Propagation coloring of K4 (a vertex gets the last color not excluded by a conflicting
+    colored vertex; conflict = agreement >= t), started from every rainbow group: the 8 words
+    sharing a t-pattern. Returns {outcome: number of groups}, outcome ok / stall / contra."""
+    import numpy as np
+    U = np.array(U)
+    N, n = U.shape
+    conf = ((U[:, None, :] == U[None, :, :]).sum(2) >= t) & ~np.eye(N, dtype=bool)
+    res, tried = {}, 0
+    for T in itertools.combinations(range(n), t):
+        groups = {}
+        for u in range(N):
+            groups.setdefault(tuple(U[u, list(T)]), []).append(u)
+        for key in sorted(groups):
+            rb = groups[key]
+            if len(rb) != 8 or (max_groups is not None and tried >= max_groups):
+                continue
+            tried += 1
+            color = np.zeros(N, np.int64)
+            color[rb] = np.arange(1, 9)
+            seen = np.zeros((N, 9), bool)
+            for i, v in enumerate(rb):
+                seen[conf[v], i + 1] = True
+            out = "stall"
+            while True:
+                c7 = seen[:, 1:].sum(1)
+                cand = np.nonzero((color == 0) & (c7 >= 7))[0]
+                if len(cand) == 0:
+                    out = "ok" if (color > 0).all() else "stall"
+                    break
+                v = cand[0]
+                if c7[v] == 8:
+                    out = "contra"
+                    break
+                c = int(np.nonzero(~seen[v, 1:])[0][0]) + 1
+                color[v] = c
+                seen[conf[v], c] = True
+            res[out] = res.get(out, 0) + 1
+    return res
+
+
+def k6m():
+    """Measurements for K6.2 - K6.4 (no certificates): candidate numbers and search sizes of
+    the classes n08k3, n09k4, n10k5; union and layer trees of K6.2 with the class of every
+    extension; layer trees of K6.3; propagation (K4) on the layer steps."""
+    import time
+    import numpy as np
+    cl = classes()
+    out = {"step": "k6m", "cands": {}, "k62": {}, "k63": {}, "prop": {}}
+    C = {}
+    for cid, t in ([(f"n08k3-{i:02d}", 3) for i in range(1, 6)] + [(f"n09k4-{i:02d}", 4) for i in range(1, 4)]
+                   + [(f"n10k5-{i:02d}", 5) for i in range(1, 4)]):
+        t0 = time.time()
+        X, _ = words(cid, cl)
+        P, sizes = cand_levels_np(X, t)
+        C[cid] = P
+        out["cands"][cid] = {"s": t, "cands": int(len(P)), "need": 9 ** (t + 1) - 9 ** t,
+                             "levels": sizes, "nodes": sum(sizes)}
+        print(f"k6m {cid}: {len(P)} candidates, levels {sizes}, {time.time() - t0:.0f} s",
+              file=sys.stderr, flush=True)
+    t4 = {}
+    for cid in ["n09k4-01", "n09k4-02", "n09k4-03"]:
+        D, _ = words(cid, cl)
+        t4[code_cert(D)] = cid
+    for cid in ["n08k3-01", "n08k3-02", "n08k3-03", "n08k3-04", "n08k3-05"]:
+        if len(C[cid]) == 0:
+            continue
+        t0 = time.time()
+        X, _ = words(cid, cl)
+        PX, NP = pat_ids(np.array(X, dtype=np.int64), 4)
+        adm = np.ones(NP, bool)
+        adm[PX.ravel()] = False
+        un = ec_np(C[cid], 4, adm)
+        sols = []
+        for s in un["sols"]:
+            U = C[cid][s]
+            ls = ec_np(U, 3)
+            assert len(ls["sols"]) == 8 and sorted(sum(ls["sols"], [])) == list(range(len(U)))
+            Yg = [tuple(x) + (0,) for x in X]
+            for c, layer in enumerate(ls["sols"]):
+                Yg += [tuple(int(v) for v in U[j]) + (c + 1,) for j in layer]
+            sols.append({"layer_nodes": ls["nodes"], "layer_dead": ls["dead"], "cls": t4[code_cert(Yg)],
+                         "prop": propagation_np(U, 3, max_groups=81)})
+        out["k62"][cid] = {"union_nodes": un["nodes"], "union_dead": un["dead"], "maxus": un["maxus"],
+                           "sols": sols}
+        print(f"k6m K6.2 {cid}: {out['k62'][cid]}, {time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    for cid in ["n09k4-01", "n09k4-02", "n09k4-03"]:
+        t0 = time.time()
+        assert len(C[cid]) == 9 ** 5 - 9 ** 4
+        ls = ec_np(C[cid], 4)
+        assert len(ls["sols"]) == 8
+        out["k63"][cid] = {"layer_nodes": ls["nodes"], "layer_dead": ls["dead"]}
+        print(f"k6m K6.3 {cid}: {out['k63'][cid]}, {time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    k6 = json.loads((OUT / "k6a.json").read_text())
+    for p, un in enumerate(k6["union"]):
+        for i, s in enumerate(un["split"]):
+            U = [dec(e, 7) for j, e in enumerate(k6["cands"][p]) if s["mask"] >> j & 1]
+            out["prop"][f"{k6['reps'][p]['id']}/{i}"] = propagation_np(U, 2)
+    print(f"k6m K6.1 propagation: {sorted(set(map(str, out['prop'].values())))}", file=sys.stderr, flush=True)
+    return out
+
+
 def main(argv):
-    steps = {"k4": k4, "k5": k5}
+    sys.set_int_max_str_digits(1000000)
+    steps = {"k4": k4, "k5": k5, "k6a": k6a, "k6m": k6m}
     if len(argv) != 1 or argv[0] not in steps:
         print(f"usage: export.py {{{','.join(steps)}}}")
         return 2

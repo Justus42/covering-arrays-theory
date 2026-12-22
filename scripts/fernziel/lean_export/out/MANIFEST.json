@@ -10,5 +10,17 @@
   "exporter_sha256": "2b69aeef20b2e90af8f0d48c947dc173f277c51407a4010059386e7bf57c0aca",
   "inputs": "data/mds_q9 (classes.json, codes/*.txt.gz)",
   "sha256": "3d18cb20c4843bb4b0c5dd3863b4f7bfc84dd30867225ff88532e412ae4e5c6b"
+ },
+ "k6a.json": {
+  "command": "python3 scripts/fernziel/lean_export/export.py k6a",
+  "exporter_sha256": "139595f9e778cea89c1e012f64b96bc8fb989aea926be864067bb14cadb89e49",
+  "inputs": "data/mds_q9 (classes.json, codes/*.txt.gz)",
+  "sha256": "6111f012a1f6bfaba56f052e25f7f3c25f153aab82931fb9b5736d00aff492ef"
+ },
+ "k6m.json": {
+  "command": "python3 scripts/fernziel/lean_export/export.py k6m",
+  "exporter_sha256": "6d5d27fd2e229d56e82d8bae6143249acd2ea0a14cb978fd08630485bf4e1e8f",
+  "inputs": "data/mds_q9 (classes.json, codes/*.txt.gz)",
+  "sha256": "9202cdcee22c66d1e07a6220effc2fea446fd55bf8fe87b156f7065bb92eba99"
  }
 }

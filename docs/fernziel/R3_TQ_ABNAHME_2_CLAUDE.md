@@ -2579,3 +2579,41 @@ Lieferung: [`P11_RANGROUTE_FABLE.md`](P11_RANGROUTE_FABLE.md), Code `scripts/fer
 - **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` lief 17,8 min, `diff output.txt` war leer.
 - **THEOREMS:** keine neue Zeile. Die Handbeweise sind nicht gegengelesen, die Rechnungen sind Kalibrierung bzw. Teilklassen.
 - **Lage p = 11.** Beide Routen zum Tripelzwang sind ausgeschöpft: die lokale (Stufen, Nr. 353) und die über den Rang. Auf beiden Wegen landet man bei der Frage nach der Ebene der Ordnung 11. Für die MDS-Zellen `(13, 11^t, 14−t)` bleibt nur eine Suche, die die Codestruktur ausnutzt, oder ein grundsätzlich neuer Hebel. Der Primzahlstrang ruht bis zu einer neuen Idee. Er wird bei einer gebündelten Gegenlese (Stufe 6 + Rangroute) wieder aufgenommen.
+
+## Nachtrag 184 – Lean MDS q = 9, Stufe 4 Teil 1: K6.1 unter B5 (Opus, PR #651), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE4A_OPUS.md`](LEAN_MDS_Q9_STUFE4A_OPUS.md). Lean liegt in combinatorics-lean PR #12. Kurzabnahme.
+
+- **Ergebnis.** In Lean bewiesen sind `equiv_t3_6_of_B5` (K6.1) und `isCode_rep5`. K6.2 bis K6.4 sind nur gemessen, noch nicht gebaut; der Auftrag erlaubte diesen Schnitt.
+- **Zählschritt (§4.3).** Er ist neu und noch nicht in Lean.
+  - Aussage: Ist für alle Symbole `a` die Kandidatenmenge `|K(Y_a)| ≤ 8·9^t`, so hat `Y` Radius `≤ n − t − 1`.
+  - Das ersetzt K6.3 und K6.4. Mit derselben Idee wäre K5.2 kürzer gegangen.
+  - **Ich habe das Argument nachgeprüft, es trägt.**
+    - Für `w ∈ Y_c` und `v ∈ Y_a` mit `c ≠ a` gilt `d(w, v) ≥ n − t`.
+    - Die Vereinigung der `Y_c` mit `c ≠ a` ist disjunkt, weil `d ≥ 2`, und hat `8·9^t` Wörter.
+    - Aus der Schranke folgt deshalb Gleichheit mit `K(Y_a)`.
+    - Beide Fälle ergeben Abstand `≤ n − t − 1`.
+- **Reproduziert.**
+  - `export.py k6a` ist bytegleich (`6111f012…`).
+  - `export.py k6m` ist bytegleich (`9202cdce…`, 19 min).
+  - `k5` ist unverändert bytegleich.
+  - Im Diff von combinatorics-lean #12 gibt es kein neues `sorry`, `native_decide`, `axiom`, `admit` oder `implemented_by`.
+  - Die CI habe ich nicht gesehen. Laut Bericht ist Lauf `51000094072` grün. Justus prüft vor dem Merge.
+- **K1 (Kleinigkeit).** In `MANIFEST.json` steht bei `k6a` eine ältere Exporter-SHA (`139595f9…`) als beim aktuellen Exporter (`6d5d27fd…`). Die Ausgabe ist mit dem aktuellen Exporter trotzdem bytegleich. Beim nächsten Export nachziehen.
+- **Nächster Schritt.** Stufe 4 Teil 2: K6.2 und Zählschritt in Lean, dann `no_code_eleven_t6_of_B5`. Der Folgeauftrag steht im Bericht. Das CI-Budget ist knapp: Der Build dauert jetzt 40 min, die Grenze liegt bei 90 min.
+
+## Nachtrag 185 – p = 11: Netze mit Symmetrie der Ordnung fünf (Astra, PR #652), 22.12.2026
+
+Lieferung: [`P11_NEUER_HEBEL_ASTRA.md`](P11_NEUER_HEBEL_ASTRA.md), Code `scripts/fernziel/p11_neuer_hebel/`. Kurzabnahme.
+
+- **Ergebnis (Teilschritt; keine Zelle `t` ausgeschlossen).**
+  - **Netzsatz (B-r):** Jedes Netz der Ordnung 11 mit ≥ 7 Klassen und einem spaltentreuen Automorphismus der Ordnung 5 ist desarguessch. Die Klassenzahl ist scharf.
+  - Es braucht dafür kein zyklisches Tripel und keinen Vollständigkeitssatz für Ebenen. Er greift dort, wo Nr. 339 (Translationen) nicht greift: zwei Fünferbahnen und ein Fixpunkt.
+- **Folgen für den Code (B, nicht gegengelesen).**
+  - Jede Siebenerprojektion jedes Zweierschnitts hat eine spaltentreue Gruppe der Ordnung ≤ 2. Für `t = 4, 5` ist sie trivial.
+  - Global ist `A₀` eine elementar abelsche 11-Gruppe vom Rang `≤ t − 3`, eventuell erweitert durch eine Involution; die Erweiterung entfällt bei `t = 4, 5`.
+  - Für `t = 4, 5` hat `A` ungerade Ordnung. Für `t = 5` gilt außerdem `9 ∤ |A|`.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` lief 4,2 min, `diff output.txt` war leer.
+- **Neu eingetragen: Nr. 354, B-r** (Netzsatz).
+- **K1 (offen).** Die Vollständigkeit beruht auf **einem** Aufzähler. Das Python-Programm prüft nur die affine Untergrenze. Die Gleichheit der Gesamtzahl mit dieser Untergrenze trägt den Schluss. Eine zweite, unabhängige Suche empfiehlt Astra selbst (Teil 2, Punkt 1).
+- **Einordnung.** Der Satz schränkt die Symmetrie eines Gegenbeispiels stark ein. Ausschließen kann er es nicht: Ein Code ohne lokale Symmetrie erfüllt alle Verbote, das sagt Astra selbst. Der Ansatz endet dort, wo die Codestruktur keine Symmetrie liefert.
