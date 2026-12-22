@@ -276,7 +276,7 @@ cd scripts/fernziel/p11_rangroute && sha256sum -c SHA256SUMS
 ./run_all.sh | diff - output.txt        # rund 13 min auf 4 Kernen
 ```
 
-Lauf-ID `P11-RANGROUTE`. Zielzelle: keine; gerechnet wurde an Netzen der Ordnungen 5 bis 23 und an Reed–Solomon-Codes. Hardware: Container, 4 Kerne (gcc 13.3 `-O2`, Python 3 mit numpy 2.5.3). Kein Seed außer in `komplement.py` (fest `20261222`) und der Stichprobe in `translation.py` (fest 1). Durchsatz (`moves/sec`) entfällt: vollständige Aufzählungen; `p7_netze` verarbeitet 16 942 080 Quadrate in rund 12 Kernminuten. Der Abschlusslauf dauerte 13 min; alle Abschnitte, die schon ein früherer Lauf enthielt, sind bytegleich.
+Lauf-ID `P11-RANGROUTE`. Zielzelle: keine; gerechnet wurde an Netzen der Ordnungen 5 bis 23 und an Reed–Solomon-Codes. Hardware: Container, 4 Kerne (gcc 13.3 `-O2`, Python 3 mit numpy 2.5.3). Kein Seed außer in `komplement.py` (fest `20261222`) und der Stichprobe in `translation.py` (fest 1). Durchsatz (`moves/sec`) entfällt: vollständige Aufzählungen; `p7_netze` verarbeitet 16 942 080 Quadrate in rund 12 Kernminuten. Der Abschlusslauf dauerte 13 min; ein zweiter voller Lauf (`./run_all.sh | diff - output.txt`) war bytegleich.
 
 # HANDOVER
 
@@ -299,7 +299,8 @@ files: 19 neu (dieses Dokument; scripts/fernziel/p11_rangroute/: 16 Dateien laut
   SHA256SUMS, .gitignore) / 0 geaendert / geschuetzte Pfade: leer
 deviations: THEOREMS/RUN_LOG/STATUS/FERNZIEL/ANSAETZE nicht geaendert (Auftrag, entgegen AGENTS.md 2);
   Peeters nicht gelesen (Host nicht erreichbar); keine Suche nach Netzen ohne Translation bei p = 11;
-  Budget: Erstlaeufe ca. 35 min (davon ein abgebrochener Gesamtlauf), Abschlusslauf 13 min
+  Budget: Erstlaeufe ca. 35 min (davon ein abgebrochener Gesamtlauf), Abschlusslauf 13 min,
+  Repro 1 x 13 min (bytegleich)
 unverified: Satz R+, Lemma G, Komplement-Identitaet, Satz S, Lemma F, Satz Z, Kopplungslemma:
   Handbeweise, nicht gegengelesen; p = 7 vollstaendig nur ein Programm; Translationstyp und
   Erweiterungen p = 11 ein Programm; gemischte Gram-Systeme und "Invarianten schliessen Ebene nicht
