@@ -2831,3 +2831,26 @@ Lieferung: [`LEAN_MDS_Q9_STUFE5A_OPUS.md`](LEAN_MDS_Q9_STUFE5A_OPUS.md), Messger
     - Ein Shard-Cache mit `lake build --no-build` im Abschluss-Job als harte Prüfung ist daher vertretbar. Zusätzlich sollte ein manuell auslösbarer Volllauf ganz ohne Cache vorgesehen werden, vor jeder Einreichung verpflichtend.
     - Für K4–K6 und 5b-1 bleibt die strengere Variante (nur Artefakte) möglich.
 - **Risiko Palomar (Bericht §6, Punkt 6).** Wer prüft, muss etwa 4 CPU-Tage nachrechnen. Ob Palomar das annimmt, ist offen. Vor 5b-2 (K7.1) sollte das geklärt sein.
+
+## Nachtrag 196 – Lean MDS q = 9, t = 7: K7.1 schlank und Palomar-Budget (Opus, PR #668), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_K71_SCHLANK_OPUS.md`](LEAN_MDS_Q9_K71_SCHLANK_OPUS.md), Code `scripts/fernziel/lean_mds_q9_k71_schlank/`. Kurzabnahme.
+
+- **Palomar-Vorgaben.** Ich habe sie selbst nachgelesen, in `PalomarRegistry/PalomarSubmission` am Commit `e54accd`: `verification-profile.json` und `README.md`.
+  - Profil `palomar-standard-v1`: Budget 19 800 s, Job 350 min, „fresh submitted .lake state“ (Mathlib aus dem Cache).
+  - Produktiv läuft es auf 16 CPU / 32 GiB; die Stufe 32 × 64 hat dasselbe Budget.
+  - Danach ein vollständiger Replay durch den zweiten Kernel con-ron. Der erste Versuch ist auf 1 h begrenzt, der Retry bekommt die halbe Restzeit. Ohne Entscheidung wird nicht angenommen.
+  - Größere Stufen (AWS 64 CPU / 512 GiB oder BAIF; 23 h) gibt es nur durch die Betreiber, Anfrage im #Palomar-Kanal auf Zulip.
+- **Ergebnis.**
+  - **Satz G (B-r, zwei Programme auf Dots Reduktion):** Hat ein `(7, 9³, 5)`-Code eine Verkürzung `n06k2-01`, und sind an einer Koordinate alle Streifen ebenfalls `-01`, dann ist er `≅ n07k3-01`. Genauer: 8 Verklebungen, alle wortweise äquivalent.
+  - Im Mischfall `-01`/`-02` gibt es keine Streifen. Damit entfällt K7.1 auf `-01` (39,8 Mio. Knoten, 30 %).
+  - **Aber:** Die 88 Ausschlüsse sind im Kernel nicht billig. Gemischt, also mal mit Streifentest, mal mit K7.1, sind es 50–56 h. Für `t = 7` schlank kommen insgesamt **≈ 66–84 CPU-h** heraus.
+  - **Urteil: Das passt nicht in `palomar-standard-v1`.** Harte Grenze ist der Replay durch con-ron. Ungeprüft sind dessen Geschwindigkeit und Parallelität, die GMP-Beschleunigung, die Exportgröße und die Elaboration der Daten. Selbst `t ≤ 6` (≈ 3,2 h lokal) passt nur, wenn con-ron parallel arbeitet.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh`, Abschnitt 1 (Satz G, alle `i = 0…5`, 22 min auf 2 Kernen): 8 Codes je Koordinate, 8 von 8 `≅ n07k3-01`, bytegleich ohne Zeitzeilen.
+  - Die Abschnitte 2–7 (Zweitprogramm, Mischfall, typfreier Streifentest, Bilanz, LP, Kernelmessung) habe ich aus Zeitgründen abgebrochen und nicht nachgelaufen.
+- **Folge für die Planung.**
+  1. **Als Nächstes muss gemessen werden, nicht geschätzt.** Der echte Palomar-Preflight, also der wiederverwendbare Workflow mit con-ron, auf einem `mds-q9`-Eintrag mit dem Stand `t ≤ 6`. Erst diese Messung zeigt, ob der Replay überhaupt trägt.
+  2. `t = 7` in Lean ist entweder ein Fall für die Betreiber-Stufe (Anfrage auf Zulip) oder braucht einen mathematisch anderen Weg, ohne 88 Einzelausschlüsse.
+  3. Möglich ist auch eine Einreichung mit `t ≤ 6` in Lean. `t = 7` bliebe dann rechnergestützt (B-r, zwei Programme) außerhalb von Palomar.
