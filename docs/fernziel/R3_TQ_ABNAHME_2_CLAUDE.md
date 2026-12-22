@@ -2617,3 +2617,21 @@ Lieferung: [`P11_NEUER_HEBEL_ASTRA.md`](P11_NEUER_HEBEL_ASTRA.md), Code `scripts
 - **Neu eingetragen: Nr. 354, B-r** (Netzsatz).
 - **K1 (offen).** Die Vollständigkeit beruht auf **einem** Aufzähler. Das Python-Programm prüft nur die affine Untergrenze. Die Gleichheit der Gesamtzahl mit dieser Untergrenze trägt den Schluss. Eine zweite, unabhängige Suche empfiehlt Astra selbst (Teil 2, Punkt 1).
 - **Einordnung.** Der Satz schränkt die Symmetrie eines Gegenbeispiels stark ein. Ausschließen kann er es nicht: Ein Code ohne lokale Symmetrie erfüllt alle Verbote, das sagt Astra selbst. Der Ansatz endet dort, wo die Codestruktur keine Symmetrie liefert.
+
+## Nachtrag 186 – Lemma Z, Moonshot 2 (Fable, PR #654), 22.12.2026
+
+Lieferung: [`LEMMA_Z_MOONSHOT_2_FABLE.md`](LEMMA_Z_MOONSHOT_2_FABLE.md), Prüfer `scripts/fernziel/lemma_z_moonshot_2/`. Kurzabnahme.
+
+- **Ergebnis.** Lemma Z bleibt offen, keines der drei Zwischenziele ist erreicht.
+- **Geliefert.** Alles ist C, also Handbeweise ohne Gegenlese.
+  - **Identitäten:** (F) Flächenbilanz, (G) Punktform von Astras `G`, (K) Kernform von `Z` mit Abstandskriterium. Sie sind an den fünf geradeneinfachen Arrays aus Nachtrag 174 exakt nachgerechnet.
+  - **Satz 4:** In der Klasse `t_w ≤ 2` gilt `m_F ≤ (q+1)/2` und `d ≥ 4((q−1)B + n₀)/(q³+q+6)`. `CA(33; 3, 5, 3)` ist ein Gleichheitsfall (Rechnung).
+  - **(R):** eine Schranke für das zweite Moment reicher Geraden, hergeleitet, aber nicht nachgerechnet.
+  - **Einordnung:** Astras Term `q^{-1/2}` hängt an der Stapelhöhe von Streunern und reichen Geraden.
+- **Negativbefund (Rechnung).** Die würfelweise Ungleichung (Q) ist bei `q = 3` verletzt, in 324 von 7158 Mengen. Ein Beweis der Vermutung `2V ≤ (q+1)Jd` muss deshalb Würfel koppeln.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `check.py` und `cube_q.py` liefern bytegleiche Ausgaben.
+- **THEOREMS:** keine neue Zeile, weil nichts gegengelesen ist.
+- **Teil 2 (Fable).**
+  1. **Stapelhöhe als endlicher Test:** Kugel vom Radius 3 um eine Zeile bei `q = 5, 7`, als SAT- oder ganzzahliges Problem. Unlösbarkeit gäbe mit (2) und (R) einen festen Abstand.
+  2. **Vermutung `2V ≤ (q+1)Jd`:** Sie ergäbe in der geradeneinfachen Klasse `N ≥ 298` bei `q = 4` und `N ≥ 3493` bei `q = 5`.
+  3. **Dritte Momente:** eine Identität für `Σ C(t_w, 3)`.
