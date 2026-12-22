@@ -2534,3 +2534,26 @@ Lieferung: [`P11_GEGENLESE_TRIPELZWANG_DOT.md`](P11_GEGENLESE_TRIPELZWANG_DOT.md
   1. Stufe sechs `Z_3(11, 6)`. Das läuft schon als Opus-Auftrag `p11-stufe6`.
   2. Peeters' Komplement-Rangidentität für die Rangroute (zyklenfreie 8-Netze mit Rang ≥ 65).
   3. Weitere Mengen mit wenigen Richtungen außerhalb von `p ≡ 1 (mod 5)` als Falsifikationstest.
+
+## Nachtrag 182 – Stufe sechs: `Z_3(11, 6)` ist falsch (Opus, PR #647), 22.12.2026
+
+Lieferung: [`P11_STUFE6_OPUS.md`](P11_STUFE6_OPUS.md), Code `scripts/fernziel/p11_stufe6/`. Kurzabnahme.
+
+- **Ergebnis.** Es gibt einen **zyklenfreien `(6, 11³, 4)`-Code `A⁺`**. Es ist ein Kegelcode: 12 Ebenen durch eine Gerade, nur 11 Translationen, aber die volle Skalargruppe. Damit fällt Stufe sechs als Hebel für Lemma 0 aus. Neu offen sind `Z_3(11, 7)` und `Z_4(11, 6)`.
+- **Teilergebnisse.**
+  - Bei Gewicht 3 entsteht immer ein zyklisches Tripel (Lemma 1).
+  - Kalibrierung bei `p = 5, 7`: nur lineare Codes.
+  - Gewicht 4 bei `p = 11` ist vollständig durchsucht. Das Ergebnis ist nur der Fünfeck-Code.
+  - Gewicht 5 ist voll nicht machbar (`≈ 2·10²⁸` Knoten). Gerechnet sind nur zwei Teilklassen:
+    - Kegel: die Codes `A`, `B` und `A⁺`.
+    - Spaltenzykel: der Fünfeck-Code und `B`.
+  - Kein zyklenfreier Kegelcode hat sieben Spalten.
+  - Nr. 10: Eine Translation der Ordnung 11 in einem zyklenfreien `(6, 11³, 4)`-Code hat Gewicht 6.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh` lief bei mir 25 min auf 2 Kernen. Im `diff` gegen `output.txt` stehen nur zwei zusätzliche Meldezeilen von `ca_verify` (Zeile 98), die Ergebnisse sind gleich.
+  - **Unabhängig geprüft** mit Dots Prüfprogramm aus Nachtrag 181 (Skripte unter `scripts/fernziel/p11_stufe6/abnahme_claude/`):
+    - `A⁺` ist OA(3) mit 0/660 zyklischen Tripeln.
+    - Eine vollständige Zerlegung in Netze über alle Wörter, ohne Symmetrieabkürzung, ergab: `A⁺` hat 6 Netze und 0 Zerlegungen, also **keine siebte Spalte**. `A` hat genau eine weitere Spalte, `B` keine.
+- **Neu eingetragen: Nr. 353, B-r.** Satz K, Lemma 1, Satz 8 und Nr. 10 sind Handbeweise ohne Gegenlese.
+- **Lage.** Die lokale Route bröckelt Stufe um Stufe: Zyklenfreie Codes gibt es bis sechs Spalten. Für Stufe sieben gibt es nur eine schmale Stütze: keine Kegel-Punktierung, keine Punktierung äquivalent zu `A⁺`. Parallel läuft die Rangroute (Fable). Für sie ist `A⁺` ein neues Prüfstück: Seine Zweierschnitte sind zyklenfreie 4-Netze in einer zweiten Familie.
