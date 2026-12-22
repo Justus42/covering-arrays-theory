@@ -2831,3 +2831,46 @@ Lieferung: [`LEAN_MDS_Q9_STUFE5A_OPUS.md`](LEAN_MDS_Q9_STUFE5A_OPUS.md), Messger
     - Ein Shard-Cache mit `lake build --no-build` im Abschluss-Job als harte Prüfung ist daher vertretbar. Zusätzlich sollte ein manuell auslösbarer Volllauf ganz ohne Cache vorgesehen werden, vor jeder Einreichung verpflichtend.
     - Für K4–K6 und 5b-1 bleibt die strengere Variante (nur Artefakte) möglich.
 - **Risiko Palomar (Bericht §6, Punkt 6).** Wer prüft, muss etwa 4 CPU-Tage nachrechnen. Ob Palomar das annimmt, ist offen. Vor 5b-2 (K7.1) sollte das geklärt sein.
+
+## Nachtrag 196 – Lean MDS q = 9, t = 7: K7.1 schlank und Palomar-Budget (Opus, PR #668), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_K71_SCHLANK_OPUS.md`](LEAN_MDS_Q9_K71_SCHLANK_OPUS.md), Code `scripts/fernziel/lean_mds_q9_k71_schlank/`. Kurzabnahme.
+
+- **Palomar-Vorgaben.** Ich habe sie selbst nachgelesen, in `PalomarRegistry/PalomarSubmission` am Commit `e54accd`: `verification-profile.json` und `README.md`.
+  - Profil `palomar-standard-v1`: Budget 19 800 s, Job 350 min, „fresh submitted .lake state“ (Mathlib aus dem Cache).
+  - Produktiv läuft es auf 16 CPU / 32 GiB; die Stufe 32 × 64 hat dasselbe Budget.
+  - Danach ein vollständiger Replay durch den zweiten Kernel con-ron. Der erste Versuch ist auf 1 h begrenzt, der Retry bekommt die halbe Restzeit. Ohne Entscheidung wird nicht angenommen.
+  - Größere Stufen (AWS 64 CPU / 512 GiB oder BAIF; 23 h) gibt es nur durch die Betreiber, Anfrage im #Palomar-Kanal auf Zulip.
+- **Ergebnis.**
+  - **Satz G (B-r, zwei Programme auf Dots Reduktion):** Hat ein `(7, 9³, 5)`-Code eine Verkürzung `n06k2-01`, und sind an einer Koordinate alle Streifen ebenfalls `-01`, dann ist er `≅ n07k3-01`. Genauer: 8 Verklebungen, alle wortweise äquivalent.
+  - Im Mischfall `-01`/`-02` gibt es keine Streifen. Damit entfällt K7.1 auf `-01` (39,8 Mio. Knoten, 30 %).
+  - **Aber:** Die 88 Ausschlüsse sind im Kernel nicht billig. Gemischt, also mal mit Streifentest, mal mit K7.1, sind es 50–56 h. Für `t = 7` schlank kommen insgesamt **≈ 66–84 CPU-h** heraus.
+  - **Urteil: Das passt nicht in `palomar-standard-v1`.** Harte Grenze ist der Replay durch con-ron. Ungeprüft sind dessen Geschwindigkeit und Parallelität, die GMP-Beschleunigung, die Exportgröße und die Elaboration der Daten. Selbst `t ≤ 6` (≈ 3,2 h lokal) passt nur, wenn con-ron parallel arbeitet.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh`, Abschnitt 1 (Satz G, alle `i = 0…5`, 22 min auf 2 Kernen): 8 Codes je Koordinate, 8 von 8 `≅ n07k3-01`, bytegleich ohne Zeitzeilen.
+  - Die Abschnitte 2–7 (Zweitprogramm, Mischfall, typfreier Streifentest, Bilanz, LP, Kernelmessung) habe ich aus Zeitgründen abgebrochen und nicht nachgelaufen.
+- **Folge für die Planung.**
+  1. **Als Nächstes muss gemessen werden, nicht geschätzt.** Der echte Palomar-Preflight, also der wiederverwendbare Workflow mit con-ron, auf einem `mds-q9`-Eintrag mit dem Stand `t ≤ 6`. Erst diese Messung zeigt, ob der Replay überhaupt trägt.
+  2. `t = 7` in Lean ist entweder ein Fall für die Betreiber-Stufe (Anfrage auf Zulip) oder braucht einen mathematisch anderen Weg, ohne 88 Einzelausschlüsse.
+  3. Möglich ist auch eine Einreichung mit `t ≤ 6` in Lean. `t = 7` bliebe dann rechnergestützt (B-r, zwei Programme) außerhalb von Palomar.
+
+## Nachtrag 197 – t = 4: Kreuzregel und Satz K (Fable, PR #669), 22.12.2026
+
+Lieferung: [`T4_X_EBENE_FABLE.md`](T4_X_EBENE_FABLE.md), Code `scripts/fernziel/t4_x_ebene/`, eine Gegenlese derselben Modellfamilie unter `gegenlese/`. Kurzabnahme.
+
+- **Behauptung (C, Handbeweis, nicht von einer anderen Modellfamilie gegengelesen).**
+  - **Satz K:** Eine Laguerre-Ebene ungerader Ordnung `q` mit einem `(q+1)`-Bogen hat `q ≤ 5`.
+  - Kern ist eine Kreuzregel zwischen zwei Fixpunkten: `t ≤ 3`, `t ≡ agr(K,E) (mod 2)` und Kovarianz null. Dazu kommt eine Momentzählung.
+  - **Folgerung, falls Satz K hält:** Für jedes ungerade `q ≥ 7` gibt es keinen `(q+2, q⁴, q−1)_q`-Code, also kein Index-1-OA der Stärke 4 mit `q + 2` Spalten. Das ist eine Verschärfung der Bush-Schranke um 1 für `t = 4`. Fable folgert außerdem allgemein höchstens `q + t − 3` Spalten für Stärke `t ≥ 4`.
+  - Damit wäre auch die Zelle `t = 4` bei `p = 11` erledigt.
+- **Satz V (bekannt, Bagchi–Brouwer–Wilbrink 1991):** `X_ij(P)` ist die Payne–Thas-Ebene `π(p_i, p_j)`. Astras Regeln (3) und (4) entsprechen der Antiregularität.
+- **Die Kandidaten an einem einzelnen Fixpunkt greifen nicht.** Das zyklische Tripel ist dort gleichwertig zur Klassifikation der Laguerre-Ebenen der Ordnung 11. Die Achtpunkt-Zählung lässt sich nicht erzwingen.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh` (77 s) und `gegenlese/run.sh` (69 s) sind bytegleich.
+  - **Diese Rechnungen prüfen nur die Lemmata** (am Code für `q = 3` und an miquelschen Ebenen), nicht den Schluss. Für `q ≥ 5` gibt es kein Objekt, an dem man ihn prüfen könnte.
+- **Status: C, keine THEOREMS-Zeile.** Das ist die bisher stärkste Behauptung im Projekt. Bevor sie irgendwo als Ergebnis geführt wird, braucht sie:
+  1. eine vollständige Gegenlese durch eine andere Modellfamilie (Dot), mit Schwerpunkt auf Lemma V(c), Lemma P und Schritt 4 (Fables Teil 2, Punkt 1);
+  2. einen Falsifikationstest an **nichtmiquelschen** Laguerre-Ebenen ungerader Ordnung (Flock-Ebenen, etwa FTW bei `q = 11`). Gibt es dort einen `(q+1)`-Bogen, ist Satz K falsch. Dazu gehört eine Prüfung, welche Lemmata ohne Bogen gelten, an genau diesen Ebenen;
+  3. eine Literaturwache: Verbesserungen der Bush-Schranke für Stärke 4, Bögen in Laguerre-Ebenen (Bisi–Rinaldi im Original), Payne–Thas.

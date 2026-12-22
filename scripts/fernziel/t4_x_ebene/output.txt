@@ -1,0 +1,32 @@
+A q=3 Code: Faelle (Schicht, K, P) = 3240
+A   gemeinsame Verteilung (k,t)->Anzahl: {(0, 0): 2, (0, 2): 3, (1, 1): 9, (2, 0): 3, (3, 3): 1} in 3240 Faellen
+B q=3: Paritaet, B1, B2, B3, Kovarianz an 3 Ovalen OK; Paare/Tripel von Geraden OK (27 Tripel); Viereck der Ordnung 3, alle 40 Punkte antiregulaer (Triaden mit 0/2 Zentren: 3240/6480), pi(p_i,p_j) affin
+B q=5: Paritaet, B1, B2, B3, Kovarianz an 3 Ovalen OK; Paare/Tripel von Geraden OK (1250 Tripel); Viereck der Ordnung 5, alle 156 Punkte antiregulaer (Triaden mit 0/2 Zentren: 390000/585000), pi(p_i,p_j) affin
+B q=7: Paritaet, B1, B2, B3, Kovarianz an 3 Ovalen OK; Paare/Tripel von Geraden OK (12005 Tripel); Viereck der Ordnung 7, alle 400 Punkte antiregulaer (Triaden mit 0/2 Zentren: 8643600/11524800), pi(p_i,p_j) affin
+B q=11: Paritaet, B1, B2, B3, Kovarianz an 3 Ovalen OK; Paare/Tripel von Geraden OK (1915 Tripel)
+B q=13: Paritaet, B1, B2, B3, Kovarianz an 3 Ovalen OK; Paare/Tripel von Geraden OK (5072 Tripel)
+C  q | n0 n1 n2 n3 | Summe tk erzwungen | kleinste moegliche | Urteil
+C   3 | 5 9 3 1 | 18 | 14 | moeglich
+C   5 | 30 50 10 10 | 100 | 100 | moeglich
+C   7 | 91 147 21 35 | 294 | 322 | WIDERSPRUCH
+C   9 | 204 324 36 84 | 648 | 744 | WIDERSPRUCH
+C  11 | 385 605 55 165 | 1210 | 1430 | WIDERSPRUCH
+C  13 | 650 1014 78 286 | 2028 | 2444 | WIDERSPRUCH
+C  15 | 1015 1575 105 455 | 3150 | 3850 | WIDERSPRUCH
+C  17 | 1496 2312 136 680 | 4624 | 5712 | WIDERSPRUCH
+C  19 | 2109 3249 171 969 | 6498 | 8094 | WIDERSPRUCH
+C  21 | 2870 4410 210 1330 | 8820 | 11060 | WIDERSPRUCH
+C  23 | 3795 5819 253 1771 | 11638 | 14674 | WIDERSPRUCH
+C  25 | 4900 7500 300 2300 | 15000 | 19000 | WIDERSPRUCH
+C  27 | 6201 9477 351 2925 | 18954 | 24102 | WIDERSPRUCH
+C  29 | 7714 11774 406 3654 | 23548 | 30044 | WIDERSPRUCH
+C  31 | 9455 14415 465 4495 | 28830 | 36890 | WIDERSPRUCH
+C  99 | 318549 480249 4851 156849 | 960498 | 1264494 | WIDERSPRUCH
+D q=7: Kegelschnitt mit 8 Punkten, 28 Sechsermengen mit drei konkurrenten disjunkten Sehnen; groesste Teilmenge ohne solche: 0 (Anzahl je Groesse {6: 0}); feldfreie Schranke 6
+D q=11: Kegelschnitt mit 12 Punkten, 660 Sechsermengen mit drei konkurrenten disjunkten Sehnen; groesste Teilmenge ohne solche: 6 (Anzahl je Groesse {6: 264, 7: 0}); feldfreie Schranke 7
+D q=13: Kegelschnitt mit 14 Punkten, 3003 Sechsermengen mit drei konkurrenten disjunkten Sehnen; groesste Teilmenge ohne solche: 0 (Anzahl je Groesse {6: 0}); feldfreie Schranke 7
+ALLE PRUEFUNGEN OK
+HL(3): Verteilung von t bei k=2: {0: 120}; ungerade 0, t>3: 0
+HL(7): Verteilung von t bei k=2: {0: 1008, 2: 8064}; ungerade 0, t>3: 0
+HL(11): Verteilung von t bei k=2: {0: 6600, 3: 13200, 4: 52800, 5: 13200}; ungerade 26400, t>3: 66000
+HL(19): Verteilung von t bei k=2: {0: 61560, 6: 184680, 7: 123120, 8: 430920, 9: 492480}; ungerade 615600, t>3: 1231200
