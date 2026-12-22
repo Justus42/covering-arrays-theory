@@ -1,0 +1,1 @@
+skel9_rim104.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=811111 cpu=216.64 wall=1524 lrat_sha256=90ea74dfd1b70c38885aead4e2e454573221bc1c6513ced3a2930e3476682980 xz_bytes=dropped solver=kissat drat_sha256=2f753c32b0392c413d330a47c1b3ca94b22714d2aa094c986ce193d0b2480f3b drat_trim=VERIFIED

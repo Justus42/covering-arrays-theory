@@ -1,0 +1,5 @@
+073 cpu_s=9493.74 conflicts=11055068
+079 cpu_s=8841.69 conflicts=10731303
+082 cpu_s=113.35 conflicts=300049
+cube0055 aborted by hand: cpu_s=3573.20 conflicts=5995219
+skel9_rim152_kissat: two kissat runs on the same prefix (old job's fallback + kis runner), DRAT deleted by the other run, result discarded, case rerun

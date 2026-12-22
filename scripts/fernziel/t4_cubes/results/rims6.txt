@@ -1,0 +1,5 @@
+rep 60 2 1 4 3 3 0 5 5 0 1
+rep 60 2 1 4 3 3 0 5 5 0 2
+rep 60 2 1 4 5 4 0 3 5 0 1
+rep 180 2 1 4 5 4 0 3 5 0 2
+summary N=6 normalised=360 orbits=4 sum_orbit_sizes=360

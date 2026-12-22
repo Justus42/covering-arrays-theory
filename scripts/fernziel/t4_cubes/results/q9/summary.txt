@@ -1,0 +1,235 @@
+# case | decided by | conflicts | cpu_s | earlier open runs
+skel9_rim000 | cadical+cake_lsr | 255181 | 90.37 | 
+skel9_rim001 | cadical+cake_lsr | 238121 | 92.12 | 
+skel9_rim002 | cadical+cake_lsr | 197812 | 117.59 | 
+skel9_rim003 | cadical+cake_lsr | 234229 | 103.37 | 
+skel9_rim004 | cadical+cake_lsr | 233645 | 101.97 | 
+skel9_rim005 | cadical+cake_lsr | 186074 | 90.80 | 
+skel9_rim006 | cadical+cake_lsr | 194460 | 87.60 | 
+skel9_rim007 | cadical+cake_lsr | 220566 | 103.90 | 
+skel9_rim008 | cadical+cake_lsr | 170763 | 95.80 | 
+skel9_rim009 | cadical+cake_lsr | 271767 | 114.02 | 
+skel9_rim010 | cadical+cake_lsr | 244744 | 122.87 | 
+skel9_rim011 | cadical+cake_lsr | 245584 | 111.41 | 
+skel9_rim012 | cadical+cake_lsr | 244998 | 108.97 | 
+skel9_rim013 | cadical+cake_lsr | 249090 | 123.41 | 
+skel9_rim014 | cadical+cake_lsr | 364290 | 146.35 | 
+skel9_rim015 | cadical+cake_lsr | 244910 | 106.13 | 
+skel9_rim016 | cadical+cake_lsr | 321546 | 122.99 | 
+skel9_rim017 | cadical+cake_lsr | 224813 | 90.55 | 
+skel9_rim018 | cadical+cake_lsr | 518358 | 192.35 | 
+skel9_rim019 | cadical+cake_lsr | 294988 | 127.50 | 
+skel9_rim020 | cadical+cake_lsr | 275382 | 141.08 | 
+skel9_rim021 | cadical+cake_lsr | 242698 | 124.16 | 
+skel9_rim022 | cadical+cake_lsr | 317426 | 125.99 | 
+skel9_rim023 | cadical+cake_lsr | 297692 | 119.30 | 
+skel9_rim024 | cadical+cake_lsr | 219568 | 93.51 | 
+skel9_rim025 | cadical+cake_lsr | 221222 | 126.39 | 
+skel9_rim026 | cadical+cake_lsr | 251458 | 116.05 | 
+skel9_rim027 | cadical+cake_lsr | 219145 | 90.83 | 
+skel9_rim028 | cadical+cake_lsr | 2770358 | 1458.33 | 
+skel9_rim029 | cadical+cake_lsr | 334804 | 140.63 | 
+skel9_rim030 | cadical+cake_lsr | 302134 | 126.83 | 
+skel9_rim031 | cadical+cake_lsr | 509108 | 193.31 | 
+skel9_rim032 | cadical+cake_lsr | 230995 | 85.75 | 
+skel9_rim033 | cadical+cake_lsr | 271045 | 126.45 | 
+skel9_rim034 | cadical+cake_lsr | 327860 | 122.93 | 
+skel9_rim035 | cadical+cake_lsr | 251451 | 97.02 | 
+skel9_rim036 | cadical+cake_lsr | 256904 | 114.60 | 
+skel9_rim037 | cadical+cake_lsr | 203863 | 110.19 | 
+skel9_rim038 | cadical+cake_lsr | 410050 | 154.61 | 
+skel9_rim039 | cadical+cake_lsr | 344656 | 145.97 | 
+skel9_rim040 | cadical+cake_lsr | 258421 | 107.93 | 
+skel9_rim041 | cadical+cake_lsr | 363971 | 138.98 | 
+skel9_rim042 | cadical+cake_lsr | 196250 | 100.59 | 
+skel9_rim043 | cadical+cake_lsr | 222586 | 118.28 | 
+skel9_rim044 | cadical+cake_lsr | 227983 | 105.60 | 
+skel9_rim045 | cadical+cake_lsr | 244069 | 117.89 | 
+skel9_rim046 | cadical+cake_lsr | 239466 | 101.47 | 
+skel9_rim047 | kissat+drat-trim+cake_lsr | 594584 | 188.17 | CaDiCaL open after 12134040 conflicts
+skel9_rim048 | cadical+cake_lsr | 326124 | 124.87 | 
+skel9_rim049 | cadical+cake_lsr | 278845 | 112.73 | 
+skel9_rim050 | cadical+cake_lsr | 395635 | 187.44 | 
+skel9_rim051 | cadical+cake_lsr | 345305 | 137.08 | 
+skel9_rim052 | cadical+cake_lsr | 240074 | 97.12 | 
+skel9_rim053 | cadical+cake_lsr | 365765 | 142.80 | 
+skel9_rim054 | cadical+cake_lsr | 263194 | 102.41 | 
+skel9_rim055 | cadical+cake_lsr | 200382 | 117.50 | 
+skel9_rim056 | cadical+cake_lsr | 278834 | 104.79 | 
+skel9_rim057 | cadical+cake_lsr | 230627 | 113.44 | 
+skel9_rim058 | cadical+cake_lsr | 258673 | 102.72 | 
+skel9_rim059 | cadical+cake_lsr | 265803 | 112.33 | 
+skel9_rim060 | cadical+cake_lsr | 227438 | 105.96 | 
+skel9_rim061 | cadical+cake_lsr | 225823 | 102.66 | 
+skel9_rim062 | cadical+cake_lsr | 401752 | 191.02 | 
+skel9_rim063 | cadical+cake_lsr | 255467 | 133.42 | 
+skel9_rim064 | cadical+cake_lsr | 426506 | 197.36 | 
+skel9_rim065 | cadical+cake_lsr | 241753 | 116.53 | 
+skel9_rim066 | cadical+cake_lsr | 218166 | 108.76 | 
+skel9_rim067 | cadical+cake_lsr | 338720 | 148.88 | 
+skel9_rim068 | cadical+cake_lsr | 350999 | 154.38 | 
+skel9_rim069 | cadical+cake_lsr | 274863 | 116.52 | 
+skel9_rim070 | cadical+cake_lsr | 485277 | 198.94 | 
+skel9_rim071 | cadical+cake_lsr | 317863 | 122.88 | 
+skel9_rim072 | cadical+cake_lsr | 266726 | 111.26 | 
+skel9_rim073 | kissat+drat-trim+cake_lsr | 531813 | 183.87 | kissat first (no CaDiCaL run)
+skel9_rim074 | cadical+cake_lsr | 254295 | 100.51 | 
+skel9_rim075 | cadical+cake_lsr | 218811 | 96.32 | 
+skel9_rim076 | cadical+cake_lsr | 407321 | 168.13 | 
+skel9_rim077 | cadical+cake_lsr | 300817 | 118.13 | 
+skel9_rim078 | cadical+cake_lsr | 275821 | 101.06 | 
+skel9_rim079 | kissat+drat-trim+cake_lsr | 695387 | 187.09 | kissat first (no CaDiCaL run)
+skel9_rim080 | cadical+cake_lsr | 406915 | 110.13 | 
+skel9_rim081 | cadical+cake_lsr | 271107 | 111.57 | 
+skel9_rim082 | cadical+cake_lsr | 383243 | 122.84 | 
+skel9_rim083 | cadical+cake_lsr | 372002 | 105.06 | 
+skel9_rim084 | cadical+cake_lsr | 315864 | 97.38 | 
+skel9_rim085 | kissat+drat-trim+cake_lsr | 625596 | 194.53 | CaDiCaL open after 2454755 conflicts
+skel9_rim086 | cadical+cake_lsr | 475674 | 147.15 | 
+skel9_rim087 | cadical+cake_lsr | 341194 | 105.53 | 
+skel9_rim088 | cadical+cake_lsr | 304711 | 103.36 | 
+skel9_rim089 | cadical+cake_lsr | 253186 | 90.56 | 
+skel9_rim090 | cadical+cake_lsr | 365466 | 104.98 | 
+skel9_rim091 | cadical+cake_lsr | 404797 | 113.51 | 
+skel9_rim092 | cadical+cake_lsr | 345273 | 111.97 | 
+skel9_rim093 | cadical+cake_lsr | 241823 | 90.59 | 
+skel9_rim094 | cadical+cake_lsr | 1834507 | 654.61 | 
+skel9_rim095 | kissat+drat-trim+cake_lsr | 879313 | 244.30 | CaDiCaL open after 2341960 conflicts
+skel9_rim096 | kissat+drat-trim+cake_lsr | 480816 | 167.86 | CaDiCaL open after 2574242 conflicts
+skel9_rim097 | cadical+cake_lsr | 245748 | 85.67 | 
+skel9_rim098 | cadical+cake_lsr | 555483 | 174.73 | 
+skel9_rim099 | cadical+cake_lsr | 278129 | 80.16 | 
+skel9_rim100 | cadical+cake_lsr | 327748 | 95.03 | 
+skel9_rim101 | cadical+cake_lsr | 298513 | 88.72 | 
+skel9_rim102 | cadical+cake_lsr | 327098 | 96.88 | 
+skel9_rim103 | cadical+cake_lsr | 264346 | 78.33 | 
+skel9_rim104 | kissat+drat-trim+cake_lsr | 811111 | 216.64 | CaDiCaL open after 2427079 conflicts
+skel9_rim105 | cadical+cake_lsr | 527035 | 151.17 | 
+skel9_rim106 | cadical+cake_lsr | 185541 | 92.81 | 
+skel9_rim107 | cadical+cake_lsr | 260877 | 82.76 | 
+skel9_rim108 | cadical+cake_lsr | 289017 | 92.49 | 
+skel9_rim109 | cadical+cake_lsr | 251946 | 97.61 | 
+skel9_rim110 | cadical+cake_lsr | 310723 | 120.78 | 
+skel9_rim111 | kissat+drat-trim+cake_lsr | 424304 | 142.73 | CaDiCaL open after 2116045 conflicts
+skel9_rim112 | cadical+cake_lsr | 308988 | 102.33 | 
+skel9_rim113 | kissat+drat-trim+cake_lsr | 1110780 | 318.04 | CaDiCaL open after 2007450 conflicts
+skel9_rim114 | cadical+cake_lsr | 591635 | 252.02 | 
+skel9_rim115 | cadical+cake_lsr | 311906 | 130.48 | 
+skel9_rim116 | cadical+cake_lsr | 273812 | 120.23 | 
+skel9_rim117 | kissat+drat-trim+cake_lsr | 1603628 | 464.08 | CaDiCaL open after 1367435 conflicts
+skel9_rim118 | cadical+cake_lsr | 264790 | 96.99 | 
+skel9_rim119 | cadical+cake_lsr | 247587 | 103.90 | 
+skel9_rim120 | kissat+drat-trim+cake_lsr | 863294 | 230.68 | CaDiCaL open after 1394292 conflicts
+skel9_rim121 | kissat+drat-trim+cake_lsr | 754984 | 224.07 | CaDiCaL open after 1418361 conflicts
+skel9_rim122 | kissat+drat-trim+cake_lsr | 668052 | 220.56 | CaDiCaL open after 1116154 conflicts
+skel9_rim123 | cadical+cake_lsr | 234932 | 109.66 | 
+skel9_rim124 | cadical+cake_lsr | 261981 | 106.37 | 
+skel9_rim125 | cadical+cake_lsr | 249923 | 111.29 | 
+skel9_rim126 | cadical+cake_lsr | 316020 | 131.47 | 
+skel9_rim127 | kissat+drat-trim+cake_lsr | 496800 | 155.52 | CaDiCaL open after 1168934 conflicts
+skel9_rim128 | cadical+cake_lsr | 269389 | 110.37 | 
+skel9_rim129 | cadical+cake_lsr | 263379 | 123.94 | 
+skel9_rim130 | cadical+cake_lsr | 291764 | 124.96 | 
+skel9_rim131 | cadical+cake_lsr | 313218 | 122.58 | 
+skel9_rim132 | cadical+cake_lsr | 250947 | 108.62 | 
+skel9_rim133 | cadical+cake_lsr | 205923 | 104.57 | 
+skel9_rim134 | cadical+cake_lsr | 242169 | 108.80 | 
+skel9_rim135 | cadical+cake_lsr | 258462 | 119.66 | 
+skel9_rim136 | cadical+cake_lsr | 312671 | 106.76 | 
+skel9_rim137 | cadical+cake_lsr | 196394 | 74.30 | 
+skel9_rim138 | cadical+cake_lsr | 238499 | 85.55 | 
+skel9_rim139 | kissat+drat-trim+cake_lsr | 615270 | 190.49 | CaDiCaL open after 1215407 conflicts
+skel9_rim140 | cadical+cake_lsr | 320568 | 129.72 | 
+skel9_rim141 | cadical+cake_lsr | 275023 | 115.91 | 
+skel9_rim142 | cadical+cake_lsr | 252789 | 123.90 | 
+skel9_rim143 | kissat+drat-trim+cake_lsr | 488163 | 182.43 | CaDiCaL open after 1221119 conflicts
+skel9_rim144 | cadical+cake_lsr | 316841 | 122.53 | 
+skel9_rim145 | kissat+drat-trim+cake_lsr | 959208 | 309.69 | CaDiCaL open after 1112396 conflicts
+skel9_rim146 | cadical+cake_lsr | 560170 | 187.22 | 
+skel9_rim147 | kissat+drat-trim+cake_lsr | 1288072 | 240.60 | CaDiCaL open after 660862 conflicts
+skel9_rim148 | kissat+drat-trim+cake_lsr | 1419534 | 259.60 | CaDiCaL open after 966430 conflicts
+skel9_rim149 | cadical+cake_lsr | 665002 | 272.20 | 
+skel9_rim150 | kissat+drat-trim+cake_lsr | 1333421 | 377.29 | CaDiCaL open after 1621425 conflicts
+skel9_rim151 | cadical+cake_lsr | 425335 | 160.16 | 
+skel9_rim152 | kissat+drat-trim+cake_lsr | 1248632 | 239.05 | kissat first (no CaDiCaL run)
+skel9_rim153 | kissat+drat-trim+cake_lsr | 861273 | 275.22 | kissat first (no CaDiCaL run)
+skel9_rim154 | kissat+drat-trim+cake_lsr | 743724 | 215.87 | kissat first (no CaDiCaL run)
+skel9_rim155 | kissat+drat-trim+cake_lsr | 690245 | 194.30 | kissat first (no CaDiCaL run)
+skel9_rim156 | kissat+drat-trim+cake_lsr | 619219 | 174.30 | kissat first (no CaDiCaL run)
+skel9_rim157 | kissat+drat-trim+cake_lsr | 586283 | 174.04 | CaDiCaL open after 2160895 conflicts
+skel9_rim158 | kissat+drat-trim+cake_lsr | 2212075 | 621.98 | kissat first (no CaDiCaL run)
+skel9_rim159 | kissat+drat-trim+cake_lsr | 1231829 | 317.58 | kissat first (no CaDiCaL run)
+skel9_rim160 | kissat+drat-trim+cake_lsr | 867604 | 200.33 | kissat first (no CaDiCaL run)
+skel9_rim161 | kissat+drat-trim+cake_lsr | 1396293 | 378.90 | kissat first (no CaDiCaL run)
+skel9_rim162 | kissat+drat-trim+cake_lsr | 1238247 | 240.50 | kissat first (no CaDiCaL run)
+skel9_rim163 | kissat+drat-trim+cake_lsr | 1397898 | 322.57 | kissat first (no CaDiCaL run)
+skel9_rim164 | kissat+drat-trim+cake_lsr | 1279103 | 375.09 | kissat first (no CaDiCaL run)
+skel9_rim165 | kissat+drat-trim+cake_lsr | 680351 | 207.58 | kissat first (no CaDiCaL run)
+skel9_rim166 | kissat+drat-trim+cake_lsr | 1299244 | 225.92 | kissat first (no CaDiCaL run)
+skel9_rim167 | cadical+cake_lsr | 364818 | 125.96 | 
+skel9_rim168 | kissat+drat-trim+cake_lsr | 2629959 | 534.28 | kissat first (no CaDiCaL run)
+skel9_rim169 | kissat+drat-trim+cake_lsr | 747566 | 243.55 | kissat first (no CaDiCaL run)
+skel9_rim170 | kissat+drat-trim+cake_lsr | 1556156 | 266.12 | kissat first (no CaDiCaL run)
+skel9_rim171 | kissat+drat-trim+cake_lsr | 785702 | 151.83 | kissat first (no CaDiCaL run)
+skel9_rim172 | kissat+drat-trim+cake_lsr | 786084 | 170.41 | kissat first (no CaDiCaL run)
+skel9_rim173 | kissat+drat-trim+cake_lsr | 614257 | 166.76 | CaDiCaL open after 2060228 conflicts
+skel9_rim174 | kissat+drat-trim+cake_lsr | 842941 | 169.30 | kissat first (no CaDiCaL run)
+skel9_rim175 | kissat+drat-trim+cake_lsr | 542444 | 142.22 | kissat first (no CaDiCaL run)
+skel9_rim176 | cadical+cake_lsr | 364386 | 152.42 | 
+skel9_rim177 | cadical+cake_lsr | 441388 | 161.87 | 
+skel9_rim178 | cadical+cake_lsr | 321120 | 131.55 | 
+skel9_rim179 | kissat+drat-trim+cake_lsr | 2014647 | 407.19 | kissat first (no CaDiCaL run)
+skel9_rim180 | kissat+drat-trim+cake_lsr | 1953255 | 333.29 | kissat first (no CaDiCaL run)
+skel9_rim181 | kissat+drat-trim+cake_lsr | 1578138 | 293.41 | kissat first (no CaDiCaL run)
+skel9_rim182 | kissat+drat-trim+cake_lsr | 472718 | 126.27 | CaDiCaL open after 2086595 conflicts
+skel9_rim183 | kissat+drat-trim+cake_lsr | 658048 | 161.68 | kissat first (no CaDiCaL run)
+skel9_rim184 | kissat+drat-trim+cake_lsr | 1594407 | 321.35 | kissat first (no CaDiCaL run)
+skel9_rim185 | kissat+drat-trim+cake_lsr | 1643082 | 310.09 | kissat first (no CaDiCaL run)
+skel9_rim186 | kissat+drat-trim+cake_lsr | 2374918 | 428.62 | kissat first (no CaDiCaL run)
+skel9_rim187 | kissat+drat-trim+cake_lsr | 1060841 | 169.92 | kissat first (no CaDiCaL run)
+skel9_rim188 | OPEN | | |
+skel9_rim189 | OPEN | | |
+skel9_rim190 | OPEN | | |
+skel9_rim191 | OPEN | | |
+skel9_rim192 | OPEN | | |
+skel9_rim193 | OPEN | | |
+skel9_rim194 | OPEN | | |
+skel9_rim195 | OPEN | | |
+skel9_rim196 | OPEN | | |
+skel9_rim197 | OPEN | | |
+skel9_rim198 | OPEN | | |
+skel9_rim199 | OPEN | | |
+skel9_rim200 | OPEN | | |
+skel9_rim201 | OPEN | | |
+skel9_rim202 | OPEN | | |
+skel9_rim203 | OPEN | | |
+skel9_rim204 | OPEN | | |
+skel9_rim205 | OPEN | | |
+skel9_rim206 | OPEN | | |
+skel9_rim207 | OPEN | | |
+skel9_rim208 | kissat+drat-trim+cake_lsr | 1277682 | 296.37 | kissat first (no CaDiCaL run)
+skel9_rim209 | kissat+drat-trim+cake_lsr | 1672301 | 321.69 | kissat first (no CaDiCaL run)
+skel9_rim210 | kissat+drat-trim+cake_lsr | 1451488 | 283.05 | kissat first (no CaDiCaL run)
+skel9_rim211 | kissat+drat-trim+cake_lsr | 768453 | 168.02 | kissat first (no CaDiCaL run)
+skel9_rim212 | cadical+cake_lsr | 291206 | 97.03 | 
+skel9_rim213 | cadical+cake_lsr | 308354 | 96.37 | 
+skel9_rim214 | cadical+cake_lsr | 245216 | 92.43 | 
+skel9_rim215 | kissat+drat-trim+cake_lsr | 621452 | 143.79 | kissat first (no CaDiCaL run)
+skel9_rim216 | cadical+cake_lsr | 222021 | 90.65 | 
+skel9_rim217 | cadical+cake_lsr | 210875 | 83.75 | 
+skel9_rim218 | cadical+cake_lsr | 221195 | 88.25 | 
+skel9_rim219 | cadical+cake_lsr | 314276 | 107.21 | 
+skel9_rim220 | kissat+drat-trim+cake_lsr | 917090 | 206.45 | kissat first (no CaDiCaL run)
+skel9_rim221 | kissat+drat-trim+cake_lsr | 1332185 | 325.31 | kissat first (no CaDiCaL run)
+skel9_rim222 | kissat+drat-trim+cake_lsr | 1425527 | 236.38 | kissat first (no CaDiCaL run)
+skel9_rim223 | kissat+drat-trim+cake_lsr | 1903277 | 520.60 | CaDiCaL open after 2240314 conflicts
+skel9_rim224 | kissat+drat-trim+cake_lsr | 1546459 | 271.66 | CaDiCaL open after 870689 conflicts
+skel9_rim225 | kissat+drat-trim+cake_lsr | 2166713 | 554.85 | CaDiCaL open after 1543163 conflicts
+skel9_rim226 | kissat+drat-trim+cake_lsr | 535380 | 165.63 | CaDiCaL open after 1207196 conflicts
+skel9_rim227 | cadical+cake_lsr | 2499899 | 763.96 | 
+skel9_rim228 | cadical+cake_lsr | 8948615 | 4711.12 | 
+skel9_rim229 | cadical+cake_lsr | 1196444 | 308.17 | 
+skel9_rim230 | cadical+cake_lsr | 2385114 | 755.08 | 
+skel9_rim231 | cadical+cake_lsr | 6533235 | 2941.06 | 
+# solver CPU hours: cadical (decided) 7.88, kissat (decided) 4.65, cadical runs out of time 8.26
+212 of 232 rim cases verified UNSAT
