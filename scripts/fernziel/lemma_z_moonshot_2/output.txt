@@ -1,0 +1,61 @@
+CA_33_3_5_3_s1.txt: q=3 N=33 d=6 d/Q=2.0000
+  (F) fuer alle 270 Flaechen, (G), (K) exakt erfuellt
+  V=120 n0=0 X=120 X-V=0 B*G=270 B*Z=540 Z/(3G)=0.6667
+  (CS) Z >= Num^2/Den: Quotient Z*Den/Num^2 = 7.0000; 2V/((q+1)Jd) = 1.0000
+  t-Verteilung aussen: {1: 90, 2: 120}
+  m-Verteilung: {1: 210, 2: 60}
+  Aussenpunkte mit t != 2 je Flaeche, Mittel nach m: {1: 4.286, 2: 0.0}
+  Abstandsprofil W_i (alle Orientierungen): [60, 0, 180, 120]
+  alternierende Summe sum (-1)^i W_i/(q-1)^i / W_0 = 1.500000; Sollwert bei Z = 0: (q/(q-1))^q = 3.375000
+  schwer ab m >= 2: h(s)-Verteilung {0: 3, 4: 30}
+  h_l-Verteilung (schwere Flaechen je besetzter Geraden): {0: 45, 2: 120}
+  k_C-Verteilung: {0: 30, 1: 60}
+CA35.txt: q=3 N=35 d=8 d/Q=2.6667
+  (F) fuer alle 270 Flaechen, (G), (K) exakt erfuellt
+  V=142 n0=0 X=162 X-V=20 B*G=804 B*Z=738 Z/(3G)=0.3060
+  (CS) Z >= Num^2/Den: Quotient Z*Den/Num^2 = 7.2001; 2V/((q+1)Jd) = 0.8875
+  t-Verteilung aussen: {1: 84, 2: 108, 3: 14, 4: 2}
+  m-Verteilung: {1: 191, 2: 78, 3: 1}
+  Aussenpunkte mit t != 2 je Flaeche, Mittel nach m: {1: 4.414, 2: 1.962, 3: 4.0}
+  Abstandsprofil W_i (alle Orientierungen): [82, 60, 306, 192]
+  alternierende Summe sum (-1)^i W_i/(q-1)^i / W_0 = 1.274390; Sollwert bei Z = 0: (q/(q-1))^q = 3.375000
+  schwer ab m >= 2: h(s)-Verteilung {0: 1, 1: 1, 2: 1, 3: 2, 4: 15, 5: 8, 6: 3, 8: 4}
+  h_l-Verteilung (schwere Flaechen je besetzter Geraden): {0: 31, 1: 14, 2: 94, 3: 28, 4: 8}
+  k_C-Verteilung: {0: 21, 1: 58, 2: 11}
+CA45-plus.txt: q=3 N=45 d=18 d/Q=6.0000
+  (F) fuer alle 270 Flaechen, (G), (K) exakt erfuellt
+  V=255 n0=3 X=408 X-V=153 B*G=3726 B*Z=1404 Z/(3G)=0.1256
+  (CS) Z >= Num^2/Den: Quotient Z*Den/Num^2 = 11.9568; 2V/((q+1)Jd) = 0.7083
+  t-Verteilung aussen: {0: 3, 1: 41, 2: 89, 3: 45, 4: 4, 5: 16}
+  m-Verteilung: {1: 114, 2: 132, 3: 24}
+  Aussenpunkte mit t != 2 je Flaeche, Mittel nach m: {1: 4.096, 2: 3.902, 3: 4.5}
+  Abstandsprofil W_i (alle Orientierungen): [228, 612, 1512, 888]
+  alternierende Summe sum (-1)^i W_i/(q-1)^i / W_0 = 0.828947; Sollwert bei Z = 0: (q/(q-1))^q = 3.375000
+  schwer ab m >= 2: h(s)-Verteilung {4: 1, 5: 7, 6: 10, 7: 11, 10: 16}
+  h_l-Verteilung (schwere Flaechen je besetzter Geraden): {0: 1, 1: 13, 2: 60, 3: 65, 4: 86}
+  k_C-Verteilung: {1: 36, 2: 18, 3: 36}
+CA45-minus.txt: q=3 N=45 d=18 d/Q=6.0000
+  (F) fuer alle 270 Flaechen, (G), (K) exakt erfuellt
+  V=255 n0=3 X=408 X-V=153 B*G=3726 B*Z=1404 Z/(3G)=0.1256
+  (CS) Z >= Num^2/Den: Quotient Z*Den/Num^2 = 11.9568; 2V/((q+1)Jd) = 0.7083
+  t-Verteilung aussen: {0: 3, 1: 41, 2: 89, 3: 45, 4: 4, 5: 16}
+  m-Verteilung: {1: 114, 2: 132, 3: 24}
+  Aussenpunkte mit t != 2 je Flaeche, Mittel nach m: {1: 4.096, 2: 3.902, 3: 4.5}
+  Abstandsprofil W_i (alle Orientierungen): [228, 612, 1512, 888]
+  alternierende Summe sum (-1)^i W_i/(q-1)^i / W_0 = 0.828947; Sollwert bei Z = 0: (q/(q-1))^q = 3.375000
+  schwer ab m >= 2: h(s)-Verteilung {4: 1, 5: 7, 6: 10, 7: 11, 10: 16}
+  h_l-Verteilung (schwere Flaechen je besetzter Geraden): {0: 1, 1: 13, 2: 60, 3: 65, 4: 86}
+  k_C-Verteilung: {1: 36, 2: 18, 3: 36}
+CA_4250_5_7_5.txt: q=5 N=4250 d=1125 d/Q=9.0000
+  (F) fuer alle 65625 Flaechen, (G), (K) exakt erfuellt
+  V=45125 n0=0 X=59250 X-V=14125 B*G=60312500 B*Z=51718750 Z/(3G)=0.2858
+  (CS) Z >= Num^2/Den: Quotient Z*Den/Num^2 = 2.4101; 2V/((q+1)Jd) = 0.6367
+  t-Verteilung aussen: {1: 40625, 2: 23500, 3: 7750, 4: 1875, 5: 125}
+  m-Verteilung: {1: 47750, 2: 12375, 3: 5250, 4: 250}
+  Aussenpunkte mit t != 2 je Flaeche, Mittel nach m: {1: 17.107, 2: 11.626, 3: 17.929, 4: 12.0}
+  Abstandsprofil W_i (alle Orientierungen): [35625, 288000, 2005500, 5555500, 9901750, 8791750]
+  alternierende Summe sum (-1)^i W_i/(q-1)^i / W_0 = 0.905462; Sollwert bei Z = 0: (q/(q-1))^q = 3.051758
+  schwer ab m >= 3: h(s)-Verteilung {0: 750, 1: 875, 2: 1250, 3: 250, 10: 250, 11: 375, 12: 500}
+  h_l-Verteilung (schwere Flaechen je besetzter Geraden): {0: 16250, 1: 6250, 2: 1375, 3: 250, 4: 4500, 5: 1000, 6: 125}
+  k_C-Verteilung: {0: 6000, 1: 3625, 2: 7750, 3: 3000, 5: 750, 10: 750}
+binaer n=4: 42 geradeneinfache blockierende Mengen, min((q+1)Jd - 2V) = 0, Gleichheit 16 mal

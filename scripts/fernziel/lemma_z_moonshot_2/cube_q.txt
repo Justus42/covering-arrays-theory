@@ -1,0 +1,4 @@
+q=2: 14 Mengen, kleinster Schlupf (mal 2) 0, verletzt 0 mal, Gleichheit 12 mal
+  Minimierer: k=0 X=0 T=0 S=[(0, 0, 0), (1, 1, 1)]
+q=3: 7158 Mengen, kleinster Schlupf (mal 2) -4, verletzt 324 mal, Gleichheit 1152 mal
+  Minimierer: k=2 X=16 T=2 S=[(0, 0, 0), (0, 1, 1), (0, 2, 2), (1, 0, 1), (2, 0, 2)]
