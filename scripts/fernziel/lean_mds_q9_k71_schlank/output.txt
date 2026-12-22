@@ -1,0 +1,377 @@
+== Umgebung
+Tue Dec 22 17:23:36 UTC 2026
+x86_64
+4
+Python 3.13.18
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Commit: e2385a40e44289b8d20485bceb3fe11b7c3008c9
+Dots Programme (unveraendert benutzt):
+c5c362013d2ebcaf4516c21e756e5158c9200d4a109e7eae8639fd17b54e9a52  stripe.cpp
+1f9c02208316965a155cfac5e14b0ede96a79c33a25cf4817508072338ae333c  data.py
+02af5b645b1e4acf78d55d117ef851825d7f97ca50aaab7e38ba1903318e41cf  glue.py
+Verifier-Gate:
+verifiers/ca_verify.c: OK
+verifiers/verify_independent.py: OK
+verifiers/test_verifiers.py: OK
+
+== 0. Uebersetzen
+
+== 1. Verklebung n06k2-01 (Schritt 2): Basis X = n06k2-01 an (6,0), alle 9 Streifen an Koordinate i vom Typ n06k2-01
+-- i = 0: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 4, 0, 0, 7, 5, 2, 6, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 5, 1, 1, 6, 4, 3, 7, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 6, 3, 4, 3, 0, 7, 0, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 7, 2, 5, 2, 1, 6, 1, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 1, 4, 2, 5, 7, 0, 3, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 0, 5, 3, 4, 6, 1, 2, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 2, 6, 7, 1, 3, 5, 4, 0] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 3, 7, 6, 0, 2, 4, 5, 1] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+-- i = 1: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 6, 3, 5, 1, 4, 6, 2, 1] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 7, 2, 4, 0, 5, 7, 3, 0] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 4, 0, 0, 7, 2, 2, 7, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 5, 1, 1, 6, 3, 3, 6, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 2, 6, 7, 5, 1, 5, 0, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 3, 7, 6, 4, 0, 4, 1, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 1, 5, 2, 2, 6, 1, 4, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 0, 4, 3, 3, 7, 0, 5, 7] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+-- i = 2: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 7, 1, 4, 4, 2, 3, 0, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 6, 0, 5, 5, 3, 2, 1, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 4, 3, 1, 2, 6, 7, 4, 0] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 5, 2, 0, 3, 7, 6, 5, 1] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 2, 4, 6, 1, 5, 0, 7, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 3, 5, 7, 0, 4, 1, 6, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 0, 6, 2, 7, 1, 4, 3, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 1, 7, 3, 6, 0, 5, 2, 5] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+-- i = 3: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 3, 5, 6, 0, 4, 1, 6, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 2, 4, 7, 1, 5, 0, 7, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 1, 6, 3, 6, 0, 5, 2, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 0, 7, 2, 7, 1, 4, 3, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 6, 0, 4, 5, 3, 2, 0, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 7, 1, 5, 4, 2, 3, 1, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 4, 2, 0, 3, 7, 6, 4, 1] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 5, 3, 1, 2, 6, 7, 5, 0] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+-- i = 4: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 3, 4, 1, 4, 7, 0, 2, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 2, 5, 0, 5, 6, 1, 3, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 1, 0, 5, 6, 5, 2, 4, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 0, 1, 4, 7, 4, 3, 5, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 5, 7, 6, 0, 0, 4, 7, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 4, 6, 7, 1, 1, 5, 6, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 7, 3, 2, 2, 2, 6, 1, 1] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 6, 2, 3, 3, 3, 7, 0, 0] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+-- i = 5: 8 8 8 8 8 8 8 8 8 Streifen je a (stripe.cpp)
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 5, 2, 0, 5, 5, 1, 6, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 4, 3, 1, 4, 4, 0, 7, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 3, 7, 2, 2, 1, 6, 2, 1] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 2, 6, 3, 3, 0, 7, 3, 0] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 1, 0, 4, 7, 7, 3, 4, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 0, 1, 5, 6, 6, 2, 5, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 7, 5, 6, 0, 3, 4, 0, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 6, 4, 7, 1, 2, 5, 1, 6] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+
+== 2. Zweitprogramm: eigene Vorlagensuche strip_tmpl.c fuer i = 0, alle a, Vergleich mit stripe.cpp
+TMPL i=0 a=0 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=1 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=2 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=3 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=4 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=5 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=6 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=7 knoten=21246624 treffer=248832 verschieden=8
+TMPL i=0 a=8 knoten=21246624 treffer=248832 verschieden=8
+a=0: Dot 8, eigene Vorlagensuche 8, gleich True
+a=1: Dot 8, eigene Vorlagensuche 8, gleich True
+a=2: Dot 8, eigene Vorlagensuche 8, gleich True
+a=3: Dot 8, eigene Vorlagensuche 8, gleich True
+a=4: Dot 8, eigene Vorlagensuche 8, gleich True
+a=5: Dot 8, eigene Vorlagensuche 8, gleich True
+a=6: Dot 8, eigene Vorlagensuche 8, gleich True
+a=7: Dot 8, eigene Vorlagensuche 8, gleich True
+a=8: Dot 8, eigene Vorlagensuche 8, gleich True
+GLEICH
+Streifen je Symbol a: [8, 8, 8, 8, 8, 8, 8, 8, 8]
+gemeinsame Tripeldeckungen: 8
+  Deckung [0, 4, 0, 0, 7, 5, 2, 6, 3] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [1, 5, 1, 1, 6, 4, 3, 7, 2] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [2, 6, 3, 4, 3, 0, 7, 0, 5] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [3, 7, 2, 5, 2, 1, 6, 1, 4] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [4, 1, 4, 2, 5, 7, 0, 3, 7] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [5, 0, 5, 3, 4, 6, 1, 2, 6] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [6, 2, 6, 7, 1, 3, 5, 4, 0] : passende Einzelschichten 8 , Zerlegungen 1
+  Deckung [7, 3, 7, 6, 0, 2, 4, 5, 1] : passende Einzelschichten 8 , Zerlegungen 1
+vollstaendige Codes: 8
+aequivalent zu n07k3-01 (explizite Abbildung, wortweise geprueft): 8 von 8
+FERTIG
+
+== 3. Mischfall: Streifen vom Typ n06k2-01 zu X = n06k2-02 und umgekehrt (Anzahl je a, i = 0..5)
+i=0  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+i=1  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+i=2  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+i=3  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+i=4  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+i=5  X=-02,Y=-01: 0 0 0 0 0 0 0 0 0   X=-01,Y=-02: 0 0 0 0 0 0 0 0 0
+
+== 4. Typfreier Streifentest S(0,0) aller 96 Spezies (nur Paar-Ueberdeckung, Grenze 3e7 Knoten)
+n06k2-01 7 30000057 ABG
+n06k2-02 6 759810 
+n06k2-03 28 2782802 
+n06k2-04 3 6890845 
+n06k2-05 9 17756806 
+n06k2-06 0 1684454 
+n06k2-07 8 8390946 
+n06k2-08 2 1786711 
+n06k2-09 15 1531735 
+n06k2-10 0 929811 
+n06k2-11 0 4491161 
+n06k2-12 0 935993 
+n06k2-13 0 6922700 
+n06k2-14 0 1672283 
+n06k2-15 0 4719132 
+n06k2-16 0 7655714 
+n06k2-17 0 2811847 
+n06k2-18 0 5415055 
+n06k2-19 0 1196940 
+n06k2-20 0 21579893 
+n06k2-21 0 671935 
+n06k2-22 0 1269570 
+n06k2-23 0 1101434 
+n06k2-24 0 1249273 
+n06k2-25 0 1828570 
+n06k2-26 0 1591182 
+n06k2-27 0 1228528 
+n06k2-28 0 968388 
+n06k2-29 0 4164620 
+n06k2-30 0 1529509 
+n06k2-31 0 1229880 
+n06k2-32 0 1020325 
+n06k2-33 0 1481016 
+n06k2-34 0 4274167 
+n06k2-35 0 1232685 
+n06k2-36 0 1546560 
+n06k2-37 0 882912 
+n06k2-38 0 818910 
+n06k2-39 0 1394483 
+n06k2-40 0 2390873 
+n06k2-41 0 1269869 
+n06k2-42 0 941679 
+n06k2-43 0 818674 
+n06k2-44 0 1646568 
+n06k2-45 0 3064547 
+n06k2-46 0 670666 
+n06k2-47 0 3275572 
+n06k2-48 0 2870553 
+n06k2-49 0 3279712 
+n06k2-50 0 1194440 
+n06k2-51 0 1412864 
+n06k2-52 0 835061 
+n06k2-53 0 999362 
+n06k2-54 0 1514429 
+n06k2-55 0 2391548 
+n06k2-56 0 3190020 
+n06k2-57 0 1064582 
+n06k2-58 0 2357620 
+n06k2-59 0 1966427 
+n06k2-60 0 939233 
+n06k2-61 0 1280744 
+n06k2-62 0 953203 
+n06k2-63 0 1225724 
+n06k2-64 0 3114205 
+n06k2-65 0 1007137 
+n06k2-66 0 1874368 
+n06k2-67 0 1957093 
+n06k2-68 0 2064492 
+n06k2-69 0 1118197 
+n06k2-70 0 905177 
+n06k2-71 0 1025135 
+n06k2-72 0 1625174 
+n06k2-73 0 894734 
+n06k2-74 0 1187858 
+n06k2-75 0 1128754 
+n06k2-76 0 1227270 
+n06k2-77 0 823340 
+n06k2-78 0 1217843 
+n06k2-79 0 1234795 
+n06k2-80 0 1660815 
+n06k2-81 0 1738302 
+n06k2-82 0 1291021 
+n06k2-83 0 1796277 
+n06k2-84 0 2467593 
+n06k2-85 0 2664235 
+n06k2-86 0 988400 
+n06k2-87 0 767044 
+n06k2-88 0 2444265 
+n06k2-89 0 937038 
+n06k2-90 0 2169135 
+n06k2-91 0 3032087 
+n06k2-92 0 2010077 
+n06k2-93 0 832463 
+n06k2-94 0 967015 
+n06k2-95 0 988281 
+n06k2-96 0 967431 
+ohne Paar-Ueberdeckung: 88 Spezies
+(4b aus results/best_a0.tsv uebernommen; VOLL=1 rechnet neu)
+
+== 5. Knotenbilanz
+Typfreier Streifentest an (0,0): ausgeschlossen (0 Paar-Ueberdeckungen): 88 ; mit Ueberdeckung: n06k2-01 n06k2-02 n06k2-03 n06k2-04 n06k2-05 n06k2-07 n06k2-08 n06k2-09
+K7.1 (Symmetrie) gesamt 131,641,465; Ueberlebende 50,360,130; davon n06k2-01 39,802,102; Ueberlebende ohne -01 10,558,028; 88 Ausgeschlossene 81,281,335
+Streifen (0,0) fuer die 88: 181,179,951 Knoten; bester Streifen (i = 0..5, a = 0) fuer 88 Spezies: 138,722,763 (dieselben an (0,0): 181,179,951; K7.1 dieselben: 81,281,335)
+je Spezies das Minimum aus K7.1 und Streifen: 77,640,561 Knoten
+id	K71_sym	Streifen00	bester	(i,a)
+n06k2-06	1000245	1684454	1556203	(2, 0)
+n06k2-10	223645	929811	914542	(5, 0)
+n06k2-11	1281290	4491161	4470971	(4, 0)
+n06k2-12	259593	935993	929099	(1, 0)
+n06k2-13	1044837	6922700	2245299	(3, 0)
+n06k2-14	557872	1672283	1672283	(0, 0)
+n06k2-15	1350904	4719132	4685716	(2, 0)
+n06k2-16	2306414	7655714	7611618	(5, 0)
+n06k2-17	554915	2811847	2463171	(5, 0)
+n06k2-18	2958989	5415055	4833442	(1, 0)
+n06k2-19	704511	1196940	1123040	(1, 0)
+n06k2-20	2790157	21579893	4787519	(4, 0)
+n06k2-21	557693	671935	671935	(0, 0)
+n06k2-22	237260	1269570	870793	(4, 0)
+n06k2-23	255887	1101434	876986	(5, 0)
+n06k2-24	988911	1249273	1249273	(0, 0)
+n06k2-25	599116	1828570	935028	(5, 0)
+n06k2-26	421940	1591182	1591182	(0, 0)
+n06k2-27	322179	1228528	1226354	(1, 0)
+n06k2-28	223828	968388	963746	(1, 0)
+n06k2-29	1868934	4164620	1642691	(4, 0)
+n06k2-30	533195	1529509	1327152	(5, 0)
+n06k2-31	1002451	1229880	1229880	(0, 0)
+n06k2-32	734103	1020325	960456	(5, 0)
+n06k2-33	463839	1481016	1481016	(0, 0)
+n06k2-34	2765343	4274167	3692903	(1, 0)
+n06k2-35	742472	1232685	1110290	(4, 0)
+n06k2-36	1101191	1546560	1329821	(3, 0)
+n06k2-37	808191	882912	837615	(3, 0)
+n06k2-38	593046	818910	818910	(0, 0)
+n06k2-39	1032334	1394483	1228995	(3, 0)
+n06k2-40	1201816	2390873	1752609	(2, 0)
+n06k2-41	991102	1269869	1269869	(0, 0)
+n06k2-42	601619	941679	885903	(2, 0)
+n06k2-43	622414	818674	818674	(0, 0)
+n06k2-44	1209317	1646568	1233214	(5, 0)
+n06k2-45	1060257	3064547	3064438	(1, 0)
+n06k2-46	139965	670666	670666	(0, 0)
+n06k2-47	1536910	3275572	3214575	(1, 0)
+n06k2-48	1219443	2870553	2708907	(4, 0)
+n06k2-49	1421855	3279712	935028	(5, 0)
+n06k2-50	573837	1194440	1057249	(1, 0)
+n06k2-51	380239	1412864	1412864	(0, 0)
+n06k2-52	192468	835061	832227	(2, 0)
+n06k2-53	219742	999362	989185	(1, 0)
+n06k2-54	399535	1514429	1130868	(5, 0)
+n06k2-55	617954	2391548	2168806	(1, 0)
+n06k2-56	507811	3190020	2474435	(1, 0)
+n06k2-57	280543	1064582	1053183	(1, 0)
+n06k2-58	1442087	2357620	1921653	(4, 0)
+n06k2-59	557885	1966427	1218990	(3, 0)
+n06k2-60	1173548	939233	701141	(4, 0)
+n06k2-61	709559	1280744	896922	(1, 0)
+n06k2-62	611143	953203	699916	(2, 0)
+n06k2-63	623215	1225724	769069	(3, 0)
+n06k2-64	1124059	3114205	3001584	(1, 0)
+n06k2-65	707479	1007137	842842	(3, 0)
+n06k2-66	1029276	1874368	1807653	(3, 0)
+n06k2-67	1170244	1957093	1862426	(5, 0)
+n06k2-68	1096106	2064492	2064492	(0, 0)
+n06k2-69	1203077	1118197	873608	(3, 0)
+n06k2-70	759388	905177	776066	(1, 0)
+n06k2-71	1300123	1025135	959953	(5, 0)
+n06k2-72	2078283	1625174	1549174	(4, 0)
+n06k2-73	727980	894734	894734	(0, 0)
+n06k2-74	1195358	1187858	959953	(5, 0)
+n06k2-75	570494	1128754	797976	(1, 0)
+n06k2-76	736607	1227270	893270	(1, 0)
+n06k2-77	869711	823340	757659	(5, 0)
+n06k2-78	528406	1217843	1202782	(1, 0)
+n06k2-79	1049616	1234795	1143847	(1, 0)
+n06k2-80	887573	1660815	1144504	(3, 0)
+n06k2-81	1201464	1738302	1315507	(4, 0)
+n06k2-82	652012	1291021	966049	(4, 0)
+n06k2-83	1617459	1796277	1638995	(1, 0)
+n06k2-84	1982791	2467593	2456375	(1, 0)
+n06k2-85	885337	2664235	2664235	(0, 0)
+n06k2-86	494597	988400	831731	(5, 0)
+n06k2-87	564773	767044	746120	(5, 0)
+n06k2-88	836414	2444265	1547164	(3, 0)
+n06k2-89	953600	937038	815105	(5, 0)
+n06k2-90	812125	2169135	1520883	(2, 0)
+n06k2-91	704901	3032087	2078111	(4, 0)
+n06k2-92	716933	2010077	1916642	(4, 0)
+n06k2-93	1072198	832463	815105	(5, 0)
+n06k2-94	928894	967015	882587	(1, 0)
+n06k2-95	1111368	988281	988281	(0, 0)
+n06k2-96	1133140	967431	789030	(3, 0)
+
+Kernel K7.1 (gepackt, Symmetrie): 88 Ausgeschlossene 46.9 h ohne Mathlib, 56.2-63.3 h mit Mathlib-Faktor
+Kernel K7.1 (gepackt, Symmetrie): 7 Ueberlebende ohne -01 6.3 h ohne Mathlib, 7.5-8.5 h mit Mathlib-Faktor
+Kernel K7.1 (gepackt, Symmetrie): n06k2-01 (entfaellt) 25.4 h ohne Mathlib, 30.5-34.3 h mit Mathlib-Faktor
+Kernel K7.1 heute (alle 96) 78.6 h ohne Mathlib, 94.3-106.0 h mit Mathlib-Faktor
+Kernel Streifentest S(0,0) fuer die 88 (1,56 ms je Knoten) 78.5 h ohne Mathlib, 94.2-106.0 h mit Mathlib-Faktor
+Kernel bester Streifen fuer die 88 60.1 h ohne Mathlib, 72.1-81.2 h mit Mathlib-Faktor
+Kernel je Spezies der billigere Weg (Streifen bei 35 Spezies) 41.7 h ohne Mathlib, 50.1-56.3 h mit Mathlib-Faktor
+
+== 6. LP-Relaxation des Streifens (Wurzel), Paare bzw. Paare + Labels
+n06k2-21	KEIN-ZERTIFIKAT	Kandidaten 1932	Spalten 1932	status 0	t*=-0.013888888790224834
+n06k2-10	KEIN-ZERTIFIKAT	Kandidaten 1926	Spalten 1926	status 0	t*=-0.01388888883579277
+n06k2-01	KEIN-ZERTIFIKAT	Kandidaten 2592	Spalten 2592	status 0	t*=-0.013888888976921551
+n06k2-02	KEIN-ZERTIFIKAT	Kandidaten 1890	Spalten 1890	status 0	t*=-0.013888888902470248
+n06k2-21	KEIN-ZERTIFIKAT	Kandidaten 1932	Spalten 13930	status 0	t*=-0.013888888768013048
+n06k2-10	KEIN-ZERTIFIKAT	Kandidaten 1926	Spalten 13952	status 0	t*=-0.01388888876025891
+n06k2-01	KEIN-ZERTIFIKAT	Kandidaten 2592	Spalten 18720	status 0	t*=-0.013888889056469086
+n06k2-02	KEIN-ZERTIFIKAT	Kandidaten 1890	Spalten 13650	status 0	t*=-0.013888888866823983
+-- LP ab Tiefe d (n06k2-21, Stichprobe 150 LPs je Tiefe)
+n06k2-21 S(0,0): 1932 Kandidaten
+Tiefe 0: Knoten 1, LP gerechnet 1, davon unzulaessig 0
+Tiefe 1: Knoten 22, LP gerechnet 22, davon unzulaessig 0
+Tiefe 2: Knoten 251, LP gerechnet 150, davon unzulaessig 0
+Tiefe 3: Knoten 1754, LP gerechnet 150, davon unzulaessig 8
+Tiefe 4: Knoten 7116, LP gerechnet 150, davon unzulaessig 74
+Tiefe 5: Knoten 16288, LP gerechnet 150, davon unzulaessig 129
+
+== 7. Kernelmessung Streifen-Segment (Lean ohne Mathlib, Checker ecTo aus Stufe 5a)
+n06k2-21 S(0,0): N=1932 Kandidaten, 4000 Records, 4036 Kinder, Loesungen 0, Baum vollstaendig: False, 0 s
+Stapel an Segmentgrenzen [1, 46, 37, 35, 37] Kinder je Segment [1045, 991, 998, 1002]
+geschrieben 4 Segmente
+info: kmeas: no previous manifest, creating one from scratch
+info: toolchain not updated; already up-to-date
+	type checking 5.66s
+
+FERTIG Tue Dec 22 17:43:19 UTC 2026
+EXIT 0
