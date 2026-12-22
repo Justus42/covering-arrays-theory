@@ -1,0 +1,26 @@
+# Erkundung: Abschluss im Radius 4 bei q = 5 (ohne LRAT-Beweis, kein Befund fuer UNSAT)
+# Aufruf je Zeile: PROOF=0 TLIM=<s> python3 solve.py <Lauf-ID> <Argumente>
+# TLIM: 1200 s (erk-r4q5-inf-s*, r4q5e), 1800 s (erk-r4q5-inf-n5, -ball, -T3-*), 3600 s (erk-r4q5-T2-s0-lang).
+# SAT-Zeugen liegen unter zeugen/erkundung/ und wurden mit pruefe_zeuge.py geprueft (Zeile "ZEUGE OK").
+# "OFFEN(rc 0)" = Zeitlimit erreicht, nicht entschieden. Hardware: 4 Kerne, 16 GB; CaDiCaL 3.1.1.
+# Die SHA-256 sind in den frueheren Zeilen auf 16 Zeichen gekuerzt (aeltere Fassung von solve.py, gleiche Logik).
+erk-r4q5-inf-s0 | 5 --stack 0 --heavy 2,3 --radius 4 --closure | vars 655950 klauseln 3284492 sha256(cnf) 330863773e6ec666 | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-s0.txt 564 Zeilen sha256 0b1b54f20b8768b9 | pruefe_zeuge: Abschluss: lateinisch 4, Grenzprofil 591; q=5 Zeilen=564 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=0; ZEUGE OK
+erk-r4q5-inf-s1 | 5 --stack 1 --heavy 2,3 --radius 4 --closure | vars 655733 klauseln 3283479 sha256(cnf) ed5678be5de42569 | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-s1.txt 541 Zeilen sha256 be38aa6cf575f944 | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 594; q=5 Zeilen=541 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=1; ZEUGE OK
+erk-r4q5-inf-s2 | 5 --stack 2 --heavy 2,3 --radius 4 --closure | vars 655516 klauseln 3282466 sha256(cnf) 4c5d15ff31d53350 | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-s2.txt 538 Zeilen sha256 1f964b09a533a5ac | pruefe_zeuge: Abschluss: lateinisch 4, Grenzprofil 589; q=5 Zeilen=538 max_t_w(Kugelachsen)=4 max_m_F=2 Wuerfel=2; ZEUGE OK
+erk-r4q5-inf-s3 | 5 --stack 3 --heavy 2,3 --radius 4 --closure | vars 655299 klauseln 3281453 sha256(cnf) f432496e01329e42 | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-s3.txt 544 Zeilen sha256 18bcd48c2b54980d | pruefe_zeuge: Abschluss: lateinisch 8, Grenzprofil 584; q=5 Zeilen=544 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=3; ZEUGE OK
+erk-r4q5-inf-s5 | 5 --stack 5 --heavy 2,3 --radius 4 --closure | vars 654865 klauseln 3279427 sha256(cnf) c7d99c132f404a64 | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-s5.txt 540 Zeilen sha256 36af84e02cf8e307 | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 590; q=5 Zeilen=540 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=5; ZEUGE OK
+erk-r4q5-inf-n5 | 5 --stack 5 --nabe --heavy 2,3 --radius 4 --closure | vars 654865 klauseln 3279791 sha256(cnf) 57d39df07d6b17cc | SAT | Modell erfuellt CNF: ja | zeugen/erk-r4q5-inf-n5.txt 536 Zeilen sha256 b78b27fc110148d9 | pruefe_zeuge: Abschluss: lateinisch 58, Grenzprofil 532; q=5 Zeilen=536 max_t_w(Kugelachsen)=5 max_m_F=3 Wuerfel=5; ZEUGE OK
+erk-r4q5-inf-ball | 5 --ball --heavy 2,3 --radius 4 --closure | vars 648355 klauseln 3249037 sha256(cnf) 8899fdede4817fcb778f25cb89084cc21ed980f238c390458bfdfe0be6b38c4e | OFFEN(rc 0)
+r4q5e | 5 --stack 0 --T 2 --mbound --heavy 2 --radius 4 --closure | vars 1365022 klauseln 6368118 | OFFEN(rc 0) (cadical 1200.1 s)
+r4q5e | 5 --stack 0 --T 2 --mbound --heavy 3 --radius 4 --closure | vars 1436422 klauseln 6912543 sha256(cnf) 6dc0d0a0b2a64d71 | OFFEN(rc 0)
+r4q5e | 5 --stack 0 --T 2 --mbound --heavy 2,3 --radius 4 --closure | vars 1437017 klauseln 6931583 sha256(cnf) 36398d4e1879999fec70859b1a3d63d1e27792b4f9faa62e546355b5d8fd06f1 | OFFEN(rc 0)
+# Laufzeiten
+ZEIT erk-r4q5-inf-s0: erzeugen+lesen 9.0 s, cadical 98.5 s, pruefen 0.9 s
+ZEIT erk-r4q5-inf-s1: erzeugen+lesen 9.0 s, cadical 168.7 s, pruefen 0.9 s
+ZEIT erk-r4q5-inf-s2: erzeugen+lesen 8.8 s, cadical 282.2 s, pruefen 0.9 s
+ZEIT erk-r4q5-inf-s3: erzeugen+lesen 8.8 s, cadical 96.8 s, pruefen 0.9 s
+ZEIT erk-r4q5-inf-s5: erzeugen+lesen 8.7 s, cadical 121.8 s, pruefen 1.2 s
+ZEIT erk-r4q5-inf-n5: erzeugen+lesen 10.0 s, cadical 1273.5 s, pruefen 1.1 s
+ZEIT erk-r4q5-inf-ball: erzeugen+lesen 10.2 s, cadical 1800.1 s, pruefen 0.1 s
+ZEIT r4q5e: erzeugen+lesen 20.9 s, cadical 1200.1 s, pruefen 0.2 s
+ZEIT r4q5e: erzeugen+lesen 21.1 s, cadical 1200.2 s, pruefen 0.2 s
