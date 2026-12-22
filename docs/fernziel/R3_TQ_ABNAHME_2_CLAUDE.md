@@ -2557,3 +2557,25 @@ Lieferung: [`P11_STUFE6_OPUS.md`](P11_STUFE6_OPUS.md), Code `scripts/fernziel/p1
     - Eine vollständige Zerlegung in Netze über alle Wörter, ohne Symmetrieabkürzung, ergab: `A⁺` hat 6 Netze und 0 Zerlegungen, also **keine siebte Spalte**. `A` hat genau eine weitere Spalte, `B` keine.
 - **Neu eingetragen: Nr. 353, B-r.** Satz K, Lemma 1, Satz 8 und Nr. 10 sind Handbeweise ohne Gegenlese.
 - **Lage.** Die lokale Route bröckelt Stufe um Stufe: Zyklenfreie Codes gibt es bis sechs Spalten. Für Stufe sieben gibt es nur eine schmale Stütze: keine Kegel-Punktierung, keine Punktierung äquivalent zu `A⁺`. Parallel läuft die Rangroute (Fable). Für sie ist `A⁺` ein neues Prüfstück: Seine Zweierschnitte sind zyklenfreie 4-Netze in einer zweiten Familie.
+
+## Nachtrag 183 – Rangroute bei p = 11 (Fable, PR #648), 22.12.2026
+
+Lieferung: [`P11_RANGROUTE_FABLE.md`](P11_RANGROUTE_FABLE.md), Code `scripts/fernziel/p11_rangroute/`. Kurzabnahme.
+
+- **Ergebnis: Kein Tripelzwang über den Rang, auch nicht für `t = 6, 7`.** Die Route endet an zwei Stellen.
+  - **Netzebene.** Der Satz „Jedes zyklenfreie 8-Netz der Ordnung 11 hat Rang ≥ 65“ ist gleichwertig zur Nichtexistenz solcher Netze. Daraus folgt die Eindeutigkeit der Ebene der Ordnung 11. In einer nichtdesarguesschen Ebene hätten alle 8-Teilnetze Rang ≤ 63 (Komplement-Identität).
+  - **Codestruktur.** Nur das Kopplungslemma verbindet die Zweierschnitte: Die Relationen aller Schnitte durch eine Gerade liegen in einem Raum der Dimension `(k−2)(p−2)`. Ein zyklisches Tripel folgt daraus bisher nicht.
+- **Neue Bausteine (C, Handbeweise, nicht gegengelesen).**
+  - Satz R⁺: 9-Netze haben Rang ≤ 64.
+  - Lemma G: Der Relationenraum ist total isotrop.
+  - Komplement-Identität: vermutlich Peeters 1993, Theorem 12; Peeters selbst wurde nicht gelesen.
+  - Lemma F: 0, 3 oder 4 bijektive Komponenten.
+  - Familie `Z(p)`: zyklenfreie Netze mit `(p−1)/2` Klassen, Teilnetze der Evans/Pott-Netze.
+- **Rechnungen.**
+  - `p = 7` vollständig: Zyklenfreie Netze gibt es nur bis 4 Klassen, jedes 5-Netz ist desarguessch. Das passt zu Egan–Wanless.
+  - `p = 11`, Translationstyp: zyklenfrei sind genau `Z(11)` und seine Viererteilnetze.
+  - `p = 13`: zyklenfreie 4-Netze mit zwei Relationen.
+  - **Abgleich mit `A⁺` (Nr. 353):** kein Widerspruch. `A⁺` hat nur Translationen vom Gewicht 6, also keine, die einen Zweierschnitt festhält. Seine Schnitte sind nicht vom Translationstyp.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` lief 17,8 min, `diff output.txt` war leer.
+- **THEOREMS:** keine neue Zeile. Die Handbeweise sind nicht gegengelesen, die Rechnungen sind Kalibrierung bzw. Teilklassen.
+- **Lage p = 11.** Beide Routen zum Tripelzwang sind ausgeschöpft: die lokale (Stufen, Nr. 353) und die über den Rang. Auf beiden Wegen landet man bei der Frage nach der Ebene der Ordnung 11. Für die MDS-Zellen `(13, 11^t, 14−t)` bleibt nur eine Suche, die die Codestruktur ausnutzt, oder ein grundsätzlich neuer Hebel. Der Primzahlstrang ruht bis zu einer neuen Idee. Er wird bei einer gebündelten Gegenlese (Stufe 6 + Rangroute) wieder aufgenommen.
