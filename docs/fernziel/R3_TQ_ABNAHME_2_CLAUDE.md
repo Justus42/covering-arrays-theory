@@ -3035,3 +3035,22 @@ Lieferung: [`SATZ_K_PRIORITAET_DOT.md`](SATZ_K_PRIORITAET_DOT.md) (Upload). Kurz
 - **Warnung:** In Aldersons Autorenfassung von 2005 steht Korollar 4.1 ohne die Annahme „q gerade“. Der Beweis trägt dort nur für gerades q, das Beispiel q = 3 widerlegt die wörtliche Fassung. Das ist keine Vorwegnahme.
 - **Restunsicherheit:** Sonnino 1995 (Note di Matematica 15) ist nicht im Volltext geprüft. Bisi–Rinaldi zitieren die Arbeit für den miquelschen Fall.
 - **Folge:** Die Metadaten für Palomar (combinatorics-lean, Branch `claude/palomar-satz-k`) werden ergänzt um Bisi–Rinaldi, Kounias–Petros und Steinke, die Abgrenzung der bekannten Fälle und diesen Bericht als Prioritätsnachweis.
+
+## Nachtrag 207 – Nachsuche unter älterer Terminologie (Dot), 22.12.2026
+
+Lieferung: [`SATZ_K_PRIORITAET_NACHSUCHE_DOT.md`](SATZ_K_PRIORITAET_NACHSUCHE_DOT.md) (Upload). Kurzabnahme.
+
+- **Urteil:** keine Vorwegnahme von Satz K oder des allgemeinen Ausschlusses von OA(q⁴;4,q+2,q) für ungerades q ≥ 7.
+- **Sonnino 1995 ist erledigt.** Dot hat den Volltext gelesen: Lemma 4.1 gilt nur für Laguerre-Ebenen auf quadratischen Kegeln, also den klassischen, miquelschen Fall.
+- **Weitere Originale geprüft:**
+  - Heise 1978 schließt Stärke 3 bzw. die Länge q + 3 bei Stärke 4 aus, nicht q + 2.
+  - Heise–Karzel 1972 liefern die Brücke der Begriffe: Laguerre-2-Strukturen sind genau die fraglichen OA.
+  - Heise–Seybold 1975 schließen die Ergänzung nur bei ovoidaler Ableitung aus; unbedingt sind dort nur q = 4, 5, 7.
+  - Silverman 1960, Maneri–Silverman 1966/1971 und Bruen–Silverman 1983 betreffen andere Längen oder Kongruenzklassen.
+  - **q = 5 ist schon seit Maneri–Silverman 1966, Thm. 4(2), ausgeschlossen.**
+- **Restlücken (Volltext nicht zugänglich):**
+  - Heise 1979 (ISNM 46, Seiten 130–134)
+  - Heise, „Teoremi di non esistenza …“ (Modena 1978/79)
+  - Halder–Heise 1975
+  - Willems 1983 sowie Willems–Thas 1983
+- **Folge für die Palomar-Metadaten:** Sonnino 1995, Maneri–Silverman 1966 und Heise 1978 als Hintergrundquellen ergänzen. Die Terminologie „Laguerre 2-structures“ kommt in die README. Die Restlücken werden offen benannt.
