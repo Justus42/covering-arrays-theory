@@ -2854,3 +2854,23 @@ Lieferung: [`LEAN_MDS_Q9_K71_SCHLANK_OPUS.md`](LEAN_MDS_Q9_K71_SCHLANK_OPUS.md),
   1. **Als Nächstes muss gemessen werden, nicht geschätzt.** Der echte Palomar-Preflight, also der wiederverwendbare Workflow mit con-ron, auf einem `mds-q9`-Eintrag mit dem Stand `t ≤ 6`. Erst diese Messung zeigt, ob der Replay überhaupt trägt.
   2. `t = 7` in Lean ist entweder ein Fall für die Betreiber-Stufe (Anfrage auf Zulip) oder braucht einen mathematisch anderen Weg, ohne 88 Einzelausschlüsse.
   3. Möglich ist auch eine Einreichung mit `t ≤ 6` in Lean. `t = 7` bliebe dann rechnergestützt (B-r, zwei Programme) außerhalb von Palomar.
+
+## Nachtrag 197 – t = 4: Kreuzregel und Satz K (Fable, PR #669), 22.12.2026
+
+Lieferung: [`T4_X_EBENE_FABLE.md`](T4_X_EBENE_FABLE.md), Code `scripts/fernziel/t4_x_ebene/`, eine Gegenlese derselben Modellfamilie unter `gegenlese/`. Kurzabnahme.
+
+- **Behauptung (C, Handbeweis, nicht von einer anderen Modellfamilie gegengelesen).**
+  - **Satz K:** Eine Laguerre-Ebene ungerader Ordnung `q` mit einem `(q+1)`-Bogen hat `q ≤ 5`.
+  - Kern ist eine Kreuzregel zwischen zwei Fixpunkten: `t ≤ 3`, `t ≡ agr(K,E) (mod 2)` und Kovarianz null. Dazu kommt eine Momentzählung.
+  - **Folgerung, falls Satz K hält:** Für jedes ungerade `q ≥ 7` gibt es keinen `(q+2, q⁴, q−1)_q`-Code, also kein Index-1-OA der Stärke 4 mit `q + 2` Spalten. Das ist eine Verschärfung der Bush-Schranke um 1 für `t = 4`. Fable folgert außerdem allgemein höchstens `q + t − 3` Spalten für Stärke `t ≥ 4`.
+  - Damit wäre auch die Zelle `t = 4` bei `p = 11` erledigt.
+- **Satz V (bekannt, Bagchi–Brouwer–Wilbrink 1991):** `X_ij(P)` ist die Payne–Thas-Ebene `π(p_i, p_j)`. Astras Regeln (3) und (4) entsprechen der Antiregularität.
+- **Die Kandidaten an einem einzelnen Fixpunkt greifen nicht.** Das zyklische Tripel ist dort gleichwertig zur Klassifikation der Laguerre-Ebenen der Ordnung 11. Die Achtpunkt-Zählung lässt sich nicht erzwingen.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh` (77 s) und `gegenlese/run.sh` (69 s) sind bytegleich.
+  - **Diese Rechnungen prüfen nur die Lemmata** (am Code für `q = 3` und an miquelschen Ebenen), nicht den Schluss. Für `q ≥ 5` gibt es kein Objekt, an dem man ihn prüfen könnte.
+- **Status: C, keine THEOREMS-Zeile.** Das ist die bisher stärkste Behauptung im Projekt. Bevor sie irgendwo als Ergebnis geführt wird, braucht sie:
+  1. eine vollständige Gegenlese durch eine andere Modellfamilie (Dot), mit Schwerpunkt auf Lemma V(c), Lemma P und Schritt 4 (Fables Teil 2, Punkt 1);
+  2. einen Falsifikationstest an **nichtmiquelschen** Laguerre-Ebenen ungerader Ordnung (Flock-Ebenen, etwa FTW bei `q = 11`). Gibt es dort einen `(q+1)`-Bogen, ist Satz K falsch. Dazu gehört eine Prüfung, welche Lemmata ohne Bogen gelten, an genau diesen Ebenen;
+  3. eine Literaturwache: Verbesserungen der Bush-Schranke für Stärke 4, Bögen in Laguerre-Ebenen (Bisi–Rinaldi im Original), Payne–Thas.
