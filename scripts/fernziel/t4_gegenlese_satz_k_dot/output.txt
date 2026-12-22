@@ -1,0 +1,18 @@
+q= 5 all points 30 {'F1': 150, 'F2': 15000, 'F3': 148500, 'R3sum': 3000, 'R4moments': 9000, 'Va': 750, 'Vb': 7500, 'Vc': 30000, 'Vd': 18750}
+  parabolic controls 100 distribution [((0, 0), 14), ((0, 2), 20), ((1, 1), 35), ((2, 0), 20), ((2, 2), 10), ((5, 5), 1)]
+  moment triples (100, 40, 10) (100, 40, 10)
+  cross 100 var 160
+q= 7 all points 56 {'F1': 392, 'F2': 115248, 'F3': 2411976, 'R3sum': 16464, 'R4moments': 82320, 'Va': 2744, 'Vb': 57624, 'Vc': 576240, 'Vd': 134456}
+  parabolic controls 294 distribution [((0, 0), 48), ((0, 2), 63), ((1, 1), 77), ((2, 0), 63), ((2, 2), 42), ((7, 7), 1)]
+  moment triples (294, 126, 35) (294, 126, 35)
+  cross 294 var 504
+q=3 full code 3240 distribution [((0, 0), 2), ((0, 2), 3), ((1, 1), 9), ((2, 0), 3), ((3, 3), 1)]
+  moments (18, 6, 1)
+  cross 18 var 24
+q= 3 n= (5, 9, 3, 1) cross required 18 minimum 14 gap -4
+q= 5 n= (30, 50, 10, 10) cross required 100 minimum 100 gap 0
+q= 7 n= (91, 147, 21, 35) cross required 294 minimum 322 gap 28
+q= 9 n= (204, 324, 36, 84) cross required 648 minimum 744 gap 96
+q= 11 n= (385, 605, 55, 165) cross required 1210 minimum 1430 gap 220
+q= 13 n= (650, 1014, 78, 286) cross required 2028 minimum 2444 gap 416
+q= 99 n= (318549, 480249, 4851, 156849) cross required 960498 minimum 1264494 gap 303996
