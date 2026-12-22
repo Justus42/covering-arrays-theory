@@ -29,6 +29,9 @@ Step k5 (no (11, 9^5, 7)_9 code, chain MDS_Q9_REST_OPUS.md, under the classifica
 
 Step k6a (K6.1, (7, 9^2, 6) -> (8, 9^3, 6) under the classification of 5-MOLS(9)): see `k6a`.
 
+Step k6b (K6.2, (8, 9^3, 6) -> (9, 9^4, 6), and the candidates of the three (9, 9^4, 6) codes
+for the count step): see `k6b`.
+
 Step k6m (measurements for K6.2 - K6.4 and the coloring question, no certificates): see `k6m`.
 Needs numpy and pynauty.
 
@@ -542,6 +545,157 @@ def k6a():
     }
 
 
+# ---------------------------------------------------------------- step k6b (K6.2 and the count)
+
+def ec_np_rec(C, k, adm=None):
+    """Exact cover of the k-patterns (admissible ones) by the words C (numpy array), as checked
+    by `ecRun`/`ecTo` (MdsQ9/Chain/Cover.lean, Closed.lean): at every node the first admissible
+    unhit pattern with the fewest available hitters, all of them as children in increasing
+    order. Returns the records [pattern, hitters] in depth-first order and the solutions
+    (sorted index lists). Iterative (the trees of K6.2 are chains of thousands of nodes)."""
+    import numpy as np
+    N, n = C.shape
+    Ts = list(itertools.combinations(range(n), k))
+    PID, NP = pat_ids(C, k)
+    if adm is None:
+        adm = np.ones(NP, bool)
+    order = np.argsort(PID.ravel(), kind="stable")
+    owners = order // PID.shape[1]
+    starts = np.searchsorted(PID.ravel()[order], np.arange(NP + 1))
+    avail = np.ones(N, bool)
+    cnt = np.bincount(PID.ravel(), minlength=NP).astype(np.int64)
+    hit = np.zeros(NP, bool)
+    recs, sols, chosen = [], [], []
+
+    def pat(i):
+        T, r = Ts[i // 9 ** k], i % 9 ** k
+        return [[j, r // 9 ** (k - 1 - a) % 9] for a, j in enumerate(T)]
+
+    stack = [("node",)]
+    while stack:
+        act = stack.pop()
+        if act[0] == "node":
+            m = np.where(adm & ~hit, cnt, 1 << 40)
+            i = int(np.argmin(m))
+            if m[i] == 1 << 40:
+                sols.append(sorted(chosen))
+                continue
+            us = [int(u) for u in owners[starts[i]:starts[i + 1]] if avail[u]]
+            recs.append([pat(i), sorted(us)])
+            stack.extend(("child", u) for u in reversed(sorted(us)))
+        elif act[0] == "child":
+            u = act[1]
+            av = np.nonzero(avail)[0]
+            conf = av[(C[av] == C[u]).sum(1) >= k]
+            avail[conf] = False
+            np.subtract.at(cnt, PID[conf].ravel(), 1)
+            new = PID[u][~hit[PID[u]]]
+            hit[new] = True
+            chosen.append(u)
+            stack.append(("undo", conf, new))
+            stack.append(("node",))
+        else:
+            _, conf, new = act
+            chosen.pop()
+            hit[new] = False
+            np.add.at(cnt, PID[conf].ravel(), 1)
+            avail[conf] = True
+    return recs, sols
+
+
+def k6b():
+    """K6.2: (8, 9^3, 6) -> (9, 9^4, 6), and the candidates of the three (9, 9^4, 6) codes.
+
+    * `t3`, `t4`: the classes n08k3-01 … 05 and n09k4-01 … 03, word lists sorted.
+    * `cands3[q]`: the words of length 8 agreeing with every word of `t3[q]` in at most 3
+      coordinates, in the order of the depth-first search (digit 0 first; 0 or 11 664 words).
+    * `union[q]`: the search tree (`records`) over `cands3[q]` of the exact covers of the patterns
+      of 4 columns missed by `t3[q]` (conflict: agreement >= 4), its solutions `sols` (bit sets
+      over the candidates), and per solution (`split`) the search tree of the layers (patterns of
+      3 columns, conflict: agreement >= 3), the 8 layers, the colors 1..8, the class `cls` of
+      the extension (index into `t4`) and an isomorphism `iso` from `t4[cls]` to
+      `Y_g = {(x, 0) : x ∈ t3[q]} ∪ {(c, g(c))}` (as in k6a).
+    * `cands4[r]`: the words of length 9 agreeing with every word of `t4[r]` in at most 4
+      coordinates, in search order (52 488 = 9^5 - 9^4 words each).
+    """
+    import time
+    import numpy as np
+    cl = classes()
+    t3_ids = [f"n08k3-{i:02d}" for i in range(1, 6)]
+    t4_ids = [f"n09k4-{i:02d}" for i in range(1, 4)]
+    t3, t4, t4certs = [], [], []
+    for cid in t3_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        t3.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+    for cid in t4_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        t4.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+        t4certs.append(code_cert(D))
+    assert len(set(t4certs)) == 3
+    cands3, unions = [], []
+    for q, c in enumerate(t3):
+        t0 = time.time()
+        X = c["D"]
+        P, _ = cand_levels_np(X, 3)
+        L = sorted((enc(tuple(int(v) for v in w)) for w in P), key=lambda e: skey(e, 8))
+        cands3.append(L)
+        if not L:
+            unions.append({"records": [], "sols": [], "split": []})
+            print(f"k6b {c['id']}: no candidates", file=sys.stderr, flush=True)
+            continue
+        C = np.array([dec(e, 8) for e in L], dtype=np.int64)
+        PX, NP = pat_ids(np.array(X, dtype=np.int64), 4)
+        adm = np.ones(NP, bool)
+        adm[PX.ravel()] = False
+        recs, sl = ec_np_rec(C, 4, adm)
+        sols = [sum(1 << i for i in s) for s in sl]
+        assert all(len(s) == 9 ** 4 - 9 ** 3 for s in sl)
+        hit = {tuple((j, x[j]) for j in T) for x in X for T in itertools.combinations(range(8), 4)}
+
+        def okP(P, hit=hit):
+            P = tuple(tuple(p) for p in P)
+            return (len(P) == 4 and len({j for j, _ in P}) == 4 and all(j < 8 and v < 9 for j, v in P)
+                    and P not in hit)
+        sim_ec_np(L, 8, {"records": recs}, okP, sols, 4)
+        split = []
+        for m, s in zip(sols, sl):
+            U = [L[i] for i in s]
+            lrecs, lsl = ec_np_rec(C[s], 3)
+            assert len(lsl) == 8 and sorted(sum(lsl, [])) == list(range(len(U)))
+            layers = [sum(1 << i for i in x) for x in lsl]
+            sim_ec_np(U, 8, {"records": lrecs},
+                      lambda P: len(P) == 3 and len({j for j, _ in P}) == 3 and all(j < 8 and v < 9 for j, v in P),
+                      layers, 3)
+            colors = [next(g + 1 for g, x in enumerate(layers) if x >> v & 1) for v in range(len(U))]
+            Yg = [x + (0,) for x in X] + [dec(e, 8) + (g,) for e, g in zip(U, colors)]
+            r = t4certs.index(code_cert(Yg))
+            split.append({"mask": m, "records": lrecs, "layers": layers, "colors": colors, "cls": r,
+                          "iso": iso_to(t4[r]["D"], Yg)})
+        unions.append({"records": recs, "sols": sols, "split": split})
+        print(f"k6b {c['id']}: {len(L)} candidates, union records {len(recs)}, solutions {len(sols)}, "
+              f"classes {[x['cls'] for x in split]}, layer records {[len(x['records']) for x in split]}, "
+              f"{time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    cands4 = []
+    for c in t4:
+        P, _ = cand_levels_np(c["D"], 4)
+        L = sorted((enc(tuple(int(v) for v in w)) for w in P), key=lambda e: skey(e, 9))
+        assert len(L) == 9 ** 5 - 9 ** 4
+        cands4.append(L)
+        print(f"k6b {c['id']}: {len(L)} candidates", file=sys.stderr, flush=True)
+    return {
+        "step": "k6b",
+        "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
+                    "candidate lists in the order of the depth-first search (digit 0 first)",
+        "t3": [{k: v for k, v in c.items() if k != "D"} for c in t3],
+        "t4": [{k: v for k, v in c.items() if k != "D"} for c in t4],
+        "cands3": cands3,
+        "union": unions,
+        "cands4": cands4,
+    }
+
+
 # ---------------------------------------------------------------- step k6m (measurements)
 
 def cand_levels_np(X, t):
@@ -741,7 +895,7 @@ def k6m():
 
 def main(argv):
     sys.set_int_max_str_digits(1000000)
-    steps = {"k4": k4, "k5": k5, "k6a": k6a, "k6m": k6m}
+    steps = {"k4": k4, "k5": k5, "k6a": k6a, "k6b": k6b, "k6m": k6m}
     if len(argv) != 1 or argv[0] not in steps:
         print(f"usage: export.py {{{','.join(steps)}}}")
         return 2
