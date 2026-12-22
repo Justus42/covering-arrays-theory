@@ -1,0 +1,23 @@
+CA_33_3_5_3_s1.txt: q=3 N=33 d=6 d/Q=2.0000  n0=0 X-V=0 2Y+=0 2Y-=0 2*Defekt=0 Defekt/(qB)=0.0000
+    W1=0 sum C(t,3)=0 sum t(t-2)^2=0 max t=2  (D), (FW), (MU), (T3) exakt; Vermutung Y <= X-V: ja
+    (RL): sum C(h_l,2)=0 <= Paare schwerer Flaechen=0; sum_(k>q) k^2 = 0; Mehrpunktflaechen je Punkt mit t=2: 420/120 = 3.5000 (4 - 2/(q+1) = 3.5000)
+CA_34_3_5_3_s1.txt: q=3 N=34 d=7 d/Q=2.3333  nicht geradeneinfach: Lambda=2 n0=0 X~-V=2 2Y~=-26  (D') exakt
+CA35.txt: q=3 N=35 d=8 d/Q=2.6667  n0=0 X-V=20 2Y+=4 2Y-=0 2*Defekt=36 Defekt/(qB)=0.2222
+    W1=60 sum C(t,3)=22 sum t(t-2)^2=74 max t=4  (D), (FW), (MU), (T3) exakt; Vermutung Y <= X-V: ja
+    (RL): sum C(h_l,2)=0 <= Paare schwerer Flaechen=0; sum_(k>q) k^2 = 0; Mehrpunktflaechen je Punkt mit t=2: 395/108 = 3.6574 (4 - 2/(q+1) = 3.5000)
+CA_36_3_5_3_s1.txt: q=3 N=36 d=9 d/Q=3.0000  nicht geradeneinfach: Lambda=1 n0=0 X~-V=42 2Y~=24  (D') exakt
+CA_40_3_5_3_s1.txt: q=3 N=40 d=13 d/Q=4.3333  nicht geradeneinfach: Lambda=4 n0=4 X~-V=49 2Y~=-44  (D') exakt
+CA45-plus.txt: q=3 N=45 d=18 d/Q=6.0000  n0=3 X-V=153 2Y+=96 2Y-=0 2*Defekt=216 Defekt/(qB)=1.3333
+    W1=612 sum C(t,3)=221 sum t(t-2)^2=919 max t=5  (D), (FW), (MU), (T3) exakt; Vermutung Y <= X-V: ja
+    (RL): sum C(h_l,2)=36 <= Paare schwerer Flaechen=36; sum_(k>q) k^2 = 0; Mehrpunktflaechen je Punkt mit t=2: 445/89 = 5.0000 (4 - 2/(q+1) = 3.5000)
+CA45-minus.txt: q=3 N=45 d=18 d/Q=6.0000  n0=3 X-V=153 2Y+=96 2Y-=0 2*Defekt=216 Defekt/(qB)=1.3333
+    W1=612 sum C(t,3)=221 sum t(t-2)^2=919 max t=5  (D), (FW), (MU), (T3) exakt; Vermutung Y <= X-V: ja
+    (RL): sum C(h_l,2)=36 <= Paare schwerer Flaechen=36; sum_(k>q) k^2 = 0; Mehrpunktflaechen je Punkt mit t=2: 445/89 = 5.0000 (4 - 2/(q+1) = 3.5000)
+CA_380_4_6_4_s1.txt: q=4 N=380 d=124 d/Q=7.7500  nicht geradeneinfach: Lambda=26 n0=83 X~-V=812 2Y~=-1470  (D') exakt
+CA_420_4_6_4_s1.txt: q=4 N=417 d=161 d/Q=10.0625  nicht geradeneinfach: Lambda=83 n0=110 X~-V=1213 2Y~=-2439  (D') exakt
+CA_4250_5_7_5.txt: q=5 N=4250 d=1125 d/Q=9.0000  n0=0 X-V=14125 2Y+=1500 2Y-=24750 2*Defekt=51500 Defekt/(qB)=1.6480
+    W1=288000 sum C(t,3)=16500 sum t(t-2)^2=58875 max t=5  (D), (FW), (MU), (T3) exakt; Vermutung Y <= X-V: ja
+    (RL): sum C(h_l,2)=125 <= Paare schwerer Flaechen=125; sum_(k>q) k^2 = 75000; Mehrpunktflaechen je Punkt mit t=2: 164375/23500 = 6.9947 (4 - 2/(q+1) = 3.6667)
+binaer n=4: (D') fuer alle 65535 nichtleeren Mengen; 742 geradeneinfach mit (FW), (MU), (T3); davon 42 blockierend, Vermutung verletzt 0 mal
+Zufall q=3, Seed 186: 400 Mengen (je zur Haelfte geradeneinfach und beliebig), alle Identitaeten exakt
+Zufall q=4, Seed 186: 40 Mengen (je zur Haelfte geradeneinfach und beliebig), alle Identitaeten exakt

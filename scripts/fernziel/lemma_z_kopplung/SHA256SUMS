@@ -1,0 +1,16 @@
+461911e5acf47003073ba7ba88220fa5552042e2559ae7c66d96868cb7e7a510  check.py
+bc91c6094030e37e0c7fdf39bcaeb0bf5db2cefa39415849c7d6d9bca3141b53  output.txt
+27e5451d81f4f06b701c08a8c8deb6840f8a795960b5d961cce473c0c995c604  q3_suche.py
+9453ce9d8e970ac605544b93bfbdf484872c852e4e187d2011c4b5c760e19de2  q3_suche.txt
+3b65116fbb427314f8ee56f7ee3a86497c07f72aad638e7dabe28bf1e1b894ad  q3_exakt.py
+1dc9b20d57e5bf936b9fca94ec27ef6dd3be7e0407aca076c9742158a7e92468  q3_exakt_lauf.txt
+7e5fbea464c98ac3c60d5200300e127c4abcbe9a8f4911f48d29aa4360e8b440  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_33_3_5_3_s1.txt
+05866f144c88f79ddaf9723387bcdae7cfc90cd0d937b5a755d125f81be3d081  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_34_3_5_3_s1.txt
+fc47650d7c5663720c79dc4c4d21eb3e0a12b9b11266ed9b23fd526fa4e9756a  ../../../scripts/fernziel/streifen_reparatur_dot/CA35.txt
+73e8173e86e2d37be0e4b8d673f1eae761daa9755100775173561fe2b2cf9eea  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_36_3_5_3_s1.txt
+8de72c5be40c0c1cafc0c79d4559547b68f7d3123b4101f37e74d9e947c65ba9  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_40_3_5_3_s1.txt
+fdf8eae3db233247c96694360f71acd90c9bc45c6df2aaa2c0afae42d7b4c4e6  ../../../scripts/fernziel/streifen_reparatur_dot/CA45-plus.txt
+ea8201d50372dede3326f7599cf4a99f9ce63dd4c1a19896c6bf19409b6059e1  ../../../scripts/fernziel/streifen_reparatur_dot/CA45-minus.txt
+a9e302616197bc10968db6a67f9ea3340f22806ff43abeaa63d8728ad2a5d93e  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_380_4_6_4_s1.txt
+4e32110845433b8e2fb510852d6705f1a40164085659c27ca798f4902c9495a7  ../../../scripts/fernziel/kriterium_b_naben/modelle/CA_420_4_6_4_s1.txt
+0fb696c821d25467be4d6625b37f81d0cb7956afb47350ed9f035ca9104505ec  ../../../results/phase7/CA_4250_5_7_5.txt

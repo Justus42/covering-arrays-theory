@@ -1,0 +1,44 @@
+# python3 q3_exakt.py 1200 4   (CP-SAT, 4 Worker, Zeitlimit 1200 s; nicht bytegleich wiederholbar)
+Status: FEASIBLE
+bester Wert n0 - 9N = -318 (N=36, n0=6); obere Schranke -168; Vermutung verlangt <= -297
+0 0 0 1 1
+0 0 1 0 2
+0 0 1 2 0
+0 0 2 1 2
+0 1 0 1 0
+0 1 0 2 1
+0 1 1 0 0
+0 1 2 2 2
+0 2 0 0 2
+0 2 1 1 1
+0 2 2 0 1
+0 2 2 2 0
+1 0 0 1 0
+1 0 1 1 2
+1 0 1 2 1
+1 0 2 0 0
+1 1 0 0 1
+1 1 1 2 2
+1 1 2 1 1
+1 1 2 2 0
+1 2 0 1 2
+1 2 0 2 1
+1 2 1 0 0
+1 2 2 0 2
+2 0 0 0 1
+2 0 0 2 2
+2 0 1 1 0
+2 0 2 2 1
+2 1 0 1 2
+2 1 0 2 0
+2 1 1 1 1
+2 1 2 0 2
+2 2 0 0 0
+2 2 1 0 1
+2 2 1 2 2
+2 2 2 1 0
+Zeit 1200.0 s
+# python3 q3_exakt.py 30 4 N   fuer N = 44, 42, 40
+Status: INFEASIBLE fuer N = 44, n0 >= 100 (1,1 s)
+Status: UNKNOWN fuer N = 42, n0 >= 82 (30,0 s)
+Status: UNKNOWN fuer N = 40, n0 >= 64 (30,0 s)
