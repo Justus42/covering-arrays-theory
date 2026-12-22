@@ -1,0 +1,2 @@
+neg_two8_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=748875 cpu=90.02 wall=200 lrat_sha256=0d42398474fcbe52dd495ea367f2d9ae879b1321b6c7fcdc68eda6e6f513cda8 xz_bytes=dropped
+drat-trim neg_two8_s1_c0: s VERIFIED

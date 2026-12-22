@@ -1,0 +1,220 @@
+# output.txt  t4_sat  (Rechner: Intel Xeon 2.10 GHz, 4 Kerne, 16 GB; je Lauf 1 Thread)
+# Werkzeuge: cadical f13d744 (rel-2.1.3), kissat 33c079a (4.0.5), drat-trim 2e3b2dc, cake_lpr/cake_lsr 2f20b14
+
+## 1. ./run_all.sh controls
+S5 q=5: 9 configurations, 2 cases realised of 2 listed
+S4 q=5: 2 configurations, 1 cases realised of 1 listed
+S5 q=7: 225 configurations, 4 cases realised of 4 listed
+S4 q=7: 30 configurations, 2 cases realised of 2 listed
+S5 q=9: 11025 configurations, 7 cases realised of 7 listed
+S4 q=9: 1020 configurations, 3 cases realised of 3 listed
+S5 q=11: 893025 configurations, 12 cases realised of 12 listed
+S4 q=11: 63420 configurations, 5 cases realised of 5 listed
+genuine q=3 words: skeleton definitions                    expect=n/a           got=n/a           check=ok  PASS
+genuine q=3 units in skel sym=0                            expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+genuine q=3 units in pairs sym=0                           expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+genuine q=3 units in one sym=0                             expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+genuine q=3 units in two sym=0                             expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+free one 3 --sym 0                  SATISFIABLE  check=ok
+free one 3 --sym 1                  SATISFIABLE  check=ok
+free one 3 --sym 2                  SATISFIABLE  check=ok
+free one 3 --sym 3                  SATISFIABLE  check=ok
+free one 3 --sym 4                  SATISFIABLE  check=ok
+free two 3 --sym 0                  SATISFIABLE  check=ok
+free two 3 --sym 1                  SATISFIABLE  check=ok
+free two 3 --sym 2                  SATISFIABLE  check=ok
+free two 3 --sym 3                  SATISFIABLE  check=ok
+free two 3 --sym 4                  SATISFIABLE  check=ok
+free skel 3 --sym 0                 SATISFIABLE  check=ok
+free skel 3 --sym 1                 SATISFIABLE  check=ok
+free skel 3 --sym 2                 SATISFIABLE  check=ok
+free skel 3 --sym 3                 SATISFIABLE  check=ok
+free skel 3 --sym 4                 SATISFIABLE  check=ok
+free pairs 3 --sym 0                SATISFIABLE  check=ok
+free pairs 3 --sym 1                SATISFIABLE  check=ok
+free pairs 3 --sym 2                SATISFIABLE  check=ok
+free pairs 3 --sym 3                SATISFIABLE  check=ok
+free pairs 3 --sym 4                SATISFIABLE  check=ok
+harmonic q=5: definitions (pairs, no disjoint)             expect=n/a           got=n/a           check=ok  PASS
+   harmonic q=5: max agreements of disjoint pair words = 2 (skeleton bound 2)
+harmonic q=5 units in pairs 5 --sym 0                      expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+harmonic q=5 units in pairs 5 --sym 0 --disjoint 1         expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+   harmonic q=5 fixed in full skeleton (x_T free): UNSATISFIABLE
+harmonic q=7: definitions (pairs, no disjoint)             expect=n/a           got=n/a           check=ok  PASS
+   harmonic q=7: max agreements of disjoint pair words = 4 (skeleton bound 2)
+harmonic q=7 units in pairs 7 --sym 0                      expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+harmonic q=7 units in pairs 7 --sym 0 --disjoint 1         expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+   harmonic q=7 fixed in full skeleton (x_T free): UNSATISFIABLE
+harmonic q=9: definitions (pairs, no disjoint)             expect=n/a           got=n/a           check=ok  PASS
+   harmonic q=9: max agreements of disjoint pair words = 4 (skeleton bound 2)
+harmonic q=9 units in pairs 9 --sym 0                      expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+harmonic q=9 units in pairs 9 --sym 0 --disjoint 1         expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+   harmonic q=9 fixed in full skeleton (x_T free): UNSATISFIABLE
+harmonic q=11: definitions (pairs, no disjoint)            expect=n/a           got=n/a           check=ok  PASS
+   harmonic q=11: max agreements of disjoint pair words = 4 (skeleton bound 2)
+harmonic q=11 units in pairs 11 --sym 0                    expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+harmonic q=11 units in pairs 11 --sym 0 --disjoint 1       expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+   harmonic q=11 fixed in full skeleton (x_T free): UNSATISFIABLE
+403f0ae4bfeed924dc982f9fe0472dc708f60fa6231996de0f0be84d2424353c  q11.txt
+C5 colouring #0 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #0 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #1 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #1 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #2 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #2 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #3 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #3 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #4 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #4 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #5 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #5 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #6 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #6 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #7 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #7 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #8 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #8 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #9 in one-generator model sym=0               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #9 in one-generator model sym=1               expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #10 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #10 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #11 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #11 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #12 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #12 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #13 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #13 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #14 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #14 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #15 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #15 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #16 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #16 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #17 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #17 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #18 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #18 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #19 in one-generator model sym=0              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+C5 colouring #19 in one-generator model sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=5 canonical (case 0) sym=2              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=5 canonical (case 0) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=5 canonical (case 0) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=7 canonical (case 1) sym=2              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=7 canonical (case 1) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=7 canonical (case 1) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 0 (case 2) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 0 (case 2) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 0 (case 2) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 1 (case 1) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 1 (case 1) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 1 (case 1) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 2 (case 1) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 2 (case 1) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=7 trial 2 (case 1) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=9 canonical (case 0) sym=2              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=9 canonical (case 0) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=9 canonical (case 0) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 0 (case 3) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 0 (case 3) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 0 (case 3) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 1 (case 1) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 1 (case 1) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 1 (case 1) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 2 (case 5) sym=1              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 2 (case 5) sym=3              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest two-nocell q=9 trial 2 (case 5) sym=4              expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=11 canonical (case 4) sym=2             expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=11 canonical (case 4) sym=3             expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+symtest harmonic q=11 canonical (case 4) sym=4             expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+
+real	0m50.205s
+user	0m45.517s
+sys	0m2.495s
+
+## 2. ./run_all.sh neg  (Statuszeilen; drat-trim-Zeilen = zweiter Pruefweg)
+neg_one4_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=81d3bfd7624ff1c24f1dffee13be27279b61f75b05cd9a9190ef4a097c596ac2 xz_bytes=176
+neg_one5_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=3 cpu=0.00 wall=1 lrat_sha256=037ff0ea49223e33c7c532c70a6c0ec8f8b0f68adecdcc8087caabac5b754d25 xz_bytes=496
+neg_skel4_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=97b2f523d3429e31652a62bda45142b428ffa5a92c4b91057fbc6a4cd474f7fa xz_bytes=184
+drat-trim neg_skel4_s1_c0: s VERIFIED
+neg_skel5_s4_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=bc1d9b50df1aab96c5bb2096ec9458a7a3e0e64ab89cb5c6119c95db6d2d5538 xz_bytes=1980
+drat-trim neg_skel5_s4_c0: s VERIFIED
+neg_skel7_s4_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1778 cpu=0.12 wall=0 lrat_sha256=3d2b45ecf907c09a23058158cf16d753ce327db5e3437312a6d6690645fcbb62 xz_bytes=215072
+drat-trim neg_skel7_s4_c0: s VERIFIED
+neg_skel7_s4_c1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1272 cpu=0.10 wall=0 lrat_sha256=d119efd33808ef9b81d2a889cf9c51951f55dcc8b103dc3242fb979d8782d70f xz_bytes=178288
+drat-trim neg_skel7_s4_c1: s VERIFIED
+neg_skel8_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1021302 cpu=229.78 wall=394 lrat_sha256=ac9c7384b649e8b5bdffa6a2953adfb5b220174135f75dfb6e32eae4d660701c xz_bytes=dropped
+drat-trim neg_skel8_s1_c0: s VERIFIED
+neg_two4_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=0820824cbb04df461a55658dc0504a9d2709fd938e6d0657e35bfc4e71887e7e xz_bytes=176
+drat-trim neg_two4_s1_c0: s VERIFIED
+neg_two5_s4_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=10a35db1aa74f2c96a2ca8fe2f8cd6f25bf0a9587d8eb3968679d19abbd5c0ee xz_bytes=916
+drat-trim neg_two5_s4_c0: s VERIFIED
+neg_two5_s4_c1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=775cbd873a77398f28d21df5aec22d064696bb8aee0a304b08dfa255c9bdc94f xz_bytes=920
+drat-trim neg_two5_s4_c1: s VERIFIED
+neg_two7_s4_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1702 cpu=0.07 wall=0 lrat_sha256=af90e92cbca3ef9a118a2c09bc900db3278fe2615d10dfc96094f40fb546cfde xz_bytes=162400
+drat-trim neg_two7_s4_c0: s VERIFIED
+neg_two7_s4_c1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=309 cpu=0.02 wall=0 lrat_sha256=d9348c5b03957d3788859623b6b3a0583dfde115970b5c913d78f0023329ca0a xz_bytes=32216
+drat-trim neg_two7_s4_c1: s VERIFIED
+neg_two7_s4_c2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=98 cpu=0.01 wall=0 lrat_sha256=b87f41f88f77e45476cc412b8ba5f31b58fa97a3347e2a713e1021d699c6a090 xz_bytes=6800
+drat-trim neg_two7_s4_c2: s VERIFIED
+neg_two7_s4_c3.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1149 cpu=0.04 wall=1 lrat_sha256=30c7301911798bbfb4a77101b344da1b24934bba8fe05eb54eb20e93c16d17fe xz_bytes=110472
+drat-trim neg_two7_s4_c3: s VERIFIED
+neg_two8_s1_c0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=748875 cpu=90.02 wall=200 lrat_sha256=0d42398474fcbe52dd495ea367f2d9ae879b1321b6c7fcdc68eda6e6f513cda8 xz_bytes=dropped
+drat-trim neg_two8_s1_c0: s VERIFIED
+
+## 3. q = 9, --sym 4, Budget 14400 s je Fall (./run_all.sh q9 14400)
+skel9_s4_c0.cnf rc=124 result=UNKNOWN check=none conflicts=28986903 cpu=13459.77 wall=14400 lrat_sha256=1d510b1c8e17904c61902ce50fa03b36104f10709a65a833e3968cc6830ecec9 xz_bytes=dropped
+skel9_s4_c1.cnf rc=124 result=UNKNOWN check=none conflicts=29485711 cpu=13272.94 wall=14400 lrat_sha256=427a1faac32de85213f14e878d5da34d4b816e82b5d4918b3f79c1c1dde9f29c xz_bytes=dropped
+skel9_s4_c2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=18923624 cpu=8043.96 wall=8232 lrat_sha256=bd127f6448ab69a908be5ea84e53c1ab7c3750d764400240a50f653ac2c88182 xz_bytes=dropped
+two9_s4_c0.cnf rc=124 result=UNKNOWN check=none conflicts=34800126 cpu=13346.95 wall=14400 lrat_sha256=n/a xz_bytes=n/a
+two9_s4_c1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=4933 cpu=0.48 wall=1 lrat_sha256=3a419aa179be67b0b172000cc69a845205c948140fa7746fde95326ed1507763 xz_bytes=905440
+two9_s4_c2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=4926 cpu=0.38 wall=1 lrat_sha256=cffd2c8be9b1c7d7d00976b8cc28b93f7e04e9c6bd84c12c595e3b03483fef82 xz_bytes=632824
+two9_s4_c3.cnf rc=124 result=UNKNOWN check=none conflicts=29699800 cpu=13108.41 wall=14400 lrat_sha256=n/a xz_bytes=n/a
+two9_s4_c4.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=4936 cpu=0.47 wall=1 lrat_sha256=e16ebf7663c98b739235cd14146f67581a174905edfa1b367a9cebdbc45b88e6 xz_bytes=828656
+two9_s4_c5.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5001 cpu=0.37 wall=1 lrat_sha256=54742bc9318ae8d95e716e8b7cb4e634536d0e0110fe709a82e7c3a690b80759 xz_bytes=724508
+two9_s4_c6.cnf rc=124 result=UNKNOWN check=none conflicts=33923882 cpu=13358.78 wall=14400 lrat_sha256=n/a xz_bytes=n/a
+# Erstlauf skel9 c2 (Hash durch Skriptaenderung waehrend des Laufs ungueltig, siehe results/q9/erstlauf/README.txt):
+skel9_s4_c2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=18923624 cpu=7696.17 wall=8797 lrat_sha256=n/a xz_bytes=n/a
+
+## 4. q = 11, --sym 4 (Teil; volle Laeufe siehe Bloecke T11-A..C)
+skel11_s4_c4.cnf rc=124 result=UNKNOWN check=none conflicts=21662979 cpu=5563.97 wall=6000 lrat_sha256=cbb3bc843283269aa42bb86c0be540024bcbf9d31c4e147bb091065206a6bf94 xz_bytes=dropped
+two11_s4_c0.cnf rc=124 result=UNKNOWN check=none conflicts=18273729 cpu=5274.01 wall=5700 lrat_sha256=2c7cd985c028b03320676545f4122d4ba3c0d4971aff4a6cdc72079a31e6dec2 xz_bytes=dropped
+two11_s4_c1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5000 cpu=1.19 wall=2 lrat_sha256=5fd5e9fe4757feaf2a418a8cfb8f96948767b31e8ab991bf3158207cc1aa97fa xz_bytes=1474612
+two11_s4_c10.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5003 cpu=0.87 wall=1 lrat_sha256=cedf3314cced62c750bb8baeb9fa3ea2d7dc830edebc8718997671f96f4e4a32 xz_bytes=797200
+two11_s4_c11.cnf rc=124 result=UNKNOWN check=none conflicts=37938359 cpu=13929.78 wall=14400 lrat_sha256=d96423343542edf77f971a8e284779acfe34b7b02be2ea8f37940b7bff4761d7 xz_bytes=dropped
+two11_s4_c3.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5001 cpu=1.15 wall=2 lrat_sha256=111b0877d29e5c056c9af80a8c99e3cd3a0099d71a20b7f42a48e236aa689364 xz_bytes=1407732
+two11_s4_c4.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5001 cpu=1.43 wall=2 lrat_sha256=5589ead85814d00687f1e2078c516bf73d6bf2dd38d87aca0873dc3fb71cf8e9 xz_bytes=1402408
+two11_s4_c6.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5000 cpu=1.40 wall=2 lrat_sha256=99edb166de4c5567f097d2c61dc557a521fd53b9da9f90eeb51824418d7e6837 xz_bytes=1356284
+two11_s4_c7.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5001 cpu=1.08 wall=2 lrat_sha256=ac6bb56b4c9cd7bec386ecb5cb0bf576d9e8fcc8761873bf67d6fa6acedf00c6 xz_bytes=1404576
+two11_s4_c9.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=5006 cpu=0.81 wall=2 lrat_sha256=4257bfef91a65627230d776033978968d670f5b14dfa2ebfb086650fadc61668 xz_bytes=833848
+
+## 5. Piloten ohne Zertifikat
+# Solververgleich q = 7 (Sekunden, Einzelfall ohne Fallzerlegung):
+two 7 --sym 1 cadical s UNSATISFIABLE 1.5640
+two 7 --sym 1 kissat s UNSATISFIABLE 2.1083
+two 7 --sym 2 cadical s UNSATISFIABLE .16061
+two 7 --sym 2 kissat s UNSATISFIABLE .42578
+two 7 --sym 2 --implied 0 cadical s UNSATISFIABLE .17194
+two 7 --sym 2 --implied 0 kissat s UNSATISFIABLE .31718
+skel 7 --sym 1 cadical s UNSATISFIABLE 4.6466
+skel 7 --sym 1 kissat s UNSATISFIABLE 12.369
+skel 7 --sym 2 cadical s UNSATISFIABLE .59619
+skel 7 --sym 2 kissat s UNSATISFIABLE .79407
+skel 7 --sym 2 --implied 0 cadical s UNSATISFIABLE 2.2559
+skel 7 --sym 2 --implied 0 kissat s UNSATISFIABLE 1.7214
+# q = 9 Piloten ohne LRAT (cadical): pil/* = --sym 3, 360 s je Fall; two9/skel9 = --sym 1 ohne Fall, 900 s
+skel9_0 1980072 conflicts 5500.62 per s
+skel9_1 1770588 conflicts 4926.42 per s
+skel9_2 1823570 conflicts 5062.22 per s
+two9_0 2401678 conflicts 6686.65 per s
+two9 6020958 conflicts 6713.96 per s
+skel9 4267508 conflicts 4764.35 per s
+
+## 6. cases_check.py
+S5 q=5: 9 configurations, 2 cases realised of 2 listed
+S4 q=5: 2 configurations, 1 cases realised of 1 listed
+S5 q=7: 225 configurations, 4 cases realised of 4 listed
+S4 q=7: 30 configurations, 2 cases realised of 2 listed
+S5 q=9: 11025 configurations, 7 cases realised of 7 listed
+S4 q=9: 1020 configurations, 3 cases realised of 3 listed
+S5 q=11: 893025 configurations, 12 cases realised of 12 listed
+S4 q=11: 63420 configurations, 5 cases realised of 5 listed
