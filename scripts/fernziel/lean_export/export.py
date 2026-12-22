@@ -221,7 +221,7 @@ def dec(e, n):
 
 
 def popcount(x):
-    return bin(x).count("1")
+    return x.bit_count()
 
 
 def ec_search(W, n, k, admissible):
@@ -407,8 +407,129 @@ def k5():
     }
 
 
+# ---------------------------------------------------------------- step k6a (K6.1)
+
+def nauty_graph(C):
+    import pynauty
+    n = len(C[0])
+    N = len(C)
+    adj = {i: [] for i in range(N + 9 * n + n)}
+    for i, w in enumerate(C):
+        for j, v in enumerate(w):
+            adj[i].append(N + 9 * j + v)
+    for j in range(n):
+        for v in range(9):
+            adj[N + 9 * j + v].append(N + 9 * n + j)
+    parts = [set(range(N)), set(range(N, N + 9 * n)), set(range(N + 9 * n, N + 10 * n))]
+    return pynauty.Graph(len(adj), adjacency_dict=adj, vertex_coloring=parts)
+
+
+def code_cert(C):
+    import pynauty
+    return pynauty.certificate(nauty_graph(C))
+
+
+def sim_ec_np(W, n, ec, admissible, sols, k_conf):
+    """Independent re-run of a search-tree certificate (semantics of `ecRun`), with conflicts from
+    an agreement matrix (numpy) instead of masks: u, v conflict iff they agree in >= k_conf
+    coordinates (which is the same as sharing a pattern on some k_conf-set of columns)."""
+    import numpy as np
+    N = len(W)
+    A_ = np.array([dec(e, n) for e in W], dtype=np.int8)
+    sols = set(sols)
+    conf_cache = {}
+
+    def confm(u):
+        if u not in conf_cache:
+            ag = (A_ == A_[u]).sum(axis=1) >= k_conf
+            conf_cache[u] = int("".join("1" if b else "0" for b in ag[::-1]), 2)
+        return conf_cache[u]
+
+    def hits(P):
+        m = np.ones(N, dtype=bool)
+        for j, v in P:
+            m &= A_[:, j] == v
+        return [int(i) for i in np.nonzero(m)[0]]
+
+    cs = ec["records"]
+    st = [(0, (1 << N) - 1)]
+    pos = steps = 0
+    while st:
+        S, A = st.pop(0)
+        steps += 1
+        if A == 0 and S in sols:
+            continue
+        P, us = cs[pos]
+        pos += 1
+        P = [tuple(p) for p in P]
+        assert admissible(P)
+        HP = hits(P)
+        assert not any(S >> u & 1 for u in HP)
+        assert [u for u in HP if A >> u & 1] == sorted(us)
+        st = [(S | 1 << u, A & ~confm(u)) for u in us] + st
+    assert pos == len(cs)
+    return steps
+
+
+def k6a():
+    """K6.1: (7, 9^2, 6) -> (8, 9^3, 6) under the classification of 5-MOLS(9) (56 species)."""
+    import time
+    cl = classes()
+    rep_ids = [f"n07k2-{i:02d}" for i in range(1, 57)]
+    t3_ids = [f"n08k3-{i:02d}" for i in range(1, 6)]
+    t3, t3certs = [], []
+    for cid in t3_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        t3.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+        t3certs.append(code_cert(D))
+    assert len(set(t3certs)) == 5
+    trip7 = list(itertools.combinations(range(7), 3))
+    reps, cands, unions = [], [], []
+    for p, cid in enumerate(rep_ids):
+        t0 = time.time()
+        X, sha = words(cid, cl)
+        X = sorted(X, key=enc)
+        L = cand_list(X, 2)
+        hit = {tuple((j, x[j]) for j in T) for x in X for T in trip7}
+
+        def okP(P, hit=hit):
+            P = tuple(tuple(q) for q in P)
+            return (len(P) == 3 and len({j for j, _ in P}) == 3 and all(j < 7 and v < 9 for j, v in P)
+                    and P not in hit)
+        un = ec_search(L, 7, 3, lambda P, hit=hit: P not in hit)
+        assert all(popcount(m) == 648 for m in un["sols"])
+        sim_ec_np(L, 7, un, okP, un["sols"], 3)
+        split = []
+        for m in un["sols"]:
+            U = [e for i, e in enumerate(L) if m >> i & 1]
+            ec, colors = layer_ec(U, 7, 2)
+            sim_ec_np(U, 7, ec, lambda P: len(P) == 2 and P[0][0] < P[1][0] < 7 and all(v < 9 for _, v in P),
+                      ec["sols"], 2)
+            Yg = [x + (0,) for x in X] + [dec(e, 7) + (c,) for e, c in zip(U, colors)]
+            q = t3certs.index(code_cert(Yg))
+            split.append({"mask": m, "records": ec["records"], "layers": ec["sols"], "colors": colors,
+                          "nodes": ec["nodes"], "cls": q, "iso": iso_to(t3[q]["D"], Yg)})
+        reps.append({"id": cid, "sha256_words": sha, "words": [enc(x) for x in X]})
+        cands.append(L)
+        unions.append({"records": un["records"], "sols": un["sols"], "nodes": un["nodes"], "split": split})
+        print(f"k6a {cid}: {len(L)} candidates, union nodes {un['nodes']}, solutions {len(un['sols'])}, "
+              f"classes {[s['cls'] for s in split]}, layer nodes {[s['nodes'] for s in split]}, "
+              f"{time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    return {
+        "step": "k6a",
+        "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
+                    "candidate lists ordered by (e % 81, e)",
+        "reps": reps,
+        "cands": cands,
+        "union": unions,
+        "t3": [{k: v for k, v in c.items() if k != "D"} for c in t3],
+    }
+
+
 def main(argv):
-    steps = {"k4": k4, "k5": k5}
+    sys.set_int_max_str_digits(1000000)
+    steps = {"k4": k4, "k5": k5, "k6a": k6a}
     if len(argv) != 1 or argv[0] not in steps:
         print(f"usage: export.py {{{','.join(steps)}}}")
         return 2
