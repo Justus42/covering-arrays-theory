@@ -1,0 +1,14 @@
+full q=3 points=12 completions=3 matching_compositions=54 OK
+link q=4 AB,AC,BC=[[2, 3, 1, 0], [2, 3, 1, 0], [1, 0, 3, 2]] composition=FAIL (expected)
+RS q=3 normalized=3 exterior=2 total=54
+RS q=4 normalized=16 exterior=0 total=0
+RS q=5 normalized=125 exterior=0 total=0
+RS q=7 normalized=16807 exterior=0 total=0
+local q=3 M22 (extra_shared,common)=[((0, 0), 9), ((1, 1), 27)] cross=[27, 27, 27] triangle=OK balance=OK
+local q=5 M22 (extra_shared,common)=[((0, 0), 50), ((1, 1), 250)] cross=[250, 125, 250] triangle=OK balance=OK
+local q=7 M22 (extra_shared,common)=[((0, 0), 147), ((1, 1), 1029)] cross=[1029, 343, 1029] triangle=OK balance=OK
+local q=11 M22 (extra_shared,common)=[((0, 0), 605), ((1, 1), 6655)] cross=[6655, 1331, 6655] triangle=OK balance=OK
+HL q=3 same=0 zero=0 distinct=0 infinity_local=8 OK
+HL q=7 same=252 zero=0 distinct=0 infinity_local=48 OK
+HL q=11 same=3300 zero=6600 distinct=3300 infinity_local=120 OK
+HL q=19 same=61560 zero=123120 distinct=307800 infinity_local=360 OK

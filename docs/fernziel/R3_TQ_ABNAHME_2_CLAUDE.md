@@ -2721,3 +2721,50 @@ Lieferung: [`LEMMA_Z_STAPELHOEHE_OPUS.md`](LEMMA_Z_STAPELHOEHE_OPUS.md), Code, Z
   - Ein fester Abstand folgt, wenn beide beschränkt sind (K2 und K3 aus Nachtrag 188, §7 aus Nachtrag 190).
   - Lokal im Radius 3 ist die Stapelhöhe nicht beschränkt.
   - Der nächste kleinste Test ist Radius 4 bei `q = 5` mit `T = 2`.
+
+## Nachtrag 191 – t = 4, q = 11: 17er-Packungen (Opus, PR #661), 22.12.2026
+
+Lieferung: [`T4_17ER_PACKUNGEN_OPUS.md`](T4_17ER_PACKUNGEN_OPUS.md), Code `scripts/fernziel/t4_17er_packungen/`. Kurzabnahme.
+
+- **Ergebnis: Astras Ansatz 2 ist so nicht tragbar.** Der Lauf wurde nach Schritt 2 gemäß Abbruchregel beendet.
+  - **Schritt 1 (B-r, 2 Programme):** Es gibt genau zwei Isomorphietypen von 17er-Packungen auf 11 Punkten, `|Aut| = 4` bzw. `8`.
+  - **Schritt 2:** 817 692 Fälle (C1, C2). Die Knuth-Schätzung liegt bei `4–9·10¹⁴` Knoten je Fall, insgesamt `≈ 10¹²` Thread-h.
+  - **Stichprobe:** 1 586 asymmetrische Färbungen, in 17 468 Tests 0 Partner.
+  - SAT liefert durchweg UNKNOWN.
+  - Kalibrierung `q = 7`: 2 Typen, 0 Partner. `q = 5`: keine Färbungen.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `run_all.sh exact` lief 18 min mit rc 0. Alle deterministischen Zeilen gleichen `output.txt`, nur die Knuth-Zufallsschätzungen und Geschwindigkeitsangaben weichen ab. Das ist erwartet, die Größenordnung ist gleich.
+  - Stichprobe und SAT habe ich nicht nachlaufen lassen.
+- **Folge.** Der direkte Weg über Färbungen ist bei `q = 11` zu teuer. Es braucht stärkere strukturelle Einschränkungen, siehe Nachtrag 193.
+
+## Nachtrag 192 – Lean MDS q = 9, Stufe 4 Teil 2: K6 unter B5 (Opus, PR #662), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE4B_OPUS.md`](LEAN_MDS_Q9_STUFE4B_OPUS.md). Lean liegt in combinatorics-lean PR #13. Kurzabnahme.
+
+- **Ergebnis.** `no_code_eleven_t6_of_B5` ist in Lean bewiesen: Unter B5 gibt es keinen `(11, 9⁶, 6)`-Code.
+  - Auf dem Weg bewiesen sind `equiv_t4_6_of_B5` (K6.2) und `radius_t5_6_of_B5`. Letzteres ist der **Zählschritt**, der K6.3 und K6.4 ersetzt (geprüft in Nachtrag 184).
+  - Laut Bericht ist CI-Lauf `51052746247` grün.
+- **Reproduziert.**
+  - `export.py k6b` ist bytegleich (`8cfa9e0e…`, 45 min).
+  - `k6a` ist mit nachgezogener Exporter-SHA bytegleich, K1 aus Nachtrag 184 ist damit erledigt.
+  - Im Diff von combinatorics-lean #13 (110 Dateien) gibt es kein neues `sorry`, `native_decide`, `axiom`, `admit` oder `implemented_by`.
+  - Die CI habe ich nicht gesehen.
+- **Entscheidung für Justus (CI-Budget).** Der mds-q9-Job brauchte 87 min 25 s, die Grenze liegt bei 90 min. Vor Stufe 5 muss eines von beiden passieren:
+  - den Workflow in mehrere Jobs teilen, mit Cache für `.lake/build`;
+  - die Zeitgrenze anheben.
+- **Stand Lean:** K4 unter B7, K5 unter B6 und K6 unter B5 sind bewiesen. Es fehlt K7 (`t = 7`) unter B4 und HP.
+
+## Nachtrag 193 – t = 4: Zweiertreffer und die letzte Laguerre-Schicht (Astra, PR #663), 22.12.2026
+
+Lieferung: [`T4_ZWEI_SCHICHTEN_ASTRA.md`](T4_ZWEI_SCHICHTEN_ASTRA.md), Code `scripts/fernziel/t4_zwei_schichten/`. Kurzabnahme.
+
+- **Ergebnis (B, Handbeweise, nicht gegengelesen).** Ob zwei Schichten zusammen existieren können, bleibt offen, insbesondere bei `q = 11`.
+  - **Zweiertreffer (§2):** Für ungerades `q` gilt: Treffen sich zwei Kreise der ersten Schicht in `P` und `Q`, so gibt es **genau einen** Kreis der zweiten Schicht durch `P`, der beide je zweimal trifft.
+  - Die Zweiertreffer bilden an jedem Fixpunkt eine **affine Ebene, die für ungerades `q ≥ 5` nichtdesarguessch sein muss** (§3a, Fourierinversion und Segre-Zählung).
+  - **Letzte Schicht (§1):** Bei `q − 1` kompatiblen Schichten entscheidet die Komposition von Bijektionen an jedem Punktpaar ohne Suche. Die letzte Schicht ist dann eindeutig.
+  - **§4:** Für jede ungerade Primzahlpotenz gibt es ein Modell aller lokalen Matrixregeln an einem festen Punkt. Ein SDP allein mit diesen Daten schließt also nichts aus.
+  - Gerades `q`: Für alle `q` Schichten bei geradem `q > 2` ist `36 | q` notwendig (Literatur).
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` lief 3 s, die Ausgabe ist bytegleich.
+- **Einordnung (Claude).** Mit §3a hängt auch `t = 4` bei `q = 11` an der Ebene der Ordnung 11. Ein `(13, 11⁴, 10)`-Code erzwingt eine nichtdesarguessche affine Ebene der Ordnung 11. Es gilt also: Ist jede Ebene der Ordnung 11 desarguessch, so ist die Zelle `t = 4` bei `p = 11` ausgeschlossen. Das deckt sich mit Nr. 349 (F1). Zu den Primzahlordnungen kommt damit ein zweiter, unabhängiger Weg zur selben Hürde. Neu ist das für ungerades `q ≥ 5` allgemein, also auch für Ordnungen mit bekannten nichtdesarguesschen Ebenen (`q = 9, 25, …`). Dort verbietet es nichts.
+- **THEOREMS:** keine neue Zeile, solange nichts gegengelesen ist. Eine Gegenlese von §§2–3a lohnt sich gebündelt mit Fables `T4_STRUKTUR`.
