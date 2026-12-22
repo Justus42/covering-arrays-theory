@@ -14,6 +14,9 @@ erk-r4q5-inf-ball | 5 --ball --heavy 2,3 --radius 4 --closure | vars 648355 klau
 r4q5e | 5 --stack 0 --T 2 --mbound --heavy 2 --radius 4 --closure | vars 1365022 klauseln 6368118 | OFFEN(rc 0) (cadical 1200.1 s)
 r4q5e | 5 --stack 0 --T 2 --mbound --heavy 3 --radius 4 --closure | vars 1436422 klauseln 6912543 sha256(cnf) 6dc0d0a0b2a64d71 | OFFEN(rc 0)
 r4q5e | 5 --stack 0 --T 2 --mbound --heavy 2,3 --radius 4 --closure | vars 1437017 klauseln 6931583 sha256(cnf) 36398d4e1879999fec70859b1a3d63d1e27792b4f9faa62e546355b5d8fd06f1 | OFFEN(rc 0)
+erk-r4q5-T3-s0 | 5 --stack 0 --T 3 --heavy 2,3 --radius 4 --closure | vars 1258510 klauseln 6239472 sha256(cnf) d3a8903fb13bf9bf269253a27f844b04c1c86b500fd414bb28c7bf37f66a3fa0 | SAT | Modell erfuellt CNF: ja | zeugen/erkundung/erk-r4q5-T3-s0.txt 547 Zeilen sha256 b2e4061311f24b2ad15eefb6668cb30cbf8b6699f53c40ef401b88095e855629 | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 595; q=5 Zeilen=547 max_t_w(Kugelachsen)=3 max_m_F=3 Wuerfel=0; ZEUGE OK
+erk-r4q5-T3-s5 | 5 --stack 5 --T 3 --heavy 2,3 --radius 4 --closure | vars 1257425 klauseln 6234407 sha256(cnf) 4638bdb9aae66ef8c680a44b4c22bc7c2e893e505c23be460d8074f675f5fb3b | OFFEN(rc 0)
+erk-r4q5-T2-s0-lang | 5 --stack 0 --T 2 --mbound --heavy 2,3 --radius 4 --closure | vars 1437017 klauseln 6931583 sha256(cnf) 36398d4e1879999fec70859b1a3d63d1e27792b4f9faa62e546355b5d8fd06f1 | OFFEN(rc 0)
 # Laufzeiten
 ZEIT erk-r4q5-inf-s0: erzeugen+lesen 9.0 s, cadical 98.5 s, pruefen 0.9 s
 ZEIT erk-r4q5-inf-s1: erzeugen+lesen 9.0 s, cadical 168.7 s, pruefen 0.9 s
@@ -24,3 +27,6 @@ ZEIT erk-r4q5-inf-n5: erzeugen+lesen 10.0 s, cadical 1273.5 s, pruefen 1.1 s
 ZEIT erk-r4q5-inf-ball: erzeugen+lesen 10.2 s, cadical 1800.1 s, pruefen 0.1 s
 ZEIT r4q5e: erzeugen+lesen 20.9 s, cadical 1200.1 s, pruefen 0.2 s
 ZEIT r4q5e: erzeugen+lesen 21.1 s, cadical 1200.2 s, pruefen 0.2 s
+ZEIT erk-r4q5-T3-s0: erzeugen+lesen 18.2 s, cadical 457.6 s, pruefen 1.7 s
+ZEIT erk-r4q5-T3-s5: erzeugen+lesen 18.7 s, cadical 1800.5 s, pruefen 0.1 s
+ZEIT erk-r4q5-T2-s0-lang: erzeugen+lesen 23.8 s, cadical 3600.2 s, pruefen 0.1 s
