@@ -1,0 +1,132 @@
+=== 1. Kalibrierung p = 5, 7 (alle Codes mit Translation, Gewicht 5 und 4)
+p = 5, Gewicht 5, |G| = 480 (ohne Spalte-0-Permutationen), Bahnen der Nicht-Null-Zeilen: 4
+Summe: Knoten 230, Loesungen 8, zyklenfrei 0, beschnitten 0, Teil 0/1
+Verteilung zyklische Tripel (Zahl: Loesungen): 100:8
+p = 5, Gewicht 5: 8 Loesungen, 2 Klassen unter dem Normalisator
+Klasse ee3bbaf936aa8e79 (6 Loesungen): MDS True, zyklische Tripel 100/100 (Suche: 100), Translationsgruppe 125, Relationen dim 2: linear-aequivalent
+Klasse 1d9dac2b4699fc51 (2 Loesungen): MDS True, zyklische Tripel 100/100 (Suche: 100), Translationsgruppe 125, Relationen dim 2: linear-aequivalent
+p = 5, Gewicht 4, |G| = 96 (ohne Spalte-0-Permutationen), Bahnen der Nicht-Null-Zeilen: 5
+Summe: Knoten 648, Loesungen 48, zyklenfrei 0, beschnitten 0, Teil 0/1
+Verteilung zyklische Tripel (Zahl: Loesungen): 100:48
+p = 5, Gewicht 4: 48 Loesungen, 2 Klassen unter dem Normalisator
+Klasse 56323e527f6cc249 (24 Loesungen): MDS True, zyklische Tripel 100/100 (Suche: 100), Translationsgruppe 125, Relationen dim 2: linear-aequivalent
+Klasse c8897bda78baae5d (24 Loesungen): MDS True, zyklische Tripel 100/100 (Suche: 100), Translationsgruppe 125, Relationen dim 2: linear-aequivalent
+p = 7, Gewicht 5, |G| = 720 (ohne Spalte-0-Permutationen), Bahnen der Nicht-Null-Zeilen: 8
+Summe: Knoten 613052, Loesungen 26, zyklenfrei 0, beschnitten 0, Teil 0/1
+Verteilung zyklische Tripel (Zahl: Loesungen): 140:26
+p = 7, Gewicht 5: 26 Loesungen, 7 Klassen unter dem Normalisator
+Klasse 652c8b37410f8a41 (8 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse 8713f7133ac70365 (2 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse daa9d02f9ce31c71 (4 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse 8dd5c871f33e8b35 (2 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse ce603dfeee3ceead (4 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse 37ec55eacee3c341 (2 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse dbc3d19917efaacd (4 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+p = 7, Gewicht 4, |G| = 144 (ohne Spalte-0-Permutationen), Bahnen der Nicht-Null-Zeilen: 8
+Summe: Knoten 9550, Loesungen 432, zyklenfrei 0, beschnitten 0, Teil 0/1
+Verteilung zyklische Tripel (Zahl: Loesungen): 140:432
+p = 7, Gewicht 4: 432 Loesungen, 5 Klassen unter dem Normalisator
+Klasse d5b4187bb9f88548 (36 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse 90ea15a19788c114 (36 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse e9c93278f72978a8 (72 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse c9e0d0500a78030c (216 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+Klasse 93b0b51a624d60dc (72 Loesungen): MDS True, zyklische Tripel 140/140 (Suche: 140), Translationsgruppe 343, Relationen dim 2: linear-aequivalent
+--- p = 7 mit Beschnitt (Modus zyklenfrei) und Kontrolle des Schnelltests
+Summe: Knoten 22, Loesungen 0, zyklenfrei 0, beschnitten 2, Teil 0/1
+Summe: Knoten 613052, Loesungen 26, zyklenfrei 0, beschnitten 0, Teil 0/1
+p = 7, H = mul:2, Zeilen (H-Bahnen, vertraeglich) 671, unvertraegliche Bahnen 130
+Knoten 20122, Loesungen 540, zyklenfrei 0
+Verteilung zyklische Tripel: 140:540
+p = 7, H = mul:6, Zeilen (H-Bahnen, vertraeglich) 1006, unvertraegliche Bahnen 195
+Knoten 83229, Loesungen 540, zyklenfrei 0
+Verteilung zyklische Tripel: 140:540
+p = 7, H = zykel, Zeilen (H-Bahnen, vertraeglich) 343, unvertraegliche Bahnen 138
+Knoten 163, Loesungen 0, zyklenfrei 0
+Verteilung zyklische Tripel:
+p = 7, n = 5: Punkte PG(3,7) 400, zulaessig 335, Kanten 15120, Bahnen unter S_5: 8
+Summe: Cliquen 26, zyklenfrei 0, Knoten 19115
+Verteilung zyklische Tripel: 140:26
+=== 2. p = 11, Gewicht 4, vollstaendig (vier Teile parallel)
+Summe: Knoten 24055058, Loesungen 4576, zyklenfrei 296, beschnitten 23497, Teil 0/4
+Summe: Knoten 24302323, Loesungen 3952, zyklenfrei 58, beschnitten 26369, Teil 1/4
+Summe: Knoten 23384230, Loesungen 2954, zyklenfrei 608, beschnitten 23220, Teil 2/4
+Summe: Knoten 22625603, Loesungen 1893, zyklenfrei 4, beschnitten 24290, Teil 3/4
+zyklenfreie Loesungen insgesamt: 966
+p = 11, Gewicht 4: 966 Loesungen, 1 Klassen unter dem Normalisator
+Klasse 344492c0c92a170c (966 Loesungen): MDS True, zyklische Tripel 0/220 (Suche: 0), Translationsgruppe 11, Relationen dim 1: nicht linear
+  Netze je Wort (Zahl: Woerter): {2: 1210, 13: 121}
+  Zerlegungen in 11 Netze (= weitere Spalten): 1
+  1 Erweiterung(en): MDS = True, zyklische Tripel 440/660
+--- Fuenfeck-Code in Normalform (Translation vom Gewicht 4 bzw. 5), kanonische Form
+Fuenfeck, Gewicht 4: 344492c0c92a170c
+=== 3. p = 11, Gewicht 5: Teilklasse Kegel (c -> 2c, 2 erzeugt F_11^*), zwei Programme
+p = 11, H = mul:2, Zeilen (H-Bahnen, vertraeglich) 1360, unvertraegliche Bahnen 105
+Knoten 2747964, Loesungen 6048, zyklenfrei 72
+Verteilung zyklische Tripel: 0:72 220:5976
+p = 11, Gewicht 5: 72 Loesungen, 2 Klassen unter dem Normalisator
+Klasse 6f215d3313154b59 (60 Loesungen): MDS True, zyklische Tripel 0/220 (Suche: 0), Translationsgruppe 11, Relationen dim 0: nicht linear
+  Netze je Wort (Zahl: Woerter): {1: 660, 2: 660, 7: 11}
+  Zerlegungen in 11 Netze (= weitere Spalten): 1
+  1 Erweiterung(en): MDS = True, zyklische Tripel 0/660
+Klasse d5c93b964843c4d9 (12 Loesungen): MDS True, zyklische Tripel 0/220 (Suche: 0), Translationsgruppe 11, Relationen dim 0: nicht linear
+  Netze je Wort (Zahl: Woerter): {2: 550, 3: 550, 14: 220, 31: 11}
+  Zerlegungen in 11 Netze (= weitere Spalten): 0
+p = 11, n = 5: Punkte PG(3,11) 1464, zulaessig 1359, Kanten 394416, Bahnen unter S_5: 23
+Summe: Cliquen 232, zyklenfrei 6, Knoten 887802584
+Verteilung zyklische Tripel: 0:6 220:226
+4 Clique(n): MDS True, zyklische Tripel 0/220, Netze je Wort der 5-Spalten-Punktierungen [((1, 660), (2, 660), (7, 11))]
+2 Clique(n): MDS True, zyklische Tripel 0/220, Netze je Wort der 5-Spalten-Punktierungen [((2, 550), (3, 550), (14, 220), (31, 11))]
+--- Fuenfeck-Code: kanonische Formen aller 70 Translationen vom Gewicht 5
+     50 a87b296c6b34bd39
+     20 e6c97652ffbdc08d
+=== 4. Die Kegelcodes A, B, A+ (aus ihren Richtungsmengen) und ihre Pruefung
+kegel_A_11.txt: Woerter 1331, MDS True, zyklische Tripel 0/220
+kegel_B_11.txt: Woerter 1331, MDS True, zyklische Tripel 0/220
+kegel_A_plus_11.txt: Woerter 1331, MDS True, zyklische Tripel 0/660
+A+ ohne letzte Spalte = A: True
+edccc351707b7864845a01ff7a4f5bc7fcb7221d3bef5a0224f666e32f06f128  codes/kegel_A_11.txt
+7183dc1849cd077e99096fda926fe7662cfc808a6ac6aa70f89a51dcdd588400  codes/kegel_B_11.txt
+a370158643648ce8b70d2429395382e16780d9ffadb21f4d57555ad61bbecc8a  codes/kegel_A_plus_11.txt
+codes/kegel_A_11.txt: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 220, zyklisch: 0, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 41: 55x
+codes/kegel_B_11.txt: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 220, zyklisch: 0, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 41: 55x
+codes/kegel_A_plus_11.txt: p = 11, Woerter = 1331, OA(3) = True
+  Tripel in Zweierschnitten: 660, zyklisch: 0, Widerspruch Gruppentest/Rang: 0
+  Rang der 4-Netze (frei waere 41): 51: 66x
+VERIFIED: CA(N=1331; t=3, k=6, v=11) - all 20 column sets fully cover all 1331 tuples
+VERIFIED: CA(N=1331; t=3, k=6, v=11) - all 20 column sets cover all 1331 tuples (26620 total interactions)
+kegel_A_11.txt: |D| = 121, Spitzen (D - d0 skalar abgeschlossen): 1
+  Spitze (0, 0, 0, 0), Richtungen |S| = 12: [(0, 1, 1, 2), (1, 0, 2, 1), (1, 1, 3, 3), (1, 2, 10, 7), (1, 3, 6, 4), (1, 4, 5, 2), (1, 5, 7, 0), (1, 6, 9, 5), (1, 7, 8, 6), (1, 8, 4, 9), (1, 9, 0, 8), (1, 10, 1, 10)]
+kegel_B_11.txt: |D| = 121, Spitzen (D - d0 skalar abgeschlossen): 1
+  Spitze (0, 0, 0, 0), Richtungen |S| = 12: [(0, 1, 7, 7), (1, 0, 1, 4), (1, 1, 8, 0), (1, 2, 4, 7), (1, 3, 0, 3), (1, 4, 3, 2), (1, 5, 6, 10), (1, 6, 7, 5), (1, 7, 2, 6), (1, 8, 10, 9), (1, 9, 9, 1), (1, 10, 5, 8)]
+kegel_A_plus_11.txt: |D| = 121, Spitzen (D - d0 skalar abgeschlossen): 1
+  Spitze (0, 0, 0, 0, 0), Richtungen |S| = 12: [(0, 1, 1, 2, 2), (1, 0, 2, 1, 2), (1, 1, 3, 3, 4), (1, 2, 10, 7, 5), (1, 3, 6, 4, 7), (1, 4, 5, 2, 6), (1, 5, 7, 0, 1), (1, 6, 9, 5, 8), (1, 7, 8, 6, 10), (1, 8, 4, 9, 3), (1, 9, 0, 8, 9), (1, 10, 1, 10, 0)]
+--- weitere Spalte: zerlegung.py (aufstieg.c) und gegenprobe_zerlegung.py (Python)
+kegel_A_11.txt: Woerter 1331, Netze insgesamt 17, Netze je Wort (Zahl: Woerter) {1: 660, 2: 660, 7: 11}
+  Zerlegungen in 11 Netze (= weitere Spalten): 1
+  1 Erweiterung(en): MDS = True, zyklische Tripel 0/660
+kegel_A_11.txt: Netze 17 (Python), Zerlegungen in 11 Netze: 1
+kegel_B_11.txt: Woerter 1331, Netze insgesamt 51, Netze je Wort (Zahl: Woerter) {2: 550, 3: 550, 14: 220, 31: 11}
+  Zerlegungen in 11 Netze (= weitere Spalten): 0
+kegel_B_11.txt: Netze 51 (Python), Zerlegungen in 11 Netze: 0
+kegel_A_plus_11.txt: Woerter 1331, Netze insgesamt 6, Netze je Wort (Zahl: Woerter) {0: 660, 1: 660, 6: 11}
+  Zerlegungen in 11 Netze (= weitere Spalten): 0
+kegel_A_plus_11.txt: Netze 6 (Python), Zerlegungen in 11 Netze: 0
+kegel_A_plus_11.txt, Wort 0: Python 6, aufstieg.c 6 -> OK
+kegel_A_plus_11.txt, Wort 1: Python 0, aufstieg.c 0 -> OK
+kegel_A_plus_11.txt, Wort 700: Python 1, aufstieg.c 1 -> OK
+=== 5. Kostenschaetzungen (Knuth)
+Summe Schaetzung: Knoten 5.248e+05, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+Summe Schaetzung: Knoten 1.770e+28, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+Summe Schaetzung: Knoten 9.654e+08, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+zykel: Schaetzung (2000 Pfade): Knoten 6.193e+07, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+mul:3: Schaetzung (2000 Pfade): Knoten 2.136e+09, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+mul:10: Schaetzung (2000 Pfade): Knoten 1.730e+17, Loesungen 0.000e+00, zyklenfrei 0.000e+00
+p = 5, ohne Symmetrieannahme, vollstaendig: Knoten 100834, Loesungen 960
+p = 5, ohne Symmetrieannahme, Knuth-Schaetzer (20000 Pfade): Knoten 1.012e+05, Loesungen 9.608e+02
+p = 7, ohne Symmetrieannahme, Knuth-Schaetzer (2000 Pfade): Knoten 3.112e+14, Loesungen 0.000e+00
+p = 11, ohne Symmetrieannahme, Knuth-Schaetzer (200 Pfade): Knoten 1.731e+50, Loesungen 0.000e+00
+p = 11, ohne Symmetrieannahme, Knuth-Schaetzer (200 Pfade): Knoten 4.776e+50, Loesungen 0.000e+00
