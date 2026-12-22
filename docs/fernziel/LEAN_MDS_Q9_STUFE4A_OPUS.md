@@ -296,7 +296,7 @@ Alle stammen von Claude (Opus-Sitzung). Der Zählschritt in §4.3 ist ebenfalls 
 
 ```text
 branch: claude/quirky-clarke-82qd6c (combinatorics-lean und covering-arrays-theory)
-commit: combinatorics-lean c26f9a4 (PR #12); covering-arrays-theory 10fe9a4, 8105699 (Exporter) + Bericht-Commit (PR @CATPR@)
+commit: combinatorics-lean c26f9a4 (PR #12); covering-arrays-theory 10fe9a4, 8105699 (Exporter) + Bericht-Commit (PR #651)
 target: mds-q9 Stufe 4 Teil 1: equiv_t3_6_of_B5 (K6.1 unter B5), isCode_rep5
 live_record: kein Palomar-Eintrag (nichts eingereicht)
 run_log_last3: (unverändert, Auftrag) 2026-12-22 P11-TRIPELZWANG | 2026-12-22 T4-SAT-BUDGET | 2026-12-22 LITWACHE-P11-ELATION
