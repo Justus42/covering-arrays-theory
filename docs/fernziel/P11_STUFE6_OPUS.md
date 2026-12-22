@@ -118,7 +118,7 @@ Bei `n = 5` ist `{E_0, …, E_4}` ein Rahmen in `PG(3, p)` und die `F_T` sind se
 | Fünfeck (Fable) | 1331 | ja | 0/220 | 121 | `{2: 1210, 13: 121}` | 33 | 1 (440/660 zyklisch) |
 | `A` | 1331 | ja | **0/220** | 11 | `{1: 660, 2: 660, 7: 11}` | 17 | **1 (0/660 zyklisch)** |
 | `B` | 1331 | ja | **0/220** | 11 | `{2: 550, 3: 550, 14: 220, 31: 11}` | 51 | 0 |
-| `A⁺` | 1331 | ja (6 Spalten) | **0/660** | 11 | – | 6 | 0 (Wort 0 in keinem Netz) |
+| `A⁺` | 1331 | ja (6 Spalten) | **0/660** | 11 | – | 6 | 0 (Wort mit Index 1 in keinem Netz; Korrektur Nachtrag 187) |
 
 - Die drei Verteilungen „Netze je Wort“ sind verschieden. Also sind Fünfeck, `A` und `B` paarweise nicht äquivalent (B-r).
 - `A` und `B` sind nichtlinear: Der Raum der additiven Relationen hat Dimension 0.
@@ -137,7 +137,7 @@ Dateien (SHA-256): `codes/kegel_A_plus_11.txt` `a3701586…61bbecc8a`, `codes/ke
 - Zyklische Tripel: 660 Tripel in 66 Zweierschnitten, zwei Tests je Tripel (Gruppentest; `F_11`-Rang der 3-Netz-Matrix `3p−3` oder `3p−2`), `fuenfeck.analyse` von Fable. 0 zyklisch, kein Widerspruch zwischen den Tests.
 - `A⁺` ohne letzte Spalte ist `A` (`kegelcode.py`). Alle sechs Punktierungen haben die Netze-je-Wort-Verteilung von `A`.
 - Die sechste Spalte ist eindeutig: `zerlegung.py` (Netze mit `aufstieg.c`) und `gegenprobe_zerlegung.py` (Netze mit eigenem Algorithmus X in Python) finden je 17 Netze und genau eine Zerlegung.
-- Keine siebte Spalte: In beiden Programmen liegt Wort 0 in keinem Netz; `gegenprobe_zerlegung.py` findet 6 Netze insgesamt und keine Zerlegung.
+- Keine siebte Spalte: In beiden Programmen liegt das Wort mit Index 1, `(0,0,1,1,2,2)`, in keinem Netz (das Nullwort liegt in allen sechs; Korrektur Nachtrag 187, K2 Dot); `gegenprobe_zerlegung.py` findet 6 Netze insgesamt und keine Zerlegung.
 
 **Satz 8 (B mit Nr. 6, 7).** Bei `p = 11` ist jeder zyklenfreie Kegelcode mit sechs Spalten zu `A⁺` äquivalent, und es gibt keinen mit sieben Spalten.
 *Beweis.* Punktieren eines Kegels gibt einen Kegel (Bild der Ebenen), und Zyklenfreiheit vererbt sich (Fable §1). Ein zyklenfreier Kegel mit sechs Spalten hat also eine Punktierung, die zu `A` oder `B` äquivalent ist. `B` hat keine sechste Spalte, `A` genau eine; die Äquivalenz trägt die Zerlegung mit. Ein zyklenfreier Kegel mit sieben Spalten hätte eine Punktierung äquivalent zu `A⁺`, und `A⁺` hat keine siebte Spalte. □
