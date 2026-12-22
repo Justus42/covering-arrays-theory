@@ -2979,3 +2979,22 @@ Lieferung: [`GDR_LITERATURWACHE_SATZ_K.pdf`](GDR_LITERATURWACHE_SATZ_K.pdf) (16 
   - Das stimmt mit Opus' Befund in Nachtrag 201 überein.
 - **Vorbehalt:** Bisi–Rinaldi 2000 (PU.M.A.) behandelt laut Bericht Bögen in Laguerre-Ebenen. Der Volltext ist nicht verifiziert, nach Referat geht es nur um miquelsche Ebenen.
 - **Nr. 357** wird aktualisiert: Falsifikationstest und Literaturwache sind erledigt. Lean ist lokal grün, die CI steht noch aus.
+
+## Nachtrag 204 – Lemma Z, Stapelhöhe im Radius 4 bei q = 5, T = 2 (Opus, PR #674), 22.12.2026
+
+Lieferung: [`LEMMA_Z_RADIUS4_OPUS.md`](LEMMA_Z_RADIUS4_OPUS.md), `scripts/fernziel/lemma_z_radius4/`. Kurzabnahme.
+
+- **Nachgeprüft:**
+  - `SHA256SUMS` ok.
+  - Alle Hauptzeugen habe ich mit `pruefe_zeuge.py` erneut geprüft, alle ZEUGE OK: B2 mit k = 0, 1, 2, 4 sowie k = 3 monoton aus dem Zeugen für k = 4.
+  - Die Kennzahlen der Zeugen N2 und N3 habe ich mit `kennzahlen.py` nachgezählt. Bis Abstand 2 bzw. 3 gibt es keinen unbedeckten Punkt; das stimmt mit `output.txt` überein.
+  - Den vollen Lauf `run_all.sh` (etwa 15 min auf 4 Kernen, mit Neubau von CaDiCaL und drat-trim) habe ich nicht wiederholt. Laut Bericht ist er bytegleich.
+  - Der Prüfer stammt von Opus selbst, deshalb ist das keine unabhängige Prüfung.
+- **Ergebnis:**
+  - Im Radius 4 bei q = 5 ist die Stapelhöhe bis k = 4 lösbar, k = 5 bleibt offen. Lokal ist sie also nicht beschränkt.
+  - A2 (g = 3) ist für k ≥ 1 leer, k = 0 ist offen.
+  - Für q = 7 ist das Problem zu groß, k = 0 blieb nach 30 min offen.
+- **Einordnung:**
+  - Der lokale Weg zu Lemma Z ist damit auch im Radius 4 zu. Für die Klasse t_w ≤ 2 bleibt nur eine globale Annahme: eine globale Stapelschranke oder die Kopplung n₀·Σσ².
+  - Kein THEOREMS-Eintrag, wie beim Vorgänger (Nachtrag zu #659).
+  - Lemma Z kommt so lokal nicht weiter. Weitere SAT-Läufe mit größerem Radius sind nicht sinnvoll.
