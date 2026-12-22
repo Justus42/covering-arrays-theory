@@ -2768,3 +2768,66 @@ Lieferung: [`T4_ZWEI_SCHICHTEN_ASTRA.md`](T4_ZWEI_SCHICHTEN_ASTRA.md), Code `scr
 - **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` lief 3 s, die Ausgabe ist bytegleich.
 - **Einordnung (Claude).** Mit §3a hängt auch `t = 4` bei `q = 11` an der Ebene der Ordnung 11. Ein `(13, 11⁴, 10)`-Code erzwingt eine nichtdesarguessche affine Ebene der Ordnung 11. Es gilt also: Ist jede Ebene der Ordnung 11 desarguessch, so ist die Zelle `t = 4` bei `p = 11` ausgeschlossen. Das deckt sich mit Nr. 349 (F1). Zu den Primzahlordnungen kommt damit ein zweiter, unabhängiger Weg zur selben Hürde. Neu ist das für ungerades `q ≥ 5` allgemein, also auch für Ordnungen mit bekannten nichtdesarguesschen Ebenen (`q = 9, 25, …`). Dort verbietet es nichts.
 - **THEOREMS:** keine neue Zeile, solange nichts gegengelesen ist. Eine Gegenlese von §§2–3a lohnt sich gebündelt mit Fables `T4_STRUKTUR`.
+
+## Nachtrag 194 – Gebündelte Gegenlese t = 4: Struktur (Fable) und zwei Schichten (Astra) (Dot), 22.12.2026
+
+Lieferung: [`T4_GEGENLESE_BUENDEL_DOT.md`](T4_GEGENLESE_BUENDEL_DOT.md) (Upload). Dots Prüfprogramm liegt unter `scripts/fernziel/t4_gegenlese_buendel_dot/` (mit `SHA256SUMS`). Kurzabnahme.
+
+- **Urteil Dot:** Keine tragende Lücke, Präzisierungen K1–K9.
+- **Astra §2 und §3a tragen**, und zwar schon unter der schwächeren Annahme „zwei vollständige kompatible Schichten“. Weder Nr. 349/350 noch ein ganzer Code wird dafür gebraucht.
+  - Der Fourier-Schritt gilt für alle Primzahlpotenzen.
+  - Der Endschritt über Segre zählt so: Nötig wären `q³` verschiedene nichtentartete Parabeln, es gibt aber nur `(q−1)q²`.
+  - K1 und K2 sind Lesarten: genau **ein** gemeinsamer X-Nachbar; der Fourier-Kegelschnitt liegt im Frequenzraum.
+- **Abgleich mit `p = 11`:** Ein `(13, 11⁴, 10)`-Code erzwingt an jedem Fixpunkt und für jedes Schichtenpaar eine **zusätzliche** nichtdesarguessche Ebene der Ordnung 11.
+  - Das ist keine Umbenennung der gewöhnlichen Ableitung.
+  - Wegen Nr. 350 hat sie kein zyklisches Richtungstripel und keine Elation.
+  - Für `q = 9` und `q = 25` folgt daraus nur ein Strukturzwang, weil es dort nichtdesarguessche Ebenen gibt.
+- **Astra §1 (letzte Schicht) trägt** für beide Paritäten. §3 trägt mit K3: Die Summenregel (5) braucht alle `q` Familien. §5 und §6 tragen.
+- **Astra §4 mit K4:** §4 schließt nur Beweise aus, die allein die lokalen Bedingungen an **einem** Punkt benutzen. Ein allgemeiner Ausschluss jedes SDP ist es nicht.
+  - Im lokalen Positivmodell ist die Zweiertreffer-Ebene sogar desarguessch, was eine Scherung zeigt (von Dot nachgerechnet).
+  - §3a schließt also genau eine globale Hebung aus.
+- **Fable trägt.**
+  - Die Sätze 1 und 2 tragen. Sie sind klassisch (Berühraxiom, Qvist). K6: H zählt nur freie Stellen ungleich null.
+  - Satz 3, `HL(q)`, trägt für alle Primzahlpotenzen `q ≡ 3 (mod 4)`. Er zeigt nur, dass B, H und P2 auf Paarebene keine miquelschen Schichten erzwingen. Ein Gegenbeispiel zur vollständigen Kopplung ist er nicht.
+  - Die SAT-Kodierung ist gegengelesen (K8). Die Zertifikate stammen aus Nachtrag 189, Dot hat sie nicht neu geprüft.
+  - Bei Teil 2 muss der Homomorphismus nichttrivial sein (K9). Der Beweis von `MP⁺(5)` von Hand trägt, er betrifft aber nicht das allgemeine `MP(5)`.
+- **Literatur (K12).** Teilweise bekannt ist die gewöhnliche Ableitung: Chen–Kaerlein, zitiert nach Monzillo–Penttila–Siciliano 2024, und Bisi–Rinaldi Prop. 2. Die Zweiertreffer-Ebene aus zwei Schichten und den Fourier-Übergang fand Dot nicht. Das ist begrenzt geprüft, die Priorität bleibt offen.
+- **Reproduziert.** Dots Prüfer lief 0,3 s, die Ausgabe ist identisch:
+  - Fourier-Träger fehlt genau auf der Achse für `q ≥ 5`.
+  - Die lokale Scherung ergibt eine desarguessche Ebene für `q = 3 … 11`, inklusive `F_9`.
+- **Neu eingetragen:**
+  - Nr. 355 (Zweiertreffer-Ebene nichtdesarguessch, B).
+  - Nr. 356 (letzte Schicht, B).
+- **Teil 2 (Dot).**
+  1. Ein zyklisches Tripel in der **neuen** X-Ebene erzwingen. Nr. 350 widerspräche dann §3a, und die Kopplung über `N_i` liefert zusätzliche Einschränkungen.
+  2. Ein Rechentest mit zwei Fixpunkten und den Zweiertreffer-Ebenen.
+  3. Eine Inzidenzbedingung, die die Semibiplane und die X-Ebenen gemeinsam erfasst und (S) erzwingt oder ersetzt.
+
+## Nachtrag 195 – Lean MDS q = 9, Stufe 5a: Messungen für t = 7 (Opus, PR #665), 22.12.2026
+
+Lieferung: [`LEAN_MDS_Q9_STUFE5A_OPUS.md`](LEAN_MDS_Q9_STUFE5A_OPUS.md), Messgerüst `scripts/fernziel/lean_mds_q9_stufe5a/`. Kein Lean-Paket. Kurzabnahme.
+
+- **Ergebnisse (gemessen; lokal ohne Mathlib, Werte an Stufe 4b geeicht).**
+  - **Zählschritt für `t = 7` trägt.** Die drei `(9, 9⁵, 5)`-Klassen haben 472 392, 0 und 0 Kandidaten, die Schranke `9⁶ − 9⁵` hält. Damit entfallen K7.4 und K7.5. Die CI-Kosten liegen bei geschätzt 2,3–2,6 Stunden.
+  - **K7.1:**
+    - mit dem heutigen Checker 5,2–6,6 ms je Knoten;
+    - mit gepackten Konfliktzählern 2,0–2,3 ms;
+    - hochgerechnet mit Wurzelsymmetrie **3,9–4,4 CPU-Tage (43–48 Runner-Stunden)**.
+  - **K7.2 und K7.3 bilden Ketten.** Ein Segment braucht höchstens 2,05 GiB.
+  - Mit `Elab.async false` sinkt der Speicherbedarf (RSS) von 4,06 auf 0,74 GiB.
+- **Reproduziert.**
+  - `SHA256SUMS` sind in Ordnung.
+  - `count_nodes.py` lief 1,6 min. Ergebnis: 472 392 / 0 / 0 Kandidaten und 3 373 083 / 1 955 907 / 2 060 883 Knoten, wie berichtet.
+  - `k7chain.py 2` lief 1 min, `results/k72.jsonl` ist bytegleich.
+  - Nicht nachgelaufen: K7.3 (35 min) und die Kernelmessungen.
+- **Entscheidungen E1–E6 (Bericht §7).**
+  - E1 (Zählschritt) und E4 (`Elab.async false`) sind unstrittig.
+  - E3: K7.1 nur mit gepacktem Checker und Wurzelsymmetrie.
+  - E5 (Workflow) hängt mit dem laufenden Auftrag „CI aufteilen“ zusammen, siehe unten.
+- **K1 (Abstimmung mit dem CI-Auftrag).**
+  - Der CI-Auftrag verlangt Artefakte nur innerhalb eines Laufs, ohne Cache zwischen Läufen. Opus' W2 sieht einen Shard-Cache über Läufe hinweg vor, damit unveränderte Shards von K7.1 nicht jedes Mal 4 CPU-Tage neu rechnen.
+  - **Claudes Einschätzung:**
+    - Die Traces von Lake binden jedes Olean an die Hashes seiner Quellen und Importe. Ein veraltetes Olean wird neu gebaut, nicht stillschweigend übernommen.
+    - Ein Shard-Cache mit `lake build --no-build` im Abschluss-Job als harte Prüfung ist daher vertretbar. Zusätzlich sollte ein manuell auslösbarer Volllauf ganz ohne Cache vorgesehen werden, vor jeder Einreichung verpflichtend.
+    - Für K4–K6 und 5b-1 bleibt die strengere Variante (nur Artefakte) möglich.
+- **Risiko Palomar (Bericht §6, Punkt 6).** Wer prüft, muss etwa 4 CPU-Tage nachrechnen. Ob Palomar das annimmt, ist offen. Vor 5b-2 (K7.1) sollte das geklärt sein.
