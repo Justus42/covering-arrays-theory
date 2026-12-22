@@ -2998,3 +2998,25 @@ Lieferung: [`LEMMA_Z_RADIUS4_OPUS.md`](LEMMA_Z_RADIUS4_OPUS.md), `scripts/fernzi
   - Der lokale Weg zu Lemma Z ist damit auch im Radius 4 zu. Für die Klasse t_w ≤ 2 bleibt nur eine globale Annahme: eine globale Stapelschranke oder die Kopplung n₀·Σσ².
   - Kein THEOREMS-Eintrag, wie beim Vorgänger (Nachtrag zu #659).
   - Lemma Z kommt so lokal nicht weiter. Weitere SAT-Läufe mit größerem Radius sind nicht sinnvoll.
+
+## Nachtrag 205 – Gegenlese Stärke 5 (Dot), 22.12.2026
+
+Lieferung: [`STAERKE5_GEGENLESE_DOT.md`](STAERKE5_GEGENLESE_DOT.md) (Upload), Dots Prüfer unter `scripts/fernziel/staerke5/gegenlese_dot/` (`check.py`, `output.txt`, `SHA256SUMS`). Kurzabnahme.
+
+- **Reproduziert:** Ich habe `check.py` aus dem Bericht entnommen. Es läuft unter `python3 -I` in 0,8 s, die Ausgabe ist identisch zu Dots Referenz.
+  - Geprüft wird das Zertifikat bis t = 3000, mit Negativkontrolle für falsche Parität.
+  - Für jedes ungerade q = 5…999 gibt es eine exakte rationale Gleichheitsverteilung.
+  - Dazu kommen die Grenztabelle, ganzzahlige Momentzeugen für q = 11 und 13 sowie der vollständige Koinzidenztest bei q = 3 (24 lateinische Würfel, 288 Paare, 5184 Transversalen).
+- **Urteil Dot:** K′, K″, NC und S5 tragen vollständig.
+  - Die Präzisierung K1 betrifft T und P: Es gilt der Beweis aus Nr. 357, nicht dessen Wortlaut.
+  - Die Präzisierung K2 betrifft Folgerung 4: Die gemeinsame projektive Ebene ist ohne weiteren Satz festgelegt.
+  - S5 braucht weder Bruck noch eine Klassifikation, Desargues, Miquel, Linearität oder Eindeutigkeit der Ergänzungen.
+- **Neu eingetragen: Nr. 358 (B).** Der Ausschluss von Stärke 5 bleibt **bedingt auf (E)**, das steht so in der Zeile.
+- **Neu gegenüber Fable:**
+  - Auch die ganzzahlige Momentbilanz schließt q = 11 und 13 nicht. Dots ganzzahlige Verteilungen zeigen das.
+  - Ein Ausbau des skalaren Momenten-LP reicht dort nicht, es braucht eine geometrische Zusatzbedingung: die disjunkten Paare der Vierpunktkreise durch A.
+- **Teil 2 (Dot):**
+  1. Synchronisation der zwei Zusatzklassen entlang von Dreierzyklen, als lokales Lemma statt Klassifikation.
+  2. (E) nicht überall, sondern nur für ein Dreieck, oder genug ergänzbare Paare, damit ein Extremalgraphensatz ein Dreieck erzwingt.
+  3. Für q = 11 und 13 ein gemeinsames Moment über die Vierpunktkreise durch A.
+- **Einordnung:** Punkt 2 ist der vielversprechendste Hebel. S5 braucht kein (E) für jede Fastebene, sondern nur **ein** ergänzbares Dreieck im hypothetischen Code. Das ist ein Kandidat für den nächsten Fable-Moonshot.
