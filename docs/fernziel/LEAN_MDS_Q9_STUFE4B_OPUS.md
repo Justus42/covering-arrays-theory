@@ -235,7 +235,7 @@ Für künftige Pakete ist deshalb die heutige Zahl der bessere Maßstab: rund 2,
 
 ```text
 branch: claude/loving-cannon-hemzdz (combinatorics-lean und covering-arrays-theory)
-commit: combinatorics-lean 6a42ab2 (PR #13); covering-arrays-theory 187e471 (Exporter k6b, MANIFEST k6a) + Bericht-Commit
+commit: combinatorics-lean 6a42ab2 (PR #13); covering-arrays-theory 187e471 (Exporter k6b, MANIFEST k6a) + Bericht-Commit (PR #662)
 target: mds-q9 Stufe 4 Teil 2: no_code_eleven_t6_of_B5 (K6 unter B5), equiv_t4_6_of_B5 (K6.2), radius_t5_6_of_B5 (Zählschritt)
 live_record: kein Palomar-Eintrag (nichts eingereicht)
 run_log_last3: (unverändert, Auftrag) 2026-12-22 P11-RANGROUTE | 2026-12-22 LEAN-MDS-Q9-K6.1 | 2026-12-22 P11-NEUER-HEBEL
