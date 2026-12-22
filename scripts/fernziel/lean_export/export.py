@@ -4,6 +4,7 @@
 Building plan: docs/fernziel/LEAN_MDS_Q9_BAUPLAN_OPUS.md §6.2. Usage:
 
     python3 export.py k4          # writes out/k4.json and out/MANIFEST.json
+    python3 export.py k5          # writes out/k5.json and out/MANIFEST.json
 
 Step k4 (no (11, 9^4, 8)_9 code, chain of Nr. 317, under the classification of 7-MOLS(9)):
 
@@ -23,11 +24,15 @@ Step k4 (no (11, 9^4, 8)_9 code, chain of Nr. 317, under the classification of 7
   list `reps[0] ++ cands[0]` of its image's first 9 coordinates. Found with nauty (pynauty);
   any isomorphism will do, the Lean kernel checks it.
 
+Step k5 (no (11, 9^5, 7)_9 code, chain MDS_Q9_REST_OPUS.md, under the classification of
+6-MOLS(9)): see `k5` below.
+
 Every number in the output is checked again here (agreements, colors, iso); the Lean kernel
 checks them independently. Deterministic: same input, same bytes.
 """
 import gzip
 import hashlib
+import itertools
 import json
 import sys
 from pathlib import Path
@@ -200,8 +205,210 @@ def k4():
     }
 
 
+# ---------------------------------------------------------------- step k5
+
+def bkey(e):
+    """Order of the candidate lists: bucket e % 81 (the leaf test of the Lean checker), then e."""
+    return (e % 81, e)
+
+
+def cand_list(X, s):
+    return sorted((enc(c) for c in candidates(X, s)), key=bkey)
+
+
+def dec(e, n):
+    return tuple(e // 9 ** j % 9 for j in range(n))
+
+
+def popcount(x):
+    return bin(x).count("1")
+
+
+def ec_search(W, n, k, admissible):
+    """Exact-cover search over the vertex words W (numbers, length n), as checked by `ecRun`
+    (MdsQ9/Chain/Cover.lean): patterns of k columns; a state (S, A) with A = 0 whose S hits
+    every admissible pattern is a solution, every other state gets a record (P, us): an
+    admissible pattern P that S misses, with the minimum number of available hitters, and the
+    list us of all available vertices hitting P. Returns records (depth first, children in
+    order), the solutions and the number of nodes."""
+    N = len(W)
+    words = [dec(e, n) for e in W]
+    M = [[sum(1 << i for i, c in enumerate(words) if c[j] == v) for v in range(9)]
+         for j in range(n)]
+    Ts = list(itertools.combinations(range(n), k))
+    pats = [tuple(zip(T, vals)) for T in Ts for vals in itertools.product(range(9), repeat=k)]
+    pats = [P for P in pats if admissible(P)]
+    full = (1 << N) - 1
+
+    def H(P):
+        m = full
+        for j, v in P:
+            m &= M[j][v]
+        return m
+
+    HP = [H(P) for P in pats]
+    conf = []
+    for u in range(N):
+        m = 0
+        for T in Ts:
+            m |= H(tuple((j, words[u][j]) for j in T))
+        conf.append(m)
+    records, sols, nodes = [], [], [0]
+
+    def rec(S, A):
+        nodes[0] += 1
+        best = None
+        for P, h in zip(pats, HP):
+            if S & h:
+                continue
+            c = popcount(A & h)
+            if best is None or c < best[0]:
+                best = (c, P, h)
+                if c <= 1:
+                    break
+        if best is None:
+            assert A == 0
+            sols.append(S)
+            return
+        _, P, h = best
+        us = [u for u in range(N) if (A & h) >> u & 1]
+        records.append([[list(p) for p in P], us])
+        for u in us:
+            rec(S | 1 << u, A ^ (A & conf[u]))
+
+    sys.setrecursionlimit(100000)
+    rec(0, full)
+    return {"records": records, "sols": sols, "nodes": nodes[0],
+            "masks": M, "Ts": [list(T) for T in Ts]}
+
+
+def sim_ec(W, n, ec, admissible_lean, sols):
+    """Independent re-run of the certificate with the semantics of `ecRun`."""
+    N = len(W)
+    words = [dec(e, n) for e in W]
+
+    def hits(u, P):
+        return all(words[u][j] == v for j, v in P)
+
+    def conf(u, v):
+        return any(all(words[u][j] == words[v][j] for j in T) for T in ec["Ts"])
+
+    cs = list(ec["records"])
+    st = [(0, (1 << N) - 1)]
+    pos = 0
+    steps = 0
+    while st:
+        S, A = st.pop(0)
+        steps += 1
+        if A == 0 and S in sols:
+            continue
+        P, us = cs[pos]
+        pos += 1
+        assert admissible_lean(P)
+        HPset = {u for u in range(N) if hits(u, P)}
+        assert not any(S >> u & 1 for u in HPset)
+        assert sorted(u for u in HPset if A >> u & 1) == sorted(us)
+        st = [(S | 1 << u, A & ~sum(1 << v for v in range(N) if conf(u, v))) for u in us] + st
+    assert pos == len(cs)
+    return steps
+
+
+def layer_ec(W, n, k):
+    """Layers of the vertex set W: exact covers of all k-patterns, the 8 solutions partition W."""
+    ec = ec_search(W, n, k, lambda P: True)
+    assert len(ec["sols"]) == 8, len(ec["sols"])
+    N = len(W)
+    assert sum(ec["sols"]) == (1 << N) - 1 and all(popcount(m) == N // 8 for m in ec["sols"])
+    colors = [next(i + 1 for i, m in enumerate(ec["sols"]) if m >> v & 1) for v in range(N)]
+    return ec, colors
+
+
+def iso_to(D, Yg):
+    sigma, pi = iso(D, Yg)
+    n = len(D[0])
+    prefix = {y[:n - 1]: i for i, y in enumerate(Yg)}
+    index = [prefix[tuple(pi[j][d[sigma[j]]] for j in range(n))[:n - 1]] for d in D]
+    for d, i in zip(D, index):
+        assert tuple(pi[j][d[sigma[j]]] for j in range(n)) == Yg[i]
+    assert sorted(index) == list(range(len(Yg)))
+    return {"sigma": sigma, "pi": pi, "index": index}
+
+
+def k5():
+    cl = classes()
+    rep_ids = [f"n08k2-{i:02d}" for i in range(1, 16)]
+    reps, shas, cands = [], [], []
+    for cid in rep_ids:
+        X, sha = words(cid, cl)
+        reps.append(sorted(X, key=enc))
+        shas.append(sha)
+        cands.append(cand_list(X, 2))
+    counts = [len(c) for c in cands]
+    assert counts == [0, 1296, 0, 1080, 432, 192, 324, 0, 408, 0, 270, 384, 384, 84, 192], counts
+    trip8 = list(itertools.combinations(range(8), 3))
+
+    def not_hit_by(X):
+        hit = {tuple((j, x[j]) for j in T) for x in X for T in trip8}
+        return lambda P: P not in hit
+
+    def lean_ok(X):
+        def ok(P):
+            P = [tuple(p) for p in P]
+            return (len(P) == 3 and len({j for j, _ in P}) == 3 and all(j < 8 and v < 9 for j, v in P)
+                    and not any(all(x[j] == v for j, v in P) for x in X))
+        return ok
+
+    # n08k2-04 (dual Hall): one pattern hit neither by X nor by a candidate
+    X3 = reps[3]
+    ok3 = not_hit_by(X3)
+    W3 = [dec(e, 8) for e in cands[3]]
+    dead = next(tuple(zip(T, v)) for T in trip8 for v in itertools.product(range(9), repeat=3)
+                if ok3(tuple(zip(T, v))) and not any(all(w[j] == x for j, x in zip(T, v)) for w in W3))
+    dual = {"species": 3, "pattern": [list(p) for p in dead]}
+    # n08k2-02 (desarguesian): the union of the layers 1..8
+    X1 = reps[1]
+    un = ec_search(cands[1], 8, 3, not_hit_by(X1))
+    assert len(un["sols"]) == 2 and all(popcount(m) == 648 for m in un["sols"]), un["nodes"]
+    sim_ec(cands[1], 8, un, lean_ok(X1), un["sols"])
+    D3, sha3 = words("n09k3-01", cl)
+    D3 = sorted(D3, key=enc)
+    sols51 = []
+    for m in un["sols"]:
+        U = [e for i, e in enumerate(cands[1]) if m >> i & 1]
+        ec, colors = layer_ec(U, 8, 2)
+        sim_ec(U, 8, ec, lambda P: len(P) == 2 and P[0][0] < P[1][0] < 8 and all(v < 9 for _, v in P),
+               ec["sols"])
+        Yg = [x + (0,) for x in X1] + [dec(e, 8) + (c,) for e, c in zip(U, colors)]
+        sols51.append({"mask": m, "words": U, "records": ec["records"], "layers": ec["sols"],
+                       "colors": colors, "nodes": ec["nodes"], "iso": iso_to(D3, Yg)})
+    # K5.2: the candidates of n09k3-01 and their layers
+    C3 = cand_list(D3, 3)
+    assert len(C3) == 5832
+    ec, colors = layer_ec(C3, 9, 3)
+    D4, sha4 = words("n10k4-01", cl)
+    D4 = sorted(D4, key=lambda d: enc(d) % 6561)
+    assert [enc(d) % 6561 for d in D4] == list(range(6561))
+    Yg = [x + (0,) for x in D3] + [dec(e, 9) + (c,) for e, c in zip(C3, colors)]
+    k52 = {"cands": C3, "records": ec["records"], "layers": ec["sols"], "colors": colors,
+           "nodes": ec["nodes"], "iso": iso_to(D4, Yg)}
+    return {
+        "step": "k5",
+        "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
+                    "candidate lists ordered by (e % 81, e)",
+        "reps": [{"id": cid, "sha256_words": sha, "words": [enc(x) for x in X]}
+                 for cid, sha, X in zip(rep_ids, shas, reps)],
+        "cands": cands,
+        "dualhall": dual,
+        "desarg": {"species": 1, "records": un["records"], "sols": un["sols"], "nodes": un["nodes"],
+                   "split": sols51},
+        "t3": {"id": "n09k3-01", "sha256_words": sha3, "words": [enc(d) for d in D3]},
+        "k52": k52,
+        "t4": {"id": "n10k4-01", "sha256_words": sha4, "words": [enc(d) for d in D4]},
+    }
+
+
 def main(argv):
-    steps = {"k4": k4}
+    steps = {"k4": k4, "k5": k5}
     if len(argv) != 1 or argv[0] not in steps:
         print(f"usage: export.py {{{','.join(steps)}}}")
         return 2
