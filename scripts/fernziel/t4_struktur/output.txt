@@ -1,0 +1,102 @@
+## ./run_all.sh
+T1 q=3: |C| = q^4, je zwei Woerter <= 3 Uebereinstimmungen          OK
+T1 Satz 1: Paarbuendel sind Klassen der Groesse q (alle e)          OK
+T1 Genau-eins-Regel (folgt aus Satz 1 und Abstand)                  OK
+T1 Satz 2a: 0 oder 2 Tangenten je einfach treffendem Buendel       hist={0: 180, 2: 180} OK
+T1 Satz 2b: Horozykel-Regel 0/2                                    hist={2: 120, 0: 120} OK
+T1 Satz 2c: Parallelpaarung (Pol einer Sekante)                     OK
+T2 q=3 Kreis 0: Semibiplan 0/2 beidseitig, Seiten                  Komp=[4, 4] OK
+T2 q=3 Kreis 12: Semibiplan 0/2 beidseitig, Seiten                 Komp=[4, 4] OK
+T2 q=3 Kreis 14: Semibiplan 0/2 beidseitig, Seiten                 Komp=[4, 4] OK
+T2 q=3 Satz 2c: Parallelpaarung in abgeleiteten Ebenen              OK
+T2 q=5 Kreis 0: Semibiplan 0/2 beidseitig, Seiten                  Komp=[12, 12] OK
+T2 q=5 Kreis 28: Semibiplan 0/2 beidseitig, Seiten                 Komp=[12, 12] OK
+T2 q=5 Kreis 63: Semibiplan 0/2 beidseitig, Seiten                 Komp=[12, 12] OK
+T2 q=5 Satz 2c: Parallelpaarung in abgeleiteten Ebenen              OK
+T2 q=7 Kreis 0: Semibiplan 0/2 beidseitig, Seiten                  Komp=[24, 24] OK
+T2 q=7 Kreis 52: Semibiplan 0/2 beidseitig, Seiten                 Komp=[24, 24] OK
+T2 q=7 Kreis 172: Semibiplan 0/2 beidseitig, Seiten                Komp=[24, 24] OK
+T2 q=7 Satz 2c: Parallelpaarung in abgeleiteten Ebenen              OK
+T2 q=11 Kreis 0: Semibiplan 0/2 beidseitig, Seiten                 Komp=[60, 60] OK
+T2 q=11 Kreis 124: Semibiplan 0/2 beidseitig, Seiten               Komp=[60, 60] OK
+T2 q=11 Kreis 666: Semibiplan 0/2 beidseitig, Seiten               Komp=[60, 60] OK
+T2 q=11 Satz 2c: Parallelpaarung in abgeleiteten Ebenen             OK
+T2 q=13 Kreis 0: Semibiplan 0/2 beidseitig, Seiten                 Komp=[84, 84] OK
+T2 q=13 Kreis 172: Semibiplan 0/2 beidseitig, Seiten               Komp=[84, 84] OK
+T2 q=13 Kreis 1099: Semibiplan 0/2 beidseitig, Seiten              Komp=[84, 84] OK
+T2 q=13 Satz 2c: Parallelpaarung in abgeleiteten Ebenen             OK
+T3 q=5 harmonisch: Restgroessen [0, 5], C(q,2) mod 3 = 1           verletzt e = C(q,2) mod 3 bei e in [0, 5] OK
+T3 q=7 harmonisch: Restgroessen [0, 7], C(q,2) mod 3 = 0           verletzt e = C(q,2) mod 3 bei e in [7] OK
+T3 q=9 harmonisch: Restgroessen [0, 9], C(q,2) mod 3 = 0           mod 3 erfuellt OK
+T3 q=11 harmonisch: Restgroessen [0, 11], C(q,2) mod 3 = 1         verletzt e = C(q,2) mod 3 bei e in [0, 11] OK
+T3 q=13 harmonisch: Restgroessen [0, 13], C(q,2) mod 3 = 0         verletzt e = C(q,2) mod 3 bei e in [13] OK
+T4 HL(3), q mod 4 = 3: Verstoesse B/H/P2/D = 0/0/0/0               max. disjunkt 1 OK
+T4 HL(5), q mod 4 = 1: Verstoesse B/H/P2/D = 0/60/60/0             max. disjunkt 3 OK
+T4 HL(7), q mod 4 = 3: Verstoesse B/H/P2/D = 0/0/0/252             max. disjunkt 5 OK
+T4 HL(11), q mod 4 = 3: Verstoesse B/H/P2/D = 0/0/0/13200          max. disjunkt 5 OK
+T4 HL(13), q mod 4 = 1: Verstoesse B/H/P2/D = 0/3276/3276/39312    max. disjunkt 5 OK
+T4 HL(17), q mod 4 = 1: Verstoesse B/H/P2/D = 0/9792/9792/225216   max. disjunkt 5 OK
+T4 HL(19), q mod 4 = 3: Verstoesse B/H/P2/D = 0/0/0/492480         max. disjunkt 5 OK
+T5 q=4 miquelsch: Beruehrkreise verschiedener Punkte, genau 1       OK
+ALLE OK
+
+## ./run_all.sh sat
+MP q=3 p2=1 d=1 sym=1 solver=cadical195 vars=840 clauses=4348 status=SAT conflicts=0 cpu=0.0s zeuge_geprueft=True
+MP q=5 p2=0 d=1 sym=1 solver=cadical195 vars=8400 clauses=100068 status=UNSAT conflicts=12026 cpu=0.6s
+MP q=5 p2=1 d=1 sym=1 solver=cadical195 vars=89040 clauses=335268 status=UNSAT conflicts=955 cpu=0.5s
+MP q=5 p2=0 d=1 sym=1 solver=glucose4 vars=8400 clauses=100068 status=UNSAT conflicts=10807 cpu=0.2s
+MP q=5 p2=1 d=1 sym=1 solver=glucose4 vars=89040 clauses=335268 status=UNSAT conflicts=539 cpu=0.2s
+MP+ q=3 d=0 dmax=3 solver=cadical195 vars=90 clauses=314 status=SAT conflicts=0 cpu=0.0s zeuge_geprueft=True verdoppelt_B/H/P2/D=0/0/0/0
+MP+ q=5 d=0 dmax=3 solver=cadical195 vars=2100 clauses=14334 status=UNSAT conflicts=233 cpu=0.0s
+MP+ q=7 d=0 dmax=3 solver=cadical195 vars=15876 clauses=187620 status=SAT conflicts=10802 cpu=0.7s zeuge_geprueft=True verdoppelt_B/H/P2/D=0/0/0/252
+MP+ q=7 d=1 dmax=3 solver=cadical195 vars=32886 clauses=255660 status=UNSAT conflicts=335767 cpu=14.4s
+MP+ q=7 d=1 dmax=4 solver=cadical195 vars=32886 clauses=242052 status=UNSAT conflicts=318245 cpu=12.7s
+GRP q=5 G=2 cyc=0 vars=2730 clauses=5697 status=UNSAT conflicts=191 cpu=0.0s
+GRP q=7 G=3 cyc=0 vars=17388 clauses=43388 status=SAT conflicts=1227 cpu=0.0s zeuge_geprueft=True
+GRP q=9 G=2x2 cyc=1 vars=63540 clauses=182480 status=UNSAT conflicts=51594 cpu=8.2s
+GRP q=9 G=4 cyc=1 vars=63540 clauses=182480 status=UNSAT conflicts=55140 cpu=7.2s
+BIN q=5 vars=1379 clauses=3717 status=UNSAT conflicts=2047 cpu=0.0s
+BIN q=9 vars=20405 clauses=49335 status=SAT conflicts=1207 cpu=0.1s zeuge_geprueft=True tripel=86 paargrade={2: 6, 4: 27, 6: 19, 8: 3}
+skel q=7 sym=4 case=0 add=- vars=11928 clauses=108480 (+0) status=UNSAT conflicts=1778 cpu=0.1s
+skel q=7 sym=4 case=0 add=def vars=11928 clauses=219360 (+110880) status=UNSAT conflicts=1735 cpu=0.2s
+skel q=7 sym=4 case=0 add=pol vars=12768 clauses=204744 (+96264) status=UNSAT conflicts=1468 cpu=0.2s
+skel q=7 sym=4 case=0 add=pol,trans vars=16408 clauses=302184 (+193704) status=UNSAT conflicts=1535 cpu=0.3s
+skel q=7 sym=4 case=1 add=- vars=11928 clauses=130320 (+0) status=UNSAT conflicts=1272 cpu=0.1s
+skel q=7 sym=4 case=1 add=def vars=11928 clauses=241200 (+110880) status=UNSAT conflicts=1280 cpu=0.3s
+skel q=7 sym=4 case=1 add=pol vars=12768 clauses=226584 (+96264) status=UNSAT conflicts=1326 cpu=0.3s
+skel q=7 sym=4 case=1 add=pol,trans vars=16408 clauses=324024 (+193704) status=UNSAT conflicts=1900 cpu=0.5s
+skel q=5 sym=1 case=0 add=pol,trans vars=1590 clauses=15924 (+8400) status=UNSAT conflicts=50 cpu=0.0s
+skel q=3 sym=1 case=0 add=pol,trans vars=44 clauses=184 (+48) status=SAT conflicts=0 cpu=0.0s
+
+## ./run_all.sh cert
+MP q=5 p2=0 d=1 sym=1 solver=glucose4 vars=8400 clauses=100068 status=UNSAT conflicts=10807 cpu=0.3s
+s VERIFIED
+cnf_sha256 mp5_bh 3eff0838da3bcd6f09ce9d46f1371591c5b2fb150c98e2630bbaa1f22778c5ed
+MP q=5 p2=1 d=1 sym=1 solver=glucose4 vars=89040 clauses=335268 status=UNSAT conflicts=539 cpu=0.2s
+s VERIFIED
+cnf_sha256 mp5_bhp2 0f4a5605d9f3ea6a369d2f843a991a60d63889bc177943c8ce60474e3ddf4ba6
+MP+ q=5 d=0 dmax=3 solver=glucose4 vars=2100 clauses=14334 status=UNSAT conflicts=243 cpu=0.0s
+s VERIFIED
+cnf_sha256 plus5 b3096587950cd484a61a777dc17c5533c2c49fa4de0da012924798c3fb3710b9
+MP+ q=7 d=1 dmax=3 solver=glucose4 vars=32886 clauses=255660 status=UNSAT conflicts=122501 cpu=3.7s
+s VERIFIED
+cnf_sha256 plus7_d 0a163b95bd218706951de1b23b756ef256c8f601ae8b7dfbede6166263d4c6d2
+
+## NOSYM=1 ./run_all.sh cert (Zusatzlauf, 22.12.2026)
+MP q=5 p2=0 d=1 sym=0 solver=glucose4 vars=8400 clauses=100044 status=UNSAT conflicts=1272600 cpu=56.1s
+s VERIFIED    (drat-trim, 51.2 s; DRUP 302441838 Bytes, nicht abgelegt)
+cnf_sha256 mp5_bh_nosym 47f038c53792cfc739358b3977c7a4e124f441e13aea2158a6838a100aede889
+
+## Laeufe ohne Befund (22.12.2026; ./run_all.sh lang und Einzelaufrufe)
+MP q=7 p2=1 d=1 sym=1 solver=cadical195: Zeitlimit 3000 s, kein Ergebnis
+MP q=7 p2=0 d=1 sym=1 solver=cadical195: Zeitlimit 3000 s, kein Ergebnis
+MP q=7 p2=1 d=0 sym=1 (ohne D; durch HL(7) erfuellbar): nach 600 s abgebrochen, kein Ergebnis
+MP q=9 p2=0 d=0 sym=1: nach rund 20 min abgebrochen, kein Ergebnis
+MP+ q=9 d=0 vars=71280 clauses=1295180 status=UNKNOWN conflicts=3000006 cpu=281.1s
+MP+ q=11 d=0 (durch HL(11) erfuellbar): Zeitlimit 300 s, kein Ergebnis
+MP+ q=9 d=1: Zeitlimit 900 s, kein Ergebnis
+MP+ q=11 d=1: Zeitlimit 900 s, kein Ergebnis
+GRP q=9 G=4 vars=65340 clauses=185690 status=UNKNOWN conflicts=3000002 cpu=118.6s
+GRP q=9 G=2x2 vars=65340 clauses=185690 status=UNKNOWN conflicts=3000001 cpu=115.1s
+GRP q=11 G=5 (durch HL(11) erfuellbar) vars=184470 clauses=584388 status=UNKNOWN conflicts=3000002 cpu=159.7s
+BIN q=13 vars=116375 clauses=267225 status=UNKNOWN conflicts=8000000 cpu=884.7s

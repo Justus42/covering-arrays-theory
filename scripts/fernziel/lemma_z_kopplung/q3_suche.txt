@@ -1,0 +1,20 @@
+Seed 186, 16 Laeufe je 1500000 Schritte: 267 Paare (N, n0) blockierender Mengen, Gegenbeispiele 0
+  N=35: kleinstes 9N - n0 = 313 (n0 = 2), Schlupf 16, groesstes erlaubtes n0 = 18
+  N=36: kleinstes 9N - n0 = 322 (n0 = 2), Schlupf 25, groesstes erlaubtes n0 = 27
+  N=37: kleinstes 9N - n0 = 326 (n0 = 7), Schlupf 29, groesstes erlaubtes n0 = 36
+  N=38: kleinstes 9N - n0 = 332 (n0 = 10), Schlupf 35, groesstes erlaubtes n0 = 45
+  N=39: kleinstes 9N - n0 = 338 (n0 = 13), Schlupf 41, groesstes erlaubtes n0 = 54
+  N=40: kleinstes 9N - n0 = 346 (n0 = 14), Schlupf 49, groesstes erlaubtes n0 = 63
+  N=41: kleinstes 9N - n0 = 327 (n0 = 42), Schlupf 30, groesstes erlaubtes n0 = 72
+  N=42: kleinstes 9N - n0 = 337 (n0 = 41), Schlupf 40, groesstes erlaubtes n0 = 81
+  N=43: kleinstes 9N - n0 = 347 (n0 = 40), Schlupf 50, groesstes erlaubtes n0 = 90
+  N=44: kleinstes 9N - n0 = 357 (n0 = 39), Schlupf 60, groesstes erlaubtes n0 = 99
+  N=45: kleinstes 9N - n0 = 367 (n0 = 38), Schlupf 70, groesstes erlaubtes n0 = 108
+  N=46: kleinstes 9N - n0 = 379 (n0 = 35), Schlupf 82, groesstes erlaubtes n0 = 117
+  N=47: kleinstes 9N - n0 = 389 (n0 = 34), Schlupf 92, groesstes erlaubtes n0 = 126
+  N=48: kleinstes 9N - n0 = 405 (n0 = 27), Schlupf 108, groesstes erlaubtes n0 = 135
+  N=49: kleinstes 9N - n0 = 415 (n0 = 26), Schlupf 118, groesstes erlaubtes n0 = 144
+  N=50: kleinstes 9N - n0 = 425 (n0 = 25), Schlupf 128, groesstes erlaubtes n0 = 153
+  N=51: kleinstes 9N - n0 = 435 (n0 = 24), Schlupf 138, groesstes erlaubtes n0 = 162
+  N=52: kleinstes 9N - n0 = 462 (n0 = 6), Schlupf 165, groesstes erlaubtes n0 = 171
+  N=53: kleinstes 9N - n0 = 473 (n0 = 4), Schlupf 176, groesstes erlaubtes n0 = 180

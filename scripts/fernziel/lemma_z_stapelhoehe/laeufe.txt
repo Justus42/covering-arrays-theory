@@ -1,0 +1,113 @@
+q3-A2-s1 3 --stack 1 --nabe --T 2 --mbound
+q3-A2-s2 3 --stack 2 --nabe --T 2 --mbound
+q3-A2-s3 3 --stack 3 --nabe --T 2 --mbound
+q3-A2-ball 3 --ball --T 2 --mbound
+q3-A3-s1 3 --stack 1 --nabe --T 3
+q3-A3-s2 3 --stack 2 --nabe --T 3
+q3-A3-s3 3 --stack 3 --nabe --T 3
+q3-A3-ball 3 --ball --T 3
+q3-Ainf-s1 3 --stack 1 --nabe
+q3-Ainf-s2 3 --stack 2 --nabe
+q3-Ainf-s3 3 --stack 3 --nabe
+q3-Ainf-ball 3 --ball
+q5-A2-s1 5 --stack 1 --nabe --T 2 --mbound
+q5-A2-s2 5 --stack 2 --nabe --T 2 --mbound
+q5-A2-s3 5 --stack 3 --nabe --T 2 --mbound
+q5-A2-s4 5 --stack 4 --nabe --T 2 --mbound
+q5-A2-s5 5 --stack 5 --nabe --T 2 --mbound
+q5-A2-ball 5 --ball --T 2 --mbound
+q5-A3-s1 5 --stack 1 --nabe --T 3
+q5-A3-s2 5 --stack 2 --nabe --T 3
+q5-A3-s3 5 --stack 3 --nabe --T 3
+q5-A3-s4 5 --stack 4 --nabe --T 3
+q5-A3-s5 5 --stack 5 --nabe --T 3
+q5-A3-ball 5 --ball --T 3
+q5-Ainf-s1 5 --stack 1 --nabe
+q5-Ainf-s2 5 --stack 2 --nabe
+q5-Ainf-s3 5 --stack 3 --nabe
+q5-Ainf-s4 5 --stack 4 --nabe
+q5-Ainf-s5 5 --stack 5 --nabe
+q5-Ainf-ball 5 --ball
+q5-B2-s1 5 --stack 1 --nabe --T 2 --mbound --heavy 2
+q5-B2-s2 5 --stack 2 --nabe --T 2 --mbound --heavy 2
+q5-B2-s3 5 --stack 3 --nabe --T 2 --mbound --heavy 2
+q5-B2-s4 5 --stack 4 --nabe --T 2 --mbound --heavy 2
+q5-B2-s5 5 --stack 5 --nabe --T 2 --mbound --heavy 2
+q5-B2-ball 5 --ball --T 2 --mbound --heavy 2
+q5-B3-s1 5 --stack 1 --nabe --T 3 --heavy 2
+q5-B3-s2 5 --stack 2 --nabe --T 3 --heavy 2
+q5-B3-s3 5 --stack 3 --nabe --T 3 --heavy 2
+q5-B3-s4 5 --stack 4 --nabe --T 3 --heavy 2
+q5-B3-s5 5 --stack 5 --nabe --T 3 --heavy 2
+q5-B3-ball 5 --ball --T 3 --heavy 2
+q5-AB2-s1 5 --stack 1 --nabe --T 2 --mbound --heavy 2,3
+q5-AB2-s2 5 --stack 2 --nabe --T 2 --mbound --heavy 2,3
+q5-AB2-s3 5 --stack 3 --nabe --T 2 --mbound --heavy 2,3
+q5-AB2-s4 5 --stack 4 --nabe --T 2 --mbound --heavy 2,3
+q5-AB2-s5 5 --stack 5 --nabe --T 2 --mbound --heavy 2,3
+q5-AB2-ball 5 --ball --T 2 --mbound --heavy 2,3
+q7-A2-s1 7 --stack 1 --nabe --T 2 --mbound
+q7-A3-s1 7 --stack 1 --nabe --T 3
+q7-A3-s2 7 --stack 2 --nabe --T 3
+q7-A3-s3 7 --stack 3 --nabe --T 3
+q7-A3-s4 7 --stack 4 --nabe --T 3
+q7-A3-s5 7 --stack 5 --nabe --T 3
+q7-A3-s6 7 --stack 6 --nabe --T 3
+q7-A3-s7 7 --stack 7 --nabe --T 3
+q7-A3-ball 7 --ball --T 3
+q7-Ainf-s1 7 --stack 1 --nabe
+q7-Ainf-s2 7 --stack 2 --nabe
+q7-Ainf-s3 7 --stack 3 --nabe
+q7-Ainf-s4 7 --stack 4 --nabe
+q7-Ainf-s5 7 --stack 5 --nabe
+q7-Ainf-s6 7 --stack 6 --nabe
+q7-Ainf-s7 7 --stack 7 --nabe
+q7-Ainf-ball 7 --ball
+q7-B2-s1 7 --stack 1 --nabe --T 2 --mbound --heavy 3
+q7-B2-s2 7 --stack 2 --nabe --T 2 --mbound --heavy 3
+q7-B2-s3 7 --stack 3 --nabe --T 2 --mbound --heavy 3
+q7-B2-s4 7 --stack 4 --nabe --T 2 --mbound --heavy 3
+q7-B2-s5 7 --stack 5 --nabe --T 2 --mbound --heavy 3
+q7-B2-s6 7 --stack 6 --nabe --T 2 --mbound --heavy 3
+q7-B2-s7 7 --stack 7 --nabe --T 2 --mbound --heavy 3
+q7-B2-ball 7 --ball --T 2 --mbound --heavy 3
+q7-B3-s1 7 --stack 1 --nabe --T 3 --heavy 3
+q7-B3-s2 7 --stack 2 --nabe --T 3 --heavy 3
+q7-B3-s3 7 --stack 3 --nabe --T 3 --heavy 3
+q7-B3-s4 7 --stack 4 --nabe --T 3 --heavy 3
+q7-B3-s5 7 --stack 5 --nabe --T 3 --heavy 3
+q7-B3-s6 7 --stack 6 --nabe --T 3 --heavy 3
+q7-B3-s7 7 --stack 7 --nabe --T 3 --heavy 3
+q7-B3-ball 7 --ball --T 3 --heavy 3
+q7-AB2-s1 7 --stack 1 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s2 7 --stack 2 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s3 7 --stack 3 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s4 7 --stack 4 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s5 7 --stack 5 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s6 7 --stack 6 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-s7 7 --stack 7 --nabe --T 2 --mbound --heavy 3,4
+q7-AB2-ball 7 --ball --T 2 --mbound --heavy 3,4
+q3-R4A2-leer 3 --stack 0 --T 2 --mbound --radius 4 --closure
+q3-R4A2-s1 3 --stack 1 --T 2 --mbound --radius 4 --closure
+q3-R4A2-s2 3 --stack 2 --T 2 --mbound --radius 4 --closure
+q3-R4A2-s3 3 --stack 3 --T 2 --mbound --radius 4 --closure
+q3-R4A2n-s1 3 --stack 1 --nabe --T 2 --mbound --radius 4 --closure
+q3-R4A2n-s2 3 --stack 2 --nabe --T 2 --mbound --radius 4 --closure
+q3-R4A2n-s3 3 --stack 3 --nabe --T 2 --mbound --radius 4 --closure
+q3-R4A2-ball 3 --ball --T 2 --mbound --radius 4 --closure
+q3-R4A3-leer 3 --stack 0 --T 3 --radius 4 --closure
+q3-R4A3-s1 3 --stack 1 --T 3 --radius 4 --closure
+q3-R4A3-s2 3 --stack 2 --T 3 --radius 4 --closure
+q3-R4A3-s3 3 --stack 3 --T 3 --radius 4 --closure
+q3-R4A3n-s1 3 --stack 1 --nabe --T 3 --radius 4 --closure
+q3-R4A3n-s2 3 --stack 2 --nabe --T 3 --radius 4 --closure
+q3-R4A3n-s3 3 --stack 3 --nabe --T 3 --radius 4 --closure
+q3-R4A3-ball 3 --ball --T 3 --radius 4 --closure
+q3-R4Ainf-leer 3 --stack 0 --radius 4 --closure
+q3-R4Ainf-s1 3 --stack 1 --radius 4 --closure
+q3-R4Ainf-s2 3 --stack 2 --radius 4 --closure
+q3-R4Ainf-s3 3 --stack 3 --radius 4 --closure
+q3-R4Ainfn-s1 3 --stack 1 --nabe --radius 4 --closure
+q3-R4Ainfn-s2 3 --stack 2 --nabe --radius 4 --closure
+q3-R4Ainfn-s3 3 --stack 3 --nabe --radius 4 --closure
+q3-R4Ainf-ball 3 --ball --radius 4 --closure

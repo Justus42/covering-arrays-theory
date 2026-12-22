@@ -2669,3 +2669,55 @@ Lieferung: [`P11_GEGENLESE_BUENDEL_DOT.md`](P11_GEGENLESE_BUENDEL_DOT.md) (Uploa
   2. Eine gemeinsame Symmetrie über gekoppelte Schnitte erzwingen statt weiterer Klassifikation einzelner Netze.
   3. Stufe 7 mit Translation.
 - **Lage p = 11.** Dieser Abschnitt ist abgeschlossen und gegengelesen. Der Strang ruht bis zu einer neuen Idee (siehe Nachtrag 183).
+
+## Nachtrag 188 – Lemma Z: Würfel koppeln (Fable, PR #657), 22.12.2026
+
+Lieferung: [`LEMMA_Z_KOPPLUNG_FABLE.md`](LEMMA_Z_KOPPLUNG_FABLE.md), Prüfer `scripts/fernziel/lemma_z_kopplung/`. Kurzabnahme.
+
+- **Ergebnis.** Lemma Z bleibt offen. Ziel (a) ist nur in einer Teilklasse erreicht, (b) und (c) nicht. Die Vermutung `2V ≤ (q+1)Jd` ist weder bewiesen noch widerlegt.
+- **Geliefert.** Alles ist C, also nicht gegengelesen.
+  - **(D) Defektidentität:** `(q³+q+6)·d/4 = (q−1)B + n₀ + (X−V) − Y`, dazu (D′) für mehrfach besetzte Geraden. Exakt nachgerechnet an 10 Arrays, allen Teilmengen von `[2]⁴` und 440 Zufallsmengen. Damit wird die Vermutung zu `Y ≤ X − V`.
+  - (FW) und (MU), exakt nachgerechnet.
+  - **(K) Kopplungsungleichung** (nicht nachgerechnet). Sie trennt die Lücke in zwei Zweige: gestapelte Streuner (`Σσ²`) und fette Würfel (`Φ₂`).
+  - **K1:** Aus `X − V + n₀ ≤ K·B` folgt ein fester Abstand. Insbesondere gibt es ihn für `1 ≤ t_w ≤ 2`.
+  - **K2, K3:** Beschränkte Stapelhöhe ohne fette Würfel ergibt ebenfalls einen festen Abstand.
+  - **(RL):** Reiche Geraden gibt es nur mit fetten Würfeln. Das ersetzt (R) aus Nachtrag 186.
+  - Negativbefund: Für `Σ C(t_w, 3)` gibt es keine bindende Identität.
+- **Ohne Befund.** CP-SAT bei `q = 3` lief 1200 s, die Schranken liegen bei 168 und 318, verlangt sind 297. Die Heuristik fand kein Gegenbeispiel.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `check.py` ist bytegleich (8 s), `q3_suche.py 186 1500000 16` ebenfalls (1,6 min).
+
+## Nachtrag 189 – t = 4 strukturell (Fable, PR #658), 22.12.2026
+
+Lieferung: [`T4_STRUKTUR_FABLE.md`](T4_STRUKTUR_FABLE.md), Code `scripts/fernziel/t4_struktur/`. Kurzabnahme.
+
+- **Ergebnis.** Es gibt keinen Ausschluss für eine unendliche Familie.
+  - Der Weg „Die Kopplung erzwingt miquelsche Schichten“ trägt nicht. Für `q ≡ 3 (mod 4)` lassen sich auf Ebene der Berührkreise alle `q + 2` Sichten zugleich miquelsch wählen (Satz 3).
+  - Das harmonische Gegenbeispiel lässt sich auf alle Schichten heben: `HL(q)`, gerechnet für `q = 3, 7, 11, 19`. Es erfüllt B, H und P2. Es scheitert an D (ab `q = 7`) und an der Tripelzählung modulo 3.
+- **Bausteine (C):**
+  - Satz 1: Berührbündel.
+  - Satz 2: Horozykel-Regel und Parallelpaarung.
+  - Paarwort-Gerüst `MP(q)`.
+  - Teil 2: ein binärer Quotient und symmetrische Konferenzmatrizen. Daraus ein Handbeweis, dass `MP⁺(5)` unerfüllbar ist.
+- **Rechnung mit DRAT:** B und H sind bei `q = 5` unerfüllbar. Bei `q = 7` sind B, H, P2 und D unter der Seitenannahme (S) unerfüllbar. Ohne Befund: `q = 7` ohne (S), sowie `q = 9, 11, 13`.
+- **Für die SAT-Kodierung (#644 und der laufende Auftrag `t4-cubes`):** `HL(q)` taugt als Positivkontrolle für Kodierungen mit mehreren Schichten. Pol- und Transitivitätsklauseln bringen bei `q = 7` nichts.
+- **Reproduziert.** `SHA256SUMS` sind in Ordnung. `run_all.sh` meldet „ALLE OK“ (21 s). `run_all.sh cert` lief 19 s: 4 von 4 UNSAT, alle `s VERIFIED` (drat-trim).
+
+## Nachtrag 190 – Lemma Z: Stapelhöhe der Streuner (Opus, PR #659), 22.12.2026
+
+Lieferung: [`LEMMA_Z_STAPELHOEHE_OPUS.md`](LEMMA_Z_STAPELHOEHE_OPUS.md), Code, Zeugen und Zertifikate `scripts/fernziel/lemma_z_stapelhoehe/`. Kurzabnahme.
+
+- **Ergebnis: Radius 3 beschränkt die Stapelhöhe nicht.**
+  - Bei `q = 5, 7` ist in jeder Lesart mit Streunern (A3, A∞, B2, B3, AB2) jedes `k = 1, …, q` lösbar, ebenso die ganze Kugel. Belegt ist das durch 84 Zeugen, unabhängig geprüft.
+  - Grund (Zerfall): Die Würfel der Kugel vom Radius 3 hängen nur über die `t_w`-Schranken zusammen.
+- **Die engste Lesart A2 ist leer.** A2 ist das exakte Grenzprofil mit `t_w ≤ 2`. Grund ist das Zentrumslemma `σ ≤ q + 1 − 2g`. Belegt mit LRAT und zwei Prüfern.
+- **Radius 4.**
+  - Bei `q = 3` ist `τ ≤ 2` (LRAT).
+  - Bei `q = 5` mit freiem `T` ist `k = 5` lösbar.
+  - Bei `q = 5` mit `T = 2` ist der Fall offen.
+- **Einordnung (§7, Überschlag).** Aus `Στ² ≤ K·Στ` und beschränktem `T` folgt `d/Q ≥ 4 + c(K,T) − 100/q`. Das passt zu K2 und K3 aus Nachtrag 188.
+- **Reproduziert.** `run_all.sh` vollständig mit `JOBS=2` (24 min, CaDiCaL, drat-trim und lrat-trim zu den festen Commits): „output.txt bytegleich“. Die vom Lauf überschriebenen Zertifikate und `zeiten.txt` habe ich danach auf den Stand des Repos zurückgesetzt.
+- **Lage Lemma Z.**
+  - Die beiden Zweige sind jetzt scharf benannt: Stapelhöhe der Streuner und fette Würfel.
+  - Ein fester Abstand folgt, wenn beide beschränkt sind (K2 und K3 aus Nachtrag 188, §7 aus Nachtrag 190).
+  - Lokal im Radius 3 ist die Stapelhöhe nicht beschränkt.
+  - Der nächste kleinste Test ist Radius 4 bei `q = 5` mit `T = 2`.
