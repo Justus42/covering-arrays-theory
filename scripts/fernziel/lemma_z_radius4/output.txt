@@ -1,0 +1,92 @@
+== Fallzerlegung des Stapelwuerfels {0,1,2} (q = 5, T = 2)
+g=2: Rohbelegungen 76032, Bahnen Methode A 5, Methode B 5, Bahngroessen [6912, 13824, 13824, 13824, 27648]
+g=3: Rohbelegungen 0, Bahnen Methode A 0, Methode B 0, Bahngroessen []
+g2-00 000 111 122 213 331 444
+g2-01 000 112 121 213 331 444
+g2-02 000 112 123 214 331 441
+g2-03 000 121 132 211 313 444
+g2-04 000 121 132 213 314 441
+== Laeufe (laeufe.txt, sortiert nach Lauf-ID): Gate 0 (g3-*, g5-*) und Hauptlaeufe (r4q5-*)
+g3-A2-s0 | 3 --stack 0 --T 2 --mbound --heavy 2 --closure | vars 3896 klauseln 15556 sha256(cnf) 1768c4b26423174c603bf1351c1037492c6498486294238f0381e8bb0a07968c | SAT | Modell erfuellt CNF: ja | zeugen/g3-A2-s0.txt 27 Zeilen sha256 b9dc3402e58ea241e102843c9305ace2def4c76becdc10af2d6f11ed081b9c3b | pruefe_zeuge: Abschluss: lateinisch 18, Grenzprofil 32; q=3 Zeilen=27 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=0; ZEUGE OK
+g3-A2-s1 | 3 --stack 1 --T 2 --mbound --heavy 2 --closure | vars 3896 klauseln 15560 sha256(cnf) a9f4cfc46dbdf2aa9973ff190b876badf221b5de16c901012204e2d85556aed1 | UNSAT | LRAT 20509 B sha256 cde7abb8bed4cc37e667708a156e592ed64a5519e44a50f088e10c191252e9ed | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g3-A2-s1.lrat.gz
+g3-A3-s2 | 3 --stack 2 --T 3 --heavy 2 --closure | vars 4106 klauseln 15924 sha256(cnf) 89a4b22cc8a600ea9f5312a683e3402803551fb02c8c235179187016d27c2cc4 | SAT | Modell erfuellt CNF: ja | zeugen/g3-A3-s2.txt 30 Zeilen sha256 45891a21e8f121232af37deacb6153ee5d08ab5569a661d3ad58f7d84b35c45c | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 48; q=3 Zeilen=30 max_t_w(Kugelachsen)=3 max_m_F=2 Wuerfel=2; ZEUGE OK
+g3-A3-s3 | 3 --stack 3 --T 3 --heavy 2 --closure | vars 4106 klauseln 15928 sha256(cnf) 4a6744b2a43f0d3999aa0b782c96523e084d0164a32303782012ae37ea8a06ed | UNSAT | LRAT 37542 B sha256 e2416d98fb04b67692018e83075b17df4b121e45b08926f8606b9263df02d3a3 | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g3-A3-s3.lrat.gz
+g3-Ainf-n1 | 3 --stack 1 --nabe --heavy 2 --closure | vars 2036 klauseln 8060 sha256(cnf) ee26378d511c8693eefa4a30bc9fa281d277a9587d319bd940cb8f8f63897c94 | UNSAT | LRAT 544008 B sha256 dcd58de3684edc8f21a8b12905bd21ab880c43ad7395dabb65fc5e65a08ca85a | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g3-Ainf-n1.lrat.gz
+g3-Ainf-s2 | 3 --stack 2 --heavy 2 --closure | vars 2036 klauseln 8014 sha256(cnf) 653320859816549e2512287a7693e1dee4282e7b96611fc9faf5df75f17cff82 | SAT | Modell erfuellt CNF: ja | zeugen/g3-Ainf-s2.txt 30 Zeilen sha256 45891a21e8f121232af37deacb6153ee5d08ab5569a661d3ad58f7d84b35c45c | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 48; q=3 Zeilen=30 max_t_w(Kugelachsen)=3 max_m_F=2 Wuerfel=2; ZEUGE OK
+g3-Ainf-s3 | 3 --stack 3 --heavy 2 --closure | vars 2036 klauseln 8018 sha256(cnf) d6742c3b88a941340d826dd8e495a1003f677246a00d9fc61a04e3ad74c85eda | UNSAT | LRAT 25913 B sha256 d393c752bdd97d70f760367b61e6df6db67f8e355006ad23621f749086dbb6c1 | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g3-Ainf-s3.lrat.gz
+g5-erk-n5 | 5 --stack 5 --nabe --heavy 2,3 --closure --fix faelle/erk-n5.fix | vars 74901 klauseln 423998 sha256(cnf) d5a0c8e85ff786462cfc5425dd732d4763afd62e642665c9592a543bfede1e6d | SAT | Modell erfuellt CNF: ja | zeugen/g5-erk-n5.txt 536 Zeilen sha256 b78b27fc110148d9cd9654834bb0f7a5dcc54d4ed85070b6c2c5e22bbb8f1779 | pruefe_zeuge: Abschluss: lateinisch 58, Grenzprofil 532; q=5 Zeilen=536 max_t_w(Kugelachsen)=5 max_m_F=3 Wuerfel=5; ZEUGE OK
+g5-erk-n5-T3 | 5 --stack 5 --nabe --heavy 2,3 --T 3 --closure --fix faelle/erk-n5.fix | vars 190849 klauseln 876534 sha256(cnf) d99a07f515a4f5f0c33055c82b2556e69cd712886cce2ada4a3ef6f65a63b4bd | UNSAT | LRAT 4901981 B sha256 0906f0bf50b5630c70e8e68635af2eb29ebe9c6c926cbb9823be7fc549bece9a | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g5-erk-n5-T3.lrat.gz
+g5-erk-s0 | 5 --stack 0 --heavy 2,3 --closure --fix faelle/erk-s0.fix | vars 74901 klauseln 423614 sha256(cnf) d83d99f8dd519334e00e8215cc50eee95fa522cd86e94184fb60ac360f387d86 | SAT | Modell erfuellt CNF: ja | zeugen/g5-erk-s0.txt 564 Zeilen sha256 0b1b54f20b8768b967dd8d6af2b26c999a63a7e3bafde54d4ff289f25d0128f8 | pruefe_zeuge: Abschluss: lateinisch 4, Grenzprofil 591; q=5 Zeilen=564 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=0; ZEUGE OK
+g5-erk-s3 | 5 --stack 3 --heavy 2,3 --closure --fix faelle/erk-s3.fix | vars 74901 klauseln 423626 sha256(cnf) 31a9f5c6f30747017394614545f15f7f7196c71760e805d38417d5e042d10942 | SAT | Modell erfuellt CNF: ja | zeugen/g5-erk-s3.txt 544 Zeilen sha256 18bcd48c2b54980d50c23dbc5cc47795b575fc5b3968f2b20a05fa50799c5fa0 | pruefe_zeuge: Abschluss: lateinisch 8, Grenzprofil 584; q=5 Zeilen=544 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=3; ZEUGE OK
+g5-erk-s5 | 5 --stack 5 --heavy 2,3 --closure --fix faelle/erk-s5.fix | vars 74901 klauseln 423634 sha256(cnf) a47e3f4009afa7741dc8950237908c659799f85e0a9c95f073673c3a4c702809 | SAT | Modell erfuellt CNF: ja | zeugen/g5-erk-s5.txt 540 Zeilen sha256 36af84e02cf8e3079355112267bc12792b8585be91027e73ad31ad5fa674df48 | pruefe_zeuge: Abschluss: lateinisch 0, Grenzprofil 590; q=5 Zeilen=540 max_t_w(Kugelachsen)=4 max_m_F=3 Wuerfel=5; ZEUGE OK
+g5-erk-s5-T3 | 5 --stack 5 --heavy 2,3 --T 3 --closure --fix faelle/erk-s5.fix | vars 190849 klauseln 876170 sha256(cnf) bb20e98f11007b5a3ff6eede70b7a59ea2ce16a40d1289c27e4d40dad79fe23c | UNSAT | LRAT 5402073 B sha256 6f8f831fe3c178a0b345ce4372dc67005e7f3795aa4ccbc8cd196df026460ea0 | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/g5-erk-s5-T3.lrat.gz
+r4q5-B2-s0 | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sym cyc,scal | vars 176086 klauseln 851642 sha256(cnf) c796337384ad2a3b575689355a58237560549fa7d08be232b11ffdf3c03552f5 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-B2-s0.txt 561 Zeilen sha256 7016a14acd07dc0373988e5afd1d8b8cb13da9a49e1e747b837eda4c6f9b4fb6 | pruefe_zeuge: Abschluss: lateinisch 35, Grenzprofil 560; q=5 Zeilen=561 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=0; ZEUGE OK
+r4q5-B2-s1 | 5 --stack 1 --T 2 --mbound --heavy 2 --closure --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | vars 176086 klauseln 828555 sha256(cnf) 44f351d93e7c9ff4a63e8ad4c9ad4e552136643a4bc5d5985d9560ad8ef8ab98 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-B2-s1.txt 540 Zeilen sha256 7aa5f6d2551d926ca562eccdea245bbe18b77835ca5b61f671399074bd06a8fe | pruefe_zeuge: Abschluss: lateinisch 56, Grenzprofil 538; q=5 Zeilen=540 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=1; ZEUGE OK
+r4q5-B2-w4 | 5 --cubes 012,016,046,056 --T 2 --mbound --heavy 2 --closure --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | vars 176086 klauseln 828567 sha256(cnf) 47ed07264d9796da5fb7d9bef4e8eb12ff0fdc08b711abb95475f56635274efa | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-B2-w4.txt 531 Zeilen sha256 706d1d89938d22c01b4a1e5a2c898f07e370964b3fba5d9edc8060f5a51c521f | pruefe_zeuge: Abschluss: lateinisch 65, Grenzprofil 526; q=5 Zeilen=531 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=4; ZEUGE OK
+r4q5-N2-s1 | 5 --stack 1 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | vars 176086 klauseln 828919 sha256(cnf) 15dc715584ea1d64673c5dc176241abcd5a42b7ef3f3c187700d5db4e58d9821 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-N2-s1.txt 546 Zeilen sha256 f33db8bcd95addf96991672f0a5a920d42484e92e569b8d98ab191560b92c6e7 | pruefe_zeuge: Abschluss: lateinisch 59, Grenzprofil 535; q=5 Zeilen=546 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=1; ZEUGE OK
+r4q5-N2-w3 | 5 --cubes 012,016,046 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234 | vars 176086 klauseln 828927 sha256(cnf) 6bf2d79e9d6b83730334fa4e12c7e4e50466e8c1c9a680462d0de2588645cae3 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-N2-w3.txt 537 Zeilen sha256 ce11ef5e048caf3e7734902615ae5390a37c94ccd8f5f9e0ecb064dc5c3b874a | pruefe_zeuge: Abschluss: lateinisch 68, Grenzprofil 524; q=5 Zeilen=537 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=3; ZEUGE OK
+r4q5-N3-s0 | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --tmin 3 --sym cyc,scal | vars 176086 klauseln 854246 sha256(cnf) b2b30ef51b7d26a5f14300d32a5126ec398c1e947f92b1ccb1f72f969fdd51d5 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-N3-s0.txt 561 Zeilen sha256 6650b388fba0c43f93ba53caa69b63b198ee9e0a91568b3c5da10d648585fc26 | pruefe_zeuge: Abschluss: lateinisch 35, Grenzprofil 560; q=5 Zeilen=561 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=0; ZEUGE OK
+== k = 2: Zeuge k = 1 mit Spalten umbenannt (neue Spalte j = alte Spalte 0,6,4,5,1,2,3)
+r4q5-B2-s2 | 5 --stack 2 --T 2 --mbound --heavy 2 --closure --fix faelle/k2.fix | vars 176086 klauseln 816959 sha256(cnf) a81f992ecc7419296625718af4d5167ee57ea7f0d82a938ce88eafaf7c84a30f | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-B2-s2.txt 540 Zeilen sha256 48dd45a7e6ae671610e60bfca36c3f1aabdd8ee9d79851200b00d872b19d6fa4 | pruefe_zeuge: Abschluss: lateinisch 56, Grenzprofil 537; q=5 Zeilen=540 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=2; ZEUGE OK
+== k = 3, 4: Zeuge r4q5-B2-w4 (Stapel der Hoehe 4 ueber {0,6}) mit Spalten umbenannt (0,6,1,4,5,2,3)
+r4q5-B2-s4 | 5 --stack 4 --T 2 --mbound --heavy 2 --closure --fix faelle/k4.fix | vars 176086 klauseln 816967 sha256(cnf) 08fdf7e761ac956417689fb2cf394429abb2ca05c03f3c75a46415459e53a0e5 | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-B2-s4.txt 531 Zeilen sha256 98347e81e24e38c550a28cb0f6faac4b3d21c88db69ffa41def5d36f0dddfb8e | pruefe_zeuge: Abschluss: lateinisch 65, Grenzprofil 526; q=5 Zeilen=531 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=4; ZEUGE OK
+Stapel 3 (monoton): ZEUGE OK
+== Ohne unbedeckte Punkte bis Abstand 2, k = 2: Zeuge r4q5-N2-s1 mit Spalten umbenannt (0,1,2,4,3,5,6)
+r4q5-N2-s2 | 5 --stack 2 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/n2k2.fix | vars 176086 klauseln 817323 sha256(cnf) f3a2f2c97ae711dfafb20b9280593a28d21d9db830d9a235bd35dc78976b5f5e | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-N2-s2.txt 546 Zeilen sha256 524431671566532ffb5a2367121040d2cd30b274b84472e50e99f009e16ddcb9 | pruefe_zeuge: Abschluss: lateinisch 59, Grenzprofil 534; q=5 Zeilen=546 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=2; ZEUGE OK
+== Ohne unbedeckte Punkte bis Abstand 2, k = 3: Zeuge r4q5-N2-w3 (Stapel der Hoehe 3 ueber {0,6}) umbenannt (0,6,1,2,4,3,5)
+r4q5-N2-s3 | 5 --stack 3 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/n2k3.fix | vars 176086 klauseln 817327 sha256(cnf) 3621a2376a9ef73baa88e87585eba1e37d9acc933186d86a568e025f358274fb | SAT | Modell erfuellt CNF: ja | zeugen/r4q5-N2-s3.txt 537 Zeilen sha256 d116d1dee83ae80a8dc6442ed673fdccff37cfe4c36978f90da427a87a4dba40 | pruefe_zeuge: Abschluss: lateinisch 68, Grenzprofil 524; q=5 Zeilen=537 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=3; ZEUGE OK
+== Gate 0: Symmetriebrechung am Zeugen k = 0 (normiert erfuellbar, roh unerfuellbar)
+gsb-norm-sb | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sb --fix faelle/sb-norm.fix | vars 176206 klauseln 817761 sha256(cnf) b6d9a9396b05baa4c3b0f1df89e7cab17d087a856a71e33ab80218ad885d4261 | SAT | Modell erfuellt CNF: ja | zeugen/gsb-norm-sb.txt 561 Zeilen sha256 c9bcb20b8af9bd6d291e7d52c9cbe117a09d06832eefdf3da13b9e53cb10aa4a | pruefe_zeuge: Abschluss: lateinisch 35, Grenzprofil 560; q=5 Zeilen=561 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=0; ZEUGE OK
+gsb-norm-sb3col | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sb3 --sbcol --fix faelle/sb3col-norm.fix | vars 176589 klauseln 819234 sha256(cnf) 128cabf00aa7b44b2a274b6e9d431683878fe164d2590d42a9336492811e46c0 | SAT | Modell erfuellt CNF: ja | zeugen/gsb-norm-sb3col.txt 561 Zeilen sha256 be03a5c9397b37e46a03742d75755722e9c0c3955cd5ca116d3915895876303d | pruefe_zeuge: Abschluss: lateinisch 35, Grenzprofil 560; q=5 Zeilen=561 max_t_w(Kugelachsen)=2 max_m_F=2 Wuerfel=0; ZEUGE OK
+gsb-roh-sb | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sb --fix faelle/sb-roh.fix | vars 176206 klauseln 817761 sha256(cnf) 3e26a62d70f85b0bb8ea2188348b7ecfe7a29769f205c3f1f452db47b5b8d9a8 | UNSAT | LRAT 1170395 B sha256 68d08835494892fef183c5f422b6ceccc1bd4c3082cd45ab170ef417b342b0e8 | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/gsb-roh-sb.lrat.gz
+gsb-roh-sb3col | 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sb3 --sbcol --fix faelle/sb-roh.fix | vars 176589 klauseln 819234 sha256(cnf) fe379ee6e403a2b88ee89ffcc93735d919be57950971e7c502bdac0be51219ba | UNSAT | LRAT 1180119 B sha256 22f1f9e124e59efe1db9a589c8a914245c5b44757cd6cd879ffd7e8ad09099ee | lrat-check VERIFIED | lrat-trim VERIFIED | zertifikate/gsb-roh-sb3col.lrat.gz
+== Zeugen q = 5 auch in Lesart AB2 (g in {2,3}) und mit T = 3
+zeugen/r4q5-B2-s0.txt AB2: ZEUGE OK
+zeugen/r4q5-B2-s0.txt T=3 (B3): ZEUGE OK
+zeugen/r4q5-B2-s1.txt AB2: ZEUGE OK
+zeugen/r4q5-B2-s1.txt T=3 (B3): ZEUGE OK
+zeugen/r4q5-B2-s2.txt AB2: ZEUGE OK
+zeugen/r4q5-B2-s2.txt T=3 (B3): ZEUGE OK
+zeugen/r4q5-B2-s4.txt AB2: ZEUGE OK
+zeugen/r4q5-B2-s4.txt T=3 (B3): ZEUGE OK
+== Kennzahlen der Zeugen q = 5 (r4q5-N3-*, r4q5-N2-*: t_w >= 1 bis Abstand 3 bzw. 2 verlangt)
+zeugen/r4q5-B2-s0.txt
+Wuerfel durch s: {'lateinisch': 35}
+Streunerwuerfel von s: -
+max Stapelhoehe ueber einer Flaeche durch s: 0 (Flaechen mit Hoehe >= 2: -)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [28, 196, 112, 0]; 3: [56, 1148, 896, 0]
+zeugen/r4q5-B2-s1.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 7, 'lateinisch': 28}
+Streunerwuerfel von s: 012 046 056 136 156 236 246
+max Stapelhoehe ueber einer Flaeche durch s: 2 (Flaechen mit Hoehe >= 2: 06 16 26 36 46 56)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [18, 195, 123, 0]; 3: [99, 1097, 897, 0]
+zeugen/r4q5-B2-s2.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 7, 'lateinisch': 28}
+Streunerwuerfel von s: 012 013 045 125 134 146 156
+max Stapelhoehe ueber einer Flaeche durch s: 2 (Flaechen mit Hoehe >= 2: 01 12 13 14 15 16)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [18, 195, 123, 0]; 3: [99, 1097, 897, 0]
+zeugen/r4q5-B2-s4.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 10, 'lateinisch': 25}
+Streunerwuerfel von s: 012 013 014 015 025 124 125 126 135 156
+max Stapelhoehe ueber einer Flaeche durch s: 4 (Flaechen mit Hoehe >= 2: 01 02 05 12 13 14 15 16 25)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [12, 198, 126, 0]; 3: [78, 1154, 858, 0]
+zeugen/r4q5-N3-s0.txt
+Wuerfel durch s: {'lateinisch': 35}
+Streunerwuerfel von s: -
+max Stapelhoehe ueber einer Flaeche durch s: 0 (Flaechen mit Hoehe >= 2: -)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [0, 252, 84, 0]; 3: [0, 1260, 840, 0]
+zeugen/r4q5-N2-s1.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 4, 'lateinisch': 31}
+Streunerwuerfel von s: 012 014 023 125
+max Stapelhoehe ueber einer Flaeche durch s: 2 (Flaechen mit Hoehe >= 2: 01 02 12)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [0, 240, 96, 0]; 3: [75, 1142, 879, 0]
+zeugen/r4q5-N2-s2.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 4, 'lateinisch': 31}
+Streunerwuerfel von s: 012 013 024 125
+max Stapelhoehe ueber einer Flaeche durch s: 2 (Flaechen mit Hoehe >= 2: 01 02 12)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [0, 240, 96, 0]; 3: [75, 1142, 879, 0]
+zeugen/r4q5-N2-s3.txt
+Wuerfel durch s: {'Grenzprofil g=2, s Streuner': 7, 'lateinisch': 28}
+Streunerwuerfel von s: 012 013 014 023 123 126 135
+max Stapelhoehe ueber einer Flaeche durch s: 3 (Flaechen mit Hoehe >= 2: 01 02 03 12 13 23)
+t_w je Abstand [t=0, 1, 2, >=3]: 1: [0, 28, 0, 0]; 2: [0, 231, 105, 0]; 3: [60, 1187, 846, 0]

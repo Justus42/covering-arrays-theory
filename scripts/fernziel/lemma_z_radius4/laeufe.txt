@@ -1,0 +1,19 @@
+g3-A2-s0 3 --stack 0 --T 2 --mbound --heavy 2 --closure
+g3-A2-s1 3 --stack 1 --T 2 --mbound --heavy 2 --closure
+g3-A3-s2 3 --stack 2 --T 3 --heavy 2 --closure
+g3-A3-s3 3 --stack 3 --T 3 --heavy 2 --closure
+g3-Ainf-s2 3 --stack 2 --heavy 2 --closure
+g3-Ainf-s3 3 --stack 3 --heavy 2 --closure
+g3-Ainf-n1 3 --stack 1 --nabe --heavy 2 --closure
+g5-erk-s0 5 --stack 0 --heavy 2,3 --closure --fix faelle/erk-s0.fix
+g5-erk-s3 5 --stack 3 --heavy 2,3 --closure --fix faelle/erk-s3.fix
+g5-erk-s5 5 --stack 5 --heavy 2,3 --closure --fix faelle/erk-s5.fix
+g5-erk-n5 5 --stack 5 --nabe --heavy 2,3 --closure --fix faelle/erk-n5.fix
+g5-erk-s5-T3 5 --stack 5 --heavy 2,3 --T 3 --closure --fix faelle/erk-s5.fix
+g5-erk-n5-T3 5 --stack 5 --nabe --heavy 2,3 --T 3 --closure --fix faelle/erk-n5.fix
+r4q5-B2-s0 5 --stack 0 --T 2 --mbound --heavy 2 --closure --sym cyc,scal
+r4q5-B2-s1 5 --stack 1 --T 2 --mbound --heavy 2 --closure --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234
+r4q5-B2-w4 5 --cubes 012,016,046,056 --T 2 --mbound --heavy 2 --closure --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234
+r4q5-N3-s0 5 --stack 0 --T 2 --mbound --heavy 2 --closure --tmin 3 --sym cyc,scal
+r4q5-N2-s1 5 --stack 1 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234
+r4q5-N2-w3 5 --cubes 012,016,046 --T 2 --mbound --heavy 2 --closure --tmin 2 --fix faelle/g2-00.fix --sym gen=1.2.0.4.5.3.6:01324.01324.01234.01234.01234.01234.01234
