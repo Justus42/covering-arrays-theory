@@ -1,0 +1,153 @@
+# output.txt — t4_17er_packungen, 22.12.2026
+# Teil exact: vollstaendiger Lauf ./run_all.sh exact (Zeiten und Durchsaetze rechnerabhaengig).
+# Teile sample und sat: Erstlaeufe vom 22.12.2026 mit denselben Programmen, Parametern und Seeds
+# wie in run_all.sh (sample.py ... 40 40 2 3000000 2 2026; one_sat.py Budgets 2e6 / 2e5 / 3e6).
+
+pynauty-2.8.8.1.tar.gz: OK
+n=11 Zerlegungen von K_n - C4(0123): 15120
+a5a18091ba797b902175ce7c9df1f7f12d17a11046f209d84c5e0163b6f95d7c  p11.txt
+== Schritt 1: Typen der 17er-Packungen (Weg A nauty, Weg B Burnside/Union-Find) ==
+Eingabezeilen 15120, Typen 2
+Typ 0: |Aut| = 4, Zeilen 10080, Vertreter: 10 30 39 44 57 64 70 71 95 101 107 109 123 125 136 141 152
+Typ 1: |Aut| = 8, Zeilen 5040, Vertreter: 10 30 39 44 53 70 71 78 95 101 107 117 123 125 133 136 141
+n=11 |G|=40320 Zerlegungen 15120 Burnside-Bahnen 2 Rest 0
+Union-Find-Bahnen 2: (Groesse 10080, Stab 4) (Groesse 5040, Stab 8)
+Diagonalen 02, 13: gleicher dritter Punkt 5040 verschieden 10080
+== Kalibrierung q = 5, 7 (dieselbe Pipeline) ==
+q=5 Klassen insgesamt 15; nach Tripelzahl: 2:15
+Startklassen (2 Tripel): 15; Typen Union-Find 1, nauty 1
+Typ: Vertreter 0, |Aut| nauty 8, explizit 8
+  C2-Vertreter bis auf Aut(C1): 0
+Ergaenzungen 0 (Knoten 0), Isomorphietypen 0, beschriftete Faerbungen bis auf Farbnamen 0
+Partnersuche: Loesungen mit Zellbedingung 0; Kontrolle ohne Zellbedingung 0 (= Typen x q x Zahl der Einzelfaerbungen mit Farbnamen am Paar 01)
+q=7 Klassen insgesamt 660; nach Tripelzahl: 5:420 6:210 7:30
+Startklassen (6 Tripel): 210; Typen Union-Find 1, nauty 1
+Typ: Vertreter 0, |Aut| nauty 24, explizit 24
+  C2-Vertreter bis auf Aut(C1): 10
+Ergaenzungen 12 (Knoten 1153), Isomorphietypen 2, beschriftete Faerbungen bis auf Farbnamen 3360
+  Typ |Aut| = 3
+  Typ |Aut| = 3
+Partnersuche: Loesungen mit Zellbedingung 0; Kontrolle ohne Zellbedingung 47040 (= Typen x q x Zahl der Einzelfaerbungen mit Farbnamen am Paar 01)
+== Schritt 2: Faelle (C1, C2) ==
+beschriftete 17er-Packungen: 14968800
+C1 = Zeile 0: vertraegliche C2 = 2181416
+C1 = Zeile 2: vertraegliche C2 = 2178704
+C1 = Zeile 0: |Aut| = 4, vertraegliche C2 = 2181416, Faelle bis auf Aut(C1) = 545354 (Rest 0)
+C1 = Zeile 2: |Aut| = 8, vertraegliche C2 = 2178704, Faelle bis auf Aut(C1) = 272338 (Rest 0)
+== Schritt 2: Zellvertraeglichkeit je Paar von 17er-Klassen (c_P, c_Q) ==
+C = Zeile 0, Q = Punkt 0: Bloecke in U 13 Tripel + 2 Restkanten; zellvertraegliche Y: 9359801 von 14968800 (0.6253)
+C = Zeile 0, Q = Punkt 4: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9353408 von 14968800 (0.6249)
+C = Zeile 0, Q = Punkt 5: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9364017 von 14968800 (0.6256)
+C = Zeile 0, Q = Punkt 6: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9368186 von 14968800 (0.6258)
+C = Zeile 2, Q = Punkt 0: Bloecke in U 13 Tripel + 2 Restkanten; zellvertraegliche Y: 9364965 von 14968800 (0.6256)
+C = Zeile 2, Q = Punkt 4: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9349101 von 14968800 (0.6246)
+C = Zeile 2, Q = Punkt 5: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9370722 von 14968800 (0.6260)
+C = Zeile 2, Q = Punkt 6: Bloecke in U 12 Tripel + 4 Restkanten; zellvertraegliche Y: 9371128 von 14968800 (0.6260)
+== Schritt 2: Knuth, Elementebene (je Typ 5 Paare, 2000 Pfade) ==
+C1=0 vertraegliche C2: 2181416
+C2=10078195 Knoten ~ 5.83e+19 (sd/sqrt 2.7e+19) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1530279 Knoten/s, Loesungen 0
+C2=11022470 Knoten ~ 4.44e+19 (sd/sqrt 1.5e+19) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1474996 Knoten/s, Loesungen 0
+C2=10446928 Knoten ~ 1.33e+19 (sd/sqrt 2.7e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1496181 Knoten/s, Loesungen 0
+C2=2947492 Knoten ~ 8.1e+18 (sd/sqrt 4.2e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1430481 Knoten/s, Loesungen 0
+C2=4815893 Knoten ~ 8.51e+18 (sd/sqrt 2.1e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1649296 Knoten/s, Loesungen 0
+Mittel je Paar: Knoten 2.65e+19, Loesungen 0
+C1=2 vertraegliche C2: 2178704
+C2=7949963 Knoten ~ 1.64e+19 (sd/sqrt 3.7e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1595872 Knoten/s, Loesungen 0
+C2=7408569 Knoten ~ 3.61e+19 (sd/sqrt 2.3e+19) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1453221 Knoten/s, Loesungen 0
+C2=8961698 Knoten ~ 1.69e+19 (sd/sqrt 4.2e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1495141 Knoten/s, Loesungen 0
+C2=12709336 Knoten ~ 4.17e+19 (sd/sqrt 9.2e+18) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1564684 Knoten/s, Loesungen 0
+C2=2032596 Knoten ~ 1.95e+19 (sd/sqrt 1.5e+19) Loesungen ~ 0 | DFS 1000000 Knoten (Limit), 1562090 Knoten/s, Loesungen 0
+Mittel je Paar: Knoten 2.61e+19, Loesungen 0
+== Schritt 2: Zahl der moeglichen Restklassen (C1 bzw. C1 + ein C2) ==
+fixiert 1 Klassen: Klassen mit 17/16/15 Tripeln: 2181416 / 30517174 / 61808920 (63.2 s)
+fixiert 2 Klassen: Klassen mit 17/16/15 Tripeln: 262837 / 3125561 / 5216154 (8.9 s)
+== Schritt 2: Knuth, Klassenebene (je Typ 4 Paare, 40 Pfade) ==
+5207993: fixierte Klassen 2, Restklassen 8613592 (9.3 s) | Knuth (40 Pfade, 14.8 s): Knoten ~ 7.49e+14 (Standardfehler 2.8e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.88/0 1:4.49/0 2:2.93/0 3:0.91/0 4:0.00/40 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+12051856: fixierte Klassen 2, Restklassen 8601308 (11.1 s) | Knuth (40 Pfade, 14.5 s): Knoten ~ 6.21e+14 (Standardfehler 1.4e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.90/0 1:4.48/0 2:2.90/0 3:1.04/1 4:0.00/39 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+6872329: fixierte Klassen 2, Restklassen 7917896 (7.4 s) | Knuth (40 Pfade, 13.3 s): Knoten ~ 4.48e+14 (Standardfehler 1.1e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.89/0 1:4.46/0 2:2.86/0 3:0.95/1 4:0.00/39 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+11924976: fixierte Klassen 2, Restklassen 8596522 (10.3 s) | Knuth (40 Pfade, 14.7 s): Knoten ~ 7.24e+14 (Standardfehler 2.2e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.89/0 1:4.46/0 2:2.87/0 3:1.05/3 4:0.00/37 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+14921252: fixierte Klassen 2, Restklassen 9334102 (14.9 s) | Knuth (40 Pfade, 16.5 s): Knoten ~ 5.94e+14 (Standardfehler 1.4e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.96/0 1:4.49/0 2:2.90/0 3:0.94/1 4:0.00/39 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+8757719: fixierte Klassen 2, Restklassen 8618347 (9.7 s) | Knuth (40 Pfade, 16.6 s): Knoten ~ 4.65e+14 (Standardfehler 1.7e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.89/0 1:4.48/0 2:2.88/0 3:0.90/0 4:0.00/40 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+13082242: fixierte Klassen 2, Restklassen 8608445 (13.6 s) | Knuth (40 Pfade, 24.3 s): Knoten ~ 8.85e+14 (Standardfehler 3.4e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.90/0 1:4.50/0 2:2.91/0 3:0.96/2 4:0.00/38 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+7619921: fixierte Klassen 2, Restklassen 8631524 (16.3 s) | Knuth (40 Pfade, 26.5 s): Knoten ~ 4.13e+14 (Standardfehler 1.1e+14), Loesungen ~ 0
+   Tiefe: mittl. log10(Verzweigung) / Pfade gestorben: 0:5.91/0 1:4.46/0 2:2.85/0 3:0.92/3 4:0.00/37 5:0.00/0 6:0.00/0 7:0.00/0 8:0.00/0 9:0.00/0
+== Variante: alle 17er-Klassen zuerst (Cliquen-Schaetzung) ==
+m=2: geordnete Folgen (a) 2.18e+06 (b) 2.18e+06 ; als Mengen {C2..Cm}: (a) 2.18e+06 (b) 2.18e+06
+m=3: geordnete Folgen (a) 5.71e+11 (b) 5.71e+11 ; als Mengen {C2..Cm}: (a) 2.85e+11 (b) 2.85e+11
+m=4: geordnete Folgen (a) 1.43e+16 (b) 1.43e+16 ; als Mengen {C2..Cm}: (a) 2.38e+15 (b) 2.38e+15
+m=5: geordnete Folgen (a) 2.5e+19 (b) 2.5e+19 ; als Mengen {C2..Cm}: (a) 1.04e+18 (b) 1.04e+18
+m=2: geordnete Folgen (a) 2.18e+06 (b) 2.18e+06 ; als Mengen {C2..Cm}: (a) 2.18e+06 (b) 2.18e+06
+m=3: geordnete Folgen (a) 5.7e+11 (b) 5.7e+11 ; als Mengen {C2..Cm}: (a) 2.85e+11 (b) 2.85e+11
+m=4: geordnete Folgen (a) 1.42e+16 (b) 1.42e+16 ; als Mengen {C2..Cm}: (a) 2.37e+15 (b) 2.37e+15
+m=5: geordnete Folgen (a) 2.52e+19 (b) 2.52e+19 ; als Mengen {C2..Cm}: (a) 1.05e+18 (b) 1.05e+18
+== Variante: gemeinsame Suche (c_P, c_Q) mit Zellbedingung, nur C1 fixiert ==
+Zeile 0 |Aut| = 4, Punktbahnen: {0,1,2,3,} {4,8,} {5,7,9,10,} {6,}
+Q = Punkt 0 (Bahn): Knuth Knoten ~ 2.32e+25 (Standardfehler 9.3e+24), Loesungen ~ 0
+Q = Punkt 4 (Bahn): Knuth Knoten ~ 4.55e+24 (Standardfehler 2.5e+24), Loesungen ~ 0
+Q = Punkt 5 (Bahn): Knuth Knoten ~ 6.04e+24 (Standardfehler 1.9e+24), Loesungen ~ 0
+Q = Punkt 6 (Bahn): Knuth Knoten ~ 5.3e+25 (Standardfehler 4.8e+25), Loesungen ~ 0
+Zeile 2 |Aut| = 8, Punktbahnen: {0,1,2,3,} {4,} {5,7,9,10,} {6,8,}
+Q = Punkt 0 (Bahn): Knuth Knoten ~ 1.91e+25 (Standardfehler 6.4e+24), Loesungen ~ 0
+Q = Punkt 4 (Bahn): Knuth Knoten ~ 1.64e+25 (Standardfehler 9e+24), Loesungen ~ 0
+Q = Punkt 5 (Bahn): Knuth Knoten ~ 2.86e+25 (Standardfehler 2.2e+25), Loesungen ~ 0
+Q = Punkt 6 (Bahn): Knuth Knoten ~ 2.1e+25 (Standardfehler 9.8e+24), Loesungen ~ 0
+== Kontrollen an Astras C5-Faerbungen ==
+403f0ae4bfeed924dc982f9fe0472dc708f60fa6231996de0f0be84d2424353c  q11.txt
+Faerbungen 22000, Isomorphietypen 550
+  |Aut| = 5, Klassengroessen 16,16,16,16,16,17,17,17,17,17: 550 Typen
+Zeile 0: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1655,2501,3813,339,15060,) Ergaenzung: wiedergefunden nach 90309 Knoten, Loesungen bis dahin 2
+Zeile 1: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1655,2501,3813,339,15060,) Ergaenzung: wiedergefunden nach 89904 Knoten, Loesungen bis dahin 1
+Zeile 2: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1641,2487,3803,329,8184,) Ergaenzung: wiedergefunden nach 52388 Knoten, Loesungen bis dahin 1
+wiedergefunden 3 von 3
+Zeile 0: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1655,2501,3813,339,15060,) Ergaenzung: NICHT gefunden nach 20000000 Knoten, Loesungen bis dahin 0
+Zeile 1: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1655,2501,3813,339,15060,) Ergaenzung: NICHT gefunden nach 20000000 Knoten, Loesungen bis dahin 0
+Zeile 2: 17er-Klassen 5 (Zeilenindex in Zyklusblock: 1641,2487,3803,329,8184,) Ergaenzung: NICHT gefunden nach 20000000 Knoten, Loesungen bis dahin 0
+wiedergefunden 0 von 3
+-- Elementloeser joint.hpp als Partnersuche (Limit 5e7 Knoten) vs. partner.cpp --
+Zeile 0: Limit, Knoten 50000000, Partner 0, 151.8 s
+11 checked 11 nodes 4644943
+bekannt_m4: fixierte Klassen 4, Restklassen 26139 (0.1 s) | Suche: vollstaendig, Knoten 225026, Ergaenzungen 3, 1.5 s
+bekannt_m3: fixierte Klassen 3, Restklassen 577839 (1.1 s) | Suche: Limit, Knoten 20000001, Ergaenzungen 160, 150.4 s
+bekannt_m2: fixierte Klassen 2, Restklassen 8645830 (13.8 s) | Suche: Limit, Knoten 20000001, Ergaenzungen 36, 183.4 s
+Faerbungen 199, Isomorphietypen 199
+  |Aut| = 1, Klassengroessen 15,15,16,17,17,17,17,17,17,17: 20 Typen
+  |Aut| = 1, Klassengroessen 15,16,16,16,17,17,17,17,17,17: 119 Typen
+  |Aut| = 1, Klassengroessen 16,16,16,16,16,17,17,17,17,17: 58 Typen
+  |Aut| = 5, Klassengroessen 16,16,16,16,16,17,17,17,17,17: 2 Typen
+11 checked 2189 nodes 926813372
+
+== Stichprobe (Erstlauf): asymmetrische Einzelfaerbungen, Partnertest in allen 11 Ankerlagen ==
+# Runde 0: 532 Faerbungen
+# Runde 1: 457 Faerbungen
+# Runde 2: 400 Faerbungen
+Faerbungen 1389, Isomorphietypen 1389
+  |Aut| = 1, Klassengroessen 15,15,16,17,17,17,17,17,17,17: 80 Typen
+  |Aut| = 1, Klassengroessen 15,16,16,16,17,17,17,17,17,17: 707 Typen
+  |Aut| = 1, Klassengroessen 16,16,16,16,16,17,17,17,17,17: 602 Typen
+b1dce5a343212e2a89a39417c30377546b75054925c2a41e87f8f80657820c94  samp_reps.txt
+11 checked 15279 nodes 6484171314
+-- Vereinigung (canon_col auf Kontroll-Ergaenzungen bekannt_m4/m3/m2 + Stichprobe): --
+Faerbungen 1588, Isomorphietypen 1588
+-- Kontroll-Ergaenzungen + Astras 22 000 C5-Faerbungen: --
+Faerbungen 22199, Isomorphietypen 747
+
+== SAT (Erstlauf), eine Seite, Konfliktbudgets ==
+-- nur Farbnamen am Paar 01, Budget 2e6 --
+frei UNKNOWN 180.9 s 2000005
+-- 5 zufaellige (C1, C2), Typ A, Seed 7, Budget 2e5 --
+4733288 UNKNOWN 11.0 s 200002
+3199312 UNKNOWN 11.2 s 200004
+7386364 UNKNOWN 12.5 s 200001
+10051955 UNKNOWN 12.3 s 200002
+3230574 UNKNOWN 12.6 s 200001
+-- erste C5-Faerbung, m = 2, 3, 4 17er-Klassen fest (im Erstlauf Kennung z0m2..z0m4), Budget 3e6 --
+z0m2 UNKNOWN 331.2 s 3000000
+z0m3 UNKNOWN 427.7 s 3000001
+z0m4 UNKNOWN 417.0 s 3000000
