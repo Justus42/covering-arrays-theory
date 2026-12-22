@@ -3020,3 +3020,18 @@ Lieferung: [`STAERKE5_GEGENLESE_DOT.md`](STAERKE5_GEGENLESE_DOT.md) (Upload), Do
   2. (E) nicht überall, sondern nur für ein Dreieck, oder genug ergänzbare Paare, damit ein Extremalgraphensatz ein Dreieck erzwingt.
   3. Für q = 11 und 13 ein gemeinsames Moment über die Vierpunktkreise durch A.
 - **Einordnung:** Punkt 2 ist der vielversprechendste Hebel. S5 braucht kein (E) für jede Fastebene, sondern nur **ein** ergänzbares Dreieck im hypothetischen Code. Das ist ein Kandidat für den nächsten Fable-Moonshot.
+
+## Nachtrag 206 – Maßgebliche Prioritätsprüfung Satz K (Dot), 22.12.2026
+
+Lieferung: [`SATZ_K_PRIORITAET_DOT.md`](SATZ_K_PRIORITAET_DOT.md) (Upload). Kurzabnahme.
+
+- **Urteil:** Keine Vorwegnahme von Satz K, `no_oa_four` oder der Schranke q + t − 3 für alle ungeraden q gefunden. Dot hat Originale bzw. Autorenvolltexte geprüft: Bisi–Rinaldi 2000, Steinke 1992, Kounias–Petros 1975, Bush 1952, Alderson 2005 und Alderson–Bruen–Silverman 2007, Kokkala–Krotov–Östergård 2015, Ball 2012, Bespalov 2022 sowie Potapov 2026.
+- **Bekannte Teilfälle, die in die Metadaten müssen:**
+  - Für miquelsche Ebenen ist der Ausschluss klassisch: Bisi–Rinaldi, Prop. 2, ungerades q ≥ 5.
+  - q = 5 ist bekannt (Kounias–Petros Thm. 3.3; KKÖ), q = 7 ebenfalls (KKÖ).
+  - q = 9 folgt aus Steinke 1992 Thm. C (jede Laguerre-Ebene der Ordnung 9 ist miquelsch) zusammen mit Bisi–Rinaldi.
+  - Die Formel n ≤ q + t − 3 steht seit 1975 in der Literatur, aber für gerades q mit 36 ∤ q (Kounias–Petros, Cor. 1).
+  - Neu ist demnach der feldfreie Satz für alle ungeraden q; der wesentlich neue Bereich ist q ≥ 11.
+- **Warnung:** In Aldersons Autorenfassung von 2005 steht Korollar 4.1 ohne die Annahme „q gerade“. Der Beweis trägt dort nur für gerades q, das Beispiel q = 3 widerlegt die wörtliche Fassung. Das ist keine Vorwegnahme.
+- **Restunsicherheit:** Sonnino 1995 (Note di Matematica 15) ist nicht im Volltext geprüft. Bisi–Rinaldi zitieren die Arbeit für den miquelschen Fall.
+- **Folge:** Die Metadaten für Palomar (combinatorics-lean, Branch `claude/palomar-satz-k`) werden ergänzt um Bisi–Rinaldi, Kounias–Petros und Steinke, die Abgrenzung der bekannten Fälle und diesen Bericht als Prioritätsnachweis.
