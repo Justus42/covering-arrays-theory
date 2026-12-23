@@ -3221,3 +3221,25 @@ Lieferung: [`GDR_METHODENSCREENING_A_B.pdf`](GDR_METHODENSCREENING_A_B.pdf) (18 
 - **Problem B, bekannt (Nachtrag 208):** Steinke 2000 (Ergänzung bei einer desarguesschen Ableitung, q ≥ 7), Chen–Kaerlein, Penttila–Van de Voorde, Bruck/Metsch/Ostrom, Willems–Thas/Heise, Grace–Metsch–Van de Voorde (im Dossier Netze).
 - **Problem B, neu für uns:** Barwick–Hui–Jackson (geerbte Kegelschnitte in Hall- und André-Ebenen ungerader Ordnung: ergänzbare Bögen gegen vollständige (q²−1)-Bögen, q > 5) als Testinventar für nicht desarguessche Ableitungen; Pavese–Santonastaso (additive MDS-Codes beliebiger Stärke aus Pseudo-Bögen, Länge deutlich unter q^h + 1).
 - **Einordnung:** Kein Werkzeug schließt eine der Lücken direkt. Für (E) bestätigt der Bericht: offen ist allein der Fall ohne jede desarguessche Ableitung, also nur bei Ordnungen mit nicht desarguesschen Ebenen. Für Lemma Z sind A3 und A5 die einzigen neuen Kandidaten; beide gehen in den Fable-Auftrag zu Zweig (b) als Optionen ein.
+
+## Nachtrag 221 – Z-T: KV-L über Mittelung beider Endpunkte (Opus, PR #701), 23.12.2026
+
+Lieferung: [`R3_TQ_ZT_KVL_MITTELUNG_OPUS.md`](R3_TQ_ZT_KVL_MITTELUNG_OPUS.md), `scripts/fernziel/zt_kvl_mittelung/`. Auftrag A (V1 aus Nachtrag 217). Kurzabnahme.
+
+- **Reproduziert (teilweise):** `SHA256SUMS` ok. `lemmata.py` und `streuung.c` für q = 7 und 11 in allen vier Lagen sind zeilengleich mit den ersten 97 Zeilen von `output.txt` (rund 9 min auf 2 Kernen). Die drei Läufe bei q = 13 (je 8–14 min auf 4 Threads) habe ich nicht wiederholt; Opus meldet einen bytegleichen Zweitlauf.
+- **Antwort:** V1 trägt nicht bis KV-L. Belegart C.
+  - Lemma 1: Die Mittelung über beide Endpunkte beseitigt die Verlustdecke u ≈ A/(4q); der erwartete Verlust ist klein, sobald Q_U = o(q).
+  - Lemma K: Dahinter liegt eine zweite Decke im Klassenschritt, vor jeder Richtungswahl (Kappungsdecke κC₁ < 2, κ ≈ 1). Das ist dieselbe Grenze C₁ = 2 wie in Nr. 129. Scharf ist sie nicht bewiesen, es ist eine Grenze der Abschätzung.
+  - Satz-Skizze (C−): Rang 7 unter einer Streuungsbedingung, KV-L ausgeschlossen für C₀ < 2/(7κ), nicht für alle C₀.
+  - Messung q = 7, 11, 13: reiche Räume werden mit wachsendem q selten; ein Negativbefund (unvermeidliche Konzentration) ist nicht gefunden.
+- **Nebenbefund Korollar 0:** In jedem Rang und jeder Lage ist KV-L periodisch-linear leer für C₀ < 1/4 − O(1/q), zwei Zeilen aus FT-R (a) (Nr. 127). Die Algebra habe ich nachgerechnet. Das überholt Nr. 130 (C₀ ≤ 0,131525), bleibt aber unter Nr. 129 (C₀ < 2/7 in Rang ≤ 6). Belegart C; für B fehlt eine Gegenlese aus anderer Modellfamilie (bei der nächsten gebündelten Gegenlese mitnehmen).
+- **Einordnung:** Für Lemma Z bestätigt sich die Decke C₁ = 2 als die eigentliche Grenze dieses Verfahrens. Der Weg über V1 ist ausgeschöpft.
+
+## Nachtrag 222 – Stärke 5: Bögen in Hall(25) (Opus, PR #702), 23.12.2026
+
+Lieferung: [`STAERKE5_HALL25_OPUS.md`](STAERKE5_HALL25_OPUS.md), `scripts/fernziel/staerke5_hall25/` (C-Aufzählung, Python-Gegenprüfer). Auftrag B. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, voller Lauf von `run_all.sh` mit 2 Prozessen (rund 50 min). Die Ausgabe ist gleich bis auf die Zeile mit der Prozesszahl (2 statt 4); der Gegenprüfer meldet OK.
+- **Ergebnis (vollständige Aufzählung):** In der Hall-Ebene der Ordnung 25 und ihrer dualen Ebene liegt in allen 24 Lagenbahnen jedes nicht kollineare Tripel τ in höchstens zwei Bögen der Form B_P(d), nie in drei. Jeder Bogen ist zu einem Oval ergänzbar, und jedes Oval ist ein (dualer) Kegelschnitt von PG(2,25). In der Lage zur Translationslinie gibt es keinen Bogen dieser Form. Kontrollen PG(2,5), PG(2,7), PG(2,25): je genau zwei.
+- **Neu eingetragen: Nr. 362 (B-r).**
+- **Einordnung:** Mit Nr. 360 §4 folgt: Hall(25) und ihre Duale kommen als Ebene Π(Z) eines Dreierschnitts in einem OA(25⁵;5,27,25) nicht vor. Als Hinweis darauf, dass Typ ⊥ auch außerhalb von PG(2,q) ausfällt, ist das schwach, denn die Starrheit kommt hier aus den geerbten Kegelschnitten (passt zu Barwick–Hui–Jackson, Nachtrag 220). Aussagekräftiger wären Ebenen ohne Kegelschnitt-Erbe, etwa Hughes- oder Semifeld-Ebenen.
