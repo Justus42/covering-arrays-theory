@@ -1,0 +1,75 @@
+== exponenten.py
+Teil A: Bedingungen L^a = o(q^b), mit L = q^eps also eps < b/a
+  eps <     1/5  (§3: q+1 < p n_v/4 (n_v ~ q^2/L^2, p ~ L^-3); a = 5, b = 1)
+  eps <    1/17  (§3: R/q = o(p M), M ~ beta R; a = 17, b = 1)
+  eps <    1/43  ((3): L/q = o(beta^3); a = 43, b = 1)
+  eps <    1/29  ((5): R/q < a0 = beta^2 R/(2L); a = 29, b = 1)
+  eps <    1/59  ((5): Hilfsrechnung, L/q = o(beta^4/L^2); a = 59, b = 1)
+  eps <     1/2  ((4): Tschebyschow, z/q >= q^(1/2) >> L; a = 1, b = 1/2)
+  eps <   2/121  ((5): Kodim.-2-Paare n L^30 = o(n^2 beta^2/L^2), n >= q^2/L^61; a = 121, b = 2)
+  eps <   1/260  (Schluss: q^2/L^121 >> L^9 q^(3/2); a = 130, b = 1/2)
+  eps <   2/151  (Schluss: q^2/L^121 >> L^30; a = 151, b = 2)
+  eps <   1/121  (Ausr. (5): n q L^30 = o(n^2 beta^2/L^2), n >= q^2/L^61; a = 121, b = 1)
+  eps <    1/91  (Ausr. §3: q L^30 = o(q^2/L^61); a = 91, b = 1)
+  eps <   1/140  (Ausr. §3: L^9 q^(3/2) = o(q^2/L^61); a = 70, b = 1/2)
+  eps <   1/151  (Ausr. Schluss: q^2/L^121 >> q L^30; a = 151, b = 1)
+  bindend: eps < 1/260  [Schluss: q^2/L^121 >> L^9 q^(3/2)]
+  1/300 < 1/260: Exponent des Texts zulaessig; jeder Exponent < 1/260 geht mit demselben Beweis.
+  Ausreisser (R): Exponent 20 in u <= R/(theta L^20) noetig nur > 14 (Verlust gegen beta R ~ R L^-14).
+
+Teil B: explizite Konstanten des Texts (beta = 2^-47 L^-14), Schwelle in log2 q
+  L = q^1/300: alle Ungleichungen ab log2 q > 6225.0  (zuletzt erfuellt: Schluss n2 > N3 + N4)
+  L = q^1/1000: alle Ungleichungen ab log2 q > 1121.6  (zuletzt erfuellt: Schluss n2 > N3 + N4)
+  also q > 2^6226 ~ 10^1874 fuer den Satz mit 1/300.
+Ende exponenten.py
+== momente.py
+(a) unabhaengige Farben, alle Faerbungen
+  q = 2: Formel exakt fuer alle s <= 7 mit q^s <= 400000
+  q = 3: Formel exakt fuer alle s <= 7 mit q^s <= 400000
+  q = 4: Formel exakt fuer alle s <= 7 mit q^s <= 400000
+  q = 5: Formel exakt fuer alle s <= 7 mit q^s <= 400000
+(b) Momentkurve in F_q^7, alle Formen
+  q = 5: s = 5 Punkte, 78125 Formen, E Z = 2, Var = 8/5, 4. zentr. Moment = 424/25 = Formel
+  q = 7: s = 7 Punkte, 823543 Formen, E Z = 3, Var = 18/7, 4. zentr. Moment = 14598/343 = Formel
+  q = 11: s = 11 Punkte, 19487171 Formen, E Z = 5, Var = 50/11, 4. zentr. Moment = 155750/1331 = Formel
+(c) Formel / q^2 bei s = q + 2
+  q =      4: Formel/q^2 = 3.306885
+  q =      5: Formel/q^2 = 2.972928
+  q =      7: Formel/q^2 = 2.447348
+  q =      8: Formel/q^2 = 2.257862
+  q =      9: Formel/q^2 = 2.103790
+  q =     11: Formel/q^2 = 1.870791
+  q =     13: Formel/q^2 = 1.704343
+  q =    101: Formel/q^2 = 0.873960
+  q =   1009: Formel/q^2 = 0.762391
+  q =  10007: Formel/q^2 = 0.751249
+  q = 100003: Formel/q^2 = 0.750125
+  beschraenkt (Grenzwert 3/4 aus 6 binom(h,2) u^2): O(q^2) bestaetigt
+Ende momente.py
+== geometrie.py
+(a) dualer Schlussschritt, alle 3-Raeume u
+  F_2^6: 1395 Raeume u; Mitglieder je Fall: {(1, 'u in a1+a2'): 9, (2, 'a1 n a2 in u'): 12, (2, 'beides'): 3, (2, 'u in a1+a2'): 12}; Schnitt 0: keine
+  F_2^7: 11811 Raeume u; Mitglieder je Fall: {(1, 'u in a1+a2'): 9, (2, 'a1 n a2 in u'): 28, (2, 'beides'): 3, (2, 'u in a1+a2'): 12}; Schnitt 0: keine
+  F_3^6: 33880 Raeume u; Mitglieder je Fall: {(1, 'u in a1+a2'): 16, (2, 'a1 n a2 in u'): 36, (2, 'beides'): 4, (2, 'u in a1+a2'): 36}; Schnitt 0: keine
+(b) zweiter Durchgang mit K in A_1
+  F_2^6, dim K = 1: 1395 Raeume U, davon 8 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+  F_2^6, dim K = 2: 1395 Raeume U, davon 0 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+  F_2^7, dim K = 1: 11811 Raeume U, davon 112 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+  F_2^7, dim K = 2: 11811 Raeume U, davon 24 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+  F_3^6, dim K = 1: 33880 Raeume U, davon 27 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+  F_3^6, dim K = 2: 33880 Raeume U, davon 0 mit drei Fehlschlaegen; dort stets dim(U n A_2) >= d-4
+(c) Lochabsorption und Geradenereignis, Stichproben
+  8430 Absorptionsfaelle: Kriterium des Texts == direkte Pruefung
+  1614 Geradenereignisse: Urbild in x0 + K stets echt oder leer
+Ende geometrie.py
+== identitaeten.py
+Instanzen
+  Z-T-artig mit Ausreissern: p = 5, d = 4, n = 6, |D| = 15, delta = 206, u = 195; (i)-(v) ok [Kappung 0x, Klassenfall 38x aktiv], (vi)/(vii) 120 Raeume T, 120 Flats B, (viii) 180 Paare (B, w), davon 63 mit F(B+w) < F(B) (Verlustterm noetig)
+  W in H (u = 0): p = 5, d = 4, n = 6, |D| = 15, delta = 185, u = 0; (i)-(v) ok [Kappung 0x, Klassenfall 0x aktiv], (vi)/(vii) 120 Raeume T, 120 Flats B, (viii) 180 Paare (B, w), davon 0 mit F(B+w) < F(B) (Verlustterm noetig)
+  lang (q+2) mit Ausreissern: p = 3, d = 4, n = 5, |D| = 10, delta = 31, u = 28; (i)-(v) ok [Kappung 0x, Klassenfall 27x aktiv], (vi)/(vii) 80 Raeume T, 80 Flats B, (viii) 120 Paare (B, w), davon 28 mit F(B+w) < F(B) (Verlustterm noetig)
+  Z-T-artig, d = 5: p = 5, d = 5, n = 6, |D| = 15, delta = 1029, u = 1001; (i)-(v) ok [Kappung 0x, Klassenfall 283x aktiv], (vi)/(vii) 120 Raeume T, 120 Flats B, (viii) 180 Paare (B, w), davon 73 mit F(B+w) < F(B) (Verlustterm noetig)
+  duenn, viele Loecher: p = 5, d = 4, n = 6, |D| = 15, delta = 203, u = 301; (i)-(v) ok [Kappung 1085x, Klassenfall 174x aktiv], (vi)/(vii) 120 Raeume T, 120 Flats B, (viii) 180 Paare (B, w), davon 166 mit F(B+w) < F(B) (Verlustterm noetig)
+(ix) Hilfsrechnung: n <= 2 M0/a0 bei M0 b0 <= a0^2/2
+  678 Zufallsfaelle mit erfuellter Voraussetzung, Schluss stets richtig
+Ende identitaeten.py
+== Ende
