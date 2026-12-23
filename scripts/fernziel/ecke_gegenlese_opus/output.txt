@@ -1,0 +1,69 @@
+Gegenlese Opus zu R3_TQ_ECKE_ASTRA.md, eigener Pruefer
+== A: Paragraph 1-2 direkt aus der Definition ==
+q=2 n=4 t=2: 6 Mengen, min d=2, max V/(Pd)=0.1667, max (tV-W)/((q-1)R)=1.4074, max W_C/(qk)=1.5000  OK
+q=3 n=4 t=2: 4 Mengen, min d=9, max V/(Pd)=0.1228, max (tV-W)/((q-1)R)=1.1451, max W_C/(qk)=0.8889  OK
+q=3 n=5 t=3: 6 Mengen, min d=29, max V/(Pd)=0.1350, max (tV-W)/((q-1)R)=1.3261, max W_C/(qk)=0.8889  OK
+q=4 n=6 t=4: 2 Mengen, min d=389, max V/(Pd)=0.1240, max (tV-W)/((q-1)R)=1.2952, max W_C/(qk)=0.6417  OK
+q=5 n=5 t=3: 2 Mengen, min d=168, max V/(Pd)=0.1124, max (tV-W)/((q-1)R)=1.0763, max W_C/(qk)=0.6000  OK
+q=4 n=4 t=2: 3 Mengen, min d=15, max V/(Pd)=0.1153, max (tV-W)/((q-1)R)=1.0255, max W_C/(qk)=0.4583  OK
+q=3 n=4: MDS + 1,2,3,5,8 Punkte, max V/(Pd)=0.1053, max (tV-W)/((q-1)R)=1.0000  OK
+q=5 n=4: MDS + 1,2,3,5,8 Punkte, max V/(Pd)=0.0883, max (tV-W)/((q-1)R)=0.8167  OK
+q=5 n=5: MDS + 1,2,3,5,8 Punkte, max V/(Pd)=0.1063, max (tV-W)/((q-1)R)=1.0500  OK
+q=7 n=4: MDS + 1,2,3,5,8 Punkte, max V/(Pd)=0.0727, max (tV-W)/((q-1)R)=0.6667  OK
+q=2 n=4: alle 2376 blockierenden Mengen mit |S|<=7, max V/(Pd)=0.3000, max (tV-W)/((q-1)R)=1.7778  OK
+A: 23 Zufallsmengen und die Faelle darueber: (1'),(3),Sum h<=4R,(5),Sum k=tR/3,(2) alle exakt erfuellt
+== B: Punktierung und Paritaet (Paragraph 4) ==
+q=3: d=11, Woerter im Abstand>=2: 81, Sum_x Sum_i |deg-1| = 307 <= q*Sum dev = 954  OK
+q=3: d=11, Woerter im Abstand>=2: 83, Sum_x Sum_i |deg-1| = 293 <= q*Sum dev = 918  OK
+q=3: d=12, Woerter im Abstand>=2: 77, Sum_x Sum_i |deg-1| = 267 <= q*Sum dev = 936  OK
+q=5: d=1449, Woerter im Abstand>=2: 33743, Sum_x Sum_i |deg-1| = 331463 <= q*Sum dev = 823340  OK
+q=4 Hyperoval-Kern: d=0, far=2880, Sum|deg-1|=0, Sum dev=0 (Positivkontrolle: Spaltengraph 1-regulaer)
+== C: Hyperovalbau, abhaengige Spaltentripel ==
+q=2: 0 abhaengige Tripel
+q=4: 0 abhaengige Tripel
+q=8: 0 abhaengige Tripel
+q=16: 0 abhaengige Tripel
+q=3: 1 abhaengige Tripel, z.B. (1, 2, 3)
+q=5: 2 abhaengige Tripel, z.B. (1, 4, 5)
+q=7: 3 abhaengige Tripel, z.B. (1, 6, 7)
+== D: Formelwerte (exakt) ==
+(6) bei t=q+j, normiert q^(t-2); Grenzwert 4(j+1)
+  q=5: j=0: 0.518403, j=1: 0.883652, j=2: 1.142546, j=3: 1.326700
+  q=11: j=0: 1.200072, j=1: 2.160393, j=2: 2.932969, j=3: 3.556955
+  q=101: j=0: 3.322948, j=1: 6.526784, j=2: 9.616274, j=3: 12.595958
+  q=1001: j=0: 3.921423, j=1: 7.827345, j=2: 11.717836, j=3: 15.592964
+  q=100001: j=0: 3.999200, j=1: 7.998240, j=2: 11.997121, j=3: 15.995841
+(7) gegen R2-K, ungerade q: Mindestueberschuss, normiert q^(q-3)
+  q=3: (7) 1 (1.0000), R2-K 1 (1.0000)
+  q=5: (7) 6 (0.2400), R2-K 15 (0.6000)
+  q=7: (7) 826 (0.3440), R2-K 1565 (0.6518)
+  q=9: (7) 245205 (0.4614), R2-K 381263 (0.7174)
+  q=11: (7) 121330486 (0.5660), R2-K 163416237 (0.7623)
+  q=13: (7) 90792640560 (0.6586), R2-K 109587909379 (0.7949)
+  q=15: (7) 96097906518589 (0.7407), R2-K 106345504069895 (0.8196)
+  q=17: (7) 137008200522095150 (0.8137), R2-K 141274071992682060 (0.8390)
+  q=19: (7) 253538757202454747900 (0.8790), R2-K 246516495415058472097 (0.8547)
+  q=21: (7) 591552919051072381522524 (0.9377), R2-K 547291615990698524922935 (0.8675)
+  q=23: (7) 1700050779058320674053437095 (0.9906), R2-K 1507243569762977143895056439 (0.8783)
+  q=31: (7) 664038066686078239846549285908559841494587 (1.1590), R2-K 520317539375102112990053868194253397805759 (0.9081)
+  q=43: (7) 289641119469011303694539491331775490319067790127231279308449544973 (1.3278), R2-K 203486085579050654250745282048764967385572474904770620316100441161 (0.9328)
+  erstes ungerades q mit (7) > R2-K: 19
+(6) bei t=q gegen Satz O (3,01 ab q>=48559; >3 ab q=4592):
+  (6) > 3 ab q=63, > 3,01 ab q=64
+(6) gegen Nr. 313 (K3D-gewichtet g(q,t), q>=4) im Bereich q<=t<=2q-2:
+  q=4: (6) staerker fuer t in -..- (0 Werte), Nr. 313 staerker fuer 3 Werte (t=4..6)
+  q=5: (6) staerker fuer t in -..- (0 Werte), Nr. 313 staerker fuer 4 Werte (t=5..8)
+  q=7: (6) staerker fuer t in -..- (0 Werte), Nr. 313 staerker fuer 6 Werte (t=7..12)
+  q=11: (6) staerker fuer t in 15..20 (6 Werte), Nr. 313 staerker fuer 4 Werte (t=11..14)
+  q=17: (6) staerker fuer t in 17..32 (16 Werte), Nr. 313 staerker fuer 0 Werte
+  q=31: (6) staerker fuer t in 31..60 (30 Werte), Nr. 313 staerker fuer 0 Werte
+  q=101: (6) staerker fuer t in 101..200 (100 Werte), Nr. 313 staerker fuer 0 Werte
+(6) bei t=q gegen Nr. 306 (d/Q >= 2(q-1)/(q+1+2/q^2)):
+  (6) staerker ab q=19
+  q=4, t=q: (6) gibt Delta>=7; Register Nr. 277: Delta>=38
+  q=5, t=q: (6) gibt Delta>=65; Register Nr. 278: Delta>=334
+  q=6, t=q: (6) gibt Delta>=841; Register Nr. 279: Delta>=3535
+  q=5, t=4: (7) gibt Delta(4,7,5)>=6 (kein OA(5^4;4,7,5); Nr. 357 nennt KKOe)
+== E: lokale Muster aus Paragraph 5 ==
+  q=3..31 ungerade: k=h, W=3h(h-1) und k=2(q-1), W=3(q-1)^2  OK
+ENDE
