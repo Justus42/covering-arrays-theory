@@ -3123,3 +3123,15 @@ Lieferung: [`CSP_KONSISTENZ_Q4_OPUS.md`](CSP_KONSISTENZ_Q4_OPUS.md), `scripts/fe
 - **Einordnung:** Erstmals sieht ein Test bei der Ergänzbarkeit mehr als Paar-Zählungen. Die Widerlegung bei k = 3 braucht zwei Netze, ist also nicht rein lokal.
   - Einschränkung: Bei q = 4 liegt das Hindernis in der Ableitung (Z4 hat keine Transversale). Bei ungeradem q ≥ 5 sind die Ableitungen immer ergänzbar, das Hindernis wäre global (Satz SY, Nachtrag 209).
   - Ein Test bei ungeradem q braucht ein nicht ergänzbares Testobjekt. Das ist dieselbe Lücke wie in Nachtrag 209.
+
+## Nachtrag 213 – Gegenlese Satz SY (Dot), 23.12.2026
+
+Lieferung: [`STAERKE5_DREIECK_GEGENLESE_DOT.md`](STAERKE5_DREIECK_GEGENLESE_DOT.md) (Upload). Dots Prüfer liegt unter `scripts/fernziel/staerke5_dreieck/gegenlese_dot/` (`check.py`, `output.txt`, `SHA256SUMS`). Kurzabnahme.
+
+- **Reproduziert:** `check.py` aus dem Bericht entnommen, unter `python3 -I` in 2,5 s mit Exit-Code 0. Die Ausgabe stimmt mit Dots Tabelle überein (Profile, FL-Masken, 512/4/4 bei q = 3, Mantel-Zahlen).
+- **Urteil Dot:** Lemma PR, Lemma U, Satz SY (alle vier Schritte), SY′ und §5 tragen. Dot hat Bruck 1963 im Original geprüft: Für Defizienz 2 gilt die Schranke q > 4, keine Körperannahme nötig.
+  - SY selbst braucht weder Bruck noch ungerades q; die Bedingung ist q ≥ 4.
+  - Präzisierungen: K1 (gemeint sind „q − 1 Tangenten, deren Berührpunkt nicht V ist“), K2 (Y und W in verschiedenen Spalten), K3 („genau ein flaches Paar“ nur für ungerades q ≥ 5 bei vorhandener Ergänzung).
+- **Neu eingetragen: Nr. 359 (B).**
+- **Folgerung (Dot, Teil 2, Punkt 1):** Für eine vollständig gegebene Fastebene ungerader Ordnung q ≥ 5 ist die Ergänzbarkeit ein **2-SAT-Problem** auf q² Bits, entscheidbar in Polynomialzeit. Der modulare Test aus Notiz 141 ist dafür unnötig. Er bleibt nur für **teilweise** bekannte Objekte interessant (Teil 2, Punkt 2).
+- **Offen:** ein nicht ergänzbares Testobjekt ungerader Ordnung. Dots Vorschlag (Teil 2, Punkt 3): zwei oder drei vollständige Ableitungen kompatibel verkleben und ein partielles Zertifikat suchen; frühestens in Ordnung 25 oder 27, mit nicht desarguesschen lokalen Ebenen. Unterhalb davon gibt es nur Positivkontrollen.
