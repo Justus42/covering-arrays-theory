@@ -3317,3 +3317,27 @@ Lieferung (Upload): [`R3_TQ_DASZKO_TRANSFER_DOT.md`](R3_TQ_DASZKO_TRANSFER_DOT.m
   - Global auf 3-Flächen übertragen: Wegen der Geradeneinfachheit haben die losen Grade nur die Werte 1 oder q; Cauchy–Schwarz wird zur exakten Identität UW − V² = AB_l(q−1)², der Zeilen-Floor mit Gesamtpool bleibt null.
   - Lokaler Kontrollzeuge CA(q² + 6(q−1); 2, 4, q) mit sechs vollen 2-Flächen an einem Punkt; für Primzahlen q ≥ 11 erzwingt das Restpool-Argument dort nichts.
 - **Einordnung:** Kein neuer Angriff auf Lemma Z. Ein Hebel bräuchte eine Kopplung zwischen verschiedenen Schnitten oder Ankerschichten; das ist die bekannte Hauptschwierigkeit (vgl. Nr. 366). Belegart C, Autor OpenAI; eine Fremdgegenlese lohnt nur, falls der Strang wieder aufgenommen wird.
+
+## Nachtrag 229 – Lemma Z, Kopplung zwischen Schnitten (Sol, PR #714), 23.12.2026
+
+Lieferung: [`LEMMA_Z_KOPPLUNG_SOL.md`](LEMMA_Z_KOPPLUNG_SOL.md), `scripts/fernziel/lemma_z_kopplung/sol/` (GPT-6.2 Sol in Codex). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` vergleicht selbst und meldet „bytegleich“ (2 s).
+- **Ergebnis (Belegart C, vor Fremdgegenlese):** Teilschritte, Lemma Z bleibt offen.
+  - **Gemeinsames Nachbarbudget:** Für eine fest gewählte Familie von Viererschnitten erzeugen O(Q) Zusatzzeilen unter (L) über alle Schnitte und Ankerschichten zusammen höchstens O(√q·B) Zuwachs an gekappter Überlast Ξ. Das ist die erste Bilanz, die Nachbarinzidenzen und Eckpaare zwischen verschiedenen Schnitten teilt. Gegenstück zu Z2 (Nr. 366): Dort lässt sich Zweig (b) billig erzwingen, die gekappte Fassung (b′) dagegen nicht mit O(Q) Zeilen.
+  - **Schwellenwechsel:** Bei beweglicher Schwelle kontrolliert ein gemischtes Überschussmoment die Umbuchung vorhandener Ecken; Schranke für Überlagerungen auf o(q) Scheiben bei höchstens einer Zusatzzeile je altem Wort. Das beantwortet Heliums Teil 2, Punkt 3 (Nachtrag 225), teilweise.
+  - **Quaderbau:** Mit Überschussmasse höchstens Q entstehen schwere Schnitte über mindestens B/6 alten Wörtern; das Zeilenmodell erfüllt (L) und alle Stärke-q-Projektionen bis auf eine. Zeuge dafür, wie nah man an Zweig (b) kommt, aber kein Fensterarray.
+- **Einordnung:** Der allgemeine Zweig (b′) bleibt offen. Erstmals gibt es aber eine Kopplungsungleichung über mehrere Schnitte, die mehr leistet als die Einzelschnitt-Bilanzen. Vor jedem Weiterbau braucht sie eine Fremdgegenlese (Opus oder Gemini; Autor OpenAI).
+
+## Nachtrag 230 – Zweite Fremdgegenlese Ecke (Opus, PR #715), 23.12.2026
+
+Lieferung: [`R3_TQ_ECKE_GEGENLESE_OPUS.md`](R3_TQ_ECKE_GEGENLESE_OPUS.md), Prüfer `scripts/fernziel/ecke_gegenlese_opus/` (exakt, nur Standardbibliothek). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 18 s, OK.
+- **Urteil Opus:** Beide Schranken tragen, Präzisierungen P1–P4 (decken sich mit Geminis K3/K5). R3 bei t = q + j: Faktor 4(j+1) − O_j(1/q) (Nr. 315); R2 bei t = q − 1, q ungerade: Faktor 2 − o(1) (Nr. 316).
+- **Korrektur meinerseits:** Den Auftrag hatte ich nach der veralteten Zeile TQ-ECKE in `ANSAETZE.md` gestellt („C, ohne Gegenlese“). Das Register führt Nr. 315 und 316 seit Nachtrag 125 als B nach Geminis Gegenlese. Die Opus-Lesung ist damit eine zweite Fremdgegenlese. Die Zeile TQ-ECKE ist jetzt nachgezogen (B, Zellbezeichnung R2 statt R4).
+- **Befunde zur Einordnung:**
+  - O2: „verdoppelt R2-K“ gilt nur asymptotisch; für ungerade q ≤ 17 ist (7) schwächer als R2-K (q = 5: 6 gegen 15), ab q = 19 stärker.
+  - O3: (6) überholt Satz O in dessen ganzem Geltungsbereich; Nr. 313 bleibt bei kleinem t stärker; Nr. 306 wird ab q = 19 überholt.
+  - O4: Satz K bei q = 5 ist von Hand verträglich.
+  - O5: Nr. 365 bleibt als Modellaussage; für Lemma Z ist sie durch Nr. 315 überdeckt (in der Zeile vermerkt).
