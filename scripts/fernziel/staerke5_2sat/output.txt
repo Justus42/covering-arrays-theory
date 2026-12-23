@@ -1,0 +1,10 @@
+STAERKE5-2SAT-ASTRA | miquelsche Positivkontrollen
+q=5: Sternrekonstruktionen=25, Bogenpruefungen=2500, direkte FL-Tabellen=250
+q=5: Zweiarme-Projektionen auf 4 Spaltentripeln gleich, je 100 Aussenwoerter; Ovalpunkte auf Gegenklassen
+q=7: Sternrekonstruktionen=49, Bogenpruefungen=14406, direkte FL-Tabellen=1029
+q=7: Zweiarme-Projektionen auf 20 Spaltentripeln gleich, je 294 Aussenwoerter; Ovalpunkte auf Gegenklassen
+q=11: Sternrekonstruktionen=1, Bogenpruefungen=1210, direkte FL-Tabellen=0
+q=11: Zweiarme-Projektionen auf 120 Spaltentripeln gleich, je 1210 Aussenwoerter; Ovalpunkte auf Gegenklassen
+q=17: Sternrekonstruktionen=1, Bogenpruefungen=4624, direkte FL-Tabellen=0
+q=17: Zweiarme-Projektionen auf 560 Spaltentripeln gleich, je 4624 Aussenwoerter; Ovalpunkte auf Gegenklassen
+OK
