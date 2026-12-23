@@ -1,0 +1,9 @@
+q N excess central heavy faces forced-row counts, exact pair totals
+5 49 24 6x 5 active rows 1 max V-U 16 pairs 228 CS lower 32/3
+7 85 36 6x 7 active rows 1 max V-U 12 pairs 378 CS lower 48/7
+11 181 60 6x 11 active rows 0 max V-U -20 pairs 750 CS lower 0
+13 241 72 6x 13 active rows 0 max V-U -48 pairs 972 CS lower 0
+23 661 132 6x 23 active rows 0 max V-U -308 pairs 2442 CS lower 0
+31 1141 180 6x 31 active rows 0 max V-U -660 pairs 4050 CS lower 0
+global 3 49 tight 3 loose 487 nonzero slack rows 49
+global 4 532 tight 0 loose 10640 nonzero slack rows 532
