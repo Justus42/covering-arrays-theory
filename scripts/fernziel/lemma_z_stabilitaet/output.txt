@@ -1,0 +1,99 @@
+== Teil A: vorhandene Arrays, alle Ankerpaare (min/Mittel/max ueber die Ankerpaare)
+CA_33_3_5_3_s1.txt: N=33 d/Q=2.00; Ankerpaare 10, davon (L): 10; V/Streuung 0.283/0.283/0.283; Spur K'/Streuung 0.283/0.283/0.283; Spur K/Streuung 0.528/0.528/0.528; V/(qB) 0.370/0.370/0.370; W0/((q-1)B) 0.556..0.556; gesaettigte Paare 6..6 von 81; max k_F 2..2
+CA_34_3_5_3_s1.txt: N=34 d/Q=2.33; Ankerpaare 10, davon (L): 1; V/Streuung 0.252/0.270/0.299; Spur K'/Streuung 0.252/0.278/0.304; Spur K/Streuung 0.521/0.575/0.634; V/(qB) 0.342/0.364/0.424; W0/((q-1)B) 0.537..0.667; gesaettigte Paare 6..8 von 81; max k_F 3..3
+CA35.txt: N=35 d/Q=2.67; Ankerpaare 10, davon (L): 10; V/Streuung 0.218/0.252/0.282; Spur K'/Streuung 0.218/0.268/0.294; Spur K/Streuung 0.437/0.570/0.668; V/(qB) 0.325/0.378/0.434; W0/((q-1)B) 0.574..0.667; gesaettigte Paare 4..12 von 81; max k_F 3..4
+CA_36_3_5_3_s1.txt: N=36 d/Q=3.00; Ankerpaare 10, davon (L): 4; V/Streuung 0.097/0.149/0.177; Spur K'/Streuung 0.123/0.183/0.252; Spur K/Streuung 0.355/0.493/0.570; V/(qB) 0.160/0.247/0.299; W0/((q-1)B) 0.537..0.685; gesaettigte Paare 4..13 von 81; max k_F 4..5
+CA_40_3_5_3_s1.txt: N=40 d/Q=4.33; Ankerpaare 10, davon (L): 1; V/Streuung 0.129/0.188/0.224; Spur K'/Streuung 0.180/0.257/0.308; Spur K/Streuung 0.533/0.591/0.701; V/(qB) 0.249/0.345/0.420; W0/((q-1)B) 0.685..0.926; gesaettigte Paare 9..17 von 81; max k_F 6..6
+CA45-plus.txt: N=45 d/Q=6.00; Ankerpaare 10, davon (L): 10; V/Streuung 0.061/0.098/0.154; Spur K'/Streuung 0.130/0.249/0.326; Spur K/Streuung 0.379/0.500/0.581; V/(qB) 0.152/0.250/0.393; W0/((q-1)B) 0.593..0.889; gesaettigte Paare 12..18 von 81; max k_F 7..7
+CA45-minus.txt: N=45 d/Q=6.00; Ankerpaare 10, davon (L): 10; V/Streuung 0.061/0.098/0.154; Spur K'/Streuung 0.130/0.260/0.342; Spur K/Streuung 0.379/0.505/0.598; V/(qB) 0.152/0.250/0.393; W0/((q-1)B) 0.593..0.889; gesaettigte Paare 12..18 von 81; max k_F 7..7
+CA_380_4_6_4_s1.txt: N=380 d/Q=7.75; Ankerpaare 15, davon (L): 0; V/Streuung 0.333/0.372/0.397; Spur K'/Streuung 0.455/0.487/0.523; Spur K/Streuung 0.984/1.036/1.105; V/(qB) 0.886/0.991/1.038; W0/((q-1)B) 1.091..1.190; gesaettigte Paare 38..56 von 256; max k_F -
+CA_420_4_6_4_s1.txt: N=417 d/Q=10.06; Ankerpaare 15, davon (L): 0; V/Streuung 0.338/0.359/0.381; Spur K'/Streuung 0.445/0.476/0.504; Spur K/Streuung 1.122/1.148/1.185; V/(qB) 1.023/1.106/1.184; W0/((q-1)B) 1.189..1.327; gesaettigte Paare 56..78 von 256; max k_F -
+CA_4250_5_7_5.txt: N=4250 d/Q=9.00; Ankerpaare 21, davon (L): 21; V/Streuung 0.000/0.296/0.468; Spur K'/Streuung 0.000/0.326/0.519; Spur K/Streuung 0.000/0.637/1.148; V/(qB) 0.000/0.910/1.430; W0/((q-1)B) 0.840..1.420; gesaettigte Paare 0..85 von 625; max k_F 9..50
+== Teil B: CA(4250; 5, 7, 5) je Ankerpaar
+Anker (0, 1): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=48020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=11125 Gamma0=11500
+Anker (0, 2): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=47520.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=10875 Gamma0=11125
+Anker (0, 3): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=47020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=10875 Gamma0=11000
+Anker (0, 4): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=49020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=11500 Gamma0=11875
+Anker (0, 5): (L)=ja V=13058.3 K'=13870.8 K=38887.7 Streuung=48300.0 V/(qB)=0.8357 gesaettigt=80 max D=8 max k_F=10 sauber=0/2000 W0=14750 Gamma0=17375
+Anker (0, 6): (L)=ja V=19768.8 K'=19768.8 K=51784.6 Streuung=48200.0 V/(qB)=1.2652 gesaettigt=65 max D=7 max k_F=15 sauber=0/2250 W0=16500 Gamma0=19500
+Anker (1, 2): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=47520.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=10750 Gamma0=11125
+Anker (1, 3): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=47020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=10750 Gamma0=11000
+Anker (1, 4): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=49020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=11375 Gamma0=11875
+Anker (1, 5): (L)=ja V=14416.7 K'=14416.7 K=39609.8 Streuung=48800.0 V/(qB)=0.9227 gesaettigt=85 max D=7 max k_F=10 sauber=0/2125 W0=15500 Gamma0=18375
+Anker (1, 6): (L)=ja V=21683.3 K'=24745.8 K=43847.1 Streuung=47700.0 V/(qB)=1.3877 gesaettigt=65 max D=6 max k_F=15 sauber=0/2250 W0=16750 Gamma0=20375
+Anker (2, 3): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=46520.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=10500 Gamma0=10625
+Anker (2, 4): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=48520.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=0/2375 W0=11125 Gamma0=11500
+Anker (2, 5): (L)=ja V=19009.8 K'=20447.3 K=35100.9 Streuung=48300.0 V/(qB)=1.2166 gesaettigt=70 max D=7 max k_F=10 sauber=0/2125 W0=15750 Gamma0=19750
+Anker (2, 6): (L)=ja V=22345.8 K'=22345.8 K=45191.5 Streuung=47700.0 V/(qB)=1.4301 gesaettigt=65 max D=6 max k_F=15 sauber=0/2375 W0=17750 Gamma0=21000
+Anker (3, 4): (L)=ja V=12223.7 K'=14036.2 K=21369.1 Streuung=48020.0 V/(qB)=0.7823 gesaettigt=0 max D=0 max k_F=50 sauber=125/2375 W0=11125 Gamma0=11375
+Anker (3, 5): (L)=ja V=13379.2 K'=14004.2 K=39095.6 Streuung=47800.0 V/(qB)=0.8563 gesaettigt=85 max D=8 max k_F=10 sauber=0/2125 W0=15625 Gamma0=18625
+Anker (3, 6): (L)=ja V=19400.0 K'=20775.0 K=54771.7 Streuung=47700.0 V/(qB)=1.2416 gesaettigt=45 max D=5 max k_F=15 sauber=0/2375 W0=17625 Gamma0=20250
+Anker (4, 5): (L)=ja V=18395.8 K'=20645.8 K=39905.5 Streuung=49800.0 V/(qB)=1.1773 gesaettigt=85 max D=8 max k_F=10 sauber=0/2125 W0=16625 Gamma0=21125
+Anker (4, 6): (L)=ja V=14875.0 K'=17187.5 K=41286.2 Streuung=47700.0 V/(qB)=0.9520 gesaettigt=55 max D=4 max k_F=15 sauber=0/2000 W0=13625 Gamma0=16375
+Anker (5, 6): (L)=ja V=0.0 K'=0.0 K=0.0 Streuung=29000.0 V/(qB)=0.0000 gesaettigt=70 max D=13 max k_F=9 sauber=0/2250 W0=17625 Gamma0=23375
+== Teil C: Netzrueckzuege (Satz N6), Anker (q, q+1); mit (L): Farben je auf einer Geraden der fehlenden Schar
+q=3: |W|=15 N=45 d/Q=6; (L)=nein V=0.0 K'=0.0 K=0.0 Streuung=72.0 einfarbig=18 gesaettigt=14 max D=6 max k_F=- W0=54 Gamma0=66
+Netzrueckzug q=3, alle Ankerpaare: N=45 d/Q=6.00; Ankerpaare 10, davon (L): 0; V/Streuung 0.000/0.092/0.270; Spur K'/Streuung 0.000/0.148/0.500; Spur K/Streuung 0.000/0.584/0.997; V/(qB) 0.000/0.185/0.741; W0/((q-1)B) 0.444..1.889; gesaettigte Paare 0..30 von 81; max k_F -
+q=5: |W|=45 N=5625 d/Q=20; (L)=nein V=0.0 K'=0.0 K=0.0 Streuung=15000.0 einfarbig=2500 gesaettigt=100 max D=20 max k_F=- W0=37500 Gamma0=77000
+q=3 mit (L): |W|=15 N=45 d/Q=6; (L)=ja V=0.0 K'=0.0 K=0.0 Streuung=162.0 einfarbig=18 gesaettigt=24 max D=4 max k_F=6 W0=72 Gamma0=72
+Netzrueckzug q=3 mit (L), alle Ankerpaare: N=45 d/Q=6.00; Ankerpaare 10, davon (L): 4; V/Streuung 0.000/0.069/0.188; Spur K'/Streuung 0.000/0.289/0.656; Spur K/Streuung 0.000/0.984/2.267; V/(qB) 0.000/0.133/0.444; W0/((q-1)B) 0.167..2.000; gesaettigte Paare 0..45 von 81; max k_F 6..6
+q=4 mit (L): |W|=28 N=448 d/Q=12; (L)=ja V=0.0 K'=0.0 K=0.0 Streuung=2496.0 einfarbig=192 gesaettigt=108 max D=9 max k_F=12 W0=1728 Gamma0=1728
+Netzrueckzug q=4 mit (L), alle Ankerpaare: N=448 d/Q=12.00; Ankerpaare 15, davon (L): 5; V/Streuung 0.000/0.064/0.208; Spur K'/Streuung 0.000/0.359/0.622; Spur K/Streuung 0.000/1.073/2.508; V/(qB) 0.000/0.208/0.750; W0/((q-1)B) 0.167..3.000; gesaettigte Paare 16..192 von 256; max k_F 12..12
+q=5 mit (L): |W|=45 N=5625 d/Q=20; (L)=ja V=0.0 K'=0.0 K=0.0 Streuung=42500.0 einfarbig=2500 gesaettigt=320 max D=16 max k_F=20 W0=40000 Gamma0=40000
+== Teil D: Zufallsproben (blockierende Obermengen, fester Seed), alle Ankerpaare
+q=3: 240 Paare (Array, Ankerpaar) aus CA_33_3_5_3_s1.txt plus (1, 3, 8, 20) Zufallszeilen, alle Kontrollen bestanden
+q=4: 60 Paare (Array, Ankerpaar) aus CA_380_4_6_4_s1.txt plus (5, 40) Zufallszeilen, alle Kontrollen bestanden
+q=3: 12 gierig gebaute geradeneinfache Arrays (N = [44, 44, 45, 45, 46, 47, 47, 48, 48, 48, 49, 49]; 50 Versuche), je 10 Ankerpaare, alle mit (L); alle Kontrollen bestanden
+== Teil E: Zahlen zu Satz N10 (rational)
+q=64 C=1: rechte Seite / (qB) >= 0.3101 >= 1/4
+q=256 C=1: rechte Seite / (qB) >= 0.4530 >= 1/4
+q=256 C=2: rechte Seite / (qB) >= 0.3773 >= 1/4
+q=1024 C=1: rechte Seite / (qB) >= 0.4883 >= 1/4
+q=1024 C=2: rechte Seite / (qB) >= 0.4696 >= 1/4
+q=1024 C=4: rechte Seite / (qB) >= 0.4083 >= 1/4
+q=4096 C=1: rechte Seite / (qB) >= 0.4971 >= 1/4
+q=4096 C=2: rechte Seite / (qB) >= 0.4924 >= 1/4
+q=4096 C=4: rechte Seite / (qB) >= 0.4772 >= 1/4
+q=4096 C=8: rechte Seite / (qB) >= 0.4231 >= 1/4
+q=10000 C=1: rechte Seite / (qB) >= 0.4988 >= 1/4
+q=10000 C=2: rechte Seite / (qB) >= 0.4969 >= 1/4
+q=10000 C=4: rechte Seite / (qB) >= 0.4907 >= 1/4
+q=10000 C=8: rechte Seite / (qB) >= 0.4686 >= 1/4
+q=1000000 C=1: rechte Seite / (qB) >= 0.5000 >= 1/4
+q=1000000 C=2: rechte Seite / (qB) >= 0.5000 >= 1/4
+q=1000000 C=4: rechte Seite / (qB) >= 0.4999 >= 1/4
+q=1000000 C=8: rechte Seite / (qB) >= 0.4997 >= 1/4
+== Kontrollen (Anzahl ausgewerteter Bedingungen)
+(L): m_F <= q: 790
+Ankerflaechen getroffen: 581
+Gamma0 = Summe kappa: 206
+H Hauptzaehlung je Schicht: 10862
+K' >= V: 581
+L1 Summe: 581
+L1 punktweise: 73642
+L1 unsaubere Zeilen <= 4qd: 581
+L2 Ecken <= 2V: 581
+L2 a0 <= 2V: 581
+L3 Nullstellen <= V/2: 581
+L3 Symmetrie: 581
+L3 a0 > n/2: 581
+L4 Ecken = m(m-1): 10882
+L4 Flaechenungleichung: 10882
+L4 Summe u <= 2 V_sigma: 206
+L4 kappa <= m(m-1): 10882
+L4 rho' <= k_F: 790
+L5 D_sigma: 581
+L5 Gamma0 <= X: 206
+N9 Flaechenschranke: 10882
+S (q-1)*sauber <= W0_N: 1753
+S Gamma0_N <= a^2 + 2b (Gleitkomma): 1753
+S W0_N <= Gamma0_N + Fehler + 2V: 1753
+Schichten blockieren (Groesse): 581
+Spur K >= Spur K': 161
+Summe delta = d: 581
+Ueberlast <= Ecken: 581
+Ueberschuss je Richtungspaar = c_sigma: 2222
+V >= 0: 581
+Zeilen verschieden: 581
+alte Flaechen getroffen: 2222
+k_F = Summe der Schichtueberschuesse: 2222
