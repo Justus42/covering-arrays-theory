@@ -1,0 +1,422 @@
+Gegenlese STAERKE5-BZ: unabhaengige Rechnung.  Soll = Bericht bzw. ../output.txt, Ist = eigene Programme.
+Eigenes PG(2,q); Lage V = Fernpunkt der Senkrechten, a: x = 0, b: Ferngerade (wie Lemma P).
+
+== B1. PG(2,8): Boegen der Form, Paare ==
+  PG(2,8): N_Form (Teilbogenzaehlung M_7 und Bogenaufzaehlung)               Ist (4480, 4480)           Soll (4480, 4480)           gleich
+  PG(2,8): Boegen je Paar min, max; Zahl der Paare                           Ist [70, 70, 1344]         Soll [70, 70, 1344]         gleich
+  PG(2,8): Paare mit >= 21 Boegen                                            Ist 1344                   Soll 1344                   gleich
+  PG(2,8): Rang ueber GF(2), Z gegen Punkte != V (Bericht: 27)               Ist 27                     Soll 27                     gleich
+  PG(2,8): M_0..M_5 direkt = universelle Werte (a)                           Ist [1, 56, 1344, 15680, 78400, 122304] Soll [1, 56, 1344, 15680, 78400, 122304] gleich
+  PG(2,8): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (94080, 0)             Soll (94080, 0)             gleich
+  PG(2,8): 6 M_6 direkt = Formel (b) mit F_2, G direkt                       Ist 188160                 Soll 188160                 gleich
+  PG(2,8): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt           Ist 37632                  Soll 37632                  gleich
+  PG(2,8): Teile von (c): F_ab, F_aa, F_bb                                   Ist (18816, 9408, 9408)    Soll (18816, 9408, 9408)    gleich
+  PG(2,8): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)    Ist (784, 784)             Soll (784, 784)             gleich
+  PG(2,8): F2 G H M4 M5 M6 PhiA PhiB Psi gegen output.txt                    Ist [37632, 28224, 0, 78400, 122304, 31360, 2352, 2352, 784] Soll [37632, 28224, 0, 78400, 122304, 31360, 2352, 2352, 784] gleich
+
+== B2. PG(2,8): Lemma P, Netze, Familien, Familienpaare ==
+    BOEGEN 4480  (k = 7, q = 8)
+    MARKEN Familien 10, Boegen ohne Marke 0; groesste Uebereinstimmung: gleiche Schicht 1, gleiche Familie andere Schicht 2
+    MARKEN groesste Uebereinstimmung ueber Kreuz (Zeile/Spalte = Familie):
+        - 4 3 4 4 4 4 4 4 4
+        4 - 4 4 4 4 4 4 4 4
+        3 4 - 4 4 4 4 4 4 4
+        4 4 4 - 4 4 4 4 4 4
+        4 4 4 4 - 4 4 4 4 4
+        4 4 4 4 4 - 4 4 4 4
+        4 4 4 4 4 4 - 4 4 4
+        4 4 4 4 4 4 4 - 4 4
+        4 4 4 4 4 4 4 4 - 4
+        4 4 4 4 4 4 4 4 4 -
+    MARKEN vertraegliche Paare (hoechstens 3 ueber Kreuz): (0,2)  Anzahl 1
+    TRIPEL mit Bogen 15680, ohne Bogen 2240 (kollinear: 2240 erwartet)
+    TRIPEL nach Zahl der Boegen: 10:15680
+    TRIPEL nach "genau": 4:15680
+    NETZE 5950  (Suchknoten 1183262; jedes direkt nachgeprueft)  davon rein (eine Familie, eine Schicht nach Marke): 70, gemischt: 5880
+    NETZGRAPH Kanten 210; Netze nach Grad: 0:5880 6:70; gemischte Netze mit Grad > 0: 0
+    FAMILIEN 10  davon aus den q-1 reinen Netzen einer markierten Familie: 10
+    FAMILIENPAARE vertraeglich: (Marke 0, Marke 2)  Anzahl 1
+    LOKALFORMEN 0
+  PG(2,8): Lemma-P-Woerter (10 Familien x 7 x 64) verschieden und alle Boegen der Form Ist (4480, 0, 0)           Soll (4480, 0, 0)           gleich
+  PG(2,8): Boegen der Form, die keine Lemma-P-Woerter sind                   Ist 0                      Soll 0                      gleich
+  PG(2,8): Netze                                                             Ist 5950                   Soll 5950                   gleich
+  PG(2,8): Familien                                                          Ist 10                     Soll 10                     gleich
+  PG(2,8): vertraegliche Familienpaare                                       Ist 1                      Soll 1                      gleich
+  PG(2,8): Lokalformen                                                       Ist 0                      Soll 0                      gleich
+  PG(2,8): output.txt des Berichts nennt dieselben Zahlen (Netze, Familien, Paare, Lokalformen) Ist [5950, 10, 1, 0]       Soll [5950, 10, 1, 0]       gleich
+
+== B3. Lemma G: M_m, F_2, G, H, Psi, Phi direkt; Formeln (a), (b), (c) ==
+  PG(2,5): M_0..M_5 direkt = universelle Werte (a)                           Ist [1, 20, 150, 400, 200] Soll [1, 20, 150, 400, 200] gleich
+  PG(2,5): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (600, 0)               Soll (600, 0)               gleich
+  PG(2,5): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt           Ist 600                    Soll 600                    gleich
+  PG(2,5): Teile von (c): F_ab, F_aa, F_bb                                   Ist (400, 100, 100)        Soll (400, 100, 100)        gleich
+  PG(2,5): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)    Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,5): F2 G H M4 PhiA PhiB Psi gegen output.txt                          Ist [600, 0, 100, 200, 0, 0, 0] Soll [600, 0, 100, 200, 0, 0, 0] gleich
+  PG(2,7): M_0..M_5 direkt = universelle Werte (a)                           Ist [1, 42, 735, 5880, 17640, 12348] Soll [1, 42, 735, 5880, 17640, 12348] gleich
+  PG(2,7): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (26460, 0)             Soll (26460, 0)             gleich
+  PG(2,7): 6 M_6 direkt = Formel (b) mit F_2, G direkt                       Ist 3528                   Soll 3528                   gleich
+  PG(2,7): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt           Ist 12348                  Soll 12348                  gleich
+  PG(2,7): Teile von (c): F_ab, F_aa, F_bb                                   Ist (7056, 2646, 2646)     Soll (7056, 2646, 2646)     gleich
+  PG(2,7): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)    Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,7): F2 G H M4 M5 M6 PhiA PhiB Psi gegen output.txt                    Ist [12348, 5292, 441, 17640, 12348, 588, 0, 0, 0] Soll [12348, 5292, 441, 17640, 12348, 588, 0, 0, 0] gleich
+  PG(2,9): M_0..M_5 direkt = universelle Werte (a)                           Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  PG(2,9): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  PG(2,9): 6 M_6 direkt = Formel (b) mit F_2, G direkt                       Ist 3172608                Soll 3172608                gleich
+  PG(2,9): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt           Ist 85536                  Soll 85536                  gleich
+  PG(2,9): Teile von (c): F_ab, F_aa, F_bb                                   Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  PG(2,9): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)    Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,9): F2 G H M4 M5 M6 PhiA PhiB Psi gegen output.txt                    Ist [85536, 77760, 1296, 272160, 762048, 528768, 0, 0, 0] Soll [85536, 77760, 1296, 272160, 762048, 528768, 0, 0, 0] gleich
+  PG(2,9): M_6, M_7, M_8 gegen output.txt (Zeile pg9)                        Ist [528768, 46656, 1296]  Soll [528768, 46656, 1296]  gleich
+  PG(2,11): M_0..M_5 direkt = universelle Werte (a)                          Ist [1, 110, 5445, 145200, 2032800, 13111560] Soll [1, 110, 5445, 145200, 2032800, 13111560] gleich
+  PG(2,11): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (1524600, 0)           Soll (1524600, 0)           gleich
+  PG(2,11): 6 M_6 direkt = Formel (b) mit F_2, G direkt                      Ist 185710800              Soll 185710800              gleich
+  PG(2,11): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt          Ist 363000                 Soll 363000                 gleich
+  PG(2,11): Teile von (c): F_ab, F_aa, F_bb                                  Ist (193600, 84700, 84700) Soll (193600, 84700, 84700) gleich
+  PG(2,11): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)   Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,11): F2 G H M4 M5 M6 PhiA PhiB Psi gegen output.txt                   Ist [363000, 508200, 3025, 2032800, 13111560, 30951800, 0, 0, 0] Soll [363000, 508200, 3025, 2032800, 13111560, 30951800, 0, 0, 0] gleich
+  PG(2,11): M_7 = 18706600, M_8 = 1742400 (im Bericht nicht angegeben, kein Soll)
+  PG(2,13): M_0..M_5 direkt = universelle Werte (a)                          Ist [1, 156, 11154, 446160, 10038600, 117250848] Soll [1, 156, 11154, 446160, 10038600, 117250848] gleich
+  PG(2,13): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (6023160, 0)           Soll (6023160, 0)           gleich
+  PG(2,13): 6 M_6 direkt = Formel (b) mit F_2, G direkt                      Ist 3676877568             Soll 3676877568             gleich
+  PG(2,13): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt          Ist 1155960                Soll 1155960                gleich
+  PG(2,13): Teile von (c): F_ab, F_aa, F_bb                                  Ist (608400, 273780, 273780) Soll (608400, 273780, 273780) gleich
+  PG(2,13): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss)   Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,13): F2 G H M4 M5 M6 PhiA PhiB Psi gegen output.txt                   Ist [1155960, 2190240, 6084, 10038600, 117250848, 612812928, 0, 0, 0] Soll [1155960, 2190240, 6084, 10038600, 117250848, 612812928, 0, 0, 0] gleich
+  hall9 (0,0,1): M_0..M_5 direkt = universelle Werte (a)                     Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (0,0,1): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (0,0,1): 6 M_6 direkt = Formel (b) mit F_2, G direkt                 Ist 3165696                Soll 3165696                gleich
+  hall9 (0,0,1): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt     Ist 85920                  Soll 85920                  gleich
+  hall9 (0,0,1): Teile von (c): F_ab, F_aa, F_bb                             Ist (46272, 19824, 19824)  Soll (46272, 19824, 19824)  gleich
+  hall9 (0,0,1): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (384, 384)             Soll (384, 384)             gleich
+  hall9 (0,0,1): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt     Ist [762048, 527616, 50112, 192, 85920, 81600, 912, 384, 768, 768] Soll [762048, 527616, 50112, 192, 85920, 81600, 912, 384, 768, 768] gleich
+  hall9 (0,0,2): M_0..M_5 direkt = universelle Werte (a)                     Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (0,0,2): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (0,0,2): 6 M_6 direkt = Formel (b) mit F_2, G direkt                 Ist 3170016                Soll 3170016                gleich
+  hall9 (0,0,2): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt     Ist 86640                  Soll 86640                  gleich
+  hall9 (0,0,2): Teile von (c): F_ab, F_aa, F_bb                             Ist (46416, 20112, 20112)  Soll (46416, 20112, 20112)  gleich
+  hall9 (0,0,2): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (240, 240)             Soll (240, 240)             gleich
+  hall9 (0,0,2): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt     Ist [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] Soll [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] gleich
+  hall9 (0,2,3): M_0..M_5 direkt = universelle Werte (a)                     Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (0,2,3): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (0,2,3): 6 M_6 direkt = Formel (b) mit F_2, G direkt                 Ist 3165696                Soll 3165696                gleich
+  hall9 (0,2,3): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt     Ist 85920                  Soll 85920                  gleich
+  hall9 (0,2,3): Teile von (c): F_ab, F_aa, F_bb                             Ist (46272, 19824, 19824)  Soll (46272, 19824, 19824)  gleich
+  hall9 (0,2,3): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (384, 384)             Soll (384, 384)             gleich
+  hall9 (0,2,3): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt     Ist [762048, 527616, 50112, 192, 85920, 81600, 912, 384, 768, 768] Soll [762048, 527616, 50112, 192, 85920, 81600, 912, 384, 768, 768] gleich
+  hall9 (0,2,4): M_0..M_5 direkt = universelle Werte (a)                     Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (0,2,4): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (0,2,4): 6 M_6 direkt = Formel (b) mit F_2, G direkt                 Ist 3170016                Soll 3170016                gleich
+  hall9 (0,2,4): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt     Ist 86640                  Soll 86640                  gleich
+  hall9 (0,2,4): Teile von (c): F_ab, F_aa, F_bb                             Ist (46416, 20112, 20112)  Soll (46416, 20112, 20112)  gleich
+  hall9 (0,2,4): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (240, 240)             Soll (240, 240)             gleich
+  hall9 (0,2,4): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt     Ist [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] Soll [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] gleich
+  hall9 (0,2,5): M_0..M_5 direkt = universelle Werte (a)                     Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (0,2,5): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (0,2,5): 6 M_6 direkt = Formel (b) mit F_2, G direkt                 Ist 3170016                Soll 3170016                gleich
+  hall9 (0,2,5): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt     Ist 86640                  Soll 86640                  gleich
+  hall9 (0,2,5): Teile von (c): F_ab, F_aa, F_bb                             Ist (46416, 20112, 20112)  Soll (46416, 20112, 20112)  gleich
+  hall9 (0,2,5): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (240, 240)             Soll (240, 240)             gleich
+  hall9 (0,2,5): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt     Ist [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] Soll [762048, 528336, 55008, 384, 86640, 80160, 1056, 240, 912, 912] gleich
+  hall9 (81,0,82): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (81,0,82): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (81,0,82): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3170016                Soll 3170016                gleich
+  hall9 (81,0,82): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86832                  Soll 86832                  gleich
+  hall9 (81,0,82): Teile von (c): F_ab, F_aa, F_bb                           Ist (46224, 20304, 20304)  Soll (46224, 20304, 20304)  gleich
+  hall9 (81,0,82): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (432, 432)             Soll (432, 432)             gleich
+  hall9 (81,0,82): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528336, 59184, 432, 86832, 80352, 864, 432, 1296, 1296] Soll [762048, 528336, 59184, 432, 86832, 80352, 864, 432, 1296, 1296] gleich
+  hall9 (81,0,90): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (81,0,90): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (81,0,90): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3162240                Soll 3162240                gleich
+  hall9 (81,0,90): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 87264                  Soll 87264                  gleich
+  hall9 (81,0,90): Teile von (c): F_ab, F_aa, F_bb                           Ist (46656, 21168, 19440)  Soll (46656, 21168, 19440)  gleich
+  hall9 (81,0,90): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9 (81,0,90): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 527040, 43200, 1080, 87264, 84672, 1296, 0, 1728, 0] Soll [762048, 527040, 43200, 1080, 87264, 84672, 1296, 0, 1728, 0] gleich
+  hall9 (82,2,12): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (82,2,12): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (82,2,12): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3170016                Soll 3170016                gleich
+  hall9 (82,2,12): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86832                  Soll 86832                  gleich
+  hall9 (82,2,12): Teile von (c): F_ab, F_aa, F_bb                           Ist (46224, 20304, 20304)  Soll (46224, 20304, 20304)  gleich
+  hall9 (82,2,12): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (432, 432)             Soll (432, 432)             gleich
+  hall9 (82,2,12): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528336, 59184, 432, 86832, 80352, 864, 432, 1296, 1296] Soll [762048, 528336, 59184, 432, 86832, 80352, 864, 432, 1296, 1296] gleich
+  hall9 (82,2,90): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9 (82,2,90): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9 (82,2,90): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3162240                Soll 3162240                gleich
+  hall9 (82,2,90): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 87264                  Soll 87264                  gleich
+  hall9 (82,2,90): Teile von (c): F_ab, F_aa, F_bb                           Ist (46656, 21168, 19440)  Soll (46656, 21168, 19440)  gleich
+  hall9 (82,2,90): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9 (82,2,90): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 527040, 43200, 1080, 87264, 84672, 1296, 0, 1728, 0] Soll [762048, 527040, 43200, 1080, 87264, 84672, 1296, 0, 1728, 0] gleich
+  hall9d (0,0,1): M_0..M_5 direkt = universelle Werte (a)                    Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (0,0,1): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (0,0,1): 6 M_6 direkt = Formel (b) mit F_2, G direkt                Ist 3168864                Soll 3168864                gleich
+  hall9d (0,0,1): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt    Ist 86640                  Soll 86640                  gleich
+  hall9d (0,0,1): Teile von (c): F_ab, F_aa, F_bb                            Ist (46416, 20112, 20112)  Soll (46416, 20112, 20112)  gleich
+  hall9d (0,0,1): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (240, 240)             Soll (240, 240)             gleich
+  hall9d (0,0,1): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt    Ist [762048, 528144, 55152, 384, 86640, 80736, 1056, 240, 912, 912] Soll [762048, 528144, 55152, 384, 86640, 80736, 1056, 240, 912, 912] gleich
+  hall9d (0,0,81): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (0,0,81): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (0,0,81): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3171456                Soll 3171456                gleich
+  hall9d (0,0,81): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86496                  Soll 86496                  gleich
+  hall9d (0,0,81): Teile von (c): F_ab, F_aa, F_bb                           Ist (46272, 19824, 20400)  Soll (46272, 19824, 20400)  gleich
+  hall9d (0,0,81): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (384, 384)             Soll (384, 384)             gleich
+  hall9d (0,0,81): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528576, 52032, 408, 86496, 79296, 912, 384, 768, 1344] Soll [762048, 528576, 52032, 408, 86496, 79296, 912, 384, 768, 1344] gleich
+  hall9d (2,0,10): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (2,0,10): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (2,0,10): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3168864                Soll 3168864                gleich
+  hall9d (2,0,10): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86640                  Soll 86640                  gleich
+  hall9d (2,0,10): Teile von (c): F_ab, F_aa, F_bb                           Ist (46416, 20112, 20112)  Soll (46416, 20112, 20112)  gleich
+  hall9d (2,0,10): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (240, 240)             Soll (240, 240)             gleich
+  hall9d (2,0,10): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528144, 55152, 384, 86640, 80736, 1056, 240, 912, 912] Soll [762048, 528144, 55152, 384, 86640, 80736, 1056, 240, 912, 912] gleich
+  hall9d (2,0,82): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (2,0,82): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (2,0,82): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3171456                Soll 3171456                gleich
+  hall9d (2,0,82): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86496                  Soll 86496                  gleich
+  hall9d (2,0,82): Teile von (c): F_ab, F_aa, F_bb                           Ist (46272, 19824, 20400)  Soll (46272, 19824, 20400)  gleich
+  hall9d (2,0,82): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (384, 384)             Soll (384, 384)             gleich
+  hall9d (2,0,82): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528576, 52032, 408, 86496, 79296, 912, 384, 768, 1344] Soll [762048, 528576, 52032, 408, 86496, 79296, 912, 384, 768, 1344] gleich
+  hall9d (90,81,82): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (90,81,82): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (90,81,82): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3172608                Soll 3172608                gleich
+  hall9d (90,81,82): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 85536                  Soll 85536                  gleich
+  hall9d (90,81,82): Teile von (c): F_ab, F_aa, F_bb                         Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  hall9d (90,81,82): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9d (90,81,82): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] Soll [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] gleich
+  hall9d (90,81,90): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (90,81,90): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (90,81,90): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3172608                Soll 3172608                gleich
+  hall9d (90,81,90): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 85536                  Soll 85536                  gleich
+  hall9d (90,81,90): Teile von (c): F_ab, F_aa, F_bb                         Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  hall9d (90,81,90): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9d (90,81,90): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528768, 36288, 0, 85536, 77760, 1296, 0, 0, 0] Soll [762048, 528768, 36288, 0, 85536, 77760, 1296, 0, 0, 0] gleich
+  hall9d (90,82,83): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (90,82,83): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (90,82,83): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3172608                Soll 3172608                gleich
+  hall9d (90,82,83): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 85536                  Soll 85536                  gleich
+  hall9d (90,82,83): Teile von (c): F_ab, F_aa, F_bb                         Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  hall9d (90,82,83): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9d (90,82,83): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528768, 36288, 0, 85536, 77760, 1296, 0, 0, 0] Soll [762048, 528768, 36288, 0, 85536, 77760, 1296, 0, 0, 0] gleich
+  hall9d (90,82,84): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (90,82,84): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (90,82,84): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3172608                Soll 3172608                gleich
+  hall9d (90,82,84): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 85536                  Soll 85536                  gleich
+  hall9d (90,82,84): Teile von (c): F_ab, F_aa, F_bb                         Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  hall9d (90,82,84): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9d (90,82,84): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] Soll [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] gleich
+  hall9d (90,82,85): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hall9d (90,82,85): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hall9d (90,82,85): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3172608                Soll 3172608                gleich
+  hall9d (90,82,85): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 85536                  Soll 85536                  gleich
+  hall9d (90,82,85): Teile von (c): F_ab, F_aa, F_bb                         Ist (46656, 19440, 19440)  Soll (46656, 19440, 19440)  gleich
+  hall9d (90,82,85): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (0, 0)                 Soll (0, 0)                 gleich
+  hall9d (90,82,85): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] Soll [762048, 528768, 67392, 0, 85536, 77760, 1296, 0, 0, 0] gleich
+  hughes9 (0,0,1): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (0,0,1): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (0,0,1): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3168720                Soll 3168720                gleich
+  hughes9 (0,0,1): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86184                  Soll 86184                  gleich
+  hughes9 (0,0,1): Teile von (c): F_ab, F_aa, F_bb                           Ist (46872, 19656, 19656)  Soll (46872, 19656, 19656)  gleich
+  hughes9 (0,0,1): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (216, 216)             Soll (216, 216)             gleich
+  hughes9 (0,0,1): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528120, 52488, 324, 86184, 80352, 1512, 216, 432, 432] Soll [762048, 528120, 52488, 324, 86184, 80352, 1512, 216, 432, 432] gleich
+  hughes9 (0,0,4): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (0,0,4): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (0,0,4): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3170664                Soll 3170664                gleich
+  hughes9 (0,0,4): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86292                  Soll 86292                  gleich
+  hughes9 (0,0,4): Teile von (c): F_ab, F_aa, F_bb                           Ist (46332, 19872, 20088)  Soll (46332, 19872, 20088)  gleich
+  hughes9 (0,0,4): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (108, 108)             Soll (108, 108)             gleich
+  hughes9 (0,0,4): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528444, 52920, 270, 86292, 79488, 972, 108, 540, 756] Soll [762048, 528444, 52920, 270, 86292, 79488, 972, 108, 540, 756] gleich
+  hughes9 (0,4,5): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (0,4,5): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (0,4,5): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3175200                Soll 3175200                gleich
+  hughes9 (0,4,5): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 86832                  Soll 86832                  gleich
+  hughes9 (0,4,5): Teile von (c): F_ab, F_aa, F_bb                           Ist (47088, 19872, 19872)  Soll (47088, 19872, 19872)  gleich
+  hughes9 (0,4,5): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (216, 216)             Soll (216, 216)             gleich
+  hughes9 (0,4,5): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 529200, 54000, 0, 86832, 77760, 1728, 216, 648, 648] Soll [762048, 529200, 54000, 0, 86832, 77760, 1728, 216, 648, 648] gleich
+  hughes9 (0,4,7): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (0,4,7): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (0,4,7): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3168288                Soll 3168288                gleich
+  hughes9 (0,4,7): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 85680                  Soll 85680                  gleich
+  hughes9 (0,4,7): Teile von (c): F_ab, F_aa, F_bb                           Ist (46224, 19728, 19728)  Soll (46224, 19728, 19728)  gleich
+  hughes9 (0,4,7): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (288, 288)             Soll (288, 288)             gleich
+  hughes9 (0,4,7): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528048, 52704, 0, 85680, 80064, 864, 288, 576, 576] Soll [762048, 528048, 52704, 0, 85680, 80064, 864, 288, 576, 576] gleich
+  hughes9 (0,4,8): M_0..M_5 direkt = universelle Werte (a)                   Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (0,4,8): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (0,4,8): 6 M_6 direkt = Formel (b) mit F_2, G direkt               Ist 3168288                Soll 3168288                gleich
+  hughes9 (0,4,8): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt   Ist 85680                  Soll 85680                  gleich
+  hughes9 (0,4,8): Teile von (c): F_ab, F_aa, F_bb                           Ist (46224, 19728, 19728)  Soll (46224, 19728, 19728)  gleich
+  hughes9 (0,4,8): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (288, 288)             Soll (288, 288)             gleich
+  hughes9 (0,4,8): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt   Ist [762048, 528048, 52704, 0, 85680, 80064, 864, 288, 576, 576] Soll [762048, 528048, 52704, 0, 85680, 80064, 864, 288, 576, 576] gleich
+  hughes9 (4,0,37): M_0..M_5 direkt = universelle Werte (a)                  Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (4,0,37): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (4,0,37): 6 M_6 direkt = Formel (b) mit F_2, G direkt              Ist 3170880                Soll 3170880                gleich
+  hughes9 (4,0,37): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt  Ist 86208                  Soll 86208                  gleich
+  hughes9 (4,0,37): Teile von (c): F_ab, F_aa, F_bb                          Ist (46464, 19920, 19824)  Soll (46464, 19920, 19824)  gleich
+  hughes9 (4,0,37): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (192, 192)             Soll (192, 192)             gleich
+  hughes9 (4,0,37): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt  Ist [762048, 528480, 50832, 84, 86208, 79296, 1104, 192, 672, 576] Soll [762048, 528480, 50832, 84, 86208, 79296, 1104, 192, 672, 576] gleich
+  hughes9 (4,37,38): M_0..M_5 direkt = universelle Werte (a)                 Ist [1, 72, 2268, 36288, 272160, 762048] Soll [1, 72, 2268, 36288, 272160, 762048] gleich
+  hughes9 (4,37,38): E_4 direkt = Formel; Formvierecke mit unzulaessigem Diagonalpunkt Ist (272160, 0)            Soll (272160, 0)            gleich
+  hughes9 (4,37,38): 6 M_6 direkt = Formel (b) mit F_2, G direkt             Ist 3170448                Soll 3170448                gleich
+  hughes9 (4,37,38): F_2 direkt = Formel (c) mit H, Psi, Phi_a, Phi_b direkt Ist 86232                  Soll 86232                  gleich
+  hughes9 (4,37,38): Teile von (c): F_ab, F_aa, F_bb                         Ist (46488, 19872, 19872)  Soll (46488, 19872, 19872)  gleich
+  hughes9 (4,37,38): Psi (Definition) = PsiAA = PsiBB (Groessen im Ein-/Ausschluss) Ist (168, 168)             Soll (168, 168)             gleich
+  hughes9 (4,37,38): M_5..M_8, F_2, G, H, Psi, Phi_a, Phi_b gegen output.txt Ist [762048, 528408, 52866, 192, 86232, 79536, 1128, 168, 600, 600] Soll [762048, 528408, 52866, 192, 86232, 79536, 1128, 168, 600, 600] gleich
+  Ordnung 9: Bahnlaengen je Ebene (aus output.txt, nicht nachgerechnet) summieren zu 4095 Ist [4095, 4095, 4095]     Soll [4095, 4095, 4095]     gleich
+  Ordnung 9: Lagen mit M_6 > M_6(PG), M_7 > M_7(PG) (gewichtet mit den Bahnlaengen) Ist (78, 12190)            Soll (78, 12190)            gleich
+  Ordnung 9: groesstes M_8 nicht desarguessch; groesstes M_7 / M_7(PG) in Prozent Ist (1080, 144)            Soll (1080, 144)            gleich
+
+== B4. Ordnung 9: Paare, Punkte, Fahnen, Beruehrbueschel je Lage ==
+  hall9 (81,0,82): Boegen; sichtbare Punkte, durch die alle Boegen gehen     Ist (432, 1)               Soll (432, 1)               gleich
+  hall9 (81,0,82): groesste Bogenzahl je Paar, je Fahne, je Punkt            Ist (48, 96, 432)          Soll (48, 96, 432)          gleich
+  hall9 (81,0,82): kleinste Bogenzahl je Paar (Paare ohne Bogen)             Ist 0                      Soll 0                      gleich
+  hall9 (0,0,1): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [192, 192, 0, 48, 4, 2268, 18, 48, 0, 72, 0, 12, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [192, 192, 0, 48, 4, 2268, 18, 48, 0, 72, 0, 12, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (0,0,1): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (3072, 0, 81)          Soll (3072, 0, 81)          gleich
+  hall9 (0,0,1): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (0,0,2): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] Soll [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (0,0,2): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6144, 0, 81)          Soll (6144, 0, 81)          gleich
+  hall9 (0,0,2): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (0,2,3): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [192, 192, 0, 48, 4, 2268, 18, 48, 0, 72, 0, 12, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [192, 192, 0, 48, 4, 2268, 18, 48, 0, 72, 0, 12, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (0,2,3): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (3072, 0, 81)          Soll (3072, 0, 81)          gleich
+  hall9 (0,2,3): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (0,2,4): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] Soll [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (0,2,4): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6144, 0, 81)          Soll (6144, 0, 81)          gleich
+  hall9 (0,2,4): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (0,2,5): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] Soll [384, 384, 0, 48, 3, 2268, 24, 80, 0, 72, 3, 32, 0, 648, 646, 0, 0, 2, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (0,2,5): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6144, 0, 81)          Soll (6144, 0, 81)          gleich
+  hall9 (0,2,5): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (81,0,82): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [432, 432, 0, 48, 63, 2268, 0, 432, 1, 72, 0, 96, 9, 648, 639, 0, 0, 0, 0, 0, 0, 0, 0, 9] Soll [432, 432, 0, 48, 63, 2268, 0, 432, 1, 72, 0, 96, 9, 648, 639, 0, 0, 0, 0, 0, 0, 0, 0, 9] gleich
+  hall9 (81,0,82): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6912, 0, 81)          Soll (6912, 0, 81)          gleich
+  hall9 (81,0,82): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (81,0,90): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [1080, 1080, 0, 16, 0, 2268, 120, 120, 0, 72, 24, 27, 0, 648, 576, 0, 0, 72, 0, 0, 0, 0, 0, 0] Soll [1080, 1080, 0, 16, 0, 2268, 120, 120, 0, 72, 24, 27, 0, 648, 576, 0, 0, 72, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (81,0,90): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (17280, 0, 81)         Soll (17280, 0, 81)         gleich
+  hall9 (81,0,90): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (82,2,12): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [432, 432, 0, 48, 63, 2268, 0, 432, 1, 72, 0, 96, 9, 648, 639, 0, 0, 0, 0, 0, 0, 0, 0, 9] Soll [432, 432, 0, 48, 63, 2268, 0, 432, 1, 72, 0, 96, 9, 648, 639, 0, 0, 0, 0, 0, 0, 0, 0, 9] gleich
+  hall9 (82,2,12): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6912, 0, 81)          Soll (6912, 0, 81)          gleich
+  hall9 (82,2,12): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9 (82,2,90): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [1080, 1080, 0, 16, 0, 2268, 120, 120, 0, 72, 24, 27, 0, 648, 576, 0, 0, 72, 0, 0, 0, 0, 0, 0] Soll [1080, 1080, 0, 16, 0, 2268, 120, 120, 0, 72, 24, 27, 0, 648, 576, 0, 0, 72, 0, 0, 0, 0, 0, 0] gleich
+  hall9 (82,2,90): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (17280, 0, 81)         Soll (17280, 0, 81)         gleich
+  hall9 (82,2,90): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (0,0,1): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [384, 384, 0, 24, 6, 2268, 0, 48, 0, 72, 0, 48, 1, 648, 647, 0, 0, 0, 0, 0, 0, 0, 0, 1] Soll [384, 384, 0, 24, 6, 2268, 0, 48, 0, 72, 0, 48, 1, 648, 647, 0, 0, 0, 0, 0, 0, 0, 0, 1] gleich
+  hall9d (0,0,1): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6144, 0, 81)          Soll (6144, 0, 81)          gleich
+  hall9d (0,0,1): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (0,0,81): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [408, 408, 0, 24, 4, 2268, 45, 48, 0, 72, 6, 24, 0, 648, 640, 0, 0, 8, 0, 0, 0, 0, 0, 0] Soll [408, 408, 0, 24, 4, 2268, 45, 48, 0, 72, 6, 24, 0, 648, 640, 0, 0, 8, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (0,0,81): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6528, 0, 81)          Soll (6528, 0, 81)          gleich
+  hall9d (0,0,81): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (2,0,10): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [384, 384, 0, 24, 6, 2268, 0, 48, 0, 72, 0, 48, 1, 648, 647, 0, 0, 0, 0, 0, 0, 0, 0, 1] Soll [384, 384, 0, 24, 6, 2268, 0, 48, 0, 72, 0, 48, 1, 648, 647, 0, 0, 0, 0, 0, 0, 0, 0, 1] gleich
+  hall9d (2,0,10): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6144, 0, 81)          Soll (6144, 0, 81)          gleich
+  hall9d (2,0,10): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (2,0,82): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [408, 408, 0, 24, 4, 2268, 45, 48, 0, 72, 6, 24, 0, 648, 640, 0, 0, 8, 0, 0, 0, 0, 0, 0] Soll [408, 408, 0, 24, 4, 2268, 45, 48, 0, 72, 6, 24, 0, 648, 640, 0, 0, 8, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (2,0,82): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (6528, 0, 81)          Soll (6528, 0, 81)          gleich
+  hall9d (2,0,82): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (90,81,82): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (90,81,82): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hall9d (90,81,82): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (90,81,90): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (90,81,90): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hall9d (90,81,90): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (90,82,83): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (90,82,83): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hall9d (90,82,83): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (90,82,84): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (90,82,84): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hall9d (90,82,84): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hall9d (90,82,85): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hall9d (90,82,85): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hall9d (90,82,85): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (0,0,1): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [324, 324, 0, 12, 0, 2268, 36, 36, 0, 72, 0, 24, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [324, 324, 0, 12, 0, 2268, 36, 36, 0, 72, 0, 24, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (0,0,1): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (5184, 0, 81)          Soll (5184, 0, 81)          gleich
+  hughes9 (0,0,1): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (0,0,4): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [270, 270, 0, 6, 0, 2268, 24, 42, 0, 72, 0, 14, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [270, 270, 0, 6, 0, 2268, 24, 42, 0, 72, 0, 14, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (0,0,4): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (4320, 0, 81)          Soll (4320, 0, 81)          gleich
+  hughes9 (0,0,4): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (0,4,5): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (0,4,5): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hughes9 (0,4,5): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (0,4,7): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (0,4,7): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hughes9 (0,4,7): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (0,4,8): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [0, 0, 0, 0, 0, 2268, 0, 0, 0, 72, 0, 0, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (0,4,8): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (0, 0, 81)             Soll (0, 0, 81)             gleich
+  hughes9 (0,4,8): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (4,0,37): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [84, 84, 0, 15, 0, 2268, 4, 15, 0, 72, 0, 5, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [84, 84, 0, 15, 0, 2268, 4, 15, 0, 72, 0, 5, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (4,0,37): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (1344, 0, 81)          Soll (1344, 0, 81)          gleich
+  hughes9 (4,0,37): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  hughes9 (4,37,38): Boegen (zwei Wege), Paar, Punkt, Fahne, Bueschel-Histogramm gegen output.txt Ist [192, 192, 0, 10, 0, 2268, 12, 36, 0, 72, 0, 17, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] Soll [192, 192, 0, 10, 0, 2268, 12, 36, 0, 72, 0, 17, 0, 648, 648, 0, 0, 0, 0, 0, 0, 0, 0, 0] gleich
+  hughes9 (4,37,38): Summe T(u,t) = 2(q-1) N; Lemma T (a),(b) an 2000 Transversalen: Verstoesse; Rang Ist (3072, 0, 81)          Soll (3072, 0, 81)          gleich
+  hughes9 (4,37,38): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen Ist 0                      Soll 0                      gleich
+  Ordnung 9: Lagen mit Paar >= 24, Fahne >= 48, Punkt >= 216 (gewichtet)     Ist (8055, 3600, 360)      Soll (8055, 3600, 360)      gleich
+  Ordnung 9: Lagen, in denen alle Boegen durch einen Punkt gehen (N > 0, gewichtet) Ist 360                    Soll 360                    gleich
+  hall9: groesster Wert je Paar, Fahne, Punkt ueber alle Lagenbahnen (Tabelle §5) Ist (48, 96, 432)          Soll (48, 96, 432)          gleich
+  hall9d: groesster Wert je Paar, Fahne, Punkt ueber alle Lagenbahnen (Tabelle §5) Ist (24, 48, 48)           Soll (24, 48, 48)           gleich
+  hughes9: groesster Wert je Paar, Fahne, Punkt ueber alle Lagenbahnen (Tabelle §5) Ist (15, 24, 42)           Soll (15, 24, 42)           gleich
+  Ordnung 9: Fahnen ohne Beruehrbueschel, Minimum ueber die 25 Lagen         Ist 576                    Soll 576                    gleich
+  Folgerung ohne eigene Netzsuche: in jeder der 25 Lagen ist die kleinste Bogenzahl je Paar 0, also gibt es kein Netz.
+  Ordnung 9: groesste kleinste Bogenzahl je Paar ueber die 25 Lagen          Ist 0                      Soll 0                      gleich
+
+== B4a. Zusatz zu (U1): Lagen ohne Bogen der Form, groesste Uebereinstimmung einer Transversale mit Z ==
+  (U1) behauptet Ueberdeckungsradius q-3 und "tiefe Loecher = Boegen der Form".  In einer Lage ohne Bogen ist der
+  Radius kleiner; tiefe Loecher sind dann die Woerter mit groesster Uebereinstimmung 3 (Stichprobe, 2000 Transversalen):
+  hall9d (90,81,82): Boegen 0; Stichprobe nach groesster Uebereinstimmung 2,3,4,5,6+: 0 925 946 122 7; Anteil mit 3: 0.46, hochgerechnet auf 9^8 Woerter etwa 2.0e+07 (RS-Code: 1296 tiefe Loecher)
+  hall9d (90,81,82): Stichprobe enthaelt Woerter mit groesster Uebereinstimmung 3, keines mit 2 Ist (True, 0)              Soll (True, 0)              gleich
+  hughes9 (0,4,5): Boegen 0; Stichprobe nach groesster Uebereinstimmung 2,3,4,5,6+: 0 924 971 102 3; Anteil mit 3: 0.46, hochgerechnet auf 9^8 Woerter etwa 2.0e+07 (RS-Code: 1296 tiefe Loecher)
+  hughes9 (0,4,5): Stichprobe enthaelt Woerter mit groesster Uebereinstimmung 3, keines mit 2 Ist (True, 0)              Soll (True, 0)              gleich
+  Ordnung 9: Lagen ohne Bogen der Form (gewichtet; Ueberdeckungsradius dort < q-3) Ist 240                    Soll 240                    gleich
+
+== B5. PG(2,q), q ungerade: Boegen, Paare, Punkte, Fahnen, Beruehrbueschel; Lemma T, D ==
+  PG(2,7): N_Form = 2q^2(q-1); je Paar, je Punkt, je Fahne (min, max)        Ist [588, 12, 12, 84, 84, 24, 24] Soll [588, 12, 12, 84, 84, 24, 24] gleich
+  PG(2,7): Fahnen nach Zahl der Beruehrbueschel 0..9+ (Soll: alle 294 Fahnen genau 6) Ist [0, 0, 0, 0, 0, 0, 294, 0, 0, 0] Soll [0, 0, 0, 0, 0, 0, 294, 0, 0, 0] gleich
+  PG(2,7): dieselben Zeilen in output.txt                                    Ist [588, 12, 12, 0, 735, 84, 84, 0, 42, 24, 24, 0, 294, 0, 0, 0, 0, 0, 0, 294, 0, 0, 0] Soll [588, 12, 12, 0, 735, 84, 84, 0, 42, 24, 24, 0, 294, 0, 0, 0, 0, 0, 0, 294, 0, 0, 0] gleich
+  PG(2,7): Lemma T an 2000 Transversalen: Verstoesse; Rang (q^2)             Ist (0, 49)                Soll (0, 49)                gleich
+  PG(2,7): zwei Boegen teilen hoechstens 3 Punkte (Paare mit >= 4 gemeinsamen) Ist 0                      Soll 0                      gleich
+  PG(2,7): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen     Ist 0                      Soll 0                      gleich
+  PG(2,9): N_Form = 2q^2(q-1); je Paar, je Punkt, je Fahne (min, max)        Ist [1296, 16, 16, 144, 144, 32, 32] Soll [1296, 16, 16, 144, 144, 32, 32] gleich
+  PG(2,9): Fahnen nach Zahl der Beruehrbueschel 0..9+ (Soll: alle 648 Fahnen genau 6) Ist [0, 0, 0, 0, 0, 0, 648, 0, 0, 0] Soll [0, 0, 0, 0, 0, 0, 648, 0, 0, 0] gleich
+  PG(2,9): dieselben Zeilen in output.txt                                    Ist [1296, 16, 16, 0, 2268, 144, 144, 0, 72, 32, 32, 0, 648, 0, 0, 0, 0, 0, 0, 648, 0, 0, 0] Soll [1296, 16, 16, 0, 2268, 144, 144, 0, 72, 32, 32, 0, 648, 0, 0, 0, 0, 0, 0, 648, 0, 0, 0] gleich
+  PG(2,9): Lemma T an 2000 Transversalen: Verstoesse; Rang (q^2)             Ist (0, 81)                Soll (0, 81)                gleich
+  PG(2,9): zwei Boegen teilen hoechstens 3 Punkte (Paare mit >= 4 gemeinsamen) Ist 0                      Soll 0                      gleich
+  PG(2,9): Lemma D (b): (q-2)-Teilboegen mit mehr als zwei Fortsetzungen     Ist 0                      Soll 0                      gleich
+  PG(2,11): N_Form = 2q^2(q-1); je Paar, je Punkt, je Fahne (min, max)       Ist [2420, 20, 20, 220, 220, 40, 40] Soll [2420, 20, 20, 220, 220, 40, 40] gleich
+  PG(2,11): Fahnen nach Zahl der Beruehrbueschel 0..9+ (Soll: alle 1210 Fahnen genau 6) Ist [0, 0, 0, 0, 0, 0, 1210, 0, 0, 0] Soll [0, 0, 0, 0, 0, 0, 1210, 0, 0, 0] gleich
+  PG(2,11): dieselben Zeilen in output.txt                                   Ist [2420, 20, 20, 0, 5445, 220, 220, 0, 110, 40, 40, 0, 1210, 0, 0, 0, 0, 0, 0, 1210, 0, 0, 0] Soll [2420, 20, 20, 0, 5445, 220, 220, 0, 110, 40, 40, 0, 1210, 0, 0, 0, 0, 0, 0, 1210, 0, 0, 0] gleich
+  PG(2,11): Lemma T an 2000 Transversalen: Verstoesse; Rang (q^2)            Ist (0, 121)               Soll (0, 121)               gleich
+  PG(2,11): zwei Boegen teilen hoechstens 3 Punkte (Paare mit >= 4 gemeinsamen) Ist 0                      Soll 0                      gleich
+  PG(2,13): N_Form = 2q^2(q-1); je Paar, je Punkt, je Fahne (min, max)       Ist [4056, 24, 24, 312, 312, 48, 48] Soll [4056, 24, 24, 312, 312, 48, 48] gleich
+  PG(2,13): Fahnen nach Zahl der Beruehrbueschel 0..9+ (Soll: alle 2028 Fahnen genau 6) Ist [0, 0, 0, 0, 0, 0, 2028, 0, 0, 0] Soll [0, 0, 0, 0, 0, 0, 2028, 0, 0, 0] gleich
+  PG(2,13): dieselben Zeilen in output.txt                                   Ist [4056, 24, 24, 0, 11154, 312, 312, 0, 156, 48, 48, 0, 2028, 0, 0, 0, 0, 0, 0, 2028, 0, 0, 0] Soll [4056, 24, 24, 0, 11154, 312, 312, 0, 156, 48, 48, 0, 2028, 0, 0, 0, 0, 0, 0, 2028, 0, 0, 0] gleich
+  PG(2,13): Lemma T an 2000 Transversalen: Verstoesse; Rang (q^2)            Ist (0, 169)               Soll (0, 169)               gleich
+  PG(2,13): zwei Boegen teilen hoechstens 3 Punkte (Paare mit >= 4 gemeinsamen) Ist 0                      Soll 0                      gleich
+
+== B6. PG(2,7), PG(2,9): Netze und Familien (eigene Cliquensuche) ==
+    BOEGEN 588  (k = 6, q = 7)
+    MARKEN Familien 2, Boegen ohne Marke 0; groesste Uebereinstimmung: gleiche Schicht 1, gleiche Familie andere Schicht 2
+    MARKEN groesste Uebereinstimmung ueber Kreuz (Zeile/Spalte = Familie):
+        - 3
+        3 -
+    MARKEN vertraegliche Paare (hoechstens 3 ueber Kreuz): (0,1)  Anzahl 1
+    TRIPEL mit Bogen 5880, ohne Bogen 980 (kollinear: 980 erwartet)
+    TRIPEL nach Zahl der Boegen: 2:5880
+    TRIPEL nach "genau": 2:5880
+    NETZE 12  (Suchknoten 767; jedes direkt nachgeprueft)  davon rein (eine Familie, eine Schicht nach Marke): 12, gemischt: 0
+    NETZGRAPH Kanten 30; Netze nach Grad: 5:12; gemischte Netze mit Grad > 0: 0
+    FAMILIEN 2  davon aus den q-1 reinen Netzen einer markierten Familie: 2
+    FAMILIENPAARE vertraeglich: (Marke 0, Marke 1)  Anzahl 1
+    LOKALFORMEN 0
+  PG(2,7): Boegen = Woerter a+bx+cx^2 und a+bx+c/x (ohne Marke, doppelt)     Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,7): Netze, Familien, vertraegliche Paare, Lokalformen                 Ist [12, 2, 1, 0]          Soll [12, 2, 1, 0]          gleich
+    BOEGEN 1296  (k = 8, q = 9)
+    MARKEN Familien 2, Boegen ohne Marke 0; groesste Uebereinstimmung: gleiche Schicht 1, gleiche Familie andere Schicht 2
+    MARKEN groesste Uebereinstimmung ueber Kreuz (Zeile/Spalte = Familie):
+        - 3
+        3 -
+    MARKEN vertraegliche Paare (hoechstens 3 ueber Kreuz): (0,1)  Anzahl 1
+    TRIPEL mit Bogen 36288, ohne Bogen 4536 (kollinear: 4536 erwartet)
+    TRIPEL nach Zahl der Boegen: 2:36288
+    TRIPEL nach "genau": 2:36288
+    NETZE 16  (Suchknoten 1681; jedes direkt nachgeprueft)  davon rein (eine Familie, eine Schicht nach Marke): 16, gemischt: 0
+    NETZGRAPH Kanten 56; Netze nach Grad: 7:16; gemischte Netze mit Grad > 0: 0
+    FAMILIEN 2  davon aus den q-1 reinen Netzen einer markierten Familie: 2
+    FAMILIENPAARE vertraeglich: (Marke 1, Marke 0)  Anzahl 1
+    LOKALFORMEN 0
+  PG(2,9): Boegen = Woerter a+bx+cx^2 und a+bx+c/x (ohne Marke, doppelt)     Ist (0, 0)                 Soll (0, 0)                 gleich
+  PG(2,9): Netze, Familien, vertraegliche Paare, Lokalformen                 Ist [16, 2, 1, 0]          Soll [16, 2, 1, 0]          gleich
+
+== B7. Lemma P, q = 16: 18 Familien einzeln ==
+  PG(2,16): verschiedene Woerter aus 18 Familien; davon kein Bogen der Form  Ist (69120, 0)             Soll (69120, 0)             gleich
+
+Abweichungen insgesamt: 0
