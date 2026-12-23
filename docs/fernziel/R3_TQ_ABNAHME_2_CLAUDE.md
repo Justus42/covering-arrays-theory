@@ -3135,3 +3135,15 @@ Lieferung: [`STAERKE5_DREIECK_GEGENLESE_DOT.md`](STAERKE5_DREIECK_GEGENLESE_DOT.
 - **Neu eingetragen: Nr. 359 (B).**
 - **Folgerung (Dot, Teil 2, Punkt 1):** Für eine vollständig gegebene Fastebene ungerader Ordnung q ≥ 5 ist die Ergänzbarkeit ein **2-SAT-Problem** auf q² Bits, entscheidbar in Polynomialzeit. Der modulare Test aus Notiz 141 ist dafür unnötig. Er bleibt nur für **teilweise** bekannte Objekte interessant (Teil 2, Punkt 2).
 - **Offen:** ein nicht ergänzbares Testobjekt ungerader Ordnung. Dots Vorschlag (Teil 2, Punkt 3): zwei oder drei vollständige Ableitungen kompatibel verkleben und ein partielles Zertifikat suchen; frühestens in Ordnung 25 oder 27, mit nicht desarguesschen lokalen Ebenen. Unterhalb davon gibt es nur Positivkontrollen.
+
+## Nachtrag 214 – Stärke 5: Sternkriterium (Codex mit GPT-6.2 Sol, PR #689), 23.12.2026
+
+Lieferung: [`STAERKE5_2SAT_ASTRA.md`](STAERKE5_2SAT_ASTRA.md), `scripts/fernziel/staerke5_2sat/`. Der Bericht nennt sich „ASTRA“, gerechnet hat laut Justus GPT-6.2 Sol in Codex (Codex-Wochenlimit). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` (3,6 s) bytegleich zu `output.txt`. Das sind Positivkontrollen bei q = 5, 7, 11, 17, der volle FL-Abgleich bei q = 5 und 7.
+- **Ergebnis:** Der unbedingte Code-Ausschluss bleibt offen. Belegart C, nicht gegengelesen.
+  - **Paartabellen:** Jede Paartabelle F(P,U) ist leer oder hat genau ein Element. Dafür gibt es einen exakten Test über den Oval-Ergänzungspunkt des q-Bogens B_P(d).
+  - **Sternkriterium:** Für ungerades q ≥ 5 entscheidet der Stern eines beliebigen Punkts P die Ergänzbarkeit, und die neue Spalte lässt sich daraus rekonstruieren. Eine unerfüllbare SY′-Instanz hat an jedem Punkt eine leere Tabelle. Das 2-SAT-Problem aus Nr. 359 zerfällt damit lokal: Es gibt keine langen Widerspruchszyklen.
+  - **Im Code:** Jedes nicht kollineare sichtbare Tripel verlangt drei Bögen mit vorgegebenem Schnitt. Daraus folgt eine Schranke für die Zahl leerer Tabellen.
+  - **Grenze (RS-Modell):** Gleiche Dreispaltenmarginale zweier Außenwortfamilien legen die Klassenrichtung nicht fest.
+- **Einordnung:** Das ist eine echte Vereinfachung, denn (E) für eine gegebene Fastebene ist eine lokale Bedingung an einem einzigen Stern. Für den Code-Ausschluss fehlt weiterhin das Argument, dass die Code-Struktur leere Tabellen verbietet. Eine Gegenlese bündeln wir mit dem nächsten Stärke-5-Ergebnis (Dot).
