@@ -1,0 +1,235 @@
+== Ebenen: Axiome und Desargues-Test ==
+pg9       q=9 Axiome ok, Desargues-Verletzungen 0/300
+hall9     q=9 Axiome ok, Desargues-Verletzungen 173/300
+hall9d    q=9 Axiome ok, Desargues-Verletzungen 181/300
+hughes9   q=9 Axiome ok, Desargues-Verletzungen 169/300
+pg25      q=25 Axiome ok, Desargues-Verletzungen 0/300
+hughes25  q=25 Axiome ok, Desargues-Verletzungen 268/300
+nf25      q=25 Axiome ok, Desargues-Verletzungen 263/300
+nf25d     q=25 Axiome ok, Desargues-Verletzungen 257/300
+pg27      q=27 Axiome ok, Desargues-Verletzungen 0/300
+tw27      q=27 Axiome ok, Desargues-Verletzungen 267/300
+tw27d     q=27 Axiome ok, Desargues-Verletzungen 255/300
+== Lagenbahnen ==
+hall9     q=9 Erzeuger 12, Lagenbahnen 9, Summe 4095 (soll 4095)
+   Bahnlaengen: [18, 72, 72, 81, 288, 324, 648, 1296, 1296]
+hall9d    q=9 Erzeuger 12, Lagenbahnen 9, Summe 4095 (soll 4095)
+   Bahnlaengen: [1, 4, 8, 16, 16, 162, 648, 648, 2592]
+hughes9   q=9 Erzeuger 6, Lagenbahnen 7, Summe 4095 (soll 4095)
+   Bahnlaengen: [39, 78, 78, 78, 312, 702, 2808]
+hughes25  q=25 Erzeuger 6, Lagenbahnen 8, Summe 211575 (soll 211575)
+   Bahnlaengen: [310, 465, 1860, 1860, 1860, 3720, 15500, 186000]
+nf25      q=25 Erzeuger 12, Lagenbahnen 12, Summe 211575 (soll 211575)
+   Bahnlaengen: [50, 600, 600, 625, 7200, 7500, 15000, 15000, 15000, 30000, 30000, 90000]
+nf25d     q=25 Erzeuger 12, Lagenbahnen 12, Summe 211575 (soll 211575)
+   Bahnlaengen: [1, 12, 24, 24, 24, 48, 48, 144, 1250, 15000, 15000, 180000]
+tw27      q=27 Erzeuger 62, Lagenbahnen 6, Summe 286146 (soll 286146)
+   Bahnlaengen: [27, 351, 729, 9477, 19683, 255879]
+tw27d     q=27 Erzeuger 62, Lagenbahnen 6, Summe 286146 (soll 286146)
+   Bahnlaengen: [27, 351, 729, 9477, 19683, 255879]
+== Ordnung 9 vollstaendig ==
+Teil A: alle Lagen einzeln
+Ebene pg9: 4095 Lagen, 1 verschiedene Kennzeilen
+  Lagen | Boegen (soll 1944) | erg. auf einer / der anderen Zusatzgeraden, vollstaendig | tau mit 0,1,2,3,4,5,6+ Boegen | tau nach "genau" 0,1,2,3,4,5+ | Paare mit Schnitt > tau | Paare gleicher Ergaenzungsgerade
+   4095 | 1296 | 648 648   0 | 0 0 36288 0 0 0 0 | 0 0 36288 0 0 0 | 0 | 0
+  groesste Bogenzahl einer Lage: 1296; Mittel je tau hoechstens 2.000; Lagen mit jedem tau in >= 1 Bogen: 4095; Lagen mit einem tau mit "genau" >= 3: 0; mit "genau" >= 4: 0
+Ebene hall9: 4095 Lagen, 4 verschiedene Kennzeilen
+  Lagen | Boegen (soll 1944) | erg. auf einer / der anderen Zusatzgeraden, vollstaendig | tau mit 0,1,2,3,4,5,6+ Boegen | tau nach "genau" 0,1,2,3,4,5+ | Paare mit Schnitt > tau | Paare gleicher Ergaenzungsgerade
+     90 | 1080 | 216   0 864 | 4608 13824 12096 576 5184 0 0 | 4608 25920 3456 2304 0 0 | 31104 | 1728
+    360 |  432 | 216 216   0 | 23688 7776 2592 720 0 0 1512 | 23688 11088 1080 432 0 0 | 19008 | 11232
+   3240 |  384 |  96  96 192 | 20208 12240 2880 624 192 0 144 | 20208 14160 1776 144 0 0 | 4992 | 1728
+    405 |  192 |  96  96   0 | 28032 6912 768 384 0 0 192 | 28032 8064 192 0 0 0 | 3840 | 2304
+  groesste Bogenzahl einer Lage: 1080; Mittel je tau hoechstens 1.667; Lagen mit jedem tau in >= 1 Bogen: 0; Lagen mit einem tau mit "genau" >= 3: 3690; mit "genau" >= 4: 0
+Ebene hall9d: 4095 Lagen, 3 verschiedene Kennzeilen
+  Lagen | Boegen (soll 1944) | erg. auf einer / der anderen Zusatzgeraden, vollstaendig | tau mit 0,1,2,3,4,5,6+ Boegen | tau nach "genau" 0,1,2,3,4,5+ | Paare mit Schnitt > tau | Paare gleicher Ergaenzungsgerade
+    810 |  408 | 216  96  96 | 18816 13824 2688 192 768 0 0 | 18816 16320 960 192 0 0 | 6144 | 1728
+   3240 |  384 |  96  96 192 | 19776 12384 3408 576 144 0 0 | 19776 14784 1536 192 0 0 | 3840 | 1728
+     45 |    0 |   0   0   0 | 36288 0 0 0 0 0 0 | 36288 0 0 0 0 0 | 0 | 0
+  groesste Bogenzahl einer Lage: 408; Mittel je tau hoechstens 0.630; Lagen mit jedem tau in >= 1 Bogen: 0; Lagen mit einem tau mit "genau" >= 3: 4050; mit "genau" >= 4: 0
+Ebene hughes9: 4095 Lagen, 5 verschiedene Kennzeilen
+  Lagen | Boegen (soll 1944) | erg. auf einer / der anderen Zusatzgeraden, vollstaendig | tau mit 0,1,2,3,4,5,6+ Boegen | tau nach "genau" 0,1,2,3,4,5+ | Paare mit Schnitt > tau | Paare gleicher Ergaenzungsgerade
+     78 |  324 |  54  54 216 | 24084 6912 4644 648 0 0 0 | 24084 10800 1404 0 0 0 | 5184 | 648
+    312 |  270 |  54   0 216 | 24012 9558 2592 126 0 0 0 | 24012 11070 1188 18 0 0 | 1728 | 540
+   2808 |  192 |  36  36 120 | 27135 7716 1287 138 12 0 0 | 27135 8436 699 18 0 0 | 972 | 210
+    702 |   84 |  36   0  48 | 32688 2784 528 288 0 0 0 | 32688 3600 0 0 0 0 | 1392 | 96
+    195 |    0 |   0   0   0 | 36288 0 0 0 0 0 0 | 36288 0 0 0 0 0 | 0 | 0
+  groesste Bogenzahl einer Lage: 324; Mittel je tau hoechstens 0.500; Lagen mit jedem tau in >= 1 Bogen: 0; Lagen mit einem tau mit "genau" >= 3: 3120; mit "genau" >= 4: 0
+Teil B: Lagenbahnen: Punktpaare, Bueschel, Schicht, Klassenmuster
+Ebene pg9: 1 Lagenbahnen (Gruppe aus 0 Erzeugern)
+  Lage   0   0   1 (Bahn 4095): 1296 Boegen | Punktpaare ohne Bogen    0 von 2268, Minimum je Paar 16 | Paare mit Bueschel 2268 | Schicht gefunden | Dreier "genau" nach Klassen: keine
+Ebene hall9: 9 Lagenbahnen (Gruppe aus 12 Erzeugern)
+  Lage   0   0   1 (Bahn   81):  192 Boegen | Punktpaare ohne Bogen  280 von 2268, Minimum je Paar 0 | Paare mit Bueschel 4 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   0   0   2 (Bahn 1296):  384 Boegen | Punktpaare ohne Bogen   25 von 2268, Minimum je Paar 0 | Paare mit Bueschel 3 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 96, bbb 96
+  Lage   0   2   3 (Bahn  324):  192 Boegen | Punktpaare ohne Bogen  280 von 2268, Minimum je Paar 0 | Paare mit Bueschel 4 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   0   2   4 (Bahn  648):  384 Boegen | Punktpaare ohne Bogen   25 von 2268, Minimum je Paar 0 | Paare mit Bueschel 3 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 96, bbb 96
+  Lage   0   2   5 (Bahn 1296):  384 Boegen | Punktpaare ohne Bogen   25 von 2268, Minimum je Paar 0 | Paare mit Bueschel 3 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 96, bbb 96
+  Lage  81   0  82 (Bahn   72):  432 Boegen | Punktpaare ohne Bogen  693 von 2268, Minimum je Paar 0 | Paare mit Bueschel 63 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 432, bbb 432
+  Lage  81   0  90 (Bahn   18): 1080 Boegen | Punktpaare ohne Bogen   36 von 2268, Minimum je Paar 0 | Paare mit Bueschel 216 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: bbb 576, vvv 3456
+  Lage  82   2  12 (Bahn  288):  432 Boegen | Punktpaare ohne Bogen  693 von 2268, Minimum je Paar 0 | Paare mit Bueschel 63 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 432, bbb 432
+  Lage  82   2  90 (Bahn   72): 1080 Boegen | Punktpaare ohne Bogen   36 von 2268, Minimum je Paar 0 | Paare mit Bueschel 216 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: bbb 576, vvv 3456
+  Zeuge (hall9, V = 0, A = 0, B = 2), tau = (9, 88, 86):
+    Klasse a: 9 52 53 38 88 43 86 17
+    Klasse a: 9 11 55 26 88 21 86 37
+    Klasse a: 9 68 12 59 88 56 86 66
+    Kontrolle: drei q-Boegen durch V, paarweiser Schnitt genau {V} u tau: ok
+Ebene hall9d: 9 Lagenbahnen (Gruppe aus 12 Erzeugern)
+  Lage   0   0   1 (Bahn  648):  384 Boegen | Punktpaare ohne Bogen   78 von 2268, Minimum je Paar 0 | Paare mit Bueschel 6 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 96, bbb 96
+  Lage   0   0  81 (Bahn  162):  408 Boegen | Punktpaare ohne Bogen   24 von 2268, Minimum je Paar 0 | Paare mit Bueschel 4 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 192
+  Lage   2   0  10 (Bahn 2592):  384 Boegen | Punktpaare ohne Bogen   78 von 2268, Minimum je Paar 0 | Paare mit Bueschel 6 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 96, bbb 96
+  Lage   2   0  82 (Bahn  648):  408 Boegen | Punktpaare ohne Bogen   24 von 2268, Minimum je Paar 0 | Paare mit Bueschel 4 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 192
+  Lage  90  81  82 (Bahn   16):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage  90  81  90 (Bahn    1):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage  90  82  83 (Bahn    4):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage  90  82  84 (Bahn    8):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage  90  82  85 (Bahn   16):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Zeuge (hall9d, V = 0, A = 0, B = 1), tau = (19, 51, 61):
+    Klasse a: 19 35 45 51 61 67 77 82
+    Klasse a: 19 33 39 51 61 64 79 85
+    Klasse a: 19 28 42 51 61 70 75 89
+    Kontrolle: drei q-Boegen durch V, paarweiser Schnitt genau {V} u tau: ok
+Ebene hughes9: 7 Lagenbahnen (Gruppe aus 6 Erzeugern)
+  Lage   0   0   1 (Bahn   78):  324 Boegen | Punktpaare ohne Bogen  252 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   0   0   4 (Bahn  312):  270 Boegen | Punktpaare ohne Bogen  108 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: bbb 18
+  Lage   0   4   5 (Bahn   78):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   0   4   7 (Bahn   39):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   0   4   8 (Bahn   78):    0 Boegen | Punktpaare ohne Bogen 2268 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   4   0  37 (Bahn  702):   84 Boegen | Punktpaare ohne Bogen 1032 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: keine
+  Lage   4  37  38 (Bahn 2808):  192 Boegen | Punktpaare ohne Bogen  291 von 2268, Minimum je Paar 0 | Paare mit Bueschel 0 | keine Schicht (Paar ohne Bogen) | Dreier "genau" nach Klassen: aaa 9, bbb 9
+  Zeuge (hughes9, V = 0, A = 0, B = 4), tau = (10, 21, 30):
+    Klasse b: 10 21 30 47 59 72 77 83
+    Klasse b: 10 21 30 49 61 65 79 85
+    Klasse b: 10 21 30 53 56 69 74 89
+    Kontrolle: drei q-Boegen durch V, paarweiser Schnitt genau {V} u tau: ok
+== Stichproben Ordnung 25, 27 ==
+Ebene pg25, q = 25, Erzeuger der Gruppe 0, Lagenbahnen 4, je Bahn 5 Tripel
+  soll je Lage: 45000 Boegen (3 je tau); PG(2,q): 30000 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0       1 562 402 526 |    0   0   5   0   0 |    5    5    0 | 2 | 2.0000 | 30000
+     1       1  70 432 600 |    0   0   5   0   0 |    5    5    0 | 2 | 2.0000 | 30000
+     2       1 105  97 131 |    0   0   5   0   0 |    5    5    0 | 2 | 2.0000 | 30000
+     3       1 566 214 506 |    0   0   5   0   0 |    5    5    0 | 2 | 2.0000 | 30000
+  gewichtet ueber alle Lagen: Mittel je tau 2.00000
+Ebene pg27, q = 27, Erzeuger der Gruppe 0, Lagenbahnen 4, je Bahn 2 Tripel
+  soll je Lage: 56862 Boegen (3 je tau); PG(2,q): 37908 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0       1 683 436 484 |    0   0   2   0   0 |    2    2    0 | 2 | 2.0000 | 37908
+     1       1 680  79 462 |    0   0   2   0   0 |    2    2    0 | 2 | 2.0000 | 37908
+     2       1 749  98 678 |    0   0   2   0   0 |    2    2    0 | 2 | 2.0000 | 37908
+     3       1 103  93 154 |    0   0   2   0   0 |    2    2    0 | 2 | 2.0000 | 37908
+  gewichtet ueber alle Lagen: Mittel je tau 2.00000
+Ebene hughes25, q = 25, Erzeuger der Gruppe 6, Lagenbahnen 8, je Bahn 600 Tripel
+  soll je Lage: 45000 Boegen (3 je tau); PG(2,q): 30000 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0     465   0   0   1 |  591   9   0   0   0 |    7    2    0 | 1 | 0.0150 | 225
+     1    3720   0   0   6 |  598   2   0   0   0 |    0    2    0 | 1 | 0.0033 | 50
+     2    1860   0   6   7 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     3    1860   0   6   8 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     4    1860   0   6  13 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     5     310   0   6  21 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     6   15500   6   0 151 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     7  186000   6 151 152 |  600   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+  gewichtet ueber alle Lagen: Mittel je tau 0.00009
+Ebene nf25, q = 25, Erzeuger der Gruppe 12, Lagenbahnen 12, je Bahn 300 Tripel
+  soll je Lage: 45000 Boegen (3 je tau); PG(2,q): 30000 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0     625   0   0   1 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     1   30000   0   0   2 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     2   15000   0   2   3 |  299   1   0   0   0 |    0    1    0 | 1 | 0.0033 | 50
+     3    7500   0   2   5 |  299   1   0   0   0 |    0    1    0 | 1 | 0.0033 | 50
+     4   90000   0   2   6 |  298   2   0   0   0 |    1    1    0 | 1 | 0.0067 | 100
+     5   30000   0   2   7 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     6   15000   0   2  13 |  298   2   0   0   0 |    1    1    0 | 1 | 0.0067 | 100
+     7   15000   0   2  14 |  298   2   0   0   0 |    1    1    0 | 1 | 0.0067 | 100
+     8     600 625   0 626 |  276  22   2   0   0 |   12   14    0 | 2 | 0.0867 | 1300
+     9      50 625   0 650 |  283  17   0   0   0 |    0   17    0 | 1 | 0.0567 | 850
+    10    7200 626   2  28 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+    11     600 626   2 650 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+  gewichtet ueber alle Lagen: Mittel je tau 0.00439
+Ebene nf25d, q = 25, Erzeuger der Gruppe 12, Lagenbahnen 12, je Bahn 300 Tripel
+  soll je Lage: 45000 Boegen (3 je tau); PG(2,q): 30000 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0   15000   0   0   1 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     1    1250   0   0 625 |  291   9   0   0   0 |    9    0    0 | 1 | 0.0300 | 450
+     2  180000   2   0  26 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     3   15000   2   0 626 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     4      48 650 625 626 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     5       1 650 625 650 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     6      24 650 626 627 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     7      12 650 626 629 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     8     144 650 626 630 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     9      48 650 626 631 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+    10      24 650 626 637 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+    11      24 650 626 638 |  300   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+  gewichtet ueber alle Lagen: Mittel je tau 0.00018
+Ebene tw27, q = 27, Erzeuger der Gruppe 62, Lagenbahnen 6, je Bahn 150 Tripel
+  soll je Lage: 56862 Boegen (3 je tau); PG(2,q): 37908 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0   19683   0   0   1 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     1  255879   0   0   2 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     2    9477 729   0 730 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     3     729 729   0 756 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     4     351 756   1  29 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     5      27 756   1 756 |  139  11   0   0   0 |   11    0    0 | 1 | 0.0733 | 1390
+  gewichtet ueber alle Lagen: Mittel je tau 0.00001
+Ebene tw27d, q = 27, Erzeuger der Gruppe 62, Lagenbahnen 6, je Bahn 150 Tripel
+  soll je Lage: 56862 Boegen (3 je tau); PG(2,q): 37908 (2 je tau)
+  Bahn  Laenge   V   A   B | tau mit 0 1 2 3 4+ Boegen | Boegen a b v | genau max | Mittel je tau | Boegen je Lage (Schaetzung)
+     0  255879   0   0   1 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     1   19683   0   0 729 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     2    9477   1   0  27 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     3     729   1   0 756 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     4     351 756 729 730 |  150   0   0   0   0 |    0    0    0 | 0 | 0.0000 | 0
+     5      27 756 729 756 |  138  12   0   0   0 |   12    0    0 | 1 | 0.0800 | 1516
+  gewichtet ueber alle Lagen: Mittel je tau 0.00001
+== Gegenprobe ==
+Teil 1: Ordnung 9, zweites Verfahren gegen boegen (Modus L)
+  pg9      1 Lagen verglichen, 1 gleich
+  hall9    9 Lagen verglichen, 9 gleich
+  hall9d   9 Lagen verglichen, 9 gleich
+  hughes9  7 Lagen verglichen, 7 gleich
+Teil 2: Ordnung 25, 27, Bogenmengen durch tau: boegen gegen arcs.c (staerke5_hall25)
+  pg25     3 Tripel verglichen, 3 gleich, zusammen 6 Boegen
+  hughes25 60 Tripel verglichen, 60 gleich, zusammen 1 Boegen
+  nf25     40 Tripel verglichen, 40 gleich, zusammen 2 Boegen
+  pg27     1 Tripel verglichen, 1 gleich, zusammen 2 Boegen
+  tw27     3 Tripel verglichen, 3 gleich, zusammen 0 Boegen
+Gegenprobe: Fehler 0
+== Ordnung 9: Ergaenzungspunkte in Paaren und Dreiern ==
+Ebene hall9 (Summen ueber alle 4095 Lagen)
+  Paare  | ein ergaenzbarer, ein vollstaendiger                                 | 4043520
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, gleicher Punkt               | 1555200
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, verschiedene Punkte          | 1399680
+  Paare  | zwei ergaenzbare, verschiedene Zusatzgeraden                         | 4354560
+  Paare  | zwei vollstaendige                                                   | 3265920
+  Dreier | drei ergaenzbare, gleiche Zusatzgerade, 1 Ergaenzungspunkt(e)        | 518400
+  Dreier | drei ergaenzbare, gleiche Zusatzgerade, 3 Ergaenzungspunkt(e)        | 466560
+  Dreier | drei vollstaendige                                                   | 311040
+Ebene hall9d (Summen ueber alle 4095 Lagen)
+  Paare  | ein ergaenzbarer, ein vollstaendiger                                 | 1555200
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, gleicher Punkt               | 933120
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, verschiedene Punkte          | 1399680
+  Paare  | zwei ergaenzbare, verschiedene Zusatzgeraden                         | 2488320
+  Paare  | zwei vollstaendige                                                   | 2021760
+  Dreier | drei ergaenzbare, gleiche Zusatzgerade, 1 Ergaenzungspunkt(e)        | 311040
+  Dreier | drei ergaenzbare, gleiche Zusatzgerade, 3 Ergaenzungspunkt(e)        | 466560
+Ebene hughes9 (Summen ueber alle 4095 Lagen)
+  Paare  | ein ergaenzbarer, ein vollstaendiger                                 | 1078272
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, gleicher Punkt               | 101088
+  Paare  | zwei ergaenzbare, gleiche Zusatzgerade, verschiedene Punkte          | 269568
+  Paare  | zwei ergaenzbare, verschiedene Zusatzgeraden                         | 235872
+  Paare  | zwei vollstaendige                                                   | 1061424
+  Dreier | drei ergaenzbare, gleiche Zusatzgerade, 3 Ergaenzungspunkt(e)        | 56160
+== N_4 im Reed-Solomon-Modell ==
+q =  5: soll Summe 6, Werte 4 / 2
+   gleiches a2 (Klasse von P'): N_4^P = 2, N_4^P' = 4, nu = 0, Summe 6
+   gleiches a1 (Klasse von P): N_4^P = 4, N_4^P' = 2, nu = 0, Summe 6
+q =  7: soll Summe 90, Werte 24 / 18
+   gleiches a2 (Klasse von P'): N_4^P = 18, N_4^P' = 24, nu = 48, Summe 90
+   gleiches a1 (Klasse von P): N_4^P = 24, N_4^P' = 18, nu = 48, Summe 90
+q =  9: soll Summe 420, Werte 72 / 60
+   gleiches a2 (Klasse von P'): N_4^P = 60, N_4^P' = 72, nu = 288, Summe 420
+   gleiches a1 (Klasse von P): N_4^P = 72, N_4^P' = 60, nu = 288, Summe 420
+q = 11: soll Summe 1260, Werte 160 / 140
+   gleiches a2 (Klasse von P'): N_4^P = 140, N_4^P' = 160, nu = 960, Summe 1260
+   gleiches a1 (Klasse von P): N_4^P = 160, N_4^P' = 140, nu = 960, Summe 1260
+N_4-Kontrolle: Fehler 0

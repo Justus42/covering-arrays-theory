@@ -3243,3 +3243,30 @@ Lieferung: [`STAERKE5_HALL25_OPUS.md`](STAERKE5_HALL25_OPUS.md), `scripts/fernzi
 - **Ergebnis (vollständige Aufzählung):** In der Hall-Ebene der Ordnung 25 und ihrer dualen Ebene liegt in allen 24 Lagenbahnen jedes nicht kollineare Tripel τ in höchstens zwei Bögen der Form B_P(d), nie in drei. Jeder Bogen ist zu einem Oval ergänzbar, und jedes Oval ist ein (dualer) Kegelschnitt von PG(2,25). In der Lage zur Translationslinie gibt es keinen Bogen dieser Form. Kontrollen PG(2,5), PG(2,7), PG(2,25): je genau zwei.
 - **Neu eingetragen: Nr. 362 (B-r).**
 - **Einordnung:** Mit Nr. 360 §4 folgt: Hall(25) und ihre Duale kommen als Ebene Π(Z) eines Dreierschnitts in einem OA(25⁵;5,27,25) nicht vor. Als Hinweis darauf, dass Typ ⊥ auch außerhalb von PG(2,q) ausfällt, ist das schwach, denn die Starrheit kommt hier aus den geerbten Kegelschnitten (passt zu Barwick–Hui–Jackson, Nachtrag 220). Aussagekräftiger wären Ebenen ohne Kegelschnitt-Erbe, etwa Hughes- oder Semifeld-Ebenen.
+
+## Nachtrag 223 – Lemma Z, Zweig (b) (Fable, PR #704), 23.12.2026
+
+Lieferung: [`LEMMA_Z_ZWEIG_B_FABLE.md`](LEMMA_Z_ZWEIG_B_FABLE.md), `scripts/fernziel/lemma_z_zweig_b/`, Zeile `TQ-ZWEIG-B` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` vergleicht selbst und meldet „bytegleich“ (72 s).
+- **Ergebnis:** Negativbefund mit Strukturaussagen, Belegart C. Lemma Z bleibt offen.
+  - **Satz Z2 (Scheibenüberlagerung):** Zu jeder blockierenden Menge mit (L) und d ≤ CQ gibt es eine Obermenge mit (L), d ≤ (C+1)Q, in der Zweig (b) voll ausgeprägt ist (X^{hv} ≥ 0,4·qB, D₂/q² ≥ 0,45·B). Zweig (b) kostet also höchstens Q Zeilen.
+  - **Folgerung Z2′:** In der Klasse (L) ist „schwere Viererschnitte tragen weniger als B/16“ (ebenso die Nahpaar-Schranke aus Nachtrag 218) für C+1 mindestens so stark wie die Leere des Fensters für C. Der Hebel aus Nachtrag 218 ist damit kein echter Zwischenschritt.
+  - Satz N10′ (gekappte Dichotomie), Z3 (Zweig (b) erzwingt fette gemischte Dreierschnitte), Z5 (Lochformel).
+  - Minimale Träger (Valyuzhenich–Vorob'ev, am Volltext geprüft) wirken auf der Skala 2^{q−1} und tragen hier nicht (A3 aus Nachtrag 220 damit erledigt).
+- **Offen:** eine geradeneinfache Fassung von Z2 und ob sich Ξ ≥ qB/16 mit O(Q) Zusatzzeilen erzwingen lässt.
+- **Einordnung:** Zweig (b) ist kein Engpass, der sich isoliert angreifen lässt: Jede Aussage, die ihn ausschließt, ist schon so stark wie Lemma Z selbst. Damit sind die Strukturwege über die Dichotomie N10 ausgeschöpft.
+
+## Nachtrag 224 – Stärke 5 ohne (E) (Fable, PR #705), 23.12.2026
+
+Lieferung: [`STAERKE5_OHNE_E_FABLE.md`](STAERKE5_OHNE_E_FABLE.md), `scripts/fernziel/staerke5_ohne_e/` (zwei Verfahren, eigenfamiliäre Gegenprüfung unter `gegenlese/`), Zeile STAERKE5 in `docs/ANSAETZE.md` aktualisiert. Kurzabnahme.
+
+- **Reproduziert (teilweise):** `SHA256SUMS` ok. Die Abschnitte Ebenen/Axiome (alle elf Ebenen), Ordnung 9 vollständig, Ergänzungspunkte Ordnung 9 und N₄ im RS-Modell sind zeilengleich (45 s). Die Stichproben zu Ordnung 25 und 27 (rund 55 min) habe ich nicht wiederholt.
+- **Ergebnis:** Der Code ist ohne (E) nicht ausgeschlossen.
+  - **Satz L (Lokalform, C):** Über jedem Dreierschnitt bilden die Außenwörter drei Familien von je q²(q−1) Bögen der Form B_P(d), jede in q−1 Schichten (Netze); Bögen verschiedener Familien teilen höchstens drei sichtbare Punkte.
+  - **Reduktion (C):** (D3) „keine Lage einer Ebene ungerader Ordnung trägt eine solche Lokalform“ ⇒ kein Code. (D3) folgt aus reinen Ebenenaussagen wie „höchstens 2q²(q−1) Bögen der Form je Lage“.
+  - **Ordnung 9, vollständig:** In Hall(9), der Dualen und Hughes(9) gibt es je Lage höchstens 1080, 408 und 324 Bögen der Form, verlangt sind 1944 (PG(2,9): 1296). → **Nr. 363 (B-r).**
+  - **Wichtig:** In allen drei nicht desarguesschen Ebenen der Ordnung 9 gibt es Tripel mit **drei** Bögen (paarweiser Schnitt genau {V} ∪ τ). „Höchstens zwei je τ“ (PG(2,q), Hall(25), Nr. 362) ist also kein allgemeiner Satz über Ebenen ungerader Ordnung. Ein Beweis muss über die Gesamtzahl der Bögen laufen, nicht über einzelne Tripel.
+  - Stichproben Hughes(25), Fastkörper-Ebene 25, Halbkörper-Ebene 27 (je mit Dualer): in jeder Lagenbahn ≥ 92 % der Tripel ohne Bogen, Mittel unter 0,09 je Tripel (verlangt 3). Schätzung, keine Vollaufzählung.
+- **Negativbefund (§7):** Was in allen gerechneten Ebenen fehlt, ist die **Anzahl** der Bögen. Für unbekannte Ebenen gibt es dafür kein Werkzeug; für q = 11, 13 gibt es kein Testobjekt.
+- **Einordnung:** Der nächste sinnvolle Angriff ist eine Zählschranke (BZ) für Bögen der Form in einer beliebigen Ebene ungerader Ordnung. Das ist eine reine Ebenenaussage, die (D3) und damit den Code-Ausschluss liefern würde.

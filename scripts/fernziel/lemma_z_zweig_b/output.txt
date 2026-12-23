@@ -1,0 +1,183 @@
+Lemma Z, Zweig (b): Kontrollen zu LEMMA_Z_ZWEIG_B_FABLE.md
+Python 3.13.18, NumPy 2.5.3, Seed 20261223
+
+Teil A. Je Array: Ankerpaare mit (L); Kennzahlen als min / max ueber diese Ankerpaare.
+  Schwellen k* aus {q^2/32, q^2/8, 1, q, 2q, q(q-1)-1} (abgerundet); Xhv/X und Xi/W je Schwelle (W = Ueberlast einfarbiger Punkte)
+  CA(33;3,5,3): d/Q = 2.000, Ankerpaare mit (L): 10 von 10
+    (qD0+D1)/B: 0.667 / 0.667;  sum k_F^2/(q^2 B): 0.148 / 0.148;  V/(qB): 0.370 / 0.370;  Loecher je einfarbigem Punkt: 0.000 / 0.000;  saubere einfarbige Punkte / B: 0.111 / 0.111
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 5: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 6: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+  CA(34;3,5,3): d/Q = 2.333, Ankerpaare mit (L): 1 von 10
+    (qD0+D1)/B: 1.000 / 1.000;  sum k_F^2/(q^2 B): 0.210 / 0.210;  V/(qB): 0.424 / 0.424;  Loecher je einfarbigem Punkt: 0.000 / 0.000;  saubere einfarbige Punkte / B: 0.111 / 0.111
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 5: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 6: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+  CA(35;3,5,3): d/Q = 2.667, Ankerpaare mit (L): 10 von 10
+    (qD0+D1)/B: 1.037 / 1.185;  sum k_F^2/(q^2 B): 0.272 / 0.280;  V/(qB): 0.325 / 0.434;  Loecher je einfarbigem Punkt: 0.000 / 0.000;  saubere einfarbige Punkte / B: 0.037 / 0.074
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 0.000 / 0.200;  Xi/W 0.000 / 0.171;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.167
+    k* = 5: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 6: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+  CA(36;3,5,3): d/Q = 3.000, Ankerpaare mit (L): 4 von 10
+    (qD0+D1)/B: 1.444 / 1.741;  sum k_F^2/(q^2 B): 0.350 / 0.407;  V/(qB): 0.223 / 0.288;  Loecher je einfarbigem Punkt: 0.000 / 0.000;  saubere einfarbige Punkte / B: 0.074 / 0.074
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 0.310 / 0.621;  Xi/W 0.310 / 0.667;  Anteil des Ueberschusses in schweren Schnitten 0.296 / 0.630
+    k* = 5: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+    k* = 6: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+  CA(40;3,5,3): d/Q = 4.333, Ankerpaare mit (L): 1 von 10
+    (qD0+D1)/B: 2.556 / 2.556;  sum k_F^2/(q^2 B): 0.728 / 0.728;  V/(qB): 0.420 / 0.420;  Loecher je einfarbigem Punkt: 0.267 / 0.267;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 0.850 / 0.850;  Xi/W 0.911 / 0.911;  Anteil des Ueberschusses in schweren Schnitten 0.846 / 0.846
+    k* = 5: Xhv/X 0.175 / 0.175;  Xi/W 0.178 / 0.178;  Anteil des Ueberschusses in schweren Schnitten 0.154 / 0.154
+    k* = 6: Xhv/X 0.000 / 0.000;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.000
+  CA(45;3,5,3)+: d/Q = 6.000, Ankerpaare mit (L): 10 von 10
+    (qD0+D1)/B: 4.741 / 4.889;  sum k_F^2/(q^2 B): 1.407 / 1.407;  V/(qB): 0.152 / 0.393;  Loecher je einfarbigem Punkt: 0.167 / 0.273;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 5: Xhv/X 0.800 / 0.806;  Xi/W 0.632 / 0.739;  Anteil des Ueberschusses in schweren Schnitten 0.778 / 0.778
+    k* = 6: Xhv/X 0.800 / 0.806;  Xi/W 0.632 / 0.739;  Anteil des Ueberschusses in schweren Schnitten 0.778 / 0.778
+  CA(45;3,5,3)-: d/Q = 6.000, Ankerpaare mit (L): 10 von 10
+    (qD0+D1)/B: 4.741 / 4.889;  sum k_F^2/(q^2 B): 1.407 / 1.407;  V/(qB): 0.152 / 0.393;  Loecher je einfarbigem Punkt: 0.167 / 0.273;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 5: Xhv/X 0.800 / 0.806;  Xi/W 0.632 / 0.739;  Anteil des Ueberschusses in schweren Schnitten 0.778 / 0.778
+    k* = 6: Xhv/X 0.800 / 0.806;  Xi/W 0.632 / 0.739;  Anteil des Ueberschusses in schweren Schnitten 0.778 / 0.778
+  CA(380;4,6,4): kein Ankerpaar mit (L)
+  CA(420;4,6,4): kein Ankerpaar mit (L)
+  CA(4250;5,7,5): d/Q = 9.000, Ankerpaare mit (L): 21 von 21
+    (qD0+D1)/B: 3.400 / 10.600;  sum k_F^2/(q^2 B): 1.296 / 2.890;  V/(qB): 0.000 / 1.430;  Loecher je einfarbigem Punkt: 0.000 / 0.000;  saubere einfarbige Punkte / B: 0.000 / 0.040
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 5: Xhv/X 0.944 / 1.000;  Xi/W 0.876 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 0.933 / 1.000
+    k* = 10: Xhv/X 0.000 / 0.562;  Xi/W 0.000 / 0.433;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.500
+    k* = 19: Xhv/X 0.000 / 0.333;  Xi/W 0.000 / 0.000;  Anteil des Ueberschusses in schweren Schnitten 0.000 / 0.300
+  L-duenn(q=4,s=0,N=531): d/Q = 17.188, Ankerpaare mit (L): 15 von 15
+    (qD0+D1)/B: 20.344 / 21.312;  sum k_F^2/(q^2 B): 7.010 / 7.084;  V/(qB): 0.547 / 0.732;  Loecher je einfarbigem Punkt: 3.056 / 3.132;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 2: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 4: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 8: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 11: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+  L-duenn(q=4,s=1,N=525): d/Q = 16.812, Ankerpaare mit (L): 15 von 15
+    (qD0+D1)/B: 19.508 / 19.945;  sum k_F^2/(q^2 B): 6.704 / 6.746;  V/(qB): 0.498 / 0.656;  Loecher je einfarbigem Punkt: 3.093 / 3.139;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 2: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 4: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 8: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 11: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+  L-duenn(q=5,s=0,N=7133): d/Q = 32.064, Ankerpaare mit (L): 21 von 21
+    (qD0+D1)/B: 44.863 / 45.345;  sum k_F^2/(q^2 B): 16.636 / 16.664;  V/(qB): 1.053 / 1.216;  Loecher je einfarbigem Punkt: 4.282 / 4.323;  saubere einfarbige Punkte / B: 0.000 / 0.000
+    k* = 0: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 1: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 3: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 5: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 10: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+    k* = 19: Xhv/X 1.000 / 1.000;  Xi/W 1.000 / 1.000;  Anteil des Ueberschusses in schweren Schnitten 1.000 / 1.000
+
+Teil B. Scheibenueberlagerung. Alle Scheiben und pi = id, pi = Verschiebung um 1; Bericht fuer die Scheibe
+  mit kleinstem u (dann groesstem X_Lambda). X = Ecken, D2, W = Ueberlast einfarbiger Punkte, vor -> nach.
+  CA(4250;5,7,5), Anker (0, 1), Scheibe (i0, j0, a0, b0, pi) = (3, 4, 0, 0, 0): +100 Zeilen (Q = 125), ausgelassen 0, u = 0
+    Flaechen in der Scheibe: 15, X_Lambda = 1500 (voll: 1500), kleinstes k_F dort: 20, Ueberlast aller Scheibenwoerter: 1925
+    X/(qB): 1.776 -> 1.994;  D2/(q^2 B): 1.434 -> 1.645;  W/(qB): 0.712 -> 0.707
+    Schwelle k* = q(q-1)-1 = 19: X^hv 9000 -> 12050;  Xi 0 -> 875
+  CA(4250;5,7,5), Anker (5, 6), Scheibe (i0, j0, a0, b0, pi) = (0, 1, 0, 0, 1): +55 Zeilen (Q = 125), ausgelassen 50, u = 100
+    Flaechen in der Scheibe: 15, X_Lambda = 900 (voll: 1500), kleinstes k_F dort: 20, Ueberlast aller Scheibenwoerter: 1560
+    X/(qB): 1.920 -> 2.019;  D2/(q^2 B): 0.909 -> 1.010;  W/(qB): 1.128 -> 1.154
+    Schwelle k* = q(q-1)-1 = 19: X^hv 0 -> 1140;  Xi 0 -> 490
+  L-duenn(q=4,s=0,N=531), Anker (0, 1), Scheibe (i0, j0, a0, b0, pi) = (1, 2, 3, 3, 1): +0 Zeilen (Q = 16), ausgelassen 10, u = 16
+    Flaechen in der Scheibe: 1, X_Lambda = 32 (voll: 48), kleinstes k_F dort: 15, Ueberlast aller Scheibenwoerter: 208
+    X/(qB): 4.598 -> 4.598;  D2/(q^2 B): 3.864 -> 3.864;  W/(qB): 1.102 -> 1.102
+    Schwelle k* = q(q-1)-1 = 11: X^hv 4708 -> 4708;  Xi 1128 -> 1128
+  L-duenn(q=4,s=0,N=531), Anker (4, 5), Scheibe (i0, j0, a0, b0, pi) = (0, 1, 1, 0, 1): +0 Zeilen (Q = 16), ausgelassen 11, u = 16
+    Flaechen in der Scheibe: 1, X_Lambda = 32 (voll: 48), kleinstes k_F dort: 15, Ueberlast aller Scheibenwoerter: 202
+    X/(qB): 4.611 -> 4.611;  D2/(q^2 B): 3.917 -> 3.917;  W/(qB): 1.039 -> 1.039
+    Schwelle k* = q(q-1)-1 = 11: X^hv 4722 -> 4722;  Xi 1064 -> 1064
+  L-duenn(q=4,s=1,N=525), Anker (0, 1), Scheibe (i0, j0, a0, b0, pi) = (0, 2, 1, 0, 0): +0 Zeilen (Q = 16), ausgelassen 10, u = 16
+    Flaechen in der Scheibe: 1, X_Lambda = 32 (voll: 48), kleinstes k_F dort: 15, Ueberlast aller Scheibenwoerter: 209
+    X/(qB): 4.445 -> 4.445;  D2/(q^2 B): 3.764 -> 3.764;  W/(qB): 1.226 -> 1.226
+    Schwelle k* = q(q-1)-1 = 11: X^hv 4552 -> 4552;  Xi 1255 -> 1255
+  L-duenn(q=4,s=1,N=525), Anker (4, 5), Scheibe (i0, j0, a0, b0, pi) = (2, 3, 3, 2, 1): +0 Zeilen (Q = 16), ausgelassen 11, u = 16
+    Flaechen in der Scheibe: 1, X_Lambda = 30 (voll: 48), kleinstes k_F dort: 19, Ueberlast aller Scheibenwoerter: 212
+    X/(qB): 4.439 -> 4.439;  D2/(q^2 B): 3.733 -> 3.733;  W/(qB): 1.107 -> 1.107
+    Schwelle k* = q(q-1)-1 = 11: X^hv 4546 -> 4546;  Xi 1134 -> 1134
+  L-duenn(q=5,s=0,N=7133), Anker (0, 1), Scheibe (i0, j0, a0, b0, pi) = (0, 3, 4, 3, 1): +6 Zeilen (Q = 125), ausgelassen 92, u = 125
+    Flaechen in der Scheibe: 15, X_Lambda = 498 (voll: 1500), kleinstes k_F dort: 30, Ueberlast aller Scheibenwoerter: 3456
+    X/(qB): 8.024 -> 8.037;  D2/(q^2 B): 10.541 -> 10.573;  W/(qB): 1.481 -> 1.479
+    Schwelle k* = q(q-1)-1 = 19: X^hv 125380 -> 125574;  Xi 23147 -> 23104
+  L-duenn(q=5,s=0,N=7133), Anker (5, 6), Scheibe (i0, j0, a0, b0, pi) = (0, 2, 0, 4, 0): +6 Zeilen (Q = 125), ausgelassen 89, u = 125
+    Flaechen in der Scheibe: 15, X_Lambda = 588 (voll: 1500), kleinstes k_F dort: 29, Ueberlast aller Scheibenwoerter: 3388
+    X/(qB): 8.016 -> 8.027;  D2/(q^2 B): 10.524 -> 10.556;  W/(qB): 1.586 -> 1.586
+    Schwelle k* = q(q-1)-1 = 19: X^hv 125254 -> 125424;  Xi 24783 -> 24783
+
+Teil C. Schlussrechnung von Satz Z2 (rational)
+  C = 1, q = 256: X^hv(S+)/(qB) >= 0.4619, D2(S+)/(q^2 B) >= 0.4599, Ueberlast der Scheibe/(qB) <= 0.007813
+  C = 1, q = 4096: X^hv(S+)/(qB) >= 0.4939, D2(S+)/(q^2 B) >= 0.4974, Ueberlast der Scheibe/(qB) <= 0.000488
+  C = 1, q = 10000: X^hv(S+)/(qB) >= 0.4952, D2(S+)/(q^2 B) >= 0.4990, Ueberlast der Scheibe/(qB) <= 0.000200
+  C = 1, q = 1000000: X^hv(S+)/(qB) >= 0.4961, D2(S+)/(q^2 B) >= 0.5000, Ueberlast der Scheibe/(qB) <= 0.000002
+  C = 2, q = 576: X^hv(S+)/(qB) >= 0.4727, D2(S+)/(q^2 B) >= 0.4717, Ueberlast der Scheibe/(qB) <= 0.003472
+  C = 2, q = 4096: X^hv(S+)/(qB) >= 0.4946, D2(S+)/(q^2 B) >= 0.4960, Ueberlast der Scheibe/(qB) <= 0.000488
+  C = 2, q = 10000: X^hv(S+)/(qB) >= 0.4968, D2(S+)/(q^2 B) >= 0.4984, Ueberlast der Scheibe/(qB) <= 0.000200
+  C = 2, q = 1000000: X^hv(S+)/(qB) >= 0.4982, D2(S+)/(q^2 B) >= 0.5000, Ueberlast der Scheibe/(qB) <= 0.000002
+  C = 4, q = 1600: X^hv(S+)/(qB) >= 0.4827, D2(S+)/(q^2 B) >= 0.4823, Ueberlast der Scheibe/(qB) <= 0.001250
+  C = 4, q = 4096: X^hv(S+)/(qB) >= 0.4928, D2(S+)/(q^2 B) >= 0.4931, Ueberlast der Scheibe/(qB) <= 0.000488
+  C = 4, q = 10000: X^hv(S+)/(qB) >= 0.4967, D2(S+)/(q^2 B) >= 0.4972, Ueberlast der Scheibe/(qB) <= 0.000200
+  C = 4, q = 1000000: X^hv(S+)/(qB) >= 0.4993, D2(S+)/(q^2 B) >= 0.5000, Ueberlast der Scheibe/(qB) <= 0.000002
+  C = 8, q = 5184: X^hv(S+)/(qB) >= 0.4900, D2(S+)/(q^2 B) >= 0.4899, Ueberlast der Scheibe/(qB) <= 0.000386
+  C = 8, q = 10000: X^hv(S+)/(qB) >= 0.4947, D2(S+)/(q^2 B) >= 0.4948, Ueberlast der Scheibe/(qB) <= 0.000200
+  C = 8, q = 1000000: X^hv(S+)/(qB) >= 0.4998, D2(S+)/(q^2 B) >= 0.4999, Ueberlast der Scheibe/(qB) <= 0.000002
+
+Kontrollen (Name: Anzahl), alle bestanden:
+  A: (L) gibt hoechstens einen Schichtpunkt je Gerade: 134
+  A: jede Ankerflaeche getroffen: 134
+  C: D2/q^2 > B/(600 (C+1)^2): 15
+  C: Ueberlast der Scheibe < qB/16: 15
+  C: X^hv(S+) >= qB/16: 15
+  Eingabe: Array blockiert: 13
+  Eingabe: ausgeduennte Menge blockiert: 3
+  Z1: k_F = delta-Masse: 866
+  Z1: k_F = |Viererschnitt| - q^2 (roh): 866
+  Z1: m_F(sigma) >= 1: 866
+  Z1: sum_F k_F = d: 866
+  Z2: (L) bleibt erhalten: 26760
+  Z2: Cauchy-Schranke X_Lambda: 26760
+  Z2: S+ blockiert (direkt): 8
+  Z2: S+ enthaelt S: 26760
+  Z2: Ueberlast der Scheibe <= Zeilen ueber Nachbarn: 26760
+  Z2: Zeilen ueber Nachbarn = (q-2)(q-1) c(Lambda) + c(Rand): 26760
+  Z2: ausgelassen <= u-unsauber: 26760
+  Z2: sum m+ >= C(q-2,2) |G|: 26760
+  Z2: u-unsaubere Woerter <= 2qd: 72
+  Z2: |G| >= Q - u: 26760
+  Z2: |S+| <= |S| + Q: 26760
+  Z3: Wuerfelueberschuss sum_L e_i(L) = d: 540
+  Z3: sum e_i(L)^2 = q D0 + D1: 134
+  Z3: sum_F k_F^2 <= C(q,2) (q D0 + D1): 134
+  Z3: sum_F k_F^2 <= q min(...): 866
+  Z3: sum_F k_F^2 = C(q,2) D0 + (q-1) D1 + D2: 134
+  Z4: (g-1)_+ <= c_l + min(c_h, g-1): 718
+  Z4: D_sigma <= 2 (Omega_sigma + d) / Q: 2272
+  Z4: Ecken = c_l + c_h = C(g,2): 718
+  Z4: Ecken = m(m-1): 17390
+  Z4: Hauptzaehlung gekappt: 12398
+  Z4: Omega <= Gamma_light + Xi: 12398
+  Z4: X^hv <= q * sum_{schwer} k_F: 718
+  Z4: Xi <= Ueberlast in schweren Flaechen: 718
+  Z4: Xi <= X^hv: 718
+  Z4: kappa_F <= min(e(e+1), D + k_F + u_F): 17390
+  Z4: sum_F u_F(sigma) <= 2 V_sigma: 2272
+  Z5: Loecher = omega_c - (q-1) - delta-Masse der Nachbarn + eps (alle einfarbigen Punkte): 134
+  Z5: omega >= q - 1 an sauberen einfarbigen Punkten: 134
+  Z5: sauber heisst eps = 0 und omega_c = omega: 134
