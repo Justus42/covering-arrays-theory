@@ -1,0 +1,155 @@
+== Positivkontrolle: PG(2,q), q = 5, 7, 8, 9, alle Boegen der Form einer Lage, Stufen ==
+-- pg5, Lage (V A B) = 30 30 25: SUMME 200 331
+  Woerter gelesen 200, verschieden 200
+  Bogenpruefung an der Geradenliste: 0 von 200 keine Boegen der Form
+  S0 N_Form der Liste 200, Lokalform braucht 300: NICHT erfuellt
+  Punktpaare 150, ohne Bogen 0, Boegen je Paar min 8 max 8 (Lokalform: mindestens 12)
+  S1 Schichten 8 (Suchknoten 769), Lokalform braucht 12: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 200 von 200; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 12; Grade (Grad:Anzahl) 3:8
+  S2 groesste Teilfamilie 4 (Familie braucht 4); Familien 2, Lokalform braucht 3: NICHT erfuellt
+  Schichten in Familien 8, davon ueberdeckte Boegen 200 (paarweise bogenfremd: ja)
+  S3 vertraegliche Familienpaare 1
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+-- pg7, Lage (V A B) = 56 56 49: SUMME 588 2703
+  Woerter gelesen 588, verschieden 588
+  Bogenpruefung an der Geradenliste: 0 von 588 keine Boegen der Form
+  S0 N_Form der Liste 588, Lokalform braucht 882: NICHT erfuellt
+  Punktpaare 735, ohne Bogen 0, Boegen je Paar min 12 max 12 (Lokalform: mindestens 18)
+  S1 Schichten 12 (Suchknoten 733), Lokalform braucht 18: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 588 von 588; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 30; Grade (Grad:Anzahl) 5:12
+  S2 groesste Teilfamilie 6 (Familie braucht 6); Familien 2, Lokalform braucht 3: NICHT erfuellt
+  Schichten in Familien 12, davon ueberdeckte Boegen 588 (paarweise bogenfremd: ja)
+  S3 vertraegliche Familienpaare 1
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+-- pg8, Lage (V A B) = 72 0 1: SUMME 4480 16201
+  Woerter gelesen 4480, verschieden 4480
+  Bogenpruefung an der Geradenliste: 0 von 4480 keine Boegen der Form
+  S0 N_Form der Liste 4480, Lokalform braucht 1344: erfuellt
+  Punktpaare 1344, ohne Bogen 0, Boegen je Paar min 70 max 70 (Lokalform: mindestens 21)
+  S1 Schichten 5950 (Suchknoten 912816), Lokalform braucht 21: erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 4480 von 4480; hoechstens 85 Schichten durch einen Bogen (Schichten paarweise bogenfremd: nein)
+  Vertraegliche Schichtpaare 210; Grade (Grad:Anzahl) 0:5880 6:70
+  S2 groesste Teilfamilie 7 (Familie braucht 7); Familien 10, Lokalform braucht 3: erfuellt
+  Schichten in Familien 70, davon ueberdeckte Boegen 4480 (paarweise bogenfremd: ja)
+  S3 vertraegliche Familienpaare 1
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S4 (keine dritte Familie zu einem vertraeglichen Paar)
+-- pg9, Lage (V A B) = 90 90 81: SUMME 1296 14995
+  Woerter gelesen 1296, verschieden 1296
+  Bogenpruefung an der Geradenliste: 0 von 1296 keine Boegen der Form
+  S0 N_Form der Liste 1296, Lokalform braucht 1944: NICHT erfuellt
+  Punktpaare 2268, ohne Bogen 0, Boegen je Paar min 16 max 16 (Lokalform: mindestens 24)
+  S1 Schichten 16 (Suchknoten 1505), Lokalform braucht 24: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 1296 von 1296; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 56; Grade (Grad:Anzahl) 7:16
+  S2 groesste Teilfamilie 8 (Familie braucht 8); Familien 2, Lokalform braucht 3: NICHT erfuellt
+  Schichten in Familien 16, davon ueberdeckte Boegen 1296 (paarweise bogenfremd: ja)
+  S3 vertraegliche Familienpaare 1
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+== Ansatzklasse K (k f(x-a) + l x^e + b) in PG(2,q): Klasse = alle Boegen der Form ==
+-- pg5: KLASSE 200 357; Klasse gleich der vollen Liste: ja
+-- pg7: KLASSE 588 1591; Klasse gleich der vollen Liste: ja
+-- pg9: KLASSE 1296 4745; Klasse gleich der vollen Liste: ja
+== PG(2,27), tw27, tw27d: Boegen durch ein Paar, Ergaenzung unter E_V, Stufen ==
+-- pg27, Lage (V A B) = 756 756 729; Boegen durch das Paar (Gerade 0, Pos. 0), (Gerade 1, Pos. 0): SUMME 52 272834121
+  |E_V| aus der Geradenliste = 729 (q^2 = 729); Bahn des Paares (0,0) auf den sichtbaren Geraden 0, 1: 729 Paare; regulaer: ja
+  Boegen durch das Paar: 52; Bilder unter E_V: 37908 (soll 37908)
+  Woerter gelesen 37908, verschieden 37908
+  Bogenpruefung an der Geradenliste: 0 von 37908 keine Boegen der Form
+  S0 N_Form der Liste 37908, Lokalform braucht 56862: NICHT erfuellt
+  Punktpaare 236925, ohne Bogen 0, Boegen je Paar min 52 max 52 (Lokalform: mindestens 78)
+  S1 Schichten 52 (Suchknoten 39849), Lokalform braucht 78: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 37908 von 37908; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 650; Grade (Grad:Anzahl) 25:52
+  S2 groesste Teilfamilie 26 (Familie braucht 26); Familien 2, Lokalform braucht 3: NICHT erfuellt
+  Schichten in Familien 52, davon ueberdeckte Boegen 37908 (paarweise bogenfremd: ja)
+  S3 vertraegliche Familienpaare 1
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+-- tw27, Lage (V A B) = 756 1 756; Boegen durch das Paar (Gerade 0, Pos. 0), (Gerade 1, Pos. 0): SUMME 2 272618381
+  |E_V| aus der Geradenliste = 729 (q^2 = 729); Bahn des Paares (0,0) auf den sichtbaren Geraden 0, 1: 729 Paare; regulaer: ja
+  Boegen durch das Paar: 2; Bilder unter E_V: 1458 (soll 1458)
+  Woerter gelesen 1458, verschieden 1458
+  Bogenpruefung an der Geradenliste: 0 von 1458 keine Boegen der Form
+  S0 N_Form der Liste 1458, Lokalform braucht 56862: NICHT erfuellt
+  Punktpaare 236925, ohne Bogen 0, Boegen je Paar min 2 max 2 (Lokalform: mindestens 78)
+  S1 Schichten 2 (Suchknoten 1459), Lokalform braucht 78: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 1458 von 1458; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 1; Grade (Grad:Anzahl) 1:2
+  S2 groesste Teilfamilie 2 (Familie braucht 26); Familien 0, Lokalform braucht 3: NICHT erfuellt
+  S3 vertraegliche Familienpaare 0
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+-- tw27d, Lage (V A B) = 756 729 756; Boegen durch das Paar (Gerade 0, Pos. 0), (Gerade 1, Pos. 0): SUMME 2 272618381
+  |E_V| aus der Geradenliste = 729 (q^2 = 729); Bahn des Paares (0,0) auf den sichtbaren Geraden 0, 1: 729 Paare; regulaer: ja
+  Boegen durch das Paar: 2; Bilder unter E_V: 1458 (soll 1458)
+  Woerter gelesen 1458, verschieden 1458
+  Bogenpruefung an der Geradenliste: 0 von 1458 keine Boegen der Form
+  S0 N_Form der Liste 1458, Lokalform braucht 56862: NICHT erfuellt
+  Punktpaare 236925, ohne Bogen 0, Boegen je Paar min 2 max 2 (Lokalform: mindestens 78)
+  S1 Schichten 2 (Suchknoten 1459), Lokalform braucht 78: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 1458 von 1458; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 1; Grade (Grad:Anzahl) 1:2
+  S2 groesste Teilfamilie 2 (Familie braucht 26); Familien 0, Lokalform braucht 3: NICHT erfuellt
+  S3 vertraegliche Familienpaare 0
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+-- Lagenbahnen (Elationen mit Achse = Translationsgerade, Zentren darauf):
+  Elationen mit Achse A und Zentrum auf A (ohne V): 702; Bahn von B: 27 Geraden durch V; Lagen (V, {A, B'}) in einer Bahn: 27
+  Elationen mit Achse A und Zentrum auf A (ohne V): 702; Bahn von B: 27 Geraden durch V; Lagen (V, {A, B'}) in einer Bahn: 27
+-- Kontrolle des Knuth-Schaetzers an tw27 (Suchknoten durch ein Paar; tatsaechlich siehe oben):
+SCHAETZUNG knoten 2.73e+08 streuung 2.487e+06 proben 2000 abstiege_bis_blatt 0
+== Coulter-Matthews-Ebene der Ordnung 81 (f = x^14), Lage ((unendlich), {Ferngerade, [x = 0]}) ==
+-- Lage (V A B) = 6642 6642 6561; Lagenbahn unter (x, y) -> (x + s, y), s = 1, 3, 9, 27 (Basis von GF(81)):
+  4 Kollineationen geprueft (V, A fest); Bahn von B: 81 Geraden durch V, also 81 Lagen (V, {A, B'}) in einer Bahn
+-- Volle Aufzaehlung: Knuth-Schaetzer fuer die Suchknoten durch ein Punktpaar (cm81 und PG(2,81)):
+SCHAETZUNG knoten 2.408e+25 streuung 2.812e+23 proben 3000 abstiege_bis_blatt 0
+SCHAETZUNG knoten 2.458e+25 streuung 2.688e+23 proben 3000 abstiege_bis_blatt 0
+-- Ansatzklasse K:
+   pg81 (Kontrolle, soll 2 q^2 (q-1) = 1049760): KLASSE 1049760 41484881
+   cm81: KLASSE 6642 41484881; Herkunft der Normalformen (k l e a):
+     1 x k=0 l!=0,e=14
+     1 x k=0 l=0
+     80 x k=2 l=0
+-- Symmetriesuche: alle Boegen der Form, die unter der Skalierung u (Ordnung d) fest bleiben:
+   d = 80: SUMME 2 3
+   d = 40: SUMME 2 5
+   d = 20: SUMME 2 45
+   d = 16: SUMME 2 53
+   d = 10: SUMME 2 982
+   d = 8: SUMME 2 2500
+   d = 5: SUMME 2 1138193
+   d = 4 (drei Teile): 2 Boegen; Suchknoten 39942147
+   Frobenius x -> x^3 (Ordnung 4): SUMME 12 6397573
+   Schaetzer fuer die nicht gerechneten Faelle (Skalierung der Ordnung 2, Frobenius x -> x^9):
+SCHAETZUNG knoten 1.014e+15 streuung 2.318e+13 proben 300 abstiege_bis_blatt 0
+SCHAETZUNG knoten 5.148e+13 streuung 3.012e+12 proben 200 abstiege_bis_blatt 0
+-- Kontrolle der Symmetriesuche in PG(2,81) (d = 5; erwartet: die 80 Boegen k x^2, k != 1):
+   SUMME 80 1067521; davon in der Klasse K: 80
+-- Ausschnitt A = Huelle von K und allen gefundenen symmetrischen Boegen, Stufen:
+  Eingabewoerter 6642, Bahnen unter <Verschiebung in y, Skalierung, Frobenius> 3, Woerter der Huelle 6642
+  Woerter gelesen 6642, verschieden 6642
+  Bogenpruefung an der Geradenliste: 0 von 6642 keine Boegen der Form
+  S0 N_Form der Liste 6642, Lokalform braucht 1574640: NICHT erfuellt
+  Punktpaare 20732760, ohne Bogen 0, Boegen je Paar min 1 max 2 (Lokalform: mindestens 240)
+  S1 Schichten 1 (Suchknoten 6562), Lokalform braucht 240: NICHT erfuellt
+  Schichten direkt geprueft (jedes Punktpaar genau einmal): Fehler 0
+  Boegen in mindestens einer Schicht: 6561 von 6642; hoechstens 1 Schichten durch einen Bogen (Schichten paarweise bogenfremd: ja)
+  Vertraegliche Schichtpaare 0; Grade (Grad:Anzahl) 0:1
+  S2 groesste Teilfamilie 1 (Familie braucht 80); Familien 0, Lokalform braucht 3: NICHT erfuellt
+  S3 vertraegliche Familienpaare 0
+  S4 Lokalformen 0
+  ERSTE_FEHLENDE_STUFE S0 (Bogenzahl)
+fertig
