@@ -151,7 +151,7 @@ Für eine Dembowski–Ostrom-Funktion ($f(x+y)-f(x)-f(y)$ biadditiv, etwa $f(x)=
 | Hall(9) dual | 4095 | 9 | 5 (45 Lagen, $N_{\rm Form}=0$) | 0 | — | 4 |
 | Hughes(9) | 4095 | 7 | 0 | 0 | — | 7 |
 | Hughes(25) | 211 575 | 8 | 0 | 0 | — | 8 |
-| `nf25` | 211 575 | 12 | 0 | 0 | — (Fast-Schicht in 50 Lagen, s. u.) | 12 (zwei Bahnen über die volle Aufzählung) |
+| `nf25` | 211 575 | 12 | 0 | 0 | — (Fast-Schicht in 50 Lagen, s. u.) | 12 (eine Bahn erst über die volle Aufzählung) |
 | `nf25d` | 211 575 | 12 | 8 (325 Lagen, $N_{\rm Form}=0$) | 0 | — | 4 |
 | `tw27` | 286 146 | 6 | 2 (378 Lagen) | **27** | $((\infty),\{\ell_\infty,[x=c]\})$: $N_{\rm Form}=1458$, 2 Schichten, verträglich | 4 |
 | `tw27d` | 286 146 | 6 | 2 (378 Lagen) | **27** | wie `tw27` | 4 |
@@ -170,7 +170,7 @@ Die Zeilen je Bahn stehen in der [Ausgabe](../../scripts/fernziel/staerke5_schic
 
 - **Hughes(25).** $\lvert E_V\rvert=25$ und $\lvert G_V\rvert=100$ an den Punkten der Baer-Unterebene, sonst $\lvert G_V\rvert=1$. In allen acht Lagenbahnen gibt es ein Paar ohne Bogen.
 - **`nf25d`.** An den 325 Lagen des Translationspunkts gibt es exakt keinen Bogen der Form ($\lvert G_V\rvert=2500$). Wie in der dualen Hall-Ebene der Ordnungen 9 und 25 geht durch den Translationspunkt kein einziger $q$-Bogen. In den vier übrigen Bahnen gibt es ein Paar ohne Bogen.
-- **`nf25`.** An den beiden ausgezeichneten Fernpunkten ist $\lvert E_V\rvert=25$ und $\lvert G_V\rvert=600=q(q-1)$ (Translationen in Richtung $V$ und die Homologien des Fastkörpers). Diese 650 Lagen sind die bogenreichsten; [`volllage.py`](../../scripts/fernziel/staerke5_schicht/volllage.py) zählt sie über die Bahnen von $G_V$ voll auf. In den 600 Lagen mit zwei affinen Zusatzgeraden ist $N_{\rm Form}=1200$ (zwei $G_V$-Bahnen), und es gibt Paare ohne Bogen. In den 50 Lagen (ausgezeichneter Fernpunkt, Ferngerade, affine Gerade) ist $N_{\rm Form}=600$, eine einzige $G_V$-Bahn, siehe unten. In den übrigen zehn Bahnen hat ein Paar aus der festen Folge keinen Bogen.
+- **`nf25`.** An den beiden ausgezeichneten Fernpunkten ist $\lvert E_V\rvert=25$ und $\lvert G_V\rvert=600=q(q-1)$ (Translationen in Richtung $V$ und die Homologien des Fastkörpers). Diese 650 Lagen sind die bogenreichsten; [`volllage.py`](../../scripts/fernziel/staerke5_schicht/volllage.py) zählt sie über die Bahnen von $G_V$ voll auf. In den 600 Lagen mit zwei affinen Zusatzgeraden ist $N_{\rm Form}=1200$ (zwei $G_V$-Bahnen); 151 800 Punktpaare liegen in zwei Bögen, 575 in 48 und 20 125 in keinem. In den 50 Lagen (ausgezeichneter Fernpunkt, Ferngerade, affine Gerade) ist $N_{\rm Form}=600$, eine einzige $G_V$-Bahn, siehe unten. In den übrigen zehn Bahnen hat ein Paar aus der festen Folge keinen Bogen.
 
 **Befund F (Fast-Schicht in `nf25`).** In den 50 Lagen $(V,\{\ell_\infty,g\})$ mit einem ausgezeichneten Fernpunkt $V$ teilen je zwei der $600=q^2-q$ Bögen der Form höchstens einen sichtbaren Punkt. Sie überdecken 165 600 der 172 500 Punktpaare genau einmal. Die 6900 leeren Paare sind genau die Paare auf den 25 Geraden $\ne\ell_\infty$ durch einen Punkt $R$ der Ferngeraden (den zweiten ausgezeichneten Fernpunkt), und $R$ ergänzt jeden der 600 Bögen zu einem Oval. Die 600 Bögen und diese 25 Geraden bilden zusammen ein Netz; eine Schicht ist das nicht, weil Geraden keine Bögen sind, und mehr Bögen hat die Lage nicht. Der Grund ist Lemma Z (b): Keine Achse einer Homologie aus $G_V$ trifft den Bogen zweimal. Dasselbe Bild gibt es in $PG(2,q)$ mit den Hyperbeln $c/x+t$, $c\ne0$ (nicht gerechnet, aus der Formel).
 
@@ -297,7 +297,7 @@ Nicht gefunden: eine Aussage der Form (T) oder (T_F) („eine Ableitung einer La
 ```sh
 cd scripts/fernziel/staerke5_schicht
 sha256sum -c SHA256SUMS
-./run_all.sh | diff -u output.txt -       # ⟦LAUFZEIT⟧
+./run_all.sh | diff -u output.txt -       # etwa 70 min mit 4 Prozessen
 ```
 
 - [`paarboegen.c`](../../scripts/fernziel/staerke5_schicht/paarboegen.c): eigene Aufzählung aller Bögen der Form durch ein Punktpaar oder einer ganzen Lage (Bitmasken, kleinster Bereich zuerst). Liest die Ebene als Geradenliste und prüft sie beim Einlesen. Nicht aus `boegen.c` oder `arcs.c` abgeleitet.
@@ -309,11 +309,11 @@ sha256sum -c SHA256SUMS
 - [`volllage.py`](../../scripts/fernziel/staerke5_schicht/volllage.py): volle Aufzählung einer Lage über die Bahnen von $G_V$ auf den Punktpaaren zweier sichtbarer Geraden, Überdeckungszahlen aller Punktpaare (Befund F).
 - [`weitere.py`](../../scripts/fernziel/staerke5_schicht/weitere.py): weitere duale Translationsebenen (irregulärer Fastkörper der Ordnung 25, André-Ebenen der Ordnungen 25 und 27), nur die Lagen am Translationspunkt.
 
-**Kontrollen.** $PG(2,9)$: $\lvert E_V\rvert=81$, $\lvert G_V\rvert=648$, 16 Schichten, 56 verträgliche Paare (zwei Familien zu je 8). Ordnung 9: alle zwölf Werte von $N_{\rm Form}$ aus Nr. 363 mit `paarboegen` reproduziert; Teilbarkeit durch $\lvert G_V\rvert$ in jeder Bahn. `halbkoerper.py`: $\mathbb F_{27}$ und $\mathbb F_{81}$ werden als assoziativ erkannt. `tw27`: Suche, Formel und exakte Überdeckung stimmen überein. `weitere.py nf25` gibt an den Translationslagen dasselbe wie `schichtkarte.py nf25d`. Jeder Abschnitt der Ausgabe endet mit „Fehler 0“.
+**Kontrollen.** $PG(2,9)$: $\lvert E_V\rvert=81$, $\lvert G_V\rvert=648$, 16 Schichten, 56 verträgliche Paare (zwei Familien zu je 8). Ordnung 9: alle zwölf Werte von $N_{\rm Form}$ aus Nr. 363 mit `paarboegen` reproduziert; Teilbarkeit durch $\lvert G_V\rvert$ in jeder Bahn. `halbkoerper.py`: $\mathbb F_{27}$ und $\mathbb F_{81}$ werden als assoziativ erkannt. `tw27`: Suche, Formel und exakte Überdeckung stimmen überein. `planar.py`: $x^2$ und $x^4$ werden als Dembowski–Ostrom erkannt, $x^{14}$ nicht. `weitere.py nf25` gibt an den Translationslagen dasselbe wie `schichtkarte.py nf25d`. Jeder Abschnitt der Ausgabe endet mit „Fehler 0“.
 
 **Was die Rechnung nicht prüft.** Dass `tw27` die Halbkörper-Ebene der Ordnung 27 ist, steht auf der Bauart; geprüft sind Axiome, Desargues-Verletzung und die Symmetrie von $x*u^3$. Die Lagenbahnen stammen aus einer Untergruppe der Kollineationsgruppe (jede Kollineation geprüft); die Aussagen je Bahn gelten für alle Lagen der Bahn. „Keine Schicht“ in einer Bahn ohne Translationspunkt steht auf einem ausgewiesenen Paar ohne Bogen; die Vollständigkeit der Aufzählung durch dieses Paar steht auf `paarboegen.c` (gegen `boegen.c` in Ordnung 9 an allen Bahnen verglichen, in Ordnung 27 an der Formel). Satz E, Satz H und Satz P für allgemeines $q$ sind Handbeweise. Dass $(\infty)$ in den Coulter–Matthews-Ebenen anderer Ordnungen kein Translationspunkt ist, ist nur für die Ordnung 81 gerechnet. Die Existenz kommutativer Halbkörper für alle $p^h$, $h\ge3$, und (Z-a) bis (Z-d) sind Literatur.
 
-⟦LAUFZEILE⟧
+Lauf `STAERKE5-SCHICHT`, 23.12.2026. Zielzelle $CA(q^5;5,q+2,q)$, hier Modellrechnung zur Lokalform (Nr. 364) für $q=9,25,27,81$ und Formelprüfung bis $q=625$, kein Suchlauf. Vollständige Aufzählung je Punktpaar; Paarfolgen mit festem Startwert `20261224` (je Lagenbahn eine eigene Folge), deterministisch, Ausgabe unabhängig von `JOBS`. Python 3.13.18, gcc 13.3.0, Intel Xeon 2,10 GHz, 4 Threads. Zeitlimit: keine Einzelrechnung über 1 h; der längste Aufruf (`weitere.py andre27b`) läuft etwa 13 min. `run_all.sh` einmal vollständig gelaufen, 3974 s. Durchsatz von `paarboegen` etwa $1{,}6\cdot10^6$ Suchknoten/s je Kern; je Paar rund $5{,}6\cdot10^7$ Knoten ($q=25$) und $2{,}7\cdot10^8$ ($q=27$), zusammen $1{,}33\cdot10^{10}$. Kein Bestwert. Belegart: vollständige Aufzählung je Lagenbahn mit Kontrollen (Ordnung 9, 25, 27); Formelprüfung (Halbkörper bis 625, planare Funktionen bis 243); Geradenliste Ordnung 81; Handbeweise C. Reproduktion: Der Abschnitt „Weitere duale Translationsebenen“ ist zeilengleich mit einem Vorlauf; `halbkoerper.py`, `planar.py`, die Ordnung 9 und $PG(2,q)$ sind je mindestens zweimal mit gleichem Ergebnis gelaufen. Die Schichtenkarte der Ordnungen 25 und 27 ist in einem Vorlauf mit einer anderen Paarfolge gerechnet (gleiche Urteile, gleiche $N_{\rm Form}$, andere Zeugenpaare); ein zweiter Gesamtlauf in der abgelegten Form steht aus. Laut Auftrag kein Eintrag in RUN_LOG, STATUS, THEOREMS, FERNZIEL.
 
 **Gegenlese bisher.** Ein frischer Agent derselben Modellfamilie hat den Entwurf Schritt für Schritt gelesen und mit eigenen Programmen geprüft, ohne die Programme dieses Verzeichnisses zu benutzen ([`gegenlese/`](../../scripts/fernziel/staerke5_schicht/gegenlese/), `run.sh` etwa 1 min, [Ausgabe](../../scripts/fernziel/staerke5_schicht/gegenlese/output.txt)).
 
@@ -339,4 +339,34 @@ Lokalform, Schichten und die Leiter: Fable (Nr. 364), auf Sol (Nr. 360) und Opus
 
 ## HANDOVER
 
-⟦HANDOVER⟧
+```text
+branch: claude/eloquent-newton-qrk5hp (von main ed08889)
+commit: siehe PR
+target: CA(q^5;5,q+2,q), q ungerade: einzelne Schicht ausserhalb von PG(2,q); Theorie und Modellrechnung q = 9, 25, 27, 81, kein Suchlauf
+ergebnis: ja, es gibt Schichten in nicht desarguesschen Ebenen ungerader Ordnung; "Schicht => desarguessch" ist falsch.
+  Satz E: an einem Translationspunkt ist die Elationsbahn jedes Bogens der Form eine Schicht; N_Form = q^2 * (Boegen je Paar).
+  Satz H: kommutativer Halbkoerper, Schicht x o x + m o x + t, |N_m|-1 vertraegliche Schichten (gerechnet q = 27 bis 625).
+  Satz P (Gegenlese): f planar und gerade => -f(x-a)+b ist Schicht; x^14 ueber GF(81): Schicht bei |E_V| = 81.
+  tw27: Schichten in 27 von 286146 Lagen, je 2, N_Form = 1458. Ordnung 9, Hughes25, nf25, nf25d, Hall25 (Nr. 362): keine.
+  nf25: 600 = q^2-q Boegen paarweise <= 1 gemeinsamer Punkt. PG(2,q), q <= 27: Schichten = 2(q-1) Elationsbahnen.
+  Vermutung (T) "Schicht => Translationspunkt" aus dem Entwurf: von der Gegenlese widerlegt (q = 81). Code nicht ausgeschlossen.
+live_record: keiner
+run_log (letzte 3, unveraendert): STAERKE5-OHNE-E | GEGENLESE-G1-G3 | STAERKE5-BZ
+gate_status: verifiers SHA 3/3, test_verifiers 23/23, git diff main -- verifiers/ leer; run_all.sh Exit 0, "Fehler 0" in allen
+  28 Abschnittszeilen; Gegenlese (eigenfamiliaer, eigene Programme): 1 Fehler im Entwurf ((T)), 5 Korrekturen, eingearbeitet
+files: 23 neu (1 Bericht, 11 unter scripts/fernziel/staerke5_schicht/, 11 unter gegenlese/) / 1 geaendert (docs/ANSAETZE.md,
+  Zeile STAERKE5) / geschuetzte Pfade leer
+deviations: THEOREMS, RUN_LOG, STATUS, FERNZIEL laut Auftrag nicht geaendert (weicht von AGENTS.md §2 ab); kein Charakterisierungssatz,
+  sondern Gegenbeispiele; Fassung nach der Umarbeitung nicht erneut gegengelesen; Lagen ohne Translationspunkt in inf25, andre25,
+  andre27a/b nicht gerechnet; Ordnung >= 49 nicht aufgezaehlt; run_all.sh einmal gelaufen (3974 s), kein zweiter Gesamtlauf;
+  Budget: Vorlaeufe ca. 75 min, Erstlauf run_all 66 min, Gegenlese ca. 26 min
+unverified: Lemma Z, Satz E, Satz H, Satz P (Handbeweis C, nur eigenfamiliaer); Aussage zur Gruppe T in §6 und Frage (T');
+  (Z-a) bis (Z-d), Dembowski-Ostrom, Coulter-Matthews, Gluck/Hiramine/Ronyai-Szonyi, Dickson, Albert, Steinke (Literatur, teils
+  Gedaechtnis); Existenz fuer alle p^h, h >= 3 (Literatur); Namen der Ebenen (Bauart); |G_V| = 81 in CM81 nur im Gegenlese-Programm
+repro: cd scripts/fernziel/staerke5_schicht && sha256sum -c SHA256SUMS && ./run_all.sh | diff -u output.txt -
+sha256 (output.txt): a626278af3c7060051955395266bffde43967a3aaccb8eafd182237a4043e93f
+decision_question: Was zuerst?
+  A: Fremdgegenlese von Lemma Z, Satz E, Satz H, Satz P und Wiederholung von Befund 27 und 81; keine Formel, kein Tabellenwert.
+  B: Schichtzahl in der Dickson- und der Coulter-Matthews-Ebene der Ordnung 81 (algebraisch); Vorhersage: keine Familie; kein Tabellenwert.
+  C: uebrige bekannte Ebenen der Ordnung 25, 27 mit schichtkarte.py; Vorhersage: Schichten nur in Ebenen planarer Funktionen; kein Tabellenwert.
+```
