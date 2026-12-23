@@ -1,0 +1,1 @@
+cube0003.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=2495 cpu=1.35 wall=3 lrat_sha256=25578e257b59115ed3db174c7b46913261db2a26a2e416024496fce77628ac78 xz_bytes=dropped

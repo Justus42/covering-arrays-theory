@@ -1,0 +1,1 @@
+skel9_rim152_kissat.cnf rc=20 result=UNSATISFIABLE check=none conflicts=1248632 cpu=304.75 wall=610 lrat_sha256= xz_bytes=dropped solver=kissat drat_sha256= drat_trim=none

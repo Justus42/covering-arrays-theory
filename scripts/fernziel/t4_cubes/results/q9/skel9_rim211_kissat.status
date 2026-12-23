@@ -1,0 +1,1 @@
+skel9_rim211_kissat.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=768453 cpu=168.02 wall=1031 lrat_sha256=987e4dacfe4526768410664e4174a5944aca89fdcbd3414192da8b353f060cdc xz_bytes=dropped solver=kissat drat_sha256=78fac42e7d7d917f6582a4cd909b9ac663190b06aedd4fd025c54b94dea1da31 drat_trim=VERIFIED

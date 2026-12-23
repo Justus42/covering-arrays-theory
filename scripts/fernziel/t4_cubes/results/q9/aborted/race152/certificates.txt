@@ -1,0 +1,2 @@
+# case | result | cake_lsr | conflicts | cpu_s | cnf_sha256 | lrat_sha256 (uncompressed binary LRAT stream)
+skel9_rim152_kissat | UNSATISFIABLE | none | 1248632 | 304.75 | 5aea362f5b9490fa71b449167ac1872a657acc661238ddf38b2ac8a2904ab71f | 
