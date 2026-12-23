@@ -1,0 +1,7 @@
+Eingabe q=3: 33 Zeilen, Anker (0, 1)
+q=3, Scheiben: r=3, d+=9, Mischmasse=18, Vergleiche=20, Scheibenvergleiche=2, max. Umbuchungen=2
+q=3, Verteilt: r=3, d+=9, Mischmasse=18, Vergleiche=20, Scheibenvergleiche=0, max. Umbuchungen=1
+Eingabe q=5: 4250 Zeilen, Anker (0, 1)
+q=5, Scheiben: r=125, d+=1250, Mischmasse=9525, Vergleiche=30, Scheibenvergleiche=6, max. Umbuchungen=66
+q=5, Verteilt: r=125, d+=1250, Mischmasse=8895, Vergleiche=30, Scheibenvergleiche=0, max. Umbuchungen=116
+Quader q=7: T=7, Masse=15271/16807, bezeugte Woerter=422271/823543, Ueberschuss je Zeugenflaeche >= 9
