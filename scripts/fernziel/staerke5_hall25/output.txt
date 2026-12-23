@@ -1,0 +1,144 @@
+== 1. Kontrollen PG(2,5), PG(2,7): alle Lagen, alle tau
+Ebene PG(2,5): n=31, Axiome OK
+PG(2,5): 465 Lagen (alle V, alle Paare a,b), je Lage 200 Boegen (je 100 mit Ergaenzung auf a und auf b), jedes der 400 nicht kollinearen tau in genau 2 Boegen, beide ergaenzbar, Schnitt genau {V} u tau; zusammen 186000 tau, Knoten 151125: OK
+Ebene PG(2,7): n=57, Axiome OK
+PG(2,7): 1596 Lagen (alle V, alle Paare a,b), je Lage 588 Boegen (je 294 mit Ergaenzung auf a und auf b), jedes der 5880 nicht kollinearen tau in genau 2 Boegen, beide ergaenzbar, Schnitt genau {V} u tau; zusammen 9384480 tau, Knoten 5809440: OK
+== 2. Ebenen der Ordnung 25
+PG(2,25) homogen: n=651, Axiome OK; Desargues-Stichprobe 3000 Konfigurationen, Verletzungen 0
+D25: n=651, Axiome OK; Desargues-Stichprobe 3000 Konfigurationen, Verletzungen 0
+D25dual: n=651, Axiome OK; Desargues-Stichprobe 3000 Konfigurationen, Verletzungen 0
+H25: n=651, Axiome OK; Desargues-Stichprobe 3000 Konfigurationen, Verletzungen 2559, erster Zeuge (O,A,B,C,A',B',C',X,Y,Z)=(463, 365, 484, 137, 417, 152, 406, 297, 333, 53)
+H25dual: n=651, Axiome OK; Desargues-Stichprobe 3000 Konfigurationen, Verletzungen 2603, erster Zeuge (O,A,B,C,A',B',C',X,Y,Z)=(463, 360, 490, 130, 420, 151, 416, 294, 77, 417)
+== 3. Kollineationen und Lagen
+H25: Erzeuger T1,Tw,T1y,Twy,M_diag,M_swap,M_shear,S_w,Frob als Kollineationen geprueft; Punktbahnen [625, 6, 20]; Lagenbahnen 12 (Summe der Bahnlaengen = 211575 = n*C(q+1,2))
+  Lage H25 V=0 a=0 b=25: |V-Bahn|=625, |Paarbahn|=6, Startgeraden 50,75, Untergruppe K2 mit 30 Erzeugern, Aufgaben 8
+  Lage H25 V=0 a=0 b=75: |V-Bahn|=625, |Paarbahn|=6, Startgeraden 25,125, Untergruppe K2 mit 30 Erzeugern, Aufgaben 6
+  Lage H25 V=0 a=0 b=100: |V-Bahn|=625, |Paarbahn|=3, Startgeraden 25,50, Untergruppe K2 mit 30 Erzeugern, Aufgaben 8
+  Lage H25 V=0 a=0 b=150: |V-Bahn|=625, |Paarbahn|=120, Startgeraden 100,625, Untergruppe K2 mit 30 Erzeugern, Aufgaben 17
+  Lage H25 V=0 a=150 b=175: |V-Bahn|=625, |Paarbahn|=60, Startgeraden 0,100, Untergruppe K2 mit 30 Erzeugern, Aufgaben 43
+  Lage H25 V=0 a=150 b=200: |V-Bahn|=625, |Paarbahn|=60, Startgeraden 0,100, Untergruppe K2 mit 30 Erzeugern, Aufgaben 49
+  Lage H25 V=0 a=150 b=325: |V-Bahn|=625, |Paarbahn|=60, Startgeraden 0,100, Untergruppe K2 mit 30 Erzeugern, Aufgaben 43
+  Lage H25 V=0 a=150 b=625: |V-Bahn|=625, |Paarbahn|=10, Startgeraden 0,100, Untergruppe K2 mit 30 Erzeugern, Aufgaben 11
+  Lage H25 V=625 a=0 b=1: |V-Bahn|=6, |Paarbahn|=300, Startgeraden 2,3, Untergruppe K2 mit 30 Erzeugern, Aufgaben 4
+  Lage H25 V=625 a=0 b=650: |V-Bahn|=6, |Paarbahn|=25, Startgeraden 1,2, Untergruppe K2 mit 30 Erzeugern, Aufgaben 4
+  Lage H25 V=631 a=150 b=151: |V-Bahn|=20, |Paarbahn|=300, Startgeraden 152,153, Untergruppe K2 mit 30 Erzeugern, Aufgaben 5
+  Lage H25 V=631 a=150 b=650: |V-Bahn|=20, |Paarbahn|=25, Startgeraden 151,152, Untergruppe K2 mit 30 Erzeugern, Aufgaben 5
+H25dual: Erzeuger T1,Tw,T1y,Twy,M_diag,M_swap,M_shear,S_w,Frob als Kollineationen geprueft; Punktbahnen [150, 500, 1]; Lagenbahnen 12 (Summe der Bahnlaengen = 211575 = n*C(q+1,2))
+  Lage H25dual V=0 a=0 b=1: |V-Bahn|=150, |Paarbahn|=300, Startgeraden 3,625, Untergruppe K2 mit 30 Erzeugern, Aufgaben 21
+  Lage H25dual V=0 a=0 b=625: |V-Bahn|=150, |Paarbahn|=25, Startgeraden 1,2, Untergruppe K2 mit 30 Erzeugern, Aufgaben 31
+  Lage H25dual V=150 a=0 b=37: |V-Bahn|=500, |Paarbahn|=300, Startgeraden 81,631, Untergruppe K2 mit 30 Erzeugern, Aufgaben 41
+  Lage H25dual V=150 a=0 b=631: |V-Bahn|=500, |Paarbahn|=25, Startgeraden 37,74, Untergruppe K2 mit 30 Erzeugern, Aufgaben 65
+  Lage H25dual V=650 a=625 b=626: |V-Bahn|=1, |Paarbahn|=6, Startgeraden 627,628, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=625 b=628: |V-Bahn|=1, |Paarbahn|=6, Startgeraden 626,627, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=625 b=629: |V-Bahn|=1, |Paarbahn|=3, Startgeraden 626,627, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=625 b=631: |V-Bahn|=1, |Paarbahn|=120, Startgeraden 626,627, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=631 b=632: |V-Bahn|=1, |Paarbahn|=60, Startgeraden 625,626, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=631 b=633: |V-Bahn|=1, |Paarbahn|=60, Startgeraden 625,626, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=631 b=638: |V-Bahn|=1, |Paarbahn|=60, Startgeraden 625,626, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage H25dual V=650 a=631 b=650: |V-Bahn|=1, |Paarbahn|=10, Startgeraden 625,626, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+D25dual: Erzeuger T1,Tw,T1y,Twy,M_diag,M_swap,M_shear,S_w,Frob als Kollineationen geprueft; Punktbahnen [150, 500, 1]; Lagenbahnen 10 (Summe der Bahnlaengen = 211575 = n*C(q+1,2))
+  Lage D25dual V=650 a=625 b=626: |V-Bahn|=1, |Paarbahn|=15, Startgeraden 627,628, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+  Lage D25dual V=650 a=631 b=632: |V-Bahn|=1, |Paarbahn|=60, Startgeraden 625,626, Untergruppe K2 mit 30 Erzeugern, Aufgaben 1
+== 4. Vollstaendige Aufzaehlung (107 Teilauftraege, 4 Prozesse)
+Lage H25 V=0 {a,b}={0,25} (|V-Bahn| 625, |Paarbahn| 6): Knoten 832119866, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={0,75} (|V-Bahn| 625, |Paarbahn| 6): Knoten 624120335, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={0,100} (|V-Bahn| 625, |Paarbahn| 3): Knoten 831802484, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={0,150} (|V-Bahn| 625, |Paarbahn| 120): Knoten 1768002231, Boegen 144 (Ergaenzung auf a 144, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30068544 1:291456 | (Boegen/ergaenzbar) 1/1:291456 | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={150,175} (|V-Bahn| 625, |Paarbahn| 60): Knoten 4471962582, Boegen 288 (Ergaenzung auf a 144, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29780328 1:576432 2:3240 | (Boegen/ergaenzbar) 1/1:576432 2/2:3240 | (Boegen/Clique) 2/2:3240 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={150,200} (|V-Bahn| 625, |Paarbahn| 60): Knoten 5095414012, Boegen 288 (Ergaenzung auf a 144, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29780832 1:575424 2:3744 | (Boegen/ergaenzbar) 1/1:575424 2/2:3744 | (Boegen/Clique) 2/2:3744 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={150,325} (|V-Bahn| 625, |Paarbahn| 60): Knoten 4472126982, Boegen 288 (Ergaenzung auf a 144, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29780832 1:575424 2:3744 | (Boegen/ergaenzbar) 1/1:575424 2/2:3744 | (Boegen/Clique) 2/2:3744 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=0 {a,b}={150,625} (|V-Bahn| 625, |Paarbahn| 10): Knoten 1143994563, Boegen 288 (Ergaenzung auf a 144, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29782272 1:572544 2:5184 | (Boegen/ergaenzbar) 1/1:572544 2/2:5184 | (Boegen/Clique) 2/2:5184 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=625 {a,b}={0,1} (|V-Bahn| 6, |Paarbahn| 300): Knoten 416005458, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=625 {a,b}={0,650} (|V-Bahn| 6, |Paarbahn| 25): Knoten 415529929, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=631 {a,b}={150,151} (|V-Bahn| 20, |Paarbahn| 300): Knoten 520091424, Boegen 600 (Ergaenzung auf a 300, auf b 300, keine 0)
+   tau=30360000 | Boegen je tau 0:29181900 1:1141800 2:36300 | (Boegen/ergaenzbar) 1/1:1141800 2/2:36300 | (Boegen/Clique) 2/2:36300 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25 V=631 {a,b}={150,650} (|V-Bahn| 20, |Paarbahn| 25): Knoten 519786049, Boegen 300 (Ergaenzung auf a 0, auf b 300, keine 0)
+   tau=30360000 | Boegen je tau 0:29752800 1:607200 | (Boegen/ergaenzbar) 1/1:607200 | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=0 {a,b}={0,1} (|V-Bahn| 150, |Paarbahn| 300): Knoten 2184106764, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=0 {a,b}={0,625} (|V-Bahn| 150, |Paarbahn| 25): Knoten 3222734977, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=150 {a,b}={0,37} (|V-Bahn| 500, |Paarbahn| 300): Knoten 4265398022, Boegen 288 (Ergaenzung auf a 144, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29781870 1:573348 2:4782 | (Boegen/ergaenzbar) 1/1:573348 2/2:4782 | (Boegen/Clique) 2/2:4782 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=150 {a,b}={0,631} (|V-Bahn| 500, |Paarbahn| 25): Knoten 6759329773, Boegen 444 (Ergaenzung auf a 300, auf b 144, keine 0)
+   tau=30360000 | Boegen je tau 0:29470560 1:880224 2:9216 | (Boegen/ergaenzbar) 1/1:880224 2/2:9216 | (Boegen/Clique) 2/2:9216 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={625,626} (|V-Bahn| 1, |Paarbahn| 6): Knoten 104112825, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={625,628} (|V-Bahn| 1, |Paarbahn| 6): Knoten 104217869, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={625,629} (|V-Bahn| 1, |Paarbahn| 3): Knoten 103976973, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={625,631} (|V-Bahn| 1, |Paarbahn| 120): Knoten 104054441, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={631,632} (|V-Bahn| 1, |Paarbahn| 60): Knoten 104047857, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={631,633} (|V-Bahn| 1, |Paarbahn| 60): Knoten 104061249, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={631,638} (|V-Bahn| 1, |Paarbahn| 60): Knoten 104058837, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage H25dual V=650 {a,b}={631,650} (|V-Bahn| 1, |Paarbahn| 10): Knoten 104035769, Boegen 0 (Ergaenzung auf a 0, auf b 0, keine 0)
+   tau=30360000 | Boegen je tau 0:30360000 | (Boegen/ergaenzbar) - | (Boegen/Clique) - | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage D25dual V=650 {a,b}={625,626} (|V-Bahn| 1, |Paarbahn| 15): Knoten 104286793, Boegen 30000 (Ergaenzung auf a 15000, auf b 15000, keine 0)
+   tau=30360000 | Boegen je tau 0:0 2:30360000 | (Boegen/ergaenzbar) 2/2:30360000 | (Boegen/Clique) 2/2:30360000 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+Lage D25dual V=650 {a,b}={631,632} (|V-Bahn| 1, |Paarbahn| 60): Knoten 104173489, Boegen 30000 (Ergaenzung auf a 15000, auf b 15000, keine 0)
+   tau=30360000 | Boegen je tau 0:0 2:30360000 | (Boegen/ergaenzbar) 2/2:30360000 | (Boegen/Clique) 2/2:30360000 | Paare mit Schnitt>3: 0 | tau mit zwei Ergaenzungen auf derselben Zusatzgeraden 0
+== 5. Kontrolle PG(2,25)
+D25dual V=650 {625,626}: 30000 Boegen, jedes tau in genau 2, beide ergaenzbar, Schnitt genau {V} u tau: OK
+D25dual V=650 {631,632}: 30000 Boegen, jedes tau in genau 2, beide ergaenzbar, Schnitt genau {V} u tau: OK
+PG(2,25) homogen V=0 a=637 b=649: 4 Stichproben-tau, je genau 2 Boegen (eine Ergaenzung auf a, eine auf b), Schnitt genau tau; Knoten 17360565
+PG(2,25) homogen V=0 a=640 b=641: 4 Stichproben-tau, je genau 2 Boegen (eine Ergaenzung auf a, eine auf b), Schnitt genau tau; Knoten 17370613
+PG(2,25) homogen V=0 a=627 b=643: 4 Stichproben-tau, je genau 2 Boegen (eine Ergaenzung auf a, eine auf b), Schnitt genau tau; Knoten 17365826
+== 6. Positivkontrolle in Hall(25): Ovale aus Kegelschnitten
+Kegelschnitte geprueft 205, davon Ovale in H25: 3 (Fernpunkte [[634, 648], [632, 646], [637, 645]])
+Boegen O \ {R} aus den Ovalen (alle V, R): 1950, davon in der Aufzaehlung der zugehoerigen Lage gefunden: 1950
+== 7. Sind die Ovale von H25 Kegelschnitte von PG(2,25)?
+H25: Ovale aus der Aufzaehlung (alle Lagenvertreter, je Bogen) 2196, davon nicht ausgeartete Kegelschnitte von PG(2,25): 2196 (ausgeartet 0)
+H25dual: Ovale aus der Aufzaehlung (alle Lagenvertreter, je Bogen) 732, davon nicht ausgeartete Kegelschnitte von PG(2,25) in Geradenkoordinaten: 732 (ausgeartet 0)
+== 8. Zusammenfassung Hall(25) und dual
+H25 V=0 {0,25}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {0,75}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {0,100}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {0,150}: Boegen 144; tau mit >=1 Bogen 291456, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {150,175}: Boegen 288; tau mit >=1 Bogen 579672, >=2 3240 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {150,200}: Boegen 288; tau mit >=1 Bogen 579168, >=2 3744 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {150,325}: Boegen 288; tau mit >=1 Bogen 579168, >=2 3744 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=0 {150,625}: Boegen 288; tau mit >=1 Bogen 577728, >=2 5184 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=625 {0,1}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=625 {0,650}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=631 {150,151}: Boegen 600; tau mit >=1 Bogen 1178100, >=2 36300 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25 V=631 {150,650}: Boegen 300; tau mit >=1 Bogen 607200, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=0 {0,1}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=0 {0,625}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=150 {0,37}: Boegen 288; tau mit >=1 Bogen 578130, >=2 4782 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=150 {0,631}: Boegen 444; tau mit >=1 Bogen 889440, >=2 9216 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {625,626}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {625,628}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {625,629}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {625,631}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {631,632}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {631,633}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {631,638}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+H25dual V=650 {631,650}: Boegen 0; tau mit >=1 Bogen 0, >=2 0 (davon zwei Ergaenzungen auf derselben Zusatzgeraden 0), >=3 0, mit 3 paarweise genau in tau schneidenden Boegen 0 von 30360000
+Fehler: 0
+OK
+Oval aus Kegelschnitt in H25: 26 Punkte, Fernpunkte [636, 644]
+H25 Ovallage, tau auf dem Oval: V=478 a=103 b=636 tau=[644, 636, 247]: Python 1 Boegen (4337582 Knoten), arcs.c 1 Boegen, gleich: ja, Ovalbogen enthalten: ja
+H25 Ovallage, tau auf dem Oval: V=478 a=482 b=636 tau=[186, 518, 333]: Python 1 Boegen (4337717 Knoten), arcs.c 1 Boegen, gleich: ja, Ovalbogen enthalten: ja
+H25 Ovallage, tau auf dem Oval: V=644 a=490 b=491 tau=[343, 478, 245]: Python 1 Boegen (4335854 Knoten), arcs.c 1 Boegen, gleich: ja, Ovalbogen enthalten: ja
+H25 Ovallage, tau auf dem Oval: V=636 a=298 b=650 tau=[137, 603, 343]: Python 1 Boegen (4329259 Knoten), arcs.c 1 Boegen, gleich: ja, Ovalbogen enthalten: ja
+H25 Ovallage, tau zufaellig: V=636 a=298 b=650 tau=[429, 505, 484]: Python 0 Boegen (4337557 Knoten), arcs.c 0 Boegen, gleich: ja
+H25dual V=Ferngerade, tau zufaellig: V=650 a=625 b=626 tau=[190, 276, 349]: Python 0 Boegen (4336605 Knoten), arcs.c 0 Boegen, gleich: ja
+H25dual V=Ferngerade, tau zufaellig: V=650 a=631 b=632 tau=[93, 409, 27]: Python 0 Boegen (4331007 Knoten), arcs.c 0 Boegen, gleich: ja
+PG(2,25) homogen, tau zufaellig: V=7 a=421 b=625 tau=[361, 150, 262]: Python 2 Boegen (4339877 Knoten), arcs.c 2 Boegen, gleich: ja
+Fehler: 0
+OK
