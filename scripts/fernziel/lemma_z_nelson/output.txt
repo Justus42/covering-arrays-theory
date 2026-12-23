@@ -1,0 +1,79 @@
+== Teil A: Nelsons Identitaeten (1), (2) an Covering Arrays der Staerke 2 mit k = v+2
+v=3 k=5: N=14 E=5 positive Paare=86 negative Paare=4 max h=17  (1), (2) exakt; mit zwei Wiederholungen (E=7) exakt
+v=4 k=6: N=28 E=12 positive Paare=348 negative Paare=36 max h=54  (1), (2) exakt; mit zwei Wiederholungen (E=14) exakt
+v=5 k=7: N=44 E=19 positive Paare=766 negative Paare=242 max h=69  (1), (2) exakt; mit zwei Wiederholungen (E=21) exakt
+v=7 k=9: N=89 E=40 positive Paare=2856 negative Paare=1286 max h=140  (1), (2) exakt; mit zwei Wiederholungen (E=42) exakt
+== Teil B: lineares Woerterbuch, m_rs = u(w) und B D B^t = 2 alpha am Syndrom R(lambda-mu)
+q=3 G=[[1, 0, 1, 1, 1], [0, 1, 1, 2, 0]]: 72 geordnete Zeilenpaare geprueft, Kern geradeneinfach=ja, max alpha=2  exakt
+q=3 G=[[1, 0, 1, 1, 2], [0, 1, 1, 2, 2]]: 72 geordnete Zeilenpaare geprueft, Kern geradeneinfach=ja, max alpha=2  exakt
+q=5 G=[[1, 0, 1, 1, 1, 1, 1], [0, 1, 1, 2, 3, 4, 1]]: 600 geordnete Zeilenpaare geprueft, Kern geradeneinfach=ja, max alpha=4  exakt
+q=5 G=[[1, 0, 1, 1, 1, 1, 2], [0, 1, 1, 2, 3, 4, 0]]: 600 geordnete Zeilenpaare geprueft, Kern geradeneinfach=ja, max alpha=4  exakt
+== Teil C bis E: vorhandene Arrays (Zeilen ohne Duplikate)
+CA_33_3_5_3_s1.txt: q=3 N=33 d=6 d/Q=2.0000 Deckung=ja geradeneinfach=ja  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=120 = (q-1)B+(q^2+q-1)d-D1 mit D1=0; Punkte tau>0: 120, tau=-1: 0; Mittel von alpha/(q+1): alle 0.5000, auf tau>0 0.8750
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.5283 Mittel 0.5283 max 0.5283; kleinster Eigenwert von K (Gleitkomma): -2.91e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.5357 max 0.5357; Anteil nicht ganzzahliger Klassenmittel: 0.4000; Punkte mit mehreren Farben je Anker: 6 bis 6; kleinster Rang von Psi: 9 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.3537 Mittel 0.3537 max 0.3537; positive Seite mit nicht positiver Gegenseite: min 0.2708 Mittel 0.2708 max 0.2708
+CA_34_3_5_3_s1.txt: q=3 N=34 d=7 d/Q=2.3333 Deckung=ja geradeneinfach=nein  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=127 = (q-1)B+(q^2+q-1)d-D1 mit D1=4; Punkte tau>0: 123, tau=-1: 0; Mittel von alpha/(q+1): alle 0.5789, auf tau>0 0.9553
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.5207 Mittel 0.5752 max 0.6335; kleinster Eigenwert von K (Gleitkomma): -2.66e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.3603 max 0.4876; Anteil nicht ganzzahliger Klassenmittel: 0.3685; Punkte mit mehreren Farben je Anker: 6 bis 7; kleinster Rang von Psi: 9 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.3810 Mittel 0.3985 max 0.4201; positive Seite mit nicht positiver Gegenseite: min 0.2488 Mittel 0.2599 max 0.2769
+CA35.txt: q=3 N=35 d=8 d/Q=2.6667 Deckung=ja geradeneinfach=ja  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=142 = (q-1)B+(q^2+q-1)d-D1 mit D1=0; Punkte tau>0: 124, tau=-1: 0; Mittel von alpha/(q+1): alle 0.6707, auf tau>0 1.0161
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.4366 Mittel 0.5699 max 0.6678; kleinster Eigenwert von K (Gleitkomma): -1.84e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.2730 max 0.5112; Anteil nicht ganzzahliger Klassenmittel: 0.3096; Punkte mit mehreren Farben je Anker: 7 bis 8; kleinster Rang von Psi: 9 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.4763 Mittel 0.5004 max 0.5318; positive Seite mit nicht positiver Gegenseite: min 0.2368 Mittel 0.2688 max 0.2879
+CA_36_3_5_3_s1.txt: q=3 N=36 d=9 d/Q=3.0000 Deckung=ja geradeneinfach=nein  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=151 = (q-1)B+(q^2+q-1)d-D1 mit D1=2; Punkte tau>0: 118, tau=-1: 0; Mittel von alpha/(q+1): alle 0.7319, auf tau>0 1.0975
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.3552 Mittel 0.4926 max 0.5702; kleinster Eigenwert von K (Gleitkomma): -5.47e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1319 max 0.3446; Anteil nicht ganzzahliger Klassenmittel: 0.1622; Punkte mit mehreren Farben je Anker: 7 bis 9; kleinster Rang von Psi: 7 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.6570 Mittel 0.6926 max 0.7312; positive Seite mit nicht positiver Gegenseite: min 0.3124 Mittel 0.3266 max 0.3462
+CA_40_3_5_3_s1.txt: q=3 N=40 d=13 d/Q=4.3333 Deckung=ja geradeneinfach=nein  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=189 = (q-1)B+(q^2+q-1)d-D1 mit D1=8; Punkte tau>0: 144, tau=-1: 4; Mittel von alpha/(q+1): alle 1.1010, auf tau>0 1.3299
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.5331 Mittel 0.5912 max 0.7010; kleinster Eigenwert von K (Gleitkomma): 6.86e-01
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1799 max 0.2737; Anteil nicht ganzzahliger Klassenmittel: 0.2128; Punkte mit mehreren Farben je Anker: 11 bis 13; kleinster Rang von Psi: 9 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.6059 Mittel 0.6278 max 0.6392; positive Seite mit nicht positiver Gegenseite: min 0.1850 Mittel 0.2034 max 0.2255
+CA45-plus.txt: q=3 N=45 d=18 d/Q=6.0000 Deckung=ja geradeneinfach=ja  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=252 = (q-1)B+(q^2+q-1)d-D1 mit D1=0; Punkte tau>0: 154, tau=-1: 3; Mittel von alpha/(q+1): alle 1.5303, auf tau>0 1.7354
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.3795 Mittel 0.4997 max 0.5810; kleinster Eigenwert von K (Gleitkomma): -5.90e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1730 max 0.2794; Anteil nicht ganzzahliger Klassenmittel: 0.2652; Punkte mit mehreren Farben je Anker: 14 bis 17; kleinster Rang von Psi: 7 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.6019 Mittel 0.6237 max 0.6582; positive Seite mit nicht positiver Gegenseite: min 0.1284 Mittel 0.1419 max 0.1612
+CA45-minus.txt: q=3 N=45 d=18 d/Q=6.0000 Deckung=ja geradeneinfach=ja  (N2) an allen 243 Punkten exakt
+    aussen: sum tau=252 = (q-1)B+(q^2+q-1)d-D1 mit D1=0; Punkte tau>0: 154, tau=-1: 3; Mittel von alpha/(q+1): alle 1.5303, auf tau>0 1.7354
+    (N3) fuer alle 10 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.3795 Mittel 0.5051 max 0.5984; kleinster Eigenwert von K (Gleitkomma): -7.11e-15
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1599 max 0.2794; Anteil nicht ganzzahliger Klassenmittel: 0.2576; Punkte mit mehreren Farben je Anker: 14 bis 17; kleinster Rang von Psi: 7 von 9
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.5973 Mittel 0.6222 max 0.6609; positive Seite mit nicht positiver Gegenseite: min 0.1235 Mittel 0.1441 max 0.1659
+CA_380_4_6_4_s1.txt: q=4 N=380 d=124 d/Q=7.7500 Deckung=ja geradeneinfach=nein  (N2) an allen 4096 Punkten exakt
+    aussen: sum tau=3072 = (q-1)B+(q^2+q-1)d-D1 mit D1=52; Punkte tau>0: 2400, tau=-1: 83; Mittel von alpha/(q+1): alle 1.3732, auf tau>0 1.6753
+    (N3) fuer alle 15 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.9839 Mittel 1.0359 max 1.1049; kleinster Eigenwert von K (Gleitkomma): 5.56e+01
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1754 max 0.2015; Anteil nicht ganzzahliger Klassenmittel: 0.3212; Punkte mit mehreren Farben je Anker: 102 bis 112; kleinster Rang von Psi: 16 von 16
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.6334 Mittel 0.6382 max 0.6428; positive Seite mit nicht positiver Gegenseite: min 0.2793 Mittel 0.2847 max 0.2929
+CA_420_4_6_4_s1.txt: q=4 N=417 d=161 d/Q=10.0625 Deckung=ja geradeneinfach=nein  (N2) an allen 4096 Punkten exakt
+    aussen: sum tau=3659 = (q-1)B+(q^2+q-1)d-D1 mit D1=168; Punkte tau>0: 2570, tau=-1: 110; Mittel von alpha/(q+1): alle 1.7787, auf tau>0 2.0834
+    (N3) fuer alle 15 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 1.1219 Mittel 1.1478 max 1.1852; kleinster Eigenwert von K (Gleitkomma): 7.49e+01
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1227 max 0.1406; Anteil nicht ganzzahliger Klassenmittel: 0.2647; Punkte mit mehreren Farben je Anker: 123 bis 133; kleinster Rang von Psi: 16 von 16
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.6795 Mittel 0.6841 max 0.6870; positive Seite mit nicht positiver Gegenseite: min 0.2315 Mittel 0.2353 max 0.2405
+CA_4250_5_7_5.txt: q=5 N=4250 d=1125 d/Q=9.0000 Deckung=ja geradeneinfach=ja  (N2) an allen 78125 Punkten exakt
+    aussen: sum tau=45125 = (q-1)B+(q^2+q-1)d-D1 mit D1=0; Punkte tau>0: 33250, tau=-1: 0; Mittel von alpha/(q+1): alle 1.1988, auf tau>0 2.0840
+    (N3) fuer alle 21 Ankerpaare exakt; Faserdefekt Spur K / Streuung: min 0.0000 Mittel 0.6375 max 1.1483; kleinster Eigenwert von K (Gleitkomma): -1.15e-12
+    Ganzzahligkeitsschranke (N4) / Spur K: min 0.1494 max 1.0000; Anteil nicht ganzzahliger Klassenmittel: 0.3244; Punkte mit mehreren Farben je Anker: 750 bis 1125; kleinster Rang von Psi: 19 von 25
+    Ankerpaare mit K = 0 (exakt): [(5, 6)]
+    zwei Zentren, je Ankerpaar: Anteil unsymmetrischer Zeilenpaare min 0.5635 Mittel 0.6253 max 0.6655; positive Seite mit nicht positiver Gegenseite: min 0.3082 Mittel 0.4120 max 0.4621
+== Kontrolle: lineare Kerne (keine Covering Arrays), Faserdefekt und Zwei-Zentren-Abweichung
+q=3 G=[[1, 0, 1, 1, 1], [0, 1, 1, 2, 0]]: 9 Ankerpaare mit unabhaengigen Spalten, max |K| = 0; zwei Zentren: groesster Anteil unsymmetrischer Zeilenpaare 0.0000
+q=3 G=[[1, 0, 1, 1, 2], [0, 1, 1, 2, 2]]: 9 Ankerpaare mit unabhaengigen Spalten, max |K| = 0; zwei Zentren: groesster Anteil unsymmetrischer Zeilenpaare 0.0000
+q=5 G=[[1, 0, 1, 1, 1, 1, 1], [0, 1, 1, 2, 3, 4, 1]]: 20 Ankerpaare mit unabhaengigen Spalten, max |K| = 0; zwei Zentren: groesster Anteil unsymmetrischer Zeilenpaare 0.0000
+== Teil G: Netzrueckzuege (Satz N6)
+q=3, gieriges W: duales Array 15 x 5, Staerke 2: ja; S_W: N=45, alle 2-Flaechen: ja; d = Q*E = 3*6; Flaechengroessen = Q-fache Zellgroessen fuer alle 10 Paare
+    Nelsons (1), (2) am dualen Array exakt: E=6, positive Paare=104, negative Paare=8
+q=3, eine Zeile von W gestrichen (Negativkontrolle): duales Array 14 x 5, Staerke 2: nein; S_W: N=42, alle 2-Flaechen: nein; d = Q*E = 3*5; Flaechengroessen = Q-fache Zellgroessen fuer alle 10 Paare
+q=5, gieriges W: duales Array 45 x 7, Staerke 2: ja; S_W: N=5625, alle 2-Flaechen: ja; d = Q*E = 125*20; Flaechengroessen = Q-fache Zellgroessen fuer alle 21 Paare
+    Nelsons (1), (2) am dualen Array exakt: E=20, positive Paare=816, negative Paare=96
+q=5, eine Zeile von W gestrichen (Negativkontrolle): duales Array 44 x 7, Staerke 2: nein; S_W: N=5500, alle 2-Flaechen: nein; d = Q*E = 125*19; Flaechengroessen = Q-fache Zellgroessen fuer alle 21 Paare
+CA(4250; 5, 7, 5): Periodengruppe in den Spalten 0..4 hat 125 Elemente (Q = 125), Quotient 25 Punkte, je Richtung 5 Bloecke zu 5 Punkten, jede 2-Flaeche bijektiv
+CA(4250; 5, 7, 5), Anker (5, 6): duales Array 34 x 7, Staerke 2: ja; S_W: N=4250, alle 2-Flaechen: ja; d = Q*E = 125*9; Flaechengroessen = Q-fache Zellgroessen fuer alle 21 Paare
+    R(s,s') = u(x_s, sigma_s') ist symmetrisch und gleich m_rr' des dualen Arrays auf den 1250 Zeilen mit einfacher Ankerzelle und einfachem Netzpunkt (1406250 geordnete Paare verschiedener Farbe)
+    duales Array: CA(34; 2, 7, 5), E=9 = d/Q = 1125/125; Nelsons (1), (2) exakt; positive Paare=258, negative Paare=46, max h=17; Zellgroessen der Ankerspalten: [1, 2, 3]
+== Teil F: gebrochene Loesung f = 1/q^2 (alle Flaechen Gewicht 1, d = 0)
+q = 2..11: (N2) gilt mit u = n/q, alpha = 0, tau = u - 1 = 2/q an jedem Punkt
