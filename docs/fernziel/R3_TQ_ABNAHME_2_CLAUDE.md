@@ -3293,3 +3293,16 @@ Lieferung: [`STAERKE5_BZ_FABLE.md`](STAERKE5_BZ_FABLE.md), `scripts/fernziel/sta
   - **Satz 8:** PG(2,8) erfüllt alle Zählstufen und trägt trotzdem keine Lokalform (5950 Netze, 10 Familien, nur ein verträgliches Familienpaar). → **Nr. 367 (B-r).**
   - **Lemma B:** neue Zählstufe an Fahnen (je Fahne mindestens 6(q−1) berührende Bögen).
 - **Einordnung:** Reine Zählungen reichen nicht; das zeigt Satz 8 exakt. Das Hindernis liegt in der **Schichtstruktur** (Netze aus Bögen der Form), nicht in der Anzahl. Das deckt sich mit Heliums Teil 2, Punkt 1. Nächster Angriff: die Existenz einer einzelnen Schicht außerhalb von PG(2,q).
+
+## Nachtrag 227 – Stärke 5: einzelne Schicht außerhalb von PG(2,q) (Fable, PR #710), 23.12.2026
+
+Lieferung: [`STAERKE5_SCHICHT_FABLE.md`](STAERKE5_SCHICHT_FABLE.md), `scripts/fernziel/staerke5_schicht/` mit eigenfamiliärer Gegenprüfung unter `gegenlese/`; Zeile STAERKE5 in `docs/ANSAETZE.md` aktualisiert. Kurzabnahme.
+
+- **Reproduziert (teilweise):** `SHA256SUMS` ok. Die Abschnitte Satz H (Halbkörper), Satz P (Coulter–Matthews-Ebene der Ordnung 81) und Zentralkollineationen Ordnung 9 sind zeilengleich mit `output.txt` (75 s). Die Schichtenkarten zu Ordnung 9, 25, 27, PG(2,q) und die weiteren Translationsebenen (zusammen rund 70 min auf 4 Prozessen) habe ich nicht wiederholt.
+- **Antwort: ja, es gibt Schichten außerhalb von PG(2,q).** „Schicht ⇒ desarguesch“ ist falsch, ebenso „zwei verträgliche Schichten ⇒ desarguesch“.
+  - **Satz E:** An einem Translationspunkt V ist die Elationsbahn jedes Bogens der Form eine Schicht; N_Form ≡ 0 mod |G_V| in jeder Lage (C).
+  - **Satz H:** In Ebenen kommutativer Halbkörper ungerader Ordnung bilden x∘x + m∘x + t Schichten, |N_m| − 1 davon paarweise verträglich (Beweis C; gerechnet für q = 27, 81, 125, 243, 343, 625). → **Nr. 368 (B-r)** für die gerechneten Fälle.
+  - **Satz P:** Ist f planar und gerade, so ist −f(x−a)+b eine Schicht; Coulter–Matthews-Ebene der Ordnung 81 (x¹⁴) hat eine Schicht bei |E_V| = 81. Die Gegenlese hat die Entwurfsvermutung „Schicht ⇒ V Translationspunkt“ damit widerlegt.
+  - **Schichtenkarte:** In Ordnung 9, Hughes(25), den Fastkörper-Ebenen 25 und Hall(25) gibt es keine Schicht; in der Halbkörper-Ebene 27 genau in 27 von 286 146 Lagen, je zwei. In PG(2,q), q ≤ 27 ungerade, ist jede Schicht eine Elationsbahn.
+- **Belegart:** Handbeweise C, nur eigenfamiliär gegengelesen; die nach der Gegenlese umgeschriebene Fassung ist nicht erneut gegengelesen.
+- **Einordnung:** Der Weg „einzelne Schicht ⇒ desarguesch“ ist geschlossen. Der Code ist ohne (E) weder ausgeschlossen noch näher gerückt. Was bleibt, ist die volle Lokalform (drei Familien mit je q−1 Schichten und der Schnittbedingung). Kandidaten, an denen man sie rechnen könnte, sind jetzt bekannt: Halbkörper-Ebenen, besonders q = 27 (nur 27 Lagen mit Schichten, je zwei: dort fehlt die dritte Familie) und die Coulter–Matthews-Ebene der Ordnung 81.
