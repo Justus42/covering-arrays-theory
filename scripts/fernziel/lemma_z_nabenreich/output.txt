@@ -1,0 +1,114 @@
+Teil A: geradeneinfache blockierende Mengen
+  CA(34;3,5,3): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  CA(36;3,5,3): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  CA(40;3,5,3): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  CA(340;4,6,4): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  CA(380;4,6,4): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  CA(420;4,6,4): nicht geradeneinfach oder nicht blockierend, uebersprungen
+  Menge | N | d/Q | H0/(qB) | Wc/(qB) | G/(qB) | m0 | I_h/B | Summe e/B | Verlust/B | max t | L2/((q-1)B)
+  CA(33;3,5,3) | 33 | 2.000 | 0.000 | 0.000 | 0.741 | 1 | 4.444 | 2.963 | 1.481 | 4 | 0.000
+  CA(33;3,5,3) | 33 | 2.000 | 0.000 | 0.000 | 0.741 | 2 | 0.000 | 0.000 | 0.000 | 0 | 2.222
+  CA(35;3,5,3) | 35 | 2.667 | 0.000 | 0.247 | 0.963 | 1 | 5.889 | 3.595 | 2.294 | 8 | 0.000
+  CA(35;3,5,3) | 35 | 2.667 | 0.000 | 0.247 | 0.963 | 2 | 0.111 | 0.111 | 0.000 | 1 | 2.889
+  CA(45;3,5,3)+ | 45 | 6.000 | 0.037 | 1.889 | 1.630 | 1 | 12.444 | 6.076 | 6.369 | 10 | 0.000
+  CA(45;3,5,3)+ | 45 | 6.000 | 0.037 | 1.889 | 1.630 | 2 | 2.667 | 2.259 | 0.407 | 5 | 4.889
+  CA(45;3,5,3)- | 45 | 6.000 | 0.037 | 1.889 | 1.630 | 1 | 12.444 | 6.076 | 6.369 | 10 | 0.000
+  CA(45;3,5,3)- | 45 | 6.000 | 0.037 | 1.889 | 1.630 | 2 | 2.667 | 2.259 | 0.407 | 5 | 4.889
+  CA(4250;5,7,5) | 4250 | 9.000 | 0.000 | 0.904 | 3.768 | 1 | 13.280 | 6.216 | 7.064 | 16 | 0.000
+  CA(4250;5,7,5) | 4250 | 9.000 | 0.000 | 0.904 | 3.768 | 2 | 5.360 | 2.806 | 2.554 | 12 | 1.980
+  CA(4250;5,7,5) | 4250 | 9.000 | 0.000 | 0.904 | 3.768 | 4 | 0.000 | 0.000 | 0.000 | 0 | 4.740
+  ausgeduennt q=3 | 47 | 6.667 | 0.420 | 2.395 | 1.210 | 1 | 12.926 | 6.411 | 6.515 | 9 | 0.000
+  ausgeduennt q=3 | 47 | 6.667 | 0.420 | 2.395 | 1.210 | 2 | 5.667 | 4.241 | 1.426 | 6 | 3.630
+  ausgeduennt q=4 | 527 | 16.938 | 0.494 | 4.978 | 4.629 | 1 | 26.152 | 9.935 | 16.218 | 14 | 0.000
+  ausgeduennt q=4 | 527 | 16.938 | 0.494 | 4.978 | 4.629 | 2 | 14.785 | 8.232 | 6.553 | 12 | 3.789
+  ausgeduennt q=4 | 527 | 16.938 | 0.494 | 4.978 | 4.629 | 3 | 4.062 | 3.505 | 0.558 | 7 | 10.938
+  ausgeduennt q=5 | 7128 | 32.024 | 0.572 | 7.968 | 10.130 | 1 | 42.307 | 13.391 | 28.915 | 20 | 0.000
+  ausgeduennt q=5 | 7128 | 32.024 | 0.572 | 7.968 | 10.130 | 2 | 28.223 | 12.155 | 16.068 | 19 | 3.521
+  ausgeduennt q=5 | 7128 | 32.024 | 0.572 | 7.968 | 10.130 | 4 | 2.008 | 1.892 | 0.116 | 5 | 18.954
+  Menge | nu je Ankerpaar (gierig, maximal) | |R| | |K| | U = B-|K| | |K|/B
+  CA(33;3,5,3) | [6, 12, 6, 12, 12] | 30 | 3 | 24 | 0.111
+  CA(35;3,5,3) | [13, 9, 11, 12, 12] | 33 | 2 | 25 | 0.074
+  CA(45;3,5,3)+ | [20, 22, 22, 18, 20] | 44 | 1 | 26 | 0.037
+  CA(45;3,5,3)- | [20, 22, 22, 18, 20] | 44 | 1 | 26 | 0.037
+  CA(4250;5,7,5) | [2000, 1925, 1520] | 4200 | 50 | 3075 | 0.016
+  ausgeduennt q=3 | [18, 20, 19, 19, 20] | 47 | 0 | 27 | 0.000
+  ausgeduennt q=4 | [243, 243, 248] | 526 | 1 | 255 | 0.004
+  ausgeduennt q=5 | [3422, 3425, 3419] | 7125 | 3 | 3122 | 0.001
+  Menge | groesster Teilcode |K| (exakt) | U | |R| | Summe f ueber R | J U | min f | max f
+  CA(33;3,5,3) | 18 | 9 | 15 | 90 | 90 | 6 | 6
+  CA(35;3,5,3) | 17 | 10 | 18 | 114 | 100 | 6 | 7
+  CA(45;3,5,3)+ | 12 | 15 | 33 | 238 | 150 | 6 | 8
+  CA(45;3,5,3)- | 12 | 15 | 33 | 247 | 150 | 6 | 9
+  ausgeduennt q=3 | 11 | 16 | 36 | 253 | 160 | 6 | 8
+Teil B: Hamming-Fasern als Fast-Codes (q = Q-1, n = Q+1)
+  Q | q | Faser | |K| | U = B-|K| | |K|/B | max f | 2q+2 | J | Zeilen jeder Ergaenzung >= | d >= | d/B >=
+  4 | 3 | 0 | 18 | 9 | 0.6667 | 6 | 8 | 10 | 15 | 6 | 0.2222
+  4 | 3 | 1 | 15 | 12 | 0.5556 | 8 | 8 | 10 | 15 | 3 | 0.1111
+  5 | 4 | 0 | 160 | 96 | 0.6250 | 10 | 10 | 15 | 144 | 48 | 0.1875
+  5 | 4 | 1 | 164 | 92 | 0.6406 | 10 | 10 | 15 | 138 | 46 | 0.1797
+  7 | 6 | 0 | 34272 | 12384 | 0.7346 | 14 | 14 | 28 | 24768 | 12384 | 0.2654
+  7 | 6 | 1 | 34278 | 12378 | 0.7347 | 14 | 14 | 28 | 24756 | 12378 | 0.2653
+Teil C: Nabenstatistik des L_4-Zeugen (Nr. 314)
+  Typ | q | Punkte | volle Flaechen | Zweierflaechen | getrennte volle Paare | angrenzende volle Paare
+  P | 5 | 45 | 20 | 40 | 50 | 20
+  P | 7 | 91 | 28 | 84 | 98 | 28
+  P | 8 | 120 | 32 | 112 | 128 | 32
+  P | 9 | 153 | 36 | 144 | 162 | 36
+  P | 11 | 231 | 44 | 220 | 242 | 44
+  H | 5 | 125 | 150 | 0 | 375 | 1500
+  H | 7 | 343 | 294 | 0 | 1029 | 4116
+  Graphen auf 5 Ecken, deren Vierergraphen alle leer, 2K2, C4 oder K4 sind: Kantenzahlen [0, 10]
+  (N-W) am Zeugen, konservativ (y = x/2, D mit 6 q^2 Zweierflaechen, Term mit d weggelassen):
+  q | I_h/B | Summe t^2/(q^2 B) | rechte Seite/(q^2 B) | verletzt | Nabenanteil bei t = q >=
+  64 | 1.5764 | 0.7768 | 0.7194 | True | 0.9112
+  100 | 1.4447 | 0.7155 | 0.5250 | True | 0.9420
+  400 | 1.2093 | 0.6031 | 0.2245 | True | 0.9851
+  10000 | 1.0403 | 0.5201 | 0.0408 | True | 0.9994
+  1000000 | 1.0040 | 0.5020 | 0.0040 | True | 1.0000
+Kontrollen:
+        19 x (N-W) Summe t^2 <= 2n I_h + 2J (I_h - Summe min(t,n))
+         3 x (N-W) am Zeugen verletzt
+       106 x Faser hat Mindestabstand 3 (je Flaeche hoechstens ein Wort)
+         3 x Fasern zerlegen (F_Q*)^n
+         8 x Fensterbilanz d(q^3+q^2+2)/2 = (q-1)B + H0 + Wc + G
+         6 x K-freie Flaechen: U je Richtung
+         3 x Lemma 5a an den Fasern
+         8 x Lemma 5a: |K| <= q^(q+1)/(q+1)
+         8 x Lochbilanz Nr. 306
+         6 x Lochgrad <= 2q
+         6 x Lochidentitaet f = n + h/2 an jedem Loch
+         6 x Lochzahl q^n - |K|(q^2+q-1)
+        34 x Matching maximal
+         8 x N14 Guthaben <= min(deg2, n(q-1))
+         8 x N14 Guthaben-Identitaet
+        19 x N15 Saettigung
+        19 x N15 e(p) <= min(t, v, n)
+        19 x N15 je Zeile: Guthaben <= leichte Paare + (q-1) e(p)
+        19 x N15 leichte Paare <= m0 * Ueberschuss
+        76 x N15b Kappung
+     36125 x N16 C(t,2) <= (n/4)(A+t)
+     12674 x N16 verlustfrei => Paarung, t <= n/2
+         8 x N17 Rest ist Code mit Mindestabstand 3
+         8 x N17 |K| >= |S| - 2 Summe nu
+         5 x N18: |R| = U + d
+       107 x N18a: hoechstens 2d Zeilen von R nicht allein
+    139967 x N18b: hoechstens ein K-Nachbar
+         8 x N18c: je Mehrpunktflaeche hoechstens eine K-Zeile
+         8 x N18d Deckung: Summe f >= J U
+         5 x N18d am groessten Teilcode: Summe f >= J U
+        16 x N18d: fast freie Woerter
+         3 x Nr. 141: groesste Faser >= q^(q+2)/(q+1)^2
+         3 x Spalten paarweise unabhaengig
+         8 x Summe (cov-1) ueber cov>=1
+         6 x Summe f = q^2 J U
+        19 x Summe min(t,n) >= Summe e
+         2 x Typ H
+         5 x Typ P
+         3 x Zeuge: Naben bei t = q tragen mehr als die Haelfte
+         6 x allgemeine Schranke d >= B(q-2)/(4(q+1))
+         6 x f(p) <= 2q+2
+         1 x fuenf Spalten: Nabengraph leer oder vollstaendig
+         8 x jede Richtung meidet ein Ankerpaar
+         6 x kein K-Wort hat eine K-freie Richtung
+         8 x x in S hat keinen Nachbarn in S
+Summe: 189399 Einzelkontrollen, keine schlaegt fehl
