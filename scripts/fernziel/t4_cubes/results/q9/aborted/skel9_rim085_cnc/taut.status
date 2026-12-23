@@ -1,0 +1,1 @@
+taut.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=54690 cpu=29.59 wall=35 lrat_sha256=e48b4c2246f36c73b71bad54465f506801ab35a54bbf5c09d36db4089fa52ef0 xz_bytes=dropped

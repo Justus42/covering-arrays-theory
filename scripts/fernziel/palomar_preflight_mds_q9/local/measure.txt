@@ -1,0 +1,40 @@
+== s1 (PalomarT6.S1) 19:47:47
+TIMED exit=0 wall_s=14.3 user_s=17.2 sys_s=4.8 maxrss_MiB=3006
+export: TIMED exit=0 wall_s=5.8 user_s=4.2 sys_s=1.6 maxrss_MiB=6388
+export bytes 42654611
+export lines 815023
+con-ron --jobs=2: TIMED exit=0 wall_s=1.3 user_s=2.2 sys_s=0.0 maxrss_MiB=128
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 8748 declarations (--verified)
+== k4 (PalomarT6.K4) 19:48:19
+TIMED exit=0 wall_s=7.2 user_s=7.9 sys_s=2.2 maxrss_MiB=2875
+export: TIMED exit=0 wall_s=9.6 user_s=8.0 sys_s=1.5 maxrss_MiB=6516
+export bytes 135055548
+export lines 2713827
+con-ron --jobs=2: TIMED exit=0 wall_s=180.0 user_s=352.4 sys_s=6.2 maxrss_MiB=1731
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 12249 declarations (--verified)
+== k5 (PalomarT6.K5) 19:51:41
+TIMED exit=0 wall_s=7.6 user_s=8.2 sys_s=2.6 maxrss_MiB=2882
+export: TIMED exit=0 wall_s=8.4 user_s=6.8 sys_s=1.5 maxrss_MiB=6472
+export bytes 74605686
+export lines 1452239
+con-ron --jobs=2: TIMED exit=0 wall_s=214.8 user_s=419.6 sys_s=8.7 maxrss_MiB=2984
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 12509 declarations (--verified)
+== k6 (PalomarT6.K6) 19:55:36
+TIMED exit=0 wall_s=7.6 user_s=8.4 sys_s=2.5 maxrss_MiB=2931
+export: TIMED exit=0 wall_s=125.0 user_s=122.2 sys_s=2.2 maxrss_MiB=7010
+export bytes 251344671
+export lines 4780173
+con-ron --jobs=2: TIMED exit=0 wall_s=1819.8 user_s=3557.8 sys_s=74.8 maxrss_MiB=3082
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 20142 declarations (--verified)
+== t6 (PalomarT6.Solution) 20:28:14
+TIMED exit=0 wall_s=9.2 user_s=9.9 sys_s=3.2 maxrss_MiB=2942
+export: TIMED exit=0 wall_s=134.5 user_s=132.0 sys_s=2.1 maxrss_MiB=7188
+export bytes 384876506
+export lines 7454643
+con-ron --jobs=2: TIMED exit=0 wall_s=2368.2 user_s=4628.0 sys_s=95.1 maxrss_MiB=3162
+con-ron: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-ron: accepted 27294 declarations (--verified)

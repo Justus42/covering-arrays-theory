@@ -1,0 +1,121 @@
+== ./run_all.sh rims
+normalised rims: 1
+summary N=2 normalised=1 orbits=1 sum_orbit_sizes=1
+e72d178d0b1f33f2859fa63cd035f9bfdf3b722bb55672a2588e1f96b597bb1a  rims2.txt
+independent count of normalised rims, N=2: 1
+representatives 1, orbit sizes ok, disjoint: True, union 1
+COVER OK
+normalised rims: 3
+summary N=4 normalised=3 orbits=1 sum_orbit_sizes=3
+7153442090351e2bc1c53be1e4e6c77f1d73387590d8df23baa242af6a9c5a99  rims4.txt
+independent count of normalised rims, N=4: 3
+representatives 1, orbit sizes ok, disjoint: True, union 3
+COVER OK
+normalised rims: 360
+summary N=6 normalised=360 orbits=4 sum_orbit_sizes=360
+8415605661ad01dc9210abf2b53063c885996ca2f9369b9b2a6c4dc5866a9966  rims6.txt
+independent count of normalised rims, N=6: 360
+representatives 4, orbit sizes ok, disjoint: True, union 360
+COVER OK
+normalised rims: 6793920
+summary N=8 normalised=6793920 orbits=232 sum_orbit_sizes=6793920
+dd68c0e5ab612ac1e8efc8855652d092a2da33044727eece24d8c9f19377c673  rims8.txt
+independent count of normalised rims, N=8: 6793920
+representatives 232, orbit sizes ok, disjoint: True, union 6793920
+COVER OK
+N=8 estimate 6.798e+06 +- 1.9e+04 (probes 2000000)
+N=10 estimate 7.258e+13 +- 3.5e+11 (probes 5000000)
+== exit 0
+== ./run_all.sh controls
+D1-D4 on derived conic plane q=3                           expect=n/a           got=n/a           check=ok  PASS
+D1-D4 on derived conic plane q=5                           expect=n/a           got=n/a           check=ok  PASS
+D1-D4 on derived conic plane q=7                           expect=n/a           got=n/a           check=ok  PASS
+D1-D4 on derived conic plane q=9                           expect=n/a           got=n/a           check=ok  PASS
+D1-D4 on derived conic plane q=11                          expect=n/a           got=n/a           check=ok  PASS
+genuine q=3 words: D1-D3 at all points                     expect=n/a           got=n/a           check=ok  PASS
+genuine q=3 units in skel sym=0 dp=1                       expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+genuine q=3 units in two sym=0 dp=1                        expect=SATISFIABLE   got=SATISFIABLE   check=-  PASS
+free skel 3 --sym 0 --dp 1: SATISFIABLE  check=ok
+free skel 3 --sym 1 --dp 1: SATISFIABLE  check=ok
+free skel 3 --sym 2 --dp 1: SATISFIABLE  check=ok
+free skel 3 --sym 3 --dp 1: SATISFIABLE  check=ok
+free skel 3 --sym 4 --dp 1: SATISFIABLE  check=ok
+free two 3 --sym 0 --dp 1: SATISFIABLE  check=ok
+free two 3 --sym 1 --dp 1: SATISFIABLE  check=ok
+free two 3 --sym 2 --dp 1: SATISFIABLE  check=ok
+free two 3 --sym 3 --dp 1: SATISFIABLE  check=ok
+free two 3 --sym 4 --dp 1: SATISFIABLE  check=ok
+genuine q=3: Satz R1 at all 12 ordered pairs               expect=n/a           got=n/a           check=ok  PASS
+free q=3 rim case 0 skel --n4 min                          expect=SATISFIABLE   got=SATISFIABLE   check=ok  PASS
+q=5 rim 0 skel                                             expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=5 rim 0 skel --n4 min                                    expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=5 rim 0 two                                              expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 0 skel                                             expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 1 skel                                             expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 2 skel                                             expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 3 skel                                             expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 0 skel --n4 min                                    expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 1 skel --n4 min                                    expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 2 skel --n4 min                                    expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 3 skel --n4 min                                    expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 0 two                                              expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 1 two                                              expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 2 two                                              expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+q=7 rim 3 two                                              expect=UNSATISFIABLE got=UNSATISFIABLE check=-  PASS
+model=skel q=9 vars=81480 clauses=813960
+model=skel q=9 vars=81480 clauses=814168
+skel9_s4_c0 contains bare skeleton (813960 clauses): True
+model=skel q=9 vars=81480 clauses=819208
+skel9_s4_c1 contains bare skeleton (813960 clauses): True
+model=skel q=9 vars=81480 clauses=970408
+skel9_s4_c2 contains bare skeleton (813960 clauses): True
+rim case 0 contains bare skeleton: True
+SUBSET OK
+n4 counter, orbit   0 (n4 = 11), bound 11: SATISFIABLE   PASS
+n4 counter, orbit   0 (n4 = 11), bound 12: UNSATISFIABLE PASS
+n4 counter, orbit   8 (n4 = 24), bound 24: SATISFIABLE   PASS
+n4 counter, orbit   8 (n4 = 24), bound 25: UNSATISFIABLE PASS
+n4 counter, orbit  47 (n4 =  5), bound  5: SATISFIABLE   PASS
+n4 counter, orbit  47 (n4 =  5), bound  6: UNSATISFIABLE PASS
+n4 counter, orbit  85 (n4 =  4), bound  4: SATISFIABLE   PASS
+n4 counter, orbit  85 (n4 =  4), bound  5: UNSATISFIABLE PASS
+n4 counter, orbit 162 (n4 =  1), bound  1: SATISFIABLE   PASS
+n4 counter, orbit 162 (n4 =  1), bound  2: UNSATISFIABLE PASS
+n4 counter, orbit 231 (n4 =  0), bound  0: SATISFIABLE   PASS
+n4 counter, orbit 231 (n4 =  0), bound  1: UNSATISFIABLE PASS
+N4CTL OK
+== exit 0
+== ./run_all.sh neg
+neg_skel5_c0_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=7ae655e0d9c8ca93574436fbc4a85f60c97d69f99164fd3c65b95562201ea819 xz_bytes=1904
+neg_skel5_c0_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=5edc799c8f761dc79df9aa7e3c98a3004134ccdf7c6965026dcbebf7a4df58a7 xz_bytes=1892
+neg_two5_c0_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=43580173734562656cdbd8654928277c976928f6050b9fe254b4322c36f059c2 xz_bytes=928
+neg_two5_c0_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=6512a989a3855ca689a0a980bd19f690901794c369bc9f5452af0aeb6e09384d xz_bytes=924
+neg_two5_c1_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=3791301a3dd9555c71d07fc0620876fcdf1f30bf373d7b59f343eb232d337b0c xz_bytes=924
+neg_two5_c1_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=7e7bb147808351febd637ac34b00eb60da8524cf310970c346dfc6d8295b52b6 xz_bytes=928
+neg_skel7_c0_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1635 cpu=0.20 wall=0 lrat_sha256=b1fc3a941cad04e5e2b781ec8cf55f51953e0b1164746d792ceb1b93e13ba720 xz_bytes=326724
+neg_skel7_c0_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=2086 cpu=0.24 wall=0 lrat_sha256=2240e111d8e7e79fb83b35b643158eb5ccf60731e5d3bed278737a0d2e5de5b7 xz_bytes=317904
+neg_skel7_c1_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1499 cpu=0.19 wall=0 lrat_sha256=583724606186193e08468528e2c9c62b99325a1e4fe70eea68958de7473a2d88 xz_bytes=291080
+neg_skel7_c1_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=687 cpu=0.13 wall=1 lrat_sha256=5983ad8c7c4a654f7ad46ed07c28fec3161b855be9a610e56976aa75af1bbeb4 xz_bytes=190648
+neg_two7_c0_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1503 cpu=0.07 wall=0 lrat_sha256=be7f8bcaa860a71af96c26512c1d61e79a5458c44abb0d01a6d2ca5f0447f5bf xz_bytes=165504
+neg_two7_c0_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1324 cpu=0.07 wall=1 lrat_sha256=82c6d77aaf818321f8e6bdce480fac42b6c56fe1967f2d1d2eafa313ed696ccb xz_bytes=152096
+neg_two7_c1_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=36 cpu=0.02 wall=0 lrat_sha256=07ad9b26ab7d30a114501550a99cf9e25f907d490dded8df0428fa729601226d xz_bytes=10624
+neg_two7_c1_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=66 cpu=0.01 wall=0 lrat_sha256=d09edc0884779ca9713b4feabc18bf9e0890d4a93c8c855eeeef4136e16e9ba6 xz_bytes=16604
+neg_two7_c2_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=89 cpu=0.01 wall=0 lrat_sha256=68aa39f1377c92103dcc0c35cbb0fa7a1bb531bf77a928c59c2613b357f47113 xz_bytes=14924
+neg_two7_c2_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=170 cpu=0.01 wall=0 lrat_sha256=2ffbdc40de51f2deb52364c7b5d02dbbe09e95df81be5a50659e880db57812d7 xz_bytes=23912
+neg_two7_c3_dp1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1354 cpu=0.07 wall=1 lrat_sha256=1f33fcc1b23a67a4848f1b9f0c6c37bd711494ae217f94a398f4ec449b6a6218 xz_bytes=146472
+neg_two7_c3_leave1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1480 cpu=0.08 wall=0 lrat_sha256=8211ed4d97dc7ce689f7e29843db9e3ad6ae684179e192c7770cbdc736fc5c7f xz_bytes=155344
+skel5_rim000.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=505f781ba5e3b872f0356ca9002a24ab8f3a431a6ef93adb9912c71a6a2f4f4b xz_bytes=3624
+two5_rim000.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=1 cpu=0.00 wall=0 lrat_sha256=885f74a856d2a356749ea8faf8e59ce8bd023c544b0226fa9953eaad35aa3c70 xz_bytes=828
+skel7_rim000.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=68 cpu=0.07 wall=1 lrat_sha256=8aa43c6f69ee062792c66ce0fd976486fb2c7000678ca92661af562ad336acda xz_bytes=50860
+two7_rim000.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=771 cpu=0.02 wall=0 lrat_sha256=d97a7566a799fc6ab216eeea63482451cc55c6037a6c9e91e9a260fd1d9498f9 xz_bytes=69860
+skel7_rim001.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=68 cpu=0.04 wall=0 lrat_sha256=35308a7eeeb2605ec196d0e8fad1e55db138a4ced6ed9e36b3e8376da8554406 xz_bytes=66580
+two7_rim001.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=484 cpu=0.01 wall=0 lrat_sha256=da4ef7281499715d12547b4dba6747dc4bb7cb842ae510a1fbbe7ef503bc6c19 xz_bytes=52788
+skel7_rim002.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=44 cpu=0.05 wall=0 lrat_sha256=b9982248bcf05f2155ec2a7e297fd4d9588e71d410894106fcac219094ccbca5 xz_bytes=51488
+two7_rim002.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=353 cpu=0.01 wall=0 lrat_sha256=2dea466e6b0ee3d0abf0e5dc1bd78903362913f31ca443a33596d8d58980ba44 xz_bytes=42608
+skel7_rim003.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=220 cpu=0.05 wall=1 lrat_sha256=6f686d47c247d667994cbdf357c993a0baa26d0c7d6ca9fca87951003895b5f3 xz_bytes=67136
+two7_rim003.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=500 cpu=0.02 wall=0 lrat_sha256=6451de768654fd8770becf21820135930c9fb266e0363f35615c5cf8073f975a xz_bytes=56452
+kis7_0.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=44 cpu=0.22 wall=1 lrat_sha256=cacd3c761a0c643f95d32f3f8f4af6b9e0936d1358979d2f756cdb1367614fa7 xz_bytes=dropped solver=kissat drat_sha256=11f19d787cc2b15e19ea4da8cae9fd8b6c5f62ae4ee03611c1a4be6ec6891f27 drat_trim=VERIFIED
+kis7_1.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=56 cpu=0.28 wall=1 lrat_sha256=d26237c80b4ddcb3650bd86bd5f890082fdcdfdeb79b74ecb21ed3b607aa82b5 xz_bytes=dropped solver=kissat drat_sha256=771ac8e43cf38aa61092b70083adfa2e75e521084f7ad2a64699e471dfdceb80 drat_trim=VERIFIED
+kis7_2.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=27 cpu=0.20 wall=1 lrat_sha256=dd8b600e106b12ee0022b4b865c92c2efc221b0839c2e714def6d17b04f1f746 xz_bytes=dropped solver=kissat drat_sha256=7eb3b6c3c6ce40bba64df73634b8a5b11219aac2260d175a382055b7de57a935 drat_trim=VERIFIED
+kis7_3.cnf rc=20 result=UNSATISFIABLE check=VERIFIED UNSAT conflicts=129 cpu=0.28 wall=1 lrat_sha256=3309397f898f91269d132fe673e0afee5c1975c1fe5b2c565f375a2229c7e181 xz_bytes=dropped solver=kissat drat_sha256=4f006e377113ea01239be004ad86a317325421e85ec1ba2b9d8209c1446e4721 drat_trim=VERIFIED
+== exit 0
