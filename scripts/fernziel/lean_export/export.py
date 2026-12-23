@@ -33,6 +33,11 @@ Step k6b (K6.2, (8, 9^3, 6) -> (9, 9^4, 6), and the candidates of the three (9, 
 for the count step): see `k6b`.
 
 Step k6m (measurements for K6.2 - K6.4 and the coloring question, no certificates): see `k6m`.
+
+Steps k7a, k7b, k7n (t = 7 without K7.1: K7.2 (7, 9^3, 5) -> (8, 9^4, 5), K7.3 (8, 9^4, 5) ->
+(9, 9^5, 5), and the candidates of the three (9, 9^5, 5) codes for the count step): see `k7a`,
+`k7b`, `k7n`.
+
 Needs numpy and pynauty.
 
 Every number in the output is checked again here (agreements, colors, iso); the Lean kernel
@@ -893,9 +898,226 @@ def k6m():
     return out
 
 
+# ---------------------------------------------------------------- steps k7a, k7b, k7n (t = 7)
+
+def bliss_graph(C):
+    """The graph of `nauty_graph` (words, (column, symbol) pairs, columns) for igraph/BLISS,
+    which handles the sparse graphs of the (9, 9^5, 5) codes (59 049 words; dense nauty fails)."""
+    import igraph
+    n, N = len(C[0]), len(C)
+    edges = [(i, N + 9 * j + v) for i, w in enumerate(C) for j, v in enumerate(w)]
+    edges += [(N + 9 * j + v, N + 9 * n + j) for j in range(n) for v in range(9)]
+    return igraph.Graph(n=N + 10 * n, edges=edges), [0] * N + [1] * (9 * n) + [2] * n, N
+
+
+def code_cert_bliss(C):
+    g, col, _ = bliss_graph(C)
+    perm = g.canonical_permutation(color=col)
+    h = g.permute_vertices(perm)
+    pcol = [0] * len(col)
+    for i, c in enumerate(col):
+        pcol[perm[i]] = c
+    key = repr((sorted(tuple(sorted(e)) for e in h.get_edgelist()), pcol))
+    return hashlib.sha256(key.encode()).hexdigest()
+
+
+def iso_bliss(A, B):
+    """As `iso`, with the isomorphism from BLISS (igraph)."""
+    n = len(A[0])
+    ga, ca, N = bliss_graph(A)
+    gb, cb, _ = bliss_graph(B)
+    ok, m12, _ = ga.isomorphic_bliss(gb, return_mapping_12=True, color1=ca, color2=cb)
+    assert ok, "not isomorphic"
+    col = {j: m12[N + 9 * n + j] - N - 9 * n for j in range(n)}
+    sigma = [None] * n
+    for ja, jb in col.items():
+        sigma[jb] = ja
+    pi = [[None] * 9 for _ in range(n)]
+    for ja in range(n):
+        for v in range(9):
+            jb, vb = divmod(m12[N + 9 * ja + v] - N, 9)
+            assert jb == col[ja]
+            pi[jb][v] = vb
+    Bset = set(B)
+    for a in A:
+        assert tuple(pi[j][a[sigma[j]]] for j in range(n)) in Bset
+    return sigma, pi
+
+
+def iso_to_bliss(D, Yg):
+    sigma, pi = iso_bliss(D, Yg)
+    n = len(D[0])
+    prefix = {y[:n - 1]: i for i, y in enumerate(Yg)}
+    index = [prefix[tuple(pi[j][d[sigma[j]]] for j in range(n))[:n - 1]] for d in D]
+    for d, i in zip(D, index):
+        assert tuple(pi[j][d[sigma[j]]] for j in range(n)) == Yg[i]
+    assert sorted(index) == list(range(len(Yg)))
+    return {"sigma": sigma, "pi": pi, "index": index}
+
+
+def sim_ec_np2(C, ec_records, admissible, sols, k_conf, start=None):
+    """Independent re-run of a search-tree certificate (semantics of `ecRun`) on numpy boolean
+    vectors: conflicts from the agreement matrix (agreement >= k_conf), hitters by comparing the
+    columns. `sols` are index sets. For the large trees of t = 7 (10^5 vertices)."""
+    import numpy as np
+    N = len(C)
+    sols = {tuple(sorted(s)) for s in sols}
+    st = [(np.zeros(N, bool), np.ones(N, bool))]
+    pos = steps = 0
+    while st:
+        S, A = st.pop(0)
+        steps += 1
+        if not A.any() and tuple(np.nonzero(S)[0].tolist()) in sols:
+            continue
+        P, us = ec_records[pos]
+        pos += 1
+        P = [tuple(p) for p in P]
+        assert admissible(P)
+        m = np.ones(N, bool)
+        for j, v in P:
+            m &= C[:, j] == v
+        assert not (S & m).any()
+        assert np.nonzero(A & m)[0].tolist() == sorted(us)
+        new = []
+        for u in us:
+            S2 = S.copy()
+            S2[u] = True
+            new.append((S2, A & ~((C == C[u]).sum(1) >= k_conf)))
+        st = new + st
+    assert pos == len(ec_records)
+    return steps
+
+
+def chain_step(lo_ids, hi_ids, t, bliss=False):
+    """One step (n, 9^t, d) -> (n + 1, 9^(t + 1), d) of the chain (d = n - t + 1), as k6b:
+    candidates of each `lo` class (agreement <= t), the union search tree (patterns of t + 1
+    columns missed by the class, conflict: agreement >= t + 1) and per solution the layer search
+    tree (patterns of t columns, conflict: agreement >= t), the 8 layers, the colors, the class
+    of the extension and an isomorphism. A class with exactly 9^(t + 1) - 9^t candidates is
+    `forced` (the union is all of them; Lean proves this by counting), then the union tree is
+    not exported, only its one solution. Classes and isomorphisms by nauty, or by BLISS
+    (`bliss`; for the codes of t = 7 dense nauty runs for hours or fails)."""
+    import time
+    import numpy as np
+    cert, isoT = (code_cert_bliss, iso_to_bliss) if bliss else (code_cert, iso_to)
+    cl = classes()
+    lo, hi, hicerts = [], [], []
+    for cid in lo_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        lo.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+    for cid in hi_ids:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        hi.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D], "D": D})
+        hicerts.append(cert(D))
+    assert len(set(hicerts)) == len(hi)
+    n = len(lo[0]["D"][0])
+    need = 9 ** (t + 1) - 9 ** t
+    cands, unions = [], []
+    for c in lo:
+        t0 = time.time()
+        X = c["D"]
+        P, _ = cand_levels_np(X, t)
+        L = sorted((enc(tuple(int(v) for v in w)) for w in P), key=lambda e: skey(e, n))
+        cands.append(L)
+        if not L:
+            unions.append({"forced": False, "records": [], "sols": [], "split": []})
+            print(f"{c['id']}: no candidates", file=sys.stderr, flush=True)
+            continue
+        assert len(L) >= need
+        C = np.array([dec(e, n) for e in L], dtype=np.int64)
+        forced = len(L) == need
+        if forced:
+            recs, sl = [], [list(range(len(L)))]
+        else:
+            PX, NP = pat_ids(np.array(X, dtype=np.int64), t + 1)
+            adm = np.ones(NP, bool)
+            adm[PX.ravel()] = False
+            recs, sl = ec_np_rec(C, t + 1, adm)
+            assert all(len(s) == need for s in sl)
+            hit = {tuple((j, x[j]) for j in T) for x in X for T in itertools.combinations(range(n), t + 1)}
+
+            def okP(P, hit=hit):
+                P = tuple(tuple(p) for p in P)
+                return (len(P) == t + 1 and len({j for j, _ in P}) == t + 1
+                        and all(j < n and v < 9 for j, v in P) and P not in hit)
+            sim_ec_np2(C, recs, okP, sl, t + 1)
+        sols = [sum(1 << i for i in s) for s in sl]
+        split = []
+        for m, s in zip(sols, sl):
+            U = [L[i] for i in s]
+            lrecs, lsl = ec_np_rec(C[s], t)
+            assert len(lsl) == 8 and sorted(sum(lsl, [])) == list(range(len(U)))
+            sim_ec_np2(C[s], lrecs,
+                       lambda P: len(P) == t and len({j for j, _ in P}) == t and all(j < n and v < 9 for j, v in P),
+                       lsl, t)
+            layers = [sum(1 << i for i in x) for x in lsl]
+            colors = [0] * len(U)
+            for g, x in enumerate(lsl):
+                for v in x:
+                    colors[v] = g + 1
+            Yg = [x + (0,) for x in X] + [dec(e, n) + (g,) for e, g in zip(U, colors)]
+            r = hicerts.index(cert(Yg))
+            split.append({"mask": m, "records": lrecs, "layers": layers, "colors": colors, "cls": r,
+                          "iso": isoT(hi[r]["D"], Yg)})
+        unions.append({"forced": forced, "records": recs, "sols": sols, "split": split})
+        print(f"{c['id']}: {len(L)} candidates, forced {forced}, union records {len(recs)}, "
+              f"solutions {len(sols)}, classes {[x['cls'] for x in split]}, layer records "
+              f"{[len(x['records']) for x in split]}, {time.time() - t0:.0f} s", file=sys.stderr, flush=True)
+    return {
+        "encoding": "word w of length n as sum_j 9^j w_j; symbols s = a + 3b <-> a + b i; "
+                    "candidate lists in the order of the depth-first search (digit 0 first)",
+        "lo": [{k: v for k, v in c.items() if k != "D"} for c in lo],
+        "hi": [{k: v for k, v in c.items() if k != "D"} for c in hi],
+        "cands": cands,
+        "union": unions,
+    }
+
+
+def k7a():
+    """K7.2: (7, 9^3, 5) -> (8, 9^4, 5). `lo`: the six classes n07k3-01 … 06 (the classes of the
+    hypothesis of t = 7), `hi`: the six classes n08k4-01 … 06; otherwise as `chain_step`."""
+    out = chain_step([f"n07k3-{i:02d}" for i in range(1, 7)], [f"n08k4-{i:02d}" for i in range(1, 7)], 3,
+                     bliss=True)
+    return {"step": "k7a", **out}
+
+
+def k7b():
+    """K7.3: (8, 9^4, 5) -> (9, 9^5, 5). `lo`: n08k4-01 … 06, `hi`: n09k5-01 … 03."""
+    out = chain_step([f"n08k4-{i:02d}" for i in range(1, 7)], [f"n09k5-{i:02d}" for i in range(1, 4)], 4,
+                     bliss=True)
+    return {"step": "k7b", **out}
+
+
+def k7n():
+    """Count step of t = 7: `t5`: the classes n09k5-01 … 03; `cands5[r]`: the words of length 9
+    agreeing with every word of `t5[r]` in at most 5 coordinates, in the order of the
+    depth-first search (472 392 = 9^6 - 9^5 words for n09k5-01, none for the other two)."""
+    cl = classes()
+    t5, cands5 = [], []
+    for cid in [f"n09k5-{i:02d}" for i in range(1, 4)]:
+        D, sha = words(cid, cl)
+        D = sorted(D, key=enc)
+        t5.append({"id": cid, "sha256_words": sha, "words": [enc(d) for d in D]})
+        P, sizes = cand_levels_np(D, 5)
+        L = sorted((enc(tuple(int(v) for v in w)) for w in P), key=lambda e: skey(e, 9))
+        assert len(L) <= 9 ** 6 - 9 ** 5
+        cands5.append(L)
+        print(f"k7n {cid}: {len(L)} candidates, levels {sizes}", file=sys.stderr, flush=True)
+    return {
+        "step": "k7n",
+        "encoding": "word w of length n as sum_j 9^j w_j; candidate lists in the order of the "
+                    "depth-first search (digit 0 first)",
+        "t5": t5,
+        "cands5": cands5,
+    }
+
+
 def main(argv):
     sys.set_int_max_str_digits(1000000)
-    steps = {"k4": k4, "k5": k5, "k6a": k6a, "k6b": k6b, "k6m": k6m}
+    steps = {"k4": k4, "k5": k5, "k6a": k6a, "k6b": k6b, "k6m": k6m, "k7a": k7a, "k7b": k7b,
+             "k7n": k7n}
     if len(argv) != 1 or argv[0] not in steps:
         print(f"usage: export.py {{{','.join(steps)}}}")
         return 2
