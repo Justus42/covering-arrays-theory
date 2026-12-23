@@ -3341,3 +3341,33 @@ Lieferung: [`R3_TQ_ECKE_GEGENLESE_OPUS.md`](R3_TQ_ECKE_GEGENLESE_OPUS.md), Prüf
   - O3: (6) überholt Satz O in dessen ganzem Geltungsbereich; Nr. 313 bleibt bei kleinem t stärker; Nr. 306 wird ab q = 19 überholt.
   - O4: Satz K bei q = 5 ist von Hand verträglich.
   - O5: Nr. 365 bleibt als Modellaussage; für Lemma Z ist sie durch Nr. 315 überdeckt (in der Zeile vermerkt).
+
+## Nachtrag 231 – 3-Punkt-SDP bei t = q, k = q + 2 (Opus, PR #717), 24.12.2026
+
+Lieferung: [`R3_TQ_SDP3_OPUS.md`](R3_TQ_SDP3_OPUS.md), `scripts/fernziel/sdp3/` (Löser cvxpy/Clarabel/SCS, exakte rationale Zertifikate unter `zertifikate/`). Kurzabnahme.
+
+- **Reproduziert (Zertifikate):** `SHA256SUMS` ok; der löserfreie exakte Prüfer `pruefe_zertifikat.py` bestätigt alle sieben Zertifikate, Ausgabe gleich (3 s). Die Löserläufe selbst habe ich nicht wiederholt.
+- **Ergebnis:** Die 3-Punkt-SDP schlägt keine bekannte Schranke. Exakt zertifiziert: (3,5,3) 32 (exakt 33), (4,6,4) 278 (bekannt ≥ 294), (5,7,5) 3284 (≥ 3459), (6,8,6) 48113 (≥ 50191). Positivkontrolle q = 2 trifft die exakten Werte.
+- **Trend:** Der SDP-Überschuss d/q^{q−2} fällt mit q (1,67 / 1,38 / 1,27 / 1,12, numerisch 1,00 bei q = 7), der der bekannten Untergrenzen steigt (2,00 / 2,38 / 2,67 / 2,73). Für Lemma Z ist die 3-Punkt-SDP damit asymptotisch ungeeignet.
+- **Vorlauf:** TB-SDP (`docs/fernziel/TB_SDP.md`, 04.12.) hatte diese Relaxation schon; Opus' Fassung ist unabhängig gebaut und trifft TB-SDP auf allen gemeinsamen Werten. Werkzeug A5 aus dem Methoden-Screening ist damit erledigt.
+
+## Nachtrag 232 – Stärke 5, volle Lokalform an den Kandidaten (Opus, PR #718), 24.12.2026
+
+Lieferung: [`STAERKE5_LOKALFORM_KANDIDATEN_OPUS.md`](STAERKE5_LOKALFORM_KANDIDATEN_OPUS.md), `scripts/fernziel/staerke5_lokalform/`. Kurzabnahme.
+
+- **Reproduziert (teilweise):** `SHA256SUMS` ok. Positivkontrollen PG(2,q) (q = 5, 7, 8, 9), Ansatzklasse und der ganze Abschnitt PG(2,27), tw27, tw27d mit Lagenbahnen und Knuth-Kontrolle sind zeilengleich (113 Zeilen, rund 15 min auf 2 Kernen). Den Abschnitt zur Coulter–Matthews-Ebene 81 habe ich nicht wiederholt.
+- **tw27, tw27d:** Die 27 Lagen mit Schicht bilden eine Bahn; je 1458 Bögen der Form und genau zwei (verträgliche) Schichten. Eine Familie braucht 26. **Keine Familie**, die Lokalform scheitert schon an S0–S2. → **Nr. 369 (B-r).**
+- **Coulter–Matthews 81:** volle Aufzählung unmöglich (Schätzung ~2,4·10²⁵ Knoten je Punktpaar); im Ausschnitt (Ansatzklasse plus symmetrische Bögen) 6642 Bögen mit einer Schicht, keine Familie. Global offen.
+- **Vermutung (SS):** In jeder Lage einer Ebene ungerader Ordnung gibt es höchstens 2(q−1) bogenfremde Schichten. Es gilt (BZ) ⇒ (SS) ⇒ (D3); für q = 8 ist (SS) falsch (70 bogenfremde Schichten), passend zu Lemma P. (SS) ist das bisher schärfste reine Ebenen-Ziel für den Code-Ausschluss ohne (E).
+
+## Nachtrag 233 – Lemma Z, nabenreicher Fall (Fable, PR #719), 24.12.2026
+
+Lieferung: [`LEMMA_Z_NABENREICH_FABLE.md`](LEMMA_Z_NABENREICH_FABLE.md), `scripts/fernziel/lemma_z_nabenreich/`, Zeile `TQ-NABENARMUT` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` vergleicht selbst und meldet „bytegleich“ (7 s, 189 399 Einzelkontrollen).
+- **Ergebnis (Belegart C):** kein Ausschluss des nabenreichen Falls, aber eine Umgehung.
+  - **N15/N15b (Sättigung, Kappung):** Naben kosten Überschuss erst, wenn sich schwere Flächen an einer Achse häufen; Paarungsnaben sind verlustfrei (N16).
+  - **N17/R″ (Reduktion):** R′ braucht keine Nabenarmut, nur Σ_λ M_λ ≥ cB an einem von drei disjunkten Ankerpaaren. Sonst enthält das Array einen Code mit Mindestabstand 3 und mehr als |S| − 6cB Wörtern. Die offenen Aussagen der Kette sind damit **(St) und (FC₀)** statt (St) und Nabenarmut.
+  - **Negativbefund:** Der L₄-Zeuge (Nr. 314) ist maximal nabenreich; Nabenarmut folgt aus keiner Zählung mit höchstens vier freien Spalten. Die neue Ungleichung (N-W) schneidet ihn ab; ob L₄ mit (N-W) Ordnung Q behält, ist offen.
+  - N19: Ergänzungen der Hamming-Fasern kosten d ≥ B(q−2)/(4(q+1)); CA(33;3,5,3) ist ein Code mit 18 Wörtern plus 15 Zeilen.
+- **Einordnung:** Der Weg über Nabenarmut ist geschlossen und ersetzt durch (FC₀), eine Aussage über große Codes mit Mindestabstand 3 im Array. Zusammen mit Sols Kopplung (Nachtrag 229) ist das der Stand von Lemma Z; beide brauchen eine Fremdgegenlese.
