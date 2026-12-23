@@ -1,0 +1,9 @@
+# Nicht Teil von run.sh (Laufzeit 3 min 14 s, ein Kern). Befehl:
+#   gcc -O2 -o gl_paar gl_paar.c && ./gl_paar 0
+# Lauf vom 23.12.2026; Modus 1 (Lage {[x=0],[x=1]}) ist NICHT gelaufen.
+ok   tw27: je zwei Punkte genau eine Gerade (757 Punkte, 757 Geraden zu je 28 Punkten)
+     Lage V=(oo), Zusatzgeraden Ferngerade und [x=0]; 26 sichtbare Geraden; Paar (Punkt 27, Punkt 54)
+     Boegen der Form durch das Paar: 2  (Suchknoten 272618381)  =>  N_Form = 729 * 2 = 1458
+     Bogen 1 = Graph von +x^4 + x*0 + 2
+     Bogen 2 = Graph von -x^4 + x*0 + 1
+ok   Bericht (Befund 27): genau 2 Boegen je Paar, beide von der Form +-x^4 + x*m + b; N_Form = 1458
