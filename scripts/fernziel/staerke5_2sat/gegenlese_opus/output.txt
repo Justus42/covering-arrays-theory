@@ -1,0 +1,15 @@
+STAERKE5-2SAT-GEGENLESE-OPUS | eigener Pruefer, miquelsches Modell und RS-Modell
+q=5 Fastebene: Sterne=25, Ebenen=25, Boegen=2500, Feinpruefungen=40000, FL-Tabellen direkt=500
+q=7 Fastebene: Sterne=49, Ebenen=49, Boegen=14406, Feinpruefungen=345744, FL-Tabellen direkt=2058
+q=11 Fastebene: Sterne=2, Ebenen=1, Boegen=2420, Feinpruefungen=96800, FL-Tabellen direkt=220
+q=5 RS-Ableitung: Spaltentripel=4, q-Boegen=200
+q=7 RS-Ableitung: Spaltentripel=20, q-Boegen=588
+q=11 RS-Ableitung: Spaltentripel=120, q-Boegen=2420
+q=13 RS-Ableitung: Spaltentripel=220, q-Boegen=nicht aufgezaehlt
+q=15: nicht ergaenzbare Fastebenen >= 14344, leere Tabellen >= 1620872, Tabellen insgesamt 722925000
+q=17: nicht ergaenzbare Fastebenen >= 23337, leere Tabellen >= 3383865, Tabellen insgesamt 1942364376
+q=19: nicht ergaenzbare Fastebenen >= 36010, leere Tabellen >= 6517810, Tabellen insgesamt 4679827110
+q=21: nicht ergaenzbare Fastebenen >= 53251, leere Tabellen >= 11768471, Tabellen insgesamt 10332775530
+q=23: nicht ergaenzbare Fastebenen >= 76044, leere Tabellen >= 20151660, Tabellen insgesamt 21239931900
+q=25: nicht ergaenzbare Fastebenen >= 105469, leere Tabellen >= 33011797, Tabellen insgesamt 41132812500
+OK 0
