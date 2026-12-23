@@ -3071,3 +3071,55 @@ Lieferung: [`GDR_LITERATURWACHE_ERGAENZBARKEIT_E.pdf`](GDR_LITERATURWACHE_ERGAEN
   - Paar-Distanz-Momente sind blind für die Ergänzbarkeit. Die Distanzverteilung ist universell, alle 5 Klassen bei q = 4 haben dieselbe.
   - Die lokale q-Bogen-Zählung (Qvist–Martin) versagt ab q = 9, denn in der Hall- und der Hughes-Ebene gibt es vollständige 9-Bögen.
   - Ein Weg zu (E) braucht Tripel-Invarianten oder eine globale Kopplung über die q² Ableitungen. Das deckt sich mit Dots Teil 2, Punkt 2.
+
+## Nachtrag 209 – Stärke 5: ergänzbares Dreieck (Fable, PR #683), 23.12.2026
+
+Lieferung: [`STAERKE5_DREIECK_FABLE.md`](STAERKE5_DREIECK_FABLE.md), `scripts/fernziel/staerke5_dreieck/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` und `gegenlese/run.sh` identisch zur Referenz. `gegenlese/run.sh` endet absichtlich mit Exit-Code 1: Seine zwei FAIL-Zeilen betreffen die z-Werte in §6.2, die im Bericht nach der Gegenlese berichtigt wurden (Abhängigkeit von q mod 4).
+- **Ergebnis:** Das Ziel ist nicht erreicht; Nr. 358 bleibt bedingt auf (E). Belegart C, nur innerhalb derselben Modellfamilie gegengelesen. Neu sind:
+  - **Satz SY:** Ergänzbarkeit ist gleichwertig mit einer an jedem Punkt verträglichen Wahl einer der zwei Zusatzklassen. Für ungerades q ≥ 5 genügt die paarweise Bedingung „flach“; der Beweis benutzt Bruck 1963.
+  - **Lemma U:** Die Ergänzung ist eindeutig.
+  - **Lemma PR:** Von den vier Klassenpaaren zweier Punkte ist genau eines flach.
+  - **Lemma M.**
+  - **Fünf Negativbefunde:**
+    - Die Momente erzwingen nichts; das zeigt ein exaktes LP mit Zeugen für q = 11 bis 25.
+    - Bei Defizienz 2 fehlt die Starrheit.
+    - Der Extremalgraphenweg bräuchte mehr als die Hälfte ergänzbarer Fastebenen.
+    - Unbedingt nicht ergänzbar sind mindestens (q³(q + 2) + 1)/4 Fastebenen.
+    - Aus nur zwei ergänzbaren Fastebenen folgt kein Widerspruch.
+- **Einordnung:** Damit ist die Stelle, an der (E) sitzt, genau benannt: die q² Bits der Klassenwahl. Es fehlt ein Testobjekt (Teil 2, Punkt 3). Satz SY sollte von einer anderen Familie gegengelesen werden (Dot), bevor darauf gebaut wird.
+
+## Nachtrag 210 – t = 4, Randzerlegung q = 9 (Opus, PR #684), 23.12.2026
+
+Lieferung: [`T4_CUBES_OPUS.md`](T4_CUBES_OPUS.md), `scripts/fernziel/t4_cubes/`. Kurzabnahme.
+
+- **Nachgeprüft:** `results/q9/summary.txt` meldet 212 von 232 Randfällen UNSAT. Die 212 `.check`-Dateien enthalten je „s VERIFIED UNSAT“ von `cake_lsr`. Die Läufe selbst (Solver und Zertifikatsprüfung) habe ich nicht wiederholt, ebenso wenig die Klassifikation der 232 Bahnen (R1–R3).
+- **Befund Buchführung:** `SHA256SUMS` nennt drei Dateien `results/q9/aborted/*/march.log`, die `.gitignore` ausschließt; `sha256sum -c` meldet dafür 3 FAILED. Die Zeilen streichen oder die Dateien als `.log.gz` ablegen, beim nächsten Lauf mit erledigen.
+- **Ergebnis:** q = 9 ist mit dieser Kodierung nicht entschieden, 20 Bahnen fehlen, etwa 9 Thread-h.
+- **Einordnung:** Satz K (Nr. 357, in Lean) schließt bei t = 4 für jedes ungerade q ≥ 7 alles aus. Die SAT-Strecke ist damit für t = 4 überholt und nur noch als unabhängige Rechenkontrolle von Wert. **Empfehlung: nicht fortsetzen.**
+
+## Nachtrag 211 – Palomar-Preflight mds-q9, t ≤ 6 (Opus, PR #685 und combinatorics-lean #18), 23.12.2026
+
+Lieferung: [`PALOMAR_PREFLIGHT_MDS_Q9_OPUS.md`](PALOMAR_PREFLIGHT_MDS_Q9_OPUS.md), `scripts/fernziel/palomar_preflight_mds_q9/`. Ein Messbericht, nicht reproduzierbar ohne die GitHub-Läufe; die Lauf-Links stehen im Bericht.
+
+- **Ergebnis:**
+  - t ≤ 6 besteht den Preflight im Profil `palomar-standard-v1` mit 13–24 % Reserve.
+  - t = 7 passt in keine Stufe: Allein die con-ron-Wiederholung bräuchte 8–12 h bei einer Kappe von 1 h.
+- **Wichtig, nach Satz K:** K4–K6 sind Implikationen der Form B7, B6, B5 ⇒ kein `(11, 9⁴, 8)`-Code. Genau diesen Code schließt `no_oa_four` (q = 9) jetzt **unbedingt** aus.
+  - Die bedingten Sätze K4–K6 sind damit überholt.
+  - Ein Palomar-Eintrag nach Variante A wäre schwächer als der schon formalisierte Satz.
+  - Von mds-q9 bleibt nur der Teil jenseits von t = 4, also die übrigen Dimensionen von E für q = 9.
+- **Empfehlung:** combinatorics-lean #18 nicht mergen, sondern schließen; den Messbericht (#685) als Dokumentation behalten. mds-q9 neu planen, erst nach der Registrierung von Satz K.
+
+## Nachtrag 212 – CSP-Konsistenz (Notiz 141) bei q = 4 (Opus, PR #686), 23.12.2026
+
+Lieferung: [`CSP_KONSISTENZ_Q4_OPUS.md`](CSP_KONSISTENZ_Q4_OPUS.md), `scripts/fernziel/csp_konsistenz/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok. `run_all.sh` (7 min, ein Thread) stimmt bis auf Zeitangaben mit `output.txt` überein. Die langen Kontrollen (`LANGE=1`) habe ich nicht wiederholt.
+- **Ergebnis (B-r, Kalibrierung):** Der Test aus Notiz 141 (Tabellen modulo p) erkennt **alle vier** nicht ergänzbaren Klassen der Laguerre-Fastebenen der Ordnung 4: drei bei k = 3, Klasse 4 bei k = 4 über das Z4-Netz allein. Die ergänzbare Klasse überlebt. Alle fünf Klassen haben dieselbe Abstandsverteilung (1, 0, 18, 24, 21).
+  - Klassische k-Konsistenz widerlegt bei k ≤ 4 nichts.
+  - Die Kontrollen bei q = 3 und q = 5 widerlegen nichts.
+- **Einordnung:** Erstmals sieht ein Test bei der Ergänzbarkeit mehr als Paar-Zählungen. Die Widerlegung bei k = 3 braucht zwei Netze, ist also nicht rein lokal.
+  - Einschränkung: Bei q = 4 liegt das Hindernis in der Ableitung (Z4 hat keine Transversale). Bei ungeradem q ≥ 5 sind die Ableitungen immer ergänzbar, das Hindernis wäre global (Satz SY, Nachtrag 209).
+  - Ein Test bei ungeradem q braucht ein nicht ergänzbares Testobjekt. Das ist dieselbe Lücke wie in Nachtrag 209.
