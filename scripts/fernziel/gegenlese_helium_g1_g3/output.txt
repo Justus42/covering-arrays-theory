@@ -1,0 +1,27 @@
+
+=== G1: Satz L (d) identities and finite model checks ===
+Satz L (d) moment equations: PASS for all q in 3..200
+RS model q=5: (L-i), (L-ii), disjointness, Satz L (d)=(40, 44, 12, 4), OA(q^3;3,q,q) equivalence: PASS
+RS model q=7: (L-i), (L-ii), disjointness, Satz L (d)=(112, 132, 30, 20), OA(q^3;3,q,q) equivalence: PASS
+RS model q=11: (L-i), (L-ii), disjointness, Satz L (d)=(440, 560, 90, 120), OA(q^3;3,q,q) equivalence: PASS
+G1 note: |J|=q-1 >= 4 requires q >= 5 (matches Bruck q > 4).
+
+=== G2: Korollar 0 algebra, q=2 boundary, and F_q checks ===
+c0(101) exact = 2525/10466 = 0.2412574049 (report says 0.2413; rounded UP!)
+q^2 * (c0(q) - (1/4 - 29/(32q))) at q=10000: 2.409512 (limit 617/256 = 2.410156)
+c0(5) = 5/38 = 0.131579 > 0.131525; c0(7) = 0.156134 > 0.131525 (Nr. 130)
+q=2 edge case (C0=1, C1=0): hyp 1/2 < 2/3 HOLDS, but S0/A = 15/32 < sigma = 1/2 (fails right endpoint delta <= (q-2)A)
+q >= 3: hypothesis always implies C0 < 2q^2/(q^2-1) <= 9/4 < q^2(q-2): PASS
+q=2, d=2 exhaustive: 193/256 admissible subsets, ALL satisfy Korollar 0; min C0 (u=0) = 2
+q=4, d=2 (non-prime GF(4)): 3 admissible sets PASS (u=0,d=6,k=5; u=3,d=9; u=3,d=5,N0=6)
+q=3, d=3: 2 admissible sets PASS (u=0,d=9,k=6; u=3,d=4,N0=10)
+
+=== G3: Satz Z2 and Folgerung Z2' rational bounds and small test ===
+Global inf of Z2(2) coeff at (C=1, q=256): 60491/131072 = 0.46150970 (>= 0.46 >= 0.4)
+Global inf of Z2(3) coeff at (C=1, q=256): 1974874275/4294967296 = 0.45981125 (>= 0.45)
+Z2 (2)-(4) rational grid checks (incl. non-integer C): PASS
+Folgerung Z2' threshold comparisons: PASS (0.4 > 1/16, 0.45 > 1/2400)
+q=3 explicit (L)-blocking set (N=57, d=30): 81 Z2 overlays PASS (6 not line-simple, as documented)
+Sample overlay q=3 (i0=0,j0=1,a0=2,b0=2,s=0): added=1, skipped=2, u_L=2, d_L=2, X_L=0, omega_L=27, line_simple=False
+
+ALL CHECKS PASSED
