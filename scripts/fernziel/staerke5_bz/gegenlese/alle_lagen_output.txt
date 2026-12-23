@@ -1,0 +1,29 @@
+Gegenlese STAERKE5-BZ, Zusatz: alle Lagen der nicht desarguesschen Ebenen der Ordnung 9 einzeln (ohne bahnen.py).
+Kennzeile: M_6 M_7 M_8 | F_2 G | H Psi min(Phi) max(Phi) | Paar min max, Zahl >= 24 | Punkt min max, Zahl >= 216 | Fahne min max, Zahl >= 48
+Ebene hall9: 4095 Lagen, 4 verschiedene Kennzeilen
+     90 Lagen | 527040 43200 1080 | 87264 84672 | 1296 0 0 1728 | 0 16, 0 | 120 120, 0 | 24 27, 0 | Bericht (Summe der Bahnlaengen): 90  gleich
+    405 Lagen | 527616 50112 192 | 85920 81600 | 912 384 768 768 | 0 48, 4 | 18 48, 0 | 0 12, 0 | Bericht (Summe der Bahnlaengen): 405  gleich
+   3240 Lagen | 528336 55008 384 | 86640 80160 | 1056 240 912 912 | 0 48, 3 | 24 80, 0 | 3 32, 0 | Bericht (Summe der Bahnlaengen): 3240  gleich
+    360 Lagen | 528336 59184 432 | 86832 80352 | 864 432 1296 1296 | 0 48, 63 | 0 432, 1 | 0 96, 9 | Bericht (Summe der Bahnlaengen): 360  gleich
+Ebene hall9d: 4095 Lagen, 4 verschiedene Kennzeilen
+   3240 Lagen | 528144 55152 384 | 86640 80736 | 1056 240 912 912 | 0 24, 6 | 0 48, 0 | 0 48, 1 | Bericht (Summe der Bahnlaengen): 3240  gleich
+    810 Lagen | 528576 52032 408 | 86496 79296 | 912 384 768 1344 | 0 24, 4 | 45 48, 0 | 6 24, 0 | Bericht (Summe der Bahnlaengen): 810  gleich
+      5 Lagen | 528768 36288 0 | 85536 77760 | 1296 0 0 0 | 0 0, 0 | 0 0, 0 | 0 0, 0 | Bericht (Summe der Bahnlaengen): 5  gleich
+     40 Lagen | 528768 67392 0 | 85536 77760 | 1296 0 0 0 | 0 0, 0 | 0 0, 0 | 0 0, 0 | Bericht (Summe der Bahnlaengen): 40  gleich
+Ebene hughes9: 4095 Lagen, 6 verschiedene Kennzeilen
+    117 Lagen | 528048 52704 0 | 85680 80064 | 864 288 576 576 | 0 0, 0 | 0 0, 0 | 0 0, 0 | Bericht (Summe der Bahnlaengen): 117  gleich
+     78 Lagen | 528120 52488 324 | 86184 80352 | 1512 216 432 432 | 0 12, 0 | 36 36, 0 | 0 24, 0 | Bericht (Summe der Bahnlaengen): 78  gleich
+   2808 Lagen | 528408 52866 192 | 86232 79536 | 1128 168 600 600 | 0 10, 0 | 12 36, 0 | 0 17, 0 | Bericht (Summe der Bahnlaengen): 2808  gleich
+    312 Lagen | 528444 52920 270 | 86292 79488 | 972 108 540 756 | 0 6, 0 | 24 42, 0 | 0 14, 0 | Bericht (Summe der Bahnlaengen): 312  gleich
+    702 Lagen | 528480 50832 84 | 86208 79296 | 1104 192 576 672 | 0 15, 0 | 4 15, 0 | 0 5, 0 | Bericht (Summe der Bahnlaengen): 702  gleich
+     78 Lagen | 529200 54000 0 | 86832 77760 | 1728 216 648 648 | 0 0, 0 | 0 0, 0 | 0 0, 0 | Bericht (Summe der Bahnlaengen): 78  gleich
+
+  Lagen insgesamt; mit M_6 > M_6(PG); mit M_7 > M_7(PG); mit M_8 >= M_8(PG)                Ist (12285, 78, 12190, 0)      Soll (12285, 78, 12190, 0)      gleich
+  Lagen mit einem Paar >= 24; einer Fahne >= 48; einem Punkt >= 216                        Ist (8055, 3600, 360)          Soll (8055, 3600, 360)          gleich
+  Lagen, in denen alle Boegen durch einen sichtbaren Punkt gehen (N > 0); Lagen ohne Bogen Ist (360, 240)                 Soll (360, 240)                 gleich
+  Lagen mit einem Paar ohne Bogen (alle)                                                   Ist 12285                      Soll 12285                      gleich
+  Hall(9): groesstes M_8, groesster Wert je Paar, Fahne, Punkt; groesstes M_7              Ist (1080, 48, 96, 432, 59184) Soll (1080, 48, 96, 432, 59184) gleich
+  dual:    groesstes M_8, groesster Wert je Paar, Fahne, Punkt; groesstes M_7              Ist (408, 24, 48, 48, 67392)   Soll (408, 24, 48, 48, 67392)   gleich
+  Hughes:  groesstes M_8, groesster Wert je Paar, Fahne, Punkt; groesstes M_7              Ist (324, 15, 24, 42, 54000)   Soll (324, 15, 24, 42, 54000)   gleich
+
+Abweichungen insgesamt: 0

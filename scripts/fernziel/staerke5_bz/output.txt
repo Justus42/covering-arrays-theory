@@ -1,0 +1,127 @@
+== Lemma T: Rang ueber GF(2) ==
+Lemma T (c): Rang ueber GF(2).  Ebene: Inzidenzmatrix (Soll q^2+q fuer ungerades q); Lage: Geraden nicht durch V
+          gegen Punkte ungleich V (Soll q^2, also T(K) eindeutig fuer jede Transversale K).
+  pg9      q=9  Rang Ebene 90 (Soll 90)  Rang Lage 81 (q^2 = 81)
+  hall9    q=9  Rang Ebene 90 (Soll 90)  Rang Lage 81 (q^2 = 81)
+  hall9d   q=9  Rang Ebene 90 (Soll 90)  Rang Lage 81 (q^2 = 81)
+  hughes9  q=9  Rang Ebene 90 (Soll 90)  Rang Lage 81 (q^2 = 81)
+  pg8      q=8  Rang Ebene 28 (Soll -)  Rang Lage 27 (q^2 = 64)
+Lemma T (c): Fehler 0
+== Lemma P: gerade Ordnung ==
+Lemma P: Boegen der Form in PG(2,q), q gerade.  Regulaere Hyperovale durch V: q^2 (q-1) (q+2) (q >= 8).
+    q | N_Form | q^2(q-1)(q+2) | 3 q^2 (q-1) | 2 q^2 (q-1) | Paare: min max, mit >= 3(q-1), alle | 3(q-1)
+    4 |     48 |           288 |         144 |          96 | 3 3, 0, 48 | 9
+    8 |   4480 |          4480 |        1344 |         896 | 70 70, 1344, 1344 | 21
+   16 | >= 69120 verschiedene Boegen der Form aus 18 Familien y = a + b x + c g(x) (alle als Bogen geprueft, Soll 69120) | 3 q^2 (q-1) = 11520
+Lemma P: Fehler 0
+== Lemma G: Teilboegen ==
+Lemma G: M_m = Zahl der Teilboegen der Form mit m Punkten.  M_1..M_5 universell,
+         6 M_6 = U(q) + 2 F2 - 2 G,  F2 = F2u(q) + H - 2 Psi + PhiA + PhiB.
+PG(2,q), eine Lage (alle Lagen gleichwertig):
+    q |         M_4 |          M_5 |          M_6 |       F2        G |     H   Psi  PhiA  PhiB | q^2(q-1)^2/4 | M_1..M_5 | M_6    | F2
+    5 |         200 |            0 |            0 |      600        0 |   100     0     0     0 |          100 | gleich   | -      | gleich
+    7 |       17640 |        12348 |          588 |    12348     5292 |   441     0     0     0 |          441 | gleich   | gleich | gleich
+    8 |       78400 |       122304 |        31360 |    37632    28224 |     0   784  2352  2352 |            - | gleich   | gleich | gleich
+    9 |      272160 |       762048 |       528768 |    85536    77760 |  1296     0     0     0 |         1296 | gleich   | gleich | gleich
+   11 |     2032800 |     13111560 |     30951800 |   363000   508200 |  3025     0     0     0 |         3025 | gleich   | gleich | gleich
+   13 |    10038600 |    117250848 |    612812928 |  1155960  2190240 |  6084     0     0     0 |         6084 | gleich   | gleich | gleich
+Ordnung 9, je Lagenbahn ein Vertreter (Bahnen aus staerke5_ohne_e/bahnen.py); PG(2,9): M_6 = 528768, M_7 = 46656, M_8 = 1296:
+  Ebene    Lage (V A B)  Bahn |    M_6    M_7   M_8 |    F2     G |    H  Psi PhiA PhiB | M_6-M_6(PG) | M_1..M_5 | M_6    | F2
+  pg9        0   0   1  4095 | 528768  46656  1296 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hall9      0   0   1    81 | 527616  50112   192 | 85920 81600 |  912  384  768  768 |  -1152 | gleich   | gleich | gleich
+  hall9      0   0   2  1296 | 528336  55008   384 | 86640 80160 | 1056  240  912  912 |   -432 | gleich   | gleich | gleich
+  hall9      0   2   3   324 | 527616  50112   192 | 85920 81600 |  912  384  768  768 |  -1152 | gleich   | gleich | gleich
+  hall9      0   2   4   648 | 528336  55008   384 | 86640 80160 | 1056  240  912  912 |   -432 | gleich   | gleich | gleich
+  hall9      0   2   5  1296 | 528336  55008   384 | 86640 80160 | 1056  240  912  912 |   -432 | gleich   | gleich | gleich
+  hall9     81   0  82    72 | 528336  59184   432 | 86832 80352 |  864  432 1296 1296 |   -432 | gleich   | gleich | gleich
+  hall9     81   0  90    18 | 527040  43200  1080 | 87264 84672 | 1296    0 1728    0 |  -1728 | gleich   | gleich | gleich
+  hall9     82   2  12   288 | 528336  59184   432 | 86832 80352 |  864  432 1296 1296 |   -432 | gleich   | gleich | gleich
+  hall9     82   2  90    72 | 527040  43200  1080 | 87264 84672 | 1296    0 1728    0 |  -1728 | gleich   | gleich | gleich
+  hall9d     0   0   1   648 | 528144  55152   384 | 86640 80736 | 1056  240  912  912 |   -624 | gleich   | gleich | gleich
+  hall9d     0   0  81   162 | 528576  52032   408 | 86496 79296 |  912  384  768 1344 |   -192 | gleich   | gleich | gleich
+  hall9d     2   0  10  2592 | 528144  55152   384 | 86640 80736 | 1056  240  912  912 |   -624 | gleich   | gleich | gleich
+  hall9d     2   0  82   648 | 528576  52032   408 | 86496 79296 |  912  384  768 1344 |   -192 | gleich   | gleich | gleich
+  hall9d    90  81  82    16 | 528768  67392     0 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hall9d    90  81  90     1 | 528768  36288     0 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hall9d    90  82  83     4 | 528768  36288     0 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hall9d    90  82  84     8 | 528768  67392     0 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hall9d    90  82  85    16 | 528768  67392     0 | 85536 77760 | 1296    0    0    0 |      0 | gleich   | gleich | gleich
+  hughes9    0   0   1    78 | 528120  52488   324 | 86184 80352 | 1512  216  432  432 |   -648 | gleich   | gleich | gleich
+  hughes9    0   0   4   312 | 528444  52920   270 | 86292 79488 |  972  108  540  756 |   -324 | gleich   | gleich | gleich
+  hughes9    0   4   5    78 | 529200  54000     0 | 86832 77760 | 1728  216  648  648 |    432 | gleich   | gleich | gleich
+  hughes9    0   4   7    39 | 528048  52704     0 | 85680 80064 |  864  288  576  576 |   -720 | gleich   | gleich | gleich
+  hughes9    0   4   8    78 | 528048  52704     0 | 85680 80064 |  864  288  576  576 |   -720 | gleich   | gleich | gleich
+  hughes9    4   0  37   702 | 528480  50832    84 | 86208 79296 | 1104  192  672  576 |   -288 | gleich   | gleich | gleich
+  hughes9    4  37  38  2808 | 528408  52866   192 | 86232 79536 | 1128  168  600  600 |   -360 | gleich   | gleich | gleich
+  nicht desarguessche Lagen (von 12285) mit M_6 > M_6(PG): 78; mit M_7 > M_7(PG): 12190; mit M_8 >= M_8(PG): 0
+Lemma G: Fehler 0
+== Paare, Punkte, Fahnen, Beruehrbueschel ==
+Paare, Punkte, Fahnen und Beruehrbueschel je Lage.  Eine Lokalform verlangt je Paar >= 3(q-1) Boegen, je sichtbarem
+Punkt >= 3q(q-1), je Fahne (u, t) >= 6(q-1) Boegen mit Tangente t in u und 6 Beruehrbueschel (Lemma B).
+  Ebene    Lage (V A B)  Bahn | Boegen | Paare: min max, mit >= 3(q-1), alle | Punkte: min max, mit >= 3q(q-1), alle | Fahnen: min max, mit >= 6(q-1), alle | Fahnen mit 0,1,..,8,9+ Beruehrbuescheln
+  pg7        0   0   1   1596 |    588 | 12  12,    0,   735 |  84  84,   0,  42 | 24  24,    0,  294 | 0 0 0 0 0 0 294 0 0 0
+  pg9        0   0   1   4095 |   1296 | 16  16,    0,  2268 | 144 144,   0,  72 | 32  32,    0,  648 | 0 0 0 0 0 0 648 0 0 0
+  pg11       0   0   1   8778 |   2420 | 20  20,    0,  5445 | 220 220,   0, 110 | 40  40,    0, 1210 | 0 0 0 0 0 0 1210 0 0 0
+  pg13       0   0   1  16653 |   4056 | 24  24,    0, 11154 | 312 312,   0, 156 | 48  48,    0, 2028 | 0 0 0 0 0 0 2028 0 0 0
+  hall9      0   0   1     81 |    192 |  0  48,    4,  2268 |  18  48,   0,  72 |  0  12,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9      0   0   2   1296 |    384 |  0  48,    3,  2268 |  24  80,   0,  72 |  3  32,    0,  648 | 646 0 0 2 0 0 0 0 0 0
+  hall9      0   2   3    324 |    192 |  0  48,    4,  2268 |  18  48,   0,  72 |  0  12,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9      0   2   4    648 |    384 |  0  48,    3,  2268 |  24  80,   0,  72 |  3  32,    0,  648 | 646 0 0 2 0 0 0 0 0 0
+  hall9      0   2   5   1296 |    384 |  0  48,    3,  2268 |  24  80,   0,  72 |  3  32,    0,  648 | 646 0 0 2 0 0 0 0 0 0
+  hall9     81   0  82     72 |    432 |  0  48,   63,  2268 |   0 432,   1,  72 |  0  96,    9,  648 | 639 0 0 0 0 0 0 0 0 9
+  hall9     81   0  90     18 |   1080 |  0  16,    0,  2268 | 120 120,   0,  72 | 24  27,    0,  648 | 576 0 0 72 0 0 0 0 0 0
+  hall9     82   2  12    288 |    432 |  0  48,   63,  2268 |   0 432,   1,  72 |  0  96,    9,  648 | 639 0 0 0 0 0 0 0 0 9
+  hall9     82   2  90     72 |   1080 |  0  16,    0,  2268 | 120 120,   0,  72 | 24  27,    0,  648 | 576 0 0 72 0 0 0 0 0 0
+  hall9d     0   0   1    648 |    384 |  0  24,    6,  2268 |   0  48,   0,  72 |  0  48,    1,  648 | 647 0 0 0 0 0 0 0 0 1
+  hall9d     0   0  81    162 |    408 |  0  24,    4,  2268 |  45  48,   0,  72 |  6  24,    0,  648 | 640 0 0 8 0 0 0 0 0 0
+  hall9d     2   0  10   2592 |    384 |  0  24,    6,  2268 |   0  48,   0,  72 |  0  48,    1,  648 | 647 0 0 0 0 0 0 0 0 1
+  hall9d     2   0  82    648 |    408 |  0  24,    4,  2268 |  45  48,   0,  72 |  6  24,    0,  648 | 640 0 0 8 0 0 0 0 0 0
+  hall9d    90  81  82     16 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9d    90  81  90      1 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9d    90  82  83      4 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9d    90  82  84      8 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hall9d    90  82  85     16 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    0   0   1     78 |    324 |  0  12,    0,  2268 |  36  36,   0,  72 |  0  24,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    0   0   4    312 |    270 |  0   6,    0,  2268 |  24  42,   0,  72 |  0  14,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    0   4   5     78 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    0   4   7     39 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    0   4   8     78 |      0 |  0   0,    0,  2268 |   0   0,   0,  72 |  0   0,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    4   0  37    702 |     84 |  0  15,    0,  2268 |   4  15,   0,  72 |  0   5,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  hughes9    4  37  38   2808 |    192 |  0  10,    0,  2268 |  12  36,   0,  72 |  0  17,    0,  648 | 648 0 0 0 0 0 0 0 0 0
+  nicht desarguessche Lagen der Ordnung 9 (von 12285) mit einem Paar mit >= 24 Boegen: 8055; mit einer Fahne mit >= 48: 3600; mit einem Punkt mit >= 216: 360
+Fahnen: Fehler 0
+== Netze, Familien, Lokalformen ==
+Netze, Familien und Lokalformen (L3) je Lage.  Netz: q^2 Boegen der Form, paarweise hoechstens ein gemeinsamer
+sichtbarer Punkt.  Familie: q-1 Netze, Boegen verschiedener Netze hoechstens zwei gemeinsame Punkte.
+Lokalform: drei Familien, ueber Kreuz hoechstens drei gemeinsame Punkte.
+  Ebene    Lage (V A B) | Boegen (3q^2(q-1)) | Paare min (3(q-1)) | tau nach "genau" 0,1,2,3,4,5+ | Netze | Netzgrade | Familien | vertraegliche Familienpaare | Lokalformen
+  pg7        0   0   1 |   588 (  882) |  12 (18) | 0 0 5880 0 0 0 |    12 | [5] |   2 |   1 |   0
+  pg8        0   0   1 |  4480 ( 1344) |  70 (21) | 0 0 0 0 15680 0 |  5950 | [0, 6] |  10 |   1 |   0
+           PG(2,8): 4480 Boegen aus 10 Familien y = a + b x + c g(x) (g = x^2, x^4, 1/(x+x0)), 70 reine Netze; Netze in Familien: 70, Netze ohne vertraegliches Netz (Grad 0): 5880; Suchknoten der Netzaufzaehlung: 738478
+  pg9        0   0   1 |  1296 ( 1944) |  16 (24) | 0 0 36288 0 0 0 |    16 | [7] |   2 |   1 |   0
+  hall9      0   0   1 |   192 ( 1944) |   0 (24) | 28032 8064 192 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9      0   0   2 |   384 ( 1944) |   0 (24) | 20208 14160 1776 144 0 0 |     0 | [] |   0 |   0 |   0
+  hall9      0   2   3 |   192 ( 1944) |   0 (24) | 28032 8064 192 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9      0   2   4 |   384 ( 1944) |   0 (24) | 20208 14160 1776 144 0 0 |     0 | [] |   0 |   0 |   0
+  hall9      0   2   5 |   384 ( 1944) |   0 (24) | 20208 14160 1776 144 0 0 |     0 | [] |   0 |   0 |   0
+  hall9     81   0  82 |   432 ( 1944) |   0 (24) | 23688 11088 1080 432 0 0 |     0 | [] |   0 |   0 |   0
+  hall9     81   0  90 |  1080 ( 1944) |   0 (24) | 4608 25920 3456 2304 0 0 |     0 | [] |   0 |   0 |   0
+  hall9     82   2  12 |   432 ( 1944) |   0 (24) | 23688 11088 1080 432 0 0 |     0 | [] |   0 |   0 |   0
+  hall9     82   2  90 |  1080 ( 1944) |   0 (24) | 4608 25920 3456 2304 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d     0   0   1 |   384 ( 1944) |   0 (24) | 19776 14784 1536 192 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d     0   0  81 |   408 ( 1944) |   0 (24) | 18816 16320 960 192 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d     2   0  10 |   384 ( 1944) |   0 (24) | 19776 14784 1536 192 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d     2   0  82 |   408 ( 1944) |   0 (24) | 18816 16320 960 192 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d    90  81  82 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d    90  81  90 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d    90  82  83 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d    90  82  84 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hall9d    90  82  85 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    0   0   1 |   324 ( 1944) |   0 (24) | 24084 10800 1404 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    0   0   4 |   270 ( 1944) |   0 (24) | 24012 11070 1188 18 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    0   4   5 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    0   4   7 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    0   4   8 |     0 ( 1944) |   0 (24) | 36288 0 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    4   0  37 |    84 ( 1944) |   0 (24) | 32688 3600 0 0 0 0 |     0 | [] |   0 |   0 |   0
+  hughes9    4  37  38 |   192 ( 1944) |   0 (24) | 27135 8436 699 18 0 0 |     0 | [] |   0 |   0 |   0
+Lokal: Fehler 0

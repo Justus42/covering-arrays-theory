@@ -3270,3 +3270,26 @@ Lieferung: [`STAERKE5_OHNE_E_FABLE.md`](STAERKE5_OHNE_E_FABLE.md), `scripts/fern
   - Stichproben Hughes(25), Fastkörper-Ebene 25, Halbkörper-Ebene 27 (je mit Dualer): in jeder Lagenbahn ≥ 92 % der Tripel ohne Bogen, Mittel unter 0,09 je Tripel (verlangt 3). Schätzung, keine Vollaufzählung.
 - **Negativbefund (§7):** Was in allen gerechneten Ebenen fehlt, ist die **Anzahl** der Bögen. Für unbekannte Ebenen gibt es dafür kein Werkzeug; für q = 11, 13 gibt es kein Testobjekt.
 - **Einordnung:** Der nächste sinnvolle Angriff ist eine Zählschranke (BZ) für Bögen der Form in einer beliebigen Ebene ungerader Ordnung. Das ist eine reine Ebenenaussage, die (D3) und damit den Code-Ausschluss liefern würde.
+
+## Nachtrag 225 – Fremdgegenlese G1–G3 (Gemini 4 Helium, Antigravity, PR #707), 23.12.2026
+
+Lieferung: [`GEGENLESE_G1_G3_HELIUM.md`](GEGENLESE_G1_G3_HELIUM.md), Prüfer `scripts/fernziel/gegenlese_helium_g1_g3/`. Gegenlese aus anderer Modellfamilie (Google) für drei Claude-Aussagen. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 1 s, bytegleich.
+- **G1 (Satz L und Reduktion (D3) ⇒ kein Code, Nachtrag 224): trägt.** Drei kleine Darstellungshinweise, trivial reparierbar. → **Nr. 364 (B).**
+- **G2 (Korollar 0, Nachtrag 221): trägt** für alle q ≥ 3, für KV-L (C₁ = 7C₀) sogar q = 2; Randfall q = 2 im Schritt S₀ ≥ σA, Rundung c₀(101) = 0,241257…; schon c₀(5) = 5/38 liegt über 0,131525 (Nr. 130). → **Nr. 365 (B).**
+- **G3 (Satz Z2 und Folgerung Z2′, Nachtrag 223): trägt.** Ein Darstellungshinweis (gleichzeitiges π = π_s im Bau). → **Nr. 366 (B).**
+- **Teil 2 (Vermutungen):** (1) Schon eine **einzelne Schicht** aus Bögen der Form ist ein schärferes Hindernis als (BZ3); in Ordnung 9 gibt es keine. (2) Jenseits C₀ = 1/4 müsste man den Anteil der Formen mit m(f) = 1 spektral vom Rest trennen. (3) Ob sich Überlast mit O(Q) Zeilen nach Ξ umbuchen lässt, ließe sich an mehreren fast schweren Flächen testen.
+
+## Nachtrag 226 – Stärke 5, Zählschranke (BZ) (Fable, PR #708), 23.12.2026
+
+Lieferung: [`STAERKE5_BZ_FABLE.md`](STAERKE5_BZ_FABLE.md), `scripts/fernziel/staerke5_bz/` mit eigenfamiliärer Gegenprüfung unter `gegenlese/`; Zeile STAERKE5 in `docs/ANSAETZE.md` aktualisiert. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` 59 s, bytegleich; `gegenlese/run.sh` 25 s, inhaltlich gleich (die Abweichungen sind nur Zeitstempel, die bei mir aus stderr mitliefen).
+- **Ergebnis:** (BZ), (BZ3) und (PU3) sind weder bewiesen noch widerlegt. Negativbefund mit Strukturaussagen, Handbeweise Belegart C.
+  - **Lemma P (Paritätsschranke):** Für gerades q ≥ 8 sind alle drei Aussagen in PG(2,q) falsch. Ein Beweis muss also die Ungeradheit von q benutzen; reine Spektral- und Inzidenzargumente scheiden aus.
+  - **Lemma T, D, G:** Die Qvist-Parität gibt keine Bedingung; Teilbogenzahlen sind bis 5 Punkte universell, ab 6 Punkten hängen sie von Viereckszahlen der Lage ab.
+  - **Keine lokale Schranke:** Hall(9) hat Paare, Fahnen und Punkte mit doppelt so vielen Bögen wie verlangt.
+  - **Satz 8:** PG(2,8) erfüllt alle Zählstufen und trägt trotzdem keine Lokalform (5950 Netze, 10 Familien, nur ein verträgliches Familienpaar). → **Nr. 367 (B-r).**
+  - **Lemma B:** neue Zählstufe an Fahnen (je Fahne mindestens 6(q−1) berührende Bögen).
+- **Einordnung:** Reine Zählungen reichen nicht; das zeigt Satz 8 exakt. Das Hindernis liegt in der **Schichtstruktur** (Netze aus Bögen der Form), nicht in der Anzahl. Das deckt sich mit Heliums Teil 2, Punkt 1. Nächster Angriff: die Existenz einer einzelnen Schicht außerhalb von PG(2,q).
