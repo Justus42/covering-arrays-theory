@@ -3306,3 +3306,14 @@ Lieferung: [`STAERKE5_SCHICHT_FABLE.md`](STAERKE5_SCHICHT_FABLE.md), `scripts/fe
   - **Schichtenkarte:** In Ordnung 9, Hughes(25), den Fastkörper-Ebenen 25 und Hall(25) gibt es keine Schicht; in der Halbkörper-Ebene 27 genau in 27 von 286 146 Lagen, je zwei. In PG(2,q), q ≤ 27 ungerade, ist jede Schicht eine Elationsbahn.
 - **Belegart:** Handbeweise C, nur eigenfamiliär gegengelesen; die nach der Gegenlese umgeschriebene Fassung ist nicht erneut gegengelesen.
 - **Einordnung:** Der Weg „einzelne Schicht ⇒ desarguesch“ ist geschlossen. Der Code ist ohne (E) weder ausgeschlossen noch näher gerückt. Was bleibt, ist die volle Lokalform (drei Familien mit je q−1 Schichten und der Schnittbedingung). Kandidaten, an denen man sie rechnen könnte, sind jetzt bekannt: Halbkörper-Ebenen, besonders q = 27 (nur 27 Lagen mit Schichten, je zwei: dort fehlt die dritte Familie) und die Coulter–Matthews-Ebene der Ordnung 81.
+
+## Nachtrag 228 – Daszkos gekoppelte Überschusszählung, Transfer auf Lemma Z (Dot), 23.12.2026
+
+Lieferung (Upload): [`R3_TQ_DASZKO_TRANSFER_DOT.md`](R3_TQ_DASZKO_TRANSFER_DOT.md); Prüfer aus dem Anhang unverändert nach `scripts/fernziel/daszko_transfer_dot/` übernommen (`check.py`, `run_all.sh`, `output.txt`, `SHA256SUMS`). Anlass: P. Daszko, „Breaking the v² + v/√2 Barrier“, Zenodo 25576515 (23.12.2026), Stärke 2, in ca-tools übernommen (#370, #372). Kurzabnahme.
+
+- **Reproduziert:** Der Prüfer läuft in unter 1 s und gibt genau die Ausgabe aus dem Bericht.
+- **Ergebnis (Dot, ungeprüft außerhalb der Stufen):** Daszkos Kriterium und seine allgemeine Familie tragen in ihrem Bereich (Stärke 2; 89/89 Zertifikate mit seinem Python-Prüfer nachgerechnet, kein Lean-Lauf). Für Lemma Z liefert es nichts:
+  - In den Viererschnitten (Stärke 2 auf vier Spalten) greifen seine Zertifikate nicht (sie brauchen k ≥ 16); da OA(q²;2,4,q) existiert, kann der Mechanismus dort keinen positiven Überschuss erzwingen.
+  - Global auf 3-Flächen übertragen: Wegen der Geradeneinfachheit haben die losen Grade nur die Werte 1 oder q; Cauchy–Schwarz wird zur exakten Identität UW − V² = AB_l(q−1)², der Zeilen-Floor mit Gesamtpool bleibt null.
+  - Lokaler Kontrollzeuge CA(q² + 6(q−1); 2, 4, q) mit sechs vollen 2-Flächen an einem Punkt; für Primzahlen q ≥ 11 erzwingt das Restpool-Argument dort nichts.
+- **Einordnung:** Kein neuer Angriff auf Lemma Z. Ein Hebel bräuchte eine Kopplung zwischen verschiedenen Schnitten oder Ankerschichten; das ist die bekannte Hauptschwierigkeit (vgl. Nr. 366). Belegart C, Autor OpenAI; eine Fremdgegenlese lohnt nur, falls der Strang wieder aufgenommen wird.
