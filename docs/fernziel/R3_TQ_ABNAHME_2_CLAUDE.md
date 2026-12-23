@@ -3159,3 +3159,32 @@ Lieferung: [`LEMMA_Z_NELSON_FABLE.md`](LEMMA_Z_NELSON_FABLE.md), `scripts/fernzi
   - **Allgemein** fehlt die ganzzahlige symmetrische Matrix, auf der Nelsons Schritte 2 bis 4 arbeiten. Die Fasermittelung erfüllt seine Identität nur bis auf einen Defekt K ⪰ 0 (N3) und verliert die Ganzzahligkeit (N4).
   - Nelsons Fenster liegt in dualen Einheiten bei d ≤ L·q^{2/3}·Q, weit über dem von Lemma Z (d ≤ C·Q). Die Schwierigkeit von Lemma Z ist also eine andere als die, die Nelson gelöst hat.
 - **Einordnung:** Der Weg ist sauber geschlossen. Nebenbefund: Die Netzrückzüge sind eine Klasse, für die Lemma Z bewiesen ist. Offen bleiben Arrays ohne duales Netz.
+
+## Nachtrag 216 – Fremdgegenlese Sternkriterium (Opus, PR #693), 23.12.2026
+
+Lieferung: [`STAERKE5_2SAT_GEGENLESE_OPUS.md`](STAERKE5_2SAT_GEGENLESE_OPUS.md), Prüfer `scripts/fernziel/staerke5_2sat/gegenlese_opus/` (ohne Kenntnis von Sols `check.py` geschrieben). Gegenlese aus anderer Modellfamilie als der Autor (Sol/OpenAI → Opus/Anthropic). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 6,7 s, bytegleich zu `output.txt`.
+- **Urteil Opus:** §§1–5 von [`STAERKE5_2SAT_ASTRA.md`](STAERKE5_2SAT_ASTRA.md) tragen, keine ergebnisändernde Lücke.
+  - Jede Paartabelle F(P,U) ist leer oder einelementig; der Test über den Oval-Ergänzungspunkt von B_P(d) ist exakt (Formel = direkte FL-Tabelle an allen geordneten Paaren für q = 5, 7; 482 544 Feinprüfungen).
+  - Sternkriterium und Rekonstruktion vollständig bewiesen; Rekonstruktion = ω bis auf Umbenennung (q = 5, 7 alle Sterne, q = 11 zwei).
+  - §4: drei Bögen je nicht kollinearem Tripel in **jedem** Index-1-OA(q⁵;5,q+2,q) (K3: ohne q ≥ 15); desarguessch genau zwei (vollständige Aufzählung q = 5, 7, 11). Untergrenze für leere Tabellen richtig, aber nur ≈ 0,2 % der Tabellen.
+  - §5 (RS-Modell, q = 5, 7, 11, 13) trägt; K4: Gleichheit der Dreispaltenmarginalen gilt in jedem Code.
+  - K2: Das 2-SAT-Problem aus Nr. 359 ist entartet und schon durch Einheitspropagation entschieden.
+- **Neu eingetragen: Nr. 360 (B).**
+- **Teil 2 (Vermutung):** Der Code verbietet leere Tabellen in einem Dreierschnitt nicht, er erzwingt sie (S5 + Sternkriterium). Ausschließen lassen sich höchstens Zeugentypen. Hindernisse: fehlende Starrheit von Ovalen außerhalb von PG(2,q) (Typ ⊥) und die Kopplung im Viererschnitt (Typ κ_U). Prüfbarer nächster Schritt: in der Hall-Ebene der Ordnung 25 die Bögen durch {V} ∪ τ zählen.
+- **Einordnung:** Der unbedingte Code-Ausschluss (E) bleibt offen; der Weg über „Code verbietet leere Tabellen“ ist damit praktisch geschlossen, der Angriff muss an den Zeugentypen ansetzen.
+
+## Nachtrag 217 – Fremdgegenlese Z-T Rang 8 und Ausreißer (Opus, PR #694), 23.12.2026
+
+Lieferung: [`R3_TQ_ZT_GEGENLESE_OPUS.md`](R3_TQ_ZT_GEGENLESE_OPUS.md), Prüfer `scripts/fernziel/zt_gegenlese_opus/` (vier Skripte, numpy). Gegenlese von [`R3_TQ_ZT_RANG8_CODEX.md`](R3_TQ_ZT_RANG8_CODEX.md) und [`R3_TQ_ZT_AUSREISSER_CODEX.md`](R3_TQ_ZT_AUSREISSER_CODEX.md) (Astra, bisher C). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 15,9 s, bytegleich zu `output.txt`; Hash `fd4deee9…3fad` wie angegeben.
+- **Urteil Opus:** kein tragender Fehler.
+  - Satz (1) (δ ≤ LR ⇒ #{m ≤ 4L} > 16Lq⁵, jedes d ≥ 6) trägt; jeder Schritt von Hand nachgerechnet. P1 (dualer Schlussschritt: Fälle „Schnitt null“ und U_v = A_i fehlen, beide harmlos, maschinell geprüft über F₂⁶, F₂⁷, F₃⁶) und P2 (Formulierung in (3)) sind Darstellungslücken.
+  - **Rang 7:** δ > q^{3+1/300} ohne Zusatzbedingung. **Rang 8:** unter der Punktbedingung (z. B. Momentkurve; viertes Moment exakt bestätigt über F₅, F₇, F₁₁).
+  - Exponent: bindend ist ε < 1/260, 1/300 hat Reserve. **Mit den Konstanten des Texts schließt die Kette erst ab log₂ q > 6225** (P3). Für endliche q folgt nichts, wie schon bei Z7 (Nr. 96).
+  - **Ausreißerfassung** δ ≤ CR ⇒ u ≫ R/θ trägt, Konstante nach Überschlag ≲ 2⁻⁵⁰C⁻¹⁴, weit unter den 7C aus KV-L; nur Spalten auf Höhe eins (P5, vermutlich direkt reparierbar). Qualitative Ergänzung zu Nr. 128–130, kein Schritt zu KV-L.
+- **Neu eingetragen: Nr. 361 (B)**, mit P1–P7 als Präzisierungen; Zeile Z-T (Nr. 57) ergänzt.
+- **Teil 2 (Vermutungen):** V1: Das Verlustschema mit festem Endpunkt c hat eine harte Decke bei u ≈ A/(4q); Ausweg vermutlich Mittelung über beide Endpunkte plus ein Streuungslemma (Weg zu KV-L, periodisch-linear). V2: Voller Rang ist „beliebiges T in linearer Hülle“; dort fehlt eine Energieaussage über kleine Klassen, keine Zählaussage. V3: In nichtlinearen Hüllen bricht zuerst die Schnittkappe R/q.
+- **Einordnung:** Z-T ist im periodisch-linearen Fall jetzt bis Rang 7 mit Potenzgewinn und in Rang 8 bedingt belegt. Für Lemma Z selbst fehlen weiter voller Rang und nichtlineare Hüllen; V1 ist der konkreteste nächste Auftrag.
