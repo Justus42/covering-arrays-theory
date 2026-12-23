@@ -1,0 +1,7 @@
+con-leche: 2 declarations hoisted ahead of the pinned Nat operations they ground: Nat.mul._f, Nat.mul
+con-leche: stats: phases: parse 0.6s (index 0.0s), check 386.0s
+con-leche: stats: check pool: 386.017s wall, 2 workers, 12509 records, busy 771.697s (99.9%); tail 0.325s after the last start, 2 busy then, 0.324s worker-time in it (49.7%)
+con-leche: stats: slowest checks: 13.997s theorem _private.MdsQ9.Cert.K5.I3.0.MdsQ9.Cert.K5.L3.hsyn0._proof_1_1 (#12182); 13.756s theorem _private.MdsQ9.Cert.K5.I3.0.MdsQ9.Cert.K5.L3.hsyn2._proof_1_1 (#12186); 13.419s theorem _private.MdsQ9.Cert.K5.I3.0.MdsQ9.Cert.K5.L3.hsyn1._proof_1_1 (#12184); 12.866s theorem _private.MdsQ9.Cert.K5.I3.0.MdsQ9.Cert.K5.L3.hsyn3._proof_1_1 (#12188); 12.802s theorem _private.MdsQ9.Cert.K5.I3.0.MdsQ9.Cert.K5.L3.hsyn4._proof_1_1 (#12190)
+con-leche: stats: peak RSS 3.52 GiB
+con-leche: accepted 12509 declarations (--verified)
+TIMED exit=0 wall_s=386.7 user_s=746.1 sys_s=26.1 maxrss_MiB=3605
