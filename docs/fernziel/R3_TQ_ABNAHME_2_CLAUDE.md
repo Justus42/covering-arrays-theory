@@ -3188,3 +3188,15 @@ Lieferung: [`R3_TQ_ZT_GEGENLESE_OPUS.md`](R3_TQ_ZT_GEGENLESE_OPUS.md), Prüfer `
 - **Neu eingetragen: Nr. 361 (B)**, mit P1–P7 als Präzisierungen; Zeile Z-T (Nr. 57) ergänzt.
 - **Teil 2 (Vermutungen):** V1: Das Verlustschema mit festem Endpunkt c hat eine harte Decke bei u ≈ A/(4q); Ausweg vermutlich Mittelung über beide Endpunkte plus ein Streuungslemma (Weg zu KV-L, periodisch-linear). V2: Voller Rang ist „beliebiges T in linearer Hülle“; dort fehlt eine Energieaussage über kleine Klassen, keine Zählaussage. V3: In nichtlinearen Hüllen bricht zuerst die Schnittkappe R/q.
 - **Einordnung:** Z-T ist im periodisch-linearen Fall jetzt bis Rang 7 mit Potenzgewinn und in Rang 8 bedingt belegt. Für Lemma Z selbst fehlen weiter voller Rang und nichtlineare Hüllen; V1 ist der konkreteste nächste Auftrag.
+
+## Nachtrag 218 – Lemma Z über Stabilität zu Netzrückzügen (Fable, PR #696), 23.12.2026
+
+Lieferung: [`LEMMA_Z_STABILITAET_FABLE.md`](LEMMA_Z_STABILITAET_FABLE.md), `scripts/fernziel/lemma_z_stabilitaet/`, Zeile `TQ-STABILITAET` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` vergleicht selbst und meldet „bytegleich“ (3,3 s).
+- **Ergebnis:** begründeter Negativbefund mit neuer Strukturaussage, Belegart C (Lemmata an 581 Paaren aus Array und Ankerpaar exakt nachgerechnet, kein Array im Fenster). Lemma Z bleibt offen.
+  - **N9 (Flächenschranke):** Unter (L) schließen sich eine gleichmäßige Lage der Ankerschichten (kleines K) und schwere alte Flächen aus.
+  - **N10 (Dichotomie):** Für d ≤ CQ, q ≥ 64C² und jedes Ankerpaar mit (L) gilt: Schichtvarianz 𝒱 ≥ qB/48, also Spur K ≥ Streuung/(48(1+C)), oder mindestens B/16 des Viererschnitt-Überschusses liegt in Schnitten mit Überschuss über q²/(32C²).
+  - **Antwort auf die Frage:** Stabilität in der Form Spur K = o(Streuung) gilt im ersten Zweig für kein Fensterarray. Die Ausreißerfassung von N6/N7 (N11) ist richtig, aber dort gleichwertig zur Leere des Fensters.
+  - **Offen:** Zweig (b), schwere Viererschnitte. Dort liegen der L₄-Zeuge (Nr. 314) und die bekannten Netzrückzüge.
+- **Einordnung:** Der Weg „Stabilität zu Netzrückzügen“ ist in dieser Form geschlossen. Was bleibt, ist eine Strukturaussage: Ein Fensterarray ist entweder weit von jeder Netzstruktur entfernt, oder sein Überschuss sitzt in wenigen schweren Viererschnitten. Nächster Hebel nach Fable (Teil 2, Punkt 1): Zweig (b) über die Nahpaarmasse aus Nr. 306 mit kleiner Konstante, D₁/q + D₂/q² ≤ B/(600C²).
