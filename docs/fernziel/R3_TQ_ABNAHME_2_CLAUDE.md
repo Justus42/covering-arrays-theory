@@ -3200,3 +3200,12 @@ Lieferung: [`LEMMA_Z_STABILITAET_FABLE.md`](LEMMA_Z_STABILITAET_FABLE.md), `scri
   - **Antwort auf die Frage:** Stabilität in der Form Spur K = o(Streuung) gilt im ersten Zweig für kein Fensterarray. Die Ausreißerfassung von N6/N7 (N11) ist richtig, aber dort gleichwertig zur Leere des Fensters.
   - **Offen:** Zweig (b), schwere Viererschnitte. Dort liegen der L₄-Zeuge (Nr. 314) und die bekannten Netzrückzüge.
 - **Einordnung:** Der Weg „Stabilität zu Netzrückzügen“ ist in dieser Form geschlossen. Was bleibt, ist eine Strukturaussage: Ein Fensterarray ist entweder weit von jeder Netzstruktur entfernt, oder sein Überschuss sitzt in wenigen schweren Viererschnitten. Nächster Hebel nach Fable (Teil 2, Punkt 1): Zweig (b) über die Nahpaarmasse aus Nr. 306 mit kleiner Konstante, D₁/q + D₂/q² ≤ B/(600C²).
+
+## Nachtrag 219 – Satz K registriert; Lean MDS q = 9 Stufe 5b-1 (Opus, PR #698), 23.12.2026
+
+**Satz K (Nr. 357):** registriert als [PALOMAR-2026-12-23-000114 v1](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000114&version=1). Eingereicht aus combinatorics-lean, Projekt `laguerre-arcs`, Commit `41d8fac`. Mechanische Prüfung am 23.12. bestanden (Lauf 51271191609), automatisierte Review (gpt-6.2-sol) ohne Befund, registriert 09:03 UTC. Die Palomar-Warteschlange von combinatorics-lean ist wieder frei. Beschluss Justus: vorerst nichts Weiteres einreichen, erst weiterforschen.
+
+**Stufe 5b-1 (PR #698, Lean-Teil combinatorics-lean #22):** Kurzabnahme des Exporter-Teils.
+- **Reproduziert:** `export.py k7a` erzeugt `out/k7a.json` mit SHA-256 `5bd666d5…60d5`, wie im Bericht angegeben. Bei `k7b` braucht schon das zweite Segment rund 20 min; den Lauf habe ich abgebrochen. `k7b` und `k7n` sind daher nicht reproduziert. Das trägt nicht: Die Zertifikate prüft der Lean-Kernel, die CI von #22 ist grün (Lauf 51275631254).
+- **Stand:** In Lean bewiesen ist `no_code_eleven_t7_of_H7`, also t = 7 unter der Hypothese H7 (Klassifikation der (7, 9³, 5)-Codes, K7.1). Satz K deckt t = 7 bei Länge 11 nicht ab (n ≤ q + t − 3 = 13), der Strang bleibt also sinnvoll.
+- **Entscheidungsfragen (HANDOVER):** Freigabe von Stufe 5b-2 und die Umstellung von K7.2 auf Literal-Längen. Mein Vorschlag: beides mit der Neuplanung von mds-q9 entscheiden. Bis dahin bleiben #18 und #22 geparkt.
