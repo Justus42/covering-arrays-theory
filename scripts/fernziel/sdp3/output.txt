@@ -1,0 +1,193 @@
+# SDP3 Gesamtlauf 2026-12-23T21:59:25Z
+# python 3.13.18 numpy 2.5.3 scipy 1.18.1 cvxpy 1.10.0 clarabel 0.11.1 scs 3.4.0
+# CPU: Intel(R) Xeon(R) Processor @ 2.10GHz, 4 Threads
+
+## test_blocks.py
+  (q,n)=(2,3) M   Bloecke  2  dim 9/9  Spuren True  Spektrum True
+  (q,n)=(2,3) M1  Bloecke  2  dim 8/8  Spuren True  Spektrum True
+  (q,n)=(2,3) M2  Bloecke  2  dim 9/9  Spuren True  Spektrum True
+  (q,n)=(2,3) MF  Bloecke  3  dim 9/9  Spuren True  Spektrum True
+  (q,n)=(2,4) M   Bloecke  3  dim 17/17  Spuren True  Spektrum True
+  (q,n)=(2,4) M1  Bloecke  3  dim 16/16  Spuren True  Spektrum True
+  (q,n)=(2,4) M2  Bloecke  3  dim 17/17  Spuren True  Spektrum True
+  (q,n)=(2,4) MF  Bloecke  6  dim 17/17  Spuren True  Spektrum True
+  (q,n)=(2,5) M   Bloecke  3  dim 33/33  Spuren True  Spektrum True
+  (q,n)=(2,5) M1  Bloecke  3  dim 32/32  Spuren True  Spektrum True
+  (q,n)=(2,5) M2  Bloecke  3  dim 33/33  Spuren True  Spektrum True
+  (q,n)=(2,5) MF  Bloecke  6  dim 33/33  Spuren True  Spektrum True
+  (q,n)=(3,3) M   Bloecke  6  dim 28/28  Spuren True  Spektrum True
+  (q,n)=(3,3) M1  Bloecke  6  dim 27/27  Spuren True  Spektrum True
+  (q,n)=(3,3) M2  Bloecke  6  dim 28/28  Spuren True  Spektrum True
+  (q,n)=(3,3) MF  Bloecke  6  dim 28/28  Spuren True  Spektrum True
+  (q,n)=(3,4) M   Bloecke  9  dim 82/82  Spuren True  Spektrum True
+  (q,n)=(3,4) M1  Bloecke  9  dim 81/81  Spuren True  Spektrum True
+  (q,n)=(3,4) M2  Bloecke  9  dim 82/82  Spuren True  Spektrum True
+  (q,n)=(3,4) MF  Bloecke 12  dim 82/82  Spuren True  Spektrum True
+  (q,n)=(3,5) M   Bloecke 12  dim 244/244  Spuren True  Spektrum True
+  (q,n)=(3,5) M1  Bloecke 12  dim 243/243  Spuren True  Spektrum True
+  (q,n)=(3,5) M2  Bloecke 12  dim 244/244  Spuren True  Spektrum True
+  (q,n)=(3,5) MF  Bloecke 18  dim 244/244  Spuren True  Spektrum True
+  (q,n)=(4,3) M   Bloecke  6  dim 65/65  Spuren True  Spektrum True
+  (q,n)=(4,3) M1  Bloecke  6  dim 64/64  Spuren True  Spektrum True
+  (q,n)=(4,3) M2  Bloecke  6  dim 65/65  Spuren True  Spektrum True
+  (q,n)=(4,3) MF  Bloecke  6  dim 65/65  Spuren True  Spektrum True
+  (q,n)=(4,4) M   Bloecke  9  dim 257/257  Spuren True  Spektrum True
+  (q,n)=(4,4) M1  Bloecke  9  dim 256/256  Spuren True  Spektrum True
+  (q,n)=(4,4) M2  Bloecke  9  dim 257/257  Spuren True  Spektrum True
+  (q,n)=(4,4) MF  Bloecke 12  dim 257/257  Spuren True  Spektrum True
+  (q,n)=(5,3) M   Bloecke  6  dim 126/126  Spuren True  Spektrum True
+  (q,n)=(5,3) M1  Bloecke  6  dim 125/125  Spuren True  Spektrum True
+  (q,n)=(5,3) M2  Bloecke  6  dim 126/126  Spuren True  Spektrum True
+  (q,n)=(5,3) MF  Bloecke  6  dim 126/126  Spuren True  Spektrum True
+test_blocks: OK
+
+## test_valid.py
+  (q,n)=(2,4) Seed 1: Array N=5, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=4: verletzt 59 ((1-x),(1-x)(1-x),(1-x)x,MF,x,x(1-x),xx)
+  (q,n)=(2,4) Seed 2: Array N=6, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=5: verletzt 27 ((1-x)(1-x),(1-x)x,MF,x(1-x),xx)
+     Negativkontrolle N=q^(n-2)-1=3: verletzt 109 -> OK
+     Info: Zufallsmenge N=6 (ueberdeckt: False): verletzt 4
+  (q,n)=(2,5) Seed 1: Array N=13, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=10: verletzt 20 ((1-x)(1-x),(1-x)x,MF,x(1-x),xx)
+     Negativkontrolle N=q^(n-2)-1=7: verletzt 260 -> OK
+     Info: Zufallsmenge N=13 (ueberdeckt: False): verletzt 1
+  (q,n)=(3,4) Seed 1: Array N=14, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=13: verletzt 1 (MF)
+     Negativkontrolle N=q^(n-2)-1=8: verletzt 204 -> OK
+     Info: Zufallsmenge N=14 (ueberdeckt: False): verletzt 1
+  (q,n)=(3,5) Seed 1: Array N=51, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=48: verletzt 0 ()
+     Negativkontrolle N=q^(n-2)-1=26: verletzt 456 -> OK
+     Info: Zufallsmenge N=51 (ueberdeckt: False): verletzt 1
+  (q,n)=(4,4) Seed 1: Array N=25, verletzt 0, Ziele True -> OK
+     Info: Flaeche geleert, N=24: verletzt 1 (MF)
+     Negativkontrolle N=q^(n-2)-1=15: verletzt 202 -> OK
+     Info: Zufallsmenge N=25 (ueberdeckt: False): verletzt 1
+test_valid: OK
+
+## run_all.py
+
+== CA(N; 2, 4, 2)  (q=2, n=4)  bekannt: 5 (exakt)
+   3pt-Groesse: 11 Bahnvariablen, 15 PSD-Bloecke (max 6), 122 lineare Bedingungen, Aufbau 0.0 s
+   2pt lin    numerisch 4.2667 -> 5   zertifiziert N >= 5   [optimal, 0.03 s]
+   2pt sq     numerisch 4.3523 -> 5   zertifiziert N >= 5   [optimal, 0.01 s]
+   3pt lin    numerisch 5.0000 -> 5   zertifiziert N >= 5   [optimal, 0.06 s]
+   3pt sq     numerisch 5.0000 -> 5   zertifiziert N >= 5   [optimal, 0.06 s]
+   3pt cube   numerisch 5.0000 -> 5   zertifiziert N >= 5   [optimal, 0.05 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 5  -> zertifiziert N >= 5  (0 Zertifikate, 0.1 s)
+
+== CA(N; 3, 5, 2)  (q=2, n=5)  bekannt: 10 (exakt)
+   3pt-Groesse: 16 Bahnvariablen, 15 PSD-Bloecke (max 7), 218 lineare Bedingungen, Aufbau 0.0 s
+   2pt lin    numerisch 8.6154 -> 9   zertifiziert N >= 9   [optimal, 0.02 s]
+   2pt sq     numerisch 8.6705 -> 9   zertifiziert N >= 9   [optimal, 0.02 s]
+   3pt lin    numerisch 10.0000 -> 10   zertifiziert N >= 10   [optimal, 0.08 s]
+   3pt sq     numerisch 10.0000 -> 10   zertifiziert N >= 10   [optimal, 0.07 s]
+   3pt cube   numerisch 10.0000 -> 10   zertifiziert N >= 10   [optimal, 0.07 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 10  -> zertifiziert N >= 10  (0 Zertifikate, 0.1 s)
+
+== CA(N; 4, 6, 2)  (q=2, n=6)  bekannt: 21 (exakt)
+   3pt-Groesse: 23 Bahnvariablen, 21 PSD-Bloecke (max 8), 359 lineare Bedingungen, Aufbau 0.0 s
+   2pt lin    numerisch 17.2973 -> 18   zertifiziert N >= 18   [optimal, 0.03 s]
+   2pt sq     numerisch 17.4389 -> 18   zertifiziert N >= 18   [optimal, 0.02 s]
+   3pt lin    numerisch 20.9143 -> 21   zertifiziert N >= 21   [optimal, 0.12 s]
+   3pt sq     numerisch 20.9784 -> 21   zertifiziert N >= 21   [optimal, 0.12 s]
+   3pt cube   numerisch 20.9934 -> 21   zertifiziert N >= 21   [optimal, 0.12 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 21  -> zertifiziert N >= 21  (0 Zertifikate, 0.1 s)
+
+== CA(N; 5, 7, 2)  (q=2, n=7)  bekannt: 42 (exakt)
+   3pt-Groesse: 31 Bahnvariablen, 21 PSD-Bloecke (max 9), 546 lineare Bedingungen, Aufbau 0.1 s
+   2pt lin    numerisch 34.7859 -> 35   zertifiziert N >= 35   [optimal, 0.03 s]
+   2pt sq     numerisch 34.8739 -> 35   zertifiziert N >= 35   [optimal, 0.03 s]
+   3pt lin    numerisch 42.0000 -> 42   zertifiziert N >= 42   [optimal, 0.18 s]
+   3pt sq     numerisch 42.0000 -> 43   zertifiziert N >= 42   [optimal_inaccurate, 0.16 s]
+   3pt cube   numerisch 42.0000 -> 42   zertifiziert N >= 42   [optimal, 0.16 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 42  -> zertifiziert N >= 42  (0 Zertifikate, 0.2 s)
+
+== CA(N; 6, 8, 2)  (q=2, n=8)  bekannt: 85 (exakt)
+   3pt-Groesse: 41 Bahnvariablen, 27 PSD-Bloecke (max 10), 792 lineare Bedingungen, Aufbau 0.1 s
+   2pt lin    numerisch 69.6889 -> 70   zertifiziert N >= 70   [optimal, 0.05 s]
+   2pt sq     numerisch 69.7902 -> 70   zertifiziert N >= 70   [optimal, 0.04 s]
+   3pt lin    numerisch 84.7031 -> 85   zertifiziert N >= 85   [optimal_inaccurate, 0.26 s]
+   3pt sq     numerisch 84.8393 -> 85   zertifiziert N >= 85   [optimal_inaccurate, 0.24 s]
+   3pt cube   numerisch 84.8663 -> 85   zertifiziert N >= 85   [optimal_inaccurate, 0.27 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 85  -> zertifiziert N >= 85  (0 Zertifikate, 0.3 s)
+
+== CA(N; 7, 9, 2)  (q=2, n=9)  bekannt: 170 (exakt)
+   3pt-Groesse: 53 Bahnvariablen, 27 PSD-Bloecke (max 11), 1100 lineare Bedingungen, Aufbau 0.2 s
+   2pt lin    numerisch 139.6364 -> 140   zertifiziert N >= 140   [optimal_inaccurate, 0.06 s]
+   2pt sq     numerisch 139.8928 -> 140   zertifiziert N >= 140   [optimal_inaccurate, 0.04 s]
+   3pt lin    numerisch 169.8791 -> 170   zertifiziert N >= 170   [optimal_inaccurate, 0.35 s]
+   3pt sq     numerisch 169.9991 -> 170   zertifiziert N >= 170   [optimal, 0.29 s]
+   3pt cube   numerisch 170.0000 -> 170   zertifiziert N >= 170   [optimal_inaccurate, 0.25 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 170  -> zertifiziert N >= 170  (0 Zertifikate, 0.3 s)
+
+== CA(N; 3, 5, 3)  (q=3, n=5)  bekannt: 33 (exakt)
+   3pt-Groesse: 41 Bahnvariablen, 54 PSD-Bloecke (max 7), 471 lineare Bedingungen, Aufbau 0.0 s
+   2pt lin    numerisch 27.7714 -> 28   zertifiziert N >= 28   [optimal, 0.03 s]
+   2pt sq     numerisch 27.8250 -> 28   zertifiziert N >= 28   [optimal, 0.04 s]
+   3pt lin    numerisch 30.2219 -> 31   zertifiziert N >= 31   [optimal, 0.17 s]
+   3pt sq     numerisch 30.7361 -> 31   zertifiziert N >= 31   [optimal, 0.16 s]
+   3pt cube   numerisch 30.8991 -> 31   zertifiziert N >= 31   [optimal, 0.19 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 32  -> zertifiziert N >= 32  (1 Zertifikate, 0.5 s)
+          Farkas-Zertifikat bei N=31 schliesst alle N in [27, 31] aus
+
+== CA(N; 4, 6, 4)  (q=4, n=6)  bekannt: 294 (Untergrenze Nr. 277)
+   3pt-Groesse: 64 Bahnvariablen, 75 PSD-Bloecke (max 8), 850 lineare Bedingungen, Aufbau 0.2 s
+   2pt lin    numerisch 259.8985 -> 260   zertifiziert N >= 260   [optimal, 0.07 s]
+   2pt sq     numerisch 260.0371 -> 261   zertifiziert N >= 261   [optimal_inaccurate, 0.07 s]
+   3pt lin    numerisch 273.7182 -> 274   zertifiziert N >= 274   [optimal_inaccurate, 0.45 s]
+   3pt sq     numerisch 276.7133 -> 277   zertifiziert N >= 277   [optimal, 0.44 s]
+   3pt cube   numerisch 277.2861 -> 278   zertifiziert N >= 278   [optimal, 0.43 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 278  -> zertifiziert N >= 278  (0 Zertifikate, 0.4 s)
+
+== CA(N; 5, 7, 5)  (q=5, n=7)  bekannt: 3459 (Untergrenze Nr. 278)
+   3pt-Groesse: 95 Bahnvariablen, 96 PSD-Bloecke (max 9), 1420 lineare Bedingungen, Aufbau 0.4 s
+   2pt lin    numerisch 3153.0269 -> 3154   zertifiziert N >= 3154   [optimal, 0.10 s]
+   2pt sq     numerisch 3153.8105 -> 3154   zertifiziert N >= 3154   [optimal_inaccurate, 0.10 s]
+   3pt lin    numerisch 3258.7381 -> 3259   zertifiziert N >= 3259   [optimal, 0.79 s]
+   3pt sq     numerisch 3275.7656 -> 3276   zertifiziert N >= 3276   [optimal, 0.75 s]
+   3pt cube   numerisch 3280.8037 -> 3281   zertifiziert N >= 3281   [optimal_inaccurate, 0.79 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 3284  -> zertifiziert N >= 3284  (1 Zertifikate, 3.2 s)
+          Farkas-Zertifikat bei N=3283 schliesst alle N in [3125, 3283] aus
+
+== CA(N; 6, 8, 6)  (q=6, n=8)  bekannt: 50191 (Untergrenze Nr. 279)
+   3pt-Groesse: 136 Bahnvariablen, 123 PSD-Bloecke (max 10), 2240 lineare Bedingungen, Aufbau 0.8 s
+   2pt lin    numerisch 46922.0099 -> 46923   zertifiziert N >= 46922   [optimal_inaccurate, 0.15 s]
+   2pt sq     numerisch 46927.4243 -> 46928   zertifiziert N >= 46928   [optimal_inaccurate, 0.13 s]
+   3pt lin    numerisch 47965.7168 -> 47966   zertifiziert N >= 47949   [optimal_inaccurate, 2.73 s]
+   3pt sq     numerisch 48051.4993 -> 48052   zertifiziert N >= 48051   [optimal_inaccurate, 2.46 s]
+   3pt cube   numerisch 48092.1824 -> 48093   zertifiziert N >= 48092   [optimal_inaccurate, 2.39 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 48113  -> zertifiziert N >= 48113  (1 Zertifikate, 21.7 s)
+          Farkas-Zertifikat bei N=48112 schliesst alle N in [46656, 48112] aus
+
+== CA(N; 7, 9, 7)  (q=7, n=9)  bekannt: -
+   3pt-Groesse: 189 Bahnvariablen, 150 PSD-Bloecke (max 11), 3372 lineare Bedingungen, Aufbau 1.5 s
+   2pt lin    numerisch 826706.4437 -> 826707   zertifiziert N >= 826707   [optimal_inaccurate, 0.20 s]
+   2pt sq     numerisch 826756.0269 -> 826757   zertifiziert N >= 826756   [optimal_inaccurate, 0.18 s]
+   3pt lin    numerisch 839443.4631 -> 839444   zertifiziert N >= 831843   [optimal_inaccurate, 12.88 s]
+   3pt sq     solver_error
+   3pt cube   numerisch 840344.6985 -> 840345   zertifiziert N >= 838358   [optimal_inaccurate, 7.65 s]
+   3pt fixN   kleinstes nicht ausgeschlossenes N: 840345  -> zertifiziert N >= 838358  (1 Zertifikate, 7.8 s)
+          Farkas-Zertifikat bei N=840344 schliesst NICHTS aus
+
+== Gegenprobe mit SCS (nur numerisch, Wuerfelziel)
+   q=3 n=5  SCS optimal  Wert^(1/3) = 30.8991  (0.2 s)
+   q=4 n=6  SCS optimal  Wert^(1/3) = 277.2773  (0.9 s)
+   q=5 n=7  SCS optimal  Wert^(1/3) = 3280.5930  (13.2 s)
+
+Gesamtzeit 95.1 s
+
+## pruefe_zertifikat.py (loeserfrei, exakt)
+  cert_q3_n5_cube_31.json                  cube   schliesst N in [27, 30] aus: OK
+  cert_q3_n5_farkas_31.json                farkas schliesst N in [27, 31] aus: OK
+  cert_q4_n6_cube_278.json                 cube   schliesst N in [256, 277] aus: OK
+  cert_q5_n7_cube_3281.json                cube   schliesst N in [3125, 3280] aus: OK
+  cert_q5_n7_farkas_3283.json              farkas schliesst N in [3125, 3283] aus: OK
+  cert_q6_n8_cube_48092.json               cube   schliesst N in [46656, 48091] aus: OK
+  cert_q6_n8_farkas_48112.json             farkas schliesst N in [46656, 48112] aus: OK
+  => CA(N; 3, 5, 3): exakt zertifiziert N >= 32
+  => CA(N; 4, 6, 4): exakt zertifiziert N >= 278
+  => CA(N; 5, 7, 5): exakt zertifiziert N >= 3284
+  => CA(N; 6, 8, 6): exakt zertifiziert N >= 48113
+pruefe_zertifikat: OK
