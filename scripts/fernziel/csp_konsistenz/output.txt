@@ -1,0 +1,249 @@
+== 1. Grundwahrheit q = 4 (klassen.py)
+q=4: lateinische Wuerfel der Ordnung 4 (OA(64;3,4,4) mit Spaltenordnung): 55296
+q=4: reduzierte Wuerfel: 64
+q=4: Paratopieklassen: 5  (|S4 wr S4| = 7962624)
+Klasse | Bahnlaenge | |Aut| | reduzierte Wuerfel | Profil je Richtung (Werte 0..3) | V/C gesamt
+  1 |    864 |  9216 |  1 | VVVV VVVV VVVV VVVV | 16V 0C
+  2 |  20736 |   384 | 24 | CCVV CCVV CCVV VVCC | 8V 8C
+  3 |  15552 |   512 | 18 | VVVV VVVV CCCC CCCC | 8V 8C
+  4 |   2592 |  3072 |  3 | CCCC CCCC CCCC CCCC | 0V 16C
+  5 |  15552 |   512 | 18 | CCCC CCCC CCCC CCCC | 0V 16C
+Klasse 1: Abstandsverteilung je Kreis (Abstand 0..4) = (1, 0, 18, 24, 21)
+Klasse 1: |Aut| direkt = 9216 (2 Erzeuger); Konfliktgraph 64 Ecken, 576 Kanten, 18-regulaer; echte 4-Faerbungen = 48, Exaktueberdeckungen = 48, je als OA(64;3,5,4) geprueft -> ERGAENZBAR
+Klasse 2: Abstandsverteilung je Kreis (Abstand 0..4) = (1, 0, 18, 24, 21)
+Klasse 2: |Aut| direkt = 384 (4 Erzeuger); Konfliktgraph 64 Ecken, 576 Kanten, 18-regulaer; echte 4-Faerbungen = 0, Exaktueberdeckungen = 0, je als OA(64;3,5,4) geprueft -> NICHT ergaenzbar
+Klasse 3: Abstandsverteilung je Kreis (Abstand 0..4) = (1, 0, 18, 24, 21)
+Klasse 3: |Aut| direkt = 512 (4 Erzeuger); Konfliktgraph 64 Ecken, 576 Kanten, 18-regulaer; echte 4-Faerbungen = 0, Exaktueberdeckungen = 0, je als OA(64;3,5,4) geprueft -> NICHT ergaenzbar
+Klasse 4: Abstandsverteilung je Kreis (Abstand 0..4) = (1, 0, 18, 24, 21)
+Klasse 4: |Aut| direkt = 3072 (4 Erzeuger); Konfliktgraph 64 Ecken, 576 Kanten, 18-regulaer; echte 4-Faerbungen = 0, Exaktueberdeckungen = 0, je als OA(64;3,5,4) geprueft -> NICHT ergaenzbar
+Klasse 5: Abstandsverteilung je Kreis (Abstand 0..4) = (1, 0, 18, 24, 21)
+Klasse 5: |Aut| direkt = 512 (3 Erzeuger); Konfliktgraph 64 Ecken, 576 Kanten, 18-regulaer; echte 4-Faerbungen = 0, Exaktueberdeckungen = 0, je als OA(64;3,5,4) geprueft -> NICHT ergaenzbar
+Netz C (Lateinquadrat Z4): Latin-Quadrat-Graph 16 Ecken, 72 Kanten, |Aut(Graph)| = 192, echte 4-Faerbungen = 0
+Netz V (Lateinquadrat Z2^2): Latin-Quadrat-Graph 16 Ecken, 72 Kanten, |Aut(Graph)| = 1152, echte 4-Faerbungen = 48
+== Kontrollen ungerader Ordnung, Instanzen (kontrollen.py)
+q=3: F_3^3, 27 Kreise, 81 Kanten, Gruppe der Ordnung 1296 (4 Erzeuger), echte 3-Faerbungen = 24 -> ergaenzbar
+q=3: lokales Netz (Spalte 0, Wert 0): 9 Kreise, 18 Kanten, Stabilisator der Ordnung 72, echte 3-Faerbungen = 12
+q=5: Reed-Solomon, Grad <= 2, 125 Kreise, 2500 Kanten, Gruppe der Ordnung 10000 (6 Erzeuger), echte 5-Faerbungen = 120 -> ergaenzbar
+q=5: lokales Netz (Spalte 0, Wert 0): 25 Kreise, 200 Kanten, Stabilisator der Ordnung 400, echte 5-Faerbungen = 240
+== 2. Gegenprobe der Implementierung (gegenprobe.py: woertliches Primalsystem gegen konsistenz)
+Gegenprobe: alle Faelle gleich
+== 3. Volle Instanzen (64 Kreise, Fin 4), Stufe k = 2 und 3, p in {2, 3}
+$ konsistenz inst/q4_k1_voll.txt 2
+  ERGEBNIS inst/q4_k1_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 30209 [|T|=0:1 |T|=1:256 |T|=2:29952], 0.0 s
+$ konsistenz inst/q4_k2_voll.txt 2
+  ERGEBNIS inst/q4_k2_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 30209 [|T|=0:1 |T|=1:256 |T|=2:29952], 0.0 s
+$ konsistenz inst/q4_k3_voll.txt 2
+  ERGEBNIS inst/q4_k3_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 30209 [|T|=0:1 |T|=1:256 |T|=2:29952], 0.0 s
+$ konsistenz inst/q4_k4_voll.txt 2
+  ERGEBNIS inst/q4_k4_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 30209 [|T|=0:1 |T|=1:256 |T|=2:29952], 0.0 s
+$ konsistenz inst/q4_k5_voll.txt 2
+  ERGEBNIS inst/q4_k5_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 30209 [|T|=0:1 |T|=1:256 |T|=2:29952], 0.0 s
+$ konsistenz inst/q4_k1_voll.txt 3
+  Instanz inst/q4_k1_voll.txt: n=64 d=4 Kanten=576 Erzeuger=2 | Stufe k=3, Primzahlen 2 3 | Mengen=43745 (Bahnvertreter 25), Monome=1143265, Teilloesungen=2159873 von 2699009
+    Runde 1 p=2: Erzeuger 536832, Rang 395128 (Quotient 748137), Eintraege 5865924, Stufenform 0.5 s; getestet 1021 (Vertreter), streichbar 228 [|T|=0:0 |T|=1:0 |T|=2:12 |T|=3:216], 0.5 s
+    Runde 1 p=3: Erzeuger 536832, Rang 395128 (Quotient 748137), Eintraege 5868158, Stufenform 0.9 s; getestet 1021 (Vertreter), streichbar 24 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:24], 0.9 s
+    Runde 1: gestrichen 240000 (Bahnen ausgerollt); nur p=2: 226176; nur p=3: 0; mehrere: 13824
+    Runde 2 p=2: Erzeuger 776832, Rang 527392 (Quotient 615873), Eintraege 6419932, Stufenform 1.6 s; getestet 793 (Vertreter), streichbar 164 [|T|=0:0 |T|=1:0 |T|=2:4 |T|=3:160], 1.7 s
+    Runde 2 p=3: Erzeuger 776832, Rang 527392 (Quotient 615873), Eintraege 6421918, Stufenform 2.4 s; getestet 793 (Vertreter), streichbar 164 [|T|=0:0 |T|=1:0 |T|=2:4 |T|=3:160], 2.5 s
+    Runde 2: gestrichen 430080 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 0; mehrere: 430080
+    Runde 3 p=2: Erzeuger 1206912, Rang 813856 (Quotient 329409), Eintraege 9553177, Stufenform 3.6 s; getestet 629 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 3.6 s
+    Runde 3 p=3: Erzeuger 1206912, Rang 813856 (Quotient 329409), Eintraege 9557747, Stufenform 4.8 s; getestet 629 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 4.9 s
+  ERGEBNIS inst/q4_k1_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 3 Runden; uebrig 1489793 [|T|=0:1 |T|=1:256 |T|=2:26496 |T|=3:1463040], 4.9 s
+$ konsistenz inst/q4_k2_voll.txt 3
+  Instanz inst/q4_k2_voll.txt: n=64 d=4 Kanten=576 Erzeuger=4 | Stufe k=3, Primzahlen 2 3 | Mengen=43745 (Bahnvertreter 212), Monome=1143265, Teilloesungen=2159873 von 2699009
+    Runde 1 p=2: Erzeuger 536832, Rang 395132 (Quotient 748133), Eintraege 5865990, Stufenform 0.5 s; getestet 9593 (Vertreter), streichbar 5424 [|T|=0:0 |T|=1:0 |T|=2:144 |T|=3:5280], 0.8 s
+    Runde 1 p=3: Erzeuger 536832, Rang 395132 (Quotient 748133), Eintraege 5868264, Stufenform 1.2 s; getestet 9593 (Vertreter), streichbar 540 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:540], 1.3 s
+    Runde 1: gestrichen 1075584 (Bahnen ausgerollt); nur p=2: 1015680; nur p=3: 0; mehrere: 59904
+    Runde 2 p=2: Erzeuger 1612416, Rang 837089 (Quotient 306176), Eintraege 7131625, Stufenform 2.5 s; getestet 4169 (Vertreter), streichbar 4169 [|T|=0:1 |T|=1:12 |T|=2:176 |T|=3:3980], 2.8 s
+    Runde 2 p=3: Erzeuger 1612416, Rang 837089 (Quotient 306176), Eintraege 7132061, Stufenform 3.9 s; getestet 4169 (Vertreter), streichbar 4169 [|T|=0:1 |T|=1:12 |T|=2:176 |T|=3:3980], 4.0 s
+    Runde 2: gestrichen 1084289 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 0; mehrere: 1084289
+  ERGEBNIS inst/q4_k2_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 4.2 s
+$ konsistenz inst/q4_k3_voll.txt 3
+  Instanz inst/q4_k3_voll.txt: n=64 d=4 Kanten=576 Erzeuger=4 | Stufe k=3, Primzahlen 2 3 | Mengen=43745 (Bahnvertreter 136), Monome=1143265, Teilloesungen=2159873 von 2699009
+    Runde 1 p=2: Erzeuger 536832, Rang 395130 (Quotient 748135), Eintraege 5865906, Stufenform 0.5 s; getestet 6141 (Vertreter), streichbar 2016 [|T|=0:0 |T|=1:0 |T|=2:48 |T|=3:1968], 0.6 s
+    Runde 1 p=3: Erzeuger 536832, Rang 395130 (Quotient 748135), Eintraege 5868132, Stufenform 1.1 s; getestet 6141 (Vertreter), streichbar 216 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:216], 1.1 s
+    Runde 1: gestrichen 541056 (Bahnen ausgerollt); nur p=2: 511872; nur p=3: 0; mehrere: 29184
+    Runde 2 p=2: Erzeuger 1077888, Rang 638945 (Quotient 504320), Eintraege 6644335, Stufenform 2.0 s; getestet 4125 (Vertreter), streichbar 4125 [|T|=0:1 |T|=1:4 |T|=2:184 |T|=3:3936], 2.5 s
+    Runde 2 p=3: Erzeuger 1077888, Rang 638945 (Quotient 504320), Eintraege 6645259, Stufenform 3.4 s; getestet 4125 (Vertreter), streichbar 4125 [|T|=0:1 |T|=1:4 |T|=2:184 |T|=3:3936], 3.6 s
+    Runde 2: gestrichen 1618817 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 0; mehrere: 1618817
+  ERGEBNIS inst/q4_k3_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 3.8 s
+$ konsistenz inst/q4_k4_voll.txt 3
+  Instanz inst/q4_k4_voll.txt: n=64 d=4 Kanten=576 Erzeuger=4 | Stufe k=3, Primzahlen 2 3 | Mengen=43745 (Bahnvertreter 43), Monome=1143265, Teilloesungen=2159873 von 2699009
+    Runde 1 p=2: Erzeuger 536832, Rang 395126 (Quotient 748139), Eintraege 5865969, Stufenform 0.5 s; getestet 1801 (Vertreter), streichbar 216 [|T|=0:0 |T|=1:0 |T|=2:12 |T|=3:204], 0.5 s
+    Runde 1 p=3: Erzeuger 536832, Rang 395126 (Quotient 748139), Eintraege 5868148, Stufenform 0.9 s; getestet 1801 (Vertreter), streichbar 24 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:24], 0.9 s
+    Runde 1: gestrichen 81792 (Bahnen ausgerollt); nur p=2: 77184; nur p=3: 0; mehrere: 4608
+    Runde 2 p=2: Erzeuger 618624, Rang 447398 (Quotient 695867), Eintraege 6107468, Stufenform 1.5 s; getestet 1585 (Vertreter), streichbar 204 [|T|=0:0 |T|=1:0 |T|=2:4 |T|=3:200], 1.5 s
+    Runde 2 p=3: Erzeuger 618624, Rang 447398 (Quotient 695867), Eintraege 6110602, Stufenform 2.1 s; getestet 1585 (Vertreter), streichbar 204 [|T|=0:0 |T|=1:0 |T|=2:4 |T|=3:200], 2.2 s
+    Runde 2: gestrichen 311808 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 0; mehrere: 311808
+    Runde 3 p=2: Erzeuger 930432, Rang 660134 (Quotient 483131), Eintraege 8567391, Stufenform 3.0 s; getestet 1381 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 3.0 s
+    Runde 3 p=3: Erzeuger 930432, Rang 660134 (Quotient 483131), Eintraege 8571378, Stufenform 3.8 s; getestet 1381 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 3.9 s
+  ERGEBNIS inst/q4_k4_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 3 Runden; uebrig 1766273 [|T|=0:1 |T|=1:256 |T|=2:28032 |T|=3:1737984], 3.9 s
+$ konsistenz inst/q4_k5_voll.txt 3
+  Instanz inst/q4_k5_voll.txt: n=64 d=4 Kanten=576 Erzeuger=3 | Stufe k=3, Primzahlen 2 3 | Mengen=43745 (Bahnvertreter 123), Monome=1143265, Teilloesungen=2159873 von 2699009
+    Runde 1 p=2: Erzeuger 536832, Rang 395132 (Quotient 748133), Eintraege 5865819, Stufenform 0.5 s; getestet 5693 (Vertreter), streichbar 3180 [|T|=0:0 |T|=1:0 |T|=2:60 |T|=3:3120], 0.8 s
+    Runde 1 p=3: Erzeuger 536832, Rang 395131 (Quotient 748134), Eintraege 5868073, Stufenform 1.2 s; getestet 5693 (Vertreter), streichbar 5693 [|T|=0:1 |T|=1:4 |T|=2:176 |T|=3:5512], 1.6 s
+    Runde 1: gestrichen 2159873 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 1084289; mehrere: 1075584
+  ERGEBNIS inst/q4_k5_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 1.8 s
+-- je Primzahl allein, k = 3
+$ konsistenz inst/q4_k2_voll.txt 3 2
+  ERGEBNIS inst/q4_k2_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 2.4 s
+$ konsistenz inst/q4_k2_voll.txt 3 3
+  ERGEBNIS inst/q4_k2_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 1.8 s
+$ konsistenz inst/q4_k3_voll.txt 3 2
+  ERGEBNIS inst/q4_k3_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 2.2 s
+$ konsistenz inst/q4_k3_voll.txt 3 3
+  ERGEBNIS inst/q4_k3_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 1.9 s
+$ konsistenz inst/q4_k4_voll.txt 3 2
+  ERGEBNIS inst/q4_k4_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 3 Runden; uebrig 1766273 [|T|=0:1 |T|=1:256 |T|=2:28032 |T|=3:1737984], 2.0 s
+$ konsistenz inst/q4_k4_voll.txt 3 3
+  ERGEBNIS inst/q4_k4_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 4 Runden; uebrig 1766273 [|T|=0:1 |T|=1:256 |T|=2:28032 |T|=3:1737984], 2.5 s
+$ konsistenz inst/q4_k5_voll.txt 3 2
+  ERGEBNIS inst/q4_k5_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 2.4 s
+$ konsistenz inst/q4_k5_voll.txt 3 3
+  ERGEBNIS inst/q4_k5_voll.txt k=3: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0], 1.3 s
+== 4. Lokal: die 16 Kreise durch einen Punkt (Netz der Ableitung)
+-- Vertreter mit Symmetrie: Netz C (Z4) und Netz V (Z2^2)
+$ konsistenz inst/netz_C.txt 2
+  ERGEBNIS inst/netz_C.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 1697 [|T|=0:1 |T|=1:64 |T|=2:1632], 0.0 s
+$ konsistenz inst/netz_V.txt 2
+  ERGEBNIS inst/netz_V.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 1697 [|T|=0:1 |T|=1:64 |T|=2:1632], 0.0 s
+$ konsistenz inst/netz_C.txt 3
+  ERGEBNIS inst/netz_C.txt k=3: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 23329 [|T|=0:1 |T|=1:64 |T|=2:1632 |T|=3:21632], 0.0 s
+$ konsistenz inst/netz_V.txt 3
+  ERGEBNIS inst/netz_V.txt k=3: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 23329 [|T|=0:1 |T|=1:64 |T|=2:1632 |T|=3:21632], 0.0 s
+$ konsistenz inst/netz_C.txt 4
+  Instanz inst/netz_C.txt: n=16 d=4 Kanten=72 Erzeuger=3 | Stufe k=4, Primzahlen 2 3 | Mengen=2517 (Bahnvertreter 34), Monome=163669, Teilloesungen=187489 von 503745
+    Runde 1 p=2: Erzeuger 301760, Rang 149404 (Quotient 14265), Eintraege 3121515, Stufenform 2.3 s; getestet 2197 (Vertreter), streichbar 2197 [|T|=0:1 |T|=1:4 |T|=2:40 |T|=3:304 |T|=4:1848], 2.4 s
+    Runde 1 p=3: Erzeuger 301760, Rang 149404 (Quotient 14265), Eintraege 3136959, Stufenform 5.1 s; getestet 2197 (Vertreter), streichbar 2184 [|T|=0:0 |T|=1:0 |T|=2:36 |T|=3:300 |T|=4:1848], 5.3 s
+    Runde 1: gestrichen 187489 (Bahnen ausgerollt); nur p=2: 385; nur p=3: 0; mehrere: 187104
+  ERGEBNIS inst/netz_C.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 5.3 s
+$ konsistenz inst/netz_V.txt 4
+  Instanz inst/netz_V.txt: n=16 d=4 Kanten=72 Erzeuger=2 | Stufe k=4, Primzahlen 2 3 | Mengen=2517 (Bahnvertreter 18), Monome=163669, Teilloesungen=187521 von 503745
+    Runde 1 p=2: Erzeuger 301728, Rang 149290 (Quotient 14379), Eintraege 3102105, Stufenform 2.3 s; getestet 1277 (Vertreter), streichbar 768 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:60 |T|=4:708], 2.3 s
+    Runde 1 p=3: Erzeuger 301728, Rang 149290 (Quotient 14379), Eintraege 3117179, Stufenform 4.8 s; getestet 1277 (Vertreter), streichbar 732 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:24 |T|=4:708], 4.9 s
+    Runde 1: gestrichen 91968 (Bahnen ausgerollt); nur p=2: 1152; nur p=3: 0; mehrere: 90816
+    Runde 2 p=2: Erzeuger 393696, Rang 163621 (Quotient 48), Eintraege 2578496, Stufenform 8.7 s; getestet 509 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 8.7 s
+    Runde 2 p=3: Erzeuger 393696, Rang 163621 (Quotient 48), Eintraege 2580777, Stufenform 13.4 s; getestet 509 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 13.4 s
+  ERGEBNIS inst/netz_V.txt k=4: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 95553 [|T|=0:1 |T|=1:64 |T|=2:1632 |T|=3:17024 |T|=4:76832], 13.5 s
+$ konsistenz inst/netz_C.txt 4 2
+  Instanz inst/netz_C.txt: n=16 d=4 Kanten=72 Erzeuger=3 | Stufe k=4, Primzahlen 2 | Mengen=2517 (Bahnvertreter 34), Monome=163669, Teilloesungen=187489 von 503745
+    Runde 1 p=2: Erzeuger 301760, Rang 149404 (Quotient 14265), Eintraege 3121515, Stufenform 2.2 s; getestet 2197 (Vertreter), streichbar 2197 [|T|=0:1 |T|=1:4 |T|=2:40 |T|=3:304 |T|=4:1848], 2.4 s
+    Runde 1: gestrichen 187489 (Bahnen ausgerollt); nur p=2: 187489; mehrere: 0
+  ERGEBNIS inst/netz_C.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 2.4 s
+$ konsistenz inst/netz_C.txt 4 3
+  Instanz inst/netz_C.txt: n=16 d=4 Kanten=72 Erzeuger=3 | Stufe k=4, Primzahlen 3 | Mengen=2517 (Bahnvertreter 34), Monome=163669, Teilloesungen=187489 von 503745
+    Runde 1 p=3: Erzeuger 301760, Rang 149404 (Quotient 14265), Eintraege 3136959, Stufenform 2.7 s; getestet 2197 (Vertreter), streichbar 2184 [|T|=0:0 |T|=1:0 |T|=2:36 |T|=3:300 |T|=4:1848], 2.8 s
+    Runde 1: gestrichen 187104 (Bahnen ausgerollt); nur p=3: 187104; mehrere: 0
+    Runde 2 p=3: Erzeuger 488864, Rang 163669 (Quotient 0), Eintraege 2452453, Stufenform 3.8 s; getestet 13 (Vertreter), streichbar 13 [|T|=0:1 |T|=1:4 |T|=2:4 |T|=3:4 |T|=4:0], 3.8 s
+    Runde 2: gestrichen 385 (Bahnen ausgerollt); nur p=3: 385; mehrere: 0
+  ERGEBNIS inst/netz_C.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 2 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 3.8 s
+-- je Klasse ein tatsaechliches C-Netz (ohne Symmetrie), k = 4
+$ konsistenz inst/q4_k2_lok_s0_w0.txt 4
+  ERGEBNIS inst/q4_k2_lok_s0_w0.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 40.7 s
+$ konsistenz inst/q4_k3_lok_s2_w0.txt 4
+  ERGEBNIS inst/q4_k3_lok_s2_w0.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 40.6 s
+$ konsistenz inst/q4_k4_lok_s0_w0.txt 4
+  ERGEBNIS inst/q4_k4_lok_s0_w0.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 41.3 s
+$ konsistenz inst/q4_k5_lok_s0_w0.txt 4
+  ERGEBNIS inst/q4_k5_lok_s0_w0.txt k=4: VERWORFEN (Z_leer gestrichen, damit alles) nach 1 Runden; uebrig 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 48.9 s
+-- Vereinigungen von Netzen bei k = 3 (lokalitaet.py; Bahnvertreter unter Aut der Klasse)
+Klasse 2, k=3, Vereinigungen von 1 Netz(en):
+   Typen C, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 8; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen V, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 8; 4-faerbbar 8 (1 Bahnvertreter gerechnet)
+Klasse 3, k=3, Vereinigungen von 1 Netz(en):
+   Typen C, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 8; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen V, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 8; 4-faerbbar 8 (1 Bahnvertreter gerechnet)
+Klasse 4, k=3, Vereinigungen von 1 Netz(en):
+   Typen C, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 16; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+Klasse 5, k=3, Vereinigungen von 1 Netz(en):
+   Typen C, gleiche Richtung, 16 Kreise: verworfen 0, nicht verworfen 16; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+Klasse 2, k=3, Vereinigungen von 2 Netz(en):
+   Typen CC, gleiche Richtung, 32 Kreise: verworfen 0, nicht verworfen 4; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen CC, verschiedene Richtungen, 28 Kreise: verworfen 0, nicht verworfen 24; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen CV, gleiche Richtung, 32 Kreise: verworfen 16, nicht verworfen 0; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen CV, verschiedene Richtungen, 28 Kreise: verworfen 48, nicht verworfen 0; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen VV, gleiche Richtung, 32 Kreise: verworfen 0, nicht verworfen 4; 4-faerbbar 4 (1 Bahnvertreter gerechnet)
+   Typen VV, verschiedene Richtungen, 28 Kreise: verworfen 0, nicht verworfen 24; 4-faerbbar 24 (1 Bahnvertreter gerechnet)
+Klasse 3, k=3, Vereinigungen von 2 Netz(en):
+   Typen CC, gleiche Richtung, 32 Kreise: verworfen 8, nicht verworfen 4; 4-faerbbar 0 (2 Bahnvertreter gerechnet)
+   Typen CC, verschiedene Richtungen, 28 Kreise: verworfen 0, nicht verworfen 16; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen CV, verschiedene Richtungen, 28 Kreise: verworfen 64, nicht verworfen 0; 4-faerbbar 0 (1 Bahnvertreter gerechnet)
+   Typen VV, gleiche Richtung, 32 Kreise: verworfen 8, nicht verworfen 4; 4-faerbbar 4 (2 Bahnvertreter gerechnet)
+   Typen VV, verschiedene Richtungen, 28 Kreise: verworfen 0, nicht verworfen 16; 4-faerbbar 16 (1 Bahnvertreter gerechnet)
+Klasse 5, k=3, Vereinigungen von 2 Netz(en):
+   Typen CC, gleiche Richtung, 32 Kreise: verworfen 24, nicht verworfen 0; 4-faerbbar 0 (2 Bahnvertreter gerechnet)
+   Typen CC, verschiedene Richtungen, 28 Kreise: verworfen 64, nicht verworfen 32; 4-faerbbar 0 (2 Bahnvertreter gerechnet)
+== Soundness: Einschraenkungen echter Loesungen ueberleben
+Soundness q4_k1_voll.txt k=3: 48 echte Loesungen, 1194881 Einschraenkungen, davon gestrichen: 0, ueberlebend gesamt 1489793 -> ok
+Soundness netz_V.txt k=4: 48 echte Loesungen, 95553 Einschraenkungen, davon gestrichen: 0, ueberlebend gesamt 95553 -> ok
+== Vergleich: klassische k-Konsistenz (ohne Tabellen mod p)
+$ konsistenz inst/q4_k1_voll.txt 3 --klassisch
+  ERGEBNIS inst/q4_k1_voll.txt k=3 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 2159873, 0.1 s
+$ konsistenz inst/q4_k2_voll.txt 3 --klassisch
+  ERGEBNIS inst/q4_k2_voll.txt k=3 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 2159873, 0.1 s
+$ konsistenz inst/q4_k3_voll.txt 3 --klassisch
+  ERGEBNIS inst/q4_k3_voll.txt k=3 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 2159873, 0.1 s
+$ konsistenz inst/q4_k4_voll.txt 3 --klassisch
+  ERGEBNIS inst/q4_k4_voll.txt k=3 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 2159873, 0.1 s
+$ konsistenz inst/q4_k5_voll.txt 3 --klassisch
+  ERGEBNIS inst/q4_k5_voll.txt k=3 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 2159873, 0.1 s
+$ konsistenz inst/q4_k1_voll.txt 4 --klassisch
+  ERGEBNIS inst/q4_k1_voll.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 105403841, 10.9 s
+$ konsistenz inst/q4_k2_voll.txt 4 --klassisch
+  ERGEBNIS inst/q4_k2_voll.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 105403201, 10.7 s
+$ konsistenz inst/q4_k3_voll.txt 4 --klassisch
+  ERGEBNIS inst/q4_k3_voll.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 105403073, 10.7 s
+$ konsistenz inst/q4_k4_voll.txt 4 --klassisch
+  ERGEBNIS inst/q4_k4_voll.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 105403329, 10.6 s
+$ konsistenz inst/q4_k5_voll.txt 4 --klassisch
+  ERGEBNIS inst/q4_k5_voll.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 105402433, 10.5 s
+$ konsistenz inst/netz_C.txt 4 --klassisch
+  ERGEBNIS inst/netz_C.txt k=4 klassisch: NICHT verworfen (Fixpunkt) nach 1 Durchlaeufen; uebrig 187489, 0.0 s
+$ konsistenz inst/netz_C.txt 5 --klassisch
+  ERGEBNIS inst/netz_C.txt k=5 klassisch: VERWORFEN nach 7 Durchlaeufen; uebrig 0, 0.4 s
+== 5. Kontrollen ungerader Ordnung (alle Fastebenen ergaenzbar)
+$ konsistenz inst/q3_voll.txt 2
+  ERGEBNIS inst/q3_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 2998 [|T|=0:1 |T|=1:81 |T|=2:2916], 0.0 s
+$ konsistenz inst/q3_voll.txt 3
+  ERGEBNIS inst/q3_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 60022 [|T|=0:1 |T|=1:81 |T|=2:2916 |T|=3:57024], 0.1 s
+$ konsistenz inst/q3_voll.txt 4
+  ERGEBNIS inst/q3_voll.txt k=4: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 442666 [|T|=0:1 |T|=1:81 |T|=2:2916 |T|=3:50220 |T|=4:389448], 33.3 s
+$ konsistenz inst/q3_lok.txt 2
+  ERGEBNIS inst/q3_lok.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 298 [|T|=0:1 |T|=1:27 |T|=2:270], 0.0 s
+$ konsistenz inst/q3_lok.txt 3
+  ERGEBNIS inst/q3_lok.txt k=3: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 1252 [|T|=0:1 |T|=1:27 |T|=2:270 |T|=3:954], 0.0 s
+$ konsistenz inst/q3_lok.txt 4
+  ERGEBNIS inst/q3_lok.txt k=4: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 2764 [|T|=0:1 |T|=1:27 |T|=2:270 |T|=3:954 |T|=4:1512], 0.1 s
+$ konsistenz inst/q3_lok.txt 5
+  ERGEBNIS inst/q3_lok.txt k=5: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 4276 [|T|=0:1 |T|=1:27 |T|=2:270 |T|=3:954 |T|=4:1512 |T|=5:1512], 1.0 s
+$ konsistenz inst/q3_lok.txt 6
+  ERGEBNIS inst/q3_lok.txt k=6: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 5284 [|T|=0:1 |T|=1:27 |T|=2:270 |T|=3:954 |T|=4:1512 |T|=5:1512 |T|=6:1008], 4.7 s
+Soundness q3_voll.txt k=4: 24 echte Loesungen, 442666 Einschraenkungen, davon gestrichen: 0, ueberlebend gesamt 442666 -> ok
+$ konsistenz inst/q5_voll.txt 2
+  ERGEBNIS inst/q5_voll.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 181876 [|T|=0:1 |T|=1:625 |T|=2:181250], 0.0 s
+$ konsistenz inst/q5_voll.txt 3
+  ERGEBNIS inst/q5_voll.txt k=3: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 32638126 [|T|=0:1 |T|=1:625 |T|=2:181250 |T|=3:32456250], 22.4 s
+$ konsistenz inst/q5_lok.txt 2
+  ERGEBNIS inst/q5_lok.txt k=2: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 6626 [|T|=0:1 |T|=1:125 |T|=2:6500], 0.0 s
+$ konsistenz inst/q5_lok.txt 3
+  ERGEBNIS inst/q5_lok.txt k=3: NICHT verworfen (Fixpunkt) nach 1 Runden; uebrig 191126 [|T|=0:1 |T|=1:125 |T|=2:6500 |T|=3:184500], 0.3 s
+== Lange Kontrollen
+$ konsistenz inst/q5_lok.txt 4
+  Instanz inst/q5_lok.txt: n=25 d=5 Kanten=200 Erzeuger=3 | Stufe k=4, Primzahlen 2 3 5 | Mengen=15276 (Bahnvertreter 57), Monome=3390501, Teilloesungen=3356376 von 8201376
+    Runde 1 p=2: Erzeuger 4741000, Rang 2791899 (Quotient 598602), Eintraege 73414625, Stufenform 53.6 s; getestet 12436 (Vertreter), streichbar 6260 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:180 |T|=4:6080], 55.6 s
+    Runde 1 p=3: Erzeuger 4741000, Rang 2791883 (Quotient 598618), Eintraege 74699907, Stufenform 126.3 s; getestet 12436 (Vertreter), streichbar 1920 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:1920], 129.9 s
+    Runde 1 p=5: Erzeuger 4741000, Rang 2791900 (Quotient 598601), Eintraege 74879245, Stufenform 204.9 s; getestet 12436 (Vertreter), streichbar 1920 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:1920], 209.3 s
+    Runde 1: gestrichen 1537000 (Bahnen ausgerollt); nur p=2: 961000; nur p=3: 0; nur p=5: 0; mehrere: 576000
+    Runde 2 p=2: Erzeuger 6278000, Rang 3348509 (Quotient 41992), Eintraege 63228361, Stufenform 322.1 s; getestet 6176 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 322.5 s
+    Runde 2 p=3: Erzeuger 6278000, Rang 3348507 (Quotient 41994), Eintraege 63587240, Stufenform 452.1 s; getestet 6176 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 452.5 s
+    Runde 2 p=5: Erzeuger 6278000, Rang 3348509 (Quotient 41992), Eintraege 63634366, Stufenform 587.7 s; getestet 6176 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0], 588.2 s
+  ERGEBNIS inst/q5_lok.txt k=4: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 1819376 [|T|=0:1 |T|=1:125 |T|=2:6500 |T|=3:154500 |T|=4:1658250], 588.7 s
+$ konsistenz inst/netz_V.txt 5
+  Instanz inst/netz_V.txt: n=16 d=4 Kanten=72 Erzeuger=2 | Stufe k=5, Primzahlen 2 3 | Mengen=6885 (Bahnvertreter 31), Monome=1225093, Teilloesungen=936321 von 4976577
+    Runde 1 p=2: Erzeuger 3724032, Rang 1214341 (Quotient 10752), Eintraege 41423674, Stufenform 103.4 s; getestet 3833 (Vertreter), streichbar 2736 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:60 |T|=4:708 |T|=5:1968], 104.0 s
+    Runde 1 p=3: Erzeuger 3724032, Rang 1214341 (Quotient 10752), Eintraege 41595974, Stufenform 216.9 s; getestet 3833 (Vertreter), streichbar 2736 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:60 |T|=4:708 |T|=5:1968], 217.6 s
+    Runde 1: gestrichen 639168 (Bahnen ausgerollt); nur p=2: 0; nur p=3: 0; mehrere: 639168
+    Runde 2 p=2: Erzeuger 4363200, Rang 1225045 (Quotient 48), Eintraege 36935150, Stufenform 417.0 s; getestet 1097 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0 |T|=5:0], 417.1 s
+    Runde 2 p=3: Erzeuger 4363200, Rang 1225045 (Quotient 48), Eintraege 37031554, Stufenform 664.2 s; getestet 1097 (Vertreter), streichbar 0 [|T|=0:0 |T|=1:0 |T|=2:0 |T|=3:0 |T|=4:0 |T|=5:0], 664.3 s
+  ERGEBNIS inst/netz_V.txt k=5: NICHT verworfen (Fixpunkt) nach 2 Runden; uebrig 297153 [|T|=0:1 |T|=1:64 |T|=2:1632 |T|=3:17024 |T|=4:76832 |T|=5:201600], 664.5 s
+== Ende
