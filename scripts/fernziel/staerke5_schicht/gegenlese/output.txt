@@ -1,0 +1,282 @@
+== 1. tw27 (Satz H, Zeuge, Satz E, Formeln §6) ==
+ok   F_27 = F_3[t]/(t^3-t-1): Koerperaxiome vollstaendig
+ok   x*m = xm + x^3 m^9 ist in beiden Argumenten additiv
+ok   * nullteilerfrei
+ok   * nicht kommutativ
+ok   x o u := x*u^3 = x u^3 + x^3 u und symmetrisch
+ok   x o x = -x^4
+ok   (i) Ebenenaxiome tw27 vollstaendig (757 Punkte, 757 Geraden, je 28; je zwei Geraden 1 Punkt; je zwei Punkte 1 Gerade) | n=757
+ok   (ii) Desargues in tw27 verletzt (konkrete Konfiguration) | verletzt 1756 von 1998 Konfigurationen; erste O,A,A',B,B',C,C',X,Y,Z = (683, 79, 483, 643, 723, 86, 154, 269, 708, 331)
+ok   Kontrolle PG(2,27): Axiome
+ok   Kontrolle PG(2,27): Desargues nie verletzt | 0 von 1998
+ok   x -> x o e bijektiv
+ok   Isotop # hat Eins e o e und ist kommutativ
+ok   Isotop # nicht assoziativ | 10368 von 19683 Tripeln nicht assoziativ
+ok   Kerne links/mitte/rechts des Isotops = 3/3/3 | (3, 3, 3)
+ok   tw27 hat eine Polaritaet (x,y) <-> [y' = x o x' - y], ist also selbstdual (tw27 und tw27d isomorph)
+ok   (iii) Schicht -x^4 + x*m + b: 729 Woerter, je ein Punkt auf jeder sichtbaren Geraden, keiner auf a, b | 729
+ok   (iii) Schicht -x^4 + x*m + b: kein kollineares Tripel (gegen alle 757 Geraden)
+ok   (iii) Schicht -x^4 + x*m + b: jedes Paar sichtbarer Punkte auf verschiedenen sichtbaren Geraden genau einmal | 236925 Paare, soll 236925, doppelt 0
+ok   (iii) Schicht -x^4 + x*m + b: je zwei Boegen hoechstens ein gemeinsamer Punkt (direkt) | max 1
+ok   (iv)  Schicht +x^4 + x*m + b: 729 Woerter, je ein Punkt auf jeder sichtbaren Geraden, keiner auf a, b | 729
+ok   (iv)  Schicht +x^4 + x*m + b: kein kollineares Tripel (gegen alle 757 Geraden)
+ok   (iv)  Schicht +x^4 + x*m + b: jedes Paar sichtbarer Punkte auf verschiedenen sichtbaren Geraden genau einmal | 236925 Paare, soll 236925, doppelt 0
+ok   (iv)  Schicht +x^4 + x*m + b: je zwei Boegen hoechstens ein gemeinsamer Punkt (direkt) | max 1
+ok   (v) -Schicht gegen +-Schicht: alle 729*729 Paare hoechstens 2 gemeinsame Punkte | Verteilung 0/1/2/3/>=4: [256608, 37908, 236925, 0, 0]
+ok   -Schicht und +-Schicht disjunkt
+ok   Gegenprobe: x^2 + x*m + b ist KEINE Menge von Boegen (Pruefung schlaegt an)
+ok   Satz H (a): (x,y)->(x,y+x*n+s) Kollineation, jede Gerade durch V fest, Fixpunkte = eine Gerade durch V (6 Erzeuger + 10 Stichproben)
+ok   Bilder des Bogens -x^4 unter den Elationen liegen in der -Schicht
+ok   (x,y)->(x,-y) ist Kollineation (Homologie mit Zentrum V) und bildet -Schicht auf +-Schicht ab
+ok   tw27, V=(oo): |E_V| = 729, |G_V| = 1458 (aus der Geradenliste) | |E_V|=729 |G_V|=1458 (8.8 s)
+ok   tw27: (Z-a) Fixpunkte = V und Achse fuer alle 1457
+ok   tw27: Lemma Z (b),(c) fuer alle 1457 gamma und K = Graph von -x^4, +x^4
+ok   tw27: E_V-Bahn von -x^4 = -Schicht; G_V-Bahn = beide Schichten (1458 Boegen) | 729 / 1458
+ok   tw27: |E_V| fuer V = Fernpunkt (0) ist 27 | 27
+ok   tw27: |E_V| fuer V = Fernpunkt (1) ist 27 | 27
+ok   tw27: |E_V| fuer V = affiner Punkt (0,0) ist 1 | 1
+ok   tw27: |E_V| fuer V = affiner Punkt (1,2) ist 1 | 1
+ok   §6.1 M M^T = (q^2-2q) I + (q^2-2q+2) J - q D in tw27 (8 Zeilen vollstaendig)
+ok   §6.2 T T^T = I + J + D ueber F_2 in tw27
+ok   §6.2 T T^T T = T ueber F_2 in tw27
+ok   §6.2 Rang von T ueber F_2 = (q-1)^2 = 676 in tw27 | 676
+ok   §6.3 Tangentengraph in tw27 (-Schicht): 2-regulaer, alle Kreise Laenge 6 | {6: 6318}
+tw27: Fehler 0  (13.0 s)
+== 2. PG(2,q), q = 5, 7, 9, 11 (Lemma Z, Satz E, §5, Formeln §6) ==
+ok   PG(2,5): Ebenenaxiome vollstaendig
+ok   PG(2,5): |E_V| = q^2, |G_V| = q^2 (q-1) | |E_V|=25 |G_V|=100
+ok   PG(2,5): (Z-a) Fixpunkte jeder Zentralkollineation != 1 sind genau V und die Punkte der Achse
+ok   PG(2,5): (Z-b),(Z-c) E_V ist Gruppe, abelsch, Exponent p, normal in G_V (Stichprobe jedes 7. g)
+ok   PG(2,5): E_V wirkt frei auf den q^2 Geraden ausserhalb von V
+ok   PG(2,5): N_Form = 2 q^2 (q-1), teilbar durch |G_V| | N_Form=200, |G_V|=100
+ok   PG(2,5): jeder gefundene Bogen: <=2 Punkte auf jeder Geraden von Z, genau 1 je sichtbarer Gerade
+ok   PG(2,5): Boegen der Form = Graphen von c x^2 + m x + t und c/x + m x + t (c != 0)
+ok   PG(2,5): Lemma Z: gamma K Bogen der Form, K geschnitten gamma K = K geschnitten Achse, gamma K != K (alle gamma, alle K)
+ok   PG(2,5): Bahn der Parabel y=x^2 unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 25
+ok   PG(2,5): Bahn der Parabel y=x^2 unter G_V hat |G_V| Boegen | 100
+ok   PG(2,5): Bahn der Hyperbel y=1/x unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 25
+ok   PG(2,5): Bahn der Hyperbel y=1/x unter G_V hat |G_V| Boegen | 100
+ok   PG(2,5): E_V-Bahnen: 2(q-1) Stueck, alle Schichten | 8
+ok   PG(2,5): Schichten (exakte Ueberdeckung, vollstaendige Suche): 2(q-1), alle E_V-Bahnen | 8 Schichten, 1079 Suchknoten
+ok   PG(2,5): vertraegliche Schichtpaare = 2 * C(q-1,2) (zwei Familien) | 12
+ok   PG(2,5): §6.1 M M^T = (q^2-2q) I + (q^2-2q+2) J - q D fuer 8 Schichten
+ok   PG(2,5): §6.2 T T^T = I + J + D ueber F_2
+ok   PG(2,5): §6.2 T T^T T = T ueber F_2
+ok   PG(2,5): §6.2 Rang T = (q-1)^2 = 16
+ok   PG(2,5): §6.3 Tangentengraph 2-regulaer, alle Kreise Laenge 2p | {10: 160}
+PG(2,5): 0.1 s
+ok   PG(2,7): Ebenenaxiome vollstaendig
+ok   PG(2,7): |E_V| = q^2, |G_V| = q^2 (q-1) | |E_V|=49 |G_V|=294
+ok   PG(2,7): (Z-a) Fixpunkte jeder Zentralkollineation != 1 sind genau V und die Punkte der Achse
+ok   PG(2,7): (Z-b),(Z-c) E_V ist Gruppe, abelsch, Exponent p, normal in G_V (Stichprobe jedes 7. g)
+ok   PG(2,7): E_V wirkt frei auf den q^2 Geraden ausserhalb von V
+ok   PG(2,7): N_Form = 2 q^2 (q-1), teilbar durch |G_V| | N_Form=588, |G_V|=294
+ok   PG(2,7): jeder gefundene Bogen: <=2 Punkte auf jeder Geraden von Z, genau 1 je sichtbarer Gerade
+ok   PG(2,7): Boegen der Form = Graphen von c x^2 + m x + t und c/x + m x + t (c != 0)
+ok   PG(2,7): Lemma Z: gamma K Bogen der Form, K geschnitten gamma K = K geschnitten Achse, gamma K != K (alle gamma, alle K)
+ok   PG(2,7): Bahn der Parabel y=x^2 unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 49
+ok   PG(2,7): Bahn der Parabel y=x^2 unter G_V hat |G_V| Boegen | 294
+ok   PG(2,7): Bahn der Hyperbel y=1/x unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 49
+ok   PG(2,7): Bahn der Hyperbel y=1/x unter G_V hat |G_V| Boegen | 294
+ok   PG(2,7): E_V-Bahnen: 2(q-1) Stueck, alle Schichten | 12
+ok   PG(2,7): Schichten (exakte Ueberdeckung, vollstaendige Suche): 2(q-1), alle E_V-Bahnen | 12 Schichten, 799 Suchknoten
+ok   PG(2,7): vertraegliche Schichtpaare = 2 * C(q-1,2) (zwei Familien) | 30
+ok   PG(2,7): §6.1 M M^T = (q^2-2q) I + (q^2-2q+2) J - q D fuer 12 Schichten
+ok   PG(2,7): §6.2 T T^T = I + J + D ueber F_2
+ok   PG(2,7): §6.2 T T^T T = T ueber F_2
+ok   PG(2,7): §6.2 Rang T = (q-1)^2 = 36
+ok   PG(2,7): §6.3 Tangentengraph 2-regulaer, alle Kreise Laenge 2p | {14: 504}
+PG(2,7): 1.4 s
+ok   PG(2,9): Ebenenaxiome vollstaendig
+ok   PG(2,9): |E_V| = q^2, |G_V| = q^2 (q-1) | |E_V|=81 |G_V|=648
+ok   PG(2,9): (Z-a) Fixpunkte jeder Zentralkollineation != 1 sind genau V und die Punkte der Achse
+ok   PG(2,9): (Z-b),(Z-c) E_V ist Gruppe, abelsch, Exponent p, normal in G_V (Stichprobe jedes 7. g)
+ok   PG(2,9): E_V wirkt frei auf den q^2 Geraden ausserhalb von V
+ok   PG(2,9): N_Form = 2 q^2 (q-1), teilbar durch |G_V| | N_Form=1296, |G_V|=648
+ok   PG(2,9): jeder gefundene Bogen: <=2 Punkte auf jeder Geraden von Z, genau 1 je sichtbarer Gerade
+ok   PG(2,9): Boegen der Form = Graphen von c x^2 + m x + t und c/x + m x + t (c != 0)
+ok   PG(2,9): Lemma Z: gamma K Bogen der Form, K geschnitten gamma K = K geschnitten Achse, gamma K != K (jedes 11. gamma, alle K)
+ok   PG(2,9): Bahn der Parabel y=x^2 unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 81
+ok   PG(2,9): Bahn der Parabel y=x^2 unter G_V hat |G_V| Boegen | 648
+ok   PG(2,9): Bahn der Hyperbel y=1/x unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 81
+ok   PG(2,9): Bahn der Hyperbel y=1/x unter G_V hat |G_V| Boegen | 648
+ok   PG(2,9): E_V-Bahnen: 2(q-1) Stueck, alle Schichten | 16
+ok   PG(2,9): Schichten (exakte Ueberdeckung, vollstaendige Suche): 2(q-1), alle E_V-Bahnen | 16 Schichten, 1585 Suchknoten
+ok   PG(2,9): vertraegliche Schichtpaare = 2 * C(q-1,2) (zwei Familien) | 56
+ok   PG(2,9): §6.1 M M^T = (q^2-2q) I + (q^2-2q+2) J - q D fuer 2 Schichten
+ok   PG(2,9): §6.2 T T^T = I + J + D ueber F_2
+ok   PG(2,9): §6.2 T T^T T = T ueber F_2
+ok   PG(2,9): §6.2 Rang T = (q-1)^2 = 64
+ok   PG(2,9): §6.3 Tangentengraph 2-regulaer, alle Kreise Laenge 2p | {6: 432}
+PG(2,9): 2.7 s
+ok   PG(2,11): Ebenenaxiome vollstaendig
+ok   PG(2,11): |E_V| = q^2, |G_V| = q^2 (q-1) | |E_V|=121 |G_V|=1210
+ok   PG(2,11): (Z-a) Fixpunkte jeder Zentralkollineation != 1 sind genau V und die Punkte der Achse
+ok   PG(2,11): (Z-b),(Z-c) E_V ist Gruppe, abelsch, Exponent p, normal in G_V (Stichprobe jedes 7. g)
+ok   PG(2,11): E_V wirkt frei auf den q^2 Geraden ausserhalb von V
+ok   PG(2,11): N_Form = 2 q^2 (q-1), teilbar durch |G_V| | N_Form=2420, |G_V|=1210
+ok   PG(2,11): jeder gefundene Bogen: <=2 Punkte auf jeder Geraden von Z, genau 1 je sichtbarer Gerade
+ok   PG(2,11): Boegen der Form = Graphen von c x^2 + m x + t und c/x + m x + t (c != 0)
+ok   PG(2,11): Lemma Z: gamma K Bogen der Form, K geschnitten gamma K = K geschnitten Achse, gamma K != K (jedes 11. gamma, alle K)
+ok   PG(2,11): Bahn der Parabel y=x^2 unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 121
+ok   PG(2,11): Bahn der Parabel y=x^2 unter G_V hat |G_V| Boegen | 1210
+ok   PG(2,11): Bahn der Hyperbel y=1/x unter E_V: q^2 Boegen, Schicht (paarweise <=1, jedes Paar genau einmal) | 121
+ok   PG(2,11): Bahn der Hyperbel y=1/x unter G_V hat |G_V| Boegen | 1210
+ok   PG(2,11): E_V-Bahnen: 2(q-1) Stueck, alle Schichten | 20
+ok   PG(2,11): Schichten (exakte Ueberdeckung, vollstaendige Suche): 2(q-1), alle E_V-Bahnen | 20 Schichten, 2874 Suchknoten
+ok   PG(2,11): vertraegliche Schichtpaare = 2 * C(q-1,2) (zwei Familien) | 90
+ok   PG(2,11): §6.1 M M^T = (q^2-2q) I + (q^2-2q+2) J - q D fuer 2 Schichten
+ok   PG(2,11): §6.2 T T^T = I + J + D ueber F_2
+ok   PG(2,11): §6.2 T T^T T = T ueber F_2
+ok   PG(2,11): §6.2 Rang T = (q-1)^2 = 100
+ok   PG(2,11): §6.3 Tangentengraph 2-regulaer, alle Kreise Laenge 2p | {22: 220}
+PG(2,11): 11.1 s
+pg: Fehler 0
+== 3. kommutative Praehalbkoerper (Satz H, Folgerung H, Tabelle §3) ==
+ok   F_27 (Kontrolle): kommutativ, additiv, nullteilerfrei
+ok   F_27 (Kontrolle): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   F_27 (Kontrolle): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   F_27 (Kontrolle): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   F_27 (Kontrolle): Isotop assoziativ (Kontrolle Koerper)
+ok   F_27 (Kontrolle): Kerne links/mitte/rechts = (27, 27, 27) | (27, 27, 27)
+ok   F_27 (Kontrolle): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (6 von 26 mu)
+ok   F_27 (Kontrolle): g_mu - g_nu = g_(mu-nu)
+     (F_27 (Kontrolle): 0.0 s)
+ok   Albert p=3,h=3,k=1 (q=27): kommutativ, additiv, nullteilerfrei
+ok   Albert p=3,h=3,k=1 (q=27): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Albert p=3,h=3,k=1 (q=27): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Albert p=3,h=3,k=1 (q=27): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Albert p=3,h=3,k=1 (q=27): Isotop nicht assoziativ | Tripel (3, 3, 9)
+ok   Albert p=3,h=3,k=1 (q=27): Kerne links/mitte/rechts = (3, 3, 3) | (3, 3, 3)
+ok   Albert p=3,h=3,k=1 (q=27): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (2 von 2 mu)
+ok   Albert p=3,h=3,k=1 (q=27): g_mu - g_nu = g_(mu-nu)
+     (Albert p=3,h=3,k=1 (q=27): 0.0 s)
+ok   Dickson p=3,k=2 (q=81): kommutativ, additiv, nullteilerfrei
+ok   Dickson p=3,k=2 (q=81): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Dickson p=3,k=2 (q=81): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Dickson p=3,k=2 (q=81): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Dickson p=3,k=2 (q=81): Isotop nicht assoziativ | Tripel (1, 1, 3)
+ok   Dickson p=3,k=2 (q=81): Kerne links/mitte/rechts = (3, 9, 3) | (3, 9, 3)
+ok   Dickson p=3,k=2 (q=81): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (8 von 8 mu)
+ok   Dickson p=3,k=2 (q=81): g_mu - g_nu = g_(mu-nu)
+     (Dickson p=3,k=2 (q=81): 0.0 s)
+ok   Albert p=5,h=3,k=1 (q=125): kommutativ, additiv, nullteilerfrei
+ok   Albert p=5,h=3,k=1 (q=125): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Albert p=5,h=3,k=1 (q=125): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Albert p=5,h=3,k=1 (q=125): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Albert p=5,h=3,k=1 (q=125): Isotop nicht assoziativ | Tripel (5, 5, 25)
+ok   Albert p=5,h=3,k=1 (q=125): Kerne links/mitte/rechts = (5, 5, 5) | (5, 5, 5)
+ok   Albert p=5,h=3,k=1 (q=125): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (4 von 4 mu)
+ok   Albert p=5,h=3,k=1 (q=125): g_mu - g_nu = g_(mu-nu)
+     (Albert p=5,h=3,k=1 (q=125): 0.0 s)
+ok   Albert p=3,h=5,k=1 (q=243): kommutativ, additiv, nullteilerfrei
+ok   Albert p=3,h=5,k=1 (q=243): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Albert p=3,h=5,k=1 (q=243): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Albert p=3,h=5,k=1 (q=243): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Albert p=3,h=5,k=1 (q=243): Isotop nicht assoziativ | Tripel (3, 3, 9)
+ok   Albert p=3,h=5,k=1 (q=243): Kerne links/mitte/rechts = (3, 3, 3) | (3, 3, 3)
+ok   Albert p=3,h=5,k=1 (q=243): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (2 von 2 mu)
+ok   Albert p=3,h=5,k=1 (q=243): g_mu - g_nu = g_(mu-nu)
+     (Albert p=3,h=5,k=1 (q=243): 0.1 s)
+ok   Albert p=3,h=5,k=2 (q=243): kommutativ, additiv, nullteilerfrei
+ok   Albert p=3,h=5,k=2 (q=243): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Albert p=3,h=5,k=2 (q=243): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Albert p=3,h=5,k=2 (q=243): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Albert p=3,h=5,k=2 (q=243): Isotop nicht assoziativ | Tripel (3, 3, 9)
+ok   Albert p=3,h=5,k=2 (q=243): Kerne links/mitte/rechts = (3, 3, 3) | (3, 3, 3)
+ok   Albert p=3,h=5,k=2 (q=243): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (2 von 2 mu)
+ok   Albert p=3,h=5,k=2 (q=243): g_mu - g_nu = g_(mu-nu)
+     (Albert p=3,h=5,k=2 (q=243): 0.1 s)
+ok   Albert p=7,h=3,k=1 (q=343): kommutativ, additiv, nullteilerfrei
+ok   Albert p=7,h=3,k=1 (q=343): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Albert p=7,h=3,k=1 (q=343): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Albert p=7,h=3,k=1 (q=343): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Albert p=7,h=3,k=1 (q=343): Isotop nicht assoziativ | Tripel (49, 7, 7)
+ok   Albert p=7,h=3,k=1 (q=343): Kerne links/mitte/rechts = (7, 7, 7) | (7, 7, 7)
+ok   Albert p=7,h=3,k=1 (q=343): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (6 von 6 mu)
+ok   Albert p=7,h=3,k=1 (q=343): g_mu - g_nu = g_(mu-nu)
+     (Albert p=7,h=3,k=1 (q=343): 0.3 s)
+ok   Dickson p=5,k=2 (q=625): kommutativ, additiv, nullteilerfrei
+ok   Dickson p=5,k=2 (q=625): x o x = m o x + t hat hoechstens 2 Loesungen fuer alle (m,t) (Oval, Satz H (b)) | max 2
+ok   Dickson p=5,k=2 (q=625): quadratische Ergaenzung: h+h=m eindeutig loesbar, (x-h)o(x-h) = x o x - m o x + h o h
+ok   Dickson p=5,k=2 (q=625): Isotop (x o e)#(e o y) = x o y hat Eins und ist kommutativ
+ok   Dickson p=5,k=2 (q=625): Isotop nicht assoziativ | Tripel (1, 1, 5)
+ok   Dickson p=5,k=2 (q=625): Kerne links/mitte/rechts = (5, 25, 5) | (5, 25, 5)
+ok   Dickson p=5,k=2 (q=625): Folgerung H: g_mu(X) = (X#mu)#X = m#X + t hoechstens 2 Loesungen, x*y=(x#mu)#y kommutativ (24 von 24 mu)
+ok   Dickson p=5,k=2 (q=625): g_mu - g_nu = g_(mu-nu)
+     (Dickson p=5,k=2 (q=625): 3.5 s)
+ok   Gegenprobe: x^3 y + x y^3 ueber F_9 hat Nullteiler
+ok   Dickson 81: die 8 Schichten S_mu paarweise vertraeglich (direkt, alle 28 Paare, alle n, s)
+ok   Dickson 81: (X,Y)->(X#mu,Y) bildet S_1 auf S_(mu^-2) ab
+     Dickson 81: von den 8 Schichten S_mu sind aus S_1 durch G_V und die Homologien (X,Y)->(X#mu,Y) erreichbar: 4
+ABWEICHUNG Satz nach Folgerung H (§3): 'die uebrigen [Schichten S_mu] kommen von den Homologien (x,y)->(x o mu,y)' - in Dickson 81 sind so nur 4 der 8 Schichten S_mu aus S_1 erreichbar (S_1 -> S_(mu^-2); mu^-2 * linker Kern = Quadrate von F_9)
+halb: Fehler 0
+== 4. planare Funktionen: Lemma des Gegenlesers (Python) ==
+ok   x^14 ueber F_81: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): nein
+ABWEICHUNG §8 ('Coulter-Matthews, Ordnung 3^h, h>=5'): x^14 ist schon ueber F_81 (h=4) planar und nicht Dembowski-Ostrom
+ok   x^14 ueber F_81: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+ok   x^42 ueber F_81: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): nein
+ok   x^42 ueber F_81: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+ok   x^2 ueber F_81: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): ja
+ok   x^2 ueber F_81: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+ok   x^4 ueber F_27: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): ja
+ok   x^4 ueber F_27: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+ok   x^14 ueber F_243: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): nein
+ok   x^14 ueber F_243: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+ok   x^6 ueber F_125: planar und gerade | Dembowski-Ostrom (Halbkoerperfall): ja
+ok   x^6 ueber F_125: f(x-a) + f(x-a') = d hat hoechstens 2 Loesungen (alle a, a', d) | max 2
+planar_py: Fehler 0
+== 5. Ebenen planarer Funktionen (C): Kontrollen x^2/F_7, x^4/F_27 (= tw27), x^2/F_81 ==
+ok   F_7: Koerperaxiome vollstaendig (Polynomziffern 0,1)
+ok   f(x) = x^2 ist planar ueber F_7; gerade Funktion: ja
+     f(x+y)-f(x)-f(y) biadditiv (Dembowski-Ostrom, Halbkoerperfall): ja
+ok   Ebenenaxiome vollstaendig: 57 Punkte, 57 Geraden, je 8; je zwei Punkte genau eine Gerade, je zwei Geraden genau ein Punkt
+     Zentrum V=(oo): 293 Kandidaten geprueft (alle Achsen); Elationen != 1: 48 (davon Achse Ferngerade: 6); Homologien != 1: 245
+     |E_V| = 49; q = 7, q^2 = 49; V Translationspunkt: JA
+     |G_V| = 294
+ok   jedes der 49 Woerter -f(x-a)+b (x != 0) trifft jede der 49 Geraden ausserhalb von V in hoechstens 2 Punkten: Verteilung 0/1/2/>=3 = 1078/588/735/0 (mit x=0: max 2)
+JA   S ist eine Schicht der Lage ((oo),{Ferngerade,[x=0]}): 49 Boegen der Form, paarweise max 1 gemeinsame sichtbare Punkte, 735 Paare ueberdeckt (soll 735), doppelt 0
+ERGEBNIS p=7 h=1 n=2: E_V=49 Translationspunkt=ja Schicht=ja Fehler=0
+ok   F_27: Koerperaxiome vollstaendig (Polynomziffern 1,2,0,1)
+ok   f(x) = x^4 ist planar ueber F_27; gerade Funktion: ja
+     f(x+y)-f(x)-f(y) biadditiv (Dembowski-Ostrom, Halbkoerperfall): ja
+ok   Ebenenaxiome vollstaendig: 757 Punkte, 757 Geraden, je 28; je zwei Punkte genau eine Gerade, je zwei Geraden genau ein Punkt
+     Zentrum V=(oo): 18953 Kandidaten geprueft (alle Achsen); Elationen != 1: 728 (davon Achse Ferngerade: 26); Homologien != 1: 729
+     |E_V| = 729; q = 27, q^2 = 729; V Translationspunkt: JA
+     |G_V| = 1458
+ok   jedes der 729 Woerter -f(x-a)+b (x != 0) trifft jede der 729 Geraden ausserhalb von V in hoechstens 2 Punkten: Verteilung 0/1/2/>=3 = 256608/37908/236925/0 (mit x=0: max 2)
+JA   S ist eine Schicht der Lage ((oo),{Ferngerade,[x=0]}): 729 Boegen der Form, paarweise max 1 gemeinsame sichtbare Punkte, 236925 Paare ueberdeckt (soll 236925), doppelt 0
+ERGEBNIS p=3 h=3 n=4: E_V=729 Translationspunkt=ja Schicht=ja Fehler=0
+ok   F_81: Koerperaxiome vollstaendig (Polynomziffern 2,1,0,0,1)
+ok   f(x) = x^2 ist planar ueber F_81; gerade Funktion: ja
+     f(x+y)-f(x)-f(y) biadditiv (Dembowski-Ostrom, Halbkoerperfall): ja
+ok   Ebenenaxiome vollstaendig: 6643 Punkte, 6643 Geraden, je 82; je zwei Punkte genau eine Gerade, je zwei Geraden genau ein Punkt
+     Zentrum V=(oo): 6560 Kandidaten geprueft (nur Achsen durch V); Elationen != 1: 6560 (davon Achse Ferngerade: 80)
+     |E_V| = 6561; q = 81, q^2 = 6561; V Translationspunkt: JA
+ok   jedes der 6561 Woerter -f(x-a)+b (x != 0) trifft jede der 6561 Geraden ausserhalb von V in hoechstens 2 Punkten: Verteilung 0/1/2/>=3 = 21264201/1049760/20732760/0 (mit x=0: max 2)
+JA   S ist eine Schicht der Lage ((oo),{Ferngerade,[x=0]}): 6561 Boegen der Form, paarweise max 1 gemeinsame sichtbare Punkte, 20732760 Paare ueberdeckt (soll 20732760), doppelt 0
+ERGEBNIS p=3 h=4 n=2: E_V=6561 Translationspunkt=ja Schicht=ja Fehler=0
+== 6. Coulter-Matthews-Ebenen der Ordnung 81: x^14 und x^42 ueber F_81 ==
+ok   F_81: Koerperaxiome vollstaendig (Polynomziffern 2,1,0,0,1)
+ok   f(x) = x^14 ist planar ueber F_81; gerade Funktion: ja
+     f(x+y)-f(x)-f(y) biadditiv (Dembowski-Ostrom, Halbkoerperfall): nein
+ok   Ebenenaxiome vollstaendig: 6643 Punkte, 6643 Geraden, je 82; je zwei Punkte genau eine Gerade, je zwei Geraden genau ein Punkt
+     Zentrum V=(oo): 524879 Kandidaten geprueft (alle Achsen); Elationen != 1: 80 (davon Achse Ferngerade: 80); Homologien != 1: 0
+     |E_V| = 81; q = 81, q^2 = 6561; V Translationspunkt: NEIN
+     |G_V| = 81
+ok   jedes der 6561 Woerter -f(x-a)+b (x != 0) trifft jede der 6561 Geraden ausserhalb von V in hoechstens 2 Punkten: Verteilung 0/1/2/>=3 = 21264201/1049760/20732760/0 (mit x=0: max 2)
+JA   S ist eine Schicht der Lage ((oo),{Ferngerade,[x=0]}): 6561 Boegen der Form, paarweise max 1 gemeinsame sichtbare Punkte, 20732760 Paare ueberdeckt (soll 20732760), doppelt 0
+ABWEICHUNG Vermutung (T) und (T+) (Bericht Teil 1 Punkt 4, §5, §6): Ebene der planaren Funktion x^14 ueber F_81 traegt in der Lage ((oo),{Ferngerade,[x=0]}) eine Schicht, aber |E_V| = 81 < q^2: V ist kein Translationspunkt
+ERGEBNIS p=3 h=4 n=14: E_V=81 Translationspunkt=nein Schicht=ja Fehler=0
+ok   F_81: Koerperaxiome vollstaendig (Polynomziffern 2,1,0,0,1)
+ok   f(x) = x^42 ist planar ueber F_81; gerade Funktion: ja
+     f(x+y)-f(x)-f(y) biadditiv (Dembowski-Ostrom, Halbkoerperfall): nein
+ok   Ebenenaxiome vollstaendig: 6643 Punkte, 6643 Geraden, je 82; je zwei Punkte genau eine Gerade, je zwei Geraden genau ein Punkt
+     Zentrum V=(oo): 524879 Kandidaten geprueft (alle Achsen); Elationen != 1: 80 (davon Achse Ferngerade: 80); Homologien != 1: 0
+     |E_V| = 81; q = 81, q^2 = 6561; V Translationspunkt: NEIN
+     |G_V| = 81
+ok   jedes der 6561 Woerter -f(x-a)+b (x != 0) trifft jede der 6561 Geraden ausserhalb von V in hoechstens 2 Punkten: Verteilung 0/1/2/>=3 = 21264201/1049760/20732760/0 (mit x=0: max 2)
+JA   S ist eine Schicht der Lage ((oo),{Ferngerade,[x=0]}): 6561 Boegen der Form, paarweise max 1 gemeinsame sichtbare Punkte, 20732760 Paare ueberdeckt (soll 20732760), doppelt 0
+ABWEICHUNG Vermutung (T) und (T+) (Bericht Teil 1 Punkt 4, §5, §6): Ebene der planaren Funktion x^42 ueber F_81 traegt in der Lage ((oo),{Ferngerade,[x=0]}) eine Schicht, aber |E_V| = 81 < q^2: V ist kein Translationspunkt
+ERGEBNIS p=3 h=4 n=42: E_V=81 Translationspunkt=nein Schicht=ja Fehler=0
+Gegenlese: Fehler gesamt 4 (davon 4 Abweichungen vom Bericht in 4 Zeilen, 0 fehlgeschlagene eigene Pruefungen)
