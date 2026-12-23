@@ -3147,3 +3147,15 @@ Lieferung: [`STAERKE5_2SAT_ASTRA.md`](STAERKE5_2SAT_ASTRA.md), `scripts/fernziel
   - **Im Code:** Jedes nicht kollineare sichtbare Tripel verlangt drei Bögen mit vorgegebenem Schnitt. Daraus folgt eine Schranke für die Zahl leerer Tabellen.
   - **Grenze (RS-Modell):** Gleiche Dreispaltenmarginale zweier Außenwortfamilien legen die Klassenrichtung nicht fest.
 - **Einordnung:** Das ist eine echte Vereinfachung, denn (E) für eine gegebene Fastebene ist eine lokale Bedingung an einem einzigen Stern. Für den Code-Ausschluss fehlt weiterhin das Argument, dass die Code-Struktur leere Tabellen verbietet. Eine Gegenlese bündeln wir mit dem nächsten Stärke-5-Ergebnis (Dot).
+
+## Nachtrag 215 – Lemma Z und Nelsons Mittelungsargument (Fable, PR #691), 23.12.2026
+
+Lieferung: [`LEMMA_Z_NELSON_FABLE.md`](LEMMA_Z_NELSON_FABLE.md), `scripts/fernziel/lemma_z_nelson/`, Zeile `TQ-NELSON` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` läuft 17 s. Die Ausgabe ist gleich bis auf sieben Zeilen, die den kleinsten Eigenwert von K als Gleitkommazahl ausgeben (etwa −1,15e−12 gegen −9,90e−13). Das ist Rundungsrauschen und hängt von der BLAS-Bibliothek ab, alle exakten Größen stimmen überein. Bei der nächsten Überarbeitung den Wert gerundet ausgeben (z. B. „≥ −1e−9“), damit `run_all.sh` überall bytegleich ist.
+- **Ergebnis:** ein Negativbefund mit Teilübertrag, Belegart C (Rechnungen exakt). Lemma Z bleibt offen.
+  - Die Probleme sind dual: Rao- gegen Kugelpackungsschranke. Nelsons Identität (2) entspricht unserer Punktidentität (MU) aus Nachtrag 188.
+  - **Netzrückzüge (N6):** Dort existiert das duale Stärke-2-Array, und Nelsons Satz greift. Das beste bekannte `CA(4250; 5, 7, 5)` ist ein solcher Rückzug einer `CA(34; 2, 7, 5)` (gerechnet). In dieser Klasse ist das Fenster von Lemma Z aber schon elementar leer.
+  - **Allgemein** fehlt die ganzzahlige symmetrische Matrix, auf der Nelsons Schritte 2 bis 4 arbeiten. Die Fasermittelung erfüllt seine Identität nur bis auf einen Defekt K ⪰ 0 (N3) und verliert die Ganzzahligkeit (N4).
+  - Nelsons Fenster liegt in dualen Einheiten bei d ≤ L·q^{2/3}·Q, weit über dem von Lemma Z (d ≤ C·Q). Die Schwierigkeit von Lemma Z ist also eine andere als die, die Nelson gelöst hat.
+- **Einordnung:** Der Weg ist sauber geschlossen. Nebenbefund: Die Netzrückzüge sind eine Klasse, für die Lemma Z bewiesen ist. Offen bleiben Arrays ohne duales Netz.
