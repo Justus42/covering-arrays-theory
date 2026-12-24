@@ -1,0 +1,4 @@
+{"q": 3, "mode": "simple-plain", "cuts": 14, "cube_status": "optimal", "cube_root": 31.647016, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal", "t": 2e-09, "excluded": false}], "seconds": 0.3}
+{"q": 3, "mode": "simple-anchor", "cuts": 247, "cube_status": "optimal_inaccurate", "cube_root": 31.947763, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal", "t": 1e-09, "excluded": false}], "seconds": 0.3}
+{"q": 3, "mode": "simple-face", "cuts": 347, "cube_status": "optimal_inaccurate", "cube_root": 31.947763, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 7e-09, "excluded": false}], "seconds": 0.3}
+{"q": 3, "mode": "simple-extended-noempty", "cuts": 957, "cube_status": "optimal_inaccurate", "cube_root": 31.660743, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal", "t": 1e-09, "excluded": false}], "seconds": 0.5}

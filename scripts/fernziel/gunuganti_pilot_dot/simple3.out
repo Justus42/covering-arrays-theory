@@ -1,0 +1,2 @@
+{"q": 3, "mode": "simple-base", "cuts": 1, "cube_status": "optimal", "cube_root": 31.647016, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal", "t": 5e-09, "excluded": false}], "seconds": 0.27}
+{"q": 3, "mode": "simple-extended", "cuts": 988, "cube_status": "optimal_inaccurate", "cube_root": 31.947752, "cube_cert": 32, "fixed": [{"N": 32, "status": "optimal", "t": 1e-09, "excluded": false}], "seconds": 0.69}

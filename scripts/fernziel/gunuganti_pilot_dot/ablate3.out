@@ -1,0 +1,10 @@
+{"q": 3, "mode": "simple-anchor-noempty", "name": "all", "root": 31.647016, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-face-noempty", "name": "all", "root": 31.647016, "status": "optimal"}
+{"q": 3, "mode": "simple-anchor", "name": "all", "root": 31.947763, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-face", "name": "all", "root": 31.947763, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-extended", "name": "g", "root": 31.947766, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-extended", "name": "pair", "root": 31.647016, "status": "optimal"}
+{"q": 3, "mode": "simple-extended", "name": "g-line", "root": 31.947768, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-extended", "name": "pair-line", "root": 31.647016, "status": "optimal"}
+{"q": 3, "mode": "simple-extended", "name": "difference", "root": 31.647017, "status": "optimal_inaccurate"}
+{"q": 3, "mode": "simple-extended", "name": "all", "root": 31.947752, "status": "optimal_inaccurate"}

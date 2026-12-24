@@ -1,0 +1,10 @@
+{"q": 5, "mode": "simple-anchor-noempty", "name": "all", "root": 3371.802628, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-face-noempty", "name": "all", "root": 3371.803318, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-anchor", "name": "all", "root": 3376.305866, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-face", "name": "all", "root": 3376.30569, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "g", "root": 3376.306024, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "pair", "root": 3371.84616, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "g-line", "root": 3376.304906, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "pair-line", "root": 3371.847684, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "difference", "root": 3371.802727, "status": "optimal_inaccurate"}
+{"q": 5, "mode": "simple-extended", "name": "all", "root": 3376.305781, "status": "optimal_inaccurate"}

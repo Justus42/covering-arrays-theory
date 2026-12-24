@@ -1,0 +1,5 @@
+{"q": 4, "r": 1, "root": 285.604034, "status": "optimal_inaccurate"}
+{"q": 4, "r": 2, "root": 284.434305, "status": "optimal_inaccurate"}
+{"q": 4, "r": 3, "root": 284.434315, "status": "optimal"}
+{"q": 4, "r": 4, "root": 284.434311, "status": "optimal_inaccurate"}
+{"q": 4, "r": 5, "root": 284.434294, "status": "optimal_inaccurate"}
