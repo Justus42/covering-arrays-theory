@@ -3409,3 +3409,15 @@ Lieferung: [`STAERKE5_SS_FABLE.md`](STAERKE5_SS_FABLE.md), `scripts/fernziel/sta
   - **Relaxation (Negativbefund):** Mit drei Zusatzgeraden ist die Schranke 3(q−1) in PG(2,q) für q = 7, 9, 11, 13 verletzt (bogenfremde Schichten aus vollständigen (q−1)-Bögen), für q = 17 bis 27 erfüllt.
   - **Daten:** Alle bekannten Schichten ungerader Ordnung sind regulär (PG(2,q) bis 27, tw27, Dickson 81, Coulter–Matthews 81).
 - **Einordnung:** Stärke 5 hängt jetzt an zwei klar benannten Ebenenaussagen: (R) jede Schicht ist regulär, und (PN) höchstens q−1 disjunkte Parabelnetze je Fahne. Beide sind kleiner als (SS) und an den bekannten Ebenen erfüllt.
+
+## Nachtrag 237 – Gunuganti-Transfer: Schnitt (G) im SDP3 (Dot, Pilot), 24.12.2026
+
+Lieferung (Upload): [`R3_TQ_GUNUGANTI_PILOT_DOT.md`](R3_TQ_GUNUGANTI_PILOT_DOT.md); Prüfer-ZIP unverändert unter `scripts/fernziel/gunuganti_pilot_dot/` (die mitgelieferten SDP3-Module sind bis auf eine Leerzeile am Ende identisch mit #717; `SHA256SUMS` von mir ergänzt). Anlass: Gunuganti, „A separation of linear and differential branch numbers“ (Zenodo 25305131, Palomar 2026-12-24-000010), Varianz eines ganzzahligen Zählers an beiden Enden einer Kante. Kurzabnahme.
+
+- **Reproduziert:** `sh run.sh` (mit cvxpy/sympy) 20 s, Vergleich mit `reference.txt` OK: 240 240 Kontrollen der Identitäten (I), alle rationalen Dual-Zertifikate und primalen Zeugen exakt bestätigt.
+- **Ergebnis (Dot, Belegart C bzw. exakt nachgerechnet):**
+  - Die Paarvarianz aus Gunugantis Methode ist redundant: Sie zerfällt exakt in Punkt- und Geraden-Ganzzahligkeit (I).
+  - Wirksam ist ein neuer Schnitt **(G)**: (1−ℓ_i(x))(g(x)−1)(g(x)−2) ≥ 0 auf leeren Geraden einer geradeneinfachen Menge, mit g = (A+2I)1_S. Das ist eine echte neue Bedingung im symmetrischen SDP3 (keine Entsymmetrisierung); die alten Optima verletzen sie, rational geprüft.
+  - Gewinn in der Relaxation: q = 4: 285 → 286, q = 5: 3372 → 3377, q = 6: ≤ 49409 → 49431. In Einheiten Q = q^{q−2}: 0,073 / 0,036 / 0,017, also vermutlich asymptotisch verschwindend. Alle Werte bleiben unter Nr. 277–279; keine neue CA-Untergrenze.
+  - Die Paarungsnaben-Profile aus Nachtrag 233 erfüllen (G′) mit Gleichheit; das Werkzeug kann sie nicht ausschließen.
+- **Einordnung:** Kein Hebel für Lemma Z; bestätigt, dass weitere SDP-Varianten ohne neue Strukturinformation wenig bringen. Dots Hinweis für (FC₀)/(KD): den gemeinsamen Träger leerer Geraden in mehreren Richtungen mit der Herkunft der Nachbarn aus K und R koppeln (vermutet).

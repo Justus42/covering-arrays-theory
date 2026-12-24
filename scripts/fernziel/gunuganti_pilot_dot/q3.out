@@ -1,0 +1,5 @@
+{"q": 3, "mode": "base", "cuts": 0, "cube_status": "optimal", "cube_root": 30.899078, "cube_cert": 31, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 3e-09, "excluded": false}], "seconds": 0.32}
+{"q": 3, "mode": "plain", "cuts": 13, "cube_status": "optimal", "cube_root": 30.899078, "cube_cert": 31, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 1e-09, "excluded": false}], "seconds": 0.3}
+{"q": 3, "mode": "anchor", "cuts": 233, "cube_status": "optimal", "cube_root": 30.899078, "cube_cert": 31, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 4e-09, "excluded": false}], "seconds": 0.35}
+{"q": 3, "mode": "face", "cuts": 333, "cube_status": "optimal", "cube_root": 30.899077, "cube_cert": 31, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 7e-09, "excluded": false}], "seconds": 0.38}
+{"q": 3, "mode": "extended", "cuts": 956, "cube_status": "optimal_inaccurate", "cube_root": 30.899078, "cube_cert": 31, "fixed": [{"N": 32, "status": "optimal_inaccurate", "t": 2e-09, "excluded": false}], "seconds": 0.54}

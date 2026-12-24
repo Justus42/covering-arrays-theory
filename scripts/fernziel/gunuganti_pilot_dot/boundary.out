@@ -1,0 +1,8 @@
+{"q": 3, "r": 0, "N": 32, "t": 5.302355751401687e-09, "status": "optimal", "excluded": false}
+{"q": 3, "r": 1, "N": 32, "t": 1.9509310462824604e-09, "status": "optimal", "excluded": false}
+{"q": 4, "r": 0, "N": 285, "t": 9.651027152135905e-10, "status": "optimal", "excluded": false}
+{"q": 4, "r": 1, "N": 286, "t": 6.148641597536157e-09, "status": "optimal_inaccurate", "excluded": false}
+{"q": 5, "r": 0, "N": 3372, "t": 4.301764458808412e-09, "status": "optimal_inaccurate", "excluded": false}
+{"q": 5, "r": 1, "N": 3377, "t": 1.815468934506585e-08, "status": "optimal_inaccurate", "excluded": false}
+{"q": 6, "r": 0, "N": 49409, "t": 8.813126606292876e-09, "status": "optimal_inaccurate", "excluded": false}
+{"q": 6, "r": 1, "N": 49431, "t": 1.879774147124926e-08, "status": "optimal_inaccurate", "excluded": false}

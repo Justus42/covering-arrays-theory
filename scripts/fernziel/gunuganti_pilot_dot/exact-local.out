@@ -1,0 +1,5 @@
+integer line identities 240240
+CA 2 4 6 empty lines 8 line ids 32 moment 1/2 all cut forms nonnegative
+non-simple control 2 -20
+CA 3 5 50 empty lines 155 line ids 405 moment 56/81 all cut forms nonnegative
+non-simple control 3 -220

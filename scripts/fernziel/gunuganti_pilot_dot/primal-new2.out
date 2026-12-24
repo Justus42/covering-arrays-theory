@@ -1,0 +1,47 @@
+linear eq 38 rank R (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 16, 17, 18, 19, 20)
+not rational kernel M1 a=0 k=0
+not rational kernel M1 a=0 k=1
+not rational kernel M1 a=1 k=0
+not rational kernel M2 a=0 k=0
+equations 49
+check 3 1 32 denom 1000000000000 linxx g
+check 3 1 32 denom 1000000000000000 linxx g
+check 3 1 32 denom 1000000000000000000 linxx g
+linear eq 37 rank R (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 23, 24, 25, 26, 27, 28)
+not rational kernel M1 a=0 k=0
+not rational kernel M1 a=0 k=1
+not rational kernel M1 a=1 k=0
+not rational kernel M2 a=0 k=0
+not rational kernel MF B0 a=0 k=0
+equations 45
+check 4 1 286 denom 1000000000000 True
+new cut 0.000631648564531178
+linear eq 28 rank R (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 31, 32, 33, 34, 35, 36, 37)
+not rational kernel M1 a=0 k=0
+not rational kernel M1 a=0 k=1
+not rational kernel M1 a=1 k=0
+not rational kernel M2 a=0 k=0
+not rational kernel MF B0 a=0 k=0
+equations 37
+check 5 1 3377 denom 1000000000000 True
+new cut 5.2620740280404374e-05
+linear eq 40 rank R (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 41, 42, 43, 44, 45, 46, 47, 48)
+not rational kernel M a=0 k=0
+not rational kernel M1 a=0 k=0
+not rational kernel M1 a=0 k=1
+not rational kernel M1 a=1 k=0
+not rational kernel M2 a=0 k=0
+not rational kernel MF B0 a=0 k=0
+equations 40
+check 6 0 49409 denom 1000000000000 True
+new cut -0.02485289717426416
+linear eq 38 rank R (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 41, 42, 43, 44, 45, 46, 47, 48)
+not rational kernel M a=0 k=0
+not rational kernel M1 a=0 k=0
+not rational kernel M1 a=0 k=1
+not rational kernel M1 a=1 k=0
+not rational kernel M2 a=0 k=0
+not rational kernel MF B0 a=0 k=0
+equations 38
+check 6 1 49431 denom 1000000000000 True
+new cut 4.215100116170893e-06

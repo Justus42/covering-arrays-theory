@@ -1,0 +1,19 @@
+integer line identities 240240
+CA 2 4 6 empty lines 8 line ids 32 moment 1/2 all cut forms nonnegative
+non-simple control 2 -20
+CA 3 5 50 empty lines 155 line ids 405 moment 56/81 all cut forms nonnegative
+non-simple control 3 -220
+OK cert-q3-r0-farkas-31.json bound 32
+OK cert-q3-r1-farkas-31.json bound 32
+OK cert-q4-r0-farkas-284.json bound 285
+OK cert-q4-r1-farkas-285.json bound 286
+OK cert-q5-r0-farkas-3371.json bound 3372
+OK cert-q5-r1-farkas-3376.json bound 3377
+OK cert-q6-r0-cube-49367.json bound 49368
+OK cert-q6-r1-cube-49430.json bound 49431
+PRIMAL OK primal-q4-r0-N285.json violates new cut
+PRIMAL OK primal-q4-r1-N286.json satisfies new cut
+PRIMAL OK primal-q5-r0-N3372.json violates new cut
+PRIMAL OK primal-q5-r1-N3377.json satisfies new cut
+PRIMAL OK primal-q6-r0-N49409.json violates new cut
+PRIMAL OK primal-q6-r1-N49431.json satisfies new cut
