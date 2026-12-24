@@ -121,7 +121,8 @@ static void baue(int argc, char **argv) {
 }
 
 /* ---- Tiefensuche ---- */
-typedef struct { int tid, nth; long knoten, funde; int *used, *M; } Arb;
+/* je Thread eigene Zaehler, mit Polster (kein gemeinsamer Atomzaehler, kein false sharing) */
+typedef struct { int tid, nth; long knoten, funde; int *used, *M; long ke[24]; char pad[64]; } Arb;
 static int NTH = 4;
 static int *ERG; static int nerg = 0; static pthread_mutex_t mx = PTHREAD_MUTEX_INITIALIZER;
 static int jmax, TEIL_I = 0, TEIL_K = 1;
@@ -155,7 +156,7 @@ static void tiefe(Arb *A, int i) {
     for (int m = 0; m < q; m++) {
         if (i == 1 && ((m / TEIL_K) % A->nth != A->tid || m % TEIL_K != TEIL_I)) continue;
         A->knoten++;
-        __atomic_fetch_add(&KNOTEN_EBENE[i], 1, __ATOMIC_RELAXED);
+        A->ke[i]++;
         int ns = setze(A, i, m, stack);
         if (ns < 0) continue;
         tiefe(A, i + 1);
@@ -240,7 +241,7 @@ int main(int argc, char **argv) {
     }
     pthread_t th[64]; Arb A[64]; memset(A, 0, sizeof A);
     for (int t = 0; t < NTH; t++) { A[t].tid = t; A[t].nth = NTH; pthread_create(&th[t], NULL, lauf, &A[t]); }
-    long kn = 0; for (int t = 0; t < NTH; t++) { pthread_join(th[t], NULL); kn += A[t].knoten; }
+    long kn = 0; for (int t = 0; t < NTH; t++) { pthread_join(th[t], NULL); kn += A[t].knoten; for (int i = 0; i < 24; i++) KNOTEN_EBENE[i] += A[t].ke[i]; }
     /* Funde nachpruefen */
     int nur0 = 1, schlecht = 0;
     for (int f = 0; f < nerg; f++) { int e, z = 1; for (int t = 0; t < n; t++) if (ERG[f * n + t]) z = 0; if (!z) nur0 = 0;
