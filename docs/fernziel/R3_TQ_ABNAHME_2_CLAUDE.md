@@ -3478,3 +3478,27 @@ Lieferung: [`GDR_LITERATURWACHE_SATZ_W.pdf`](GDR_LITERATURWACHE_SATZ_W.pdf) (23 
 - **Nuklei:** Der mittlere Nukleus ist bekannt als rechter Idealisierer des Spread-Sets D_Q = {B_Q(·,c)}: N_m ≅ I_r(D_Q) = {A : D_Q∘A ⊆ D_Q}, ein Körper aus 0 und invertierbaren Abbildungen (Marino–Polverino 2012, Sheekey 2020). Das erklärt Opus' Beobachtung |A| = |N_m| strukturell; eine Verbindung zu C(Q) (2-zu-1 von Q + M) ist nicht publiziert.
 - **Ovale in Translationsebenen:** In PG(2,q) Kegelschnitte (Segre). Enea–Korchmáros 1997: Kommutative Halbkörperebenen sind die einzigen Translationsebenen ungerader Ordnung mit 2-transitivem parabolischem Oval. Ohne Gruppenannahme kein Klassifikationssatz. Weaver 2026: Die Mehrheit der 21 Translationsebenen der Ordnung 25 hat überhaupt keine Ovale (passt zu |T| = 0 in Nachtrag 241). Dembowski–Ostrom-Vermutung: über F_p bewiesen, für p = 3 widerlegt (Coulter–Matthews; deren Ebenen sind keine Translationsebenen), für p ≥ 5 offen; Coulter–Matthews 1997 notieren, dass ihre Daten mit „jede eine Translationsebene liefernde planare Funktion ist DO“ vereinbar sind.
 - **Einordnung:** Satz W ist eine eigene, nicht publizierte Aussage; ein Beweis wäre neu. „Alle Parabeln am Translationspunkt quadratisch“ ist der Translationsebenen-Spezialfall einer offenen DO-artigen Frage. Für Satz A ist die Idealisierer-Beschreibung von N_m das passende Werkzeug.
+
+## Nachtrag 243 – Lemma Z, große Codes in Fensterarrays (Fable, PR #734), 24.12.2026
+
+Lieferung: [`LEMMA_Z_GROSSCODE_FABLE.md`](LEMMA_Z_GROSSCODE_FABLE.md), `scripts/fernziel/lemma_z_grosscode/` (CP-SAT-Sternrelaxation mit Logs und Zeugen, ohne Löser geprüft). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` meldet „bytegleich“ (8 s, 1131 + 136 Einzelkontrollen).
+- **Ergebnis: Negativbefund**, Belegart C. Weder ein Code mit (1−ε)B Wörtern noch seine ungleichmäßige Lage ist ausgeschlossen; (FC₀)/(KD) offen.
+  - Neue Bilanzen: Landebilanz (L) in jedem Teilwürfel, Fremdecken (FE), verschärfte Lochschranke (E″), (V) ohne dreifach überdeckte Wörter (d ≥ 4(q−1)B/(q³+q+6), angenommen von CA(33;3,5,3)), Satz R (robuste Fassung von F4a).
+  - **Opus' Muldenprofil (Nachtrag 240) ist kein mögliches Zählbild:** Es verletzt (L) und (FE).
+  - **Aber:** Ein Tiefmuldenprofil (Muldentiefe nach (E″)) erfüllt alle alten und neuen Bilanzen (q = 64 … 4096).
+  - Sternrelaxation (eine schwere Fläche mit ihren q Würfeln, q = 5, 7, 9, 11): „Löcher = Kreuze“ unerfüllbar außer bei m² = q; Höchstzahl der K-Wörter um die Fläche genau (q−m)² − |m² − q| in 14 von 14 Fällen.
+- **Einordnung:** Zweiter Durchgang zu (KD) mit demselben Ausgang: Jede Bilanz, die ein Gegenprofil tötet, lässt ein tieferes zu. Lokale Bilanzen um einzelne Flächen und Würfel scheinen für (KD) ausgeschöpft. Ein Fortschritt braucht vermutlich eine globale Aussage über fast perfekte Codes mit Mindestabstand 3 in [q]^{q+2} (oder einen echten Gegenbeweis über eine Konstruktion).
+
+## Nachtrag 244 – Stärke 5, DO-Parabeln am Translationspunkt (Opus, PR #735), 24.12.2026
+
+Lieferung: [`STAERKE5_DO_PARABELN_OPUS.md`](STAERKE5_DO_PARABELN_OPUS.md), `scripts/fernziel/staerke5_do_parabeln/` (dazu `lauf729.sh`); Zeile STAERKE5 in `docs/ANSAETZE.md` ergänzt. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` bytegleich (155 s, 26-mal „Fehler 0“). `lauf729.sh` nicht wiederholt.
+- **Ergebnis:** nicht entschieden, kein Gegenbeispiel. Handbeweise C.
+  - **Satz R:** Eine Parabel ist genau dann quadratisch mit Φ = {B_f(·,c)}, wenn alle f − φ_k punktsymmetrisch sind (gleichwertig: Sehnenmittelpunkte jeder Richtung auf einer Senkrechten). Zwei symmetrische Richtungen geben schon eine affine Ableitung.
+  - **Vermutung (S):** Jede planare 2-zu-1-Funktion ist punktsymmetrisch. (S) ⇒ Satz W und „alle Parabeln quadratisch“ ⇒ Büschelschranke und (PN) am Translationspunkt.
+  - **Satz C:** |C_sym(f)| ∈ {0, |A(f)|}; eine nichtquadratische Parabel bräuchte mindestens q − q/p Gegenbeispiele zu (S).
+  - **Rechnung, vollständig:** C(f) = C_sym(f) für alle CCZ-Klassen planarer Funktionen der Ordnung 81 (3) und 243 (8) und für Coulter–Matthews x¹²² über GF(729) (|C| = 1); alle planaren f mit q ≤ 9 sind DO, (S) gilt.
+- **Einordnung:** Stärke 5 am Translationspunkt hängt jetzt an einer einzigen, sauber formulierten Aussage über planare Funktionen, (S). Literaturbezug: Kölsch–Polujan 2024 (Nachtrag 242) zeigen die Umkehrung „gerade planare Funktion ⇒ 2-zu-1“; (S) wäre die Gegenrichtung bis auf Verschiebung.
