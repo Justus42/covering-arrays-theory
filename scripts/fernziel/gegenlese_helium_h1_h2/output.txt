@@ -1,0 +1,38 @@
+=== H1 INDEPENDENT VERIFIER (LEMMA_Z_FC0.md) ===
+[OK] Algebraic identities: 2028 checks
+[OK] Sharpness u(c)=2(Q'-q) for q=4, Q'=5: |K_tilde cap c|=5, |K0 cap c|=2, u=2
+
+--- F1 MDS traces (independently built shortened Hamming codes) ---
+q=3 Q'=4 (F_4*): |K0|=18 (0.6667 B, avg 0.5625 B, 1 max fibers), max_f=6 <= f*=8 (J=10), max_u=1 <= 2, lb d/B>=0.2222
+q=3 Q'=5 ({0,1,2}): |K0|=13 (0.4815 B, avg 0.3600 B, 1 max fibers), max_f=8 <= f*=12 (J=10), max_u=2 <= 4, lb d/B>=0.1296
+q=4 Q'=5 (F_5*): |K0|=164 (0.6406 B, avg 0.6400 B, 24 max fibers), max_f=10 <= f*=10 (J=15), max_u=2 <= 2, lb d/B>=0.1797
+q=4 Q'=8 (F_2-subspace dim 2): |K0|=128 (0.5000 B, avg 0.2500 B, 32 max fibers), max_f=10 <= f*=25 (J=15), max_u=2 <= 8, lb d/B>=0.2500
+[COUNTEREXAMPLE CONFIRMED] q=4, Q'=8 (Q' >= 3q/2=6): |K0|=128 = 1/2 B > 4/9 B (contradicts prose lines 14, 104, 180)
+
+--- Lemma E, F2, N14, F4 (E1)/(E2), F4a, F4b (exact Fraction checks) ---
+thinned_parity_q3_s1: N=49, d=22, |K|=7, P_KR=78, O=142, H0=32, umax=3, mean_u=2.222, wmean_u=2.182, lemma_e_checks=1620 [OK]
+thinned_parity_q3_s2: N=45, d=18, |K|=7, P_KR=72, O=108, H0=36, umax=3, mean_u=2.222, wmean_u=2.133, lemma_e_checks=1620 [OK]
+thinned_parity_q4_s1: N=529, d=273, |K|=63, P_KR=1343, O=2752, H0=504, umax=4, mean_u=3.016, wmean_u=2.979, lemma_e_checks=30720 [OK]
+thinned_parity_q3_K_empty: N=49, d=22, |K|=0, umax=3, mean_u=3.000 [OK]
+
+ALL H1 CHECKS PASSED.
+
+=== H2 INDEPENDENT VERIFIER (STAERKE5_SS_FABLE.md) ===
+[OK] Satz 5(a) checks (q=3,4,5,7,8,9,11,13 incl. even q=4,8): 9062
+[OK] Satz F, Lemma M, Satz 5(b)-(c) odd q: [(5, 4, 8), (7, 6, 12), (9, 8, 16), (11, 10, 20), (13, 12, 24)]
+[OK] PG(2,8) hand witness verified for all 6 values c' not in {0,1}
+[OK] Satz 4 equivalence-relation cover lemma (exhaustive m<=5): 2958 pairs
+
+--- Control j=2 (extra lines: l_inf, [x=0]) ---
+q=5, j=2: total=8 (2(q-1)=8), conic=8, complete=0, graph=(12, [(4, 6, True, [1]), (4, 6, True, [1])])
+q=7, j=2: total=12 (2(q-1)=12), conic=12, complete=0, graph=(30, [(6, 15, True, [1]), (6, 15, True, [1])])
+q=9, j=2: total=16 (2(q-1)=16), conic=16, complete=0, graph=(56, [(8, 28, True, [1]), (8, 28, True, [1])])
+q=11, j=2: total=20 (2(q-1)=20), conic=20, complete=0, graph=None
+
+--- Relaxation j=3 (extra lines: l_inf, [x=0], [x=1]) ---
+q=7, j=3: total=42 (3(q-1)=18), conic=18, complete=24, edges=159, comps=[(42, 159, False, [0, 2])]
+q=9, j=3: total=72 (3(q-1)=24), conic=24, complete=48, edges=252, comps=[(8, 28, True, [0]), (8, 28, True, [2]), (8, 28, True, [0]), (8, 28, True, [0]), (8, 28, True, [0]), (8, 28, True, [0]), (8, 28, True, [2]), (8, 28, True, [0]), (8, 28, True, [2])]
+q=11, j=3: total=40 (3(q-1)=30), conic=30, complete=10, edges=180, comps=[(10, 45, True, [2]), (10, 45, True, [2]), (10, 45, True, [0]), (10, 45, True, [2])]
+q=13, j=3: total=48 (3(q-1)=36), conic=36, complete=12, edges=264, comps=[(12, 66, True, [0]), (12, 66, True, [2]), (12, 66, True, [2]), (12, 66, True, [2])]
+
+ALL H2 CHECKS PASSED.
