@@ -3421,3 +3421,24 @@ Lieferung (Upload): [`R3_TQ_GUNUGANTI_PILOT_DOT.md`](R3_TQ_GUNUGANTI_PILOT_DOT.m
   - Gewinn in der Relaxation: q = 4: 285 → 286, q = 5: 3372 → 3377, q = 6: ≤ 49409 → 49431. In Einheiten Q = q^{q−2}: 0,073 / 0,036 / 0,017, also vermutlich asymptotisch verschwindend. Alle Werte bleiben unter Nr. 277–279; keine neue CA-Untergrenze.
   - Die Paarungsnaben-Profile aus Nachtrag 233 erfüllen (G′) mit Gleichheit; das Werkzeug kann sie nicht ausschließen.
 - **Einordnung:** Kein Hebel für Lemma Z; bestätigt, dass weitere SDP-Varianten ohne neue Strukturinformation wenig bringen. Dots Hinweis für (FC₀)/(KD): den gemeinsamen Träger leerer Geraden in mehreren Richtungen mit der Herkunft der Nachbarn aus K und R koppeln (vermutet).
+
+## Nachtrag 238 – Fremdgegenlese H1 (FC₀) und H2 (SS) (Gemini 4 Helium, PR #727), 24.12.2026
+
+Lieferung: [`GEGENLESE_H1_H2_HELIUM.md`](GEGENLESE_H1_H2_HELIUM.md), Prüfer `scripts/fernziel/gegenlese_helium_h1_h2/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 1 s, bytegleich.
+- **H1 (Nachtrag 235): alle Kernsätze tragen** (Lemma E, F4, F4a, F4b/(KD) ⇔ (FC₀), F1 (a)–(c), F2). Eine Prosa-Fehlaussage, die F1 nicht trägt: |K₀| ≤ (4/9)B bzw. < B/2 für Q′ ≥ 3q/2 ist falsch (Fables eigene Tabelle, q = 4, Q′ = 8: Fasern der Größe 0,500 B). Dazu fünf kleine Präzisierungen. → **Nr. 372 (B)**, ohne die Fehlaussage.
+- **H2 (Nachtrag 236): trägt vollständig** (Lemma 1, Satz F, Lemma M, Satz 3, Satz 4, Satz 5 mit 2K_{q−1}, Satz 6, Lemma Q); Relaxation j = 3 für q = 7, 9, 11, 13 unabhängig nachgerechnet. → **Nr. 373 (B).**
+
+## Nachtrag 239 – Stärke 5, (R) und (PN) (Opus, PR #728), 24.12.2026
+
+Lieferung: [`STAERKE5_R_PN_OPUS.md`](STAERKE5_R_PN_OPUS.md), `scripts/fernziel/staerke5_r_pn/`; Zeile STAERKE5 in `docs/ANSAETZE.md` ergänzt. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; voller Lauf von `run_all.sh` bytegleich (324 s auf 2 Kernen, 33 Abschnitte, „Fehler 0“).
+- **Ergebnis:** (R) und (PN) weder bewiesen noch widerlegt. Handbeweise C.
+  - **Satz D:** In einem Parabelnetz ungerader Ordnung haben zwei Parabeln so viele gemeinsame Tangenten wie gemeinsame Punkte; die Tangentenmengen bilden ein Netz der dualen Fahne, (PN) ist selbstdual. In PG(2,8) in allen 403 200 Paaren falsch: hier geht die Ungeradheit ein.
+  - **Satz T:** Am Translationspunkt gilt (PN) genau dann, wenn die Büschelschranke |T(u,z)| ≤ q−1 gilt (Ovale mit zwei festen Fahnen).
+  - **Satz 6′:** Am Translationspunkt sind die Elationsschichten genau dann regulär, wenn kein vollständiger q-Bogen durch V geht.
+  - Kreuzmomente zweier disjunkter Netze (Satz K, Lemma K3) entscheiden weder (C) noch (TT). Die netzfreien Fassungen sind in Hall(9) falsch (Büschel bis 24 Ovale).
+  - **Rechnung, vollständig:** alle Lagen von PG(2,5), PG(2,7) und aller vier Ebenen der Ordnung 9 (65 520 Schichten, alle regulär); eine Lage von PG(2,8) (5950, alle regulär); Dickson 81 im invarianten Ausschnitt nur die 8 bekannten Schichten. → **Nr. 374 (B-r)** für Ordnung 9.
+- **Einordnung (Opus):** (PN) ist näher an einem Beweis; am Translationspunkt ist es zur Büschelschranke für Ovale mit zwei festen Fahnen gleichwertig.
