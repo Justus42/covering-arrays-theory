@@ -1,0 +1,300 @@
+Teil A. Typ und Regularitaet der bekannten Schichten (typ.c).  Lage ((oo),{a = [x=0], b = l_oo}).
+A.1 PG(2,q), q ungerade: die 2(q-1) Schichten c x^2 + m x + t (P) und c/x + m x + t (H)
+ PG(2,5)
+  q = 5, 4 sichtbare Geraden, 8 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a    25, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a    25, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a    25, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a    25, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b    25, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b    25, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b    25, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b    25, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 4, nur b-regulaer 4, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 8 von 8 regulaeren Faellen
+  Paare gleichen Typs: 12, bogenfremd 12, vertraeglich 12 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 12 Faelle, vertraeglich mit Spalte E 12 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 16, bogenfremd 16, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,7)
+  q = 7, 6 sichtbare Geraden, 12 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a    49, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b    49, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 6, nur b-regulaer 6, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 12 von 12 regulaeren Faellen
+  Paare gleichen Typs: 30, bogenfremd 30, vertraeglich 30 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 30 Faelle, vertraeglich mit Spalte E 30 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 36, bogenfremd 36, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,9)
+  q = 9, 8 sichtbare Geraden, 16 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P7               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P8               Ergaenzung nur a    81, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H7               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H8               Ergaenzung nur a     0, nur b    81, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 8, nur b-regulaer 8, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 16 von 16 regulaeren Faellen
+  Paare gleichen Typs: 56, bogenfremd 56, vertraeglich 56 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 56 Faelle, vertraeglich mit Spalte E 56 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 64, bogenfremd 64, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,11)
+  q = 11, 10 sichtbare Geraden, 20 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P7               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P8               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P9               Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P10              Ergaenzung nur a   121, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H7               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H8               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H9               Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H10              Ergaenzung nur a     0, nur b   121, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 10, nur b-regulaer 10, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 20 von 20 regulaeren Faellen
+  Paare gleichen Typs: 90, bogenfremd 90, vertraeglich 90 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 90 Faelle, vertraeglich mit Spalte E 90 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 100, bogenfremd 100, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,13)
+  q = 13, 12 sichtbare Geraden, 24 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P7               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P8               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P9               Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P10              Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P11              Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P12              Ergaenzung nur a   169, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H7               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H8               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H9               Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H10              Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H11              Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H12              Ergaenzung nur a     0, nur b   169, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 12, nur b-regulaer 12, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 24 von 24 regulaeren Faellen
+  Paare gleichen Typs: 132, bogenfremd 132, vertraeglich 132 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 132 Faelle, vertraeglich mit Spalte E 132 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 144, bogenfremd 144, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,17)
+  q = 17, 16 sichtbare Geraden, 32 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P7               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P8               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P9               Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P10              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P11              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P12              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P13              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P14              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P15              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P16              Ergaenzung nur a   289, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H7               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H8               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H9               Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H10              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H11              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H12              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H13              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H14              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H15              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H16              Ergaenzung nur a     0, nur b   289, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 16, nur b-regulaer 16, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 32 von 32 regulaeren Faellen
+  Paare gleichen Typs: 240, bogenfremd 240, vertraeglich 240 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 240 Faelle, vertraeglich mit Spalte E 240 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 256, bogenfremd 256, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,19)
+  q = 19, 18 sichtbare Geraden, 36 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  P1               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P2               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P3               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P4               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P5               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P6               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P7               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P8               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P9               Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P10              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P11              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P12              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P13              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P14              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P15              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P16              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P17              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  P18              Ergaenzung nur a   361, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  H1               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H2               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H3               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H4               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H5               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H6               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H7               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H8               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H9               Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H10              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H11              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H12              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H13              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H14              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H15              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H16              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H17              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  H18              Ergaenzung nur a     0, nur b   361, beide     0, keine     0 | a-regulaer nein, b-regulaer ja | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 18, nur b-regulaer 18, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 36 von 36 regulaeren Faellen
+  Paare gleichen Typs: 306, bogenfremd 306, vertraeglich 306 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 306 Faelle, vertraeglich mit Spalte E 306 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 324, bogenfremd 324, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,23)
+  q = 23, 22 sichtbare Geraden, 44 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 22, nur b-regulaer 22, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 44 von 44 regulaeren Faellen
+  Paare gleichen Typs: 462, bogenfremd 462, vertraeglich 462 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 462 Faelle, vertraeglich mit Spalte E 462 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 484, bogenfremd 484, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,25)
+  q = 25, 24 sichtbare Geraden, 48 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 24, nur b-regulaer 24, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 48 von 48 regulaeren Faellen
+  Paare gleichen Typs: 552, bogenfremd 552, vertraeglich 552 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 552 Faelle, vertraeglich mit Spalte E 552 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 576, bogenfremd 576, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+ PG(2,27)
+  q = 27, 26 sichtbare Geraden, 52 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 26, nur b-regulaer 26, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 52 von 52 regulaeren Faellen
+  Paare gleichen Typs: 650, bogenfremd 650, vertraeglich 650 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 650 Faelle, vertraeglich mit Spalte E 650 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 676, bogenfremd 676, vertraeglich 0 (groesste Uebereinstimmung 3)
+  Fehler 0
+A.2 Ebenen planarer Funktionen
+ tw27
+  q = 27, 26 sichtbare Geraden, 2 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  +x^4             Ergaenzung nur a   729, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  -x^4             Ergaenzung nur a   729, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 2, nur b-regulaer 0, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 2 von 2 regulaeren Faellen
+  Paare gleichen Typs: 1, bogenfremd 1, vertraeglich 1 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 1 Faelle, vertraeglich mit Spalte E 1 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 0, bogenfremd 0, vertraeglich 0 (groesste Uebereinstimmung 0)
+  Fehler 0
+ cm81
+  q = 81, 80 sichtbare Geraden, 1 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  -f(x-a)+b        Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 1, nur b-regulaer 0, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 1 von 1 regulaeren Faellen
+  Fehler 0
+ dickson81
+  q = 81, 80 sichtbare Geraden, 8 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  mu=1             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=2             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=3             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=4             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=5             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=6             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=7             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  mu=8             Ergaenzung nur a  6561, nur b     0, beide     0, keine     0 | a-regulaer ja, b-regulaer nein | B*-Fasern Klassen
+  Schichten: a-regulaer und b-regulaer 0, nur a-regulaer 8, nur b-regulaer 0, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 8 von 8 regulaeren Faellen
+  Paare gleichen Typs: 28, bogenfremd 28, vertraeglich 28 (groesste Uebereinstimmung 2); als Parabelnetze derselben Fahne: 28 Faelle, vertraeglich mit Spalte E 28 (groesste 2), (TT) verletzt in 0, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 0, bogenfremd 0, vertraeglich 0 (groesste Uebereinstimmung 0)
+  Fehler 0
+A.3 PG(2,8): alle Netze der Lage (exakte Ueberdeckung), dann die 70 reinen Netze paarweise
+  q = 8, 7 sichtbare Geraden, 5950 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  Schichten: a-regulaer und b-regulaer 5950, nur a-regulaer 0, nur b-regulaer 0, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 11900 von 11900 regulaeren Faellen
+  Fehler 0
+  q = 8, 7 sichtbare Geraden, 70 Schichten; Geradenliste: Netz und beide Klassen geprueft
+  Schichten: a-regulaer und b-regulaer 70, nur a-regulaer 0, nur b-regulaer 0, nicht regulaer 0
+  B*-Fasern (Boegen mit parallelen Tangenten im Ergaenzungspunkt) sind Klassen: in 140 von 140 regulaeren Faellen
+  Paare gleichen Typs: 2415, bogenfremd 2415, vertraeglich 210 (groesste Uebereinstimmung 4); als Parabelnetze derselben Fahne: 4830 Faelle, vertraeglich mit Spalte E 420 (groesste 4), (TT) verletzt in 4410, davon in vertraeglichen 0
+  Paare verschiedenen Typs: 0, bogenfremd 0, vertraeglich 0 (groesste Uebereinstimmung 0)
+  Fehler 0
+
+Teil B. Relaxation: PG(2,q) mit j Zusatzgeraden (relax.c).  (SS_j): hoechstens j(q-1) paarweise bogenfremde Schichten.
+B.1 Kontrolle j = 2
+  q =  5, j = 2: Boegen durch ein Punktpaar     8 (j(q-1) =   8) | in einem Oval     8, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 8) | Knoten 13 | (SS_j) gilt
+  q =  7, j = 2: Boegen durch ein Punktpaar    12 (j(q-1) =  12) | in einem Oval    12, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 12) | Knoten 67 | (SS_j) gilt
+  q =  9, j = 2: Boegen durch ein Punktpaar    16 (j(q-1) =  16) | in einem Oval    16, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 16) | Knoten 369 | (SS_j) gilt
+  q = 11, j = 2: Boegen durch ein Punktpaar    20 (j(q-1) =  20) | in einem Oval    20, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 20) | Knoten 1701 | (SS_j) gilt
+  q = 13, j = 2: Boegen durch ein Punktpaar    24 (j(q-1) =  24) | in einem Oval    24, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 24) | Knoten 8161 | (SS_j) gilt
+  q = 17, j = 2: Boegen durch ein Punktpaar    32 (j(q-1) =  32) | in einem Oval    32, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 32) | Knoten 185409 | (SS_j) gilt
+  q = 19, j = 2: Boegen durch ein Punktpaar    36 (j(q-1) =  36) | in einem Oval    36, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 36) | Knoten 918613 | (SS_j) gilt
+B.2 j = 3 (Zusatzgeraden l_oo, [x=0], [x=1])
+  q =  7, j = 3: Boegen durch ein Punktpaar    42 (j(q-1) =  18) | in einem Oval    18, nicht in einem Oval    24 (nach Zahl der Zusatzpunkte: 24 0 18) | Knoten 73 | (SS_j) VERLETZT
+  q =  9, j = 3: Boegen durch ein Punktpaar    72 (j(q-1) =  24) | in einem Oval    24, nicht in einem Oval    48 (nach Zahl der Zusatzpunkte: 48 0 24) | Knoten 417 | (SS_j) VERLETZT
+  q = 11, j = 3: Boegen durch ein Punktpaar    40 (j(q-1) =  30) | in einem Oval    30, nicht in einem Oval    10 (nach Zahl der Zusatzpunkte: 10 0 30) | Knoten 1961 | (SS_j) VERLETZT
+  q = 13, j = 3: Boegen durch ein Punktpaar    48 (j(q-1) =  36) | in einem Oval    36, nicht in einem Oval    12 (nach Zahl der Zusatzpunkte: 12 0 36) | Knoten 9265 | (SS_j) VERLETZT
+  q = 17, j = 3: Boegen durch ein Punktpaar    48 (j(q-1) =  48) | in einem Oval    48, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 48) | Knoten 200817 | (SS_j) gilt
+  q = 19, j = 3: Boegen durch ein Punktpaar    54 (j(q-1) =  54) | in einem Oval    54, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 54) | Knoten 980533 | (SS_j) gilt
+  q = 23, j = 3: Boegen durch ein Punktpaar    66 (j(q-1) =  66) | in einem Oval    66, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 66) | Knoten 22881453 | (SS_j) gilt
+  q = 25, j = 3: Boegen durch ein Punktpaar    72 (j(q-1) =  72) | in einem Oval    72, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 72) | Knoten 110289265 | (SS_j) gilt
+  q = 27, j = 3: Boegen durch ein Punktpaar    78 (j(q-1) =  78) | in einem Oval    78, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 78) | Knoten 520902539 | (SS_j) gilt
+B.3 j = 4 (Zusatzgeraden l_oo, [x=0], [x=1], [x=2])
+  q =  7, j = 4: Boegen durch ein Punktpaar    24 (j(q-1) =  24) | in einem Oval    24, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 0 24) | Knoten 31 | (SS_j) gilt
+  q =  9, j = 4: Boegen durch ein Punktpaar   288 (j(q-1) =  32) | in einem Oval    32, nicht in einem Oval   256 (nach Zahl der Zusatzpunkte: 64 192 0 32) | Knoten 505 | (SS_j) VERLETZT
+  q = 11, j = 4: Boegen durch ein Punktpaar   320 (j(q-1) =  40) | in einem Oval    40, nicht in einem Oval   280 (nach Zahl der Zusatzpunkte: 240 40 0 40) | Knoten 2441 | (SS_j) VERLETZT
+  q = 13, j = 4: Boegen durch ein Punktpaar    96 (j(q-1) =  48) | in einem Oval    48, nicht in einem Oval    48 (nach Zahl der Zusatzpunkte: 0 48 0 48) | Knoten 10681 | (SS_j) VERLETZT
+  q = 17, j = 4: Boegen durch ein Punktpaar    64 (j(q-1) =  64) | in einem Oval    64, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 0 64) | Knoten 220273 | (SS_j) gilt
+  q = 19, j = 4: Boegen durch ein Punktpaar    72 (j(q-1) =  72) | in einem Oval    72, nicht in einem Oval     0 (nach Zahl der Zusatzpunkte: 0 0 0 72) | Knoten 1058293 | (SS_j) gilt
+B.4 Vertraeglichkeitsgraph der Elationsschichten
+  q =  5, j = 2: 8 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [4, 4], davon Cliquen 2, groesste Clique 4 (Schranke q-1 = 4), groesste Uebereinstimmung zweier Boegen 3
+  q =  7, j = 2: 12 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [6, 6], davon Cliquen 2, groesste Clique 6 (Schranke q-1 = 6), groesste Uebereinstimmung zweier Boegen 3
+  q =  9, j = 2: 16 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [8, 8], davon Cliquen 2, groesste Clique 8 (Schranke q-1 = 8), groesste Uebereinstimmung zweier Boegen 3
+  q = 11, j = 2: 20 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [10, 10], davon Cliquen 2, groesste Clique 10 (Schranke q-1 = 10), groesste Uebereinstimmung zweier Boegen 3
+  q = 13, j = 2: 24 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [12, 12], davon Cliquen 2, groesste Clique 12 (Schranke q-1 = 12), groesste Uebereinstimmung zweier Boegen 3
+  q =  7, j = 3: 42 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [42], davon Cliquen 0, groesste Clique 6 (Schranke q-1 = 6), groesste Uebereinstimmung zweier Boegen 4
+  q =  9, j = 3: 72 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [8, 8, 8, 8, 8, 8, 8, 8, 8], davon Cliquen 9, groesste Clique 8 (Schranke q-1 = 8), groesste Uebereinstimmung zweier Boegen 5
+  q = 11, j = 3: 40 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [10, 10, 10, 10], davon Cliquen 4, groesste Clique 10 (Schranke q-1 = 10), groesste Uebereinstimmung zweier Boegen 5
+  q = 13, j = 3: 48 Elationsschichten, paarweise bogenfremd, jede direkt als Schicht geprueft; Vertraeglichkeitsgraph: Komponenten [12, 12, 12, 12], davon Cliquen 4, groesste Clique 12 (Schranke q-1 = 12), groesste Uebereinstimmung zweier Boegen 5
+Ende
