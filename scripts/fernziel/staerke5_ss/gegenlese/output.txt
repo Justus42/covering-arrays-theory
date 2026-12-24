@@ -1,0 +1,245 @@
+== (a) Kontrolle: zwei Zusatzgeraden (l_oo, x=0), Boegen durch ein Punktpaar, mit Vertraeglichkeitsgraph der Bahnen ==
+q=5 j=2 sichtbare Geraden 4, Punktpaar (1,0),(2,0): Boegen der Form 8, j(q-1)=8, Knoten 13
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 8 (Tangente l_oo: 4, x=0: 4; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 8 0 0 0 0 0 0
+  Bahnen: 8 mit je 25 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 28, vertraeglich (groesste Uebereinstimmung <=2): 12; Verteilung der groessten Uebereinstimmung: 2:12 3:16
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [4/6/ja/4/0] [4/6/ja/4/0]
+  Zusammenhangskomponenten: 2, alle Cliquen: ja, groesste Clique: 4
+q=7 j=2 sichtbare Geraden 6, Punktpaar (1,0),(2,0): Boegen der Form 12, j(q-1)=12, Knoten 67
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 12 (Tangente l_oo: 6, x=0: 6; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 12 0 0 0 0 0 0
+  Bahnen: 12 mit je 49 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 66, vertraeglich (groesste Uebereinstimmung <=2): 30; Verteilung der groessten Uebereinstimmung: 2:30 3:36
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [6/15/ja/6/0] [6/15/ja/6/0]
+  Zusammenhangskomponenten: 2, alle Cliquen: ja, groesste Clique: 6
+q=9 j=2 sichtbare Geraden 8, Punktpaar (1,0),(2,0): Boegen der Form 16, j(q-1)=16, Knoten 369
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 16 (Tangente l_oo: 8, x=0: 8; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 16 0 0 0 0 0 0
+  Bahnen: 16 mit je 81 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 120, vertraeglich (groesste Uebereinstimmung <=2): 56; Verteilung der groessten Uebereinstimmung: 2:56 3:64
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [8/28/ja/8/0] [8/28/ja/8/0]
+  Zusammenhangskomponenten: 2, alle Cliquen: ja, groesste Clique: 8
+q=11 j=2 sichtbare Geraden 10, Punktpaar (1,0),(2,0): Boegen der Form 20, j(q-1)=20, Knoten 1701
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 20 (Tangente l_oo: 10, x=0: 10; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 20 0 0 0 0 0 0
+  Bahnen: 20 mit je 121 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 190, vertraeglich (groesste Uebereinstimmung <=2): 90; Verteilung der groessten Uebereinstimmung: 2:90 3:100
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [10/45/ja/10/0] [10/45/ja/10/0]
+  Zusammenhangskomponenten: 2, alle Cliquen: ja, groesste Clique: 10
+q=13 j=2 sichtbare Geraden 12, Punktpaar (1,0),(2,0): Boegen der Form 24, j(q-1)=24, Knoten 8161
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 24 (Tangente l_oo: 12, x=0: 12; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 24 0 0 0 0 0 0
+  Bahnen: 24 mit je 169 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 276, vertraeglich (groesste Uebereinstimmung <=2): 132; Verteilung der groessten Uebereinstimmung: 2:132 3:144
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [12/66/ja/12/0] [12/66/ja/12/0]
+  Zusammenhangskomponenten: 2, alle Cliquen: ja, groesste Clique: 12
+q=17 j=2 sichtbare Geraden 16, Punktpaar (1,0),(2,0): Boegen der Form 32, j(q-1)=32, Knoten 185409
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 32 (Tangente l_oo: 16, x=0: 16; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 32 0 0 0 0 0 0
+q=19 j=2 sichtbare Geraden 18, Punktpaar (1,0),(2,0): Boegen der Form 36, j(q-1)=36, Knoten 918613
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 36 (Tangente l_oo: 18, x=0: 18; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 36 0 0 0 0 0 0
+
+== (a),(b) Relaxation: drei Zusatzgeraden (l_oo, x=0, x=1), mit Vertraeglichkeitsgraph der Bahnen fuer q<=13 ==
+q=7 j=3 sichtbare Geraden 5, Punktpaar (2,0),(3,0): Boegen der Form 42, j(q-1)=18, Knoten 73
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 18 (Tangente l_oo: 6, x=0: 6, x=1: 6; in mehr als einem: 0)
+  nicht in Kegelschnitt: 24, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 24, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 24 0 18 0 0 0 0 0
+  Bahnen: 42 mit je 49 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 861, vertraeglich (groesste Uebereinstimmung <=2): 159; Verteilung der groessten Uebereinstimmung: 2:159 3:594 4:108
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [42/159/nein/18/24]
+  Zusammenhangskomponenten: 1, alle Cliquen: nein, groesste Clique: 6
+q=9 j=3 sichtbare Geraden 7, Punktpaar (2,0),(3,0): Boegen der Form 72, j(q-1)=24, Knoten 417
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 24 (Tangente l_oo: 8, x=0: 8, x=1: 8; in mehr als einem: 0)
+  nicht in Kegelschnitt: 48, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 48, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 48 0 24 0 0 0 0 0
+  Bahnen: 72 mit je 81 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 2556, vertraeglich (groesste Uebereinstimmung <=2): 252; Verteilung der groessten Uebereinstimmung: 2:252 3:1392 4:864 5:48
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [8/28/ja/0/8] [8/28/ja/8/0] [8/28/ja/0/8] [8/28/ja/0/8] [8/28/ja/0/8] [8/28/ja/0/8] [8/28/ja/8/0] [8/28/ja/0/8] [8/28/ja/8/0]
+  Zusammenhangskomponenten: 9, alle Cliquen: ja, groesste Clique: 8
+q=11 j=3 sichtbare Geraden 9, Punktpaar (2,0),(3,0): Boegen der Form 40, j(q-1)=30, Knoten 1961
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 30 (Tangente l_oo: 10, x=0: 10, x=1: 10; in mehr als einem: 0)
+  nicht in Kegelschnitt: 10, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 10, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 10 0 30 0 0 0 0 0
+  Bahnen: 40 mit je 121 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 780, vertraeglich (groesste Uebereinstimmung <=2): 180; Verteilung der groessten Uebereinstimmung: 2:180 3:390 4:180 5:30
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [10/45/ja/10/0] [10/45/ja/10/0] [10/45/ja/0/10] [10/45/ja/10/0]
+  Zusammenhangskomponenten: 4, alle Cliquen: ja, groesste Clique: 10
+q=13 j=3 sichtbare Geraden 11, Punktpaar (2,0),(3,0): Boegen der Form 48, j(q-1)=36, Knoten 9265
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 36 (Tangente l_oo: 12, x=0: 12, x=1: 12; in mehr als einem: 0)
+  nicht in Kegelschnitt: 12, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 12, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 12 0 36 0 0 0 0 0
+  Bahnen: 48 mit je 169 Boegen; keine Schicht: 0; doppelte Boegen ueber alle Bahnen (0 = paarweise bogenfremd): 0
+  Paare von Bahnen 1128, vertraeglich (groesste Uebereinstimmung <=2): 264; Verteilung der groessten Uebereinstimmung: 2:264 3:468 4:324 5:72
+  Komponenten (Groesse/Kanten/Clique?/Bahnen in Kegelschnitt/vollstaendig): [12/66/ja/0/12] [12/66/ja/12/0] [12/66/ja/12/0] [12/66/ja/12/0]
+  Zusammenhangskomponenten: 4, alle Cliquen: ja, groesste Clique: 12
+q=17 j=3 sichtbare Geraden 15, Punktpaar (2,0),(3,0): Boegen der Form 48, j(q-1)=48, Knoten 200817
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 48 (Tangente l_oo: 16, x=0: 16, x=1: 16; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 48 0 0 0 0 0
+q=19 j=3 sichtbare Geraden 17, Punktpaar (2,0),(3,0): Boegen der Form 54, j(q-1)=54, Knoten 980533
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 54 (Tangente l_oo: 18, x=0: 18, x=1: 18; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 54 0 0 0 0 0
+q=23 j=3 sichtbare Geraden 21, Punktpaar (2,0),(3,0): Boegen der Form 66, j(q-1)=66, Knoten 22881453
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 66 (Tangente l_oo: 22, x=0: 22, x=1: 22; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 66 0 0 0 0 0
+q=25 j=3 sichtbare Geraden 23, Punktpaar (2,0),(3,0): Boegen der Form 72, j(q-1)=72, Knoten 110338753
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 72 (Tangente l_oo: 24, x=0: 24, x=1: 24; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 72 0 0 0 0 0
+q=27 j=3 sichtbare Geraden 25, Punktpaar (2,0),(3,0): Boegen der Form 78, j(q-1)=78, Knoten 521824135
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 78 (Tangente l_oo: 26, x=0: 26, x=1: 26; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 78 0 0 0 0 0
+
+== Zusatz: vier Zusatzgeraden (l_oo, x=0, x=1, x=1+1) ==
+q=7 j=4 sichtbare Geraden 4, Punktpaar (3,0),(4,0): Boegen der Form 24, j(q-1)=24, Knoten 31
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 24 (Tangente l_oo: 6, x=0: 6, x=1: 6, x=2: 6; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 0 0 0 0 0 24
+q=9 j=4 sichtbare Geraden 6, Punktpaar (3,0),(4,0): Boegen der Form 288, j(q-1)=32, Knoten 505
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 32 (Tangente l_oo: 8, x=0: 8, x=1: 8, x=2: 8; in mehr als einem: 0)
+  nicht in Kegelschnitt: 256, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 64, erweiterbar: 192
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 64 192 0 32 0 0 0 0
+q=11 j=4 sichtbare Geraden 8, Punktpaar (3,0),(4,0): Boegen der Form 320, j(q-1)=40, Knoten 2441
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 40 (Tangente l_oo: 10, x=0: 10, x=1: 10, x=2: 10; in mehr als einem: 0)
+  nicht in Kegelschnitt: 280, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 240, erweiterbar: 40
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 240 40 0 40 0 0 0 0
+q=13 j=4 sichtbare Geraden 10, Punktpaar (3,0),(4,0): Boegen der Form 96, j(q-1)=48, Knoten 10681
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 48 (Tangente l_oo: 12, x=0: 12, x=1: 12, x=2: 12; in mehr als einem: 0)
+  nicht in Kegelschnitt: 48, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 48
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 48 0 48 0 0 0 0
+q=17 j=4 sichtbare Geraden 14, Punktpaar (3,0),(4,0): Boegen der Form 64, j(q-1)=64, Knoten 220273
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 64 (Tangente l_oo: 16, x=0: 16, x=1: 16, x=2: 16; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 0 64 0 0 0 0
+q=19 j=4 sichtbare Geraden 16, Punktpaar (3,0),(4,0): Boegen der Form 72, j(q-1)=72, Knoten 1058293
+  Tripelkontrolle: 0 keine Boegen; in Kegelschnitt 72 (Tangente l_oo: 18, x=0: 18, x=1: 18, x=2: 18; in mehr als einem: 0)
+  nicht in Kegelschnitt: 0, davon um keinen Punkt der Zusatzgeraden erweiterbar (mit V vollstaendig): 0, erweiterbar: 0
+  Zahl der Erweiterungspunkte je Bogen (0,1,2,...,>=7): 0 0 0 72 0 0 0 0
+
+== Zweite, einfache Zaehlung (feste Reihenfolge, direkter Kollinearitaetstest) als Kontrolle der Vollstaendigkeit ==
+q=7 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 12, j(q-1)=12, Knoten 85
+q=7 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 42, j(q-1)=18, Knoten 73
+q=7 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 24, j(q-1)=24, Knoten 31
+q=9 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 16, j(q-1)=16, Knoten 537
+q=9 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 72, j(q-1)=24, Knoten 521
+q=9 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 288, j(q-1)=32, Knoten 513
+q=11 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 20, j(q-1)=20, Knoten 3391
+q=11 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 40, j(q-1)=30, Knoten 3371
+q=11 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 320, j(q-1)=40, Knoten 3331
+q=13 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 24, j(q-1)=24, Knoten 21709
+q=13 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 48, j(q-1)=36, Knoten 21685
+q=13 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 96, j(q-1)=48, Knoten 21637
+q=17 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 32, j(q-1)=32, Knoten 880529
+q=17 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 48, j(q-1)=48, Knoten 880497
+q=17 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 64, j(q-1)=64, Knoten 880449
+q=19 j=2 einfache Zaehlung: Boegen der Form durch (1,0),(2,0): 36, j(q-1)=36, Knoten 5572837
+q=19 j=3 einfache Zaehlung: Boegen der Form durch (2,0),(3,0): 54, j(q-1)=54, Knoten 5572801
+q=19 j=4 einfache Zaehlung: Boegen der Form durch (3,0),(4,0): 72, j(q-1)=72, Knoten 5572747
+
+== (c) PG(2,q), zwei Zusatzgeraden: die 2(q-1) Schichten ==
+PG(2,5), Lage ((oo),{x=0, l_oo}): 8 Mengen {cx^2+mx+t}, {c/x+mx+t}
+  jede eine Schicht: True; alle Woerter Boegen: True; alle 200 Boegen verschieden: True
+  cx^2+mx+t: genau ein Ergaenzungspunkt auf a, naemlich (0,t), keiner auf l_oo: True; a-regulaer (R2), nicht b-regulaer: True
+  c/x+mx+t: genau ein Ergaenzungspunkt auf l_oo, naemlich (m), keiner auf a: True; b-regulaer (R2), nicht a-regulaer: True
+  gleicher Typ, 12 Paare: groesste Uebereinstimmung min 2 max 2 (vertraeglich: 12)
+  verschiedener Typ, 16 Paare: groesste Uebereinstimmung min 3 max 3 (vertraeglich: 0)
+  ergaenzte Netze (beide Fahnen) sind Parabelnetze auf q Senkrechten: True; Lemma M (Tangentenpaarung) in allen: True
+  (TT) verletzt in 0 von 12 Paaren gleichen Typs (beide Fahnen)
+  Beobachtung (T||) in allen 8 Netzen: True
+PG(2,7), Lage ((oo),{x=0, l_oo}): 12 Mengen {cx^2+mx+t}, {c/x+mx+t}
+  jede eine Schicht: True; alle Woerter Boegen: True; alle 588 Boegen verschieden: True
+  cx^2+mx+t: genau ein Ergaenzungspunkt auf a, naemlich (0,t), keiner auf l_oo: True; a-regulaer (R2), nicht b-regulaer: True
+  c/x+mx+t: genau ein Ergaenzungspunkt auf l_oo, naemlich (m), keiner auf a: True; b-regulaer (R2), nicht a-regulaer: True
+  gleicher Typ, 30 Paare: groesste Uebereinstimmung min 2 max 2 (vertraeglich: 30)
+  verschiedener Typ, 36 Paare: groesste Uebereinstimmung min 3 max 3 (vertraeglich: 0)
+  ergaenzte Netze (beide Fahnen) sind Parabelnetze auf q Senkrechten: True; Lemma M (Tangentenpaarung) in allen: True
+  (TT) verletzt in 0 von 30 Paaren gleichen Typs (beide Fahnen)
+  Beobachtung (T||) in allen 12 Netzen: True
+PG(2,9), Lage ((oo),{x=0, l_oo}): 16 Mengen {cx^2+mx+t}, {c/x+mx+t}
+  jede eine Schicht: True; alle Woerter Boegen: True; alle 1296 Boegen verschieden: True
+  cx^2+mx+t: genau ein Ergaenzungspunkt auf a, naemlich (0,t), keiner auf l_oo: True; a-regulaer (R2), nicht b-regulaer: True
+  c/x+mx+t: genau ein Ergaenzungspunkt auf l_oo, naemlich (m), keiner auf a: True; b-regulaer (R2), nicht a-regulaer: True
+  gleicher Typ, 56 Paare: groesste Uebereinstimmung min 2 max 2 (vertraeglich: 56)
+  verschiedener Typ, 64 Paare: groesste Uebereinstimmung min 3 max 3 (vertraeglich: 0)
+  ergaenzte Netze (beide Fahnen) sind Parabelnetze auf q Senkrechten: True; Lemma M (Tangentenpaarung) in allen: True
+  (TT) verletzt in 0 von 56 Paaren gleichen Typs (beide Fahnen)
+  Beobachtung (T||) in allen 16 Netzen: True
+PG(2,11), Lage ((oo),{x=0, l_oo}): 20 Mengen {cx^2+mx+t}, {c/x+mx+t}
+  jede eine Schicht: True; alle Woerter Boegen: True; alle 2420 Boegen verschieden: True
+  cx^2+mx+t: genau ein Ergaenzungspunkt auf a, naemlich (0,t), keiner auf l_oo: True; a-regulaer (R2), nicht b-regulaer: True
+  c/x+mx+t: genau ein Ergaenzungspunkt auf l_oo, naemlich (m), keiner auf a: True; b-regulaer (R2), nicht a-regulaer: True
+  gleicher Typ, 90 Paare: groesste Uebereinstimmung min 2 max 2 (vertraeglich: 90)
+  verschiedener Typ, 100 Paare: groesste Uebereinstimmung min 3 max 3 (vertraeglich: 0)
+  ergaenzte Netze (beide Fahnen) sind Parabelnetze auf q Senkrechten: True; Lemma M (Tangentenpaarung) in allen: True
+  (TT) verletzt in 0 von 90 Paaren gleichen Typs (beide Fahnen)
+  Beobachtung (T||) in allen 20 Netzen: True
+PG(2,13), Lage ((oo),{x=0, l_oo}): 24 Mengen {cx^2+mx+t}, {c/x+mx+t}
+  jede eine Schicht: True; alle Woerter Boegen: True; alle 4056 Boegen verschieden: True
+  cx^2+mx+t: genau ein Ergaenzungspunkt auf a, naemlich (0,t), keiner auf l_oo: True; a-regulaer (R2), nicht b-regulaer: True
+  c/x+mx+t: genau ein Ergaenzungspunkt auf l_oo, naemlich (m), keiner auf a: True; b-regulaer (R2), nicht a-regulaer: True
+  gleicher Typ, 132 Paare: groesste Uebereinstimmung min 2 max 2 (vertraeglich: 132)
+  verschiedener Typ, 144 Paare: groesste Uebereinstimmung min 3 max 3 (vertraeglich: 0)
+  ergaenzte Netze (beide Fahnen) sind Parabelnetze auf q Senkrechten: True; Lemma M (Tangentenpaarung) in allen: True
+  (TT) verletzt in 0 von 132 Paaren gleichen Typs (beide Fahnen)
+  Beobachtung (T||) in allen 24 Netzen: True
+
+== Zusatz zu (c): PG(2,q), q = 17..27 (Paarvergleiche ueber die direkt geprueften Bahnen abgekuerzt) ==
+PG(2,17): 32 Mengen; Schichten: True; Boegen: True; alle Boegen verschieden: True; jede Menge eine Bahn von y->y+nx+s: True
+  cx^2+mx+t: Ergaenzungspunkt genau (0,t), a-regulaer, nicht b-regulaer: True; c/x+mx+t: genau (m), b-regulaer, nicht a-regulaer: True
+  gleicher Typ, 240 Paare: groesste Uebereinstimmung min 2 max 2; verschiedener Typ, 256 Paare: min 3 max 3
+  Parabelnetze: True; Lemma M: True; (T||): True; (TT) verletzt in 0 von 240 Paaren gleichen Typs
+PG(2,19): 36 Mengen; Schichten: True; Boegen: True; alle Boegen verschieden: True; jede Menge eine Bahn von y->y+nx+s: True
+  cx^2+mx+t: Ergaenzungspunkt genau (0,t), a-regulaer, nicht b-regulaer: True; c/x+mx+t: genau (m), b-regulaer, nicht a-regulaer: True
+  gleicher Typ, 306 Paare: groesste Uebereinstimmung min 2 max 2; verschiedener Typ, 324 Paare: min 3 max 3
+  Parabelnetze: True; Lemma M: True; (T||): True; (TT) verletzt in 0 von 306 Paaren gleichen Typs
+PG(2,23): 44 Mengen; Schichten: True; Boegen: True; alle Boegen verschieden: True; jede Menge eine Bahn von y->y+nx+s: True
+  cx^2+mx+t: Ergaenzungspunkt genau (0,t), a-regulaer, nicht b-regulaer: True; c/x+mx+t: genau (m), b-regulaer, nicht a-regulaer: True
+  gleicher Typ, 462 Paare: groesste Uebereinstimmung min 2 max 2; verschiedener Typ, 484 Paare: min 3 max 3
+  Parabelnetze: True; Lemma M: True; (T||): True; (TT) verletzt in 0 von 462 Paaren gleichen Typs
+PG(2,25): 48 Mengen; Schichten: True; Boegen: True; alle Boegen verschieden: True; jede Menge eine Bahn von y->y+nx+s: True
+  cx^2+mx+t: Ergaenzungspunkt genau (0,t), a-regulaer, nicht b-regulaer: True; c/x+mx+t: genau (m), b-regulaer, nicht a-regulaer: True
+  gleicher Typ, 552 Paare: groesste Uebereinstimmung min 2 max 2; verschiedener Typ, 576 Paare: min 3 max 3
+  Parabelnetze: True; Lemma M: True; (T||): True; (TT) verletzt in 0 von 552 Paaren gleichen Typs
+PG(2,27): 52 Mengen; Schichten: True; Boegen: True; alle Boegen verschieden: True; jede Menge eine Bahn von y->y+nx+s: True
+  cx^2+mx+t: Ergaenzungspunkt genau (0,t), a-regulaer, nicht b-regulaer: True; c/x+mx+t: genau (m), b-regulaer, nicht a-regulaer: True
+  gleicher Typ, 650 Paare: groesste Uebereinstimmung min 2 max 2; verschiedener Typ, 676 Paare: min 3 max 3
+  Parabelnetze: True; Lemma M: True; (T||): True; (TT) verletzt in 0 von 650 Paaren gleichen Typs
+
+== (d) PG(2,8): die 70 reinen Netze ==
+PG(2,8): 70 reine Netze {a0+b0 x+c g(x)}, g in x^2, x^4, 1/(x+x0) (x0 in F_8), als Funktionen auf F_8*
+  jedes eine Schicht: True; alle Woerter Boegen: True; verschiedene Boegen insgesamt: 4480 (70*64 = 4480)
+  jeder Bogen genau ein Ergaenzungspunkt auf a: True; genau einer auf l_oo: True
+  a-regulaer: 70 von 70; b-regulaer: 70 von 70
+  Paare 2415, vertraeglich: 210, davon in derselben Familie (gleiches g): 210; groesste Uebereinstimmung: 2:210 3:980 4:1225
+  Fahne (V,l_oo), Netz = Bogen + Punkt auf a: alle Parabelnetze: True; Lemma M: True; (TT) verletzt in 2205 der 2205 unvertraeglichen und 0 der 210 vertraeglichen Paare
+  Fahne (V,a), Netz = Bogen + Punkt auf l_oo, nach (x,y)->(1/x,y/x): alle Parabelnetze: True; Lemma M: True; (TT) verletzt in 2205 der 2205 unvertraeglichen und 0 der 210 vertraeglichen Paare
+  Handbeispiel y=x^2, y=c'x^4+1+c' (c' nicht 0,1; 6 Werte): beide Parabeln: True; y=1 trifft beide nur in x=1: True; gemeinsame Punkte je c': [2]
+
+== (d) optional: alle Netze von PG(2,8) ==
+PG(2,8), Lage ((oo),{x=0,l_oo}): Boegen der Form 4480 (erwartet 4480 = 10*8^2*7)
+  Ergaenzungspunkte auf a je Bogen (Anzahl 0,1,2,..): 0 4480 0 0; auf l_oo: 0 4480 0 0
+  Boegen ausserhalb der 70 reinen Netze / Zuordnungsfehler: 0
+  Boegen je Punktpaar: min 70 max 70 (erwartet 70)
+  Netze (exakte Ueberdeckungen der 1344 Punktpaare): 5950, Suchknoten 738580
+  davon rein (alle 64 Boegen aus einem der 70 reinen Netze): 70, gemischt: 5880
+  a-regulaer: 5950, b-regulaer: 5950, beides: 5950; Boegen in Netzen ohne eindeutigen Ergaenzungspunkt: 0
+
+== (e) tw27 ==
+tw27: GF(27) mit x^3+0x^2+2x+1, x*m = x m + x^3 m^9; Geraden y = x*m + b bilden affine Ebene: True; x*m kommutativ: False
+  {+x^4 + x*m + b}: Schicht: True; alle Boegen: True; Ergaenzungspunkt genau (0,b) auf a, keiner auf l_oo: True; (R2)/a-regulaer: True; b-regulaer: False
+  {-x^4 + x*m + b}: Schicht: True; alle Boegen: True; Ergaenzungspunkt genau (0,b) auf a, keiner auf l_oo: True; (R2)/a-regulaer: True; b-regulaer: False
+  die beiden Schichten: gemeinsame Boegen 0, groesste Uebereinstimmung 2 (vertraeglich: True)
+  ergaenzte Netze auf 27 Senkrechten: Parabelnetze: True; Lemma M: True; groesste Uebereinstimmung der Netze 2; (TT) verletzt an 0 Fahnen
+  Beobachtung (T||) in beiden Netzen: True
