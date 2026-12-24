@@ -1,0 +1,20 @@
+== C(x^122) ueber GF(729): vier Teillaeufe, dann Abschluss ==
+GF(3^6) f = 1:122: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Teil 0/4: Funde 1
+FUND 0 0 0 0 0 0
+GF(3^6) f = 1:122: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Teil 1/4: Funde 0
+GF(3^6) f = 1:122: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Teil 2/4: Funde 0
+GF(3^6) f = 1:122: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Teil 3/4: Funde 0
+GF(3^6) f = 1:122: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 68 von 729
+  |C(f)| = 1 (Funde vor Abschluss 1), davon punktsymmetrisch 1, C(f) Spreizmenge: ja
+  Fehler 0
+  M(e_i): 0 0 0 0 0 0
