@@ -1,0 +1,104 @@
+Teil A: F2, Lemma E, (E1) an geradeneinfachen blockierenden Mengen (K gierig, wenn nicht angegeben)
+CA(33;3,5,3): |S|=33 d/Q=2.000 |K|=15 U=12 gamma=1.222 P_KR/Jd=0.800 F2: d/Q>=- | jeder Teilcode <= 18 = 0.667 B
+    Guthaben/((q-1)B): gesamt=2.222 an K=0.889 gute Paare=0.593 arme Paare=0.741 | (E1) rechts/links=2.644 (E2) rechts/links=7.556
+    Wuerfeldefekt: max=2 Mittel=1.333 nach k gewichtet=1.400 | F4a: d/Q >= 0.200
+CA(34;3,5,3): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(35;3,5,3): |S|=35 d/Q=2.667 |K|=13 U=14 gamma=1.593 P_KR/Jd=0.550 F2: d/Q>=- | jeder Teilcode <= 19 = 0.704 B
+    Guthaben/((q-1)B): gesamt=2.630 an K=0.764 gute Paare=0.360 arme Paare=1.506 | (E1) rechts/links=2.700 (E2) rechts/links=9.148
+    Wuerfeldefekt: max=3 Mittel=1.556 nach k gewichtet=1.712 | F4a: d/Q >= 0.164
+CA(36;3,5,3): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(40;3,5,3): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(45;3,5,3)+: |S|=45 d/Q=6.000 |K|=10 U=17 gamma=2.148 P_KR/Jd=0.367 F2: d/Q>=- | jeder Teilcode <= 23 = 0.852 B
+    Guthaben/((q-1)B): gesamt=4.722 an K=0.895 gute Paare=0.563 arme Paare=3.265 | (E1) rechts/links=3.365 (E2) rechts/links=19.370
+    Wuerfeldefekt: max=3 Mittel=1.889 nach k gewichtet=1.989 | F4a: d/Q >= 0.164
+CA(45;3,5,3)-: |S|=45 d/Q=6.000 |K|=10 U=17 gamma=2.148 P_KR/Jd=0.367 F2: d/Q>=- | jeder Teilcode <= 23 = 0.852 B
+    Guthaben/((q-1)B): gesamt=4.722 an K=0.895 gute Paare=0.563 arme Paare=3.265 | (E1) rechts/links=3.354 (E2) rechts/links=19.333
+    Wuerfeldefekt: max=3 Mittel=1.889 nach k gewichtet=1.983 | F4a: d/Q >= 0.164
+CA(328;4,6,4): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(340;4,6,4): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(380;4,6,4): uebersprungen (blockierend=True, geradeneinfach=False)
+CA(4250;5,7,5): |S|=4250 d/Q=9.000 |K|=859 U=2266 gamma=4.076 P_KR/Jd=0.316 F2: d/Q>=- | jeder Teilcode <= 2172 = 0.695 B
+    Guthaben/((q-1)B): gesamt=3.610 an K=0.477 gute Paare=0.289 arme Paare=2.844 | (E1) rechts/links=2.890 (E2) rechts/links=17.781
+    Wuerfeldefekt: max=5 Mittel=3.626 nach k gewichtet=3.915 | F4a: d/Q >= 0.317
+ausgeduennt q=3 N=45: |S|=45 d/Q=6.000 |K|=9 U=18 gamma=2.333 P_KR/Jd=0.411 F2: d/Q>=- | jeder Teilcode <= 23 = 0.852 B
+    Guthaben/((q-1)B): gesamt=5.333 an K=0.938 gute Paare=0.071 arme Paare=4.324 | (E1) rechts/links=3.347 (E2) rechts/links=20.741
+    Wuerfeldefekt: max=3 Mittel=2.000 nach k gewichtet=2.083 | F4a: d/Q >= 0.164
+ausgeduennt q=4 N=525: |S|=525 d/Q=16.812 |K|=69 U=187 gamma=3.383 P_KR/Jd=0.331 F2: d/Q>=- | jeder Teilcode <= 264 = 1.031 B
+    Guthaben/((q-1)B): gesamt=8.314 an K=1.036 gute Paare=1.771 arme Paare=5.507 | (E1) rechts/links=3.784 (E2) rechts/links=39.637
+    Wuerfeldefekt: max=4 Mittel=2.922 nach k gewichtet=2.944 | F4a: d/Q >= 0.246
+ausgeduennt q=5 N=7151: |S|=7151 d/Q=32.208 |K|=669 U=2456 gamma=4.501 P_KR/Jd=0.259 F2: d/Q>=- | jeder Teilcode <= 3585 = 1.147 B
+    Guthaben/((q-1)B): gesamt=11.053 an K=0.979 gute Paare=0.391 arme Paare=9.682 | (E1) rechts/links=4.074 (E2) rechts/links=62.083
+    Wuerfeldefekt: max=5 Mittel=3.930 nach k gewichtet=3.941 | F4a: d/Q >= 0.317
+Teil B: Spuren von MDS-Codes (Satz F1); je Familie die groesste und die kleinste Faser
+  q Q' Alphabet | |K| U0 | max f, f*, J | max Wuerfeldefekt, 2(Q'-q) | |R| >= , d >= , d/B >=
+  3  4 F*                 |     18      9 |   6   8  10 |  1  2 |     15      6 0.222
+  3  4 F*                 |     15     12 |   8   8  10 |  2  2 |     15      3 0.111
+  3  5 {0,1,2}            |     13     14 |   8  12  10 |  2  4 |     18      4 0.148
+  3  5 {0,1,2}            |      9     18 |  10  12  10 |  3  4 |     18      0 0.000
+  3  5 {0,1,3}, mit inf   |     12     15 |   9  12  10 |  3  4 |     17      2 0.074
+  3  5 {0,1,3}, mit inf   |      8     19 |  10  12  10 |  3  4 |     19      0 0.000
+  3  7 Quadrate           |      8     19 |  10  20  10 |  3  8 |     19      0 0.000
+  3  7 Quadrate           |      3     24 |  10  20  10 |  3  8 |     24      0 0.000
+  4  5 F*                 |    164     92 |  10  10  15 |  2  2 |    138     46 0.180
+  4  5 F*                 |    160     96 |  10  10  15 |  2  2 |    144     48 0.188
+  4  7 {0,1,2,3}          |     89    167 |  15  20  15 |  4  6 |    167      0 0.000
+  4  7 {0,1,2,3}          |     78    178 |  15  20  15 |  4  6 |    178      0 0.000
+  4  7 {0,1,2,4}, mit inf |     88    168 |  15  20  15 |  4  6 |    168      0 0.000
+  4  7 {0,1,2,4}, mit inf |     80    176 |  15  20  15 |  4  6 |    176      0 0.000
+  4  8 F_2-Unterraum      |    128    128 |  10  25  15 |  2  8 |    192     64 0.250
+  4  9 {1,2,4,8}          |     60    196 |  15  30  15 |  4 10 |    196      0 0.000
+  4  9 {1,2,4,8}          |     48    208 |  15  30  15 |  4 10 |    208      0 0.000
+  5  7 {0..4}             |   1601   1524 |  18  18  21 |  4  4 |   1778    254 0.081
+  5  7 {0..4}             |   1592   1533 |  18  18  21 |  4  4 |   1789    256 0.082
+  5  7 {1..5}, mit inf    |   1603   1522 |  18  18  21 |  4  4 |   1776    254 0.081
+  5  7 {1..5}, mit inf    |   1588   1537 |  18  18  21 |  4  4 |   1794    257 0.082
+  5  8 {0..4}             |   1255   1870 |  19  24  21 |  5  6 |   2067    197 0.063
+  5  8 {0..4}             |   1177   1948 |  21  24  21 |  5  6 |   1948      0 0.000
+  5  9 {0..4}             |    981   2144 |  21  30  21 |  5  8 |   2144      0 0.000
+  5  9 {0..4}             |    936   2189 |  21  30  21 |  5  8 |   2189      0 0.000
+  5 11 Quadrate           |    666   2459 |  21  42  21 |  5 12 |   2459      0 0.000
+  5 11 Quadrate           |    600   2525 |  21  42  21 |  5 12 |   2525      0 0.000
+  6  7 F*                 |  34278  12378 |  14  14  28 |  2  2 |  24756  12378 0.265
+  6  7 F*                 |  34272  12384 |  14  14  28 |  2  2 |  24768  12384 0.265
+  6  8 {0..5}             |  26256  20400 |  19  21  28 |  4  4 |  30064   9664 0.207
+  6  8 {0..5}             |  26240  20416 |  21  21  28 |  4  4 |  27222   6806 0.146
+  6  9 {0..5}             |  20898  25758 |  22  28  28 |  6  6 |  32783   7025 0.151
+  6  9 {0..5}             |  20655  26001 |  24  28  28 |  6  6 |  30335   4334 0.093
+  6 11 {0..5}             |  14266  32390 |  28  42  28 |  6 10 |  32390      0 0.000
+  6 11 {0..5}             |  13512  33144 |  28  42  28 |  6 10 |  33144      0 0.000
+Teil C: Ergaenzungen aus witness/ (K = Faser, R von solve.py)
+q3_Q4_R_beliebig: |S|=33 d/Q=2.000 |K|=18 U=9 gamma=0.667 P_KR/Jd=1.000 F2: d/Q>=- | jeder Teilcode <= 19 = 0.704 B
+    Guthaben/((q-1)B): gesamt=2.222 an K=1.111 gute Paare=1.111 arme Paare=0.000 | (E1) rechts/links=2.833 (E2) rechts/links=7.778
+    Wuerfeldefekt: max=1 Mittel=1.000 nach k gewichtet=1.000 | F4a: d/Q >= 0.257
+    q3_Q4_R_beliebig.txt: |K|=18 |R|=15 N=33 d=6 P_KR=60 O=0
+q3_Q4_R_einfach: |S|=33 d/Q=2.000 |K|=18 U=9 gamma=0.667 P_KR/Jd=1.000 F2: d/Q>=- | jeder Teilcode <= 19 = 0.704 B
+    Guthaben/((q-1)B): gesamt=2.222 an K=1.111 gute Paare=1.111 arme Paare=0.000 | (E1) rechts/links=2.833 (E2) rechts/links=7.778
+    Wuerfeldefekt: max=1 Mittel=1.000 nach k gewichtet=1.000 | F4a: d/Q >= 0.257
+    q3_Q4_R_einfach.txt: |K|=18 |R|=15 N=33 d=6 P_KR=60 O=0
+q3_Q5_R_beliebig: |S|=33 d/Q=2.000 |K|=13 U=14 gamma=1.593 P_KR/Jd=0.667 F2: d/Q>=- | jeder Teilcode <= 18 = 0.667 B
+    Guthaben/((q-1)B): gesamt=2.222 an K=0.741 gute Paare=0.000 arme Paare=1.481 | (E1) rechts/links=2.444 (E2) rechts/links=7.407
+    Wuerfeldefekt: max=2 Mittel=1.556 nach k gewichtet=1.667 | F4a: d/Q >= 0.200
+    q3_Q5_R_beliebig.txt: |K|=13 |R|=20 N=33 d=6 P_KR=40 O=20
+q3_Q5_R_einfach: |S|=33 d/Q=2.000 |K|=13 U=14 gamma=1.593 P_KR/Jd=0.667 F2: d/Q>=- | jeder Teilcode <= 18 = 0.667 B
+    Guthaben/((q-1)B): gesamt=2.222 an K=0.741 gute Paare=0.000 arme Paare=1.481 | (E1) rechts/links=2.444 (E2) rechts/links=7.407
+    Wuerfeldefekt: max=2 Mittel=1.556 nach k gewichtet=1.667 | F4a: d/Q >= 0.200
+    q3_Q5_R_einfach.txt: |K|=13 |R|=20 N=33 d=6 P_KR=40 O=20
+q3_Q7_R_beliebig: uebersprungen (blockierend=True, geradeneinfach=False)
+    q3_Q7_R_beliebig.txt: |K|=8 |R|=26 N=34 blockierend=True (nicht geradeneinfach)
+q3_Q7_R_einfach: |S|=35 d/Q=2.667 |K|=8 U=19 gamma=2.519 P_KR/Jd=0.450 F2: d/Q>=- | jeder Teilcode <= 18 = 0.667 B
+    Guthaben/((q-1)B): gesamt=2.648 an K=0.605 gute Paare=0.219 arme Paare=1.824 | (E1) rechts/links=2.601 (E2) rechts/links=9.407
+    Wuerfeldefekt: max=3 Mittel=2.111 nach k gewichtet=2.050 | F4a: d/Q >= 0.164
+    q3_Q7_R_einfach.txt: |K|=8 |R|=27 N=35 d=8 P_KR=36 O=44
+q4_Q5_R_beliebig: uebersprungen (blockierend=True, geradeneinfach=False)
+    q4_Q5_R_beliebig.txt: |K|=164 |R|=199 N=363 blockierend=True (nicht geradeneinfach)
+q4_Q5_R_einfach: |S|=362 d/Q=6.625 |K|=164 U=92 gamma=1.156 P_KR/Jd=0.732 F2: d/Q>=- | jeder Teilcode <= 198 = 0.773 B
+    Guthaben/((q-1)B): gesamt=3.645 an K=1.320 gute Paare=1.862 arme Paare=0.462 | (E1) rechts/links=3.016 (E2) rechts/links=13.594
+    Wuerfeldefekt: max=2 Mittel=1.438 nach k gewichtet=1.453 | F4a: d/Q >= 0.356
+    q4_Q5_R_einfach.txt: |K|=164 |R|=198 N=362 d=106 P_KR=1164 O=426
+q4_Q7_R_beliebig: uebersprungen (blockierend=True, geradeneinfach=False)
+    q4_Q7_R_beliebig.txt: |K|=89 |R|=311 N=400 blockierend=True (nicht geradeneinfach)
+q4_Q7_R_einfach: |S|=404 d/Q=9.250 |K|=89 U=167 gamma=2.914 P_KR/Jd=0.459 F2: d/Q>=- | jeder Teilcode <= 209 = 0.816 B
+    Guthaben/((q-1)B): gesamt=4.855 an K=0.997 gute Paare=1.261 arme Paare=2.598 | (E1) rechts/links=3.228 (E2) rechts/links=21.731
+    Wuerfeldefekt: max=4 Mittel=2.609 nach k gewichtet=2.612 | F4a: d/Q >= 0.246
+    q4_Q7_R_einfach.txt: |K|=89 |R|=315 N=404 d=148 P_KR=1018 O=1202
+Kontrollen: 677604, fehlgeschlagen: 0

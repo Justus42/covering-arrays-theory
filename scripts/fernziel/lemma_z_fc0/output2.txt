@@ -1,0 +1,12 @@
+CA(33;3,5,3): N=33 |K|=15 P_KR=48 Summe(cov-1)+=120 Summe(m-1)Y=212 Summe uk=84 (E1) rechts=317.3
+CA(35;3,5,3): N=35 |K|=17 P_KR=66 Summe(cov-1)+=142 Summe(m-1)Y=264 Summe uk=94 (E1) rechts=418.0
+CA(45;3,5,3)+: N=45 |K|=10 P_KR=82 Summe(cov-1)+=255 Summe(m-1)Y=878 Summe uk=341 (E1) rechts=886.0
+CA(45;3,5,3)-: N=45 |K|=11 P_KR=87 Summe(cov-1)+=255 Summe(m-1)Y=837 Summe uk=323 (E1) rechts=877.0
+q3_Q4_R_beliebig: N=33 |K|=18 P_KR=60 Summe(cov-1)+=120 Summe(m-1)Y=180 Summe uk=60 (E1) rechts=340.0
+q3_Q4_R_einfach: N=33 |K|=18 P_KR=60 Summe(cov-1)+=120 Summe(m-1)Y=180 Summe uk=60 (E1) rechts=340.0
+q3_Q5_R_beliebig: N=33 |K|=13 P_KR=40 Summe(cov-1)+=120 Summe(m-1)Y=220 Summe uk=100 (E1) rechts=293.3
+q3_Q5_R_einfach: N=33 |K|=13 P_KR=40 Summe(cov-1)+=120 Summe(m-1)Y=220 Summe uk=100 (E1) rechts=293.3
+q3_Q7_R_einfach: N=35 |K|=8 P_KR=36 Summe(cov-1)+=143 Summe(m-1)Y=360 Summe uk=164 (E1) rechts=372.0
+q4_Q5_R_einfach: N=362 |K|=164 P_KR=1164 Summe(cov-1)+=2799 Summe(m-1)Y=7574 Summe uk=3080 (E1) rechts=8443.0
+q4_Q7_R_einfach: N=404 |K|=89 P_KR=1018 Summe(cov-1)+=3729 Summe(m-1)Y=15930 Summe uk=7733 (E1) rechts=12037.0
+Kontrollen: 207, fehlgeschlagen: 0
