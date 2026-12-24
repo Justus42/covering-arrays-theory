@@ -1,0 +1,29 @@
+Sternrelaxation, CP-SAT, Zeitlimit 300 s je Fall, vier Threads, Seed 20261224
+q=5 m=2 opus: INFEASIBLE 0.1s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=5 m=2 tief: FEASIBLE 0.2s K-Woerter=8 | Schranke (q-m)^2-|m^2-q| = 8
+q=5 m=3 opus: INFEASIBLE 0.1s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=5 m=3 tief: FEASIBLE 0.0s K-Woerter=0 | Schranke (q-m)^2-|m^2-q| = 0
+q=7 m=2 opus: INFEASIBLE 0.5s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=7 m=2 tief: FEASIBLE 2.0s K-Woerter=22 | Schranke (q-m)^2-|m^2-q| = 22
+q=7 m=3 opus: INFEASIBLE 0.4s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=7 m=3 tief: FEASIBLE 1.0s K-Woerter=14 | Schranke (q-m)^2-|m^2-q| = 14
+q=7 m=4 opus: INFEASIBLE 0.3s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=7 m=4 tief: FEASIBLE 0.3s K-Woerter=0 | Schranke (q-m)^2-|m^2-q| = 0
+q=9 m=2 opus: INFEASIBLE 2.3s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=9 m=2 tief: FEASIBLE 5.7s K-Woerter=44 | Schranke (q-m)^2-|m^2-q| = 44
+q=9 m=3 opus: OPTIMAL 2.5s K-Woerter=36 | m^2 = q: keine Aussage
+q=9 m=3 tief: OPTIMAL 4.4s K-Woerter=36 | Schranke (q-m)^2-|m^2-q| = 36
+q=9 m=4 opus: INFEASIBLE 1.8s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=9 m=4 tief: FEASIBLE 2.2s K-Woerter=18 | Schranke (q-m)^2-|m^2-q| = 18
+q=9 m=5 opus: INFEASIBLE 1.4s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=9 m=5 tief: FEASIBLE 1.5s K-Woerter=0 | Schranke (q-m)^2-|m^2-q| = 0
+q=11 m=2 opus: INFEASIBLE 6.8s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=11 m=2 tief: FEASIBLE 24.7s K-Woerter=74 | Schranke (q-m)^2-|m^2-q| = 74
+q=11 m=3 opus: INFEASIBLE 5.8s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=11 m=3 tief: FEASIBLE 32.0s K-Woerter=62 | Schranke (q-m)^2-|m^2-q| = 62
+q=11 m=4 opus: INFEASIBLE 4.3s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=11 m=4 tief: FEASIBLE 19.3s K-Woerter=44 | Schranke (q-m)^2-|m^2-q| = 44
+q=11 m=5 opus: INFEASIBLE 4.7s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=11 m=5 tief: FEASIBLE 8.8s K-Woerter=22 | Schranke (q-m)^2-|m^2-q| = 22
+q=11 m=6 opus: INFEASIBLE 4.3s K-Woerter=- | m^2 != q: unerfuellbar (Folgerung L3)
+q=11 m=6 tief: FEASIBLE 5.7s K-Woerter=0 | Schranke (q-m)^2-|m^2-q| = 0
