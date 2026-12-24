@@ -1,0 +1,10 @@
+q3_Q4 einfach: |K|=18 Kandidaten=45 Status=OPTIMAL |R|>=15 |R|<=15 N<=33 Zeit=0s
+q3_Q4 beliebig: |K|=18 Kandidaten=225 Status=OPTIMAL |R|>=15 |R|<=15 N<=33 Zeit=0s
+q3_Q5 einfach: |K|=13 Kandidaten=100 Status=OPTIMAL |R|>=20 |R|<=20 N<=33 Zeit=0s
+q3_Q5 beliebig: |K|=13 Kandidaten=230 Status=OPTIMAL |R|>=20 |R|<=20 N<=33 Zeit=2s
+q3_Q7 einfach: |K|=8 Kandidaten=155 Status=FEASIBLE |R|>=26 |R|<=27 N<=35 Zeit=20s
+q3_Q7 beliebig: |K|=8 Kandidaten=235 Status=FEASIBLE |R|>=24 |R|<=26 N<=34 Zeit=20s
+q4_Q5 einfach: |K|=164 Kandidaten=980 Status=FEASIBLE |R|>=142 |R|<=198 N<=362 Zeit=400s
+q4_Q5 beliebig: |K|=164 Kandidaten=3932 Status=FEASIBLE |R|>=118 |R|<=199 N<=363 Zeit=400s
+q4_Q7 einfach: |K|=89 Kandidaten=2405 Status=FEASIBLE |R|>=181 |R|<=315 N<=404 Zeit=400s
+q4_Q7 beliebig: |K|=89 Kandidaten=4007 Status=FEASIBLE |R|>=177 |R|<=311 N<=400 Zeit=401s

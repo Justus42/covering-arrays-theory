@@ -3380,3 +3380,32 @@ Lieferung: [`GEGENLESE_K1_K2_HELIUM.md`](GEGENLESE_K1_K2_HELIUM.md), Prüfer `sc
 - **K1 (Kopplung, Nachtrag 229): trägt.** Keine Doppelzählung bei der Teilung von Nachbarinzidenzen und Eckpaaren; Konstante in O(√q·B) exakt D + C′. Eine echte asymptotische Lücke in S3: E_ℓ = o(qB) gilt bei s = o(q) nur mit r = o(√q·Q), mit nur w ≤ 1 erst ab s = o(√q); leicht reparierbar (Geltungsbereich entsprechend eingeschränkt). → **Nr. 370 (B).**
 - **K2 (nabenreicher Fall, Nachtrag 233): trägt vollständig**, vier kleine Präzisierungen. (FC₀) ist logisch genau das fehlende Gegenstück zu N17 (i). → **Nr. 371 (B).**
 - **Teil 2:** K1 liefert weder für (St) noch für (FC₀) unmittelbar eine Schranke: (St) betrifft eine einzelne Schicht, und bei (FC₀) ist der Zusatz R um den Faktor q² größer als das Budget O(Q). Vermutete Schnittstelle: ein gemischtes Moment zwischen der Deckung durch den Code K und der Überschussmasse von R, analog zu K1-(6).
+
+## Nachtrag 235 – Lemma Z, Fast-Code-Fall (FC₀) (Fable, PR #723), 24.12.2026
+
+Lieferung: [`LEMMA_Z_FC0.md`](LEMMA_Z_FC0.md), `scripts/fernziel/lemma_z_fc0/` (Prüfer `check.py`, `check2.py`; CP-SAT-Zeugen unter `witness/`, nicht Teil der Reproduktion). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` meldet beide Ausgaben bytegleich (15 s, 677 811 Einzelkontrollen).
+- **Ergebnis (Belegart C):** (FC₀) bleibt offen, ist aber eingegrenzt.
+  - **F4 (Entleerung):** Für jeden Teilcode K ⊆ S gilt (q−1)B ≤ 5·P_KR + (6/q)·Σ_c u(c)·k(c) über die Dreierschnitte, mit Defekt u(c) = q − |K ∩ c| und Überschuss k(c); Kern Lemma E.
+  - **F4a:** Trägt jeder Dreierschnitt mindestens q − u Wörter von K, so ist d ≥ (2(q−4)/(2u+5))·Q. **Lemma Z gilt damit im gleichmäßigen Fast-Code-Fall**; die Hamming-Fasern haben u ≤ 2.
+  - **F4b / (KD):** (FC₀) ist gleichwertig dazu, dass der Überschuss nicht zu einem festen Anteil in K-armen Würfeln liegt. Das ist Heliums gemischtes Moment (Nachtrag 234), jetzt als Σ_c u(c)k(c).
+  - **F2 (Packungsdefekt):** d/Q ≥ (1−O(1/q))(1+γ)/γ mit (q+2)U = (1+γ)B.
+  - **F1 (MDS-Spuren):** N19 gilt für jede Spur eines MDS-Codes über einem Alphabet Q′ < 3q/2, auch nichtlinear und für jedes q; für alle diese Fast-Codes ist (FC₀) bewiesen.
+  - **Negativbefund:** Zählungen bis zu Dreierschnitten schließen (KD) nicht (Budget an K-armen Würfeln um ≈ 4Cεq³ zu groß).
+  - **Kleine Fälle:** Die Hamming-Faser bei q = 3 liegt in einem optimalen CA(33;3,5,3); bei q = 4 kostet die kleinste Ergänzung der Faser (164 Wörter) zwischen 302 und 362 Zeilen, keine unterbietet 328.
+- **Einordnung:** Für Lemma Z bleiben (St) und (KD). Die Fremdgegenlese von F1, F4 und F4a lohnt sich gebündelt mit dem nächsten Lemma-Z-Schritt.
+
+## Nachtrag 236 – Stärke 5, Vermutung (SS) (Fable, PR #724), 24.12.2026
+
+Lieferung: [`STAERKE5_SS_FABLE.md`](STAERKE5_SS_FABLE.md), `scripts/fernziel/staerke5_ss/` mit eigenfamiliärer Gegenprüfung unter `gegenlese/`; Zeile STAERKE5 in `docs/ANSAETZE.md` aktualisiert. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; voller Lauf von `run_all.sh` bytegleich (rund 6 min auf 2 Kernen).
+- **Ergebnis:** (SS) weder bewiesen noch widerlegt. Belegart C.
+  - **Satz F (Fahnenzerlegung):** Reguläre Schichten (jeder Bogen ergänzbar, gleicher Ergänzungspunkt ⇒ punktfremd) sind Parabelnetze einer Fahne (V, Tangente). Die zwei Cliquen aus Nachtrag 232 sind die zwei Fahnen (V, a) und (V, b).
+  - **Reduktion:** (R) „jede Schicht regulär“ und (PN) „höchstens q−1 disjunkte Parabelnetze je Fahne“ ergeben (SS). (PN) folgt aus (C) (Singleton) oder (TT) (Schubfach); (E) und (PN) ergeben (D3).
+  - **Satz 5:** In PG(2,q), q ungerade, gibt es genau q−1 Parabelnetze je Fahne; die regulären Schichten bilden 2K_{q−1}.
+  - **Gerade Ordnung:** In PG(2,8) sind alle 5950 Netze regulär, (PN) und (TT) sind falsch. Die Ungeradheit geht in (PN) ein.
+  - **Relaxation (Negativbefund):** Mit drei Zusatzgeraden ist die Schranke 3(q−1) in PG(2,q) für q = 7, 9, 11, 13 verletzt (bogenfremde Schichten aus vollständigen (q−1)-Bögen), für q = 17 bis 27 erfüllt.
+  - **Daten:** Alle bekannten Schichten ungerader Ordnung sind regulär (PG(2,q) bis 27, tw27, Dickson 81, Coulter–Matthews 81).
+- **Einordnung:** Stärke 5 hängt jetzt an zwei klar benannten Ebenenaussagen: (R) jede Schicht ist regulär, und (PN) höchstens q−1 disjunkte Parabelnetze je Fahne. Beide sind kleiner als (SS) und an den bekannten Ebenen erfüllt.
