@@ -1,0 +1,190 @@
+tw27: 26 Autotopismen geprueft, (1) -> (b) fuer alle b != 0
+tw27op: 26 Autotopismen geprueft, (1) -> (b) fuer alle b != 0
+tw27 P=inf j=0 (ohne Gruppe)
+q 27  planar 1  |T| 2  Knoten 373934250
+  Paare 1; gemeinsame Punkte ausser P,u: 0:1; max Kreuzschnitt der Netze (C): 2:1
+  Fehler 0
+tw27 P=0 j=inf (ohne Gruppe)
+q 27  planar 1  |T| 0  Knoten 365212844
+  Fehler 0
+tw27 P=1 j=0 (ohne Gruppe)
+q 27  planar 1  |T| 0  Knoten 365846046
+  Fehler 0
+tw27op P=inf j=0 (ohne Gruppe)
+q 27  planar 1  |T| 2  Knoten 373934250
+  Paare 1; gemeinsame Punkte ausser P,u: 0:1; max Kreuzschnitt der Netze (C): 2:1
+  Fehler 0
+tw27op P=0 j=inf (ohne Gruppe)
+q 27  planar 1  |T| 0  Knoten 365212844
+  Fehler 0
+tw27op P=1 j=0 (ohne Gruppe)
+q 27  planar 1  |T| 0  Knoten 365846046
+  Fehler 0
+gandre27a P=inf j=0 C*=1 (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=1: N 0  Knoten 14036306
+  Fehler 0
+gandre27a P=0 j=inf C*=1 (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=1: N 0  Knoten 14030533
+  Fehler 0
+gandre27a P=1 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=2 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=3 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=4 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=5 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=6 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=7 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=8 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=9 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=10 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=11 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=12 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=13 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=14 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=15 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=16 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=17 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=18 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=19 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=20 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=21 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27a P=22 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=23 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=24 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=25 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27a P=26 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=inf j=0 C*=1 (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=1: N 0  Knoten 14030533
+  Fehler 0
+gandre27b P=0 j=inf C*=1 (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=1: N 0  Knoten 14036306
+  Fehler 0
+gandre27b P=1 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=2 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=3 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=4 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=5 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=6 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=7 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=8 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=9 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=10 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=11 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=12 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=13 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=14 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=15 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=16 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=17 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=18 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=19 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=20 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=21 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14014924
+  Fehler 0
+gandre27b P=22 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=23 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=24 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=25 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
+gandre27b P=26 j=0 C*=inf (Gruppe der Ordnung 26 geprueft: |T| = 26 N)
+q 27  planar 1  normiert f(1)=2: N 0  Knoten 14010849
+  Fehler 0
