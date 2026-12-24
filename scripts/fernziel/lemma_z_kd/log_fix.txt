@@ -1,0 +1,37 @@
+q3_CA33: |S|=33 d=6 alpha(G(S)): OPTIMAL 18 (Schranke 18) Zeit=0.0s
+    K0=18 max: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.000 gewichtet=1.000 Verhaeltnis=1.000 Zeit=0.1s
+    K0=18 min: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.000 gewichtet=1.000 Verhaeltnis=1.000 Zeit=0.0s
+    K0=16 max: OPTIMAL Summe uk=76 Summe k=60 Mittel u=1.222 gewichtet=1.267 Verhaeltnis=1.036 Zeit=0.1s
+    K0=16 min: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.222 gewichtet=1.000 Verhaeltnis=0.818 Zeit=0.0s
+    K0=9 max: OPTIMAL Summe uk=132 Summe k=60 Mittel u=2.000 gewichtet=2.200 Verhaeltnis=1.100 Zeit=0.0s
+    K0=9 min: OPTIMAL Summe uk=108 Summe k=60 Mittel u=2.000 gewichtet=1.800 Verhaeltnis=0.900 Zeit=0.0s
+q3_Faser33: |S|=33 d=6 alpha(G(S)): OPTIMAL 18 (Schranke 18) Zeit=0.0s
+    K0=18 max: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.000 gewichtet=1.000 Verhaeltnis=1.000 Zeit=0.0s
+    K0=18 min: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.000 gewichtet=1.000 Verhaeltnis=1.000 Zeit=0.0s
+    K0=16 max: OPTIMAL Summe uk=76 Summe k=60 Mittel u=1.222 gewichtet=1.267 Verhaeltnis=1.036 Zeit=0.1s
+    K0=16 min: OPTIMAL Summe uk=60 Summe k=60 Mittel u=1.222 gewichtet=1.000 Verhaeltnis=0.818 Zeit=0.0s
+    K0=9 max: OPTIMAL Summe uk=132 Summe k=60 Mittel u=2.000 gewichtet=2.200 Verhaeltnis=1.100 Zeit=0.1s
+    K0=9 min: OPTIMAL Summe uk=108 Summe k=60 Mittel u=2.000 gewichtet=1.800 Verhaeltnis=0.900 Zeit=0.0s
+q4_Faser362: |S|=362 d=106 alpha(G(S)): OPTIMAL 164 (Schranke 164) Zeit=0.0s
+    K0=164 max: OPTIMAL Summe uk=3080 Summe k=2120 Mittel u=1.438 gewichtet=1.453 Verhaeltnis=1.011 Zeit=0.1s
+    K0=164 min: OPTIMAL Summe uk=3080 Summe k=2120 Mittel u=1.438 gewichtet=1.453 Verhaeltnis=1.011 Zeit=0.1s
+    K0=147 max: OPTIMAL Summe uk=3817 Summe k=2120 Mittel u=1.703 gewichtet=1.800 Verhaeltnis=1.057 Zeit=0.1s
+    K0=147 min: OPTIMAL Summe uk=3461 Summe k=2120 Mittel u=1.703 gewichtet=1.633 Verhaeltnis=0.959 Zeit=0.2s
+    K0=82 max: OPTIMAL Summe uk=6198 Summe k=2120 Mittel u=2.719 gewichtet=2.924 Verhaeltnis=1.075 Zeit=0.1s
+    K0=82 min: FEASIBLE Summe uk=5342 Summe k=2120 Mittel u=2.719 gewichtet=2.520 Verhaeltnis=0.927 Zeit=300.0s
+q4_Faser404: |S|=404 d=148 alpha(G(S)): FEASIBLE 95 (Schranke 117) Zeit=300.1s
+    K0=95 max: FEASIBLE Summe uk=7468 Summe k=2960 Mittel u=2.516 gewichtet=2.523 Verhaeltnis=1.003 Zeit=300.0s
+    K0=95 min: FEASIBLE Summe uk=7361 Summe k=2960 Mittel u=2.516 gewichtet=2.487 Verhaeltnis=0.989 Zeit=300.0s
+    K0=85 max: OPTIMAL Summe uk=8157 Summe k=2960 Mittel u=2.672 gewichtet=2.756 Verhaeltnis=1.031 Zeit=143.6s
+    K0=85 min: FEASIBLE Summe uk=7662 Summe k=2960 Mittel u=2.672 gewichtet=2.589 Verhaeltnis=0.969 Zeit=300.0s
+    K0=48 max: OPTIMAL Summe uk=9928 Summe k=2960 Mittel u=3.250 gewichtet=3.354 Verhaeltnis=1.032 Zeit=0.1s
+    K0=48 min: OPTIMAL Summe uk=9197 Summe k=2960 Mittel u=3.250 gewichtet=3.107 Verhaeltnis=0.956 Zeit=6.2s
+q5_CA4250: |S|=4250 d=1125 alpha(G(S)): FEASIBLE 1139 (Schranke 1505) Zeit=300.0s
+    K0=1139 max: FEASIBLE Summe uk=130763 Summe k=39375 Mittel u=3.178 gewichtet=3.321 Verhaeltnis=1.045 Zeit=300.0s
+    K0=1139 min: UNKNOWN Summe uk=-139219 Summe k=39375 Mittel u=3.178 gewichtet=-3.536 Verhaeltnis=-1.113 Zeit=300.0s
+    K0=1025 max: FEASIBLE Summe uk=151326 Summe k=39375 Mittel u=3.360 gewichtet=3.843 Verhaeltnis=1.144 Zeit=300.0s
+    K0=1025 min: FEASIBLE Summe uk=113451 Summe k=39375 Mittel u=3.360 gewichtet=2.881 Verhaeltnis=0.858 Zeit=300.0s
+    K0=570 max: OPTIMAL Summe uk=181595 Summe k=39375 Mittel u=4.088 gewichtet=4.612 Verhaeltnis=1.128 Zeit=15.1s
+    K0=570 min: FEASIBLE Summe uk=118285 Summe k=39375 Mittel u=4.088 gewichtet=3.004 Verhaeltnis=0.735 Zeit=300.0s
+Anmerkung (nachgetragen): Die Zeile 'K0=1139 min: UNKNOWN ...' enthaelt keine Loesung; die Zahlen dahinter sind bedeutungslos
+(Ausgabefehler bei Status UNKNOWN, in solve_fix.py danach behoben). Alle anderen Zeilen sind unveraendert.

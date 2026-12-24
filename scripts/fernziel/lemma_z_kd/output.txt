@@ -1,0 +1,176 @@
+Lochidentitaet (H), Punktform (P), zweites Moment (Q), Flaechenschranke (E'), (E3)
+CA(33;3,5,3): |S|=33 d=6 |K|=15 U=12 | P_KR=48 | Mittel u=1.333 nach k gewichtet=1.400 Verhaeltnis=1.050 | Ueberschuss in Wuerfeln mit u>=q/2: 0.400
+    (E3) rechts/links=3.467  (E2) rechts/((q-1)B)=7.556  | Flaechen (m>=2) mit Gleichheit in (E'): 8 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CA(35;3,5,3): |S|=35 d=8 |K|=13 U=14 | P_KR=44 | Mittel u=1.556 nach k gewichtet=1.712 Verhaeltnis=1.101 | Ueberschuss in Wuerfeln mit u>=q/2: 0.662
+    (E3) rechts/links=3.249  (E2) rechts/((q-1)B)=9.148  | Flaechen (m>=2) mit Gleichheit in (E'): 18 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CA(45;3,5,3)+: |S|=45 d=18 |K|=10 U=17 | P_KR=66 | Mittel u=1.889 nach k gewichtet=1.989 Verhaeltnis=1.053 | Ueberschuss in Wuerfeln mit u>=q/2: 0.833
+    (E3) rechts/links=3.511  (E2) rechts/((q-1)B)=19.370  | Flaechen (m>=2) mit Gleichheit in (E'): 35 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CA(45;3,5,3)-: |S|=45 d=18 |K|=10 U=17 | P_KR=66 | Mittel u=1.889 nach k gewichtet=1.983 Verhaeltnis=1.050 | Ueberschuss in Wuerfeln mit u>=q/2: 0.833
+    (E3) rechts/links=3.506  (E2) rechts/((q-1)B)=19.333  | Flaechen (m>=2) mit Gleichheit in (E'): 37 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CA(4250;5,7,5): |S|=4250 d=1125 |K|=859 U=2266 | P_KR=7459 | Mittel u=3.626 nach k gewichtet=3.915 Verhaeltnis=1.080 | Ueberschuss in Wuerfeln mit u>=q/2: 0.882
+    (E3) rechts/links=3.583  (E2) rechts/((q-1)B)=17.781  | Flaechen (m>=2) mit Gleichheit in (E'): 139 | Ueberschussanteil in Flaechen mit m>q/2: 0.476
+Faser q3_Q4 + Ergaenzung: |S|=33 d=6 |K|=18 U=9 | P_KR=60 | Mittel u=1.000 nach k gewichtet=1.000 Verhaeltnis=1.000 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+Faser q3_Q5 + Ergaenzung: |S|=33 d=6 |K|=13 U=14 | P_KR=40 | Mittel u=1.556 nach k gewichtet=1.667 Verhaeltnis=1.071 | Ueberschuss in Wuerfeln mit u>=q/2: 0.667
+    (E3) rechts/links=3.222  (E2) rechts/((q-1)B)=7.407  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+Faser q3_Q7 + Ergaenzung: |S|=35 d=8 |K|=8 U=19 | P_KR=36 | Mittel u=2.111 nach k gewichtet=2.050 Verhaeltnis=0.971 | Ueberschuss in Wuerfeln mit u>=q/2: 0.863
+    (E3) rechts/links=3.124  (E2) rechts/((q-1)B)=9.407  | Flaechen (m>=2) mit Gleichheit in (E'): 22 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+Faser q4_Q5 + Ergaenzung: |S|=362 d=106 |K|=164 U=92 | P_KR=1164 | Mittel u=1.438 nach k gewichtet=1.453 Verhaeltnis=1.011 | Ueberschuss in Wuerfeln mit u>=q/2: 0.491
+    (E3) rechts/links=3.765  (E2) rechts/((q-1)B)=13.594  | Flaechen (m>=2) mit Gleichheit in (E'): 70 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+Faser q4_Q7 + Ergaenzung: |S|=404 d=148 |K|=89 U=167 | P_KR=1018 | Mittel u=2.609 nach k gewichtet=2.612 Verhaeltnis=1.001 | Ueberschuss in Wuerfeln mit u>=q/2: 0.959
+    (E3) rechts/links=3.624  (E2) rechts/((q-1)B)=21.731  | Flaechen (m>=2) mit Gleichheit in (E'): 15 | Ueberschussanteil in Flaechen mit m>q/2: 0.300
+ausgeduennt q=3 N=45: |S|=45 d=18 |K|=9 U=18 | P_KR=74 | Mittel u=2.000 nach k gewichtet=2.083 Verhaeltnis=1.042 | Ueberschuss in Wuerfeln mit u>=q/2: 0.994
+    (E3) rechts/links=3.363  (E2) rechts/((q-1)B)=20.741  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+ausgeduennt q=4 N=525: |S|=525 d=269 |K|=69 U=187 | P_KR=1336 | Mittel u=2.922 nach k gewichtet=2.944 Verhaeltnis=1.008 | Ueberschuss in Wuerfeln mit u>=q/2: 0.986
+    (E3) rechts/links=3.726  (E2) rechts/((q-1)B)=39.637  | Flaechen (m>=2) mit Gleichheit in (E'): 3 | Ueberschussanteil in Flaechen mit m>q/2: 0.641
+ausgeduennt q=5 N=7151: |S|=7151 d=4026 |K|=669 U=2456 | P_KR=21923 | Mittel u=3.930 nach k gewichtet=3.941 Verhaeltnis=1.003 | Ueberschuss in Wuerfeln mit u>=q/2: 0.973
+    (E3) rechts/links=4.183  (E2) rechts/((q-1)B)=62.083  | Flaechen (m>=2) mit Gleichheit in (E'): 5 | Ueberschussanteil in Flaechen mit m>q/2: 0.741
+CP-SAT q3_CA33_fix_K16_max: |S|=33 d=6 |K|=16 U=11 | P_KR=52 | Mittel u=1.222 nach k gewichtet=1.267 Verhaeltnis=1.036 | Ueberschuss in Wuerfeln mit u>=q/2: 0.267
+    (E3) rechts/links=3.589  (E2) rechts/((q-1)B)=7.630  | Flaechen (m>=2) mit Gleichheit in (E'): 8 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_CA33_fix_K18_max: |S|=33 d=6 |K|=18 U=9 | P_KR=60 | Mittel u=1.000 nach k gewichtet=1.000 Verhaeltnis=1.000 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_CA33_fix_K9_max: |S|=33 d=6 |K|=9 U=18 | P_KR=24 | Mittel u=2.000 nach k gewichtet=2.200 Verhaeltnis=1.100 | Ueberschuss in Wuerfeln mit u>=q/2: 0.867
+    (E3) rechts/links=2.733  (E2) rechts/((q-1)B)=7.111  | Flaechen (m>=2) mit Gleichheit in (E'): 12 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_Faser33_fix_K16_max: |S|=33 d=6 |K|=16 U=11 | P_KR=52 | Mittel u=1.222 nach k gewichtet=1.267 Verhaeltnis=1.036 | Ueberschuss in Wuerfeln mit u>=q/2: 0.250
+    (E3) rechts/links=3.589  (E2) rechts/((q-1)B)=7.630  | Flaechen (m>=2) mit Gleichheit in (E'): 7 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_Faser33_fix_K18_max: |S|=33 d=6 |K|=18 U=9 | P_KR=60 | Mittel u=1.000 nach k gewichtet=1.000 Verhaeltnis=1.000 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_Faser33_fix_K9_max: |S|=33 d=6 |K|=9 U=18 | P_KR=24 | Mittel u=2.000 nach k gewichtet=2.200 Verhaeltnis=1.100 | Ueberschuss in Wuerfeln mit u>=q/2: 0.850
+    (E3) rechts/links=2.733  (E2) rechts/((q-1)B)=7.111  | Flaechen (m>=2) mit Gleichheit in (E'): 15 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N33_K10_max: |S|=33 d=6 |K|=10 U=17 | P_KR=28 | Mittel u=1.889 nach k gewichtet=2.067 Verhaeltnis=1.094 | Ueberschuss in Wuerfeln mit u>=q/2: 0.767
+    (E3) rechts/links=2.856  (E2) rechts/((q-1)B)=7.185  | Flaechen (m>=2) mit Gleichheit in (E'): 14 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N33_K13_max: |S|=33 d=6 |K|=13 U=14 | P_KR=40 | Mittel u=1.556 nach k gewichtet=1.667 Verhaeltnis=1.071 | Ueberschuss in Wuerfeln mit u>=q/2: 0.617
+    (E3) rechts/links=3.222  (E2) rechts/((q-1)B)=7.407  | Flaechen (m>=2) mit Gleichheit in (E'): 14 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N33_K15_max: |S|=33 d=6 |K|=15 U=12 | P_KR=48 | Mittel u=1.333 nach k gewichtet=1.400 Verhaeltnis=1.050 | Ueberschuss in Wuerfeln mit u>=q/2: 0.400
+    (E3) rechts/links=3.467  (E2) rechts/((q-1)B)=7.556  | Flaechen (m>=2) mit Gleichheit in (E'): 8 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N33_K17_max: |S|=33 d=6 |K|=17 U=10 | P_KR=56 | Mittel u=1.111 nach k gewichtet=1.133 Verhaeltnis=1.020 | Ueberschuss in Wuerfeln mit u>=q/2: 0.133
+    (E3) rechts/links=3.711  (E2) rechts/((q-1)B)=7.704  | Flaechen (m>=2) mit Gleichheit in (E'): 4 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N34_K10_max: |S|=33 d=6 |K|=10 U=17 | P_KR=28 | Mittel u=1.889 nach k gewichtet=2.067 Verhaeltnis=1.094 | Ueberschuss in Wuerfeln mit u>=q/2: 0.833
+    (E3) rechts/links=2.856  (E2) rechts/((q-1)B)=7.185  | Flaechen (m>=2) mit Gleichheit in (E'): 18 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N34_K13_max: |S|=33 d=6 |K|=13 U=14 | P_KR=40 | Mittel u=1.556 nach k gewichtet=1.667 Verhaeltnis=1.071 | Ueberschuss in Wuerfeln mit u>=q/2: 0.550
+    (E3) rechts/links=3.222  (E2) rechts/((q-1)B)=7.407  | Flaechen (m>=2) mit Gleichheit in (E'): 13 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N34_K15_max: |S|=33 d=6 |K|=15 U=12 | P_KR=48 | Mittel u=1.333 nach k gewichtet=1.400 Verhaeltnis=1.050 | Ueberschuss in Wuerfeln mit u>=q/2: 0.367
+    (E3) rechts/links=3.467  (E2) rechts/((q-1)B)=7.556  | Flaechen (m>=2) mit Gleichheit in (E'): 10 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N34_K17_max: |S|=33 d=6 |K|=17 U=10 | P_KR=56 | Mittel u=1.111 nach k gewichtet=1.133 Verhaeltnis=1.020 | Ueberschuss in Wuerfeln mit u>=q/2: 0.133
+    (E3) rechts/links=3.711  (E2) rechts/((q-1)B)=7.704  | Flaechen (m>=2) mit Gleichheit in (E'): 4 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N35_K10_max: |S|=35 d=8 |K|=10 U=17 | P_KR=30 | Mittel u=1.889 nach k gewichtet=2.150 Verhaeltnis=1.138 | Ueberschuss in Wuerfeln mit u>=q/2: 0.850
+    (E3) rechts/links=2.953  (E2) rechts/((q-1)B)=9.148  | Flaechen (m>=2) mit Gleichheit in (E'): 27 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N35_K13_max: |S|=35 d=8 |K|=13 U=14 | P_KR=43 | Mittel u=1.556 nach k gewichtet=1.788 Verhaeltnis=1.149 | Ueberschuss in Wuerfeln mit u>=q/2: 0.675
+    (E3) rechts/links=3.261  (E2) rechts/((q-1)B)=9.278  | Flaechen (m>=2) mit Gleichheit in (E'): 25 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N35_K15_max: |S|=35 d=8 |K|=15 U=12 | P_KR=53 | Mittel u=1.333 nach k gewichtet=1.512 Verhaeltnis=1.134 | Ueberschuss in Wuerfeln mit u>=q/2: 0.475
+    (E3) rechts/links=3.500  (E2) rechts/((q-1)B)=9.389  | Flaechen (m>=2) mit Gleichheit in (E'): 16 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N35_K17_max: |S|=35 d=8 |K|=17 U=10 | P_KR=66 | Mittel u=1.111 nach k gewichtet=1.175 Verhaeltnis=1.058 | Ueberschuss in Wuerfeln mit u>=q/2: 0.175
+    (E3) rechts/links=3.826  (E2) rechts/((q-1)B)=9.593  | Flaechen (m>=2) mit Gleichheit in (E'): 1 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K10_max: |S|=36 d=9 |K|=10 U=17 | P_KR=32 | Mittel u=1.889 nach k gewichtet=2.167 Verhaeltnis=1.147 | Ueberschuss in Wuerfeln mit u>=q/2: 0.867
+    (E3) rechts/links=2.985  (E2) rechts/((q-1)B)=10.185  | Flaechen (m>=2) mit Gleichheit in (E'): 25 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K10_min: |S|=33 d=6 |K|=16 U=11 | P_KR=60 | Mittel u=1.222 nach k gewichtet=1.000 Verhaeltnis=0.818 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K13_max: |S|=36 d=9 |K|=13 U=14 | P_KR=50 | Mittel u=1.556 nach k gewichtet=1.756 Verhaeltnis=1.129 | Ueberschuss in Wuerfeln mit u>=q/2: 0.656
+    (E3) rechts/links=3.424  (E2) rechts/((q-1)B)=10.481  | Flaechen (m>=2) mit Gleichheit in (E'): 18 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K13_min: |S|=33 d=6 |K|=15 U=12 | P_KR=60 | Mittel u=1.333 nach k gewichtet=1.000 Verhaeltnis=0.750 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K15_max: |S|=36 d=9 |K|=15 U=12 | P_KR=57 | Mittel u=1.333 nach k gewichtet=1.533 Verhaeltnis=1.150 | Ueberschuss in Wuerfeln mit u>=q/2: 0.444
+    (E3) rechts/links=3.516  (E2) rechts/((q-1)B)=10.389  | Flaechen (m>=2) mit Gleichheit in (E'): 15 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K15_min: |S|=33 d=6 |K|=17 U=10 | P_KR=60 | Mittel u=1.111 nach k gewichtet=1.000 Verhaeltnis=0.900 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K17_max: |S|=36 d=9 |K|=17 U=10 | P_KR=70 | Mittel u=1.111 nach k gewichtet=1.200 Verhaeltnis=1.080 | Ueberschuss in Wuerfeln mit u>=q/2: 0.200
+    (E3) rechts/links=3.789  (E2) rechts/((q-1)B)=10.481  | Flaechen (m>=2) mit Gleichheit in (E'): 3 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q3_N36_K17_min: |S|=33 d=6 |K|=17 U=10 | P_KR=60 | Mittel u=1.111 nach k gewichtet=1.000 Verhaeltnis=0.900 | Ueberschuss in Wuerfeln mit u>=q/2: 0.000
+    (E3) rechts/links=3.833  (E2) rechts/((q-1)B)=7.778  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 1.000
+CP-SAT q4_Faser362_fix_K147_max: |S|=362 d=106 |K|=147 U=109 | P_KR=988 | Mittel u=1.703 nach k gewichtet=1.800 Verhaeltnis=1.057 | Ueberschuss in Wuerfeln mit u>=q/2: 0.659
+    (E3) rechts/links=3.531  (E2) rechts/((q-1)B)=13.887  | Flaechen (m>=2) mit Gleichheit in (E'): 105 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_Faser362_fix_K164_max: |S|=362 d=106 |K|=164 U=92 | P_KR=1164 | Mittel u=1.438 nach k gewichtet=1.453 Verhaeltnis=1.011 | Ueberschuss in Wuerfeln mit u>=q/2: 0.491
+    (E3) rechts/links=3.765  (E2) rechts/((q-1)B)=13.594  | Flaechen (m>=2) mit Gleichheit in (E'): 70 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_Faser362_fix_K82_max: |S|=362 d=106 |K|=82 U=174 | P_KR=454 | Mittel u=2.719 nach k gewichtet=2.924 Verhaeltnis=1.075 | Ueberschuss in Wuerfeln mit u>=q/2: 0.947
+    (E3) rechts/links=2.857  (E2) rechts/((q-1)B)=15.061  | Flaechen (m>=2) mit Gleichheit in (E'): 61 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_Faser404_fix_K48_max: |S|=404 d=148 |K|=48 U=208 | P_KR=450 | Mittel u=3.250 nach k gewichtet=3.354 Verhaeltnis=1.032 | Ueberschuss in Wuerfeln mit u>=q/2: 0.993
+    (E3) rechts/links=3.048  (E2) rechts/((q-1)B)=22.320  | Flaechen (m>=2) mit Gleichheit in (E'): 47 | Ueberschussanteil in Flaechen mit m>q/2: 0.300
+CP-SAT q4_Faser404_fix_K85_max: |S|=404 d=148 |K|=85 U=171 | P_KR=878 | Mittel u=2.672 nach k gewichtet=2.756 Verhaeltnis=1.031 | Ueberschuss in Wuerfeln mit u>=q/2: 0.966
+    (E3) rechts/links=3.460  (E2) rechts/((q-1)B)=21.648  | Flaechen (m>=2) mit Gleichheit in (E'): 23 | Ueberschussanteil in Flaechen mit m>q/2: 0.300
+CP-SAT q4_Faser404_fix_K95_max: |S|=404 d=148 |K|=95 U=161 | P_KR=1074 | Mittel u=2.516 nach k gewichtet=2.523 Verhaeltnis=1.003 | Ueberschuss in Wuerfeln mit u>=q/2: 0.946
+    (E3) rechts/links=3.671  (E2) rechts/((q-1)B)=21.578  | Flaechen (m>=2) mit Gleichheit in (E'): 13 | Ueberschussanteil in Flaechen mit m>q/2: 0.300
+CP-SAT q4_N362_K120_max: |S|=362 d=106 |K|=120 U=136 | P_KR=818 | Mittel u=2.125 nach k gewichtet=2.193 Verhaeltnis=1.032 | Ueberschuss in Wuerfeln mit u>=q/2: 0.785
+    (E3) rechts/links=3.333  (E2) rechts/((q-1)B)=14.408  | Flaechen (m>=2) mit Gleichheit in (E'): 79 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_N362_K140_max: |S|=362 d=106 |K|=140 U=116 | P_KR=969 | Mittel u=1.812 nach k gewichtet=1.863 Verhaeltnis=1.028 | Ueberschuss in Wuerfeln mit u>=q/2: 0.679
+    (E3) rechts/links=3.518  (E2) rechts/((q-1)B)=14.021  | Flaechen (m>=2) mit Gleichheit in (E'): 95 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_N362_K164_max: |S|=362 d=106 |K|=164 U=92 | P_KR=1164 | Mittel u=1.438 nach k gewichtet=1.453 Verhaeltnis=1.011 | Ueberschuss in Wuerfeln mit u>=q/2: 0.491
+    (E3) rechts/links=3.765  (E2) rechts/((q-1)B)=13.594  | Flaechen (m>=2) mit Gleichheit in (E'): 70 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q4_N362_K164_min: |S|=362 d=106 |K|=164 U=92 | P_KR=1164 | Mittel u=1.438 nach k gewichtet=1.453 Verhaeltnis=1.011 | Ueberschuss in Wuerfeln mit u>=q/2: 0.491
+    (E3) rechts/links=3.765  (E2) rechts/((q-1)B)=13.594  | Flaechen (m>=2) mit Gleichheit in (E'): 70 | Ueberschussanteil in Flaechen mit m>q/2: 0.096
+CP-SAT q5_CA4250_fix_K1025_max: |S|=4250 d=1125 |K|=1025 U=2100 | P_KR=8120 | Mittel u=3.360 nach k gewichtet=3.843 Verhaeltnis=1.144 | Ueberschuss in Wuerfeln mit u>=q/2: 0.933
+    (E3) rechts/links=3.692  (E2) rechts/((q-1)B)=17.775  | Flaechen (m>=2) mit Gleichheit in (E'): 7 | Ueberschussanteil in Flaechen mit m>q/2: 0.476
+CP-SAT q5_CA4250_fix_K1139_max: |S|=4250 d=1125 |K|=1139 U=1986 | P_KR=11412 | Mittel u=3.178 nach k gewichtet=3.321 Verhaeltnis=1.045 | Ueberschuss in Wuerfeln mit u>=q/2: 0.849
+    (E3) rechts/links=3.893  (E2) rechts/((q-1)B)=17.118  | Flaechen (m>=2) mit Gleichheit in (E'): 16 | Ueberschussanteil in Flaechen mit m>q/2: 0.476
+CP-SAT q5_CA4250_fix_K570_max: |S|=4250 d=1125 |K|=570 U=2555 | P_KR=3295 | Mittel u=4.088 nach k gewichtet=4.612 Verhaeltnis=1.128 | Ueberschuss in Wuerfeln mit u>=q/2: 1.000
+    (E3) rechts/links=3.348  (E2) rechts/((q-1)B)=18.751  | Flaechen (m>=2) mit Gleichheit in (E'): 0 | Ueberschussanteil in Flaechen mit m>q/2: 0.476
+Einzelkontrollen: 832, fehlgeschlagen: 0
+Muldenprofil: alle Zeilen 'erfuellt' heisst, die Zaehlbedingungen entscheiden (KD) nicht
+q=64 C=4 eps=1/10: alle erfuellt
+    ok  m (Zeilen je schwerer Flaeche): 33
+    ok  Lemma 5a: U >= B/(q+1): 0.0846154
+    ok  F2: d >= (1-4/q)(1+gamma)/gamma Q: 0.000706809
+    ok  N14 mit H0 >= 0: 2.06445
+    ok  Lochzahl |Hol| >= 0: 352.9
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  N18 (d): J|R| >= J U: 2.09473
+    ok  (E') + (H): Lochbedarf der K-freien Flaechen <= |Hol|: 340.108
+    ok  Budget je Tripel: U - 3 h u_p (Rest fuer andere Wuerfel): 0.0955139
+    ok  Mittel u der uebrigen Wuerfel (>= 1 fuer leichte K-freie Flaechen): 6.14892
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 646168
+    ok  t = schwere Flaechen je Zeile von R (<= J): 21.393
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 8.58466e+06
+    ok  F4c: u_p >= (3/2)(q-4)/C - 27/4: 33.25
+    ok  (KD) verletzt: u_p >= q/(2C): 41
+q=256 C=4 eps=1/20: alle erfuellt
+    ok  m (Zeilen je schwerer Flaeche): 129
+    ok  Lemma 5a: U >= B/(q+1): 0.0461089
+    ok  F2: d >= (1-4/q)(1+gamma)/gamma Q: 4.47526e-05
+    ok  N14 mit H0 >= 0: 2.01575
+    ok  Lochzahl |Hol| >= 0: 3034.55
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  N18 (d): J|R| >= J U: 2.0235
+    ok  (E') + (H): Lochbedarf der K-freien Flaechen <= |Hol|: 3008.98
+    ok  Budget je Tripel: U - 3 h u_p (Rest fuer andere Wuerfel): 0.0497239
+    ok  Mittel u der uebrigen Wuerfel (>= 1 fuer leichte K-freie Flaechen): 12.734
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 9.47783e+07
+    ok  t = schwere Flaechen je Zeile von R (<= J): 40.7364
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 2.16668e+09
+    ok  F4c: u_p >= (3/2)(q-4)/C - 27/4: 105.25
+    ok  (KD) verletzt: u_p >= q/(2C): 161
+q=1024 C=4 eps=1/100: alle erfuellt
+    ok  m (Zeilen je schwerer Flaeche): 513
+    ok  Lemma 5a: U >= B/(q+1): 0.00902439
+    ok  F2: d >= (1-4/q)(1+gamma)/gamma Q: 2.76216e-06
+    ok  N14 mit H0 >= 0: 2.00391
+    ok  Lochzahl |Hol| >= 0: 9472.99
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  N18 (d): J|R| >= J U: 2.00586
+    ok  (E') + (H): Lochbedarf der K-freien Flaechen <= |Hol|: 9452.51
+    ok  Budget je Tripel: U - 3 h u_p (Rest fuer andere Wuerfel): 0.00998281
+    ok  Mittel u der uebrigen Wuerfel (>= 1 fuer leichte K-freie Flaechen): 10.2226
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 4.91907e+09
+    ok  t = schwere Flaechen je Zeile von R (<= J): 200.901
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 5.50893e+11
+    ok  F4c: u_p >= (3/2)(q-4)/C - 27/4: 393.25
+    ok  (KD) verletzt: u_p >= q/(2C): 641
+q=4096 C=8 eps=1/100: alle erfuellt
+    ok  m (Zeilen je schwerer Flaeche): 1025
+    ok  Lemma 5a: U >= B/(q+1): 0.00975592
+    ok  F2: d >= (1-4/q)(1+gamma)/gamma Q: 4.15801e-07
+    ok  N14 mit H0 >= 0: 0.0014658
+    ok  Lochzahl |Hol| >= 0: 163718
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  N18 (d): J|R| >= J U: 4.00293
+    ok  (E') + (H): Lochbedarf der K-freien Flaechen <= |Hol|: 163636
+    ok  Budget je Tripel: U - 3 h u_p (Rest fuer andere Wuerfel): 0.00999749
+    ok  Mittel u der uebrigen Wuerfel (>= 1 fuer leichte K-freie Flaechen): 40.95
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 1.36014e+12
+    ok  t = schwere Flaechen je Zeile von R (<= J): 400.665
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 1.40832e+14
+    ok  F4c: u_p >= (3/2)(q-4)/C - 27/4: 1033.5
+    ok  (KD) verletzt: u_p >= q/(2C): 1538
+kleinstes eps (Raster 1/1000) mit erfuelltem Profil, C = 4:
+    q=64: eps = 21/1000 (q*eps = 1.344)
+    q=256: eps = 3/500 (q*eps = 1.536)
+    q=1024: eps = 1/500 (q*eps = 2.048)
+    q=4096: eps = 1/1000 (q*eps = 4.096)
