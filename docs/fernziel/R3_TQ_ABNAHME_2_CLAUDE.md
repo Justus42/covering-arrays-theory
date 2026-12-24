@@ -3442,3 +3442,30 @@ Lieferung: [`STAERKE5_R_PN_OPUS.md`](STAERKE5_R_PN_OPUS.md), `scripts/fernziel/s
   - Kreuzmomente zweier disjunkter Netze (Satz K, Lemma K3) entscheiden weder (C) noch (TT). Die netzfreien Fassungen sind in Hall(9) falsch (Büschel bis 24 Ovale).
   - **Rechnung, vollständig:** alle Lagen von PG(2,5), PG(2,7) und aller vier Ebenen der Ordnung 9 (65 520 Schichten, alle regulär); eine Lage von PG(2,8) (5950, alle regulär); Dickson 81 im invarianten Ausschnitt nur die 8 bekannten Schichten. → **Nr. 374 (B-r)** für Ordnung 9.
 - **Einordnung (Opus):** (PN) ist näher an einem Beweis; am Translationspunkt ist es zur Büschelschranke für Ovale mit zwei festen Fahnen gleichwertig.
+
+## Nachtrag 240 – Lemma Z, Bedingung (KD) (Opus, PR #730), 24.12.2026
+
+Lieferung: [`LEMMA_Z_KD_OPUS.md`](LEMMA_Z_KD_OPUS.md), `scripts/fernziel/lemma_z_kd/` (CP-SAT-Läufe mit Logs, nicht Teil der Reproduktion). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` meldet „bytegleich“ (6 s, 52 Mengen, 832 Kontrollen).
+- **Ergebnis (Belegart C):** (KD) nicht bewiesen.
+  - **Satz M:** Für ein festes Fensterarray ist (KD) gleichwertig zu „S enthält keinen Code mit (1−ε)B Wörtern“ (τ(G(S)) > εB + d). (KD) lässt sich also nicht auf eine Aussage über die Lage von K zurückführen; es ist die Ausschlussfrage selbst.
+  - **Lochidentität (H):** Defektsumme der q Würfel um eine Fläche = Lochzahl + (q−1)·[K ∩ F ≠ ∅]; daraus (HS), (Q), (P).
+  - **Flächenschranke (E′)** und **F4c:** gewichteter Defekt ≥ (3/2)(q−4)/c − 27/4; damit genügt (KD*) mit Schwelle q/C statt q/(2C).
+  - Dots Kopplungshinweis (Nachtrag 237) reicht einen Schritt: Der gemeinsame Punktträger leerer Geraden ist die Lochmenge.
+  - **Muldenprofil (Negativbefund):** Ein Zählmodell erfüllt alle Bilanzen, auch (H), (P), (Q), (E′), F4c, und verletzt (KD) (q = 64 … 4096). Zählungen allein entscheiden (KD) nicht.
+  - CP-SAT, q = 3, 4, festes S bis CA(4250;5,7,5): Verhältnis gewichteter zu ungewichteter Defekt höchstens 1,15; bei q = 3 hat jeder Code mit 18 Wörtern in jedem Würfel Defekt 1.
+- **Einordnung:** Für Lemma Z bleiben (St) und der direkte Ausschluss großer Codes (Mindestabstand 3, (1−ε)B Wörter) in Fensterarrays. Zählende Methoden sind damit für (KD) ausgeschöpft; ein Weiterkommen braucht Strukturinformation über solche Codes.
+
+## Nachtrag 241 – Stärke 5, Büschelschranke (Opus, PR #731), 24.12.2026
+
+Lieferung: [`STAERKE5_BUESCHEL_OPUS.md`](STAERKE5_BUESCHEL_OPUS.md), `scripts/fernziel/staerke5_bueschel/` (dazu `lauf27.sh`, `lauf27_output.txt`); Zeile STAERKE5 in `docs/ANSAETZE.md` ergänzt. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; voller Lauf von `run_all.sh` bytegleich (rund 35 min auf 2 Kernen). `lauf27.sh` nicht wiederholt.
+- **Ergebnis:** Büschelschranke weder bewiesen noch widerlegt; an keiner gerechneten Fahne mit Netzen mehr als q−1 Ovale. Handbeweise C.
+  - **Satz PL:** Am Translationspunkt ist jede Parabel Graph einer planaren Funktion; Satz D ist dort genau die Planarität und beschränkt |T| allein nicht. Ein Beweis muss zwei Bahnen vergleichen ((TT) oder (C)).
+  - **Satz A** (setzt Satz W voraus): Für quadratische (DO-)Parabeln gilt |T_DO| = |A| − 1 ≤ q−1, A ein Teilraum invertierbarer Abbildungen; solche gibt es nur in kommutativen Halbkörperebenen. Satz W ist für alle planaren DO-Funktionen mit q = 9, 25, 49 gerechnet, nicht bewiesen.
+  - **Reduktion:** Büschelschranke am Translationspunkt folgt aus „alle Parabeln quadratisch“ + Satz W. Coulter–Matthews x¹⁴ über GF(81) ist planar, keine EA-Variante ist eine Parabel.
+  - **(PZ):** höchstens q²(q−1) Parabeln je Fahne impliziert (PN) und gilt in Ordnung 9.
+  - **Daten:** Ordnung 25 und 27 an allen Fahnen am Translationspunkt vollständig: |T| ∈ {0, 2, q−1}; Ordnung 49 und 81 im quadratischen Teil: PG q−1, Dickson 81 8, sonst 0.
+- **Einordnung:** Der Weg zu (PN) läuft jetzt über zwei Aussagen: Satz W (rein algebraisch, über planare DO-Funktionen) und „alle Parabeln am Translationspunkt sind quadratisch“. Beides ist enger als (PN) selbst.
