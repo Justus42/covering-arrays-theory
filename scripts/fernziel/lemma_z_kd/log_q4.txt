@@ -1,0 +1,4 @@
+q4_N362_K164_max: FEASIBLE |S|=362 |K|=164 Summe uk=3080 Schranke=61320 Summe k=2120 Mittel u=1.438 gewichtet=1.453 Verhaeltnis=1.011 Zeit=900.1s
+q4_N362_K164_min: FEASIBLE |S|=362 |K|=164 Summe uk=3080 Schranke=0 Summe k=2120 Mittel u=1.438 gewichtet=1.453 Verhaeltnis=1.011 Zeit=900.1s
+q4_N362_K140_max: FEASIBLE |S|=362 |K|=140 Summe uk=3949 Schranke=45243 Summe k=2120 Mittel u=1.812 gewichtet=1.863 Verhaeltnis=1.028 Zeit=900.0s
+q4_N362_K120_max: FEASIBLE |S|=362 |K|=120 Summe uk=4650 Schranke=14572 Summe k=2120 Mittel u=2.125 gewichtet=2.193 Verhaeltnis=1.032 Zeit=900.1s
