@@ -1,0 +1,39 @@
+Suchprotokoll Lemma Z (St), 24.12.2026, 4 Kerne, Python 3, OR-Tools 9.15, python-sat (CaDiCaL 1.5.3).
+Nicht Teil von run_all.sh. Jede Zeile: Aufruf | Zeit | Ausgabe (gekuerzt).
+Kein Einzellauf ueber 1 h.
+
+== CP-SAT, volle Schicht in [q]^q (schicht_cpsat.py q c zeit threads seed)
+schicht_cpsat.py 4 1 (Parameter nicht protokolliert) | status=FEASIBLE M=1 obere_Schranke=9 M/(q^2 c)=0.0625
+schicht_cpsat.py 4 2 (Parameter nicht protokolliert) | status=FEASIBLE M=5 obere_Schranke=9 M/(q^2 c)=0.1562
+schicht_cpsat.py 5 1 100 1 | 100 s | status=UNKNOWN M=0 obere_Schranke=1063 (keine zulaessige Loesung gefunden)
+Folgerung: Schranken schliessen nicht; Wechsel zu SAT-Entscheidungsversion.
+
+== SAT, volle Schicht (schicht_sat.py q c m): gibt es eine Schicht mit M >= m?
+schicht_sat.py 4 1 2 | 276 s | UNSAT  -> M = 1 bei q = 4, c = 1
+schicht_sat.py 4 2 6 | 5 s   | SAT, Zeuge mit M=6 -> witness/S_q4_c2_M6.txt
+schicht_sat.py 4 2 7 | 1500 s | abgebrochen (timeout 1500, exit 124), offen
+
+== CP-SAT, W-Schichten in F_5^4, Normkurve (w_cpsat.py q delta zeit threads seed)
+w_cpsat.py 5 1 | 40-60 s | FEASIBLE M_W=1 (Schranke 13)
+w_cpsat.py 5 2 | 40-60 s | FEASIBLE M_W=2 (Schranke 13) -> witness/W_q5_d2.txt
+w_cpsat.py 5 3 | 40-60 s | FEASIBLE M_W=4 (Schranke 14); zweiter Lauf M_W=5 (Schranke 14) -> witness/W_q5_d3.txt
+w_cpsat.py 5 4 | 40-60 s | FEASIBLE M_W=5 (Schranke 14) -> witness/W_q5_d4.txt
+w_cpsat.py 5 2 --P 0 64 --nichtP     | INFEASIBLE  (keine W-Schicht mit Korrekturmultiset P, P nicht in W)
+w_cpsat.py 5 3 --P 0 64 261 --nichtP | INFEASIBLE
+w_cpsat.py 7 2 --P 0 2331 --nichtP          | 200 s | UNKNOWN (Schranke 82)
+w_cpsat.py 7 3 --P 0 2331 258 --nichtP      | 200 s | UNKNOWN (Schranke 102)
+w_sat.py 5 3 6 | 200 s | abgebrochen, offen (M_W >= 6 bei delta = 3)
+
+== Hinweisgestuetzte CP-SAT, volle Schicht q = 5, c = 15 (Lift von W_q5_d3 als Startwert)
+HINT=<Lift von witness/W_q5_d3.txt> schicht_cpsat.py 5 15 600 1 1 | 600 s | status=FEASIBLE, Modell-Zielwert 0 (nur x gehintet), obere_Schranke=150; gefundene Schicht = Startwert, schicht_check.py: Schicht=ja M=25 tau=25 M/(q^2 c)=0.0667; keine Verbesserung
+
+== SAT, reine W-Phantome (phantom_sat.py q delta seed), P aus pick_P.py
+phantom_sat.py 5 2 1 | P=[0, 64]  | UNSAT (5 s)
+phantom_sat.py 5 2 2 | P=[0, 57]  | UNSAT (3 s)
+phantom_sat.py 5 2 3 | P=[0, 243] | UNSAT (5 s)
+phantom_sat.py 5 3 1 | P=[0, 64, 261] | UNSAT (8 s)
+phantom_sat.py 5 3 2 | P=[0, 57, 86]  | UNSAT (5 s)
+phantom_sat.py 5 3 3 | P=[0, 243, 557] | UNSAT (6 s)
+phantom_sat.py 7 4 1 | P=[0, 2331, 258, 1044] | UNSAT (1146 s)
+phantom_sat.py 7 2 1 | P=[0, 2331] | UNSAT (2045 s)
+phantom_sat.py 7 3 1 | P=[0, 2331, 258] | UNSAT (2162 s)
