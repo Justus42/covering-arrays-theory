@@ -1,0 +1,281 @@
+Landebilanz (L), (L3), (LK), Geradenform (G), (LS), (LSK), (E''), (V), (FE), (E2K)
+CA(33;3,5,3): |S|=33 d=6 |K|=15 U=12 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 12, Zeilen 24, Loecher 68, Summe r(2q-r) 96, Summe (E'')-Schranke 68, (E'') ueber r(2q-r) an 0, N_nh 40, Lam3 0, Fremdecken 4
+CA(35;3,5,3): |S|=35 d=8 |K|=13 U=14 | max cov=4 H0=0 cov-Verteilung 0/1/2/>=3: 0/84/108/16 Verlust=20 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 35, Zeilen 71, Loecher 210, Summe r(2q-r) 281, Summe (E'')-Schranke 157, (E'') ueber r(2q-r) an 0, N_nh 116, Lam3 48, Fremdecken 9
+CA(45;3,5,3)+: |S|=45 d=18 |K|=10 U=17 | max cov=5 H0=3 cov-Verteilung 0/1/2/>=3: 3/41/89/65 Verlust=153 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 99, Zeilen 213, Loecher 652, Summe r(2q-r) 807, Summe (E'')-Schranke 186, (E'') ueber r(2q-r) an 0, N_nh 405, Lam3 390, Fremdecken 18
+CA(45;3,5,3)-: |S|=45 d=18 |K|=10 U=17 | max cov=5 H0=3 cov-Verteilung 0/1/2/>=3: 3/41/89/65 Verlust=153 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 99, Zeilen 213, Loecher 651, Summe r(2q-r) 807, Summe (E'')-Schranke 187, (E'') ueber r(2q-r) an 0, N_nh 405, Lam3 389, Fremdecken 18
+CA(4250;5,7,5): |S|=4250 d=1125 |K|=859 U=2266 | max cov=5 H0=0 cov-Verteilung 0/1/2/>=3: 0/40625/23500/9750 Verlust=14125 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 12597, Zeilen 28763, Loecher 271240, Summe r(2q-r) 219147, Summe (E'')-Schranke 67118, (E'') ueber r(2q-r) an 0, N_nh 60730, Lam3 96797, Fremdecken 45430
+Faser q3_Q4 + Ergaenzung: |S|=33 d=6 |K|=18 U=9 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+Faser q3_Q5 + Ergaenzung: |S|=33 d=6 |K|=13 U=14 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 20, Zeilen 40, Loecher 100, Summe r(2q-r) 160, Summe (E'')-Schranke 100, (E'') ueber r(2q-r) an 0, N_nh 80, Lam3 0, Fremdecken 20
+Faser q3_Q7 + Ergaenzung: |S|=35 d=8 |K|=8 U=19 | max cov=3 H0=1 cov-Verteilung 0/1/2/>=3: 1/81/109/17 Verlust=17 max m=2 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 44, Zeilen 88, Loecher 309, Summe r(2q-r) 352, Summe (E'')-Schranke 251, (E'') ueber r(2q-r) an 0, N_nh 110, Lam3 35, Fremdecken 8
+Faser q4_Q5 + Ergaenzung: |S|=362 d=106 |K|=164 U=92 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 405, Zeilen 831, Loecher 2776, Summe r(2q-r) 4921, Summe (E'')-Schranke 537, (E'') ueber r(2q-r) an 0, N_nh 4200, Lam3 291, Fremdecken 110
+Faser q4_Q7 + Ergaenzung: |S|=404 d=148 |K|=89 U=167 | max cov=6 H0=149 cov-Verteilung 0/1/2/>=3: 149/992/1574/977 Verlust=1397 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 1035, Zeilen 2237, Loecher 11784, Summe r(2q-r) 12913, Summe (E'')-Schranke 2852, (E'') ueber r(2q-r) an 0, N_nh 7485, Lam3 3419, Fremdecken 980
+ausgeduennt q=3 N=45: |S|=45 d=18 |K|=9 U=18 | max cov=5 H0=36 cov-Verteilung 0/1/2/>=3: 36/13/39/110 Verlust=170 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 82, Zeilen 188, Loecher 526, Summe r(2q-r) 680, Summe (E'')-Schranke 113, (E'') ueber r(2q-r) an 0, N_nh 435, Lam3 334, Fremdecken 0
+ausgeduennt q=4 N=525: |S|=525 d=269 |K|=69 U=187 | max cov=6 H0=506 cov-Verteilung 0/1/2/>=3: 506/176/674/2215 Verlust=5037 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 1780, Zeilen 4479, Loecher 22315, Summe r(2q-r) 23779, Summe (E'')-Schranke -5737, (E'') ueber r(2q-r) an 0, N_nh 14872, Lam3 19577, Fremdecken 1021
+ausgeduennt q=5 N=7151: |S|=7151 d=4026 |K|=669 U=2456 | max cov=7 H0=8903 cov-Verteilung 0/1/2/>=3: 8903/3902/12805/45364 Verlust=126049 max m=5 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 36392, Zeilen 99015, Loecher 746504, Summe r(2q-r) 697593, Summe (E'')-Schranke -388196, (E'') ueber r(2q-r) an 0, N_nh 413414, Lam3 782972, Fremdecken 74296
+CP-SAT q3_CA33_fix_K16_max: |S|=33 d=6 |K|=16 U=11 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 8, Zeilen 16, Loecher 48, Summe r(2q-r) 64, Summe (E'')-Schranke 48, (E'') ueber r(2q-r) an 0, N_nh 24, Lam3 0, Fremdecken 0
+CP-SAT q3_CA33_fix_K18_max: |S|=33 d=6 |K|=18 U=9 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q3_CA33_fix_K9_max: |S|=33 d=6 |K|=9 U=18 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 36, Zeilen 72, Loecher 272, Summe r(2q-r) 288, Summe (E'')-Schranke 272, (E'') ueber r(2q-r) an 4, N_nh 52, Lam3 0, Fremdecken 24
+CP-SAT q3_Faser33_fix_K16_max: |S|=33 d=6 |K|=16 U=11 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 8, Zeilen 16, Loecher 51, Summe r(2q-r) 64, Summe (E'')-Schranke 51, (E'') ueber r(2q-r) an 0, N_nh 21, Lam3 0, Fremdecken 1
+CP-SAT q3_Faser33_fix_K18_max: |S|=33 d=6 |K|=18 U=9 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q3_Faser33_fix_K9_max: |S|=33 d=6 |K|=9 U=18 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 36, Zeilen 72, Loecher 279, Summe r(2q-r) 288, Summe (E'')-Schranke 279, (E'') ueber r(2q-r) an 5, N_nh 45, Lam3 0, Fremdecken 21
+CP-SAT q3_N33_K10_max: |S|=33 d=6 |K|=10 U=17 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 32, Zeilen 64, Loecher 246, Summe r(2q-r) 256, Summe (E'')-Schranke 246, (E'') ueber r(2q-r) an 6, N_nh 42, Lam3 0, Fremdecken 18
+CP-SAT q3_N33_K13_max: |S|=33 d=6 |K|=13 U=14 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 20, Zeilen 40, Loecher 126, Summe r(2q-r) 160, Summe (E'')-Schranke 126, (E'') ueber r(2q-r) an 0, N_nh 54, Lam3 0, Fremdecken 6
+CP-SAT q3_N33_K15_max: |S|=33 d=6 |K|=15 U=12 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 12, Zeilen 24, Loecher 68, Summe r(2q-r) 96, Summe (E'')-Schranke 68, (E'') ueber r(2q-r) an 0, N_nh 40, Lam3 0, Fremdecken 4
+CP-SAT q3_N33_K17_max: |S|=33 d=6 |K|=17 U=10 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 4, Zeilen 8, Loecher 24, Summe r(2q-r) 32, Summe (E'')-Schranke 24, (E'') ueber r(2q-r) an 0, N_nh 12, Lam3 0, Fremdecken 0
+CP-SAT q3_N34_K10_max: |S|=33 d=6 |K|=10 U=17 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 32, Zeilen 64, Loecher 234, Summe r(2q-r) 256, Summe (E'')-Schranke 234, (E'') ueber r(2q-r) an 3, N_nh 54, Lam3 0, Fremdecken 14
+CP-SAT q3_N34_K13_max: |S|=33 d=6 |K|=13 U=14 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 20, Zeilen 40, Loecher 141, Summe r(2q-r) 160, Summe (E'')-Schranke 141, (E'') ueber r(2q-r) an 1, N_nh 39, Lam3 0, Fremdecken 7
+CP-SAT q3_N34_K15_max: |S|=33 d=6 |K|=15 U=12 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 12, Zeilen 24, Loecher 78, Summe r(2q-r) 96, Summe (E'')-Schranke 78, (E'') ueber r(2q-r) an 0, N_nh 30, Lam3 0, Fremdecken 2
+CP-SAT q3_N34_K17_max: |S|=33 d=6 |K|=17 U=10 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+    K-freie Flaechen mit r >= 2: 4, Zeilen 8, Loecher 24, Summe r(2q-r) 32, Summe (E'')-Schranke 24, (E'') ueber r(2q-r) an 0, N_nh 12, Lam3 0, Fremdecken 0
+CP-SAT q3_N35_K10_max: |S|=35 d=8 |K|=10 U=17 | max cov=4 H0=0 cov-Verteilung 0/1/2/>=3: 0/84/108/16 Verlust=20 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 49, Zeilen 99, Loecher 359, Summe r(2q-r) 393, Summe (E'')-Schranke 274, (E'') ueber r(2q-r) an 0, N_nh 75, Lam3 98, Fremdecken 15
+CP-SAT q3_N35_K13_max: |S|=35 d=8 |K|=13 U=14 | max cov=4 H0=0 cov-Verteilung 0/1/2/>=3: 0/84/108/16 Verlust=20 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 36, Zeilen 73, Loecher 238, Summe r(2q-r) 289, Summe (E'')-Schranke 167, (E'') ueber r(2q-r) an 0, N_nh 90, Lam3 73, Fremdecken 2
+CP-SAT q3_N35_K15_max: |S|=35 d=8 |K|=15 U=12 | max cov=4 H0=0 cov-Verteilung 0/1/2/>=3: 0/84/108/16 Verlust=20 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 26, Zeilen 53, Loecher 156, Summe r(2q-r) 209, Summe (E'')-Schranke 98, (E'') ueber r(2q-r) an 0, N_nh 91, Lam3 51, Fremdecken 0
+CP-SAT q3_N35_K17_max: |S|=35 d=8 |K|=17 U=10 | max cov=4 H0=0 cov-Verteilung 0/1/2/>=3: 0/84/108/16 Verlust=20 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 14, Zeilen 28, Loecher 65, Summe r(2q-r) 112, Summe (E'')-Schranke 27, (E'') ueber r(2q-r) an 0, N_nh 91, Lam3 8, Fremdecken 0
+CP-SAT q3_N36_K10_max: |S|=36 d=9 |K|=10 U=17 | max cov=5 H0=2 cov-Verteilung 0/1/2/>=3: 2/79/100/26 Verlust=33 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 54, Zeilen 112, Loecher 391, Summe r(2q-r) 436, Summe (E'')-Schranke 278, (E'') ueber r(2q-r) an 0, N_nh 106, Lam3 126, Fremdecken 13
+CP-SAT q3_N36_K10_min: |S|=33 d=6 |K|=16 U=11 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q3_N36_K13_max: |S|=36 d=9 |K|=13 U=14 | max cov=4 H0=1 cov-Verteilung 0/1/2/>=3: 1/75/111/20 Verlust=26 max m=2 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 40, Zeilen 80, Loecher 260, Summe r(2q-r) 320, Summe (E'')-Schranke 167, (E'') ueber r(2q-r) an 0, N_nh 131, Lam3 62, Fremdecken 8
+CP-SAT q3_N36_K13_min: |S|=33 d=6 |K|=15 U=12 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q3_N36_K15_max: |S|=36 d=9 |K|=15 U=12 | max cov=5 H0=2 cov-Verteilung 0/1/2/>=3: 2/78/105/22 Verlust=35 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 30, Zeilen 63, Loecher 183, Summe r(2q-r) 243, Summe (E'')-Schranke 100, (E'') ueber r(2q-r) an 0, N_nh 114, Lam3 74, Fremdecken 2
+CP-SAT q3_N36_K15_min: |S|=33 d=6 |K|=17 U=10 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q3_N36_K17_max: |S|=36 d=9 |K|=17 U=10 | max cov=4 H0=2 cov-Verteilung 0/1/2/>=3: 2/78/104/23 Verlust=33 max m=3 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 18, Zeilen 38, Loecher 82, Summe r(2q-r) 146, Summe (E'')-Schranke 31, (E'') ueber r(2q-r) an 0, N_nh 122, Lam3 21, Fremdecken 0
+CP-SAT q3_N36_K17_min: |S|=33 d=6 |K|=17 U=10 | max cov=2 H0=0 cov-Verteilung 0/1/2/>=3: 0/90/120/0 Verlust=0 max m=2 verlustfrei=ja
+CP-SAT q4_Faser362_fix_K147_max: |S|=362 d=106 |K|=147 U=109 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 562, Zeilen 1164, Loecher 4883, Summe r(2q-r) 6860, Summe (E'')-Schranke 1640, (E'') ueber r(2q-r) an 0, N_nh 4410, Lam3 1014, Fremdecken 291
+CP-SAT q4_Faser362_fix_K164_max: |S|=362 d=106 |K|=164 U=92 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 405, Zeilen 831, Loecher 2776, Summe r(2q-r) 4921, Summe (E'')-Schranke 537, (E'') ueber r(2q-r) an 0, N_nh 4200, Lam3 291, Fremdecken 110
+CP-SAT q4_Faser362_fix_K82_max: |S|=362 d=106 |K|=82 U=174 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 1067, Zeilen 2203, Loecher 13610, Summe r(2q-r) 13007, Summe (E'')-Schranke 6953, (E'') ueber r(2q-r) an 0, N_nh 3090, Lam3 3313, Fremdecken 1471
+CP-SAT q4_Faser404_fix_K48_max: |S|=404 d=148 |K|=48 U=208 | max cov=6 H0=149 cov-Verteilung 0/1/2/>=3: 149/992/1574/977 Verlust=1397 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 1493, Zeilen 3263, Loecher 21014, Summe r(2q-r) 18735, Summe (E'')-Schranke 7900, (E'') ueber r(2q-r) an 0, N_nh 3785, Lam3 8447, Fremdecken 2097
+CP-SAT q4_Faser404_fix_K85_max: |S|=404 d=148 |K|=85 U=171 | max cov=6 H0=149 cov-Verteilung 0/1/2/>=3: 149/992/1574/977 Verlust=1397 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 1138, Zeilen 2480, Loecher 13623, Summe r(2q-r) 14260, Summe (E'')-Schranke 3672, (E'') ueber r(2q-r) an 0, N_nh 6734, Lam3 4882, Fremdecken 1121
+CP-SAT q4_Faser404_fix_K95_max: |S|=404 d=148 |K|=95 U=161 | max cov=6 H0=149 cov-Verteilung 0/1/2/>=3: 149/992/1574/977 Verlust=1397 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 990, Zeilen 2136, Loecher 11019, Summe r(2q-r) 12344, Summe (E'')-Schranke 2404, (E'') ueber r(2q-r) an 0, N_nh 7627, Lam3 3097, Fremdecken 899
+CP-SAT q4_N362_K120_max: |S|=362 d=106 |K|=120 U=136 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 735, Zeilen 1507, Loecher 7813, Summe r(2q-r) 8929, Summe (E'')-Schranke 3407, (E'') ueber r(2q-r) an 0, N_nh 4292, Lam3 1417, Fremdecken 673
+CP-SAT q4_N362_K140_max: |S|=362 d=106 |K|=140 U=116 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 591, Zeilen 1212, Loecher 5403, Summe r(2q-r) 7180, Summe (E'')-Schranke 1979, (E'') ueber r(2q-r) an 0, N_nh 4433, Lam3 920, Fremdecken 362
+CP-SAT q4_N362_K164_max: |S|=362 d=106 |K|=164 U=92 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 405, Zeilen 831, Loecher 2776, Summe r(2q-r) 4921, Summe (E'')-Schranke 537, (E'') ueber r(2q-r) an 0, N_nh 4200, Lam3 291, Fremdecken 110
+CP-SAT q4_N362_K164_min: |S|=362 d=106 |K|=164 U=92 | max cov=5 H0=17 cov-Verteilung 0/1/2/>=3: 17/1414/1847/456 Verlust=539 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 405, Zeilen 831, Loecher 2776, Summe r(2q-r) 4921, Summe (E'')-Schranke 537, (E'') ueber r(2q-r) an 0, N_nh 4200, Lam3 291, Fremdecken 110
+CP-SAT q5_CA4250_fix_K1025_max: |S|=4250 d=1125 |K|=1025 U=2100 | max cov=5 H0=0 cov-Verteilung 0/1/2/>=3: 0/40625/23500/9750 Verlust=14125 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 11177, Zeilen 26682, Loecher 226620, Summe r(2q-r) 200300, Summe (E'')-Schranke 31941, (E'') ueber r(2q-r) an 0, N_nh 68735, Lam3 110259, Fremdecken 34093
+CP-SAT q5_CA4250_fix_K1139_max: |S|=4250 d=1125 |K|=1139 U=1986 | max cov=5 H0=0 cov-Verteilung 0/1/2/>=3: 0/40625/23500/9750 Verlust=14125 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 9081, Zeilen 21294, Loecher 164270, Summe r(2q-r) 160844, Summe (E'')-Schranke 9789, (E'') ueber r(2q-r) an 0, N_nh 95227, Lam3 62519, Fremdecken 22121
+CP-SAT q5_CA4250_fix_K570_max: |S|=4250 d=1125 |K|=570 U=2555 | max cov=5 H0=0 cov-Verteilung 0/1/2/>=3: 0/40625/23500/9750 Verlust=14125 max m=4 verlustfrei=nein
+    K-freie Flaechen mit r >= 2: 15025, Zeilen 35355, Loecher 351876, Summe r(2q-r) 266425, Summe (E'')-Schranke 101802, (E'') ueber r(2q-r) an 0, N_nh 27960, Lam3 148663, Fremdecken 59738
+Robuste Fassung (R) von F4a: K0 fest, K = K0 n S, D = K0 \ S
+K0 = Faser q3_Q4, S = CA(33;3,5,3): |S|=33 d=6 |K0|=18 |K|=3 |D|=15 u0=1 P_KR=12 Pi_D=174 | links=120 rechts=1260 Verhaeltnis=10.50 | (q-1)B/(4J) = 1.4
+K0 = Faser q3_Q4, S = CA(35;3,5,3): |S|=35 d=8 |K0|=18 |K|=6 |D|=12 u0=1 P_KR=30 Pi_D=143 | links=142 rechts=1360 Verhaeltnis=9.58 | (q-1)B/(4J) = 1.4
+K0 = Faser q3_Q4, S = CA(45;3,5,3)+: |S|=45 d=18 |K0|=18 |K|=4 |D|=14 u0=1 P_KR=42 Pi_D=224 | links=255 rechts=2540 Verhaeltnis=9.96 | (q-1)B/(4J) = 1.4
+K0 = Faser q3_Q4, S = Spur q3_Q7 + Ergaenzung: |S|=35 d=8 |K0|=18 |K|=3 |D|=15 u0=1 P_KR=14 Pi_D=174 | links=143 rechts=1480 Verhaeltnis=10.35 | (q-1)B/(4J) = 1.4
+K0 = Faser q3_Q4, S = ausgeduennt q=3: |S|=45 d=18 |K0|=18 |K|=6 |D|=12 u0=1 P_KR=64 Pi_D=188 | links=288 rechts=2460 Verhaeltnis=8.54 | (q-1)B/(4J) = 1.4
+K0 = Faser q4_Q5, S = Faser + Ergaenzung: |S|=362 d=106 |K0|=164 |K|=164 |D|=0 u0=2 P_KR=1164 Pi_D=0 | links=2799 rechts=20670 Verhaeltnis=7.38 | (q-1)B/(4J) = 12.8
+K0 = Faser q4_Q5, S = Spur q4_Q7 + Ergaenzung: |S|=404 d=148 |K0|=164 |K|=11 |D|=153 u0=2 P_KR=129 Pi_D=3563 | links=3729 rechts=38040 Verhaeltnis=10.20 | (q-1)B/(4J) = 12.8
+K0 = Faser q4_Q5, S = ausgeduennt q=4: |S|=525 d=269 |K0|=164 |K|=24 |D|=140 u0=2 P_KR=513 Pi_D=4213 | links=6385 rechts=60855 Verhaeltnis=9.53 | (q-1)B/(4J) = 12.8
+K0 = Spur q5_Q7, S = CA(4250;5,7,5): |S|=4250 d=1125 |K0|=1601 |K|=149 |D|=1452 u0=4 P_KR=1755 Pi_D=40873 | links=45125 rechts=523593 Verhaeltnis=11.60 | (q-1)B/(4J) = 148.8
+K0 = Spur q5_Q7, S = ausgeduennt q=5: |S|=7151 d=4026 |K0|=1601 |K|=0 |D|=1601 u0=4 P_KR=0 Pi_D=76940 | links=138157 rechts=1571766 Verhaeltnis=11.38 | (q-1)B/(4J) = 148.8
+Einzelkontrollen: 1131, fehlgeschlagen: 0
+Teil 1: Muldenprofil aus LEMMA_Z_KD_OPUS.md §4 gegen (V) und (L)
+q=64 C=4 eps=1/10: m=33 u_p=49 | (V) 2m <= q+1: NEIN | (L) Bedarf 4127, Angebot hoechstens 3103: NEIN (Fehlbetrag 1024) | (FE) Loecher ausserhalb der Kreuze noetig: |m^2 - q| = 1025, im Profil 1
+q=256 C=4 eps=1/20: m=129 u_p=193 | (V) 2m <= q+1: NEIN | (L) Bedarf 65663, Angebot hoechstens 49279: NEIN (Fehlbetrag 16384) | (FE) Loecher ausserhalb der Kreuze noetig: |m^2 - q| = 16385, im Profil 1
+q=1024 C=4 eps=1/100: m=513 u_p=769 | (V) 2m <= q+1: NEIN | (L) Bedarf 1049087, Angebot hoechstens 786943: NEIN (Fehlbetrag 262144) | (FE) Loecher ausserhalb der Kreuze noetig: |m^2 - q| = 262145, im Profil 1
+q=4096 C=8 eps=1/100: m=1025 u_p=1794 | (V) 2m <= q+1: ok | (L) Bedarf 8391679, Angebot hoechstens 7347199: NEIN (Fehlbetrag 1044480) | (FE) Loecher ausserhalb der Kreuze noetig: |m^2 - q| = 1046529, im Profil 2049
+Teil 1b: kleinstes d/Q fuer ein verlustfreies Profil (alle Flaechen m <= (q+1)/2)
+    q=3: m=2, d/Q >= 2 = 2.000000
+    q=5: m=3, d/Q >= 50/17 = 2.941176
+    q=7: m=4, d/Q >= 294/89 = 3.303371
+    q=9: m=5, d/Q >= 108/31 = 3.483871
+    q=64: m=32, d/Q >= 258048/64481 = 4.001923
+    q=256: m=128, d/Q >= 16711680/4177793 = 4.000122
+    q=1024: m=512, d/Q >= 1072693248/268172801 = 4.000008
+    q=4096: m=2048, d/Q >= 68702699520/17175672833 = 4.000000
+Teil 1c: straff verlustfrei (alle Mehrfachflaechen m = (q+1)/2) verlangt (q^3+q+6) | 4(q-1)q^q
+    ungerade q <= 10001 mit dieser Teilbarkeit: [3]
+Teil 2: Tiefmuldenprofil (alle Zeilen 'ok' heisst: auch (L), (V), (G) entscheiden den Fast-Code-Fall nicht)
+q=64 C=5 eps=1/10: m=26 sigma=0.5789 Fremdecken a=1444 u_p=64 t=26.9: alle erfuellt
+    ok  (V): 2m <= q+1: 13
+    ok  m (Zeilen je schwerer Flaeche): 26
+    ok  Lemma 5a: U >= B/(q+1): 0.0846154
+    ok  F2: 0.00095095
+    ok  N14 mit H0 >= 0: 0.00170898
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 1444
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 0
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 0.64
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 2056
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 25.023
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 0
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 340.006
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.090625
+    ok  Mittel u der uebrigen Wuerfel >= 1: 5.85489
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 601762
+    ok  t <= J: 2118.1
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 8.45534e+06
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 2013.78
+    ok  K-Flaechen je Ecke <= C(n-2,2): 229.514
+    ok  (KD) verletzt: u_p >= q/(2C): 57.6
+q=256 C=5 eps=1/20: m=103 sigma=0.5858 Fremdecken a=23409 u_p=256 t=51.01: alle erfuellt
+    ok  (V): 2m <= q+1: 51
+    ok  m (Zeilen je schwerer Flaeche): 103
+    ok  Lemma 5a: U >= B/(q+1): 0.0461089
+    ok  F2: 6.00114e-05
+    ok  N14 mit H0 >= 0: 0.505981
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 23409
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 0
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 0.621359
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 33762
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 49.1269
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 0
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 3008.95
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.0494256
+    ok  Mittel u der uebrigen Wuerfel >= 1: 12.6602
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 9.40456e+07
+    ok  t <= J: 33102
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 2.16269e+09
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 32637.8
+    ok  K-Flaechen je Ecke <= C(n-2,2): 1812.63
+    ok  (KD) verletzt: u_p >= q/(2C): 230.4
+q=1024 C=5 eps=1/100: m=410 sigma=0.5831 Fremdecken a=376996 u_p=1024 t=251.2: alle erfuellt
+    ok  (V): 2m <= q+1: 205
+    ok  m (Zeilen je schwerer Flaeche): 410
+    ok  Lemma 5a: U >= B/(q+1): 0.00902439
+    ok  F2: 3.71584e-06
+    ok  N14 mit H0 >= 0: 6.67572e-06
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 376996
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 0
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 0.625917
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 544072
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 249.351
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 0
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 9452.51
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.00996418
+    ok  Mittel u der uebrigen Wuerfel >= 1: 10.2037
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 4.90664e+09
+    ok  t <= J: 525574
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 5.50577e+11
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 523774
+    ok  K-Flaechen je Ecke <= C(n-2,2): 5743.65
+    ok  (KD) verletzt: u_p >= q/(2C): 921.6
+q=4096 C=8 eps=1/100: m=1025 sigma=0.0000 Fremdecken a=7.34208e+06 u_p=3586 t=400.7: alle erfuellt
+    ok  (V): 2m <= q+1: 2047
+    ok  m (Zeilen je schwerer Flaeche): 1025
+    ok  Lemma 5a: U >= B/(q+1): 0.00975592
+    ok  F2: 4.15801e-07
+    ok  N14 mit H0 >= 0: 0.0014658
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 7.34208e+06
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 2.08896e+06
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 2.99902
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 8.38861e+06
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 399.665
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 510
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 163636
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.00999499
+    ok  Mittel u der uebrigen Wuerfel >= 1: 40.9397
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 1.35969e+12
+    ok  t <= J: 8.39435e+06
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 1.40823e+14
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 8.38655e+06
+    ok  K-Flaechen je Ecke <= C(n-2,2): 91965.8
+    ok  (KD) verletzt: u_p >= q/(2C): 3330
+q=4096 C=5 eps=1/1000: m=1639 sigma=0.5835 Fremdecken a=6.03685e+06 u_p=4096 t=2503: alle erfuellt
+    ok  (V): 2m <= q+1: 819
+    ok  m (Zeilen je schwerer Flaeche): 1639
+    ok  Lemma 5a: U >= B/(q+1): 0.000755919
+    ok  F2: 2.19256e-07
+    ok  N14 mit H0 >= 0: 0.500367
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 6.03685e+06
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 0
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 0.624771
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 8.71907e+06
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 2500.74
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 0
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 12678.1
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.000997764
+    ok  Mittel u der uebrigen Wuerfel >= 1: 4.08685
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 1.06043e+11
+    ok  t <= J: 8.39225e+06
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 1.40715e+14
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 8.38656e+06
+    ok  K-Flaechen je Ecke <= C(n-2,2): 11453.6
+    ok  (KD) verletzt: u_p >= q/(2C): 3686.4
+q=4096 C=16 eps=1/100: m=514 sigma=0.0000 Fremdecken a=3.9424e+06 u_p=1926 t=802.1: alle erfuellt
+    ok  (V): 2m <= q+1: 3069
+    ok  m (Zeilen je schwerer Flaeche): 514
+    ok  Lemma 5a: U >= B/(q+1): 0.00975592
+    ok  F2: 8.92638e-07
+    ok  N14 mit H0 >= 0: 4.0083
+    ok  Lochbilanz |R| + n(q-1)|R| - Ecken + H0 = |Hol|: 0
+    ok  (L): Fremdecken a je schwerer Flaeche >= 0: 3.9424e+06
+    ok  (L): Fremdecken passen ausserhalb der Kreuze, a <= (q-m)^2: 8.88833e+06
+    ok  (G): Saettigung, D <= (q-1)/(m-1): 6.98246
+    ok  (FE): Kreuzlandungen s <= 2q(m-1): 4.2025e+06
+    ok  Naben: D <= t (schwere Flaechen je Zeile): 801.07
+    ok  Muldentiefe u_p = |Hol n F|/q <= q: 2170
+    ok  Lochbedarf der K-freien Flaechen <= |Hol|: 163636
+    ok  Budget je Tripel: U - 3 h u_p >= 0: 0.00998926
+    ok  Mittel u der uebrigen Wuerfel >= 1: 40.9169
+    ok  (Q): 3 Summe u^2 <= J |Hol|: 1.35961e+12
+    ok  t <= J: 8.39395e+06
+    ok  (P): noetige Loecher im Abstand 2 einer Zeile <= J(q-1)^2: 1.40822e+14
+    ok  Fremdecken global: schwere Flaechen je Ecke ausserhalb der Kreuze <= C(n-2,2): 8.38655e+06
+    ok  K-Flaechen je Ecke <= C(n-2,2): 116172
+    ok  (KD) verletzt: u_p >= q/(2C): 1798
+kleinstes eps (Raster 1/1000) mit erfuelltem Tiefmuldenprofil, C = 5:
+    q=64: eps = 1/40 (q*eps = 1.6)
+    q=256: eps = 1/200 (q*eps = 1.28)
+    q=1024: eps = 1/500 (q*eps = 2.048)
+    q=4096: eps = 1/1000 (q*eps = 4.096)
+Sternrelaxation: Zeugen ohne Loeser geprueft
+stern_q5_m2_tief: q=5 m=2 | K-Woerter um F0 = 8, Schranke (q-m)^2-|m^2-q| = 8 (angenommen) | Loecher ausserhalb der Kreuze 1, davon Fremdecken 1 | gesaettigte Kreuzzellen 10 von 12
+stern_q5_m3_tief: q=5 m=3 | K-Woerter um F0 = 0, Schranke (q-m)^2-|m^2-q| = 0 (angenommen) | Loecher ausserhalb der Kreuze 4, davon Fremdecken 4 | gesaettigte Kreuzzellen 12 von 12
+stern_q7_m2_tief: q=7 m=2 | K-Woerter um F0 = 22, Schranke (q-m)^2-|m^2-q| = 22 (angenommen) | Loecher ausserhalb der Kreuze 3, davon Fremdecken 3 | gesaettigte Kreuzzellen 14 von 20
+stern_q7_m3_tief: q=7 m=3 | K-Woerter um F0 = 14, Schranke (q-m)^2-|m^2-q| = 14 (angenommen) | Loecher ausserhalb der Kreuze 2, davon Fremdecken 2 | gesaettigte Kreuzzellen 24 von 24
+stern_q7_m4_tief: q=7 m=4 | K-Woerter um F0 = 0, Schranke (q-m)^2-|m^2-q| = 0 (angenommen) | Loecher ausserhalb der Kreuze 9, davon Fremdecken 9 | gesaettigte Kreuzzellen 24 von 24
+stern_q9_m2_tief: q=9 m=2 | K-Woerter um F0 = 44, Schranke (q-m)^2-|m^2-q| = 44 (angenommen) | Loecher ausserhalb der Kreuze 5, davon Fremdecken 5 | gesaettigte Kreuzzellen 18 von 28
+stern_q9_m3_opus: q=9 m=3 | K-Woerter um F0 = 36, Schranke (q-m)^2-|m^2-q| = 36 (angenommen) | Loecher ausserhalb der Kreuze 0, davon Fremdecken 0 | gesaettigte Kreuzzellen 36 von 36
+stern_q9_m3_tief: q=9 m=3 | K-Woerter um F0 = 36, Schranke (q-m)^2-|m^2-q| = 36 (angenommen) | Loecher ausserhalb der Kreuze 0, davon Fremdecken 0 | gesaettigte Kreuzzellen 36 von 36
+stern_q9_m4_tief: q=9 m=4 | K-Woerter um F0 = 18, Schranke (q-m)^2-|m^2-q| = 18 (angenommen) | Loecher ausserhalb der Kreuze 7, davon Fremdecken 7 | gesaettigte Kreuzzellen 40 von 40
+stern_q9_m5_tief: q=9 m=5 | K-Woerter um F0 = 0, Schranke (q-m)^2-|m^2-q| = 0 (angenommen) | Loecher ausserhalb der Kreuze 16, davon Fremdecken 16 | gesaettigte Kreuzzellen 40 von 40
+stern_q11_m2_tief: q=11 m=2 | K-Woerter um F0 = 74, Schranke (q-m)^2-|m^2-q| = 74 (angenommen) | Loecher ausserhalb der Kreuze 7, davon Fremdecken 7 | gesaettigte Kreuzzellen 22 von 36
+stern_q11_m3_tief: q=11 m=3 | K-Woerter um F0 = 62, Schranke (q-m)^2-|m^2-q| = 62 (angenommen) | Loecher ausserhalb der Kreuze 2, davon Fremdecken 2 | gesaettigte Kreuzzellen 44 von 48
+stern_q11_m4_tief: q=11 m=4 | K-Woerter um F0 = 44, Schranke (q-m)^2-|m^2-q| = 44 (angenommen) | Loecher ausserhalb der Kreuze 5, davon Fremdecken 5 | gesaettigte Kreuzzellen 56 von 56
+stern_q11_m5_tief: q=11 m=5 | K-Woerter um F0 = 22, Schranke (q-m)^2-|m^2-q| = 22 (angenommen) | Loecher ausserhalb der Kreuze 14, davon Fremdecken 14 | gesaettigte Kreuzzellen 60 von 60
+stern_q11_m6_tief: q=11 m=6 | K-Woerter um F0 = 0, Schranke (q-m)^2-|m^2-q| = 0 (angenommen) | Loecher ausserhalb der Kreuze 25, davon Fremdecken 25 | gesaettigte Kreuzzellen 60 von 60
+Zeugen: 15, Einzelkontrollen: 136, fehlgeschlagen: 0
