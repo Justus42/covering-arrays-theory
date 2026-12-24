@@ -1,0 +1,200 @@
+== A. Strukturaussagen an Zufallsbeispielen (Satz O (b), Satz K, Lemma Delta, Lemma F) ==
+koerper p=3 n=2 q=9: 40 Proben (20 in S, 20 zufaellig, dort 57 Kollisionspaare), Fehler 0
+koerper p=3 n=3 q=27: 40 Proben (20 in S, 20 zufaellig, dort 258 Kollisionspaare), Fehler 0
+albert p=3 n=3 q=27: 40 Proben (20 in S, 20 zufaellig, dort 216 Kollisionspaare), Fehler 0
+koerper p=5 n=2 q=25: 40 Proben (20 in S, 20 zufaellig, dort 180 Kollisionspaare), Fehler 0
+dickson p=3 n=4 q=81: 10 Proben (5 in S, 5 zufaellig, dort 159 Kollisionspaare), Fehler 0
+albert p=5 n=3 q=125: 6 Proben (3 in S, 3 zufaellig, dort 168 Kollisionspaare), Fehler 0
+Gesamt: Fehler 0
+== B. Satz W vollstaendig (wsuche, Normierung M(e_0) = 0) ==
+koerper GF(3^2), x*y = x^(3^0) y + x y^(3^0): q = 9, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 9; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(5^2), x*y = x^(5^0) y + x y^(5^0): q = 25, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 25; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(7^2), x*y = x^(7^0) y + x y^(7^0): q = 49, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 49; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^3), x*y = x^(3^0) y + x y^(3^0): q = 27, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 27; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^3), x*y = x^(3^1) y + x y^(3^1): q = 27, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 27; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^4), x*y = x^(3^0) y + x y^(3^0): q = 81, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 81; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+dickson GF(3^2)^2, sigma = x^(3^1), j = 3: q = 81, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 81; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^5), x*y = x^(3^0) y + x y^(3^0): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 243; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^5), x*y = x^(3^1) y + x y^(3^1): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 243; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(3^5), x*y = x^(3^2) y + x y^(3^2): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 243; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(5^3), x*y = x^(5^1) y + x y^(5^1): q = 125, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 125; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(7^3), x*y = x^(7^1) y + x y^(7^1): q = 343, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 343; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+dickson GF(5^2)^2, sigma = x^(5^1), j = 5: q = 625, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 625; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(11^3), x*y = x^(11^1) y + x y^(11^1): q = 1331, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 1331; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(13^3), x*y = x^(13^1) y + x y^(13^1): q = 2197, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 2197; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+dickson GF(7^2)^2, sigma = x^(7^1), j = 7: q = 2401, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 2401; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(17^3), x*y = x^(17^1) y + x y^(17^1): q = 4913, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 4913; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(19^3), x*y = x^(19^1) y + x y^(19^1): q = 6859, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 6859; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+== C. Gegenprobe mit csuche (Nachtrag 244, Skalierungssymmetrie) fuer die neuen Ordnungen 1331, 2197 ==
+GF(11^3) f = 1:12: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1331
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 226 von 1331
+  |C(f)| = 1331 (Funde vor Abschluss 2), davon punktsymmetrisch 1331
+  Fehler 0
+GF(13^3) f = 1:14: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 2197
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 371 von 2197
+  |C(f)| = 2197 (Funde vor Abschluss 2), davon punktsymmetrisch 2197
+  Fehler 0
+== D. (S) fuer alle planaren Funktionen, q <= 13, per SAT ==
+q = 9 (p = 3, n = 2), Fall kontrolle: 861 Variablen, 4193 Klauseln
+  SAT: Zeuge planar True, hoechstens 2-zu-1 True, gerade True, punktsymmetrisch True
+q = 9 (p = 3, n = 2), Fall unabh OHNE Planaritaet: 257 Variablen, 524 Klauseln
+  SAT: Zeuge planar False, hoechstens 2-zu-1 True, gerade False, punktsymmetrisch False
+q = 9 (p = 3, n = 2), Fall unabh: 869 Variablen, 4268 Klauseln
+  UNSAT
+q = 5 (p = 5, n = 1), Fall kontrolle: 151 Variablen, 457 Klauseln
+  SAT: Zeuge planar True, hoechstens 2-zu-1 True, gerade True, punktsymmetrisch True
+q = 5 (p = 5, n = 1), Fall lam=2 OHNE Planaritaet: 65 Variablen, 120 Klauseln
+  SAT: Zeuge planar False, hoechstens 2-zu-1 True, gerade False, punktsymmetrisch False
+q = 5 (p = 5, n = 1), Fall lam=2: 155 Variablen, 480 Klauseln
+  UNSAT
+q = 5 (p = 5, n = 1), Fall lam=3: 155 Variablen, 480 Klauseln
+  UNSAT
+q = 7 (p = 7, n = 1), Fall kontrolle: 412 Variablen, 1627 Klauseln
+  SAT: Zeuge planar True, hoechstens 2-zu-1 True, gerade True, punktsymmetrisch True
+q = 7 (p = 7, n = 1), Fall lam=2 OHNE Planaritaet: 145 Variablen, 286 Klauseln
+  SAT: Zeuge planar False, hoechstens 2-zu-1 True, gerade False, punktsymmetrisch False
+q = 7 (p = 7, n = 1), Fall lam=2: 418 Variablen, 1672 Klauseln
+  UNSAT
+q = 7 (p = 7, n = 1), Fall lam=3: 418 Variablen, 1672 Klauseln
+  UNSAT
+q = 7 (p = 7, n = 1), Fall lam=4: 418 Variablen, 1672 Klauseln
+  UNSAT
+q = 7 (p = 7, n = 1), Fall lam=5: 418 Variablen, 1672 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall kontrolle: 1546 Variablen, 8971 Klauseln
+  SAT: Zeuge planar True, hoechstens 2-zu-1 True, gerade True, punktsymmetrisch True
+q = 11 (p = 11, n = 1), Fall lam=2 OHNE Planaritaet: 401 Variablen, 834 Klauseln
+  SAT: Zeuge planar False, hoechstens 2-zu-1 True, gerade False, punktsymmetrisch False
+q = 11 (p = 11, n = 1), Fall lam=2: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=3: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=4: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=5: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=6: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=7: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=8: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 11 (p = 11, n = 1), Fall lam=9: 1556 Variablen, 9084 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall kontrolle: 2515 Variablen, 16969 Klauseln
+  SAT: Zeuge planar True, hoechstens 2-zu-1 True, gerade True, punktsymmetrisch True
+q = 13 (p = 13, n = 1), Fall lam=2 OHNE Planaritaet: 577 Variablen, 1216 Klauseln
+  SAT: Zeuge planar False, hoechstens 2-zu-1 True, gerade False, punktsymmetrisch False
+q = 13 (p = 13, n = 1), Fall lam=2: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=3: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=4: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=5: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=6: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=7: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=8: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=9: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=10: 2527 Variablen, 17128 Klauseln
+  UNSAT
+q = 13 (p = 13, n = 1), Fall lam=11: 2527 Variablen, 17128 Klauseln
+  UNSAT
+== E. Isotopie-Invarianten: Ordnungen der Idealisatoren der Spreizmenge (Koerper: beide q) ==
+koerper GF(3^3), x*y = x^(3^1) y + x y^(3^1): q = 27, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+koerper GF(3^5), x*y = x^(3^1) y + x y^(3^1): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+koerper GF(3^5), x*y = x^(3^2) y + x y^(3^2): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+koerper GF(5^3), x*y = x^(5^1) y + x y^(5^1): q = 125, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 5^1, |I_r| = 5^1
+koerper GF(7^3), x*y = x^(7^1) y + x y^(7^1): q = 343, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 7^1, |I_r| = 7^1
+koerper GF(11^3), x*y = x^(11^1) y + x y^(11^1): q = 1331, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 11^1, |I_r| = 11^1
+koerper GF(13^3), x*y = x^(13^1) y + x y^(13^1): q = 2197, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 13^1, |I_r| = 13^1
+koerper GF(17^3), x*y = x^(17^1) y + x y^(17^1): q = 4913, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 17^1, |I_r| = 17^1
+koerper GF(19^3), x*y = x^(19^1) y + x y^(19^1): q = 6859, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 19^1, |I_r| = 19^1
+dickson GF(3^2)^2, sigma = x^(3^1), j = 3: q = 81, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^2
+dickson GF(5^2)^2, sigma = x^(5^1), j = 5: q = 625, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 5^1, |I_r| = 5^2
+dickson GF(7^2)^2, sigma = x^(7^1), j = 7: q = 2401, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 7^1, |I_r| = 7^2
+koerper GF(3^6), x*y = x^(3^0) y + x y^(3^0): q = 729, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^6, |I_r| = 3^6
+koerper GF(3^6), x*y = x^(3^2) y + x y^(3^2): q = 729, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^2, |I_r| = 3^2
+koerper GF(5^5), x*y = x^(5^1) y + x y^(5^1): q = 3125, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 5^1, |I_r| = 5^1
+ganley GF(3^3)^2, j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+cg GF(3^3)^2, j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^3
+dickson GF(3^3)^2, sigma = x^(3^1), j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^3
