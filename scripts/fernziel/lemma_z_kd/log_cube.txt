@@ -1,0 +1,5 @@
+q3_K18_Wuerfeldefekt>=2: INFEASIBLE Zeit=14.8s
+q3_K17_Wuerfeldefekt>=2: OPTIMAL Zeit=0.3s
+q3_K16_Wuerfeldefekt>=2: OPTIMAL Zeit=0.2s
+q3_K16_Wuerfeldefekt>=3: OPTIMAL Zeit=0.2s
+q3_K15_Wuerfeldefekt>=3: OPTIMAL Zeit=0.1s
