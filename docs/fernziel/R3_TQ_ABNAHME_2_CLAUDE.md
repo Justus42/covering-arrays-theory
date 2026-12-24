@@ -3371,3 +3371,12 @@ Lieferung: [`LEMMA_Z_NABENREICH_FABLE.md`](LEMMA_Z_NABENREICH_FABLE.md), `script
   - **Negativbefund:** Der L₄-Zeuge (Nr. 314) ist maximal nabenreich; Nabenarmut folgt aus keiner Zählung mit höchstens vier freien Spalten. Die neue Ungleichung (N-W) schneidet ihn ab; ob L₄ mit (N-W) Ordnung Q behält, ist offen.
   - N19: Ergänzungen der Hamming-Fasern kosten d ≥ B(q−2)/(4(q+1)); CA(33;3,5,3) ist ein Code mit 18 Wörtern plus 15 Zeilen.
 - **Einordnung:** Der Weg über Nabenarmut ist geschlossen und ersetzt durch (FC₀), eine Aussage über große Codes mit Mindestabstand 3 im Array. Zusammen mit Sols Kopplung (Nachtrag 229) ist das der Stand von Lemma Z; beide brauchen eine Fremdgegenlese.
+
+## Nachtrag 234 – Fremdgegenlese K1 (Sol) und K2 (Fable) (Gemini 4 Helium, PR #721), 24.12.2026
+
+Lieferung: [`GEGENLESE_K1_K2_HELIUM.md`](GEGENLESE_K1_K2_HELIUM.md), Prüfer `scripts/fernziel/gegenlese_helium_k1_k2/` (nur Standardbibliothek). Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok, `run_all.sh` 4 s, 649 021 Kontrollen, bytegleich.
+- **K1 (Kopplung, Nachtrag 229): trägt.** Keine Doppelzählung bei der Teilung von Nachbarinzidenzen und Eckpaaren; Konstante in O(√q·B) exakt D + C′. Eine echte asymptotische Lücke in S3: E_ℓ = o(qB) gilt bei s = o(q) nur mit r = o(√q·Q), mit nur w ≤ 1 erst ab s = o(√q); leicht reparierbar (Geltungsbereich entsprechend eingeschränkt). → **Nr. 370 (B).**
+- **K2 (nabenreicher Fall, Nachtrag 233): trägt vollständig**, vier kleine Präzisierungen. (FC₀) ist logisch genau das fehlende Gegenstück zu N17 (i). → **Nr. 371 (B).**
+- **Teil 2:** K1 liefert weder für (St) noch für (FC₀) unmittelbar eine Schranke: (St) betrifft eine einzelne Schicht, und bei (FC₀) ist der Zusatz R um den Faktor q² größer als das Budget O(Q). Vermutete Schnittstelle: ein gemischtes Moment zwischen der Deckung durch den Code K und der Überschussmasse von R, analog zu K1-(6).
