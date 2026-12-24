@@ -1,0 +1,133 @@
+== A. Alle planaren f mit f(0) = 0, q <= 9: DO-Form und (S) (2-zu-1 => punktsymmetrisch) ==
+GF(3^1): planare f mit f(0) = 0: 6, davon DO + affin 6; 2-zu-1: 6 (davon DO + affin 6), punktsymmetrisch 6, nicht punktsymmetrisch 0
+GF(5^1): planare f mit f(0) = 0: 20, davon DO + affin 20; 2-zu-1: 20 (davon DO + affin 20), punktsymmetrisch 20, nicht punktsymmetrisch 0
+GF(7^1): planare f mit f(0) = 0: 42, davon DO + affin 42; 2-zu-1: 42 (davon DO + affin 42), punktsymmetrisch 42, nicht punktsymmetrisch 0
+GF(3^2): planare f mit f(0) = 0: 11664, davon DO + affin 11664; 2-zu-1: 1296 (davon DO + affin 1296), punktsymmetrisch 1296, nicht punktsymmetrisch 0
+== B. Gegenprobe: alle q^n additiven M einzeln (brute) gegen die Tiefensuche (suche) ==
+GF(3^3) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 27
+  |C(f)| = 27 (Funde vor Abschluss 27), davon punktsymmetrisch 27, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^3) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 27
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 6 von 27
+  |C(f)| = 27 (Funde vor Abschluss 2), davon punktsymmetrisch 27, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^3) f = 1:4: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 27
+  |C(f)| = 27 (Funde vor Abschluss 27), davon punktsymmetrisch 27, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^3) f = 1:4: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 27
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 6 von 27
+  |C(f)| = 27 (Funde vor Abschluss 2), davon punktsymmetrisch 27, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^4) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 81
+  |C(f)| = 81 (Funde vor Abschluss 81), davon punktsymmetrisch 81, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^4) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 81
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 14 von 81
+  |C(f)| = 81 (Funde vor Abschluss 2), davon punktsymmetrisch 81, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^4) f = 1:14: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  |C(f)| = 1 (Funde vor Abschluss 1), davon punktsymmetrisch 1, C(f) Spreizmenge: ja
+  Fehler 0
+  M(e_i): 0 0 0 0
+GF(3^4) f = 1:14: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 14 von 81
+  |C(f)| = 1 (Funde vor Abschluss 1), davon punktsymmetrisch 1, C(f) Spreizmenge: ja
+  Fehler 0
+  M(e_i): 0 0 0 0
+GF(3^4) f = 1:36,2:10,2:4: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 81
+  |C(f)| = 81 (Funde vor Abschluss 81), davon punktsymmetrisch 81, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^4) f = 1:36,2:10,2:4: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 81
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 14 von 81
+  |C(f)| = 81 (Funde vor Abschluss 14), davon punktsymmetrisch 81, C(f) Spreizmenge: ja
+  Fehler 0
+== C. Ordnung 243: alle CCZ-Klassen planarer Funktionen nach Andreoli u. a. (2024), Tabelle 1 ==
+GF(3^5) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 2), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:4: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 2), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:10: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 2), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:14: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 1 (Funde vor Abschluss 1), davon punktsymmetrisch 1, C(f) Spreizmenge: ja
+  Fehler 0
+  M(e_i): 0 0 0 0 0
+GF(3^5) f = 1:10,1:6,-1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 26), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:10,-1:6,-1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 26), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:90,1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 26), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+GF(3^5) f = 1:162,1:108,2:84,1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 243
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 243 (Funde vor Abschluss 26), davon punktsymmetrisch 243, C(f) Spreizmenge: ja
+  Fehler 0
+-- x^14 ohne Skalierungssymmetrie (Gegenprobe der Reduktion)
+GF(3^5) f = 1:14: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 1
+  Skalierungssymmetrie benutzt: 0
+  Vertreter fuer M(1): 26 von 243
+  |C(f)| = 1 (Funde vor Abschluss 1), davon punktsymmetrisch 1, C(f) Spreizmenge: ja
+  Fehler 0
+  M(e_i): 0 0 0 0 0
+== D. Koerper und Albert-Zwillingskoerper, p = 5, 7 (Satz W) ==
+GF(5^2) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 25
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 9 von 25
+  |C(f)| = 25 (Funde vor Abschluss 2), davon punktsymmetrisch 25, C(f) Spreizmenge: ja
+  Fehler 0
+GF(7^2) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 49
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 16 von 49
+  |C(f)| = 49 (Funde vor Abschluss 2), davon punktsymmetrisch 49, C(f) Spreizmenge: ja
+  Fehler 0
+GF(5^3) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 125
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 23 von 125
+  |C(f)| = 125 (Funde vor Abschluss 2), davon punktsymmetrisch 125, C(f) Spreizmenge: ja
+  Fehler 0
+GF(5^3) f = 1:6: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 125
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 23 von 125
+  |C(f)| = 125 (Funde vor Abschluss 2), davon punktsymmetrisch 125, C(f) Spreizmenge: ja
+  Fehler 0
+GF(7^3) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 343
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 60 von 343
+  |C(f)| = 343 (Funde vor Abschluss 2), davon punktsymmetrisch 343, C(f) Spreizmenge: ja
+  Fehler 0
+GF(7^3) f = 1:8: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 343
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 60 von 343
+  |C(f)| = 343 (Funde vor Abschluss 2), davon punktsymmetrisch 343, C(f) Spreizmenge: ja
+  Fehler 0
+GF(5^4) f = 1:2: planar 1, gerade 1, Frobenius-vertraeglich 1, |A(f)| = 625
+  Skalierungssymmetrie benutzt: 1
+  Vertreter fuer M(1): 87 von 625
+  |C(f)| = 625 (Funde vor Abschluss 2), davon punktsymmetrisch 625, C(f) Spreizmenge: ja
+  Fehler 0

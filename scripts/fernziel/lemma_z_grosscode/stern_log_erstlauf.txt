@@ -1,0 +1,24 @@
+Sternrelaxation, CP-SAT, Zeitlimit 120 s je Fall, vier Threads, Seed 20261224
+q=5 m=2 opus: INFEASIBLE 0.1s K-Woerter=- | m^2 <= q: keine Aussage
+q=5 m=2 tief: OPTIMAL 16.8s K-Woerter=8 | Schranke q(q+1-2m) = 10
+q=5 m=3 opus: INFEASIBLE 0.1s K-Woerter=- | m^2 > q: unerfuellbar
+q=5 m=3 tief: OPTIMAL 0.2s K-Woerter=0 | Schranke q(q+1-2m) = 0
+q=7 m=2 opus: INFEASIBLE 0.5s K-Woerter=- | m^2 <= q: keine Aussage
+q=7 m=2 tief: FEASIBLE 120.8s K-Woerter=22 | Schranke q(q+1-2m) = 28
+q=7 m=3 opus: INFEASIBLE 0.4s K-Woerter=- | m^2 > q: unerfuellbar
+q=7 m=3 tief: FEASIBLE 120.1s K-Woerter=14 | Schranke q(q+1-2m) = 14
+q=7 m=4 opus: INFEASIBLE 0.3s K-Woerter=- | m^2 > q: unerfuellbar
+q=7 m=4 tief: OPTIMAL 16.5s K-Woerter=0 | Schranke q(q+1-2m) = 0
+q=9 m=2 opus: INFEASIBLE 1.8s K-Woerter=- | m^2 <= q: keine Aussage
+q=9 m=2 tief: FEASIBLE 120.1s K-Woerter=44 | Schranke q(q+1-2m) = 54
+q=9 m=3 opus: OPTIMAL 2.3s K-Woerter=36 | m^2 <= q: keine Aussage
+q=9 m=3 tief: OPTIMAL 4.9s K-Woerter=36 | Schranke q(q+1-2m) = 36
+q=9 m=4 opus: INFEASIBLE 1.5s K-Woerter=- | m^2 > q: unerfuellbar
+q=9 m=4 tief: FEASIBLE 120.1s K-Woerter=18 | Schranke q(q+1-2m) = 18
+q=9 m=5 opus: INFEASIBLE 1.3s K-Woerter=- | m^2 > q: unerfuellbar
+q=9 m=5 tief: OPTIMAL 4.6s K-Woerter=0 | Schranke q(q+1-2m) = 0
+q=11 m=2 opus: INFEASIBLE 5.0s K-Woerter=- | m^2 <= q: keine Aussage
+q=11 m=2 tief: FEASIBLE 120.1s K-Woerter=74 | Schranke q(q+1-2m) = 88
+q=11 m=3 opus: INFEASIBLE 5.4s K-Woerter=- | m^2 <= q: keine Aussage
+q=11 m=3 tief: FEASIBLE 120.1s K-Woerter=62 | Schranke q(q+1-2m) = 66
+q=11 m=4 opus: INFEASIBLE 4.7s K-Woerter=- | m^2 > q: unerfuellbar
