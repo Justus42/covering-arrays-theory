@@ -1,0 +1,142 @@
+== (PN) Kontrollen: eine Fahne ((unendlich), Ferngerade) in PG(2,q), q ungerade ==
+-- pg5 Fahne 30 30
+Fahne V=30 b=30: Parabeln 100 (q^2(q-1)=100), Paare m=0..4: 1700 1750 1500 0 0, m>=3: 0, max T(u,z) 4, Beruehrpaare 750, davon m>=2: 0, Netze 4 (geprueft 4), Satz D: 0 von 1200 Paaren mit ct != m
+  Paare punktfremder Netze 6: je Paar Summe m = 625 (q^4 = 625), Summe C(m,2) = 250 (q^3(q-1)/2 = 250), Summe ct = 625, Summe C(ct,2) = 250, Beruehrtripel 125 (q^3 = 125)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 3750 Parabelpaaren)
+Fehler 0
+-- pg7 Fahne 56 56
+Fahne V=56 b=56: Parabeln 294 (q^2(q-1)=294), Paare m=0..4: 16317 11319 15435 0 0, m>=3: 0, max T(u,z) 6, Beruehrpaare 5145, davon m>=2: 0, Netze 6 (geprueft 6), Satz D: 0 von 7056 Paaren mit ct != m
+  Paare punktfremder Netze 15: je Paar Summe m = 2401 (q^4 = 2401), Summe C(m,2) = 1029 (q^3(q-1)/2 = 1029), Summe ct = 2401, Summe C(ct,2) = 1029, Beruehrtripel 343 (q^3 = 343)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 36015 Parabelpaaren)
+Fehler 0
+-- pg9 Fahne 90 90
+Fahne V=90 b=90: Parabeln 648 (q^2(q-1)=648), Paare m=0..4: 84240 43740 81648 0 0, m>=3: 0, max T(u,z) 8, Beruehrpaare 20412, davon m>=2: 0, Netze 8 (geprueft 8), Satz D: 0 von 25920 Paaren mit ct != m
+  Paare punktfremder Netze 28: je Paar Summe m = 6561 (q^4 = 6561), Summe C(m,2) = 2916 (q^3(q-1)/2 = 2916), Summe ct = 6561, Summe C(ct,2) = 2916, Beruehrtripel 729 (q^3 = 729)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 183708 Parabelpaaren)
+Fehler 0
+-- pg11 Fahne 132 132
+Fahne V=132 b=132: Parabeln 1210 (q^2(q-1)=1210), Paare m=0..4: 305525 126445 299475 0 0, m>=3: 0, max T(u,z) 10, Beruehrpaare 59895, davon m>=2: 0, Netze 10 (geprueft 10), Satz D: 0 von 72600 Paaren mit ct != m
+  Paare punktfremder Netze 45: je Paar Summe m = 14641 (q^4 = 14641), Summe C(m,2) = 6655 (q^3(q-1)/2 = 6655), Summe ct = 14641, Summe C(ct,2) = 6655, Beruehrtripel 1331 (q^3 = 1331)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 658845 Parabelpaaren)
+Fehler 0
+-- pg13 Fahne 182 182
+Fahne V=182 b=182: Parabeln 2028 (q^2(q-1)=2028), Paare m=0..4: 882180 303186 870012 0 0, m>=3: 0, max T(u,z) 12, Beruehrpaare 145002, davon m>=2: 0, Netze 12 (geprueft 12), Satz D: 0 von 170352 Paaren mit ct != m
+  Paare punktfremder Netze 66: je Paar Summe m = 28561 (q^4 = 28561), Summe C(m,2) = 13182 (q^3(q-1)/2 = 13182), Summe ct = 28561, Summe C(ct,2) = 13182, Beruehrtripel 2197 (q^3 = 2197)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 1885026 Parabelpaaren)
+Fehler 0
+== (PN) tw27: die zwei bekannten Netze an der Fahne ((unendlich), Ferngerade) ==
+Fahne V=756 b=756: Parabeln 1458 (q^2(q-1)=18954), Paare m=0..4: 274833 531441 255879 0 0, m>=3: 0, max T(u,z) 2, Beruehrpaare 19683, davon m>=2: 0, Netze 2 (geprueft 2), Satz D: 0 von 530712 Paaren mit ct != m
+  Paare punktfremder Netze 1: je Paar Summe m = 531441 (q^4 = 531441), Summe C(m,2) = 255879 (q^3(q-1)/2 = 255879), Summe ct = 531441, Summe C(ct,2) = 255879, Beruehrtripel 19683 (q^3 = 19683)
+  ueber Kreuz: max m 2, max ct 2, Paare mit m>=3 (C verletzt) 0, beruehrend mit m>=2 (TT verletzt) 0, m-ct ungerade 0 (von 531441 Parabelpaaren)
+Fehler 0
+== (PN) Gegenbeispiel gerader Ordnung: PG(2,8), Fahne 72 72 ==
+Fahne V=72 b=72: Parabeln 4480 (q^2(q-1)=448), Paare m=0..4: 3371200 4121600 1881600 501760 156800, m>=3: 658560, max T(u,z) 70, Beruehrpaare 797440, davon m>=2: 313600, Netze 5950 (geprueft 200), Satz D: 403200 von 403200 Paaren mit ct != m
+  Paare punktfremder Netze 9872: je Paar Summe m = 4096 (q^4 = 4096), Summe C(m,2) = 1792 (q^3(q-1)/2 = 1792), Summe ct = 4096, Summe C(ct,2) = 14336, Beruehrtripel 512 (q^3 = 512)
+  ueber Kreuz: max m 4, max ct 8, Paare mit m>=3 (C verletzt) 2652692, beruehrend mit m>=2 (TT verletzt) 1297608, m-ct ungerade 18277600 (von 40435712 Parabelpaaren)
+Fehler 0
+== (PN) Ordnung 9: alle 910 Fahnen ==
+-- pg9
+alle 910 Fahnen: Parabeln je Fahne 648..648 (q^2(q-1) = 648; ueberschritten an 0 Fahnen), max m 2 (Fahnen mit m>=3: 0), max T(u,z) 8 (> q-1 an 0 Fahnen), Fahnen mit Beruehrpaar m>=2: 0, Netze insgesamt 7280
+  Signaturen (Parabeln, max m, max T, Beruehrpaare mit m>=2, Netze: Zahl der Fahnen):
+    (648, 2, 8, 0, 8): 910
+Fehler 0
+-- hall9
+alle 910 Fahnen: Parabeln je Fahne 0..216 (q^2(q-1) = 648; ueberschritten an 0 Fahnen), max m 4 (Fahnen mit m>=3: 900), max T(u,z) 24 (> q-1 an 900 Fahnen), Fahnen mit Beruehrpaar m>=2: 900, Netze insgesamt 0
+  Signaturen (Parabeln, max m, max T, Beruehrpaare mit m>=2, Netze: Zahl der Fahnen):
+    (96, 4, 12, 192, 0): 810
+    (216, 4, 24, 864, 0): 90
+    (0, 0, 0, 0, 0): 10
+Fehler 0
+-- hall9d
+alle 910 Fahnen: Parabeln je Fahne 0..216 (q^2(q-1) = 648; ueberschritten an 0 Fahnen), max m 4 (Fahnen mit m>=3: 900), max T(u,z) 24 (> q-1 an 900 Fahnen), Fahnen mit Beruehrpaar m>=2: 900, Netze insgesamt 0
+  Signaturen (Parabeln, max m, max T, Beruehrpaare mit m>=2, Netze: Zahl der Fahnen):
+    (96, 4, 12, 192, 0): 810
+    (216, 3, 24, 864, 0): 90
+    (0, 0, 0, 0, 0): 10
+Fehler 0
+-- hughes9
+alle 910 Fahnen: Parabeln je Fahne 0..54 (q^2(q-1) = 648; ueberschritten an 0 Fahnen), max m 4 (Fahnen mit m>=3: 754), max T(u,z) 12 (> q-1 an 702 Fahnen), Fahnen mit Beruehrpaar m>=2: 754, Netze insgesamt 0
+  Signaturen (Parabeln, max m, max T, Beruehrpaare mit m>=2, Netze: Zahl der Fahnen):
+    (54, 4, 6, 54, 0): 52
+    (0, 0, 0, 0, 0): 156
+    (36, 4, 12, 60, 0): 702
+Fehler 0
+-- hall9d am Translationspunkt 90 (Bild der Ferngeraden von hall9): alle 10 Fahnen
+Fahne V=90 b=81: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=82: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=83: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=84: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=85: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=86: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=87: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=88: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=89: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+Fahne V=90 b=90: Parabeln 0 (q^2(q-1)=648), Paare m=0..4: 0 0 0 0 0, m>=3: 0, max T(u,z) 0, Beruehrpaare 0, davon m>=2: 0, Netze 0
+Fehler 0
+-- hall9d Lage 90 81 90 (am Translationspunkt)
+Lage V=90 a=81 b=90: Boegen 0 (a 0, b 0, a und b 0, vollstaendig 0), Schichten 0 (a-regulaer 0, b-regulaer 0, nicht regulaer 0)
+Fehler 0
+== (R) alle Lagen ==
+-- pg5
+alle 465 Lagen: Boegen der Form 93000 (max 200 je Lage), vollstaendige q-Boegen 0 (in 0 Lagen), Schichten 3720 (in 465 Lagen; regulaer 3720, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- pg7
+alle 1596 Lagen: Boegen der Form 938448 (max 588 je Lage), vollstaendige q-Boegen 0 (in 0 Lagen), Schichten 19152 (in 1596 Lagen; regulaer 19152, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- pg9
+alle 4095 Lagen: Boegen der Form 5307120 (max 1296 je Lage), vollstaendige q-Boegen 0 (in 0 Lagen), Schichten 65520 (in 4095 Lagen; regulaer 65520, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- hall9
+alle 4095 Lagen: Boegen der Form 1574640 (max 1080 je Lage), vollstaendige q-Boegen 699840 (in 3330 Lagen), Schichten 0 (in 0 Lagen; regulaer 0, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- hall9d
+alle 4095 Lagen: Boegen der Form 1574640 (max 408 je Lage), vollstaendige q-Boegen 699840 (in 4050 Lagen), Schichten 0 (in 0 Lagen; regulaer 0, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- hughes9
+alle 4095 Lagen: Boegen der Form 707616 (max 324 je Lage), vollstaendige q-Boegen 454896 (in 3900 Lagen), Schichten 0 (in 0 Lagen; regulaer 0, nicht regulaer 0, davon gemischt 0, R1 ohne R2 0)
+Fehler 0
+-- pg8 Lage 72 64 72
+Lage V=72 a=64 b=72: Boegen 4480 (a 0, b 0, a und b 4480, vollstaendig 0), Schichten 5950 (a-regulaer 5950, b-regulaer 5950, nicht regulaer 0)
+Fehler 0
+== (R) Dickson-Halbkoerper der Ordnung 81: G-invariante Boegen am Translationspunkt ==
+-- Maske 31
+Dickson-Halbkoerper der Ordnung 81 (j = 4): kommutativ, distributiv, nullteilerfrei; nicht assoziative Tripel 404352
+Erzeugende: 5 von 5 ausgewaehlt (Maske 31)
+Gruppe G: 5 Erzeugende (davon 2 Automorphismen phi), Ordnung 16, 7 Bahnen auf den 80 sichtbaren Geraden
+Suche vollstaendig: 19 Knoten; G-invariante Boegen der Form 2: ergaenzbar ueber a 2, ueber b 0, vollstaendig 0
+Kontrolle: bekannte Boegen (x o mu) o x, mu in GF(9)*, gefunden: 1 1 0 0 0 0 0 0
+Elationsbahnen (= a-regulaere Schichten, Satz 6 (a)) der gefundenen ergaenzbaren Boegen: 0 neue ausser den 8 bekannten
+Fehler 0
+-- Maske 24
+Dickson-Halbkoerper der Ordnung 81 (j = 4): kommutativ, distributiv, nullteilerfrei; nicht assoziative Tripel 404352
+Erzeugende: 2 von 5 ausgewaehlt (Maske 24)
+Gruppe G: 2 Erzeugende (davon 2 Automorphismen phi), Ordnung 4, 23 Bahnen auf den 80 sichtbaren Geraden
+Suche vollstaendig: 490333 Knoten; G-invariante Boegen der Form 18: ergaenzbar ueber a 18, ueber b 0, vollstaendig 0
+Kontrolle: bekannte Boegen (x o mu) o x, mu in GF(9)*, gefunden: 1 1 0 0 0 0 0 0
+Elationsbahnen (= a-regulaere Schichten, Satz 6 (a)) der gefundenen ergaenzbaren Boegen: 0 neue ausser den 8 bekannten
+Fehler 0
+-- Maske 8
+Dickson-Halbkoerper der Ordnung 81 (j = 4): kommutativ, distributiv, nullteilerfrei; nicht assoziative Tripel 404352
+Erzeugende: 1 von 5 ausgewaehlt (Maske 8)
+Gruppe G: 1 Erzeugende (davon 1 Automorphismen phi), Ordnung 4, 23 Bahnen auf den 80 sichtbaren Geraden
+Suche vollstaendig: 490333 Knoten; G-invariante Boegen der Form 18: ergaenzbar ueber a 18, ueber b 0, vollstaendig 0
+Kontrolle: bekannte Boegen (x o mu) o x, mu in GF(9)*, gefunden: 1 1 0 0 0 0 0 0
+Elationsbahnen (= a-regulaere Schichten, Satz 6 (a)) der gefundenen ergaenzbaren Boegen: 0 neue ausser den 8 bekannten
+Fehler 0
+-- Maske 16
+Dickson-Halbkoerper der Ordnung 81 (j = 4): kommutativ, distributiv, nullteilerfrei; nicht assoziative Tripel 404352
+Erzeugende: 1 von 5 ausgewaehlt (Maske 16)
+Gruppe G: 1 Erzeugende (davon 1 Automorphismen phi), Ordnung 4, 23 Bahnen auf den 80 sichtbaren Geraden
+Suche vollstaendig: 490333 Knoten; G-invariante Boegen der Form 18: ergaenzbar ueber a 18, ueber b 0, vollstaendig 0
+Kontrolle: bekannte Boegen (x o mu) o x, mu in GF(9)*, gefunden: 1 1 0 0 0 0 0 0
+Elationsbahnen (= a-regulaere Schichten, Satz 6 (a)) der gefundenen ergaenzbaren Boegen: 0 neue ausser den 8 bekannten
+Fehler 0

@@ -1,0 +1,10 @@
+# Langlauf ausserhalb von run_all.sh: dickson81 1400 6 (Gruppe <h_i>, Erzeugende h_i und h_-i), 24.12.2026, ein Kern.
+# Erzeugt mit der Fassung von dickson81.c vor zwei Ausgabeaenderungen: die Zeile 'Gruppe G' zaehlte die phi aller statt der gewaehlten
+# Erzeugenden (hier 0 statt 2), Knotenzeit stand auf stdout; die Zeile 'Elationsbahnen' fehlte (die 8 Boegen sind die 8 bekannten, siehe Kontrolle).
+# Wiederholen: gcc -O2 -o dickson81 dickson81.c && ./dickson81 1400 6   (Abbruchpunkt haengt von der Rechnergeschwindigkeit ab)
+Dickson-Halbkoerper der Ordnung 81 (j = 4): kommutativ, distributiv, nullteilerfrei; nicht assoziative Tripel 404352
+Erzeugende: 2 von 5 ausgewaehlt (Maske 6)
+Gruppe G: 2 Erzeugende (davon 2 Automorphismen phi), Ordnung 4, 20 Bahnen auf den 80 sichtbaren Geraden
+Suche abgebrochen (Zeitgrenze): 47628288 Knoten in 1400 s; G-invariante Boegen der Form 8: ergaenzbar ueber a 8, ueber b 0, vollstaendig 0
+Kontrolle: bekannte Boegen (x o mu) o x, mu in GF(9)*, gefunden: 1 1 1 1 1 1 1 1
+Fehler 0
