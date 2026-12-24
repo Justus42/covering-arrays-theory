@@ -20,11 +20,11 @@ Für den DO-Fall: $Q$ planar und homogen quadratisch, $B(x,y)=Q(x+y)-Q(x)-Q(y)$ 
    - **(S) gilt für jede planare Funktion, die EA-äquivalent zu $x^2$ ist, für alle ungeraden $q$.** Damit sind alle früheren Satz-W-Rechnungen der Ordnung 9, 25, 49 und $x^2$ über $GF(27),\dots,GF(625)$ Folgen eines Satzes.
 4. **Elementarer Teil ohne Segre (Satz K, Handbeweis).** Für $T=-2M$ zerlegen die Kerne $U_z=\ker(T-L_z)$ den Raum $W\setminus\{0\}$ in Teilräume. Die Paare von $Q+M$ mit Differenz in $U_z$ haben alle die Mitte $z/2$. Dual gehören die Komponenten $\langle b,Q+M\rangle$ mit $b$ in einem Teilraum $K_z\subseteq W^\vee$ der gleichen Dimension alle zum Zentrum $z/2$. Ist $Q+M$ höchstens 2-zu-1 und $M\notin S$, so ist die Zahl der Teilpaare, deren Nebenklassen $z+U_z$ sich treffen, gleich der Zahl der Teile (bis auf 1). Daraus folgt: **Die Kernzerlegung ist keine Spreizung.** Für $n=2$ ist das schon Satz W, ohne Segre.
 5. **Rechnung: Satz W für weitere nicht desarguessche Halbkörper** (`wsuche.c`, neu geschrieben, Normierung $M(e_0)=0$ statt der Skalierungssymmetrie von `csuche.c`; vollständig über alle additiven $M$; der einzige Fund ist $M=0$):
-   - verdrehte Albert-Körper $x^{p^k+1}$: $GF(3^3)$, $GF(3^5)$ ($k=1,2$), $GF(5^3)$, **$GF(3^6)$ ($x^{10}$, 31 min)**, **$GF(11^3)$, $GF(13^3)$, $GF(17^3)$**, $GF(5^5)$, $GF(19^3)$ (§8);
-   - Dickson-Halbkörper: Ordnung 81, **625, 2401** sowie Ordnung 729;
-   - Ganley und Cohen–Ganley, Ordnung 729 (§8).
-   
-   Gegenprobe mit `csuche.c` (andere Symmetrie): $GF(11^3)$, $GF(13^3)$, gleiches $\lvert C\rvert$. **Kein bekanntes nicht desarguessches Beispiel verletzt Satz W.**
+   - verdrehte Albert-Körper $x^{p^k+1}$: $GF(3^3)$, $GF(3^5)$ ($k=1,2$), $GF(5^3)$, **$GF(3^6)$ ($x^{10}$), $GF(5^5)$, $GF(11^3)$, $GF(13^3)$, $GF(17^3)$, $GF(19^3)$**;
+   - Dickson-Halbkörper $GF(p^m)^2$: Ordnung 81, **625, 729, 2401**;
+   - **Ganley- und Cohen–Ganley-Tafel, Ordnung 729** (§8).
+
+   Die Ordnung 729 ist damit für vier nicht desarguessche Tafeln gerechnet. Nach den Idealisator-Invarianten (§7) liegen sie in mindestens drei Isotopieklassen (Albert, Ganley, Dickson/Cohen–Ganley). Gegenprobe mit `csuche.c` (andere Symmetrie): $GF(11^3)$, $GF(13^3)$, gleiches $\lvert C\rvert$. **Kein gerechneter nicht desarguesscher Halbkörper verletzt Satz W.**
 6. **(S) für alle planaren Funktionen kleiner Ordnung per SAT:** $q=5,7,9,11,13$ unerfüllbar, mit Positiv- und Negativkontrolle. Das bestätigt unabhängig die Aufzählung $q\le9$ aus Nachtrag 244. Ab $q=25$ findet der Löser in 10 min nicht einmal eine planare Funktion. Die Ordnungen 25 und 27 sind damit nicht erfasst; planare Funktionen dieser Ordnungen sind außerhalb von DO und Monomen nicht klassifiziert (Literatur, §7).
 7. **Urteil.** Der DO-Fall ist ein Segre-Satz für eine eng umrissene Klasse von Ovalen in kommutativen Halbkörperebenen. Im desarguesschen Fall ist er bewiesen. In den nicht desarguesschen Fällen ist er bis Ordnung 6859 in allen gerechneten Halbkörpern wahr. Ein Beweis müsste Segres Tangentenlemma oder seinen Polynombeweis auf nicht assoziative Koordinaten übertragen. Die Kernzerlegung (Satz K) leistet das nur, wenn die Teile groß sind. Der allgemeine Fall (S) ist eine Frage nach unbekannten planaren Funktionen: Alle bekannten erfüllen (S). Das ist eine Einschätzung.
 
@@ -37,7 +37,8 @@ Für den DO-Fall: $Q$ planar und homogen quadratisch, $B(x,y)=Q(x+y)-Q(x)-Q(y)$ 
 | **Satz K (Kernzerlegung).** (a) $\{U_z\setminus0\}$ zerlegt $W\setminus0$; Paare mit Differenz in $U_z$ haben Mitte $z/2$. (b) Duale Zerlegung $K_z$ von $W^\vee\setminus0$ mit $\dim K_z=\dim U_z$; Komponenten in $K_z$ symmetrisch um $z/2$. (c) Höchstens 2-zu-1 ⇔ die Mengen $z+(U_z\setminus0)$ sind paarweise disjunkt. (d) Dann treffen sich genau $m-\varepsilon$ Paare $\{z+U_z,z'+U_{z'}\}$ ($m$ Teile, $\varepsilon\in\{0,1\}$), und jedes Paar komplementärer Teile trifft sich. (e) Also ist bei $M\notin S$ die Kernzerlegung keine Spreizung; für $n=2$ folgt Satz W. | Handbeweis (C); (a)–(c) gerechnet an Zufallsbeispielen (`struktur.py`) | $q$ ungerade |
 | **Lemma Δ.** Die Kollisionen $\psi(x)=\psi(y)$ ($\psi(d)=d+\sigma(d)$) zerfallen in Dreier $\{x,y\}\to\{y-x,-x\}\to\{x-y,-y\}$; ihre Zahl ist durch 3 teilbar. | Handbeweis (C), gerechnet (`struktur.py`, (D)) | DO |
 | **Lemma F (drittes Moment).** Für planares $g$ mit $S_b=\sum_x\zeta^{\langle b,g(x)\rangle}$ gilt $\sum_{b,b',b+b'\ne0}S_bS_{b'}\overline{S_{b+b'}}=q^2\sum_v m_v(m_v-1)(m_v-2)\ge0$; Gleichheit mit 0 ⇔ höchstens 2-zu-1. | Handbeweis (C), gerechnet $q\le27$ (`struktur.py`, (F)) | $f$ planar |
-| **Satz W, nicht desarguessche Fälle** (Liste in Punkt 5) | Rechnung, vollständig, je ein Verfahren (`wsuche`); 1331, 2197 auch mit `csuche` | gerechnete $Q$ |
+| **Satz W, nicht desarguessche Fälle** (Liste in Punkt 5) | Rechnung, vollständig, je ein Verfahren (`wsuche`); 1331, 2197 auch mit `csuche`; Ganley 729 zusätzlich in 729 Teilläufen | gerechnete $Q$ |
+| Ganley-Tafel nicht isotop zu Albert, Dickson, Cohen–Ganley, Körper (Ordnung 729) | Rechnung (Idealisator-Ordnungen, `run_all.sh` E) | Ordnung 729 |
 | **(S) für alle planaren $f$**, $q\in\{5,7,9,11,13\}$ | Rechnung (SAT, CaDiCaL über PySAT, ohne Zertifikat) | gerechnete $q$ |
 | (S) allgemein; Satz W für nicht desarguessche Halbkörper allgemein | **offen** | |
 
@@ -160,8 +161,11 @@ $$R(g):=\sum_{b,b'\ne0,\ b+b'\ne0}S_bS_{b'}\overline{S_{b+b'}}=q^2\sum_v m_v(m_v
 | 2401 | Dickson $GF(49)^2$ | nein | 1 | 2401 | gilt | 1 s |
 | 4913 | Albert $x^{18}$ | nein | 1 | 4913 | gilt | 4 s |
 | 6859 | Albert $x^{20}$ | nein | 1 | 6859 | gilt | 7 s |
-| 729 | Albert $x^{10}$ | nein | 1 | 729 | gilt | 1892 s, $6{,}0\cdot10^{10}$ Knoten |
-| LANG_ZEILEN | | | | | | |
+| 729 | Albert $x^{10}$ ($k=2$) | nein | 1 | 729 | gilt | ALB_ZEIT |
+| 729 | Ganley-Tafel | nein | 1 | 729 | gilt | GAN_ZEIT |
+| 729 | Cohen–Ganley-Tafel | nein | 1 | 729 | gilt | 1151 s, $6{,}0\cdot10^{10}$ Knoten |
+| 729 | Dickson $GF(27)^2$ | nein | 1 | 729 | gilt | 1019 s, $6{,}0\cdot10^{10}$ Knoten |
+| 3125 | Albert $x^6$ | nein | 1 | 3125 | gilt | F55_ZEIT |
 
 Gegenprobe mit `csuche.c` aus Nachtrag 244 (Skalierungssymmetrie, ohne Normierung): $x^{12}$ über $GF(11^3)$ und $x^{14}$ über $GF(13^3)$ ergeben $\lvert C\rvert=q$, alle punktsymmetrisch, Fehler 0. Die übrigen Fälle bis 625 wurden dort schon mit `csuche` gerechnet, mit gleichem Ergebnis.
 
@@ -175,7 +179,7 @@ LAUFNOTIZ
 
 **Was die Rechnung nicht prüft.**
 - Die Handbeweise (Satz O, W$_D$, K, Lemma Δ, F); Segres Satz und die Isotopie-Fakten (Literatur).
-- Halbkörper außerhalb der Liste, insbesondere kommutative Halbkörper der Ordnung $3^7$ und höher sowie die übrigen Klassen der Ordnung 729.
+- Halbkörper außerhalb der Liste, insbesondere kommutative Halbkörper der Ordnung $3^7$ und höher und weitere Klassen der Ordnung 729 aus der Literatur (zum Beispiel Budaghyan–Helleseth, Zha–Kyureghyan–Wang, Coulter–Henderson–Kosick; aus dem Gedächtnis, nicht geprüft, ob sie zu einer gerechneten Tafel isotop sind).
 - Planare Funktionen der Ordnung $\ge25$, die zu keiner der gerechneten EA-äquivalent sind.
 - Die SAT-Unerfüllbarkeit ist nicht zertifiziert (kein DRAT-Beweis).
 
