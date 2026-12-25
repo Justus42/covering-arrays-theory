@@ -3836,3 +3836,24 @@ Lieferung: [`STAERKE5_HALBKOERPER_D_OPUS.md`](STAERKE5_HALBKOERPER_D_OPUS.md), `
   - Der MDS-Strang ist an der erwarteten Grenze angekommen. Stärke 5 hängt an Segre-artigen Aussagen in nicht desarguesschen Ebenen: Ergänzbarkeit von q-Bögen und „Ovale sind Kegelschnitt-artig“. Das ist ein klassisch offenes Feld.
   - Der einzige echte neue Zugriff ist **Folgerung Λ1**. Für **additive** Codes landet man immer am Translationspunkt, und dort reichen (E_V) + (H_V) zusammen mit Satz W.
   - Ein sauberes Zwischenziel wäre deshalb „keine additive (q+2, q⁵, q−2)_q-MDS-Code-Familie unter (E_V), (H_V)“. Das ist allerdings noch bedingt.
+
+## Nachtrag 266 – Helium: Reparatur (S)-Prüfer, lokale Reinheit Ordnung 9 (PR #765), 25.12.2026
+
+Lieferung: [`HELIUM_REPARATUR_ORDNUNG9.md`](HELIUM_REPARATUR_ORDNUNG9.md), Änderungen in `scripts/fernziel/helium_rechnungen/`, neu `scripts/fernziel/helium_ordnung9/`. Kurzabnahme.
+
+- **Teil A, Reparatur: erledigt.**
+  - `sat_s_sym.py` kennt jetzt die Fälle `lam=…`, mit Begründung der Fallzerlegung: Bahnen {λ, λ⁻¹} in F_p* ∖ {±1}.
+  - Die CNF-Dateien werden geschrieben, der Schalter heißt `HELIUM_729`, und `networkx` ist nicht mehr nötig.
+  - **Reproduziert:** `run_all.sh` läuft jetzt vollständig durch (314 s auf 2 Kernen): 16 × „Satz W: gilt“ und 23 × VERIFIED (q ≤ 13: 13 Fälle; q = 25: 6; q = 4, c = 2: 4); die unabhängige Gegenkodierung ist UNSAT. Der Mangel aus Nachtrag 260 ist damit behoben.
+- **Teil B, lokale Reinheit in Ordnung 9 (B-r):**
+  - **Reproduziert:** `run_all.sh` läuft (6 s), `output.txt` ist identisch, die unabhängige Gegenprüfung meldet „Fehler 0“, und die Bogenzahlen stimmen exakt mit Nr. 374.
+  - Hall(9), duale Hall-Ebene und Hughes(9) sind in allen Lagenbahnen geprüft, mit Kollineationsgruppen nach Schreier–Sims (311 040 bzw. 33 696).
+  - **Befund:** Lokale Reinheit **gilt nicht** in jeder nicht desarguesschen Ebene.
+    - In Hall(9) trägt in der Lage (81, {0, 1}) (Bahnlänge 360) genau ein sichtbarer Punkt 288 gemischte 9-Büschel, vom Typ (6,3) bzw. (3,6). **Keines setzt sich zu einer Schicht fort** (288/288 geprüft).
+    - In allen übrigen Lagen von Hall(9), dualer Hall-Ebene und Hughes(9) gibt es keine gemischten Büschel.
+  - Positiv- und Negativkontrollen in PG(2,5) und PG(2,9) passen zu Nr. 384.
+- **Einordnung:**
+  - Neons Beweisweg für (R) in PG(2,q) läuft „lokal rein ⇒ Schicht regulär“. Er überträgt sich **nicht** wörtlich auf nicht desarguessche Ebenen.
+  - (R) selbst gilt in Hall(9) trotzdem (Nr. 374), weil die gemischten lokalen Büschel nicht fortsetzbar sind.
+  - Für (R) jenseits von PG braucht es also ein globales Argument (Fortsetzbarkeit), nicht nur ein lokales.
+- **Status:** THEOREMS Nr. 397 (B-r).
