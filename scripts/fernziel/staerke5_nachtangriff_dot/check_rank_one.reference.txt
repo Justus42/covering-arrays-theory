@@ -1,0 +1,4 @@
+p=3: possible active subsets for sizes 1..3: [0, 0, 1]
+p=5: possible active subsets for sizes 1..4: [0, 0, 0, 5]
+p=7: possible active subsets for sizes 1..5: [0, 0, 0, 0, 21]
+p=11: exact relaxed coset witness, active 5 and size 5 or 11, weights 11/12 and 1/12, each direction used once

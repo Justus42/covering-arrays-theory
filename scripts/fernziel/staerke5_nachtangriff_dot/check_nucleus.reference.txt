@@ -1,0 +1,8 @@
+p=3 n=2 k=0: self-adjoint dimension 2, middle nucleus 9, symmetric parabolas 8
+  direct common and transposed spread: 18 histograms, singleton map linear
+p=3 n=3 k=1: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+  direct common and transposed spread: 54 histograms, singleton map linear
+p=3 n=5 k=1: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+p=3 n=5 k=2: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+p=5 n=2 k=0: self-adjoint dimension 2, middle nucleus 25, symmetric parabolas 24
+  direct common and transposed spread: 50 histograms, singleton map linear

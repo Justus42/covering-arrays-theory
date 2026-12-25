@@ -1,0 +1,6 @@
+PG(2,3): stopping sets minimum 6; 78 at minimum
+q=9 exp=2 planar=True dirs=4 constant=4 parallel=4 nonparallel=0 required_nonparallel=1
+q=27 exp=4 planar=True dirs=13 constant=13 parallel=13 nonparallel=0 required_nonparallel=3
+q=81 exp=14 planar=True dirs=40 constant=0 parallel=0 nonparallel=40 required_nonparallel=9
+q=243 exp=14 planar=True dirs=121 constant=0 parallel=0 nonparallel=121 required_nonparallel=27
+local sign obstruction: distinct planar quadratics on F3^2, same projective values, OK

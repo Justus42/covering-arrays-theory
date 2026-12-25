@@ -1,0 +1,57 @@
+p=3 n=1 Q=x^2 maps=3 2-to-1=3 parity=3 spread=3
+p=3 n=2 Q=x^2 maps=81 2-to-1=9 parity=9 spread=9
+p=5 n=2 Q=x^2 maps=625 2-to-1=25 parity=25 spread=25
+p=7 n=2 Q=x^2 maps=2401 2-to-1=49 parity=49 spread=49
+p=3 n=3 Q=x^2 maps=19683 2-to-1=27 parity=27 spread=27
+p=3 n=3 Q=x^4 maps=19683 2-to-1=27 parity=27 spread=27
+OK
+orbit checks: 28 (p,e) pairs, OK
+F9 trace systems: 729 tested, zero systems 9, OK
+PG(2,3): stopping sets minimum 6; 78 at minimum
+q=9 exp=2 planar=True dirs=4 constant=4 parallel=4 nonparallel=0 required_nonparallel=1
+q=27 exp=4 planar=True dirs=13 constant=13 parallel=13 nonparallel=0 required_nonparallel=3
+q=81 exp=14 planar=True dirs=40 constant=0 parallel=0 nonparallel=40 required_nonparallel=9
+q=243 exp=14 planar=True dirs=121 constant=0 parallel=0 nonparallel=121 required_nonparallel=27
+local sign obstruction: distinct planar quadratics on F3^2, same projective values, OK
+p=3 n<= 40: 496 monomials, 12988 isolated coefficients, max rounds 4, pair orbits [(5, 1), (5, 4)], rests [(3, 1, [0, 2]), (3, 2, [0, 1])]
+p=5 n<= 12: 38 monomials, 288 isolated coefficients, max rounds 2, pair orbits [], rests []
+p=7 n<= 12: 38 monomials, 288 isolated coefficients, max rounds 2, pair orbits [], rests []
+n=3 rests covered by 01-W; exponent certificates OK
+F27 inverse and raw phase: all 27 shifts, 26 scalings, 27 scalar evaluations, OK
+first stage: 3997 carry/matching templates; 47 projected forms
+r,k 0 (0, 1) initial [(0, -1), (0, 0), (0, 2)] rounds 2 rest []
+r,k 0 (2, -1) initial [(-2, 1), (0, 0), (4, -2)] rounds 2 rest []
+r,k 0 (1, -1) initial [(0, 0), (2, -1)] rounds 2 rest []
+r,k 0 (1, 1) initial [(0, 0), (1, 0)] rounds 2 rest []
+r,k 1 (0, 1) initial [(0, -1), (0, 0), (0, 2)] rounds 2 rest []
+r,k 1 (2, 0) initial [(-2, 0), (0, 0), (4, 0)] rounds 2 rest []
+r,k 1 (1, 0) initial [(-1, 0), (0, -1), (0, 0)] rounds 3 rest []
+r,k 1 (1, 1) initial [(0, 0), (1, 0), (2, 2)] rounds 3 rest []
+exception dimensions n>=8: [8]
+maximum exception: 8
+p=3: possible active subsets for sizes 1..3: [0, 0, 1]
+p=5: possible active subsets for sizes 1..4: [0, 0, 0, 5]
+p=7: possible active subsets for sizes 1..5: [0, 0, 0, 0, 21]
+p=11: exact relaxed coset witness, active 5 and size 5 or 11, weights 11/12 and 1/12, each direction used once
+q=81: 2592 direct scalar distribution checks, all agree
+q=243: 12150 direct scalar distribution checks, all agree
+n=4 k=3: singleton exclusions by size 1..5: 4/4, 6/6, 0/4, 0/1; open (size,count,first): [(3, 4, [(0, 1, 2)]), (4, 1, [(0, 1, 2, 3)])]
+n=5 k=3: singleton exclusions by size 1..5: 5/5, 10/10, 10/10, 1/5, 0/1; open (size,count,first): [(4, 4, [(0, 1, 2, 3)]), (5, 1, [(0, 1, 2, 3, 4)])]
+n=7 k=5: singleton exclusions by size 1..5: 7/7, 21/21, 35/35, 35/35, 20/21; open (size,count,first): [(5, 1, [(1, 3, 4, 5, 6)])]
+n=8 k=5: singleton exclusions by size 1..5: 8/8, 28/28, 56/56, 70/70, 56/56; open (size,count,first): []
+n=10 k=7: singleton exclusions by size 1..5: 10/10, 45/45, 120/120, 210/210, 252/252; open (size,count,first): []
+n=11 k=7: singleton exclusions by size 1..5: 11/11, 55/55, 165/165, 330/330, 462/462; open (size,count,first): []
+n=13 k=9: singleton exclusions by size 1..5: 13/13, 78/78, 286/286, 715/715, 1287/1287; open (size,count,first): []
+n=14 k=9: singleton exclusions by size 1..5: 14/14, 91/91, 364/364, 1001/1001, 2002/2002; open (size,count,first): []
+n=16 k=11: singleton exclusions by size 1..5: 16/16, 120/120, 560/560, 1820/1820, 4368/4368; open (size,count,first): []
+n=17 k=11: singleton exclusions by size 1..5: 17/17, 136/136, 680/680, 2380/2380, 6188/6188; open (size,count,first): []
+tested supports: 24179
+full-support controls: no one-monomial coefficient for all ten dimensions
+p=3 n=2 k=0: self-adjoint dimension 2, middle nucleus 9, symmetric parabolas 8
+  direct common and transposed spread: 18 histograms, singleton map linear
+p=3 n=3 k=1: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+  direct common and transposed spread: 54 histograms, singleton map linear
+p=3 n=5 k=1: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+p=3 n=5 k=2: self-adjoint dimension 1, middle nucleus 3, symmetric parabolas 2
+p=5 n=2 k=0: self-adjoint dimension 2, middle nucleus 25, symmetric parabolas 24
+  direct common and transposed spread: 50 histograms, singleton map linear

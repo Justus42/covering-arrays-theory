@@ -1,0 +1,2 @@
+orbit checks: 28 (p,e) pairs, OK
+F9 trace systems: 729 tested, zero systems 9, OK

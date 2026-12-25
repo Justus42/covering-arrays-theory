@@ -1,0 +1,2 @@
+q=81: 2592 direct scalar distribution checks, all agree
+q=243: 12150 direct scalar distribution checks, all agree
