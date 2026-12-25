@@ -1,0 +1,7 @@
+q=5: gemischte 5-Bueschel durch (1,0): 40
+[('a',), ('a',), ('a',), ('b',), ('b',)]
+[('a',), ('a',), ('a',), ('b',), ('b',)]
+[('a',), ('a',), ('a',), ('b',), ('b',)]
+[('a',), ('a',), ('b',), ('b',), ('b',)]
+q=7: gemischte 7-Bueschel durch (1,0): 0
+q=11: gemischte 11-Bueschel durch (1,0): 0
