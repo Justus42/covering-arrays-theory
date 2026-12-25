@@ -1,0 +1,17 @@
+== Teil A: PG(2,q), Standardlage V=(0:1:0), a=[x=0], b=Ferngerade ==
+q= 5: N_Form=200 (2q^2(q-1)=200), Klassen a/b/v/mehrdeutig=100/100/0/0; tau nicht kollinear=400 (soll 400), Bogenzahl je tau: {2: 400}, Klassenpaar != (a,b): 0, kollineare tau mit Bogen: 0 -> OK
+q= 7: N_Form=588 (2q^2(q-1)=588), Klassen a/b/v/mehrdeutig=294/294/0/0; tau nicht kollinear=5880 (soll 5880), Bogenzahl je tau: {2: 5880}, Klassenpaar != (a,b): 0, kollineare tau mit Bogen: 0 -> OK
+q= 9: N_Form=1296 (2q^2(q-1)=1296), Klassen a/b/v/mehrdeutig=648/648/0/0; tau nicht kollinear=36288 (soll 36288), Bogenzahl je tau: {2: 36288}, Klassenpaar != (a,b): 0, kollineare tau mit Bogen: 0 -> OK
+q=11: N_Form=2420 (2q^2(q-1)=2420), Klassen a/b/v/mehrdeutig=1210/1210/0/0; tau nicht kollinear=145200 (soll 145200), Bogenzahl je tau: {2: 145200}, Klassenpaar != (a,b): 0, kollineare tau mit Bogen: 0 -> OK
+q=13: N_Form=4056 (2q^2(q-1)=4056), Klassen a/b/v/mehrdeutig=2028/2028/0/0; tau nicht kollinear=446160 (soll 446160), Bogenzahl je tau: {2: 446160}, Klassenpaar != (a,b): 0, kollineare tau mit Bogen: 0 -> OK
+== Teil B: Lagenunabhaengigkeit ==
+q=5: 465 Lagen, verschiedene Kennzeilen: 1, Kennzeile: (200, (('a', 100), ('b', 100), ('mehr', 0), ('v', 0)), ((2, 400),), 0, 0) -> OK
+q=7: 1596 Lagen, verschiedene Kennzeilen: 1, Kennzeile: (588, (('a', 294), ('b', 294), ('mehr', 0), ('v', 0)), ((2, 5880),), 0, 0) -> OK
+q=9: 30 Lagen, verschiedene Kennzeilen: 1, Kennzeile: (1296, (('a', 648), ('b', 648), ('mehr', 0), ('v', 0)), ((2, 36288),), 0, 0) -> OK
+== Teil C: RS-Code [q+1,5]_q, Dreierschnitt, drei Familien in PG(2,q) ==
+q=7: |Z|=49, |A_x|,|A_y|,|A_w|=294,294,294; Z Geraden: True; Boegen und Tangente = verborgene Gerade der Familie: True (Tangentenstatistik {'w': {(2,): 294}, 'x': {(0,): 294}, 'y': {(1,): 294}}); 3q^2(q-1)=882 verschieden: True; Boegen der Form der Lage: 2058, davon vollstaendig 1176, nicht vollstaendige = Vereinigung der Familien: True; tau: {3: 2940} (soll {3: 2940}), Familienmuster != (w,x,y): 0 -> OK
+q=11: |Z|=121, |A_x|,|A_y|,|A_w|=1210,1210,1210; Z Geraden: True; Boegen und Tangente = verborgene Gerade der Familie: True (Tangentenstatistik {'w': {(2,): 1210}, 'x': {(0,): 1210}, 'y': {(1,): 1210}}); 3q^2(q-1)=3630 verschieden: True; Boegen der Form der Lage: 4840, davon vollstaendig 1210, nicht vollstaendige = Vereinigung der Familien: True; tau: {3: 101640} (soll {3: 101640}), Familienmuster != (w,x,y): 0 -> OK
+q=13: |Z|=169, |A_x|,|A_y|,|A_w|=2028,2028,2028; Z Geraden: True; Boegen und Tangente = verborgene Gerade der Familie: True (Tangentenstatistik {'w': {(2,): 2028}, 'x': {(0,): 2028}, 'y': {(1,): 2028}}); 3q^2(q-1)=6084 verschieden: True; Boegen der Form der Lage: 8112, davon vollstaendig 2028, nicht vollstaendige = Vereinigung der Familien: True; tau: {3: 334620} (soll {3: 334620}), Familienmuster != (w,x,y): 0 -> OK
+== Teil D: Negativkontrolle, Hall-Ebene der Ordnung 9 (Bau aus staerke5_ohne_e/ebenen.py) ==
+q=9, Punkt V=0, alle 45 Lagen (V,{a,b}): (N_Form, groesste Bogenzahl je tau, Zahl der tau mit drei Boegen paarweise genau in tau, Zahl solcher Dreier) -> Anzahl Lagen: {(192, 6, 0, 0): 5, (384, 6, 144, 192): 40}; Lagen mit (S2)-Tripel: 40 -> OK
+== Gesamt: Teil A OK, Teil B OK, Teil C OK, Teil D OK ==
