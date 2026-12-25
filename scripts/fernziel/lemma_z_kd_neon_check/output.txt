@@ -1,0 +1,5 @@
+q=2 seed=1: min eig M0=-2.07e-15, |K|=2, |S|=4, L=2.0, 2P2-ident=0.00e+00, gKK-f1=0.0e+00, gSS-f2=0.0e+00, gKS-f3=0.0e+00, CS ok=True
+q=2 seed=2: min eig M0=-2.07e-15, |K|=2, |S|=4, L=2.0, 2P2-ident=0.00e+00, gKK-f1=0.0e+00, gSS-f2=0.0e+00, gKS-f3=0.0e+00, CS ok=True
+q=3 seed=1: min eig M0=-3.91e-14, |K|=12, |S|=40, L=99.0, 2P2-ident=0.00e+00, gKK-f1=-2.1e-14, gSS-f2=-1.4e-13, gKS-f3=-3.2e-14, CS ok=True
+q=3 seed=2: min eig M0=-3.91e-14, |K|=13, |S|=42, L=121.0, 2P2-ident=0.00e+00, gKK-f1=-2.1e-14, gSS-f2=-1.4e-13, gKS-f3=-2.5e-14, CS ok=True
+q=3 seed=3: min eig M0=-3.91e-14, |K|=13, |S|=43, L=136.0, 2P2-ident=0.00e+00, gKK-f1=-2.1e-14, gSS-f2=-1.4e-13, gKS-f3=-3.6e-14, CS ok=True

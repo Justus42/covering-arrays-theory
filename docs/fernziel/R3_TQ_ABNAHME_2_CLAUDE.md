@@ -3570,3 +3570,51 @@ Lieferung: [`STAERKE5_R_PG_NEON.md`](STAERKE5_R_PG_NEON.md) (Gemini 4 Neon, Anti
   - Zusammen mit Satz 5 (Nr. 373, (PN) in PG(2,q)) folgt (SS) in PG(2,q). Die Lücke für Stärke 5 liegt damit ganz in nicht desarguesschen Ebenen.
   - Neon nennt selbst, was dort fehlt: Segre und die algebraische Normalform.
   - Gegenlese nötig, nicht durch Gemini: Opus oder Dot.
+
+## Nachtrag 250 – Lemma Z, (KD) spektral (Neon, PR #743), 25.12.2026
+
+Lieferung: [`LEMMA_Z_KD_NEON.md`](LEMMA_Z_KD_NEON.md) (Gemini 4 Neon, Antigravity; keine Skripte). Kurzabnahme; eigene Prüfung unter `scripts/fernziel/lemma_z_kd_neon_check/`.
+
+- **Ergebnis (Belegart C, ungeprüft):** erster globaler Zugang zu (KD), über das Hamming-Schema H(q+2, q).
+  - **Operator M₀** = (A+2I)(A−(q−2)I) − q(q+1)J/B ⪰ 0, weil A keinen Eigenwert in (−2, q−2) hat. Kern V₀ ⊕ V_q ⊕ V_{q+1}.
+  - **Satz S1:** Delsarte-artige Schranke U ≥ 2(q−1)B/(q(q+1)) für jeden Code mit Mindestabstand 3. Gleichheit bei q = 3 (18 Wörter) erzwingt u(c) ≡ 1; das ist der CP-SAT-Befund aus Nachtrag 240, jetzt ohne Rechner.
+  - **Satz S2:** Cauchy–Schwarz für die Gram-Matrix von (1_K, 1_S) bezüglich M₀. Darin steht der **Überdeckungsverlust** L(S) = H₀ + Σ_{x∉S} C(cov(x)−1, 2) ≥ 0, mit 2P₂(S) = (q−1)B + (q²+q−1)d + L(S).
+  - **Korollar S2a:** Unter der Zusatzannahme **L(S) ≤ λB** gilt ε ≥ 4/(4 + C + 2λ) − O(C/q). Damit sind (KD) und (FC₀) für diese Klasse bewiesen, insbesondere für cov ∈ {1, 2} (λ = 0).
+  - **Korollar S2b:** Alle sechs Zeilen des Tiefmuldenprofils (Nachtrag 243) verletzen S2. Damit ist erstmals ein Gegenprofil global getötet, das alle lokalen Bilanzen erfüllte.
+  - **Korollar S2c:** Unbedingt gilt nur U ≥ (2 + 4/(c−2) − o(1))·B/q, also ε von der Ordnung 1/q, und das reicht für (KD) nicht. Die Aussage „(FC₀) unbedingt bei c = 4“ setzt m_F ≤ (q+1)/2 für alle Flächen voraus und ist also **nicht unbedingt**, anders als Neons Überschrift sagt.
+  - **Satz S3 (Barriere):** Lässt man L(S) ≈ (1+η)·2(1−ε)/ε·B zu, so erfüllt ein expliziter Zeuge das volle 2×2-Krawtchouk-SDP. Keine 2-Punkt-Methode kommt also über S2 hinaus.
+- **Eigene Prüfung (Claude, q = 2 und 3, exakte Matrizen):**
+  - M₀ ist positiv semidefinit, kleinster Eigenwert 0 bis auf Rundung.
+  - Die Identität für 2P₂(S) und die drei Gram-Auswertungen (g_KK, g_SS, g_KS) stimmen an fünf zufälligen geradeneinfachen S mit Code K ⊆ S exakt; Cauchy–Schwarz ist erfüllt.
+  - Geprüft sind damit die tragenden Identitäten, nicht S2a–S3 und nicht die Tabelle in S2b.
+- **Einordnung:**
+  - (KD) ist jetzt auf eine neue, klar formulierte Frage zurückgeführt: **Ist L(S) = O(B) in Fensterarrays?** Das hieße: Es gibt nur O(B) unüberdeckte und mehrfach (≥ 3) überdeckte Punkte außerhalb von S.
+  - Diese Frage ist von (St) verschieden, liegt aber nahe an ihr: Beide begrenzen Abstand-2-Paare in S.
+  - Gegenlese nötig, nicht durch Gemini. Danach als Erstes rechnerisch prüfen, wie groß L(S)/B an bekannten Fensterarrays bzw. CP-SAT-Instanzen tatsächlich ist.
+
+## Nachtrag 251 – Gegenlese Opus: (R) in PG(2,q) (PR #744), 25.12.2026
+
+Lieferung: [`GEGENLESE_R_PG_OPUS.md`](GEGENLESE_R_PG_OPUS.md), `scripts/fernziel/staerke5_r_pg_gegenlese/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` erzeugt `output.txt` identisch, nur `laufzeit.txt` weicht ab (1,04 s). Die Datei habe ich auf den gelieferten Stand zurückgesetzt.
+- **Urteil Opus: Der Beweis hält**, ohne Lücke. Jede Zeile ist von Hand nachgerechnet, Teil A–C rechnerisch:
+  - Ohne Segre: Jeder Bogen der Form ist Typ a oder b, für q = 5–13.
+  - Gemischte Büschel: 0 für q = 7, 9, 11, 13; 40 = eine Bahn für q = 5.
+  - Die Nichtfortsetzbarkeit bei q = 5 auf [x=1] ist bestätigt.
+- **Präzisierung:** Für q = 5 trägt Nr. 374, nicht die THEOREMS-Zeile Nr. 368.
+- **Status:** (R) in PG(2,q) für alle ungeraden q ≥ 5 → **B** (THEOREMS Nr. 384).
+- **Teil 2 (Hinweise):**
+  1. §3 ((R1) ⇒ (R2)) überträgt sich vermutlich auf jede Ebene, in der an jedem Punkt eine kombinatorische Fassung von Lemma 1 gilt.
+  2. Lokale Reinheit in Hall(9), der dualen Hall-Ebene und Hughes(9) ist als Rechnung prüfbar und stärker als Nr. 374.
+  3. Der Kern von §4 ist eine Starrheit; vermutlich ist sie die lokale Form von Fables (X).
+
+## Nachtrag 252 – Stärke 5, (R) in Halbkörperebenen (Neon, PR #745), 25.12.2026
+
+Lieferung: [`STAERKE5_R_HALBKOERPER_NEON.md`](STAERKE5_R_HALBKOERPER_NEON.md) (Gemini 4 Neon; keine Skripte). Kurzabnahme ohne Nachrechnung.
+
+- **Ergebnis (Belegart C):** (R) in echten kommutativen Halbkörperebenen ist nicht vollständig entschieden.
+  - **Satz 1:** Lage Typ I am Translationspunkt. Für DO-Parabelbögen y = (x∘A)∘x + x∘m + t (A ∈ N_m) tragen die Faktorisierung, Lemma 1 und §3 unbedingt. §4, Fälle 2 und 3, fallen durch Größenzählung weg (|N_m| − 1 ≤ √q − 1).
+  - **Satz 2:** Unter drei Annahmen gilt (R) in allen Lagen mit V = Translationspunkt: (E_Bogen) Ergänzbarkeit, (H-DO) alle Parabeln quadratisch plus affin, und Satz W.
+  - **Vier Bruchstellen:** (B1) Ergänzbarkeit; (B2) Nicht-DO-Parabeln bzw. Satz W; (B3) Mischung aus DO- und Nicht-DO-Bögen in §4, Fall 1; (B4) Lagen mit V ≠ Translationspunkt.
+  - Echte Halbkörper der Ordnung p² gibt es nicht, also ist 27 die kleinste Ordnung (dort Nr. 369 erledigt). Kleinste offene Testfälle: Dickson 81 und Albert 125.
+- **Einordnung:** (B2) ist genau die laufende (S)/Satz-W-Front, (B1) die Ergänzbarkeitsfrage (E). Neu ist die Zerlegung nach Lagen. (B4), also V ≠ Translationspunkt, ist bisher von keinem Strang abgedeckt.

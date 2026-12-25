@@ -1,0 +1,1 @@
+Gesamtlaufzeit 0.76 s; Python 3.13.18; x86_64; 1 Thread

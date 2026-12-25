@@ -1,0 +1,32 @@
+== A. Segre-freie Kontrolle von §1: alle Boegen der Form durch (1,0),(2,0) ==
+q=5: Boegen der Form durch (1,0),(2,0): 8 (erwartet 8); Typ a 4, Typ b 4, sonstige 0
+q=7: Boegen der Form durch (1,0),(2,0): 12 (erwartet 12); Typ a 6, Typ b 6, sonstige 0
+q=9: Boegen der Form durch (1,0),(2,0): 16 (erwartet 16); Typ a 8, Typ b 8, sonstige 0
+q=11: Boegen der Form durch (1,0),(2,0): 20 (erwartet 20); Typ a 10, Typ b 10, sonstige 0
+q=13: Boegen der Form durch (1,0),(2,0): 24 (erwartet 24); Typ a 12, Typ b 12, sonstige 0
+== B. gemischte q-Bueschel durch (1,0) (Neon §4; erwartet 0 fuer q >= 7) ==
+q=5: Boegen durch (1,0): 40; reine q-Bueschel: 8 (erwartet 8); gemischte q-Bueschel: 40
+  Typverteilung aaabb: 20
+  Typverteilung aabbb: 20
+q=7: Boegen durch (1,0): 84; reine q-Bueschel: 12 (erwartet 12); gemischte q-Bueschel: 0
+q=9: Boegen durch (1,0): 144; reine q-Bueschel: 16 (erwartet 16); gemischte q-Bueschel: 0
+q=11: Boegen durch (1,0): 220; reine q-Bueschel: 20 (erwartet 20); gemischte q-Bueschel: 0
+q=13: Boegen durch (1,0): 312; reine q-Bueschel: 24 (erwartet 24); gemischte q-Bueschel: 0
+== C. q = 5 (Neon §5) ==
+1. Kandidaten A0 (Neon §5):
+  A0=2: vertraegliche (C,D): [(1, 3), (4, 0)]; vertraegliche Paare: [((1, 3), (4, 0))]
+  A0=3: vertraegliche (C,D): [(1, 1), (2, 2)]; vertraegliche Paare: []
+  A0=4: vertraegliche (C,D): [(4, 3)]; vertraegliche Paare: []
+2. gemischte 5-Bueschel: 40; P0 darunter: True; Bahn von P0: 40; Bahn = alle: True
+2b. Mehrheitsseite kollinear in 0 von 40 Bueschen (Neon: 0)
+3. Boegen ohne (1,0), mit allen fuenf Boegen von P0 vertraeglich: 80
+   zulaessige 5-Bueschel durch (1,1): 4
+   zulaessige 5-Bueschel durch (1,2): 3
+   zulaessige 5-Bueschel durch (1,3): 4
+   zulaessige 5-Bueschel durch (1,4): 4
+   Paare (1,1)/(1,2): 12, davon vertraeglich: 0
+   Paare (1,1)/(1,3): 16, davon vertraeglich: 3
+   Paare (1,1)/(1,4): 16, davon vertraeglich: 1
+   Paare (1,2)/(1,3): 12, davon vertraeglich: 2
+   Paare (1,2)/(1,4): 12, davon vertraeglich: 1
+   Paare (1,3)/(1,4): 16, davon vertraeglich: 1
