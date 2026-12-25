@@ -3907,3 +3907,36 @@ Lieferung: [`STAERKE5_R_HALL_NEON.md`](STAERKE5_R_HALL_NEON.md), `scripts/fernzi
   - **(b) Hall-Ebenen H(q²), q ≥ 5:** Für **vererbte** Bögen (ohne ≥3-Sekante durch die Derivations-Baer-Teilgerade D) gilt das globale Gegenstück in allen fünf Lagentypen mit V ∉ D*: Es gibt keine vererbte Schicht; die Typen mit V ∈ D* scheitern am Faserüberschuss. Gestützt ist das auf Segre und drei Lemmas zur Derivation.
   - **(c) Bruchstelle:** **Nicht vererbte** q²-Bögen. Kleinster Testfall ist Hall(25): Dort sind in Typ IIb alle 600 vererbten Kegelschnittbögen gerechnet, mit 0 gemischten Büscheln. Offen ist, ob es dort nicht vererbte 25-Bögen gibt.
 - **Einordnung:** Erstmals hat (R) eine Beweisskizze für eine unendliche Familie nicht desarguesscher Ebenen, allerdings nur für vererbte Bögen. Die Lücke ist eine konkrete, rechnerisch angreifbare Frage in Hall(25). Gegenlese nötig, nicht durch Gemini.
+
+## Nachtrag 270 – Helium: M/c_T bei q = 7, nicht vererbte Bögen in Hall(25) (PR #771), 26.12.2026
+
+Lieferung: [`HELIUM_Q7_HALL25.md`](HELIUM_Q7_HALL25.md), `scripts/fernziel/helium_q7_hall25/`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` (47 s, Zeugen und Logprüfung) und **die volle Hall(25)-Suche** `FULL_HALL25=1` (248 s auf 2 Kernen): alle 16 Tasks (Typ IIb 0–14, Typ Ib 15) mit aborted = 0, sols = 0; Symmetrie- und Lösungsprüfung OK.
+- **Teil 2 (B-r):** In Hall(25) gibt es in den Lagen IIb (625, {0, 1}) und Ib (625, {0, 650}) **keine nicht vererbten Bögen der Form** (erschöpfende Suche, etwa 10⁹ Knoten, unter dem vollen Lagenstabilisator).
+  - Mit Neons Teil (b) (Nachtrag 269, C) folgt: In diesen Lagentypen von Hall(25) gibt es keine Schicht, unbedingt bis auf Neons Handbeweis.
+  - Die Hall(9)-Ausnahme bleibt eine q = 3-Besonderheit.
+- **Teil 1 (Zeugen B-r, Trend nur Indiz):**
+  - Bei q = 7 liegt das beste gefundene M/c_T im Fenster 7 ≤ c_T ≤ 28 bei **1,32** (Schattenkugel-Konstruktion, c_T = 22, M = 29 = |E|); knapp darüber bei 1,34.
+  - Gemessen ist gegen den Reed–Solomon-Code. Nach Kokkala–Krotov–Östergård (zitiert in Nr. 305) gibt es bei q = 7 nur gruppenaffine OA(7³; 3, 5, 7).
+  - Die gefundenen unteren Schranken fallen von 2,5 bis 2,6 (q = 4, 5) auf 1,32 (q = 7).
+  - Helium gibt einen strukturellen Grund: Das Fenster 4q ist bei q = 7 winzig gegen eine volle Scheibe q^{q−3}.
+  - Das ist kein Beweis, aber ein Indiz gegen wachsendes M/c_T und damit **für** (St_{1/q}).
+- **Status:** THEOREMS Nr. 400 (Hall(25), B-r).
+
+## Nachtrag 271 – MDS obere Kante: Relationsrang und affine Hüllen (Dot, Upload), 26.12.2026
+
+Lieferung (Upload): [`MDS_OBERE_KANTE_RELATIONEN_DOT.md`](MDS_OBERE_KANTE_RELATIONEN_DOT.md); Prüfer-ZIP unverändert unter `scripts/fernziel/mds_obere_kante_dot/` (`SHA256SUMS` von mir ergänzt). Gegenstand: nichtlineare MDS-Vermutung an der oberen Kante, (q+2, q^{q−2}, 5)_q, also R4 und Fables V1 (`R4_MDS_MOONSHOT_FABLE.md` §§3.6–3.8). Kurzabnahme.
+
+- **Reproduziert:** `run.sh` (3 s, nur Standardbibliothek) meldet „Referenzvergleich: identisch“.
+- **Ergebnis (Dot, OpenAI; Handbeweise C, nicht gegengelesen):**
+  - **Dreifach-Stern:** Der Schnitt dreier lateinischer Hüllen L_ij, L_ik, L_iℓ mit gemeinsamer gestrichener Spalte i ist exakt die einfach punktierte Menge E_i (ungerades q ≥ 5, aus Lemma T/T1).
+  - **Relationslemma (p prim, beliebiges Index-1-OA mit 2t > N):** Der Raum separabler Relationen hat Dimension ≤ N − t. Jede Relation hat ≥ t + 1 bijektive Komponenten; der Beweis nutzt die Irreduzibilität des p-ten Kreisteilungspolynoms. Bei Gleichheit gibt es einen linearen [N, N−t, t+1]_p-MDS-Code. Mit Ball (2012) folgt an der Kante dim ≤ N − t − 1.
+  - **Scharfe Punktierung:** Für p ≥ 7 prim gilt dim V(E_i) ≤ 2. Rang 3 würde über Segre (Kegelschnitt in PG(2,p), aus dem Relationsraum gewonnen) und einen Fourier-Erweiterungsschluss (Alderson–Gács-Typ) einen linearen [p+2, p−2, 5]_p-Code erzeugen; den schließt Satz K bzw. Ball aus.
+  - **Hauptergebnis:** Der Graph der gruppenaffinen Hüllen hat Maximalgrad 2. Höchstens p + 2 der C(p+2, 2) Hüllen sind gruppenaffin, bei p = 11 also höchstens 13 von 78. Die Hüllen dürfen dabei verschiedene Symbolkarten haben.
+  - **Offen:** V1, also eine einzelne affine Hülle. Kein Code ist ausgeschlossen.
+- **Einordnung:**
+  - Das ist der erste unbedingte Strukturbeitrag zur oberen Kante seit Fables Moonshot.
+  - Das Relationslemma ist allgemein (beliebiges Index-1-OA über Primalphabet) und könnte über R4 hinaus nützen, etwa für (Lin_q) aus Nachtrag 267. Das ist vermutet und ungeprüft.
+  - Die Neuheit gegenüber der Literatur ist nicht recherchiert.
+  - Gegenlese nötig, nicht durch OpenAI: Opus oder Gemini.
