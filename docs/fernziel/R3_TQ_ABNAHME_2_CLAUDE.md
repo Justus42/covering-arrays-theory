@@ -3780,3 +3780,22 @@ Lieferung: [`GEGENLESE_259_260_OPUS.md`](GEGENLESE_259_260_OPUS.md), `scripts/fe
   - Lemma Z hat jetzt zwei saubere Wege.
   - Der Weg über (St_{1/q}) zerfällt in klar benannte Teilfragen: (F₄) volldimensional, nicht gruppenaffine MDS-Codes, (Ref_α).
   - Alle drei sind Fragen über einzelne Schichten in [q]^q, nicht mehr über das ganze Array.
+
+## Nachtrag 263 – Lemma Z, (Ref_α) (Neon, PR #762), 25.12.2026
+
+Lieferung: [`LEMMA_Z_REF_NEON.md`](LEMMA_Z_REF_NEON.md) (Gemini 4 Neon; keine Skripte). Kurzabnahme ohne Nachrechnung.
+
+- **Ergebnis (Belegart C, ungeprüft): (Ref_α) ist falsch.**
+  - **Vorprüfung:** Nr. 307 Satz 2b trägt nur für festes α < α* ≈ 0,4175, mit Komponenten im Abstand-≤2-Graphen und Radius des entfernten Teils R_ℓ. In dieser Lesart folgt aus (Ref_α) sogar M ≤ τ ≤ (C(α)+1)/2·c_T.
+  - **Drei Gegenbeispielfamilien:**
+    - Satz 1, Korang-r-Verklebung zweier OAs, ohne Körperstruktur: c_T = rQ/q^r, Radius ≥ ⌈(q−r−2)/2⌉ unbedingt;
+    - Satz 2, minimale Sternkette: c_T ≈ q²/3;
+    - Satz 3, Sternbrücke: c_T = 3q − 6 linear.
+    Sie verletzen (Ref_α) für jedes α < α*, Satz 1 sogar für jedes α < 1/2.
+  - **Aber:** Alle drei Familien erfüllen M ≤ τ ≤ 2c_T, also **(St_{1/q}) weit**. Widerlegt ist nur der Zwischenschritt „(Ref_α) + Nr. 307 Satz 2b“, nicht (St_{1/q}).
+  - Offen bleibt ein enges Restintervall q ≤ c_T < (2+α)q − 7, gekoppelt an die Phantom-/MDS-Frage aus Nr. 305.
+- **Einordnung:**
+  - Die Route über ein Bezugs-OA in lokaler Nähe ist tot.
+  - Die Gegenbeispiele stützen (St_{1/q}) sogar: Fern vom OA zu sein und dabei ein großes Matching zu haben, kommt in keiner Familie zusammen.
+  - Für (St_{1/q}) bei großem Überschuss braucht es also ein Argument, das nicht über ein einzelnes Bezugs-OA läuft, etwa eine Knotenüberdeckung über mehrere OAs.
+  - Gegenlese nötig, nicht durch Gemini.
