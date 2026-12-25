@@ -1,0 +1,152 @@
+=== Helium M(T) vs. L1-Abstand (q=4, 5) ===
+SCRIPT_DIR=/home/antigravity/Justus42/covering-arrays-theory/scripts/fernziel/helium_m_l1
+WORK=/tmp/helium_m_l1_work
+
+[1/5] Kompiliere C-Werkzeuge...
+OK (7 Binaries kompiliert)
+
+[2/5] Erschöpfende OA-Aufzählung und Isotopieklassifikation (q=4, 5)...
+q=4: reduced Latin squares = 4
+q=4: total normalized pairs (row0=(0,b,b,b), col0(L1)=a, col0(L2) derang) = 2
+q=4: isotopy classes (S_4 wr S_4) of OA(16; 2, 4, 4) = 1
+  class 0: |Aut| = 1152, labeled OAs = 6912 (mod=0)
+q=4: total labeled OA(16; 2, 4, 4) = 6912
+q=5 helper: reduced Latin squares of order 5 = 56
+q=5 helper: total normalized pairs (L1 reduced, row0(L2)=id) = 18
+q=5 helper: isotopy classes of OA(25; 2, 4, 5) = 1
+  OA25 class 0: |Aut| = 800
+q=5: extending OA25 class 0 to OA(125; 3, 5, 5)...
+  FOUND new OA125 isotopy class #0 (raw=1, nodes=119)
+q=5: OA25 class 0 done: raw extensions = 2, nodes = 296
+q=5: isotopy classes (S_5 wr S_5) of OA(125; 3, 5, 5) = 1
+  class 0: |Aut| = 10000, labeled OAs = 298598400 (mod=0)
+q=5: total labeled OA(125; 3, 5, 5) = 298598400
+
+[3/5] Unabhängiger Python-Gegenlauf (OA-Orbit, Blossom, exakter L1-Abstand, GEGENLESE_REF_DOT-Zeugen)...
+[1/4] Generating all labeled OA(16; 2, 4, 4) from GF(4)...
+      |GF(4) OAs| = 6912
+      BFS orbit of /tmp/helium_m_l1_work/oas/oa4_class0.txt under S_4 wr S_4 = 6912 (EXACT MATCH)
+[2/4] Verifying oa5_class0.txt is an exact OA(125; 3, 5, 5)...
+      OK
+[3/4] Cross-checking q=4 layer S_q4_c2_M6.txt (C vs Python)...
+      Python: {'n': 18, 'c': 2, 'dmin': 2, 'holes': 0, 'M': 6, 'D': 14}
+      C:      file=scripts/fernziel/lemma_z_st/witness/S_q4_c2_M6.txt q=4 |T|=18 c=2 dmin=2 holes=0 edges2=12 M=6 M/c=3.000000 max_ov=10 L1_D=14 M_ub=8 M/c_ub=4.000000 time=0.0007s
+[4/4] Checking q=5 witnesses from GEGENLESE_REF_DOT.md + random S_5 wr S_5 images...
+      bridge_2   (|T△C_1|=13): file=/tmp/tmpdds80t35/bridge_2.txt q=5 |T|=134 c=9 dmin=2 holes=0 edges2=95 M=11 M/c=1.222222 max_ov=123 L1_D=13 M_ub=11 M/c_ub=1.222222 time=0.0030s
+      bridge_3   (|T△C_1|=21): file=/tmp/tmpdds80t35/bridge_3.txt q=5 |T|=140 c=15 dmin=2 holes=0 edges2=163 M=18 M/c=1.200000 max_ov=122 L1_D=21 M_ub=18 M/c_ub=1.200000 time=0.0030s
+      bridge_4   (|T△C_1|=29): file=/tmp/tmpdds80t35/bridge_4.txt q=5 |T|=146 c=21 dmin=2 holes=0 edges2=231 M=25 M/c=1.190476 max_ov=121 L1_D=29 M_ub=25 M/c_ub=1.190476 time=0.0072s
+      glue_1     (|T△C_1|=75): file=/tmp/tmpdds80t35/glue_1.txt q=5 |T|=150 c=25 dmin=2 holes=0 edges2=250 M=50 M/c=2.000000 max_ov=100 L1_D=75 M_ub=50 M/c_ub=2.000000 time=0.0032s
+      glue_2     (|T△C_1|=20): file=/tmp/tmpdds80t35/glue_2.txt q=5 |T|=135 c=10 dmin=2 holes=0 edges2=100 M=15 M/c=1.500000 max_ov=120 L1_D=20 M_ub=15 M/c_ub=1.500000 time=0.0030s
+      chain_1    (|T△C_1|=10): file=/tmp/tmpdds80t35/chain_1.txt q=5 |T|=131 c=6 dmin=2 holes=0 edges2=63 M=8 M/c=1.333333 max_ov=123 L1_D=10 M_ub=8 M/c_ub=1.333333 time=0.0029s
+      5/5 random S_5 wr S_5 images of OA(125;3,5,5) gave max_ov=125, L1_D=0 (OK!)
+      perturbed OA5 trial 0: known_ov=115, C max_ov=115 (OK)
+      perturbed OA5 trial 1: known_ov=115, C max_ov=115 (OK)
+      perturbed OA5 trial 2: known_ov=115, C max_ov=115 (OK)
+      perturbed OA5 trial 3: known_ov=115, C max_ov=115 (OK)
+      perturbed OA5 trial 4: known_ov=115, C max_ov=115 (OK)
+ALL VERIFICATIONS PASSED!
+
+[4/5] Deterministische geschlossene Konstruktionen (q=5: sder_2..5, cascade_c20)...
+Wrote closed-form q=5 witnesses to /tmp/helium_m_l1_work/constructions
+file=/tmp/helium_m_l1_work/constructions/q5_cascade_c20_D070_M45.txt q=5 |T|=145 c=20 dmin=2 holes=0 edges2=200 M=45 M/c=2.250000 max_ov=100 L1_D=70 M_ub=45 M/c_ub=2.250000 time=0.0030s
+file=/tmp/helium_m_l1_work/constructions/q5_sder_c10_D030_M20.txt q=5 |T|=135 c=10 dmin=2 holes=0 edges2=100 M=20 M/c=2.000000 max_ov=115 L1_D=30 M_ub=20 M/c_ub=2.000000 time=0.0029s
+file=/tmp/helium_m_l1_work/constructions/q5_sder_c15_D045_M30.txt q=5 |T|=140 c=15 dmin=2 holes=0 edges2=150 M=30 M/c=2.000000 max_ov=110 L1_D=45 M_ub=30 M/c_ub=2.000000 time=0.0035s
+file=/tmp/helium_m_l1_work/constructions/q5_sder_c20_D060_M40.txt q=5 |T|=145 c=20 dmin=2 holes=0 edges2=200 M=40 M/c=2.000000 max_ov=105 L1_D=60 M_ub=40 M/c_ub=2.000000 time=0.0030s
+file=/tmp/helium_m_l1_work/constructions/q5_sder_ctx_c25_D075_M50.txt q=5 |T|=150 c=25 dmin=2 holes=0 edges2=250 M=50 M/c=2.000000 max_ov=100 L1_D=75 M_ub=50 M/c_ub=2.000000 time=0.0030s
+
+[5/5] Unabhängige Verifikation aller abgelegten Zeugen + Kurvenzusammenfassung...
+OK q4_c03_D015_M08.txt          q=4 c= 3 |T|= 19 D= 15 M= 8 M/c=2.66667 ub=3.00000
+OK q4_c04_D018_M10.txt          q=4 c= 4 |T|= 20 D= 18 M=10 M/c=2.50000 ub=2.75000
+OK q4_c04_D022_M09.txt          q=4 c= 4 |T|= 20 D= 22 M= 9 M/c=2.25000 ub=3.25000
+OK q4_c05_D023_M10.txt          q=4 c= 5 |T|= 21 D= 23 M=10 M/c=2.00000 ub=2.80000
+OK q4_c06_D024_M11.txt          q=4 c= 6 |T|= 22 D= 24 M=11 M/c=1.83333 ub=2.50000
+OK q4_c07_D025_M11.txt          q=4 c= 7 |T|= 23 D= 25 M=11 M/c=1.57143 ub=2.28571
+OK q4_c08_D028_M12.txt          q=4 c= 8 |T|= 24 D= 28 M=12 M/c=1.50000 ub=2.25000
+OK q4_c09_D029_M12.txt          q=4 c= 9 |T|= 25 D= 29 M=12 M/c=1.33333 ub=2.11111
+OK q4_c10_D030_M13.txt          q=4 c=10 |T|= 26 D= 30 M=13 M/c=1.30000 ub=2.00000
+OK q4_c11_D031_M13.txt          q=4 c=11 |T|= 27 D= 31 M=13 M/c=1.18182 ub=1.90909
+OK q4_c12_D032_M14.txt          q=4 c=12 |T|= 28 D= 32 M=14 M/c=1.16667 ub=1.83333
+OK q4_c13_D033_M14.txt          q=4 c=13 |T|= 29 D= 33 M=14 M/c=1.07692 ub=1.76923
+OK q4_c14_D034_M15.txt          q=4 c=14 |T|= 30 D= 34 M=15 M/c=1.07143 ub=1.71429
+OK q4_c15_D035_M15.txt          q=4 c=15 |T|= 31 D= 35 M=15 M/c=1.00000 ub=1.66667
+OK q4_c16_D036_M16.txt          q=4 c=16 |T|= 32 D= 36 M=16 M/c=1.00000 ub=1.62500
+OK q5_c05_D011_M08.txt          q=5 c= 5 |T|=130 D= 11 M= 8 M/c=1.60000 ub=1.60000
+OK q5_c06_D012_M09.txt          q=5 c= 6 |T|=131 D= 12 M= 9 M/c=1.50000 ub=1.50000
+OK q5_c07_D015_M11.txt          q=5 c= 7 |T|=132 D= 15 M=11 M/c=1.57143 ub=1.57143
+OK q5_c08_D018_M13.txt          q=5 c= 8 |T|=133 D= 18 M=13 M/c=1.62500 ub=1.62500
+OK q5_c09_D021_M15.txt          q=5 c= 9 |T|=134 D= 21 M=15 M/c=1.66667 ub=1.66667
+OK q5_c10_D030_M20.txt          q=5 c=10 |T|=135 D= 30 M=20 M/c=2.00000 ub=2.00000
+OK q5_c11_D031_M21.txt          q=5 c=11 |T|=136 D= 31 M=21 M/c=1.90909 ub=1.90909
+OK q5_c12_D034_M23.txt          q=5 c=12 |T|=137 D= 34 M=23 M/c=1.91667 ub=1.91667
+OK q5_c13_D049_M31.txt          q=5 c=13 |T|=138 D= 49 M=31 M/c=2.38462 ub=2.38462
+OK q5_c14_D058_M34.txt          q=5 c=14 |T|=139 D= 58 M=34 M/c=2.42857 ub=2.57143
+OK q5_c15_D067_M39.txt          q=5 c=15 |T|=140 D= 67 M=39 M/c=2.60000 ub=2.73333
+OK q5_c16_D068_M41.txt          q=5 c=16 |T|=141 D= 68 M=41 M/c=2.56250 ub=2.62500
+OK q5_c16_D070_M40.txt          q=5 c=16 |T|=141 D= 70 M=40 M/c=2.50000 ub=2.68750
+OK q5_c17_D071_M42.txt          q=5 c=17 |T|=142 D= 71 M=42 M/c=2.47059 ub=2.58824
+OK q5_c18_D074_M43.txt          q=5 c=18 |T|=143 D= 74 M=43 M/c=2.38889 ub=2.55556
+OK q5_c19_D073_M45.txt          q=5 c=19 |T|=144 D= 73 M=45 M/c=2.36842 ub=2.42105
+OK q5_c19_D075_M43.txt          q=5 c=19 |T|=144 D= 75 M=43 M/c=2.26316 ub=2.47368
+OK q5_c20_D080_M49.txt          q=5 c=20 |T|=145 D= 80 M=49 M/c=2.45000 ub=2.50000
+VERIFIED 33/33 witnesses independently.
+
+================ q=4 (window 4 <= c <= 16) ================
+  c= 3 (|T|= 19) [context]  : max_D= 15, max_M= 8 (at D= 15), max M/c=2.66667, ceiling=3.00000
+  c= 4 (|T|= 20) [in window]: max_D= 22, max_M=10 (at D= 18), max M/c=2.50000, ceiling=2.50000
+  c= 5 (|T|= 21) [in window]: max_D= 23, max_M=10 (at D= 23), max M/c=2.00000, ceiling=2.00000
+  c= 6 (|T|= 22) [in window]: max_D= 24, max_M=11 (at D= 24), max M/c=1.83333, ceiling=1.83333
+  c= 7 (|T|= 23) [in window]: max_D= 25, max_M=11 (at D= 25), max M/c=1.57143, ceiling=1.57143
+  c= 8 (|T|= 24) [in window]: max_D= 28, max_M=12 (at D= 28), max M/c=1.50000, ceiling=1.50000
+  c= 9 (|T|= 25) [in window]: max_D= 29, max_M=12 (at D= 29), max M/c=1.33333, ceiling=1.33333
+  c=10 (|T|= 26) [in window]: max_D= 30, max_M=13 (at D= 30), max M/c=1.30000, ceiling=1.30000
+  c=11 (|T|= 27) [in window]: max_D= 31, max_M=13 (at D= 31), max M/c=1.18182, ceiling=1.18182
+  c=12 (|T|= 28) [in window]: max_D= 32, max_M=14 (at D= 32), max M/c=1.16667, ceiling=1.16667
+  c=13 (|T|= 29) [in window]: max_D= 33, max_M=14 (at D= 33), max M/c=1.07692, ceiling=1.07692
+  c=14 (|T|= 30) [in window]: max_D= 34, max_M=15 (at D= 34), max M/c=1.07143, ceiling=1.07143
+  c=15 (|T|= 31) [in window]: max_D= 35, max_M=15 (at D= 35), max M/c=1.00000, ceiling=1.00000
+  c=16 (|T|= 32) [in window]: max_D= 36, max_M=16 (at D= 36), max M/c=1.00000, ceiling=1.00000
+
+Global curve max M(T)/c_T under L1_D >= D (4 <= c <= 16):
+  D >=  18: max M/c = 2.50000 (M=10, c= 4, D= 18, file=q4_c04_D018_M10.txt)
+  D >=  22: max M/c = 2.25000 (M= 9, c= 4, D= 22, file=q4_c04_D022_M09.txt)
+  D >=  23: max M/c = 2.00000 (M=10, c= 5, D= 23, file=q4_c05_D023_M10.txt)
+  D >=  24: max M/c = 1.83333 (M=11, c= 6, D= 24, file=q4_c06_D024_M11.txt)
+  D >=  25: max M/c = 1.57143 (M=11, c= 7, D= 25, file=q4_c07_D025_M11.txt)
+  D >=  28: max M/c = 1.50000 (M=12, c= 8, D= 28, file=q4_c08_D028_M12.txt)
+  D >=  29: max M/c = 1.33333 (M=12, c= 9, D= 29, file=q4_c09_D029_M12.txt)
+  D >=  30: max M/c = 1.30000 (M=13, c=10, D= 30, file=q4_c10_D030_M13.txt)
+  D >=  31: max M/c = 1.18182 (M=13, c=11, D= 31, file=q4_c11_D031_M13.txt)
+  D >=  32: max M/c = 1.16667 (M=14, c=12, D= 32, file=q4_c12_D032_M14.txt)
+  D >=  33: max M/c = 1.07692 (M=14, c=13, D= 33, file=q4_c13_D033_M14.txt)
+  D >=  34: max M/c = 1.07143 (M=15, c=14, D= 34, file=q4_c14_D034_M15.txt)
+  D >=  35: max M/c = 1.00000 (M=16, c=16, D= 36, file=q4_c16_D036_M16.txt)
+  D >=  36: max M/c = 1.00000 (M=16, c=16, D= 36, file=q4_c16_D036_M16.txt)
+
+================ q=5 (window 5 <= c <= 20) ================
+  c= 5 (|T|=130) [in window]: max_D= 11, max_M= 8 (at D= 11), max M/c=1.60000, ceiling=13.00000
+  c= 6 (|T|=131) [in window]: max_D= 12, max_M= 9 (at D= 12), max M/c=1.50000, ceiling=10.83333
+  c= 7 (|T|=132) [in window]: max_D= 15, max_M=11 (at D= 15), max M/c=1.57143, ceiling=9.42857
+  c= 8 (|T|=133) [in window]: max_D= 18, max_M=13 (at D= 18), max M/c=1.62500, ceiling=8.25000
+  c= 9 (|T|=134) [in window]: max_D= 21, max_M=15 (at D= 21), max M/c=1.66667, ceiling=7.44444
+  c=10 (|T|=135) [in window]: max_D= 30, max_M=20 (at D= 30), max M/c=2.00000, ceiling=6.70000
+  c=11 (|T|=136) [in window]: max_D= 31, max_M=21 (at D= 31), max M/c=1.90909, ceiling=6.18182
+  c=12 (|T|=137) [in window]: max_D= 34, max_M=23 (at D= 34), max M/c=1.91667, ceiling=5.66667
+  c=13 (|T|=138) [in window]: max_D= 49, max_M=31 (at D= 49), max M/c=2.38462, ceiling=5.30769
+  c=14 (|T|=139) [in window]: max_D= 58, max_M=34 (at D= 58), max M/c=2.42857, ceiling=4.92857
+  c=15 (|T|=140) [in window]: max_D= 67, max_M=39 (at D= 67), max M/c=2.60000, ceiling=4.66667
+  c=16 (|T|=141) [in window]: max_D= 70, max_M=41 (at D= 68), max M/c=2.56250, ceiling=4.37500
+  c=17 (|T|=142) [in window]: max_D= 71, max_M=42 (at D= 71), max M/c=2.47059, ceiling=4.17647
+  c=18 (|T|=143) [in window]: max_D= 74, max_M=43 (at D= 74), max M/c=2.38889, ceiling=3.94444
+  c=19 (|T|=144) [in window]: max_D= 75, max_M=45 (at D= 73), max M/c=2.36842, ceiling=3.78947
+  c=20 (|T|=145) [in window]: max_D= 80, max_M=49 (at D= 80), max M/c=2.45000, ceiling=3.60000
+
+Global curve max M(T)/c_T under L1_D >= D (5 <= c <= 20):
+  D >=  11: max M/c = 2.60000 (M=39, c=15, D= 67, file=q5_c15_D067_M39.txt)
+  D >=  68: max M/c = 2.56250 (M=41, c=16, D= 68, file=q5_c16_D068_M41.txt)
+  D >=  70: max M/c = 2.50000 (M=40, c=16, D= 70, file=q5_c16_D070_M40.txt)
+  D >=  71: max M/c = 2.47059 (M=42, c=17, D= 71, file=q5_c17_D071_M42.txt)
+  D >=  73: max M/c = 2.45000 (M=49, c=20, D= 80, file=q5_c20_D080_M49.txt)
+  D >=  80: max M/c = 2.45000 (M=49, c=20, D= 80, file=q5_c20_D080_M49.txt)
+
+
+=== FERTIG (Laufzeit: 34 s) ===
