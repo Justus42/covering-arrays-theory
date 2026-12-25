@@ -1,0 +1,44 @@
+Suchlaeufe zu docs/fernziel/LEMMA_Z_ST1Q_KLEIN_OPUS.md (nicht Teil von run_all.sh)
+Datum 25.12.2026, Hardware 4 vCPU, 15 GB RAM, bis zu 5 Laeufe gleichzeitig (Zeiten unter Last).
+Python 3.13, python-sat 1.9.dev27 (CaDiCaL 1.9.5 "cadical195" fuer phantom_sat.py, Glucose 4 fuer min_rho),
+ortools 9.15, networkx 3.7. Zeitgrenze von aussen (timeout, Exit 124 = offen) bzw. je Stufe (min_rho).
+SAT-Antworten ohne DRAT; erfuellende Belegungen ohne Loeser geprueft (geo.is_pure_phantom, geo.is_layer).
+Format: Aufruf | Zeitgrenze | Ergebnis | Zeit
+
+== A. Kleinstes rho = |C0 \ T| (satz_s_check.py min_rho q n c ref zeit jmax), Glucose 4, aufsteigend
+min_rho 4 4 1 lin 60 8     | 60 s je Stufe | 1..5 UNSAT, 6 offen, 7 offen, 8 SAT (Zeuge geprueft) | -
+min_rho 5 4 1 lin 60 12    | 60 s je Stufe | 1..4 UNSAT, 5..12 offen | -
+min_rho 5 5 1 lin 60 8     | 60 s je Stufe | 1..4 UNSAT, 5..8 offen | -
+min_rho 5 5 2 lin 60 5     | 60 s je Stufe | 1..3 UNSAT, 4, 5 offen | -
+min_rho 7 5 1 lin 60 8     | 60 s je Stufe | 1..3 UNSAT, 4..8 offen | -
+min_rho 7 5 2 lin 60 5     | 60 s je Stufe | 1, 2 UNSAT, 3..5 offen | -
+min_rho 9 5 1 lin 60 8     | 60 s je Stufe | 1..3 UNSAT, 4..8 offen | -
+min_rho 9 5 1 cstern 60 8  | 60 s je Stufe | abgebrochen vor Ende (Rechenzeit), keine Ausgabe
+
+== B. Reine Phantome (phantom_sat.py frei q n m typ), CaDiCaL
+frei 4 4 1 1..4   | -      | UNSAT (alle vier Typen) | je 0 s
+frei 5 4 1 1..4   | -      | UNSAT (alle vier Typen) | 35 s, 3 s, 19 s, 6 s
+frei 9 4 1 1      | 600 s  | offen | 600 s (Existenz durch Nr. 288 (d), dort Typ 4, bekannt)
+frei 9 4 1 4      | 1800 s | abgebrochen nach 796 s (Positivkontrolle, ueberfluessig: Nr. 288 (d) ist Typ 4)
+frei 7 4 1 1..4   | 1800 s | SAT (alle vier Typen), |S| = 50, witness/phantom_q7_n4_m1_typ*.txt | 11 s, 9 s, 8 s, 28 s
+frei 8 4 1 1      | 1800 s | SAT, |S| = 65, witness/phantom_q8_n4_m1_typ1.txt | 238 s
+frei 8 4 1 2..4   | -      | nicht gerechnet (Existenz durch Typ 1 entschieden, Lauf abgebrochen)
+frei 5 4 2        | 1200 s | offen | 1200 s
+frei 7 4 2        | 1800 s | SAT, |S| = 51, witness/phantom_q7_n4_m2_typ0.txt | 40 s
+frei 8 4 2        | 1800 s | SAT, |S| = 66, witness/phantom_q8_n4_m2_typ0.txt | 304 s
+frei 7 5 1 1      | 1800 s | offen | 1800 s
+frei 7 5 1 2      | 1800 s | abgebrochen nach ca. 7 min (Laeufe beendet), offen
+frei 7 5 1 3, 4   | -      | nicht gerechnet
+frei 8 5 1 1      | 1800 s | offen | 1800 s
+frei 8 5 1 2..4   | -      | nicht gerechnet
+
+== C. Fortsetzung des Phantoms aus Nr. 288 (d) auf 5 Spalten (phantom_sat.py fortsetzung 9), CaDiCaL
+fortsetzung 9     | 7200 s | abgebrochen nach 62 min, offen
+
+== D. Fenster (phantom_sat.py fenster q n ref s t), CaDiCaL
+fenster 9 5 lin 0 1     | 1800 s | UNSAT | 76 s
+fenster 9 5 cstern 0 1  | 1800 s | UNSAT | 76 s
+fenster 9 5 cstern 1 0  | 1800 s | UNSAT | 75 s
+fenster 9 5 cstern 0 3  | 1800 s | UNSAT | 90 s
+fenster 7 5 lin 0 1     | 1800 s | UNSAT | 12 s
+fenster 8 5 lin 0 1     | 1800 s | UNSAT | 48 s
