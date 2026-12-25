@@ -1,0 +1,21 @@
+== L. Satz W vollstaendig, Langlaeufe ==
+koerper GF(3^6), x*y = x^(3^2) y + x y^(3^2): q = 729, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 729; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+koerper GF(5^5), x*y = x^(5^1) y + x y^(5^1): q = 3125, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 3125; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+ganley GF(3^3)^2, j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 729; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+cg GF(3^3)^2, j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 729; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+dickson GF(3^3)^2, sigma = x^(3^1), j = 2: q = 729, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 729; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
