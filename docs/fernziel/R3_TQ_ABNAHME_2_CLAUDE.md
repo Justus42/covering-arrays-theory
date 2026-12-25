@@ -3618,3 +3618,16 @@ Lieferung: [`STAERKE5_R_HALBKOERPER_NEON.md`](STAERKE5_R_HALBKOERPER_NEON.md) (G
   - **Vier Bruchstellen:** (B1) Ergänzbarkeit; (B2) Nicht-DO-Parabeln bzw. Satz W; (B3) Mischung aus DO- und Nicht-DO-Bögen in §4, Fall 1; (B4) Lagen mit V ≠ Translationspunkt.
   - Echte Halbkörper der Ordnung p² gibt es nicht, also ist 27 die kleinste Ordnung (dort Nr. 369 erledigt). Kleinste offene Testfälle: Dickson 81 und Albert 125.
 - **Einordnung:** (B2) ist genau die laufende (S)/Satz-W-Front, (B1) die Ergänzbarkeitsfrage (E). Neu ist die Zerlegung nach Lagen. (B4), also V ≠ Translationspunkt, ist bisher von keinem Strang abgedeckt.
+
+## Nachtrag 253 – Stärke 5, Satz W Ordnung 81 und (S) Ordnung 27 (Opus, PR #747), 25.12.2026
+
+Lieferung: [`STAERKE5_S2_OPUS.md`](STAERKE5_S2_OPUS.md), `scripts/fernziel/staerke5_s2/` (dazu `lauf_lang.sh`); Zeile STAERKE5 in `docs/ANSAETZE.md` fortgeschrieben. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` bytegleich (151 s). `lauf_lang.sh` (17,5 min) nicht wiederholt.
+- **Ergebnis:** (S) offen, kein Gegenbeispiel.
+  - **Satz W für alle planaren DO-Funktionen der Ordnung 81**, vollständig gerechnet: 44 Teilräume bis auf Kongruenz, Vollständigkeit über zwei Aufzählungen. Zusammen mit Nr. 380 (desarguessch) und Nr. 382 (n ≤ p) gilt Satz W damit für jede planare DO-Funktion der Ordnung < 243. Belegart B-r.
+  - **Ordnung 27:** Jede planare Funktion ist affin äquivalent zu einer quadratischen, und (S) gilt für alle planaren Funktionen der Ordnung 27 (alle 19 683 additiven M je Teilraum). B-r. Ob die Klassifikation neu ist, hat Opus nicht geprüft; vermutlich bekannt.
+  - **Folgerung N (Handbeweis C):** Aus dim_N W ≤ p für den Linksnukleus N folgt Satz W. Das stützt sich auf Dots Zwischenkörpersatz (Baustein 03), der nach Nachtrag 248 fremdgegengelesen ist. Abgedeckt sind damit Dickson-Halbkörper mit 2·ord(σ) ≤ p.
+  - **Lemma L** (duales Lokalkriterium, C). Coulter–Matthews-DO der Ordnung 243 gerechnet: Satz W gilt.
+  - Ordnung 25 für (S) war nicht erreichbar.
+- **Einordnung:** Die quadratische Seite (Satz W) ist für kleine Ordnungen jetzt vollständig. Offen bleiben Satz W allgemein für nicht desarguessche Halbkörper mit n > p, die nicht Albert und nicht über Folgerung N abgedeckt sind, und (S) für nichtquadratische planare Funktionen ab Ordnung 81 (Coulter–Matthews). Folgerung N und Lemma L gehen in die nächste gebündelte Gegenlese.
