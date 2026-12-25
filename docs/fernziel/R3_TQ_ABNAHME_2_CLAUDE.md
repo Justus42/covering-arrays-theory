@@ -3799,3 +3799,40 @@ Lieferung: [`LEMMA_Z_REF_NEON.md`](LEMMA_Z_REF_NEON.md) (Gemini 4 Neon; keine Sk
   - Die Gegenbeispiele stützen (St_{1/q}) sogar: Fern vom OA zu sein und dabei ein großes Matching zu haben, kommt in keiner Familie zusammen.
   - Für (St_{1/q}) bei großem Überschuss braucht es also ein Argument, das nicht über ein einzelnes Bezugs-OA läuft, etwa eine Knotenüberdeckung über mehrere OAs.
   - Gegenlese nötig, nicht durch Gemini.
+
+## Nachtrag 264 – Gegenlese Dot: (Ref_α) (Upload), 25.12.2026
+
+Lieferung (Upload): [`GEGENLESE_REF_DOT.md`](GEGENLESE_REF_DOT.md); den eingebetteten Prüfer habe ich als `scripts/fernziel/gegenlese_ref_dot/check.js` herausgelöst (mit `run_all.sh`, `SHA256SUMS`). Gegenstand: Nachtrag 263 (Neon). Kurzabnahme.
+
+- **Reproduziert:** `node check.js` (8 s) gibt alle zwölf Instanzen der Tabelle in Dots §5 exakt wieder, für q = 5 und 7.
+- **Urteil Dot:**
+  - **Halten:** die Sätze 1–3 (Korang-r-Verklebung, minimale Sternkette, Sternbrücke) mit Geradeneinfachheit, Blockierung, Minimalität, Radiusschranken gegen jedes exakte OA und Matchingschranken; die Vorprüfung zu Nr. 307 Satz 2b; §6.1 (untere Schranke bei zwei entfernten Wörtern) und §6.3 (keine Familie verletzt (St_{1/q}), asymptotisch).
+  - **Lücke K1:** Für unbeschränktes α ist (Ref_α) nicht widerlegt, denn α = 1 ist trivial. Widerlegt ist die für Nr. 307 brauchbare Fassung: α < α* (Sätze 2, 3) bzw. α < 1/2 (Satz 1). Statt „genau dann“ muss es heißen „unter hinreichenden Präzisierungen“.
+  - **K2:** Nr. 393 braucht die Schichtschranke ab c_T = 1. Selbst ein positives (Ref_α) hätte die Lücke 1 ≤ c_T < q offen gelassen.
+  - **Lücke K3:** „Im Restintervall bräuchte ein Gegenbeispiel mindestens drei entfernte Wörter“ gilt nur unter der engeren Schranke und relativ zum gewählten Bezugs-OA. Es gibt keine Äquivalenz zur Phantomfrage aus Nr. 305.
+  - **K4:** (St_{1/q}) gilt in den Familien nur asymptotisch. Die Sternbrücke mit q = 5, k = 2 hat M = 11 > 45/7 bei C = 3; das widerspricht Nr. 393 nicht, wegen des Quantors q ≥ q₀(C).
+- **Präzisierung zu Nachtrag 263:** „Fern vom OA“ heißt dort **großer Komponentenradius bei kleinem L¹-Abstand**. Der Weg über bloße L¹-Nähe zu einem OA ist nicht widerlegt.
+- **Status:** THEOREMS Nr. 396 (Neons drei Familien, B).
+- **Teil 2 (Dot, vermutet):**
+  1. Verbindung über reine Überschusspunkte von notwendiger Lochdeckung trennen.
+  2. Als Zwischengröße einen budgetierten L¹-Abstand bzw. direkt die Knotenüberdeckung nehmen; zuerst nach Schichten mit großem M **und** großem L¹-Abstand suchen.
+  3. Im kleinen Fenster mehrzentrige Überlagerungen untersuchen.
+
+## Nachtrag 265 – Stärke 5: Satz D für Halbkörperebenen? (Opus, PR #764), 25.12.2026
+
+Lieferung: [`STAERKE5_HALBKOERPER_D_OPUS.md`](STAERKE5_HALBKOERPER_D_OPUS.md), `scripts/fernziel/staerke5_halbkoerper_d/`; Zeile STAERKE5 in `docs/ANSAETZE.md` fortgeschrieben. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` meldet „keine Fehler, keine Abweichung, kein Abbruch“ (398 s auf 2 Kernen); `output.txt` ist identisch.
+- **Ergebnis (Handbeweise C, Rechnungen B-r): kein neuer Ausschluss für irgendein q.**
+  1. **Die Lage ist nicht wählbar.** Zu Z gehört genau eine Lage. **Lemma Λ:** V ist genau dann Translationspunkt von Π(Z), wenn Z nach Umbenennung additiv ist. **Folgerung Λ1:** Für F_p-lineare (additive) Codes ist jedes V(Z) Translationspunkt.
+  2. **Satz DH:** Am Translationspunkt gibt es ein Gegenstück zu Satz D, aber nur bedingt.
+     - Unter Satz W gibt es dort höchstens δ = |N_m| − 1 quadratische ergänzbare Bogenbahnen (in PG(2,q) sind es 2(q−1)).
+     - **Lemma E:** Je Tripel liegt höchstens ein DO-Bogen.
+     - Ein Widerspruch folgt, wenn es keine „exotischen“ Bögen gibt: nicht ergänzbare q-Bögen oder nichtquadratische Parabeln, also (E_V) und (H_V).
+  3. Segre leistet in PG(2,q) drei Dinge; im Halbkörper fehlen zwei davon: Ergänzbarkeit und Quadratizität. Nur die Zählung ist vorhanden.
+  4. Rechnungen A und B (Typ I in Dickson 81, Albert 125 bis 1331, tw27) finden nur die |N_m| − 1 DO-Bögen; keine invarianten exotischen Bögen in den untersuchten Gruppen.
+  5. **q = 11, 13:** Ebenen von Primordnung mit Translationspunkt sind desarguessch. Der Weg trägt dort nichts; die Lücke ist genau die Desargues-Annahme von Satz D.
+- **Einordnung:**
+  - Der MDS-Strang ist an der erwarteten Grenze angekommen. Stärke 5 hängt an Segre-artigen Aussagen in nicht desarguesschen Ebenen: Ergänzbarkeit von q-Bögen und „Ovale sind Kegelschnitt-artig“. Das ist ein klassisch offenes Feld.
+  - Der einzige echte neue Zugriff ist **Folgerung Λ1**. Für **additive** Codes landet man immer am Translationspunkt, und dort reichen (E_V) + (H_V) zusammen mit Satz W.
+  - Ein sauberes Zwischenziel wäre deshalb „keine additive (q+2, q⁵, q−2)_q-MDS-Code-Familie unter (E_V), (H_V)“. Das ist allerdings noch bedingt.

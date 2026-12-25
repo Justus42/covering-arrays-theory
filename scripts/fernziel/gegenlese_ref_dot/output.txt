@@ -1,0 +1,12 @@
+{"q":5,"kind":"bridge","k":2,"Q":125,"T":134,"c":9,"removable":3,"components":[[2,11]],"diam":5,"rad":3,"matched":11,"A":11,"data":[1,1,1,1,1]}
+{"q":5,"kind":"bridge","k":3,"Q":125,"T":140,"c":15,"removable":6,"components":[[3,18]],"diam":5,"rad":4,"matched":18,"A":18,"data":[1,1,1,1,1]}
+{"q":5,"kind":"bridge","k":4,"Q":125,"T":146,"c":21,"removable":9,"components":[[4,25]],"diam":5,"rad":4,"matched":25,"A":25,"data":[1,1,1,1,1]}
+{"q":5,"kind":"glue","k":1,"Q":125,"T":150,"c":25,"removable":0,"components":[[25,50]],"diam":4,"rad":4,"matched":50,"A":50,"data":[]}
+{"q":5,"kind":"glue","k":2,"Q":125,"T":135,"c":10,"removable":0,"components":[[5,15]],"diam":3,"rad":3,"matched":15,"A":15,"data":[]}
+{"q":5,"kind":"chain","k":1,"Q":125,"T":131,"c":6,"removable":0,"components":[[2,8]],"diam":3,"rad":2,"matched":8,"A":8,"data":[[0,0,0,0,0],[1,3,1,0,0]]}
+{"q":7,"kind":"bridge","k":2,"Q":16807,"T":16822,"c":15,"removable":5,"components":[[2,17]],"diam":7,"rad":null,"matched":17,"A":17,"data":[1,1,1,1,1,1,1]}
+{"q":7,"kind":"bridge","k":3,"Q":16807,"T":16832,"c":25,"removable":10,"components":[[3,28]],"diam":7,"rad":null,"matched":28,"A":28,"data":[1,1,1,1,1,1,1]}
+{"q":7,"kind":"bridge","k":4,"Q":16807,"T":16842,"c":35,"removable":15,"components":[[4,39]],"diam":7,"rad":null,"matched":39,"A":39,"data":[1,1,1,1,1,1,1]}
+{"q":7,"kind":"glue","k":1,"Q":16807,"T":19208,"c":2401,"removable":0,"components":[[2401,4802]],"diam":6,"rad":null,"matched":4802,"A":4802,"data":[]}
+{"q":7,"kind":"glue","k":2,"Q":16807,"T":17493,"c":686,"removable":0,"components":[[343,1029]],"diam":5,"rad":null,"matched":1029,"A":1029,"data":[]}
+{"q":7,"kind":"chain","k":2,"Q":16807,"T":16822,"c":15,"removable":0,"components":[[3,18]],"diam":6,"rad":null,"matched":18,"A":18,"data":[[0,0,0,0,0,0,0],[1,5,1,0,0,0,0],[1,5,1,3,1,3,0]]}
