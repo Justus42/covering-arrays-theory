@@ -1,6 +1,6 @@
 #!/bin/sh
 # STAERKE5-S, Langlaeufe zu Satz W (wsuche, Normierung M(e_0) = 0), je Einzelrechnung Zeitgrenze 3300 s.
-# Mit 4 Kernen: GF(3^6) x^10 etwa 32 min, GF(5^5) x^6 etwa 30-40 min, Ganley/Cohen-Ganley/Dickson 729 je etwa 30 min.
+# Mit 4 Kernen je Fall 17-22 min (GF(3^6) x^10, GF(5^5) x^6, Ganley, Cohen-Ganley, Dickson 729), zusammen etwa 1,5 h.
 # Ausgabe auf stdout bytegleich zu lang_output.txt; Laufzeiten und Knotenzahlen gehen auf stderr.
 # Eine Zeile "ABBRUCH" heisst: Zeitgrenze erreicht, kein Ergebnis fuer diesen Fall.
 set -eu

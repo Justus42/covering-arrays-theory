@@ -1,6 +1,6 @@
 # Stärke 5: Vermutung (S) – planare 2-zu-1-Funktionen und Ovale, die Untergruppen sind; Satz W in desarguesschen Halbkörperebenen aus Segre, nicht desarguessch bis Ordnung 6859 gerechnet
 
-24.12.2026 · STAERKE5-S · Opus (Claude Code) · Basis `a66329b` (main nach Merge #736) · Handbeweise **nicht gegengelesen (C)**, Rechnungen mit Befehl in §9.
+24.12.2026 · STAERKE5-S · Opus (Claude Code) · Basis `a66329b` (main nach Merge #736) · Handbeweise **nicht gegengelesen (C)**, Rechnungen mit Befehl in §8.
 
 Bezug: [DO-Parabeln](STAERKE5_DO_PARABELN_OPUS.md) (Opus, Nachtrag 244) mit Satz R, Lemma Z, Satz C, Folgerung S; [Büschelschranke](STAERKE5_BUESCHEL_OPUS.md) (Nachtrag 241) mit Satz PL, Satz A, Satz W; Literaturwache [GDR Satz W](GDR_LITERATURWACHE_SATZ_W.pdf) (Nachtrag 242). $W=GF(p)^n$, $q=p^n$ ungerade. Eine Funktion heißt **höchstens 2-zu-1**, wenn jeder Wert höchstens zwei Urbilder hat. Für planares $f$ heißt das (Kölsch–Polujan, Prop. 6.1): genau ein Wert hat ein Urbild (der **Einzelpunkt** $x_0$), $(q-1)/2$ Werte haben zwei. **Punktsymmetrisch** heißt $f(a+x)=f(a-x)$ für ein $a$; dann ist $a=x_0$ (Lemma 0 in Nachtrag 244).
 
@@ -165,20 +165,20 @@ $$R(g):=\sum_{b,b'\ne0,\ b+b'\ne0}S_bS_{b'}\overline{S_{b+b'}}=q^2\sum_v m_v(m_v
 | 729 | Ganley-Tafel | nein | 1 | 729 | gilt | 1270 s, $6{,}0\cdot10^{10}$ Knoten |
 | 729 | Cohen–Ganley-Tafel | nein | 1 | 729 | gilt | 1151 s, $6{,}0\cdot10^{10}$ Knoten |
 | 729 | Dickson $GF(27)^2$ | nein | 1 | 729 | gilt | 1019 s, $6{,}0\cdot10^{10}$ Knoten |
-| 3125 | Albert $x^6$ | nein | 1 | 3125 | gilt | F55_ZEIT |
+| 3125 | Albert $x^6$ | nein | 1 | 3125 | gilt | 1073 s, $1{,}3\cdot10^{10}$ Knoten |
 
 Gegenprobe mit `csuche.c` aus Nachtrag 244 (Skalierungssymmetrie, ohne Normierung): $x^{12}$ über $GF(11^3)$ und $x^{14}$ über $GF(13^3)$ ergeben $\lvert C\rvert=q$, alle punktsymmetrisch, Fehler 0. Die übrigen Fälle bis 625 wurden dort schon mit `csuche` gerechnet, mit gleichem Ergebnis.
 
 **Reproduktion.**
 ```sh
-cd scripts/fernziel/staerke5_s && sha256sum -c SHA256SUMS && ./run_all.sh | diff -u output.txt - && ./lauf_lang.sh && git diff --exit-code lang_output.txt
+cd scripts/fernziel/staerke5_s && sha256sum -c SHA256SUMS && ./run_all.sh | diff -u output.txt - && ./lauf_lang.sh | diff -u lang_output.txt -
 ```
 `run_all.sh` → `output.txt` (etwa 1 min). `lauf_lang.sh` → `lang_output.txt` (die Fälle über 10 min, je Einzelrechnung unter 1 h). Erwartet ist überall „Fehler 0“ und „Satz W: gilt“. `sat_s.py` braucht `pip install python-sat`.
 
 **Laufnotiz.**
-- **Hardware.** Container mit 4 Kernen, `gcc -O2`, PySAT 1.9.dev27 mit CaDiCaL 1.9.5. `run_all.sh` lief dreimal mit Exit 0 (je 30–45 s), die Ausgaben waren bytegleich.
+- **Hardware.** Container mit 4 Kernen, `gcc -O2`, PySAT 1.9.dev27 mit CaDiCaL 1.9.5. `run_all.sh` lief in der Endfassung dreimal mit Exit 0 (je etwa 45 s), die Ausgaben waren bytegleich.
 - **Langläufe.** Die Zeilen der Ordnungen 729 und 3125 stammen aus Einzelläufen der Fälle von `lauf_lang.sh`, mit der eingecheckten Fassung von `wsuche.c` und 4 Threads (Wandzeit 17–22 min je Fall). `lang_output.txt` setzt deren stdout in der Reihenfolge von `lauf_lang.sh` zusammen. `lauf_lang.sh` als Ganzes (etwa 1,5 h) habe ich nicht laufen lassen.
-- **Ganley 729, zweites Verfahren.** Zusätzlich gerechnet in 729 Teilläufen (`TEIL=i/729`, je 1 Thread, je höchstens 8,2 s, zusammen 4372 s): 728 ohne Fund, einer mit dem Fund $M=0$. Die Summe der Knoten (60 050 327 427) ist gleich der des Volllaufs.
+- **Ganley 729, zweite Aufteilung.** Dasselbe Verfahren, zusätzlich gerechnet in 729 Teilläufen (`TEIL=i/729`, je 1 Thread, je höchstens 8,2 s, zusammen 4372 s): 728 ohne Fund, einer mit dem Fund $M=0$. Die Summe der Knoten (60 050 327 427) ist gleich der des Volllaufs.
 - **Verworfene Läufe.**
   - Eine frühere Fassung zählte „Knoten je Ebene“ mit einem gemeinsamen Atomzähler und war mit 4 Threads etwa dreimal langsamer. Ganley und Cohen–Ganley 729 brachen damit an der Zeitgrenze von 55 min ab; der Ganley-Lauf lief dabei versehentlich doppelt. Einen Dickson-729-Lauf mit dieser Fassung habe ich nach 1 min abgebrochen. Keiner dieser Läufe ist verwertet.
   - Ältere Fassungen gaben für Albert 729 (1892 s) und $GF(5^5)$ (1337 s) dasselbe Ergebnis und dieselben Knotenzahlen.
@@ -207,4 +207,31 @@ Satz R, Lemma Z, Satz C, Vermutung (S): Opus (Nachtrag 244). Satz PL, Satz A, Sa
 
 ## HANDOVER
 
-HANDOVER_BLOCK
+```text
+branch: claude/tender-volta-0r9vk7 (von main a66329b)
+commit: siehe PR
+target: Vermutung (S) (planar und hoechstens 2-zu-1 => punktsymmetrisch) und Satz W (C(Q) = S); Theorie und Modellrechnung, kein Suchlauf
+ergebnis: (S) nicht entschieden, kein Gegenbeispiel.
+  Satz O: f - M hoechstens 2-zu-1 <=> Graph(M) u {(inf)} Oval in Pi_f; DO: Q + M 2-zu-1 <=> Graph(Q + M) u {(inf)} Oval in Pi_S.
+  Satz W_D: Halbkoerper isotop zu GF(q) => C(Q) = S (Segre); also Satz W fuer q = p^2 und fuer Q ~ x^2, (S) fuer EA-Klasse von x^2.
+  Satz K: Kerne U_z = ker(-2M - L_z) zerlegen W; M nicht in S => keine Spreizung; n = 2 ohne Segre. Lemma Delta, Lemma F (drittes Moment).
+  Rechnung: Satz W fuer Albert 27..6859 (u. a. 729, 3125), Dickson 81, 625, 729, 2401, Ganley- und Cohen-Ganley-Tafel 729;
+  (S) fuer alle planaren f, q in {5,7,9,11,13} (SAT); Idealisatoren: Ganley 729 nicht isotop zu Albert/Dickson/CG.
+live_record: keiner
+run_log (letzte 3, unveraendert): GDR-SATZ-W | LEMMA-Z-GROSSCODE | STAERKE5-DO-PARABELN
+gate_status: verifiers SHA 3/3, test_verifiers 23/23, git diff main -- verifiers/ leer; run_all.sh Exit 0, 27x "Fehler 0",
+  dreimal bytegleich (je ~45 s); Langlaeufe 5 Faelle je 17-22 min, 5x "Fehler 0"; Ganley 729 zusaetzlich in 729 Teillaeufen
+files: 9 neu (1 Bericht, 8 unter scripts/fernziel/staerke5_s/) / 1 geaendert (docs/ANSAETZE.md, Zeile STAERKE5) / geschuetzte Pfade leer
+deviations: THEOREMS, RUN_LOG, STATUS, FERNZIEL laut Auftrag nicht geaendert (weicht von AGENTS.md §2 ab); keine Gegenlese;
+  lauf_lang.sh nicht als Ganzes gelaufen, lang_output.txt aus Einzellaeufen derselben Befehle und Fassung;
+  q = 25, 27 per SAT ohne Ergebnis (10 min); Ganley/CG mit langsamer Fassung 2x 55 min abgebrochen, nicht verwertet;
+  Budget: Rechnung ~4,5 h Wandzeit (Langlaeufe ~1,5 h verwertet, ~2 h Abbrueche und alte Fassungen, Rest Proben)
+unverified: Satz O, Satz W_D, Satz K, Lemma Delta, Lemma F (Handbeweis C, nicht gegengelesen); Segre, Dickson, Menichetti (Literatur,
+  nicht nachgeschlagen); Skizze §5 (desarguessches Pi_f); Namen der Ganley-/CG-Tafeln; SAT-UNSAT ohne DRAT-Zertifikat
+repro: cd scripts/fernziel/staerke5_s && sha256sum -c SHA256SUMS && ./run_all.sh | cmp - output.txt && ./lauf_lang.sh | cmp - lang_output.txt
+  output.txt a5af3e8e23386409ef3196a15198294e1820e02109fb7672a5f028bc671a34f6
+  lang_output.txt e6f80bd6e6cae165390872e5b21ef8a6ceee3f24bbc8a6943b3c89074337419f
+decision_question: (A) Gegenlese Satz O, W_D, K (Vorhersage: haelt; deckt Satz W fuer alle q = p^2 und x^2);
+  (B) Satz W fuer x^(p+1) ueber GF(p^3) per Satz K beweisen (Formel C(x^(p+1)) = S; gerechnet p = 3..19, |C| = q);
+  (C) (S) fuer q = 25, 27 mit Starter-Zerlegung statt SAT (Vorhersage: kein Gegenbeispiel; Tabellenwert SAT q <= 13 UNSAT)
+```
