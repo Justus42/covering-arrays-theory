@@ -298,3 +298,4 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-25 | `LEMMA-Z-LV-NEON` | Gemini 4 Neon (PR #756) | (LV) global falsch; zwei Fensterprofile mit L = Θ(qB) bestehen alle Bilanzen; (St) und (LV)_W getrennt | C | [Nachtrag 258](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `LEMMA-Z-LS-NEON` | Gemini 4 Neon (PR #755) | Unschärferelation L(S) vs. (St); (St_{1/q}) ⇒ Lemma Z | C | [Nachtrag 259](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `HELIUM-W-S-ST` | Gemini 4 Helium (PR #754); Teilreproduktion Claude | Satz W für 16 weitere Tafeln; (S) q = 25 bedingt; q = 4, c = 2: M ≤ 6; Teil q ≤ 13 nicht reproduzierbar | B-r / C | [Nachtrag 260](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `GEGENLESE-H-253-257` | Gemini 4 Helium (PR #758); Kurzabnahme Claude | (LV)-Sätze, Folgerung N, Lemma L, Satz S halten; Satz N nur für Normkurve (§7.2 falsch, Gegenbeispiel); Nr. 390–392 | B | [Nachtrag 261](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)

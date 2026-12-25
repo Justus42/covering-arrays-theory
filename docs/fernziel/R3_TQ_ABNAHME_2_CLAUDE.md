@@ -3736,3 +3736,20 @@ Lieferung: [`HELIUM_RECHNUNGEN_W_S_ST.md`](HELIUM_RECHNUNGEN_W_S_ST.md), `script
   - `run_all.sh` benutzt die Umgebungsvariable `LANG` als Schalter, die mit der Locale-Variable kollidiert.
   - CHK(3⁸) ist nicht gerechnet, weil die gedruckte Formel in arXiv:1111.3217v1 nicht planar ist.
 - **Status:** THEOREMS Nr. 388 (Satz W, 16 Tafeln, B-r) und Nr. 389 (q = 4, c = 2: M ≤ 6, B-r). (S) für q = 25 bleibt C, bis das 3-Geraden-Theorem gegengelesen ist.
+
+## Nachtrag 261 – Gegenlese Helium, Nachträge 253–257 (PR #758), 25.12.2026
+
+Lieferung: [`GEGENLESE_HELIUM_253_257.md`](GEGENLESE_HELIUM_253_257.md). Externer Prüfer (Google) für Opus-Texte. Helium hat einzelne Skripte selbst ausgeführt, aber nicht die Gesamtläufe; die laufen nach den Nachträgen 256/257 bei mir. Kurzabnahme.
+
+- **Hält:**
+  - (LV), Opus: Satz A, Satz B, Satz C / Bau E. Bei Bau E fehlt eine Begründung zur Fasergröße; das Ergebnis bleibt wahr.
+  - (S2), Opus: Folgerung N und Lemma L.
+  - (St₄), Opus: Satz S, mit einem Wortfehler („fallend“ statt „steigend“; die Rechnung ist richtig), und „reine Phantome mit 1 ≤ δ ≤ q − 2 sind fern“.
+- **Lücke, Satz N ((St₄) ⇐ (F₄)):**
+  - Lemma A, Satz S und Satz N sind nur für die Normkurve bewiesen bzw. für Spaltenwahlen, in denen je drei Spaltenvektoren unabhängig sind. Nicht bewiesen sind sie für alle paarweise unabhängigen Spaltenwahlen, wie (St₄) sie in Nachtrag 245 verlangt.
+  - Opus' Bemerkung in §7.2, die Sätze gälten „in jedem Korang wörtlich“, ist **falsch**. Helium gibt ein Gegenbeispiel (q − 2 Spalten in einer Ebene; geprüft für q = 5, 7, 11).
+  - Für die Normkurve in jedem Korang (je vier Vektoren unabhängig) gelten die Sätze.
+- **Lücke, Achsenstern:** M_W ≥ δ + 1 ist nicht bewiesen. Helium skizziert einen Beweis über den Heiratssatz (C(q−1, 2) > q).
+- **Status:** THEOREMS Nr. 390 ((LV)-Sätze, B), Nr. 391 (Folgerung N, Lemma L, B), Nr. 392 ((St₄)-Dichotomie für Normkurven-Spaltenwahlen, B).
+- **Teil 2 (Hinweise Heliums):** siehe Bericht.
+- **Folge:** Die Brücke „(F₄) ⇒ (St₄)“ trägt nur für Normkurven-Spalten bzw. Spalten, in denen je drei unabhängig sind. Für Schichten aus allgemeinen Spaltenwahlen und für Korang-5-Lifts mit allgemeinen Spalten fehlt sie. Die laufende Opus-Gegenlese zu Korollar 1b (Nachtrag 259) sollte das mitdenken.
