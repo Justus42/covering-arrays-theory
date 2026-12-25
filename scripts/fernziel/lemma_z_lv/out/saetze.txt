@@ -1,0 +1,10 @@
+Satz A, Paritaetscode q=4: q=4 size=1024 d=768 c=48.0000 geradeneinfach=True blocking=True L=30720 H0=0 Lam3=3072 max_m=4 heavy_faces=3840 L_over_B=120.0000 kappa=2.5000  kappa = (q+1)/2 exakt, Gleichheit in Satz A
+Bau E q=4: q=4 size=448 d=192 c=12.0000 geradeneinfach=True blocking=True L=2880 H0=576 Lam3=1536 max_m=4 heavy_faces=256 L_over_B=11.2500 kappa=0.9375  c0 = q(q-1) = 12; Satz B: H0 >= 576
+Satz A, Paritaetscode q=5: q=5 size=15625 d=12500 c=100.0000 geradeneinfach=True blocking=True L=937500 H0=0 Lam3=62500 max_m=5 heavy_faces=65625 L_over_B=300.0000 kappa=3.0000  kappa = (q+1)/2 exakt, Gleichheit in Satz A
+Bau E q=5: q=5 size=5625 d=2500 c=20.0000 geradeneinfach=True blocking=True L=80000 H0=12500 Lam3=32500 max_m=5 heavy_faces=5000 L_over_B=25.6000 kappa=1.2800  c0 = q(q-1) = 20; Satz B: H0 >= 10000
+Satz A, Paritaetscode q=7: q=7 size=5764801 d=4941258 c=294.0000 geradeneinfach=True blocking=True L=968486568 H0=0 Lam3=34588806 max_m=7 heavy_faces=29647548 L_over_B=1176.0000 kappa=4.0000  kappa = (q+1)/2 exakt, Gleichheit in Satz A
+Bau E q=7: q=7 size=1529437 d=705894 c=42.0000 geradeneinfach=True blocking=True L=31765230 H0=4941258 Lam3=14823774 max_m=7 heavy_faces=823543 L_over_B=38.5714 kappa=0.9184  c0 = q(q-1) = 42; Satz B: H0 >= 4235364
+Vergleich CA(4250;5,7,5): q=5 size=4250 d=1125 c=9.0000 geradeneinfach=True blocking=True L=14125 H0=0 Lam3=9750 max_m=4 heavy_faces=250 L_over_B=4.5200 kappa=0.5022  Satz A erfuellt
+Vergleich CA(362) Zeuge: q=4 size=362 d=106 c=6.6250 geradeneinfach=True blocking=True L=556 H0=17 Lam3=456 max_m=4 heavy_faces=75 L_over_B=2.1719 kappa=0.3278  Satz A erfuellt
+Satz B q=4: 22 Pruefpunkte erfuellt, davon 4 mit positiver Schranke; letzter solcher: |S \ P|=31, H0=871 >= 176
+Satz B q=5: 105 Pruefpunkte erfuellt, davon 39 mit positiver Schranke; letzter solcher: |S \ P|=381, H0=12334 >= 241

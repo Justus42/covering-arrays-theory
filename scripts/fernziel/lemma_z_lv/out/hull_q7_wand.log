@@ -1,0 +1,9 @@
+q=7 dim=3 Lage=kubik+2  Richtungen= 29 |W|=90 (Schranke 38, FEASIBLE) c0=41.000
+q=7 dim=3 Lage=zufall0  Richtungen= 28 |W|=73 (Schranke 38, FEASIBLE) c0=24.000
+q=7 dim=3 Lage=zufall1  Richtungen= 29 |W|=91 (Schranke 37, FEASIBLE) c0=42.000
+q=7 dim=3 Lage=zufall2  Richtungen= 28 |W|=91 (Schranke 37, FEASIBLE) c0=42.000
+q=7 dim=3 Lage=wenig0   Richtungen= 16 |W|=91 (Schranke 40, FEASIBLE) c0=42.000
+q=7 dim=3 Lage=wenig1   Richtungen= 16 |W|=91 (Schranke 38, FEASIBLE) c0=42.000
+q=7 dim=3 Lage=wenig2   Richtungen= 16 |W|=91 (Schranke 40, FEASIBLE) c0=42.000
+q=7 dim=3 bester Lift (zufall0): q=7 size=1226911 d=403368 c=24.0000 geradeneinfach=True blocking=True L=18252402 H0=6151362 Lam3=8773254 max_m=4 heavy_faces=0 L_over_B=22.1633 kappa=0.9235
+q=7 dim=3 Laufzeit 147.8 s

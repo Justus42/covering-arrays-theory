@@ -3667,3 +3667,72 @@ Lieferung: [`STAERKE5_DESARGUES_OPUS.md`](STAERKE5_DESARGUES_OPUS.md), `scripts/
   - Folgerungen D1 und D2: Ein einziger linearer Dreierschnitt, Zweierschnitt oder Einfachschnitt genügt schon für den Ausschluss.
 - **Wichtig, Gegenrichtung zu meinem Vorschlag:** Der Satz ist **weder neu noch Fortschritt von heute**. Er steht schon als Satz A′ (Nr. 323, C), als „desarguessch nur zwei“ in Nr. 360 §4 (B) und für Primzahlen in Nr. 335 (C). Nach der Literaturwache 335 ist er aus Bruck, Segre, Steinke und Ball rekonstruierbar. Die (R)/(PN)-Kette in PG(2,q) (Nr. 384, 373) ist ein zweiter, längerer Weg zum selben Ausschluss und zeigt zusätzlich, dass dort schon die Schichtenzahl scheitert.
 - **Einordnung:** Für Stärke 5 zählt allein die nicht desarguessche Seite. Unbedingte Ausschlüsse gibt es nur bei q = 5, 7 und 9; sie sind bekannt. Für q = 11 und 13 gibt Satz D genau dann einen Ausschluss, wenn jede Ebene dieser Ordnung desarguessch ist, und das ist offen. Nichts davon wird eingetragen.
+
+## Nachtrag 256 – Lemma Z, (St₄)/(PH₄): nah oder fern (Opus, PR #752), 25.12.2026
+
+Lieferung: [`LEMMA_Z_ST4_OPUS.md`](LEMMA_Z_ST4_OPUS.md), `scripts/fernziel/lemma_z_st4/`; drei Zeilen in `docs/ANSAETZE.md` (`TQ-ST4-NAHFERN` offen, `TQ-ST4-LEMMAT` und `TQ-ST4-MOMENTE` verworfen). Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` meldet „OK: output.txt reproduziert“ (130 s).
+- **Reparatur bei der Abnahme:** `SHA256SUMS` führte neun Dateien `logs/*.log`, die wegen `.gitignore` (`*.log`) nie im Repo landeten. `run_all.sh` brach deshalb sofort ab. Ich habe die neun Zeilen aus `SHA256SUMS` entfernt; die Suchlogs fehlen im Repo.
+- **Ergebnis (Belegart C, ungeprüft):** (St₄) nicht bewiesen, kein Gegenbeispiel.
+  - **Satz S (Lücke):** Eine W-Schicht enthält eine Transversale ganz oder verfehlt von jeder Transversale mindestens q²/2 − O(δq) Punkte. Jede Schicht ist also „nah“ (M_W ≤ δ) oder „fern“.
+  - **Satz N:** (St₄) folgt aus der Vermutung **(F₄)**: Für festes δ und große q gibt es keine fernen Schichten.
+  - Reine Phantome mit δ ≤ q − 2 sind fern. Ferne Schichten gibt es für jedes q ≥ 5 ab δ = q − 2 (Achsenstern).
+  - (F₄) bei δ = 1 ist vollständig für q = 4, 5, 7 (SAT); q = 8, 9 sind offen.
+  - Phantome bei q = 5, δ = 2: alle 14 Fälle UNSAT.
+  - Lemma-T-Hebel und Polynommethode allein sind tot.
+  - Zu (c): Korang-5-Lifts treffen das Fenster und sind keine Korang-4-Lifts. Lifts aus F_q⁴ decken die Schichten also nicht ab.
+
+## Nachtrag 257 – Lemma Z, Vermutung (LV) (Opus, PR #753), 25.12.2026
+
+Lieferung: [`LEMMA_Z_LV_OPUS.md`](LEMMA_Z_LV_OPUS.md), `scripts/fernziel/lemma_z_lv/` (mit Zertifikaten); Zeile `TQ-LV` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` läuft durch (247 s auf 2 Kernen), alle Prüfsummen und Zertifikate OK.
+- **Ergebnis (Handbeweise C, Rechnung B-r):**
+  - **Satz A:** L/(q²d) ≤ (q+1)/2 für jedes geradeneinfache blockierende S, mit Gleichheit genau für lateinische Hyperwürfel. Damit ist **(LV) mit absolutem κ falsch** (κ = 1,125 / 1,200 / 0,924 an Hüllenmengen für q = 4, 5, 7; bisher gemessen waren höchstens 0,65).
+  - **Satz B:** Für S in einem lateinischen Hyperwürfel gilt H₀ ≥ (q−1)B − d. Auf der Hüllenklasse sind (LV) im Fenster und Lemma Z gleichwertig.
+  - **Satz C, Bau E:** Für jede Primzahlpotenz q gibt es S mit d ≤ 2B und κ ≥ q/4 − O(1). Das liegt außerhalb des Fensters.
+  - Eine Reduktion zwischen (LV) und (St) hat Opus nicht gefunden.
+
+## Nachtrag 258 – Lemma Z, (LV) (Neon, PR #756), 25.12.2026
+
+Lieferung: [`LEMMA_Z_LV_NEON.md`](LEMMA_Z_LV_NEON.md) (Gemini 4 Neon; keine Skripte). Kurzabnahme ohne Nachrechnung.
+
+- **Ergebnis (Belegart C):**
+  - **Unabhängig von Opus:** Die globale Form von (LV) ist falsch. Paritätshyperebene: L = (q+1)/2·q²d. Kern plus zwei Randhyperebenen: d < 2B. Das passt zu Opus' Satz A, der genau diese Obergrenze als scharf zeigt.
+  - **Im Fenster ((LV)_W):** Zwei vollständige **Zählprofile** mit L = Θ(q·q²d) erfüllen alle 25 bekannten Bilanzen, exakt in Brüchen geprüft:
+    - Profil I: nur Löcher, Λ₃ = 0, (V) global;
+    - Profil II: keine Löcher, nur Λ₃.
+    Damit kann **keine Bilanz-Methode (LV)_W beweisen**.
+  - Auch Opus' Teil-2-Vermutung „Verlust sitzt nur an Flächen mit m_F > (q+1)/2“ scheitert auf Bilanzebene (an Profil I).
+  - **Satz 3:** In beiden Profilen ist (St) mit M_λ = O(q·c_λ) erfüllt, während (LV)_W um Faktor q verletzt ist. (St) ⇒ (LV)_W ist über Bilanzen also ausgeschlossen. Zusammen gilt (St) + (LV)_W ⇒ Lemma Z.
+
+## Nachtrag 259 – Lemma Z, L(S) = O(B)? (Neon, PR #755), 25.12.2026
+
+Lieferung: [`LEMMA_Z_LS_NEON.md`](LEMMA_Z_LS_NEON.md) (Gemini 4 Neon, auf den älteren Auftrag; keine Skripte). Kurzabnahme ohne Nachrechnung.
+
+- **Ergebnis (Belegart C):**
+  - **Satz 1 (Unschärferelation):** (4 + c + 2L/B)·M_max/B ≥ 2/3 − O(C/q), dazu unbedingt M_max ≥ c/(3(c−2))·B/q.
+  - **Korollar 1a:** L(S) = O(B) und (St) sind auf festem Array **komplementär**: Wer das eine erfüllt, verletzt das andere quantitativ.
+  - **Korollar 1b:** Die um den Faktor q stärkere Schichtaussage **(St_{1/q})** genügt allein für Lemma Z, ohne (FC₀) und ohne jede Schranke an L. (St_{1/q}) heißt: M(T) < q·c_T/(7(C−2)) für jede geradeneinfache blockierende Schicht T im verbreiterten Fenster 1 ≤ c_T ≤ 3(C−2)Q/q; in Nr. 379 entspricht das M_W = o(q) statt o(q²).
+  - Satz 2 und 3: Gegenprofile und 2×2-SDP-Zeugen bis L = Θ(qB), wie in Nachtrag 258.
+  - Satz 4: 3-Punkt-Invariante T₃* trennt H₀ von Λ₃.
+- **Einordnung (Claude, vermutet):**
+  - Korollar 1b ist der wichtigste Einzelbefund des Tages für Lemma Z, falls er hält. Er beseitigt den zweiten Strang (KD/FC₀) ganz.
+  - Er passt zu Nachtrag 256: Nahe Schichten haben M_W ≤ δ = O(1), erfüllen also (St_{1/q}) auf Lifts weit. Unter (F₄) gälte (St_{1/q}) auf allen Lifts.
+  - Offen bleiben Schichten, die keine Korang-4-Lifts sind.
+  - Gegenlese vordringlich, nicht durch Gemini.
+
+## Nachtrag 260 – Helium-Rechenpaket W/(S)/(St) (PR #754), 25.12.2026
+
+Lieferung: [`HELIUM_RECHNUNGEN_W_S_ST.md`](HELIUM_RECHNUNGEN_W_S_ST.md), `scripts/fernziel/helium_rechnungen/` (DRAT-Zertifikate teils im Repo, q = 27 nur als Hashes). Ältere Fassung des Auftrags (ohne Teil zu Hall(9)). Kurzabnahme.
+
+- **Reproduktion, `run_all.sh` bricht in Teil 2a ab:** `sat_s_sym.py` kennt die Fälle `lam=…` nicht, die `run_all.sh` für q = 5, 7, 11, 13 aufruft (`ValueError: Unknown case: lam=2`). **Der Teil q ≤ 13 ist aus dem Repo nicht reproduzierbar.** Die übrigen Teile habe ich einzeln laufen lassen:
+  - **Teil 1:** 16 Tafeln, alle „Satz W: gilt“, „Fehler 0“: ZKW für p = 3 bis 19 (bis 6859), BB(5,1,2), BHB 81/625/2401, CM-DY 27/243±, ACW 243, WZ14 243. **B-r.** Die fünf Tafeln der Ordnung 729 (Schalter `LANG=1`) habe ich nicht wiederholt.
+  - **Teil 2, q = 9:** UNSAT.
+  - **Teil 2, q = 25:** Kontrolle SAT; alle sechs Fälle UNSAT, DRAT VERIFIED (miss = 0). Die Fallzerlegung beruht aber auf Heliums **„3-Geraden-Bildmengentheorem“** (Handbeweis, C, ungeprüft). (S) für q = 25 ist deshalb **bedingt**. q = 27 nicht wiederholt (Q27_FULL); es passt zu Nr. 385.
+  - **Teil 3:** Bei q = 4, c = 2 ist **M = 6 das Maximum** (Kontrolle M = 6 SAT; M ≥ 7 in allen vier Fällen UNSAT, DRAT VERIFIED; unabhängige xor-Kodierung ebenfalls UNSAT). B-r, sofern die minimale Viererzerlegung zulässig ist.
+- **Weitere Mängel:**
+  - `run_all.sh` benutzt die Umgebungsvariable `LANG` als Schalter, die mit der Locale-Variable kollidiert.
+  - CHK(3⁸) ist nicht gerechnet, weil die gedruckte Formel in arXiv:1111.3217v1 nicht planar ist.
+- **Status:** THEOREMS Nr. 388 (Satz W, 16 Tafeln, B-r) und Nr. 389 (q = 4, c = 2: M ≤ 6, B-r). (S) für q = 25 bleibt C, bis das 3-Geraden-Theorem gegengelesen ist.

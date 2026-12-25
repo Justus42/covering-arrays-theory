@@ -1,0 +1,92 @@
+== 1. Schranken (Satz S, Satz V)
+q   | rho*(q,d) fuer d = 1..6                   | geschl. Form d=1..3   | Satz V  | q^2
+  5 | [6, 1, 1, 1, 1, 1] | [2, 0, 0] |     18 | 25
+  7 | [15, 14, 1, 1, 1, 1] | [9, 4, 0] |     33 | 49
+  8 | [21, 20, 18, 1, 1, 1] | [14, 8, 3] |     42 | 64
+  9 | [28, 27, 26, 24, 1, 1] | [20, 13, 7] |     52 | 81
+ 11 | [45, 44, 43, 42, 40, 1] | [35, 26, 18] |     75 | 121
+ 13 | [66, 65, 64, 63, 62, 60] | [54, 43, 33] |    102 | 169
+ 17 | [120, 119, 118, 117, 116, 115] | [104, 89, 75] |    168 | 289
+ 31 | [435, 434, 433, 432, 431, 430] | [405, 376, 348] |    525 | 961
+101 | [4950, 4949, 4948, 4947, 4946, 4945] | [4850, 4751, 4653] |   5250 | 10201
+== 2. Lineare Transversalen (Ebenen durch 0)
+q=4: lineare Transversalen (2-dim Unterraeume) = 54
+q=5: lineare Transversalen (2-dim Unterraeume) = 66
+q=7: lineare Transversalen (2-dim Unterraeume) = 71
+q=8: lineare Transversalen (2-dim Unterraeume) = 66
+q=9: lineare Transversalen (2-dim Unterraeume) = 78
+q=11: lineare Transversalen (2-dim Unterraeume) = 122
+== 3. Alle Transversalen durch 0 (SAT mit Sperrklauseln, vollstaendig)
+q=4: lineare Transversalen (Unterraeume) = 54
+q=4: Transversalen durch 0 gefunden: 432 (vollstaendig), davon nicht linear: 378, nicht additiv: 0
+q=5: lineare Transversalen (Unterraeume) = 66
+q=5: Transversalen durch 0 gefunden: 66 (vollstaendig), davon nicht linear: 0, nicht additiv: 0
+q=7: lineare Transversalen (Unterraeume) = 71
+q=7: Transversalen durch 0 gefunden: 71 (vollstaendig), davon nicht linear: 0, nicht additiv: 0
+== 4. Reine W-Phantome q = 4, 5 (SAT)
+q=4 r=4 delta=1 P=[0] solver=cadical195 enc=seqcounter: UNSAT
+q=4 r=4 delta=2 P=[0, 0] solver=cadical195 enc=seqcounter: UNSAT
+q=4 r=4 delta=2 P=[0, 1] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=6
+q=4 r=4 delta=2 P=[0, 4] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=4
+q=4 r=4 delta=2 P=[0, 16] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=5
+q=4 r=4 delta=2 P=[0, 20] solver=cadical195 enc=seqcounter: UNSAT
+q=4 r=4 delta=2 P=[0, 22] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=6
+q=4 r=4 delta=2 P=[0, 64] solver=cadical195 enc=seqcounter: UNSAT
+q=4 r=4 delta=2 P=[0, 65] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=5
+q=4 r=4 delta=2 P=[0, 66] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=6
+q=4 r=4 delta=2 P=[0, 68] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=6
+q=4 r=4 delta=2 P=[0, 69] solver=cadical195 enc=seqcounter: UNSAT
+q=4 r=4 delta=2 P=[0, 70] solver=cadical195 enc=seqcounter: REINES PHANTOM |W|=18 M_W=5
+q=5 r=4 delta=1 P=[0] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 0] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 26] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 125] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 130] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 137] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 1] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 5] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 25] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 27] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 126] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 131] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 132] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 135] solver=cadical195 enc=seqcounter: UNSAT
+q=5 r=4 delta=2 P=[0, 136] solver=cadical195 enc=seqcounter: UNSAT
+== 5. Zeugen ohne Loeser
+witness/W_q4_d2_fern.txt: W-Schicht, |W|=18, delta=2, M_W=3; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 15
+witness/phantom_q4_r4_P0-1.txt: reines Phantom mit P=[0, 1], |W|=18, M_W=6
+witness/phantom_q4_r4_P0-1.txt: W-Schicht, |W|=18, delta=2, M_W=6; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-4.txt: reines Phantom mit P=[0, 4], |W|=18, M_W=4
+witness/phantom_q4_r4_P0-4.txt: W-Schicht, |W|=18, delta=2, M_W=4; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 14
+witness/phantom_q4_r4_P0-16.txt: reines Phantom mit P=[0, 16], |W|=18, M_W=5
+witness/phantom_q4_r4_P0-16.txt: W-Schicht, |W|=18, delta=2, M_W=5; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-22.txt: reines Phantom mit P=[0, 22], |W|=18, M_W=6
+witness/phantom_q4_r4_P0-22.txt: W-Schicht, |W|=18, delta=2, M_W=6; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-65.txt: reines Phantom mit P=[0, 65], |W|=18, M_W=5
+witness/phantom_q4_r4_P0-65.txt: W-Schicht, |W|=18, delta=2, M_W=5; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-66.txt: reines Phantom mit P=[0, 66], |W|=18, M_W=6
+witness/phantom_q4_r4_P0-66.txt: W-Schicht, |W|=18, delta=2, M_W=6; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-68.txt: reines Phantom mit P=[0, 68], |W|=18, M_W=6
+witness/phantom_q4_r4_P0-68.txt: W-Schicht, |W|=18, delta=2, M_W=6; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/phantom_q4_r4_P0-70.txt: reines Phantom mit P=[0, 70], |W|=18, M_W=5
+witness/phantom_q4_r4_P0-70.txt: W-Schicht, |W|=18, delta=2, M_W=5; Transversalen (durch 0: 432) in W enthalten: 0; max |T cap W| = 12
+witness/transversale_nichtlinear_q4.txt: Transversale, |T|=16, additiv: True; max |T cap (a+L)| = 8
+witness/transversale_nichtadditiv_q9.txt: Transversale, |T|=81, additiv: False; max |T cap (a+L)| = 45
+witness/I_q5_fern21.txt: partielle Transversale, |I|=21; in affiner Ebene enthalten: 0; max |I cap (a+L)| = 9; Satz V: <= 18
+witness/I_q7_fern.txt: partielle Transversale, |I|=34; in affiner Ebene enthalten: 0; max |I cap (a+L)| = 33; Satz V: <= 33
+q=5: Achsenstern mit 5 Achsen, delta=4
+Achsenstern: W-Schicht, |W|=29, delta=4, M_W=5; Transversalen (durch 0: 66) in W enthalten: 0; max |T cap W| = 24
+q=5: Achsenstern mit 4 Achsen, delta=3
+Achsenstern: W-Schicht, |W|=28, delta=3, M_W=4; Transversalen (durch 0: 66) in W enthalten: 0; max |T cap W| = 24
+q=7: Achsenstern mit 7 Achsen, delta=6
+Achsenstern: W-Schicht, |W|=55, delta=6, M_W=7; Transversalen (durch 0: 71) in W enthalten: 0; max |T cap W| = 48
+q=7: Achsenstern mit 6 Achsen, delta=5
+Achsenstern: W-Schicht, |W|=54, delta=5, M_W=6; Transversalen (durch 0: 71) in W enthalten: 0; max |T cap W| = 48
+== 6. Korrekturmultiset der fernen Schicht q = 4 (CP-SAT)
+  |W|=18 delta=2 M_W=3 tau_W=3 kein Korrekturmultiset (INFEASIBLE)
+== 7. Zeugen des Vorgaengers q = 5: Naehe, Lemma R, Lemma D, Satz S
+../lemma_z_st/witness/W_q5_d2.txt: q=5 delta=2 M_W=2 tau_W=2(OPTIMAL) alpha_W=25 max|W cap Ebene|=25 (|W|-ov=2) LemmaR=True LemmaD=True ungleiche Richtungen=6 SatzS=True min_rho>0=19 Ebenen_in_W=1
+../lemma_z_st/witness/W_q5_d3.txt: q=5 delta=3 M_W=5 tau_W=5(OPTIMAL) alpha_W=23 max|W cap Ebene|=23 (|W|-ov=5) LemmaR=True LemmaD=True ungleiche Richtungen=96 SatzS=True min_rho>0=2 Ebenen_in_W=0
+../lemma_z_st/witness/W_q5_d4.txt: q=5 delta=4 M_W=5 tau_W=5(OPTIMAL) alpha_W=24 max|W cap Ebene|=24 (|W|-ov=5) LemmaR=True LemmaD=True ungleiche Richtungen=54 SatzS=True min_rho>0=1 Ebenen_in_W=0
+== 8. Satz V, Stichprobe
+q=5: 200 maximale partielle Transversalen, Groessen 11..25, max |I cap T| fuer I nicht in T = 18 <= 18: Satz V bestaetigt
