@@ -1,0 +1,369 @@
+Lemma: Eigenwertformel und Spektralluecke fuer q = 2..60 geprueft, Abweichungen: 0
+    lemma_z_kd/q3_CA33_fix_K16_max_K.txt: q=3 |K|=16 S1: links=384.0 rechts=384
+    lemma_z_kd/q3_CA33_fix_K18_max_K.txt: q=3 |K|=18 S1: links=0.0 rechts=0 | E_1=0 (< 1e-6) E_2=0 (< 1e-6) E_5=0 (< 1e-6)
+    lemma_z_kd/q3_CA33_fix_K9_max_K.txt: q=3 |K|=9 S1: links=972.0 rechts=972
+    lemma_z_kd/q3_Faser33_fix_K16_max_K.txt: q=3 |K|=16 S1: links=384.0 rechts=384
+    lemma_z_kd/q3_Faser33_fix_K18_max_K.txt: q=3 |K|=18 S1: links=0.0 rechts=0 | E_1=0 (< 1e-6) E_2=0 (< 1e-6) E_5=0 (< 1e-6)
+    lemma_z_kd/q3_Faser33_fix_K9_max_K.txt: q=3 |K|=9 S1: links=972.0 rechts=972
+    lemma_z_kd/q3_N33_K10_max_K.txt: q=3 |K|=10 S1: links=960.0 rechts=960
+    lemma_z_kd/q3_N33_K13_max_K.txt: q=3 |K|=13 S1: links=780.0 rechts=780
+    lemma_z_kd/q3_N33_K15_max_K.txt: q=3 |K|=15 S1: links=540.0 rechts=540
+    lemma_z_kd/q3_N33_K17_max_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q3_N34_K10_max_K.txt: q=3 |K|=10 S1: links=960.0 rechts=960
+    lemma_z_kd/q3_N34_K13_max_K.txt: q=3 |K|=13 S1: links=780.0 rechts=780
+    lemma_z_kd/q3_N34_K15_max_K.txt: q=3 |K|=15 S1: links=540.0 rechts=540
+    lemma_z_kd/q3_N34_K17_max_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q3_N35_K10_max_K.txt: q=3 |K|=10 S1: links=960.0 rechts=960
+    lemma_z_kd/q3_N35_K13_max_K.txt: q=3 |K|=13 S1: links=780.0 rechts=780
+    lemma_z_kd/q3_N35_K15_max_K.txt: q=3 |K|=15 S1: links=540.0 rechts=540
+    lemma_z_kd/q3_N35_K17_max_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q3_N36_K10_max_K.txt: q=3 |K|=10 S1: links=960.0 rechts=960
+    lemma_z_kd/q3_N36_K10_min_K.txt: q=3 |K|=16 S1: links=384.0 rechts=384
+    lemma_z_kd/q3_N36_K13_max_K.txt: q=3 |K|=13 S1: links=780.0 rechts=780
+    lemma_z_kd/q3_N36_K13_min_K.txt: q=3 |K|=15 S1: links=540.0 rechts=540
+    lemma_z_kd/q3_N36_K15_max_K.txt: q=3 |K|=15 S1: links=540.0 rechts=540
+    lemma_z_kd/q3_N36_K15_min_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q3_N36_K17_max_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q3_N36_K17_min_K.txt: q=3 |K|=17 S1: links=204.0 rechts=204
+    lemma_z_kd/q4_Faser362_fix_K147_max_K.txt: q=4 |K|=147 S1: links=94668.0 rechts=94668
+    lemma_z_kd/q4_Faser362_fix_K164_max_K.txt: q=4 |K|=164 S1: links=49856.0 rechts=49856
+    lemma_z_kd/q4_Faser362_fix_K82_max_K.txt: q=4 |K|=82 S1: links=159408.0 rechts=159408
+    lemma_z_kd/q4_Faser404_fix_K48_max_K.txt: q=4 |K|=48 S1: links=125952.0 rechts=125952
+    lemma_z_kd/q4_Faser404_fix_K85_max_K.txt: q=4 |K|=85 S1: links=160140.0 rechts=160140
+    lemma_z_kd/q4_Faser404_fix_K95_max_K.txt: q=4 |K|=95 S1: links=159980.0 rechts=159980
+    lemma_z_kd/q4_N362_K120_max_K.txt: q=4 |K|=120 S1: links=142080.0 rechts=142080
+    lemma_z_kd/q4_N362_K140_max_K.txt: q=4 |K|=140 S1: links=109760.0 rechts=109760
+    lemma_z_kd/q4_N362_K164_max_K.txt: q=4 |K|=164 S1: links=49856.0 rechts=49856
+    lemma_z_kd/q4_N362_K164_min_K.txt: q=4 |K|=164 S1: links=49856.0 rechts=49856
+    lemma_z_kd/q5_CA4250_fix_K1025_max_K.txt: q=5 |K|=1025 S1: links=38950000.0 rechts=38950000
+    lemma_z_kd/q5_CA4250_fix_K1139_max_K.txt: q=5 |K|=1139 S1: links=39386620.0 rechts=39386620
+    lemma_z_kd/q5_CA4250_fix_K570_max_K.txt: q=5 |K|=570 S1: links=29440500.0 rechts=29440500
+    lemma_z_fc0/q3_Q4_K.txt: q=3 |K|=18 S1: links=0.0 rechts=0 | E_1=0 (< 1e-6) E_2=0 (< 1e-6) E_5=0 (< 1e-6)
+    lemma_z_fc0/q3_Q5_K.txt: q=3 |K|=13 S1: links=780.0 rechts=780
+    lemma_z_fc0/q3_Q7_K.txt: q=3 |K|=8 S1: links=960.0 rechts=960
+    lemma_z_fc0/q4_Q5_K.txt: q=4 |K|=164 S1: links=49856.0 rechts=49856
+    lemma_z_fc0/q4_Q7_K.txt: q=4 |K|=89 S1: links=160556.0 rechts=160556
+Satz S1: 44 Codes, groesste Abweichung links/rechts < 1e-6 (Gleitkomma-DFT)
+Ueberdeckungsverlust L(S) an vorhandenen Mengen (Satz S2, Nachtrag 250)
+CA(33;3,5,3) s1: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+CA(34;3,5,3) s1: q=3 |S|=34 B=27 d=7 c=d/Q=2.333 | NICHT geradeneinfach (2 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(36;3,5,3) s1: q=3 |S|=36 B=27 d=9 c=d/Q=3 | NICHT geradeneinfach (1 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(40;3,5,3) s1: q=3 |S|=40 B=27 d=13 c=d/Q=4.333 | NICHT geradeneinfach (4 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(35;3,5,3) Dot: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=0 Lambda3=16 L=20 | L/B=0.7407 L/d=2.5000 (|S|-B=d) | 2P2=162 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0250 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 1, davon mit cov>=3 in F: 1 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+CA(45;3,5,3)+ Dot: q=3 |S|=45 B=27 d=18 c=d/Q=6 | geradeneinfach, blockierend
+    H0=3 Lambda3=65 L=156 | L/B=5.7778 L/d=8.6667 (|S|-B=d) | 2P2=408 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.2667 gegen 2(q-1)/c=0.6667 | Flaechen mit m_F>(q+1)/2: 24, davon mit cov>=3 in F: 24 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 1
+CA(45;3,5,3)- Dot: q=3 |S|=45 B=27 d=18 c=d/Q=6 | geradeneinfach, blockierend
+    H0=3 Lambda3=65 L=156 | L/B=5.7778 L/d=8.6667 (|S|-B=d) | 2P2=408 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.2667 gegen 2(q-1)/c=0.6667 | Flaechen mit m_F>(q+1)/2: 24, davon mit cov>=3 in F: 24 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 1
+CA(33) hint: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+CA(328;4,6,4) nachopt: q=4 |S|=328 B=256 d=72 c=d/Q=4.5 | NICHT geradeneinfach (108 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(380;4,6,4) s1: q=4 |S|=380 B=256 d=124 c=d/Q=7.75 | NICHT geradeneinfach (26 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(380;4,6,4) z4: q=4 |S|=380 B=256 d=124 c=d/Q=7.75 | NICHT geradeneinfach (16 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+CA(420;4,6,4) s1: doppelte Zeilen, uebersprungen
+CA(362) hint: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+CA(4250;5,7,5): q=5 |S|=4250 B=3125 d=1125 c=d/Q=9 | geradeneinfach, blockierend
+    H0=0 Lambda3=9750 L=14125 | L/B=4.5200 L/d=12.5556 (|S|-B=d) | 2P2=59250 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=3) | mu=Summe(m-1)^2/Summe(m-1)=1.5079 gegen 2(q-1)/c=0.8889 | Flaechen mit m_F>(q+1)/2: 250, davon mit cov>=3 in F: 250 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 3
+CA(4550;5,7,5) z5tc: q=5 |S|=4550 B=3125 d=1425 c=d/Q=11.4 | NICHT geradeneinfach (250 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+FC0 q3_Q4 K+R_einfach: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=18 K in S: True | eps=U/B=0.3333 | P_KR=60 (J d=60) | S2: g_KK=0, g_SS=20, g_KS=0 (Gleichheit in S1) (Cauchy-Schwarz ok)
+FC0 q3_Q4 K+R_beliebig: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=18 K in S: True | eps=U/B=0.3333 | P_KR=60 (J d=60) | S2: g_KK=0, g_SS=20, g_KS=0 (Gleichheit in S1) (Cauchy-Schwarz ok)
+FC0 q3_Q5 K+R_einfach: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=40 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0769 (Cauchy-Schwarz ok)
+FC0 q3_Q5 K+R_beliebig: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=40 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0769 (Cauchy-Schwarz ok)
+FC0 q3_Q7 K+R_einfach: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=1 Lambda3=17 L=18 | L/B=0.6667 L/d=2.2500 (|S|-B=d) | 2P2=160 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=8 K in S: True | eps=U/B=0.7037 | P_KR=36 (J d=80) | S2: g_KS^2/(g_KK g_SS)=0.0676 (Cauchy-Schwarz ok)
+FC0 q3_Q7 K+R_beliebig: q=3 |S|=34 B=27 d=7 c=d/Q=2.333 | NICHT geradeneinfach (2 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+FC0 q4_Q5 K+R_einfach: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=164 K in S: True | eps=U/B=0.3594 | P_KR=1164 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0007 (Cauchy-Schwarz ok)
+FC0 q4_Q5 K+R_beliebig: q=4 |S|=363 B=256 d=107 c=d/Q=6.688 | NICHT geradeneinfach (11 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+FC0 q4_Q7 K+R_einfach: q=4 |S|=404 B=256 d=148 c=d/Q=9.25 | geradeneinfach, blockierend
+    H0=149 Lambda3=977 L=1546 | L/B=6.0391 L/d=10.4459 (|S|-B=d) | 2P2=5126 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.3090 gegen 2(q-1)/c=0.6486 | Flaechen mit m_F>(q+1)/2: 329, davon mit cov>=3 in F: 329 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=89 K in S: True | eps=U/B=0.6523 | P_KR=1018 (J d=2220) | S2: g_KS^2/(g_KK g_SS)=0.1130 (Cauchy-Schwarz ok)
+FC0 q4_Q7 K+R_beliebig: q=4 |S|=400 B=256 d=144 c=d/Q=9 | NICHT geradeneinfach (62 Paare im Abstand 1), blockierend
+    (nicht im Geltungsbereich von Satz S2; nicht ausgewertet)
+KD q3_CA33_fix_K16_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=16 K in S: True | eps=U/B=0.4074 | P_KR=52 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0250 (Cauchy-Schwarz ok)
+KD q3_CA33_fix_K18_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=18 K in S: True | eps=U/B=0.3333 | P_KR=60 (J d=60) | S2: g_KK=0, g_SS=20, g_KS=0 (Gleichheit in S1) (Cauchy-Schwarz ok)
+KD q3_CA33_fix_K9_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=9 K in S: True | eps=U/B=0.6667 | P_KR=24 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.2000 (Cauchy-Schwarz ok)
+KD q3_Faser33_fix_K16_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=16 K in S: True | eps=U/B=0.4074 | P_KR=52 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0250 (Cauchy-Schwarz ok)
+KD q3_Faser33_fix_K18_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=18 K in S: True | eps=U/B=0.3333 | P_KR=60 (J d=60) | S2: g_KK=0, g_SS=20, g_KS=0 (Gleichheit in S1) (Cauchy-Schwarz ok)
+KD q3_Faser33_fix_K9_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=9 K in S: True | eps=U/B=0.6667 | P_KR=24 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.2000 (Cauchy-Schwarz ok)
+KD q3_N33_K10_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=10 K in S: True | eps=U/B=0.6296 | P_KR=28 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.1600 (Cauchy-Schwarz ok)
+KD q3_N33_K13_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=40 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0769 (Cauchy-Schwarz ok)
+KD q3_N33_K15_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=15 K in S: True | eps=U/B=0.4444 | P_KR=48 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0400 (Cauchy-Schwarz ok)
+KD q3_N33_K17_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=56 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0118 (Cauchy-Schwarz ok)
+KD q3_N34_K10_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=10 K in S: True | eps=U/B=0.6296 | P_KR=28 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.1600 (Cauchy-Schwarz ok)
+KD q3_N34_K13_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=40 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0769 (Cauchy-Schwarz ok)
+KD q3_N34_K15_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=15 K in S: True | eps=U/B=0.4444 | P_KR=48 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0400 (Cauchy-Schwarz ok)
+KD q3_N34_K17_max: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=56 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.0118 (Cauchy-Schwarz ok)
+KD q3_N35_K10_max: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=0 Lambda3=16 L=20 | L/B=0.7407 L/d=2.5000 (|S|-B=d) | 2P2=162 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0250 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 1, davon mit cov>=3 in F: 1 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=10 K in S: True | eps=U/B=0.6296 | P_KR=30 (J d=80) | S2: g_KS^2/(g_KK g_SS)=0.1143 (Cauchy-Schwarz ok)
+KD q3_N35_K13_max: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=0 Lambda3=16 L=20 | L/B=0.7407 L/d=2.5000 (|S|-B=d) | 2P2=162 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0250 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 1, davon mit cov>=3 in F: 1 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=43 (J d=80) | S2: g_KS^2/(g_KK g_SS)=0.0868 (Cauchy-Schwarz ok)
+KD q3_N35_K15_max: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=0 Lambda3=16 L=20 | L/B=0.7407 L/d=2.5000 (|S|-B=d) | 2P2=162 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0250 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 1, davon mit cov>=3 in F: 1 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=15 K in S: True | eps=U/B=0.4444 | P_KR=53 (J d=80) | S2: g_KS^2/(g_KK g_SS)=0.0451 (Cauchy-Schwarz ok)
+KD q3_N35_K17_max: q=3 |S|=35 B=27 d=8 c=d/Q=2.667 | geradeneinfach, blockierend
+    H0=0 Lambda3=16 L=20 | L/B=0.7407 L/d=2.5000 (|S|-B=d) | 2P2=162 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0250 gegen 2(q-1)/c=1.5000 | Flaechen mit m_F>(q+1)/2: 1, davon mit cov>=3 in F: 1 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=66 (J d=80) | S2: g_KS^2/(g_KK g_SS)=0.0281 (Cauchy-Schwarz ok)
+KD q3_N36_K10_max: q=3 |S|=36 B=27 d=9 c=d/Q=3 | geradeneinfach, blockierend
+    H0=2 Lambda3=26 L=35 | L/B=1.2963 L/d=3.8889 (|S|-B=d) | 2P2=188 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0889 gegen 2(q-1)/c=1.3333 | Flaechen mit m_F>(q+1)/2: 4, davon mit cov>=3 in F: 4 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=10 K in S: True | eps=U/B=0.6296 | P_KR=32 (J d=90) | S2: g_KS^2/(g_KK g_SS)=0.0818 (Cauchy-Schwarz ok)
+KD q3_N36_K10_min: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=16 K in S: True | eps=U/B=0.4074 | P_KR=60 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.6250 (Cauchy-Schwarz ok)
+KD q3_N36_K13_max: q=3 |S|=36 B=27 d=9 c=d/Q=3 | geradeneinfach, blockierend
+    H0=1 Lambda3=20 L=27 | L/B=1.0000 L/d=3.0000 (|S|-B=d) | 2P2=180 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=1.3333 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=13 K in S: True | eps=U/B=0.5185 | P_KR=50 (J d=90) | S2: g_KS^2/(g_KK g_SS)=0.0077 (Cauchy-Schwarz ok)
+KD q3_N36_K13_min: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=15 K in S: True | eps=U/B=0.4444 | P_KR=60 (J d=60) | S2: g_KS^2/(g_KK g_SS)=1.0000 (Cauchy-Schwarz ok)
+KD q3_N36_K15_max: q=3 |S|=36 B=27 d=9 c=d/Q=3 | geradeneinfach, blockierend
+    H0=2 Lambda3=22 L=37 | L/B=1.3704 L/d=4.1111 (|S|-B=d) | 2P2=190 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.1111 gegen 2(q-1)/c=1.3333 | Flaechen mit m_F>(q+1)/2: 5, davon mit cov>=3 in F: 5 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=15 K in S: True | eps=U/B=0.4444 | P_KR=57 (J d=90) | S2: g_KS^2/(g_KK g_SS)=0.0196 (Cauchy-Schwarz ok)
+KD q3_N36_K15_min: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=60 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.2941 (Cauchy-Schwarz ok)
+KD q3_N36_K17_max: q=3 |S|=36 B=27 d=9 c=d/Q=3 | geradeneinfach, blockierend
+    H0=2 Lambda3=23 L=35 | L/B=1.2963 L/d=3.8889 (|S|-B=d) | 2P2=188 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=3 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0889 gegen 2(q-1)/c=1.3333 | Flaechen mit m_F>(q+1)/2: 4, davon mit cov>=3 in F: 4 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=70 (J d=90) | S2: g_KS^2/(g_KK g_SS)=0.0241 (Cauchy-Schwarz ok)
+KD q3_N36_K17_min: q=3 |S|=33 B=27 d=6 c=d/Q=2 | geradeneinfach, blockierend
+    H0=0 Lambda3=0 L=0 | L/B=0.0000 L/d=0.0000 (|S|-B=d) | 2P2=120 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=2 ((q+1)/2=2) | mu=Summe(m-1)^2/Summe(m-1)=1.0000 gegen 2(q-1)/c=2.0000 | Flaechen mit m_F>(q+1)/2: 0, davon mit cov>=3 in F: 0 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=17 K in S: True | eps=U/B=0.3704 | P_KR=60 (J d=60) | S2: g_KS^2/(g_KK g_SS)=0.2941 (Cauchy-Schwarz ok)
+KD q4_Faser362_fix_K147_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=147 K in S: True | eps=U/B=0.4258 | P_KR=988 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0273 (Cauchy-Schwarz ok)
+KD q4_Faser362_fix_K164_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=164 K in S: True | eps=U/B=0.3594 | P_KR=1164 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0007 (Cauchy-Schwarz ok)
+KD q4_Faser362_fix_K82_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=82 K in S: True | eps=U/B=0.6797 | P_KR=454 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0738 (Cauchy-Schwarz ok)
+KD q4_Faser404_fix_K48_max: q=4 |S|=404 B=256 d=148 c=d/Q=9.25 | geradeneinfach, blockierend
+    H0=149 Lambda3=977 L=1546 | L/B=6.0391 L/d=10.4459 (|S|-B=d) | 2P2=5126 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.3090 gegen 2(q-1)/c=0.6486 | Flaechen mit m_F>(q+1)/2: 329, davon mit cov>=3 in F: 329 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=48 K in S: True | eps=U/B=0.8125 | P_KR=450 (J d=2220) | S2: g_KS^2/(g_KK g_SS)=0.0021 (Cauchy-Schwarz ok)
+KD q4_Faser404_fix_K85_max: q=4 |S|=404 B=256 d=148 c=d/Q=9.25 | geradeneinfach, blockierend
+    H0=149 Lambda3=977 L=1546 | L/B=6.0391 L/d=10.4459 (|S|-B=d) | 2P2=5126 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.3090 gegen 2(q-1)/c=0.6486 | Flaechen mit m_F>(q+1)/2: 329, davon mit cov>=3 in F: 329 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=85 K in S: True | eps=U/B=0.6680 | P_KR=878 (J d=2220) | S2: g_KS^2/(g_KK g_SS)=0.0351 (Cauchy-Schwarz ok)
+KD q4_Faser404_fix_K95_max: q=4 |S|=404 B=256 d=148 c=d/Q=9.25 | geradeneinfach, blockierend
+    H0=149 Lambda3=977 L=1546 | L/B=6.0391 L/d=10.4459 (|S|-B=d) | 2P2=5126 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.3090 gegen 2(q-1)/c=0.6486 | Flaechen mit m_F>(q+1)/2: 329, davon mit cov>=3 in F: 329 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=95 K in S: True | eps=U/B=0.6289 | P_KR=1074 (J d=2220) | S2: g_KS^2/(g_KK g_SS)=0.1166 (Cauchy-Schwarz ok)
+KD q4_N362_K120_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=120 K in S: True | eps=U/B=0.5312 | P_KR=818 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0072 (Cauchy-Schwarz ok)
+KD q4_N362_K140_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=140 K in S: True | eps=U/B=0.4531 | P_KR=969 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0058 (Cauchy-Schwarz ok)
+KD q4_N362_K164_max: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=164 K in S: True | eps=U/B=0.3594 | P_KR=1164 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0007 (Cauchy-Schwarz ok)
+KD q4_N362_K164_min: q=4 |S|=362 B=256 d=106 c=d/Q=6.625 | geradeneinfach, blockierend
+    H0=17 Lambda3=456 L=556 | L/B=2.1719 L/d=5.2453 (|S|-B=d) | 2P2=3338 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=5/2) | mu=Summe(m-1)^2/Summe(m-1)=1.0994 gegen 2(q-1)/c=0.9057 | Flaechen mit m_F>(q+1)/2: 75, davon mit cov>=3 in F: 75 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 0
+    K: |K|=164 K in S: True | eps=U/B=0.3594 | P_KR=1164 (J d=1590) | S2: g_KS^2/(g_KK g_SS)=0.0007 (Cauchy-Schwarz ok)
+KD q5_CA4250_fix_K1025_max: q=5 |S|=4250 B=3125 d=1125 c=d/Q=9 | geradeneinfach, blockierend
+    H0=0 Lambda3=9750 L=14125 | L/B=4.5200 L/d=12.5556 (|S|-B=d) | 2P2=59250 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=3) | mu=Summe(m-1)^2/Summe(m-1)=1.5079 gegen 2(q-1)/c=0.8889 | Flaechen mit m_F>(q+1)/2: 250, davon mit cov>=3 in F: 250 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 3
+    K: |K|=1025 K in S: True | eps=U/B=0.6720 | P_KR=8120 (J d=23625) | S2: g_KS^2/(g_KK g_SS)=0.0191 (Cauchy-Schwarz ok)
+KD q5_CA4250_fix_K1139_max: q=5 |S|=4250 B=3125 d=1125 c=d/Q=9 | geradeneinfach, blockierend
+    H0=0 Lambda3=9750 L=14125 | L/B=4.5200 L/d=12.5556 (|S|-B=d) | 2P2=59250 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=3) | mu=Summe(m-1)^2/Summe(m-1)=1.5079 gegen 2(q-1)/c=0.8889 | Flaechen mit m_F>(q+1)/2: 250, davon mit cov>=3 in F: 250 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 3
+    K: |K|=1139 K in S: True | eps=U/B=0.6355 | P_KR=11412 (J d=23625) | S2: g_KS^2/(g_KK g_SS)=0.0041 (Cauchy-Schwarz ok)
+KD q5_CA4250_fix_K570_max: q=5 |S|=4250 B=3125 d=1125 c=d/Q=9 | geradeneinfach, blockierend
+    H0=0 Lambda3=9750 L=14125 | L/B=4.5200 L/d=12.5556 (|S|-B=d) | 2P2=59250 | Verlustidentitaet ok | Flaechenform ok | N14 ok | Summe_F (m_F-1) = J d ok
+    max m_F=4 ((q+1)/2=3) | mu=Summe(m-1)^2/Summe(m-1)=1.5079 gegen 2(q-1)/c=0.8889 | Flaechen mit m_F>(q+1)/2: 250, davon mit cov>=3 in F: 250 | lokale Identitaet ok, min Schlupf in Summe(cov-2)_+ >= q(2m-q-1): 3
+    K: |K|=570 K in S: True | eps=U/B=0.8176 | P_KR=3295 (J d=23625) | S2: g_KS^2/(g_KK g_SS)=0.0468 (Cauchy-Schwarz ok)
+Zusammenfassung (nur geradeneinfache blockierende Mengen, gleiche Mengen S einmal gezaehlt):
+    CA(33;3,5,3) s1: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    CA(35;3,5,3) Dot: q=3 d=8 c=2.667 H0=0 Lambda3=16 L=20 L/B=0.7407 L/d=2.5000
+    CA(45;3,5,3)+ Dot: q=3 d=18 c=6 H0=3 Lambda3=65 L=156 L/B=5.7778 L/d=8.6667
+    CA(45;3,5,3)- Dot: q=3 d=18 c=6 H0=3 Lambda3=65 L=156 L/B=5.7778 L/d=8.6667
+    CA(33) hint: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    CA(362) hint: q=4 d=106 c=6.625 H0=17 Lambda3=456 L=556 L/B=2.1719 L/d=5.2453
+    CA(4250;5,7,5): q=5 d=1125 c=9 H0=0 Lambda3=9750 L=14125 L/B=4.5200 L/d=12.5556
+    FC0 q3_Q4 K+R_beliebig: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    FC0 q3_Q5 K+R_einfach: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    FC0 q3_Q7 K+R_einfach: q=3 d=8 c=2.667 H0=1 Lambda3=17 L=18 L/B=0.6667 L/d=2.2500
+    FC0 q4_Q7 K+R_einfach: q=4 d=148 c=9.25 H0=149 Lambda3=977 L=1546 L/B=6.0391 L/d=10.4459
+    KD q3_N33_K17_max: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    KD q3_N34_K17_max: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    KD q3_N35_K10_max: q=3 d=8 c=2.667 H0=0 Lambda3=16 L=20 L/B=0.7407 L/d=2.5000
+    KD q3_N35_K13_max: q=3 d=8 c=2.667 H0=0 Lambda3=16 L=20 L/B=0.7407 L/d=2.5000
+    KD q3_N35_K15_max: q=3 d=8 c=2.667 H0=0 Lambda3=16 L=20 L/B=0.7407 L/d=2.5000
+    KD q3_N35_K17_max: q=3 d=8 c=2.667 H0=0 Lambda3=16 L=20 L/B=0.7407 L/d=2.5000
+    KD q3_N36_K10_max: q=3 d=9 c=3 H0=2 Lambda3=26 L=35 L/B=1.2963 L/d=3.8889
+    KD q3_N36_K13_max: q=3 d=9 c=3 H0=1 Lambda3=20 L=27 L/B=1.0000 L/d=3.0000
+    KD q3_N36_K15_max: q=3 d=9 c=3 H0=2 Lambda3=22 L=37 L/B=1.3704 L/d=4.1111
+    KD q3_N36_K15_min: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    KD q3_N36_K17_max: q=3 d=9 c=3 H0=2 Lambda3=23 L=35 L/B=1.2963 L/d=3.8889
+    KD q3_N36_K17_min: q=3 d=6 c=2 H0=0 Lambda3=0 L=0 L/B=0.0000 L/d=0.0000
+    q=3: 20 verschiedene Mengen, L/B von 0.0000 bis 5.7778, L/d von 0.0000 bis 8.6667, Lambda3>0 in 12, H0>0 in 7
+    q=4: 2 verschiedene Mengen, L/B von 2.1719 bis 6.0391, L/d von 5.2453 bis 10.4459, Lambda3>0 in 2, H0>0 in 2
+    q=5: 1 verschiedene Mengen, L/B von 4.5200 bis 4.5200, L/d von 12.5556 bis 12.5556, Lambda3>0 in 1, H0>0 in 0
+ausgewertete Mengen: 53, Kontrollen fehlgeschlagen: 0 
+Korollar S2b: Satz S2 an den Profilzeilen (exakt)
+Tiefmulde: q=64 C=5 eps=1/10: m=26 L/B=H0/B=0.0017 | A_KS^2(P_KR=0)=13917.0 A_KS^2(P_KR=Jd)=12708.8 A_K*A_S=1283.9 | Faktor 10.8 bzw. 9.9 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.4729 eps_min(P_KR=Jd)=0.4377 (asymptotisch 4/(4+C+2L/B)=0.4443)
+Tiefmulde: q=256 C=5 eps=1/20: m=103 L/B=H0/B=0.5060 | A_KS^2(P_KR=0)=239383.7 A_KS^2(P_KR=Jd)=234459.1 A_K*A_S=15822.7 | Faktor 15.1 bzw. 14.8 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.4068 eps_min(P_KR=Jd)=0.3990 (asymptotisch 4/(4+C+2L/B)=0.3995)
+Tiefmulde: q=1024 C=5 eps=1/100: m=410 L/B=H0/B=0.0000 | A_KS^2(P_KR=0)=4122909.3 A_KS^2(P_KR=Jd)=4102569.9 A_K*A_S=41786.6 | Faktor 98.7 bzw. 98.2 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.4463 eps_min(P_KR=Jd)=0.4441 (asymptotisch 4/(4+C+2L/B)=0.4444)
+Tiefmulde: q=4096 C=5 eps=1/1000: m=1639 L/B=H0/B=0.5004 | A_KS^2(P_KR=0)=67023796.1 A_KS^2(P_KR=Jd)=66941893.1 A_K*A_S=51492.1 | Faktor 1301.6 bzw. 1300.0 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.4004 eps_min(P_KR=Jd)=0.3999 (asymptotisch 4/(4+C+2L/B)=0.4000)
+Tiefmulde: q=4096 C=8 eps=1/100: m=1025 L/B=H0/B=0.0015 | A_KS^2(P_KR=0)=65869812.0 A_KS^2(P_KR=Jd)=65739924.6 A_K*A_S=1264369.1 | Faktor 52.1 bzw. 52.0 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.3339 eps_min(P_KR=Jd)=0.3333 (asymptotisch 4/(4+C+2L/B)=0.3333)
+Tiefmulde: q=4096 C=16 eps=1/100: m=514 L/B=H0/B=4.0083 | A_KS^2(P_KR=0)=65998464.0 A_KS^2(P_KR=Jd)=65738563.7 A_K*A_S=3794650.0 | Faktor 17.4 bzw. 17.3 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.1436 eps_min(P_KR=Jd)=0.1430 (asymptotisch 4/(4+C+2L/B)=0.1428)
+Mulde N240: q=64 C=4 eps=1/10: m=33 L/B=H0/B=2.0645 | A_KS^2(P_KR=0)=13702.2 A_KS^2(P_KR=Jd)=12738.9 A_K*A_S=2104.3 | Faktor 6.5 bzw. 6.1 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.3554 eps_min(P_KR=Jd)=0.3343 (asymptotisch 4/(4+C+2L/B)=0.3298)
+Mulde N240: q=256 C=4 eps=1/20: m=129 L/B=H0/B=2.0157 | A_KS^2(P_KR=0)=238451.4 A_KS^2(P_KR=Jd)=234515.3 A_K*A_S=21166.2 | Faktor 11.3 bzw. 11.1 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.3389 eps_min(P_KR=Jd)=0.3337 (asymptotisch 4/(4+C+2L/B)=0.3325)
+Mulde N240: q=1024 C=4 eps=1/100: m=513 L/B=H0/B=2.0039 | A_KS^2(P_KR=0)=4118885.9 A_KS^2(P_KR=Jd)=4102618.4 A_K*A_S=66956.7 | Faktor 61.5 bzw. 61.3 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.3347 eps_min(P_KR=Jd)=0.3334 (asymptotisch 4/(4+C+2L/B)=0.3331)
+Mulde N240: q=4096 C=8 eps=1/100: m=1025 L/B=H0/B=0.0015 | A_KS^2(P_KR=0)=65869812.0 A_KS^2(P_KR=Jd)=65739924.6 A_K*A_S=1264369.1 | Faktor 52.1 bzw. 52.0 | S2 widerlegt: True / True | eps_min(P_KR=0)=0.3339 eps_min(P_KR=Jd)=0.3333 (asymptotisch 4/(4+C+2L/B)=0.3333)
+Gegenprobe (Neon §6): m -> m + ceil(4/(C eps)) bei cov <= 2, L = H0 waechst um J d * ceil(4/(C eps))
+    q=64 C=5 eps=1/10: m=26+8=34, (V) 2m <= q+1: False, L/B=20.949, S2 erfuellt (P_KR=0): False
+    q=1024 C=5 eps=1/100: m=410+80=490, (V) 2m <= q+1: True, L/B=200.586, S2 erfuellt (P_KR=0): False
+    q=4096 C=16 eps=1/100: m=514+25=539, (V) 2m <= q+1: True, L/B=204.155, S2 erfuellt (P_KR=0): True
+Tiefmuldenzeilen nicht widerlegt: 0
+Satz S3: Zeuge exakt (Brueche, ganzzahlige Krawtchouk-Werte)
+q=2048 C=5 eps=1/20 alpha=3/10 eta=1/20: alle Bedingungen (a)-(c) erfuellt
+    L/B=37.4012 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 37.4000) | S2-Schwelle asymptotisch 35.5000, exakt A_S >= 77.5882 gegen A_S=79.8000 (Faktor 1.0285)
+    gewichteter Defekt 838.60 | (KD) q/(2C)=204.8 | (KD*) q/C=409.6 | F4c (3/2)(q-4)/C=613.2 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (3038); Wuerfel X(q-X): ok (1.394e+11); Wuerfel (q-X)(Y-q) = Summe u k: ok (1.433e+06); Wuerfel X(Y-q) = Summe |K n c| k: ok (2.067e+06); Wuerfel (Y-q)(q^2-Y): ok (7.165e+09); Wuerfel (q-X)(q^2-Y): ok (3.005e+14); Wuerfel X(q^2-Y): ok (5.71e+15); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (2152)
+q=512 C=5 eps=1/20 alpha=3/10 eta=1/20: VERLETZT: PSD w=511, PSD w=514
+    L/B=37.4049 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 37.4000) | S2-Schwelle asymptotisch 35.5000, exakt A_S >= 82.7370 gegen A_S=79.8000 (Faktor 0.9645)
+    gewichteter Defekt 208.84 | (KD) q/(2C)=51.2 | (KD*) q/C=102.4 | F4c (3/2)(q-4)/C=152.4 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (734.1); Wuerfel X(q-X): ok (5.463e+08); Wuerfel (q-X)(Y-q) = Summe u k: ok (8.963e+04); Wuerfel X(Y-q) = Summe |K n c| k: ok (1.301e+05); Wuerfel (Y-q)(q^2-Y): ok (1.123e+08); Wuerfel (q-X)(q^2-Y): ok (2.943e+11); Wuerfel X(q^2-Y): ok (5.593e+12); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (539.4)
+q=1024 C=5 eps=1/50 alpha=3/10 eta=1/20: VERLETZT: PSD w=1023, PSD w=1026
+    L/B=100.4025 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 100.4000) | S2-Schwelle asymptotisch 95.5000, exakt A_S >= 217.5915 gegen A_S=205.8000 (Faktor 0.9458)
+    gewichteter Defekt 388.04 | (KD) q/(2C)=102.4 | (KD*) q/C=204.8 | F4c (3/2)(q-4)/C=306.0 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (1439); Wuerfel X(q-X): ok (3.599e+09); Wuerfel (q-X)(Y-q) = Summe u k: ok (3.321e+05); Wuerfel X(Y-q) = Summe |K n c| k: ok (5.443e+05); Wuerfel (Y-q)(q^2-Y): ok (8.965e+08); Wuerfel (q-X)(q^2-Y): ok (3.76e+12); Wuerfel X(q^2-Y): ok (1.843e+14); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (922.9)
+q=2048 C=5 eps=1/100 alpha=3/10 eta=1/20: VERLETZT: PSD w=2047, PSD w=2050
+    L/B=205.4012 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 205.4000) | S2-Schwelle asymptotisch 195.5000, exakt A_S >= 439.2399 gegen A_S=415.8000 (Faktor 0.9466)
+    gewichteter Defekt 756.68 | (KD) q/(2C)=204.8 | (KD*) q/C=409.6 | F4c (3/2)(q-4)/C=613.2 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (2870); Wuerfel X(q-X): ok (2.906e+10); Wuerfel (q-X)(Y-q) = Summe u k: ok (1.293e+06); Wuerfel X(Y-q) = Summe |K n c| k: ok (2.207e+06); Wuerfel (Y-q)(q^2-Y): ok (7.165e+09); Wuerfel (q-X)(q^2-Y): ok (6.011e+13); Wuerfel X(q^2-Y): ok (5.951e+15); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (1742)
+Neons weitere Kontrolllaeufe (q=512, 1024, 2048) nennen kein eta. Exakte S2-Schwelle fuer eta (A_S >= A_KS^2/A_K) und Lauf mit eta = 1/5:
+    q=512 eps=1/20: eta muss groesser sein als 0.0886
+q=512 C=5 eps=1/20 alpha=3/10 eta=1/5: alle Bedingungen (a)-(c) erfuellt
+    L/B=43.1049 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 43.1000) | S2-Schwelle asymptotisch 35.5000, exakt A_S >= 82.7370 gegen A_S=91.2000 (Faktor 1.1023)
+    gewichteter Defekt 208.84 | (KD) q/(2C)=51.2 | (KD*) q/C=102.4 | F4c (3/2)(q-4)/C=152.4 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (728.4); Wuerfel X(q-X): ok (5.463e+08); Wuerfel (q-X)(Y-q) = Summe u k: ok (8.963e+04); Wuerfel X(Y-q) = Summe |K n c| k: ok (1.301e+05); Wuerfel (Y-q)(q^2-Y): ok (1.123e+08); Wuerfel (q-X)(q^2-Y): ok (2.943e+11); Wuerfel X(q^2-Y): ok (5.593e+12); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (539.4)
+    q=1024 eps=1/50: eta muss groesser sein als 0.1102
+q=1024 C=5 eps=1/50 alpha=3/10 eta=1/5: alle Bedingungen (a)-(c) erfuellt
+    L/B=115.1025 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 115.1000) | S2-Schwelle asymptotisch 95.5000, exakt A_S >= 217.5915 gegen A_S=235.2000 (Faktor 1.0809)
+    gewichteter Defekt 388.04 | (KD) q/(2C)=102.4 | (KD*) q/C=204.8 | F4c (3/2)(q-4)/C=306.0 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (1424); Wuerfel X(q-X): ok (3.599e+09); Wuerfel (q-X)(Y-q) = Summe u k: ok (3.321e+05); Wuerfel X(Y-q) = Summe |K n c| k: ok (5.443e+05); Wuerfel (Y-q)(q^2-Y): ok (8.965e+08); Wuerfel (q-X)(q^2-Y): ok (3.76e+12); Wuerfel X(q^2-Y): ok (1.843e+14); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (922.9)
+    q=2048 eps=1/100: eta muss groesser sein als 0.1092
+q=2048 C=5 eps=1/100 alpha=3/10 eta=1/5: alle Bedingungen (a)-(c) erfuellt
+    L/B=235.1012 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 235.1000) | S2-Schwelle asymptotisch 195.5000, exakt A_S >= 439.2399 gegen A_S=475.2000 (Faktor 1.0819)
+    gewichteter Defekt 756.68 | (KD) q/(2C)=204.8 | (KD*) q/C=409.6 | F4c (3/2)(q-4)/C=613.2 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (2840); Wuerfel X(q-X): ok (2.906e+10); Wuerfel (q-X)(Y-q) = Summe u k: ok (1.293e+06); Wuerfel X(Y-q) = Summe |K n c| k: ok (2.207e+06); Wuerfel (Y-q)(q^2-Y): ok (7.165e+09); Wuerfel (q-X)(q^2-Y): ok (6.011e+13); Wuerfel X(q^2-Y): ok (5.951e+15); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (1742)
+Kleinstes q (Zweierpotenzen) mit erfuelltem Zeugen, C=5, alpha=3/10, eta=1/20:
+    eps=1/10: q=16: PSD w=15 | q=32: PSD w=31 | q=64: PSD w=63 | q=128: PSD w=127 | q=256: PSD w=255 | q=512: ok
+    eps=1/20: q=16: PSD w=15 | q=32: PSD w=31 | q=64: PSD w=63 | q=128: PSD w=127 | q=256: PSD w=255 | q=512: PSD w=511
+Kleines C (Satz S3 verlangt nur C > 0):
+q=1024 C=3/2 eps=1/20 alpha=3/10 eta=1/20: alle Bedingungen (a)-(c) erfuellt
+    L/B=39.1507 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 39.1500) | S2-Schwelle asymptotisch 37.2500, exakt A_S >= 78.9675 gegen A_S=79.8000 (Faktor 1.0105)
+    gewichteter Defekt 1276.41 | (KD) q/(2C)=341.3 | (KD*) q/C=682.7 | F4c (3/2)(q-4)/C=1020.0 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: VERLETZT (-293.4); Wuerfel X(q-X): ok (8.722e+09); Wuerfel (q-X)(Y-q) = Summe u k: ok (3.277e+05); Wuerfel X(Y-q) = Summe |K n c| k: VERLETZT (-6.481e+04); Wuerfel (Y-q)(q^2-Y): ok (2.689e+08); Wuerfel (q-X)(q^2-Y): ok (9.401e+12); Wuerfel X(q^2-Y): ok (1.786e+14); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (897.2)
+q=1024 C=2 eps=1/20 alpha=3/10 eta=1/20: alle Bedingungen (a)-(c) erfuellt
+    L/B=38.9010 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 38.9000) | S2-Schwelle asymptotisch 37.0000, exakt A_S >= 79.0062 gegen A_S=79.8000 (Faktor 1.0100)
+    gewichteter Defekt 970.11 | (KD) q/(2C)=256.0 | (KD*) q/C=512.0 | F4c (3/2)(q-4)/C=765.0 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: VERLETZT (-36.9); Wuerfel X(q-X): ok (8.722e+09); Wuerfel (q-X)(Y-q) = Summe u k: ok (3.321e+05); Wuerfel X(Y-q) = Summe |K n c| k: ok (1.845e+04); Wuerfel (Y-q)(q^2-Y): ok (3.586e+08); Wuerfel (q-X)(q^2-Y): ok (9.401e+12); Wuerfel X(q^2-Y): ok (1.786e+14); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (922.9)
+q=1024 C=5/2 eps=1/20 alpha=3/10 eta=1/20: alle Bedingungen (a)-(c) erfuellt
+    L/B=38.6512 (Neon: (1+eta)2(1-eps)/eps - C/2 + O(C/q) = 38.6500) | S2-Schwelle asymptotisch 36.7500, exakt A_S >= 79.0448 gegen A_S=79.8000 (Faktor 1.0096)
+    gewichteter Defekt 786.32 | (KD) q/(2C)=204.8 | (KD*) q/C=409.6 | F4c (3/2)(q-4)/C=612.0 -> Zeuge liegt ueber F4c: True
+    Zusatz: Flaechen 2P2 <= qJd: ok (219.6); Wuerfel X(q-X): ok (8.722e+09); Wuerfel (q-X)(Y-q) = Summe u k: ok (3.365e+05); Wuerfel X(Y-q) = Summe |K n c| k: ok (1.017e+05); Wuerfel (Y-q)(q^2-Y): ok (4.483e+08); Wuerfel (q-X)(q^2-Y): ok (9.401e+12); Wuerfel X(q^2-Y): ok (1.786e+14); F4: 5 P_KR + (6/q) Summe uk - (q-1)B: ok (948.6)
+Krawtchouk-Schranke |K_i(w)|/K_i(0) <= 34/(q-1)^3 (3 <= i <= q+2, w = q-1..q+2):
+    max (q-1)^3 |K_i(w)|/K_i(0) = 3.9112 bei (q,i,w)=(200, 3, 199); Schranke 34 haelt
+Verletzungen im Lauf mit Neons Parametern (q=2048, eps=1/20, eta=1/20) und in den drei Laeufen mit eta=1/5: 0

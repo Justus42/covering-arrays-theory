@@ -1,0 +1,14 @@
+  Laufzeit q=5: 0.0 s
+  Laufzeit q=7: 0.0 s
+  Laufzeit q=9: 0.1 s
+  Laufzeit q=11: 1.1 s
+  Laufzeit q=13: 11.2 s
+  Laufzeit q=5: 0.6 s
+  Laufzeit q=7: 21.5 s
+  Laufzeit q=9: 3.6 s
+  Laufzeit q=7: 0.1 s
+  Laufzeit q=11: 4.5 s
+  Laufzeit q=13: 53.5 s
+  Laufzeit Hall(9): 2.8 s
+Laufzeit gesamt 99 s
+Wanduhr gesamt: 99202 ms

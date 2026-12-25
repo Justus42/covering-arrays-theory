@@ -3631,3 +3631,39 @@ Lieferung: [`STAERKE5_S2_OPUS.md`](STAERKE5_S2_OPUS.md), `scripts/fernziel/staer
   - **Lemma L** (duales Lokalkriterium, C). Coulter–Matthews-DO der Ordnung 243 gerechnet: Satz W gilt.
   - Ordnung 25 für (S) war nicht erreichbar.
 - **Einordnung:** Die quadratische Seite (Satz W) ist für kleine Ordnungen jetzt vollständig. Offen bleiben Satz W allgemein für nicht desarguessche Halbkörper mit n > p, die nicht Albert und nicht über Folgerung N abgedeckt sind, und (S) für nichtquadratische planare Funktionen ab Ordnung 81 (Coulter–Matthews). Folgerung N und Lemma L gehen in die nächste gebündelte Gegenlese.
+
+## Nachtrag 254 – Gegenlese Opus: (KD) spektral (PR #749), 25.12.2026
+
+Lieferung: [`GEGENLESE_KD_SPEKTRAL_OPUS.md`](GEGENLESE_KD_SPEKTRAL_OPUS.md), `scripts/fernziel/lemma_z_kd_spektral_gegenlese/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` erzeugt `output.txt` identisch (438 s).
+- **Urteil Opus:**
+  - **Hält:** Lemma (M₀ ⪰ 0), Satz S1 mit q = 3-Folgerung, Satz S2 und die Verlustidentität.
+  - **Hält, mit Präzisierungen:** Korollar S2a (das Fehlerglied ist relativ 2/(εq), nicht O(C/q); die Folgerung bleibt richtig). Korollar S2b (alle sechs Tiefmuldenzeilen und alle vier Muldenzeilen sind widerlegt, auch bei P_KR = Jd; die Spalte ε_min ist nicht reproduzierbar, das Urteil berührt das nicht).
+  - **Unbedingter Teil von S2c:** hält, aber nur in der Ordnung ε = O(1/q).
+  - **„(FC₀) unbedingt bei c = 4“: falsch als unbedingt.** Die Voraussetzung m_F ≤ (q+1)/2 erzwingt selbst c ≥ 4 − O(1/q), und die Aussage ist dann nur S2a mit λ = 1. Damit ist mein Einwand aus Nachtrag 250 bestätigt.
+  - **Satz S3:** hält für C > 2 (die Voraussetzung C > 0 ist zu schwach). Der Zeuge erfüllt F4c, er verletzt es nicht (Wortfehler bei Neon). Zwei der vier Kontrollläufe gehen mit η = 1/20 nicht durch, wohl aber mit η = 1/5.
+  - **Lücke:** S3 ist eine Barriere nur für das aufgelistete Relax, nicht für „jede 2-Punkt-Methode“. Symmetrisierte lokale Ungleichungen wie 2P₂ ≤ qJd gehören nicht dazu; an acht davon hält der Zeuge bei C = 5.
+- **Status:** Lemma, S1, S2, S2a, S2b und der unbedingte Teil von S2c → **B** (THEOREMS Nr. 386). S3 → **B** im eingeschränkten Sinn (Nr. 387). Die Reichweite „jede 2-Punkt-Methode“ bleibt C.
+- **Messung L(S)/B** an 53 geradeneinfachen blockierenden Mengen (23 verschiedene, q ≤ 5):
+  - L/B ≤ 6,04 und L ≤ 0,97·q²·(|S| − B).
+  - Der Verlust kommt fast ganz aus Dreifachüberdeckungen (Λ₃), kaum aus Löchern; bei CA(4250;5,7,5) ist H₀ = 0.
+  - Lokale Flächenidentität: Σ_{x∈F∖S}(cov(x) − 2) ≥ q(2m_F − q − 1), exakt bestätigt. Daraus folgt ein zweiter Beweis von (V) bei cov ≤ 2.
+  - Vorbehalt: Alle Mengen liegen bei q ≤ 5 und weit außerhalb des asymptotischen Fensters.
+- **Teil 2:**
+  1. **Vermutung (LV):** L(S) ≤ κ·q²·(|S| − B) für jedes geradeneinfache blockierende S. Wegen q²d = cB ist das L(S) = O(B) im Fenster. Mit S2a folgte (FC₀) und (KD).
+  2. Die Engstelle ist Λ₃ an Flächen mit m_F > (q+1)/2.
+  3. Ein Schritt über S3 hinaus muss e^S_{q−1} beschränken, also die Spektralmasse von S im obersten Würfelgrad.
+- **Einordnung:** Lemma Z hängt nun an (St) und an (LV). Beide sind Aussagen über S allein, ohne K, und beide begrenzen Paare im Abstand 2 in S.
+
+## Nachtrag 255 – Stärke 5 unter Desargues (Opus, PR #750), 25.12.2026
+
+Lieferung: [`STAERKE5_DESARGUES_OPUS.md`](STAERKE5_DESARGUES_OPUS.md), `scripts/fernziel/staerke5_desargues/`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` erzeugt `output.txt` identisch (119 s).
+- **Ergebnis (Belegart C für die Zusammenstellung; alle Bausteine B oder Literatur):**
+  - **Satz D:** In jedem (q+2, q⁵, q−2)_q-Code (q ≥ 5 ungerade) ist **jede** Dreierschnitt-Ebene Π(Z) nicht desarguessch. Beweis in drei Zeilen: Stärke 5 gibt drei Bögen der Form je nicht kollinearem Tripel (Nr. 364), Segre in PG(2,q) erlaubt nur zwei.
+  - **Quantoren:** Die Kette braucht nur eine Lage einer einzigen Ebene Π(Z), nie (E) und nie Vergleiche zwischen Ebenen.
+  - Folgerungen D1 und D2: Ein einziger linearer Dreierschnitt, Zweierschnitt oder Einfachschnitt genügt schon für den Ausschluss.
+- **Wichtig, Gegenrichtung zu meinem Vorschlag:** Der Satz ist **weder neu noch Fortschritt von heute**. Er steht schon als Satz A′ (Nr. 323, C), als „desarguessch nur zwei“ in Nr. 360 §4 (B) und für Primzahlen in Nr. 335 (C). Nach der Literaturwache 335 ist er aus Bruck, Segre, Steinke und Ball rekonstruierbar. Die (R)/(PN)-Kette in PG(2,q) (Nr. 384, 373) ist ein zweiter, längerer Weg zum selben Ausschluss und zeigt zusätzlich, dass dort schon die Schichtenzahl scheitert.
+- **Einordnung:** Für Stärke 5 zählt allein die nicht desarguessche Seite. Unbedingte Ausschlüsse gibt es nur bei q = 5, 7 und 9; sie sind bekannt. Für q = 11 und 13 gibt Satz D genau dann einen Ausschluss, wenn jede Ebene dieser Ordnung desarguessch ist, und das ist offen. Nichts davon wird eingetragen.
