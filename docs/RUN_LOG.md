@@ -285,3 +285,5 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-25 | `LEMMA-Z-ST` | Opus (PR #737); Kurzabnahme Claude (222 s, OK) | (St) offen; Lifts: (St) ⇔ (St₄) in F_q⁴; TQ-ST-KOMPRESSION verworfen | C | [Nachtrag 245](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `STAERKE5-S` | Opus (PR #738); Kurzabnahme Claude (30 s, bytegleich) | (S) offen; Satz O (Untergruppen-Ovale), W_D aus Segre; Satz W gerechnet bis 6859; (S) bis q = 13 | C / B-r | [Nachtrag 246](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `STAERKE5-NACHT-DOT` | Dot (Upload); Kurzabnahme Claude (run.sh 109 s, identisch) | Nukleusformel A = L(N_m); Satz W für n ≤ p und alle Albert-Monome; (S), (PN) offen | C | [Nachtrag 247](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `GEGENLESE-H-240-247` | Gemini 4 Helium (PR #740); Kurzabnahme Claude | fast alles hält; Lücke Satz H Folg. 1 (Faktor δ); hochgestuft Nr. 375–383 | B | [Nachtrag 248](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `STAERKE5-R-PG` | Gemini 4 Neon (PR #741); Stichprobe Claude (q = 5, 7, 11) | (R) in PG(2,q) für alle ungeraden q ≥ 5; Stichprobe passt | C | [Nachtrag 249](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
