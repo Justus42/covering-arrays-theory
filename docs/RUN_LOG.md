@@ -287,3 +287,6 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-25 | `STAERKE5-NACHT-DOT` | Dot (Upload); Kurzabnahme Claude (run.sh 109 s, identisch) | Nukleusformel A = L(N_m); Satz W für n ≤ p und alle Albert-Monome; (S), (PN) offen | C | [Nachtrag 247](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `GEGENLESE-H-240-247` | Gemini 4 Helium (PR #740); Kurzabnahme Claude | fast alles hält; Lücke Satz H Folg. 1 (Faktor δ); hochgestuft Nr. 375–383 | B | [Nachtrag 248](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `STAERKE5-R-PG` | Gemini 4 Neon (PR #741); Stichprobe Claude (q = 5, 7, 11) | (R) in PG(2,q) für alle ungeraden q ≥ 5; Stichprobe passt | C | [Nachtrag 249](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `LEMMA-Z-KD-SPEKTRAL` | Gemini 4 Neon (PR #743); Identitätsprüfung Claude (q = 2, 3) | (KD) bewiesen unter L(S) ≤ λB; Tiefmuldenprofil global getötet; 2-Punkt-Barriere | C | [Nachtrag 250](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `GEGENLESE-R-PG` | Opus (PR #744); Kurzabnahme Claude (output identisch) | Neons (R) in PG(2,q) hält; Nr. 384 | B | [Nachtrag 251](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `STAERKE5-R-HALBKOERPER` | Gemini 4 Neon (PR #745) | (R) am Translationspunkt bedingt (E, H-DO, Satz W); vier Bruchstellen; Testfälle Dickson 81, Albert 125 | C | [Nachtrag 252](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
