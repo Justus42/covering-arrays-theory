@@ -1,0 +1,8 @@
+C3 Einsetzprobe: x^2 planar=True angenommen=True; x^2 mit getauschten Fasern planar=False angenommen=False
+C3 Fall f(e1+e2)=e2: ohne Planarität SAT=True; mit Planarität nicht entschieden (Zeitlimit 1800s) (Variablen 23532, Klauseln 385383)
+C3 Fall f(e1+e2)=3e1: ohne Planarität SAT=True; mit Planarität nicht entschieden (Zeitlimit 1800s) (Variablen 23532, Klauseln 385383)
+C3 Fall f(e1+e2)=4e1: ohne Planarität SAT=True; mit Planarität nicht entschieden (Zeitlimit 1800s) (Variablen 23532, Klauseln 385383)
+C4 q=4 c=2 M>=6 geradeneinfach: SAT, Kontrolle: |S|=18 M=6
+C4 q=4 c=2 M>=7 geradeneinfach: nicht entschieden (Zeitlimit 1800s)
+C5 q=4 c=2 M>=7 geradeneinfach, nur I0={2,3} und Faser (0,0) gesetzt: nicht entschieden (Zeitlimit 1800s)
+C sat: keine Abweichung, nicht alles entschieden [None, None, None]
