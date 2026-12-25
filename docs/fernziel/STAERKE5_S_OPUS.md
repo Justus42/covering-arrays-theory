@@ -161,8 +161,8 @@ $$R(g):=\sum_{b,b'\ne0,\ b+b'\ne0}S_bS_{b'}\overline{S_{b+b'}}=q^2\sum_v m_v(m_v
 | 2401 | Dickson $GF(49)^2$ | nein | 1 | 2401 | gilt | 1 s |
 | 4913 | Albert $x^{18}$ | nein | 1 | 4913 | gilt | 4 s |
 | 6859 | Albert $x^{20}$ | nein | 1 | 6859 | gilt | 7 s |
-| 729 | Albert $x^{10}$ ($k=2$) | nein | 1 | 729 | gilt | ALB_ZEIT |
-| 729 | Ganley-Tafel | nein | 1 | 729 | gilt | GAN_ZEIT |
+| 729 | Albert $x^{10}$ ($k=2$) | nein | 1 | 729 | gilt | 1128 s, $6{,}0\cdot10^{10}$ Knoten |
+| 729 | Ganley-Tafel | nein | 1 | 729 | gilt | 1270 s, $6{,}0\cdot10^{10}$ Knoten |
 | 729 | Cohen–Ganley-Tafel | nein | 1 | 729 | gilt | 1151 s, $6{,}0\cdot10^{10}$ Knoten |
 | 729 | Dickson $GF(27)^2$ | nein | 1 | 729 | gilt | 1019 s, $6{,}0\cdot10^{10}$ Knoten |
 | 3125 | Albert $x^6$ | nein | 1 | 3125 | gilt | F55_ZEIT |
@@ -175,7 +175,15 @@ cd scripts/fernziel/staerke5_s && sha256sum -c SHA256SUMS && ./run_all.sh | diff
 ```
 `run_all.sh` → `output.txt` (etwa 1 min). `lauf_lang.sh` → `lang_output.txt` (die Fälle über 10 min, je Einzelrechnung unter 1 h). Erwartet ist überall „Fehler 0“ und „Satz W: gilt“. `sat_s.py` braucht `pip install python-sat`.
 
-LAUFNOTIZ
+**Laufnotiz.**
+- **Hardware.** Container mit 4 Kernen, `gcc -O2`, PySAT 1.9.dev27 mit CaDiCaL 1.9.5. `run_all.sh` lief dreimal mit Exit 0 (je 30–45 s), die Ausgaben waren bytegleich.
+- **Langläufe.** Die Zeilen der Ordnungen 729 und 3125 stammen aus Einzelläufen der Fälle von `lauf_lang.sh`, mit der eingecheckten Fassung von `wsuche.c` und 4 Threads (Wandzeit 17–22 min je Fall). `lang_output.txt` setzt deren stdout in der Reihenfolge von `lauf_lang.sh` zusammen. `lauf_lang.sh` als Ganzes (etwa 1,5 h) habe ich nicht laufen lassen.
+- **Ganley 729, zweites Verfahren.** Zusätzlich gerechnet in 729 Teilläufen (`TEIL=i/729`, je 1 Thread, je höchstens 8,2 s, zusammen 4372 s): 728 ohne Fund, einer mit dem Fund $M=0$. Die Summe der Knoten (60 050 327 427) ist gleich der des Volllaufs.
+- **Verworfene Läufe.**
+  - Eine frühere Fassung zählte „Knoten je Ebene“ mit einem gemeinsamen Atomzähler und war mit 4 Threads etwa dreimal langsamer. Ganley und Cohen–Ganley 729 brachen damit an der Zeitgrenze von 55 min ab; der Ganley-Lauf lief dabei versehentlich doppelt. Einen Dickson-729-Lauf mit dieser Fassung habe ich nach 1 min abgebrochen. Keiner dieser Läufe ist verwertet.
+  - Ältere Fassungen gaben für Albert 729 (1892 s) und $GF(5^5)$ (1337 s) dasselbe Ergebnis und dieselben Knotenzahlen.
+- **Behobener Fehler.** Ein Feld `jm[16]` war für $p\ge17$ zu klein: Bei $p=17$ wurde über das Feldende geschrieben, $p=19$ stürzte ab. Nach der Korrektur auf `jm[64]` (mit Abbruch bei $p>61$) ist $GF(17^3)$ in `run_all.sh` neu gelaufen, mit gleicher Ausgabe.
+- **SAT.** Je Fall unter 10 s für $q\le13$. Für $q=25$ fand der Löser nach 10 min auch in der Positivkontrolle keine Lösung (§6); dieser Lauf ist nicht in `run_all.sh`.
 
 **Was die Rechnung nicht prüft.**
 - Die Handbeweise (Satz O, W$_D$, K, Lemma Δ, F); Segres Satz und die Isotopie-Fakten (Literatur).
