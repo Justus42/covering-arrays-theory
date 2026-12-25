@@ -1,0 +1,10 @@
+q=4 plan=S0 size=352 d=96 c=6.0000 L=1728 H0=672 Lam3=1056 max_m=3 L_over_B=6.7500 kappa=1.1250 schranke_C=672 kappa_schranke=0.4375
+q=4 plan=Y(k=4) size=355 d=99 c=6.1875 L=1779 H0=669 Lam3=1080 max_m=4 L_over_B=6.9492 kappa=1.1231 schranke_C=669 kappa_schranke=0.4223
+q=4 plan=Y(k=3) size=362 d=106 c=6.6250 L=1936 H0=662 Lam3=1120 max_m=4 L_over_B=7.5625 kappa=1.1415 schranke_C=710 kappa_schranke=0.4186
+q=4 plan=Y(k=2) size=394 d=138 c=8.6250 L=2838 H0=630 Lam3=1290 max_m=4 L_over_B=11.0859 kappa=1.2853 schranke_C=1206 kappa_schranke=0.5462
+q=4 plan=2xY(k=3) size=372 d=116 c=7.2500 L=2178 H0=652 Lam3=1175 max_m=4 L_over_B=8.5078 kappa=1.1735 schranke_C=748 kappa_schranke=0.4030
+q=4 plan=4xY(k=3) size=394 d=138 c=8.6250 L=2838 H0=630 Lam3=1278 max_m=4 L_over_B=11.0859 kappa=1.2853 schranke_C=822 kappa_schranke=0.3723
+q=4 plan=16xY(k=3) size=520 d=264 c=16.5000 L=7416 H0=504 Lam3=1728 max_m=4 L_over_B=28.9688 kappa=1.7557 schranke_C=1272 kappa_schranke=0.3011
+q=4 plan=2xY(k=2) size=436 d=180 c=11.2500 L=4156 H0=588 Lam3=1488 max_m=4 L_over_B=16.2344 kappa=1.4431 schranke_C=1740 kappa_schranke=0.6042
+q=4 plan=4xY(k=2) size=520 d=264 c=16.5000 L=7416 H0=504 Lam3=1776 max_m=4 L_over_B=28.9688 kappa=1.7557 schranke_C=2808 kappa_schranke=0.6648
+q=4 plan=P (voll) size=1024 d=768 c=48.0000 L=30720 H0=0 Lam3=3072 max_m=4 L_over_B=120.0000 kappa=2.5000 schranke_C=0 kappa_schranke=0.0000
