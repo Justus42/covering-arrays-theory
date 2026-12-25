@@ -290,3 +290,4 @@ Datum | Lauf-ID | Ziel | Ergebnis | Belegart | Detaildokument
 2026-12-25 | `LEMMA-Z-KD-SPEKTRAL` | Gemini 4 Neon (PR #743); Identitätsprüfung Claude (q = 2, 3) | (KD) bewiesen unter L(S) ≤ λB; Tiefmuldenprofil global getötet; 2-Punkt-Barriere | C | [Nachtrag 250](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `GEGENLESE-R-PG` | Opus (PR #744); Kurzabnahme Claude (output identisch) | Neons (R) in PG(2,q) hält; Nr. 384 | B | [Nachtrag 251](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
 2026-12-25 | `STAERKE5-R-HALBKOERPER` | Gemini 4 Neon (PR #745) | (R) am Translationspunkt bedingt (E, H-DO, Satz W); vier Bruchstellen; Testfälle Dickson 81, Albert 125 | C | [Nachtrag 252](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)
+2026-12-25 | `STAERKE5-S2` | Opus (PR #747); Kurzabnahme Claude (151 s, bytegleich) | Satz W für alle planaren DO der Ordnung 81 (bis < 243 komplett); (S) für Ordnung 27; Folgerung N | B-r / C | [Nachtrag 253](fernziel/R3_TQ_ABNAHME_2_CLAUDE.md)

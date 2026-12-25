@@ -1,0 +1,23 @@
+-- Teil 0/4 --
+nichtsingulaere symmetrische 4x4 ueber F_3: 37908 von 59049; |O(I)| = 1152
+A2-Kandidaten (Bueschel <I,A2> nichtsingulaer): 15768; Bueschelklassen unter O(I): 15768
+Teilraeume: A3-Stufe 483112, vollstaendig 268736, verschieden 864
+VOLL: Teilraeume mit I (ohne Bueschel-Kanonisierung): 864
+-- Teil 1/4 --
+nichtsingulaere symmetrische 4x4 ueber F_3: 37908 von 59049; |O(I)| = 1152
+A2-Kandidaten (Bueschel <I,A2> nichtsingulaer): 15768; Bueschelklassen unter O(I): 15768
+Teilraeume: A3-Stufe 492120, vollstaendig 273664, verschieden 864
+VOLL: Teilraeume mit I (ohne Bueschel-Kanonisierung): 864
+-- Teil 2/4 --
+nichtsingulaere symmetrische 4x4 ueber F_3: 37908 von 59049; |O(I)| = 1152
+A2-Kandidaten (Bueschel <I,A2> nichtsingulaer): 15768; Bueschelklassen unter O(I): 15768
+Teilraeume: A3-Stufe 479120, vollstaendig 265792, verschieden 864
+VOLL: Teilraeume mit I (ohne Bueschel-Kanonisierung): 864
+-- Teil 3/4 --
+nichtsingulaere symmetrische 4x4 ueber F_3: 37908 von 59049; |O(I)| = 1152
+A2-Kandidaten (Bueschel <I,A2> nichtsingulaer): 15768; Bueschelklassen unter O(I): 15768
+Teilraeume: A3-Stufe 487920, vollstaendig 270080, verschieden 864
+VOLL: Teilraeume mit I (ohne Bueschel-Kanonisierung): 864
+BAHN: Vereinigung der O(I)-Bahnen: 864 verschiedene Teilraeume mit I
+VOLL (Vereinigung der 4 Teile): 864 Teilraeume; BAHN: 864 Teilraeume
+Vergleich: gleich

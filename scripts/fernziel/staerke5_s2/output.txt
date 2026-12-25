@@ -1,0 +1,89 @@
+== A. Satz W fuer alle planaren DO-Funktionen auf F_3^4 (alle kommutativen Praehalbkoerper der Ordnung 81) ==
+nichtsingulaere symmetrische 4x4 ueber F_3: 37908 von 59049; |O(I)| = 1152
+A2-Kandidaten (Bueschel <I,A2> nichtsingulaer): 15768; Bueschelklassen unter O(I): 9
+Teilraeume: A3-Stufe 1334, vollstaendig 720, verschieden 44
+Positivkontrolle (Teilraum 0, alle M(e_0)): 81 Funde (erwartet 81 = |S|)
+Satz W: geprueft 44 Teilraeume, verletzt 0, Fehler 0; Haelfte-Pruefung (20 von 40 Quadrat-Det.) bestanden: 44
+Invarianten (|I_l|, |I_r|) -> Zahl der Teilraeume: (3^1,3^2):36 (3^4,3^4):8
+-- A'. Vereinigung der O(I)-Bahnen (Vergleich mit lauf_lang.sh) --
+BAHN: Vereinigung der O(I)-Bahnen: 864 verschiedene Teilraeume mit I
+== B. Alle bent-Funktionen F_p^n -> F_p, kleine Kontrollen ==
+bent p=3 n=2: normierte bent-Funktionen 18 (Walsh-Pruefung Fehler 0); nach Grad: Grad 2: 18
+bent p=5 n=1: normierte bent-Funktionen 4 (Walsh-Pruefung Fehler 0); nach Grad: Grad 2: 4
+bent p=7 n=1: normierte bent-Funktionen 6 (Walsh-Pruefung Fehler 0); nach Grad: Grad 2: 6
+== C. Alle planaren Funktionen bis auf affine Aequivalenz und (S): q = 9, 27 ==
+q = 9: normierte bent-Funktionen |B| = 18, Walsh-Fehler 0; Grade: 2:18
+|GL(2,3)| = 48; Bahnen von AGL x F_p^* auf B: 2
+  Vertreter 0: Grad 2, Bahnlaenge 12, |P| = 6, Teilraeume mit diesem ersten Element 6
+  Vertreter 1: Grad 2, Bahnlaenge 6, |P| = 12, Teilraeume mit diesem ersten Element 12
+Teilraeume (planare f, je mit einem Bahnvertreter als erster Komponente, mit Wiederholungen): 18, davon alle Basiskomponenten quadratisch: 18
+(S): additive M mit f + M hoechstens 2-zu-1: 162, davon punktsymmetrisch 162, nicht punktsymmetrisch 0; Planaritaetsfehler 0
+q = 27: normierte bent-Funktionen |B| = 155844, Walsh-Fehler 0; Grade: 2:468 3:3744 4:151632
+|GL(3,3)| = 11232; Bahnen von AGL x F_p^* auf B: 6
+  Vertreter 0: Grad 2, Bahnlaenge 468, |P| = 624, Teilraeume mit diesem ersten Element 3456
+  Vertreter 1: Grad 4, Bahnlaenge 16848, |P| = 108, Teilraeume mit diesem ersten Element 0
+  Vertreter 2: Grad 3, Bahnlaenge 3744, |P| = 156, Teilraeume mit diesem ersten Element 0
+  Vertreter 3: Grad 4, Bahnlaenge 101088, |P| = 0, Teilraeume mit diesem ersten Element 0
+  Vertreter 4: Grad 4, Bahnlaenge 16848, |P| = 0, Teilraeume mit diesem ersten Element 0
+  Vertreter 5: Grad 4, Bahnlaenge 16848, |P| = 0, Teilraeume mit diesem ersten Element 0
+Teilraeume (planare f, je mit einem Bahnvertreter als erster Komponente, mit Wiederholungen): 3456, davon alle Basiskomponenten quadratisch: 3456
+(S): additive M mit f + M hoechstens 2-zu-1: 93312, davon punktsymmetrisch 93312, nicht punktsymmetrisch 0; Planaritaetsfehler 0
+== D. (S)-Gegenbeispielsuche Punkt fuer Punkt (ssuche), q <= 13, mit Kontrollen ==
+ssuche p=3 n=2 : Paar {1,3}: Loesungen 0
+  Loesung: 0 1 1 2 3 6 2 6 3
+ssuche p=3 n=2 KONTROLLE: Paar {1,2}: Loesungen 1 (Kontrolle bestanden)
+ssuche p=5 n=1 : Paar {1,2}: Loesungen 0
+ssuche p=5 n=1 : Paar {1,3}: Loesungen 0
+  Loesung: 0 1 4 4 1
+ssuche p=5 n=1 KONTROLLE: Paar {1,4}: Loesungen 1 (Kontrolle bestanden)
+ssuche p=7 n=1 : Paar {1,2}: Loesungen 0
+ssuche p=7 n=1 : Paar {1,3}: Loesungen 0
+ssuche p=7 n=1 : Paar {1,4}: Loesungen 0
+ssuche p=7 n=1 : Paar {1,5}: Loesungen 0
+  Loesung: 0 1 4 2 2 4 1
+ssuche p=7 n=1 KONTROLLE: Paar {1,6}: Loesungen 1 (Kontrolle bestanden)
+ssuche p=11 n=1 : Paar {1,2}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,3}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,4}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,5}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,6}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,7}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,8}: Loesungen 0
+ssuche p=11 n=1 : Paar {1,9}: Loesungen 0
+  Loesung: 0 1 4 9 5 3 3 5 9 4 1
+ssuche p=11 n=1 KONTROLLE: Paar {1,10}: Loesungen 1 (Kontrolle bestanden)
+ssuche p=13 n=1 : Paar {1,2}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,3}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,4}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,5}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,6}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,7}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,8}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,9}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,10}: Loesungen 0
+ssuche p=13 n=1 : Paar {1,11}: Loesungen 0
+  Loesung: 0 1 4 9 3 12 10 10 12 3 9 4 1
+ssuche p=13 n=1 KONTROLLE: Paar {1,12}: Loesungen 1 (Kontrolle bestanden)
+== E. Coulter-Matthews-DO x^10 + s x^6 - x^2 ueber GF(3^5): Satz W und Idealisatoren ==
+tafel cm_1.txt: q = 243, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 243; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+tafel cm_1.txt: q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+tafel cm_-1.txt: q = 243, kommutativ 1, biadditiv 1, planar 1
+  Funde mit M(e_0) = 0: 1, davon M = 0: ja; |C(Q)| = 243; Satz W: gilt
+  Nachpruefung: Funde einzeln 2-zu-1, Q 2-zu-1, 20 Stichproben B(.,c) 2-zu-1: ok
+  Fehler 0
+tafel cm_-1.txt: q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+-- Vergleich: Albert x^4, x^10 ueber GF(3^5) --
+koerper GF(3^5), x*y = x^(3^1) y + x y^(3^1): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+koerper GF(3^5), x*y = x^(3^2) y + x y^(3^2): q = 243, kommutativ 1, biadditiv 1, planar 1
+  Idealisatoren der Spreizmenge: |I_l| = 3^1, |I_r| = 3^1
+== F. Lemma L (duales Lokalkriterium) an Beispielen ==
+Albert x^4 ueber GF(27): 327 M geprueft, davon 2-zu-1 29, Abweichungen Lemma L 0
+Koerper x^2 ueber GF(25): 225 M geprueft, davon 2-zu-1 30, Abweichungen Lemma L 0
+Dickson GF(9)^2: 201 M geprueft, davon 2-zu-1 81, Abweichungen Lemma L 0
+Fehler 0
