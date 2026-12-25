@@ -1,0 +1,5 @@
+Start hull_q4_S0.txt Zuege=300000 Seed=1 angenommen=0: bestes q=4 size=352 d=96 c=6.0000 geradeneinfach=True blocking=True L=1728 H0=672 Lam3=1056 max_m=3 heavy_faces=720 L_over_B=6.7500 kappa=1.1250
+Start q4_N362_S.txt Zuege=300000 Seed=1 angenommen=739: bestes q=4 size=362 d=106 c=6.6250 geradeneinfach=True blocking=True L=558 H0=17 Lam3=456 max_m=4 heavy_faces=76 L_over_B=2.1797 kappa=0.3290
+Start fill_q4_Yk3.txt Zuege=300000 Seed=1 angenommen=4315: bestes q=4 size=362 d=106 c=6.6250 geradeneinfach=True blocking=True L=1958 H0=662 Lam3=1118 max_m=4 heavy_faces=722 L_over_B=7.6484 kappa=1.1545
+Start fill_q4_Yk2.txt Zuege=300000 Seed=1 angenommen=15178: bestes q=4 size=394 d=138 c=8.6250 geradeneinfach=True blocking=True L=2838 H0=630 Lam3=1290 max_m=4 heavy_faces=798 L_over_B=11.0859 kappa=1.2853
+Start fill_q4_2xYk2.txt Zuege=300000 Seed=1 angenommen=27276: bestes q=4 size=436 d=180 c=11.2500 geradeneinfach=True blocking=True L=4156 H0=588 Lam3=1488 max_m=4 heavy_faces=980 L_over_B=16.2344 kappa=1.4431

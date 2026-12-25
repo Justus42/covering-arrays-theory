@@ -1,0 +1,13 @@
+q=7 plan=S0 size=1226911 d=403368 c=24.0000 L=18252402 H0=6151362 Lam3=8773254 max_m=4 L_over_B=22.1633 kappa=0.9235 schranke_C=4537890 kappa_schranke=0.2296
+q=7 plan=Y(k=7) size=1226916 d=403373 c=24.0003 L=18252641 H0=6151349 Lam3=8773367 max_m=7 L_over_B=22.1636 kappa=0.9235 schranke_C=4537885 kappa_schranke=0.2296
+q=7 plan=Y(k=6) size=1226949 d=403406 c=24.0023 L=18254542 H0=6151233 Lam3=8774029 max_m=7 L_over_B=22.1659 kappa=0.9235 schranke_C=4538146 kappa_schranke=0.2296
+q=7 plan=Y(k=5) size=1227181 d=403638 c=24.0161 L=18271212 H0=6150516 Lam3=8778078 max_m=7 L_over_B=22.1861 kappa=0.9238 schranke_C=4543794 kappa_schranke=0.2297
+q=7 plan=Y(k=4) size=1228801 d=405258 c=24.1125 L=18419520 H0=6146112 Lam3=8802150 max_m=7 L_over_B=22.3662 kappa=0.9276 schranke_C=4622436 kappa_schranke=0.2328
+q=7 plan=Y(k=3) size=1240141 d=416598 c=24.7872 L=19730634 H0=6119316 Lam3=8944068 max_m=7 L_over_B=23.9582 kappa=0.9666 schranke_C=5533080 kappa_schranke=0.2711
+q=7 plan=Y(k=2) size=1319521 d=495978 c=29.5102 L=31193106 H0=5959968 Lam3=9752862 max_m=7 L_over_B=37.8767 kappa=1.2835 schranke_C=15033690 kappa_schranke=0.6186
+q=7 plan=2xY(k=3) size=1253371 d=429828 c=25.5743 L=21331170 H0=6088838 Lam3=9103906 max_m=7 L_over_B=25.9017 kappa=1.0128 schranke_C=6528270 kappa_schranke=0.3100
+q=7 plan=7xY(k=3) size=1319521 d=495978 c=29.5102 L=31168410 H0=5959968 Lam3=9738456 max_m=7 L_over_B=37.8467 kappa=1.2825 schranke_C=11504220 kappa_schranke=0.4734
+q=7 plan=49xY(k=3) size=1875181 d=1051638 c=62.5714 L=129855684 H0=5042100 Lam3=13973820 max_m=7 L_over_B=157.6793 kappa=2.5200 schranke_C=53302200 kappa_schranke=1.0344
+q=7 plan=2xY(k=2) size=1412131 d=588588 c=35.0204 L=45138800 H0=5779550 Lam3=10658382 max_m=7 L_over_B=54.8105 kappa=1.5651 schranke_C=25529490 kappa_schranke=0.8852
+q=7 plan=7xY(k=2) size=1875181 d=1051638 c=62.5714 L=129942120 H0=5042100 Lam3=14074662 max_m=7 L_over_B=157.7843 kappa=2.5217 schranke_C=78008490 kappa_schranke=1.5138
+q=7 plan=P (voll) size=5764801 d=4941258 c=294.0000 L=968486568 H0=0 Lam3=34588806 max_m=7 L_over_B=1176.0000 kappa=4.0000 schranke_C=0 kappa_schranke=0.0000
