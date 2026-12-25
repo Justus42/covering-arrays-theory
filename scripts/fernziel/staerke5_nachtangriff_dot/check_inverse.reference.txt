@@ -1,0 +1,1 @@
+F27 inverse and raw phase: all 27 shifts, 26 scalings, 27 scalar evaluations, OK

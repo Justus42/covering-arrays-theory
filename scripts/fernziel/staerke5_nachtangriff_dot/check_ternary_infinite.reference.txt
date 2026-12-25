@@ -1,0 +1,11 @@
+first stage: 3997 carry/matching templates; 47 projected forms
+r,k 0 (0, 1) initial [(0, -1), (0, 0), (0, 2)] rounds 2 rest []
+r,k 0 (2, -1) initial [(-2, 1), (0, 0), (4, -2)] rounds 2 rest []
+r,k 0 (1, -1) initial [(0, 0), (2, -1)] rounds 2 rest []
+r,k 0 (1, 1) initial [(0, 0), (1, 0)] rounds 2 rest []
+r,k 1 (0, 1) initial [(0, -1), (0, 0), (0, 2)] rounds 2 rest []
+r,k 1 (2, 0) initial [(-2, 0), (0, 0), (4, 0)] rounds 2 rest []
+r,k 1 (1, 0) initial [(-1, 0), (0, -1), (0, 0)] rounds 3 rest []
+r,k 1 (1, 1) initial [(0, 0), (1, 0), (2, 2)] rounds 3 rest []
+exception dimensions n>=8: [8]
+maximum exception: 8

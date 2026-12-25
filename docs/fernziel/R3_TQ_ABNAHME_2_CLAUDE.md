@@ -3502,3 +3502,40 @@ Lieferung: [`STAERKE5_DO_PARABELN_OPUS.md`](STAERKE5_DO_PARABELN_OPUS.md), `scri
   - **Satz C:** |C_sym(f)| ∈ {0, |A(f)|}; eine nichtquadratische Parabel bräuchte mindestens q − q/p Gegenbeispiele zu (S).
   - **Rechnung, vollständig:** C(f) = C_sym(f) für alle CCZ-Klassen planarer Funktionen der Ordnung 81 (3) und 243 (8) und für Coulter–Matthews x¹²² über GF(729) (|C| = 1); alle planaren f mit q ≤ 9 sind DO, (S) gilt.
 - **Einordnung:** Stärke 5 am Translationspunkt hängt jetzt an einer einzigen, sauber formulierten Aussage über planare Funktionen, (S). Literaturbezug: Kölsch–Polujan 2024 (Nachtrag 242) zeigen die Umkehrung „gerade planare Funktion ⇒ 2-zu-1“; (S) wäre die Gegenrichtung bis auf Verschiebung.
+
+## Nachtrag 245 – Lemma Z, Schichtaussage (St) (Opus, PR #737), 25.12.2026
+
+Lieferung: [`LEMMA_Z_ST_OPUS.md`](LEMMA_Z_ST_OPUS.md), `scripts/fernziel/lemma_z_st/`, Zeile `TQ-ST-KOMPRESSION` (verworfen) in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` meldet „OK: output.txt reproduziert“ (222 s; OR-Tools und networkx mussten nachinstalliert werden).
+- **Ergebnis (Belegart C):** (St) offen, kein Gegenbeispiel.
+  - **Satz L:** Lifts S = Λ⁻¹(W), W ⊆ F_q⁴, |W| = q² + δ, treffen das Fenster c = δQ/q² genau; für sie ist (St) gleichwertig zu (St₄): M_W = o(q²) für jedes feste δ.
+  - **Satz H:** Korrekturmultisets heben sich; an der Normkurve ist die Schwelle aus Nr. 307 Satz 4c von selbst erreicht. Ein Widerspruch kann nur aus der Reinheit kommen: (PH₄).
+  - Lemma T: T(u) ≤ q(q−1)/6. **Satz K/F:** Die Kompression auf F_q⁴ führt nicht zum Ziel (gebrochene Fassung falsch) → `TQ-ST-KOMPRESSION` verworfen.
+  - Rechnungen: q = 4, c = 1: M = 1; q = 4, c = 2: Zeuge mit M = 6; F₅⁴: M_W = 1, 2, 5, 5 für δ = 1…4; reine W-Phantome gibt es nicht bei q = 5 (δ = 2, 3) und q = 7 (δ = 2, 3, 4) für die geprüften P.
+- **Einordnung:** Für Lifts ist (St) auf eine Aussage über Mengen in F_q⁴ zurückgeführt, (St₄) bzw. (PH₄). Das ist die erste konkrete Kleinform von (St).
+
+## Nachtrag 246 – Stärke 5, Vermutung (S) (Opus, PR #738), 25.12.2026
+
+Lieferung: [`STAERKE5_S_OPUS.md`](STAERKE5_S_OPUS.md), `scripts/fernziel/staerke5_s/` (dazu `lauf_lang.sh`); Zeile STAERKE5 in `docs/ANSAETZE.md` ergänzt. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` bytegleich (30 s). Langläufe nicht wiederholt.
+- **Ergebnis:** (S) nicht entschieden, kein Gegenbeispiel. Handbeweise C.
+  - **Satz O:** f − M (M additiv) ist genau dann höchstens 2-zu-1, wenn Graph(M) ∪ {(∞)} ein Oval von Π_f ist. (S) und Satz W sind damit Segre-Fragen für Untergruppen-Ovale.
+  - **Satz W_D (aus Segre):** Ist der Halbkörper isotop zu GF(q), gilt C(Q) = S. Daraus Satz W für alle planaren DO auf GF(p)², für Q ≅ x² in jeder Ordnung, und (S) für die EA-Klasse von x².
+  - **Satz K:** Die Kerne ker(−2M − L_z) zerlegen W; für M ∉ S keine Spreizung; für n = 2 Satz W ohne Segre.
+  - **Rechnung, vollständig:** Satz W für Albert 27 … 6859, Dickson 81, 625, 729, 2401, Ganley- und Cohen–Ganley-Tafel 729. SAT: (S) für alle planaren Funktionen mit q ≤ 13.
+- **Offen laut Opus:** Satz W für nicht desarguessche Halbkörper allgemein, kleinster Fall x^(p+1) über GF(p³); (S) für q = 25, 27.
+
+## Nachtrag 247 – MDS-Nachtangriff: Satz W, Nukleusformel (Dot, Upload), 25.12.2026
+
+Lieferung (Upload): [`STAERKE5_NACHTANGRIFF_DOT.md`](STAERKE5_NACHTANGRIFF_DOT.md) (acht Bausteine); Prüfer-ZIP unverändert unter `scripts/fernziel/staerke5_nachtangriff_dot/` (`SHA256SUMS` von mir ergänzt). Lesestand a66329b (nach #736), also ohne Kenntnis von #737/#738. Kurzabnahme.
+
+- **Reproduziert:** `sh run.sh` 109 s, zehn Prüfer, Ausgabe identisch mit Dots `full-run-06.txt`.
+- **Ergebnis (Dot, OpenAI; Belegart C, nicht gegengelesen):**
+  - **Nukleusformel A = L(N_m):** beweist Opus' Vermutung aus Nachtrag 241; die Zahl der symmetrischen Vertreter ist |N_m| − 1. In nicht desarguesschen Translationsebenen höchstens p^{n/ℓ} − 1 (ℓ kleinster Primteiler von n), bei ungeradem n höchstens q^{1/3} − 1.
+  - q − 1 Netze nur aus symmetrischen Vertretern erzwingen Desargues (geometrischer Übergang nach Fable).
+  - **Satz W** für alle planaren homogenen Quadraten mit Dimension n ≤ p; für K-quadratische Struktur mit relativer Dimension ≤ p; für **alle planaren Albert-Monome x^(p^k+1)** in jeder Dimension und Charakteristik (bei p = 3 mit dimensionsunabhängigem Übertragszertifikat).
+  - Rang eins im W-Rest unmöglich; gemeinsame lineare Einzelpunktabbildung in additiven Familien; Rang-eins-Zusatz auch für nichtquadratische gerade planare Funktionen ausgeschlossen (p = 3 ganz, p = 5, 7 unter schwacher Regularität).
+  - Ausdrücklich **nicht** entschieden: W für beliebiges DO-Q, (S), (R), (PN), Stärke 5 allgemein.
+- **Einordnung:** Dot und Opus ergänzen sich ohne Absprache. Opus' kleinster offener Fall (x^(p+1) über GF(p³), Nachtrag 246) ist ein Albert-Monom, für das Dot Satz W herleitet. Satz W ist damit (vorbehaltlich Gegenlese) bekannt für: desarguessch (Opus), n ≤ p und Albert-Monome (Dot), dazu alle gerechneten Tafeln. Offen bleiben W für allgemeine nicht desarguessche Halbkörper hoher Dimension und die nichtquadratischen Parabeln. Gegenlese: Dot nach Opus/Gemini, Opus nach Gemini.
