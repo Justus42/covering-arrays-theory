@@ -9,7 +9,7 @@ import itertools
 from pysat.card import CardEnc, EncType
 from pysat.formula import IDPool
 from pysat.solvers import Solver
-import networkx as nx
+from functools import lru_cache
 
 q, c, n, Q = 4, 2, 4, 16
 WORDS = list(itertools.product(range(q), repeat=n))
@@ -83,8 +83,7 @@ def solve_indep(case, mt=7):
         if r is True:
             mdl = set(v for v in s.get_model() if v > 0)
             S = [WORDS[i] for i in range(NW) if X(i) in mdl]
-            Gr = nx.Graph()
-            Gr.add_nodes_from(range(len(S)))
+            adj = [0] * len(S)
             for I in PAIRS:
                 fb = {}
                 for k, x in enumerate(S):
@@ -92,8 +91,26 @@ def solve_indep(case, mt=7):
                 assert len(fb) == Q
                 for l in fb.values():
                     for a, b in itertools.combinations(l, 2):
-                        Gr.add_edge(a, b)
-            Mx = len(nx.max_weight_matching(Gr, maxcardinality=True))
+                        adj[a] |= 1 << b
+                        adj[b] |= 1 << a
+            adj_t = tuple(adj)
+            @lru_cache(maxsize=None)
+            def dp(mask):
+                if mask == 0:
+                    return 0
+                lsb = mask & -mask
+                v = lsb.bit_length() - 1
+                rest = mask ^ lsb
+                best = dp(rest)
+                cand = adj_t[v] & rest
+                while cand:
+                    nb = cand & -cand
+                    cand ^= nb
+                    val = 1 + dp(rest ^ nb)
+                    if val > best:
+                        best = val
+                return best
+            Mx = dp((1 << len(S)) - 1)
             print(f"[INDEP xor_even] q=4 c=2 M>={mt} case={case}: SAT M={Mx} [{dt:.2f}s]", flush=True)
         else:
             print(f"[INDEP xor_even] q=4 c=2 M>={mt} case={case}: UNSAT [{dt:.2f}s]", flush=True)
