@@ -3857,3 +3857,53 @@ Lieferung: [`HELIUM_REPARATUR_ORDNUNG9.md`](HELIUM_REPARATUR_ORDNUNG9.md), Ände
   - (R) selbst gilt in Hall(9) trotzdem (Nr. 374), weil die gemischten lokalen Büschel nicht fortsetzbar sind.
   - Für (R) jenseits von PG braucht es also ein globales Argument (Fortsetzbarkeit), nicht nur ein lokales.
 - **Status:** THEOREMS Nr. 397 (B-r).
+
+## Nachtrag 267 – Lemma Z, (St_{1/q}) bei kleinem Überschuss (Opus, PR #767), 25.12.2026
+
+Lieferung: [`LEMMA_Z_ST1Q_KLEIN_OPUS.md`](LEMMA_Z_ST1Q_KLEIN_OPUS.md), `scripts/fernziel/lemma_z_st1q_klein/` (mit Zeugen). Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` meldet „OK: output.txt reproduziert“ (191 s).
+- **Ergebnis (Handbeweise C, Rechnung B-r bzw. ohne DRAT):**
+  - **Satz S′ (Satz S volldimensional):** Für jede blockierende Schicht T ⊆ [q]^q mit c_T ≤ q − 3 und jedes exakte OA C₀ gilt C₀ ⊆ T oder |C₀ ∖ T| > (q−4)(q+1)/2 − c_T. Das Fehlerglied ist besser als verlangt, die Schwelle q − 3 ist scharf (Achsenstern), und Geradeneinfachheit wird nicht gebraucht.
+  - Die Rolle der „drei unabhängigen Vektoren“ aus Nr. 392 übernimmt die Schnittregel der Koordinatenflächen; sie gilt in [q]^q ohne Voraussetzung. Bemerkung 2.5: Dieselbe Zählung könnte die Lücke von Nr. 392 bis δ ≤ q − 3 schließen (ungeprüft).
+  - **Satz N′:** (St_{1/q}) für c_T ≤ q − 3, q > 7(C−2) folgt aus **(F_q)**: Es gibt keine fernen geradeneinfachen Schichten mit c_T ≤ q − 3.
+  - **Satz F:** (F_q) für festes c folgt aus **(Lin_q)**: Jedes exakte OA(q³; 3, 5, q) ist gruppenaffin. Für Primzahlen q ist (Lin_q) eine reine, klar benannte MDS-Aussage über Länge 5. Für q = p² ist (Lin_q) falsch (C*, Nr. 305 §7.2), dort bleibt eine Kohärenzfrage.
+  - **Rechnung:**
+    - Reine 1-Phantome in 4 Spalten gibt es bei q = 7 und 8 (Zeugen ohne Löser geprüft), nicht bei q = 4 und 5. Bei q = 9 gibt es sie nach Nr. 288.
+    - In 5 Spalten sind q = 7, 8 und die Fortsetzung des q = 9-Phantoms offen.
+    - Fensterstörungen um lineare und um nicht gruppenaffine OAs (q = 7, 8, 9): alle UNSAT, ohne DRAT.
+    - Kein Kandidat für eine ferne Schicht mit kleinem c_T in [q]^q.
+- **Einordnung:**
+  - Der kleine Überschuss von (St_{1/q}) hängt jetzt an zwei Fragen: (F_q), und dahinter für Primzahlen an (Lin_q).
+  - (Lin_q) ist möglicherweise schon in der Literatur beantwortet, denn MDS-Codes kurzer Länge über kleinen Alphabeten sind klassifiziert worden. Das ist ein Fall für eine Literaturwache.
+  - Status THEOREMS Nr. 399 (Phantomzeugen q = 7, 8, B-r); Satz S′ bleibt C bis zur Gegenlese.
+
+## Nachtrag 268 – Helium: großes M bei großem L¹-Abstand (PR #768), 25.12.2026
+
+Lieferung: [`HELIUM_M_L1.md`](HELIUM_M_L1.md), `scripts/fernziel/helium_m_l1/` (52 Zeugen). Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` (24 s; Klassifikation, unabhängiger Python-Gegenlauf, alle Zeugen) bis auf Arbeitspfade identisch mit `output.txt`. Die Suchläufe (`RUN_SEARCH=1`, ~5 min) habe ich nicht wiederholt; die Zeugen sind unabhängig davon geprüft.
+- **Ergebnis (B-r):**
+  - Exakte OA(16; 2, 4, 4) und OA(125; 3, 5, 5) bilden je **eine** Isotopieklasse (6 912 bzw. 298 598 400 markierte OAs); der L¹-Abstand ist damit exakt berechenbar.
+  - **Es gibt Schichten mit großem L¹-Abstand und großem M:**
+    - q = 4: M/c_T = 2,5 bei c_T = 4, D = 18;
+    - q = 5: M/c_T = 2,6 bei c_T = 15, D = 67;
+    - größter Abstand: D = 80 bei c_T = 20 mit M/c_T = 2,45.
+    - Die Zeugen liegen fast genau an der Schranke M ≤ (c_T + D)/2.
+  - Das liegt über den Familien aus Nr. 396 (M ≤ 2c_T).
+- **Einordnung:**
+  - (St_{1/q}) ist asymptotisch formuliert (M < q·c_T/(7(C−2)) ab q₀(C)), also ist das kein Gegenbeispiel.
+  - **Aber:** Es zeigt, dass ferne Schichten mit M ≈ 2,5·c_T bei kleinem q die Regel sind. Entscheidend ist, ob M/c_T mit q wächst (von 2,5 auf 2,6 ist kein Trend). Der nächste nötige Datenpunkt ist q = 7.
+  - Für q = 5 ist das Bezugs-OA eindeutig (linear). Das passt zu (Lin_5) aus Nachtrag 267.
+- **Status:** THEOREMS Nr. 398 (B-r).
+
+## Nachtrag 269 – Stärke 5, (R) in Hall-Ebenen (Neon, PR #769), 25.12.2026
+
+Lieferung: [`STAERKE5_R_HALL_NEON.md`](STAERKE5_R_HALL_NEON.md), `scripts/fernziel/staerke5_r_hall_neon/`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` (7 s), `output.txt` bis auf die Laufzeitzeile identisch.
+- **Ergebnis (Handbeweise C):**
+  - **(a) Hall(9):** Das Hindernis ist global. In der Lage (81, {0,1}) ist die Translationsgerade eine der sichtbaren Geraden. Alle 432 Bögen der Form laufen durch denselben Partnerpunkt u = 90, und die übrigen 8 sichtbaren Punkte auf ℓ∞ tragen keinen Bogen. Deshalb setzt sich kein Büschel fort. Die gemischten Büschel bilden eine Bahn und kommen aus einer q = 3-Anomalie (Frobenius-Hyperbeln sind nur bei q = 3 Bögen).
+  - **(b) Hall-Ebenen H(q²), q ≥ 5:** Für **vererbte** Bögen (ohne ≥3-Sekante durch die Derivations-Baer-Teilgerade D) gilt das globale Gegenstück in allen fünf Lagentypen mit V ∉ D*: Es gibt keine vererbte Schicht; die Typen mit V ∈ D* scheitern am Faserüberschuss. Gestützt ist das auf Segre und drei Lemmas zur Derivation.
+  - **(c) Bruchstelle:** **Nicht vererbte** q²-Bögen. Kleinster Testfall ist Hall(25): Dort sind in Typ IIb alle 600 vererbten Kegelschnittbögen gerechnet, mit 0 gemischten Büscheln. Offen ist, ob es dort nicht vererbte 25-Bögen gibt.
+- **Einordnung:** Erstmals hat (R) eine Beweisskizze für eine unendliche Familie nicht desarguesscher Ebenen, allerdings nur für vererbte Bögen. Die Lücke ist eine konkrete, rechnerisch angreifbare Frage in Hall(25). Gegenlese nötig, nicht durch Gemini.

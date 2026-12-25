@@ -1,0 +1,79 @@
+== 1. Schranken (Satz S', Kontrollen K1-K3)
+== Satz S volldimensional: kleinstes rho >= 1 (rho* alt: S1+S2, rho* neu: S1+S2*) ==
+n=  5  alt c=1..6: [6, 1, 1, 1, 1, 1]
+       neu c=1..6: [6, 4, 1, 1, 1, 1]   Rand (c, rho*): [(2, 4), (3, 1), (4, 1)]
+n=  7  alt c=1..6: [15, 14, 1, 1, 1, 1]
+       neu c=1..6: [15, 14, 12, 11, 1, 1]   Rand (c, rho*): [(4, 11), (5, 1), (6, 1)]
+n=  8  alt c=1..6: [21, 20, 18, 1, 1, 1]
+       neu c=1..6: [21, 20, 19, 17, 16, 1]   Rand (c, rho*): [(5, 16), (6, 1), (7, 1)]
+n=  9  alt c=1..6: [28, 27, 26, 24, 1, 1]
+       neu c=1..6: [28, 27, 26, 24, 23, 22]   Rand (c, rho*): [(6, 22), (7, 1), (8, 1)]
+n= 11  alt c=1..6: [45, 44, 43, 42, 40, 1]
+       neu c=1..6: [45, 44, 43, 42, 40, 39]   Rand (c, rho*): [(8, 37), (9, 1), (10, 1)]
+n= 13  alt c=1..6: [66, 65, 64, 63, 62, 60]
+       neu c=1..6: [66, 65, 64, 63, 62, 60]   Rand (c, rho*): [(10, 56), (11, 1), (12, 1)]
+n= 17  alt c=1..6: [120, 119, 118, 117, 116, 115]
+       neu c=1..6: [120, 119, 118, 117, 116, 115]   Rand (c, rho*): [(14, 106), (15, 1), (16, 1)]
+n= 31  alt c=1..6: [435, 434, 433, 432, 431, 430]
+       neu c=1..6: [435, 434, 433, 432, 431, 430]   Rand (c, rho*): [(28, 407), (29, 1), (30, 1)]
+n=101  alt c=1..6: [4950, 4949, 4948, 4947, 4946, 4945]
+       neu c=1..6: [4950, 4949, 4948, 4947, 4946, 4945]   Rand (c, rho*): [(98, 4852), (99, 1), (100, 1)]
+== Kontrolle K1: 4 <= n <= 2000, 0 <= c <= n-3: Diskriminante >= 0, untere Wurzel < 4,
+   (S2*) verletzt fuer jedes rho in {1,2,3} unterhalb der oberen Wurzel, rho_plus > (n-4)(n+1)/2 - c ==
+  Paare geprueft: 1997000, Verletzungen: 0
+== Kontrolle K1b: 4 <= n <= 40, 1 <= c <= n-3: kleinstes rho mit (S1),(S2*) ist >= ceil(rho_plus) ==
+  ok; in 55 Faellen schneidet (S2*) zusaetzlich die ganzzahlige obere Wurzel ab (rho* = rho_plus + 1)
+== Kontrolle K2: c = n-2 laesst rho = 1 zu (Achsenstern, Schwelle scharf), c = n-3 nicht ==
+  n = 4..60: ok
+== Kontrolle K3: Lemma W, ganzzahlig: min_a (a + C(n-a,2)) = n - 1 ==
+  n = 3..199: ok
+== Asymptotik: rho*_neu(n, c) - (n^2/2 - 3n/2 - c) fuer c = 1, n/2, n-3 ==
+  n=31: [(1, 435, '2'), (15, 420, '1'), (28, 406, '0')]
+  n=101: [(1, 4950, '2'), (50, 4900, '1'), (98, 4851, '0')]
+  n=401: [(1, 79800, '2'), (200, 79600, '1'), (398, 79401, '0')]
+  n=1001: [(1, 499500, '2'), (500, 499000, '1'), (998, 498501, '0')]
+== 2. Bezugs-OAs (linear, C* bei q = 9) und Phantom Nr. 288 (d)
+lin(4,4) exaktes OA: True
+lin(5,5) exaktes OA: True
+lin(7,5) exaktes OA: True
+lin(8,5) exaktes OA: True
+lin(9,5) exaktes OA: True
+lin(9,6) exaktes OA: True
+cstern(5) exaktes OA: True
+cstern(6) exaktes OA: True
+Phantom Nr. 288 (d), q = 9: |S| = 82, reines 1-Phantom: True
+== 3. Zaehlungen von Satz S' an gierigen Schichten
+pruefe q=4 n=4 ref=lin: 30 gierige Schichten, alle Zaehlungen (Lemma A', Lemma W, S1, S2*) ok; kleinstes c = 2
+pruefe q=5 n=5 ref=lin: 30 gierige Schichten, alle Zaehlungen (Lemma A', Lemma W, S1, S2*) ok; kleinstes c = 3
+pruefe q=9 n=5 ref=cstern: 10 gierige Schichten, alle Zaehlungen (Lemma A', Lemma W, S1, S2*) ok; kleinstes c = 7
+== 4. Achsenstern (Schaerfe der Schwelle c <= n - 3)
+Achsenstern q=5 n=5 ref=lin |A|=4: Schicht=True, geradeneinfach=True, rho=1, c=3, M=4, tau=4, fern=True
+Achsenstern q=5 n=5 ref=lin |A|=5: Schicht=True, geradeneinfach=True, rho=1, c=4, M=5, tau=5, fern=True
+Achsenstern q=7 n=5 ref=lin |A|=4: Schicht=True, geradeneinfach=True, rho=1, c=3, M=4, tau=4, fern=True
+Achsenstern q=7 n=5 ref=lin |A|=5: Schicht=True, geradeneinfach=True, rho=1, c=4, M=5, tau=5, fern=True
+Achsenstern q=9 n=5 ref=cstern |A|=4: Schicht=True, geradeneinfach=True, rho=1, c=3, M=4, tau=4, fern=True
+Achsenstern q=9 n=5 ref=cstern |A|=5: Schicht=True, geradeneinfach=True, rho=1, c=4, M=5, tau=5, fern=True
+== 5. Kleinstes rho, kleine Faelle (SAT, aufsteigend bis jmax)
+q=4 n=4 c=1 ref=lin: Schranke ceil(rho_plus)=2; 1:UNSAT 2:UNSAT 3:UNSAT 4:UNSAT 5:UNSAT
+== 6. Reine 1-Phantome in 4 Spalten (SAT, alle vier Typen)
+frei q=4 n=4 m=1 typ=1 solver=cadical195: UNSAT
+frei q=4 n=4 m=1 typ=2 solver=cadical195: UNSAT
+frei q=4 n=4 m=1 typ=3 solver=cadical195: UNSAT
+frei q=4 n=4 m=1 typ=4 solver=cadical195: UNSAT
+frei q=5 n=4 m=1 typ=1 solver=cadical195: UNSAT
+frei q=5 n=4 m=1 typ=2 solver=cadical195: UNSAT
+frei q=5 n=4 m=1 typ=3 solver=cadical195: UNSAT
+frei q=5 n=4 m=1 typ=4 solver=cadical195: UNSAT
+== 6b. Zeugen ohne Loeser (reine Phantome in 4 Spalten bei q = 7, 8)
+zeuge phantom_q7_n4_m1_typ1.txt: |S| = 50, reines 1-Phantom in [7]^4: True
+zeuge phantom_q7_n4_m1_typ2.txt: |S| = 50, reines 1-Phantom in [7]^4: True
+zeuge phantom_q7_n4_m1_typ3.txt: |S| = 50, reines 1-Phantom in [7]^4: True
+zeuge phantom_q7_n4_m1_typ4.txt: |S| = 50, reines 1-Phantom in [7]^4: True
+zeuge phantom_q7_n4_m2_typ0.txt: |S| = 51, reines 2-Phantom in [7]^4: True
+zeuge phantom_q8_n4_m1_typ1.txt: |S| = 65, reines 1-Phantom in [8]^4: True
+zeuge phantom_q8_n4_m2_typ0.txt: |S| = 66, reines 2-Phantom in [8]^4: True
+== 7. Fenster: ferne Schicht als Stoerung eines Bezugs-OA auf zwei Scheiben (SAT)
+fenster q=7 n=5 ref=lin Platte x0 in {0,1}, Phantom in x0=0, solver=cadical195: UNSAT
+fenster q=8 n=5 ref=lin Platte x0 in {0,1}, Phantom in x0=0, solver=cadical195: UNSAT
+fenster q=9 n=5 ref=lin Platte x0 in {0,1}, Phantom in x0=0, solver=cadical195: UNSAT
+fenster q=9 n=5 ref=cstern Platte x0 in {0,1}, Phantom in x0=0, solver=cadical195: UNSAT
