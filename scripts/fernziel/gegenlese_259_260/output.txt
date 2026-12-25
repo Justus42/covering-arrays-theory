@@ -1,0 +1,38 @@
+A1 R''-Streichung [4]^6: 20 Zufallsmengen, Rest stets Mindestabstand >= 3, gestrichen <= 6*M_max (max. Quote 0.340)
+A2 Satz 1(1): (4+c+2L/B)*eps >= 4-(12+8c)/q an 9975 Gitterpunkten, Verletzungen 0
+A3 Satz 1(2): eps_min*q aus S2 (exakt) gegen 2c/(c-2) [Neon]:
+   q=256: c=2.5: 9.209 vs 10.000; c=3: 5.731 vs 6.000; c=4: 3.893 vs 4.000; c=5: 3.265 vs 3.333; c=8: 2.629 vs 2.667
+   q=4096: c=2.5: 9.947 vs 10.000; c=3: 5.982 vs 6.000; c=4: 3.993 vs 4.000; c=5: 3.329 vs 3.333; c=8: 2.664 vs 2.667
+   q=65536: c=2.5: 9.997 vs 10.000; c=3: 5.999 vs 6.000; c=4: 4.000 vs 4.000; c=5: 3.333 vs 3.333; c=8: 2.667 vs 2.667
+A3 Korollar 1b: kleinstes q=2^k mit  (eps_min + c/q^2)/6 > (13c/(42(C-2)) + C/(2q))/q  für alle Gitter-c in [2(q-1)/(q+1), C]:
+   C=3: q0 <= 256 (min. Quotient untere/obere Schranke dort 1.0243)
+   C=4: q0 <= 128 (min. Quotient untere/obere Schranke dort 1.0037)
+   C=5: q0 <= 128 (min. Quotient untere/obere Schranke dort 1.0078)
+   C=8: q0 <= 256 (min. Quotient untere/obere Schranke dort 1.0350)
+   C=16: q0 <= 256 (min. Quotient untere/obere Schranke dort 1.0060)
+   q=4096, C=5, c=2.00024: q*M_max/B >= 248.2947, (St_1/q)-Obergrenze 0.2070
+   q=4096, C=5, c=2.10000: q*M_max/B >= 6.8300, (St_1/q)-Obergrenze 0.2173
+   q=4096, C=5, c=3.00000: q*M_max/B >= 0.9972, (St_1/q)-Obergrenze 0.3101
+   q=4096, C=5, c=5.00000: q*M_max/B >= 0.5550, (St_1/q)-Obergrenze 0.5165
+B1 Satz 1a q=2: ge=True block=True |H|=8=qB:True H0=0 L=24 (Identität 24) (q+1)/2*q^2*d=24 gleich:True
+B1 Satz 1a q=3: ge=True block=True |H|=81=qB:True H0=0 L=972 (Identität 972) (q+1)/2*q^2*d=972 gleich:True
+B1 Satz 1a q=4: ge=True block=True |H|=1024=qB:True H0=0 L=30720 (Identität 30720) (q+1)/2*q^2*d=30720 gleich:True
+B1 Satz 1a q=5: ge=True block=True |H|=15625=qB:True H0=0 L=937500 (Identität 937500) (q+1)/2*q^2*d=937500 gleich:True
+B2 Satz 1b q=2: ge=True block=True |S|=7 d=3 (=(2-3/q+1/q^2)B: True) L=17 (Identität 17) H0=1 Lam3=16 L/(q^2 d)=1.4167 > (q-1)/2=0.5: True
+B2 Satz 1b q=3: ge=True block=True |S|=57 d=30 (=(2-3/q+1/q^2)B: True) L=450 (Identität 450) H0=24 Lam3=426 L/(q^2 d)=1.6667 > (q-1)/2=1.0: True
+B2 Satz 1b q=4: ge=True block=True |S|=592 d=336 (=(2-3/q+1/q^2)B: True) L=10800 (Identität 10800) H0=432 Lam3=10368 L/(q^2 d)=2.0089 > (q-1)/2=1.5: True
+B2 Satz 1b q=5: ge=True block=True |S|=7625 d=4500 (=(2-3/q+1/q^2)B: True) L=271000 (Identität 271000) H0=8000 Lam3=263000 L/(q^2 d)=2.4089 > (q-1)/2=2.0: True
+B3 Profil I (exakt, Einheiten B = 1):
+   q=65 C=5 eps=0.200000: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=17.27, L/(q^2d)=3.45, S2-Quotient P_KR=0: 2.033 / P_KR=Jd: 2.249 (>=1: erfüllt), h ganzzahlig: False
+   q=257 C=5 eps=0.050000: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=65.25, L/(q^2d)=13.05, S2-Quotient P_KR=0: 1.496 / P_KR=Jd: 1.527 (>=1: erfüllt), h ganzzahlig: False
+   q=1025 C=5 eps=0.010000: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=257.25, L/(q^2d)=51.45, S2-Quotient P_KR=0: 1.054 / P_KR=Jd: 1.060 (>=1: erfüllt), h ganzzahlig: False
+   q=4097 C=8 eps=0.010000: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=4098.00, L/(q^2d)=512.25, S2-Quotient P_KR=0: 19.682 / P_KR=Jd: 19.721 (>=1: erfüllt), h ganzzahlig: False
+   q=4097 C=16 eps=0.010000: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=12292.00, L/(q^2d)=768.25, S2-Quotient P_KR=0: 58.903 / P_KR=Jd: 59.136 (>=1: erfüllt), h ganzzahlig: False
+   q=1025 C=5 eps=0.010732: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=257.25, L/(q^2d)=51.45, S2-Quotient P_KR=0: 1.151 / P_KR=Jd: 1.157 (>=1: erfüllt), h ganzzahlig: False
+   q=65537 C=5 eps=0.000168: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=16385.25, L/(q^2d)=3277.05, S2-Quotient P_KR=0: 1.125 / P_KR=Jd: 1.125 (>=1: erfüllt), h ganzzahlig: False
+   q=65537 C=8 eps=0.000076: N14 True, Flächenform True, (V) True, Würfel True, (LS)= True, L/B=65538.00, L/(q^2d)=8192.25, S2-Quotient P_KR=0: 1.500 / P_KR=Jd: 1.500 (>=1: erfüllt), h ganzzahlig: False
+B4 3-Flügel-Stern T_3: q=3:True, q=5:True, q=7:True, q=9:True, q=11:True
+C1 3-Geraden: Lösungen komplex [(0, 3, 3, 3, 3), (4, 2, 2, 2, 2)], exakt [(0, 3, 3, 3, 3), (4, 2, 2, 2, 2)], gleich: True
+C2 Fallzerlegung q=25: 2400 Bildlagen (c, v, I) je unabhängigem Paar (x, y); nicht abgedeckt: 0; Treffer je Fall: {'indep:1': 480, 'indep:2': 480, 'indep:3': 480, 'indep:4': 480, 'dep:3': 240, 'dep:4': 240}
+Zeuge Nr. 379 S_q4_c2_M6.txt: |S|=18, geradeneinfach=True, M=6
+C schnell: OK [True, True, True]

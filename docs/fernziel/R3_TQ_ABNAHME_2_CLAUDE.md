@@ -3753,3 +3753,30 @@ Lieferung: [`GEGENLESE_HELIUM_253_257.md`](GEGENLESE_HELIUM_253_257.md). Externe
 - **Status:** THEOREMS Nr. 390 ((LV)-Sätze, B), Nr. 391 (Folgerung N, Lemma L, B), Nr. 392 ((St₄)-Dichotomie für Normkurven-Spaltenwahlen, B).
 - **Teil 2 (Hinweise Heliums):** siehe Bericht.
 - **Folge:** Die Brücke „(F₄) ⇒ (St₄)“ trägt nur für Normkurven-Spalten bzw. Spalten, in denen je drei unabhängig sind. Für Schichten aus allgemeinen Spaltenwahlen und für Korang-5-Lifts mit allgemeinen Spalten fehlt sie. Die laufende Opus-Gegenlese zu Korollar 1b (Nachtrag 259) sollte das mitdenken.
+
+## Nachtrag 262 – Gegenlese Opus: Korollar 1b, (LV)-Profile, Helium q = 25 (PR #760), 25.12.2026
+
+Lieferung: [`GEGENLESE_259_260_OPUS.md`](GEGENLESE_259_260_OPUS.md), `scripts/fernziel/gegenlese_259_260/`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` meldet „OK: output.txt bytegleich reproduziert“ (9 s). Den SAT-Teil (`GEGENLESE_SAT=1`, bis 2,5 h) habe ich nicht wiederholt.
+- **Urteil Opus:**
+  - **Neon, Satz 1 (Unschärferelation) und Korollar 1b ((St_{1/q}) ⇒ Lemma Z): hält als Implikation.** Geprüft mit Handrechnung und exakt an 9975 Gitterpunkten. Ein Notationsfehler ist nicht tragend.
+  - **Präzisierungen zu 1b:**
+    - (a) (St_{1/q}) wird nur für q ≥ q₀(C) gebraucht. Bei kleinem q ist es verletzt (Nr. 389, Nr. 379).
+    - (b) Auf Lifts heißt es M_W ≤ δq/(14(C−2)), nicht „M_W = o(q)“, und zwar für alle δ ≤ 3(C−2)q.
+    - (c) Es braucht die Schranke bis hinunter zu c_T = 1. (St) in Nr. 302 hat dagegen eine untere Fenstergrenze.
+  - **1b ersetzt R″ nicht**, sondern benutzt es; ersetzt wird nur (FC₀). Damit gibt es **zwei getrennte Wege** zu Lemma Z: (St) + (FC₀) über Nr. 371, und (St_{1/q}) allein über 1b. (St_{1/q}) ist echt stärker als (St), in drei Richtungen.
+  - **Korrektur meiner Einordnung:** In Nachtrag 259 schrieb ich, 1b „beseitigt den zweiten Strang (KD/FC₀) ganz“. Das gilt nur auf dem zweiten Weg. Ebenso gilt „unter (F₄) gälte (St_{1/q}) auf allen Lifts“ nur für δ ≤ q − 3.
+  - **Neon, Korollar 1a:** hält mit Präzisierung. „Keine Reduktion in eine Richtung“ ist Deutung, kein Satz.
+  - **Neon (LV), Satz 1a und 1b** (globale Gegenbeispiele): halten, volle Zählung für q = 2 … 5. **Profil I:** N14, (V), Flächenform und S2 halten an allen acht Zeilen exakt. Das Profil ist nicht ganzzahlig; die übrigen 20 Bilanzen sind nicht nachgerechnet.
+  - **Helium, 3-Geraden-Bildmengentheorem (q = 25) und Fallzerlegung: halten** (kurzer Handbeweis, Aufzählung aller 2400 Bildlagen). Damit ist (S) für q = 25 durch die sechs DRAT-Zertifikate gedeckt; die habe ich in Nachtrag 260 nachgeprüft.
+  - **Helium Teil 3** (Symmetriebrechung q = 4, c = 2): hält. Heliums Modell ist sogar eine Relaxierung, denn es verlangt keine Geradeneinfachheit.
+- **Status:** THEOREMS Nr. 393 (Unschärferelation und Korollar 1b, B), Nr. 394 ((LV) global falsch, zweite unabhängige Bestätigung; B), Nr. 395 ((S) für q = 25, B-r).
+- **Teil 2 (vermutet):**
+  1. Auf Lifts mit festem δ sind (St_{1/q}) und (F₄) dasselbe. Neu verlangt ist nur der Bereich q − 2 ≤ δ ≤ 3(C−2)q; dort ist Satz S leer, und Achsensterne erfüllen die Schranke weit.
+  2. Für Schichten, die keine Lifts sind, gilt Satz S vermutlich wörtlich in [q]^q, gegen jedes exakte OA(Q; q−2, q, q). Bei kleinem Überschuss reduziert sich (St_{1/q}) dann auf eine volldimensionale Fassung von (F₄). Das ist die zweite Alternative M ≥ ⌊q/2⌋ aus Nr. 305 Satz 1; offen ist sie nur für nicht gruppenaffine MDS-Codes.
+  3. Bei großem Überschuss fehlt ein Bezugs-OA in lokaler Nähe. Vermutung (Ref_α): Mit Nr. 307 Satz 2b gäbe sie M ≤ C(α)c_T, weit stärker als nötig.
+- **Einordnung:**
+  - Lemma Z hat jetzt zwei saubere Wege.
+  - Der Weg über (St_{1/q}) zerfällt in klar benannte Teilfragen: (F₄) volldimensional, nicht gruppenaffine MDS-Codes, (Ref_α).
+  - Alle drei sind Fragen über einzelne Schichten in [q]^q, nicht mehr über das ganze Array.
