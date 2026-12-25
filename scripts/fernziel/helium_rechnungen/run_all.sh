@@ -4,18 +4,18 @@
 #
 # Abhängigkeiten:
 #   - gcc (mit pthread, -O3 -march=native)
-#   - python3 (>= 3.10) mit python-sat (CaDiCaL 1.9.5, with_proof=True) und networkx
+#   - python3 (>= 3.10) mit python-sat (CaDiCaL 1.9.5, with_proof=True) und numpy
 #   - gzip, sha256sum
 #
 # Umgebungsvariablen (optional):
-#   LANG=1       - führt zusätzlich die 5 kommutativen Halbkörper der Ordnung q = 729 aus (~20–30 min auf 4 Kernen)
+#   HELIUM_729=1 - führt zusätzlich die 5 kommutativen Halbkörper der Ordnung q = 729 aus (~20–30 min auf 4 Kernen)
 #   Q27_FULL=1   - erzeugt und prüft zusätzlich alle 16 DRAT-Zertifikate für (S) bei q = 27 (~15–20 min)
 #   INDEP_Q25=1  - führt zusätzlich die unabhängige q = 25 SAT-Gegenkodierung aus (~10 min)
 #   WORKDIR=/tmp/helium_work - Arbeitsverzeichnis für Binaries, Tabellen und DRAT-Dateien
 #
-# Laufzeiten (Standardlauf ohne LANG/Q27_FULL/INDEP_Q25, 4 vCPU Intel Xeon @ 2.00 GHz):
+# Laufzeiten (Standardlauf ohne HELIUM_729/Q27_FULL/INDEP_Q25, 4 vCPU Intel Xeon @ 2.00 GHz):
 #   Kompilieren:              ~2 s
-#   Teil 1 (schnelle Tafeln): ~25 s   (mit LANG=1: +~23 min Wandzeit für 5 x q=729)
+#   Teil 1 (schnelle Tafeln): ~25 s   (mit HELIUM_729=1: +~23 min Wandzeit für 5 x q=729)
 #   Teil 2 (q <= 13 + q = 25): ~90 s  (mit Q27_FULL=1: +~20 min inkl. drat_check)
 #   Teil 3 (q=4, c=2, M>=7):  ~200 s  (inkl. DRAT-Export, drat_check, indep xor_even)
 
@@ -56,8 +56,8 @@ run_w cmdy_3_5_m 3 5 cmdy 5 -1
 run_w acw_3_5    3 5 acw
 run_w wz14_3_5   3 5 wz14
 
-if [[ "${LANG:-0}" == "1" ]]; then
-  echo "=== [1c] Teil 1 (LANG=1): 5 x q = 729 mit wsuche_fast (KFILTER=24) ==="
+if [[ "${HELIUM_729:-0}" == "1" ]]; then
+  echo "=== [1c] Teil 1 (HELIUM_729=1): 5 x q = 729 mit wsuche_fast (KFILTER=24) ==="
   "$WORK/gen_tables" bhb   3 3 2 1 "$WORK/tables/bhb_3_3_2.txt"
   "$WORK/gen_tables" lmptb 3 1 3   "$WORK/tables/lmptb_3_1_3.txt"
   "$WORK/gen_tables" zkw   3 2 4   "$WORK/tables/zkw_3_2_4.txt"

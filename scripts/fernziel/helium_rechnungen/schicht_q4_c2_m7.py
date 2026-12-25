@@ -41,7 +41,7 @@ import itertools
 from pysat.card import CardEnc, EncType
 from pysat.formula import IDPool
 from pysat.solvers import Solver
-import networkx as nx
+from functools import lru_cache
 
 q = 4
 n = 4
@@ -54,10 +54,29 @@ PAIRS = list(itertools.combinations(range(n), 2))
 I0 = (2, 3)
 
 
+def max_matching_size(n_nodes, adj):
+    @lru_cache(maxsize=None)
+    def dp(mask):
+        if mask == 0:
+            return 0
+        lsb = mask & -mask
+        v = lsb.bit_length() - 1
+        rest = mask ^ lsb
+        best = dp(rest)
+        cand = adj[v] & rest
+        while cand:
+            nb = cand & -cand
+            cand ^= nb
+            val = 1 + dp(rest ^ nb)
+            if val > best:
+                best = val
+        return best
+    return dp((1 << n_nodes) - 1)
+
+
 def verify_layer(S):
     assert len(S) == Q + c and len(set(S)) == len(S)
-    Gr = nx.Graph()
-    Gr.add_nodes_from(range(len(S)))
+    adj = [0] * len(S)
     for I in PAIRS:
         fb = {}
         for k, x in enumerate(S):
@@ -66,8 +85,9 @@ def verify_layer(S):
             return False, -1
         for lst in fb.values():
             for a, b in itertools.combinations(lst, 2):
-                Gr.add_edge(a, b)
-    M = len(nx.max_weight_matching(Gr, maxcardinality=True))
+                adj[a] |= 1 << b
+                adj[b] |= 1 << a
+    M = max_matching_size(len(S), tuple(adj))
     return True, M
 
 
