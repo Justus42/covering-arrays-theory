@@ -1,0 +1,25 @@
+Helium q=7 & Hall(25) — Hardware, Abhängigkeiten und Laufzeiten
+Datum: 2026-12-25
+Hardware: 4 vCPU (Intel(R) Xeon(R) CPU @ 2.00GHz), 15 GiB RAM, Ubuntu 24.04
+Compiler: gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0 (-O3 -Wall -Wextra -lm)
+Python:   Python 3.12.16 (nur Standardbibliothek; prep_hall25.py importiert
+          scripts/fernziel/helium_ordnung9/ebenen9.py read-only)
+Externe Abhängigkeiten: keine (keine externen Python-Pakete, keine externen C-Bibliotheken)
+
+Gemessene Wall-Clock-Laufzeiten:
+- run_all.sh (Standardmodus: Kompilieren aller 8 C-Programme, Verifikation aller 30 q=7-Zeugen
+  in C + Python, Hall(25) Symmetriereduktion & -pruefung, Positivkontrollen IIb 10/10 & Ib 5/5,
+  vollstaendiger Lauf IIb u=642 [400 Reps] + Ib [41 Reps]): 66 s
+- Teil 1, q=7 Erstlaeufe:
+  - construct_q7.py: < 1 s
+  - construct_shball_q7 (trials=400, 14 Konfigurationen): 70.97 s
+  - search_q7_minc (4 parallel: plane, box2, 2slice, free, r=[4..20]): ~60.7 s Wall-Clock (~241.8 s CPU)
+  - search_q7_minc (4 parallel: r=[1..5]): ~10.9 s Wall-Clock (~41.3 s CPU)
+  - search_q7_fixed (2slice c=28, |R|=6..28): ~34 s
+- Teil 2, Hall(25) vollstaendig (alle 16 Tasks, 8571 kanonische Tripel, 999 482 561 Knoten):
+  - Task 10 (IIb u=642, 400 Reps, 4 parallel): ~9.2 s Wall-Clock (35.06 s CPU)
+  - Tasks 0-9, 11-14 (IIb u!=642, 8130 Reps, 4 parallel): ~230 s Wall-Clock (847.68 s CPU)
+  - Task 15 (Ib d=inf, 41 Reps, 4 parallel): ~29.5 s Wall-Clock (111.25 s CPU)
+  - Summe CPU-Zeit Hall(25) vollstaendig: 993.99 s (~269 s Wall-Clock auf 4 vCPU)
+  - Gegenpruefung search_hall25_ib.c (probe=4, Ib rep 0): 7.97 s (1 009 037 Knoten)
+  - Unabhaengige Python-MRV-Gegenpruefung (posctrl + 6 Reps Tasks 0/10/14): ~35 s

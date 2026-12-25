@@ -1,0 +1,3 @@
+theta = [0, 2, 9, 6, 8, 10, 5, 4, 3, 7, 1]
+OA(11^3; 3, 5, 11), alle 10 Dreierprojektionen bijektiv: True
+theta additiv: False

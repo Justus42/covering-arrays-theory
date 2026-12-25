@@ -3907,3 +3907,73 @@ Lieferung: [`STAERKE5_R_HALL_NEON.md`](STAERKE5_R_HALL_NEON.md), `scripts/fernzi
   - **(b) Hall-Ebenen H(q²), q ≥ 5:** Für **vererbte** Bögen (ohne ≥3-Sekante durch die Derivations-Baer-Teilgerade D) gilt das globale Gegenstück in allen fünf Lagentypen mit V ∉ D*: Es gibt keine vererbte Schicht; die Typen mit V ∈ D* scheitern am Faserüberschuss. Gestützt ist das auf Segre und drei Lemmas zur Derivation.
   - **(c) Bruchstelle:** **Nicht vererbte** q²-Bögen. Kleinster Testfall ist Hall(25): Dort sind in Typ IIb alle 600 vererbten Kegelschnittbögen gerechnet, mit 0 gemischten Büscheln. Offen ist, ob es dort nicht vererbte 25-Bögen gibt.
 - **Einordnung:** Erstmals hat (R) eine Beweisskizze für eine unendliche Familie nicht desarguesscher Ebenen, allerdings nur für vererbte Bögen. Die Lücke ist eine konkrete, rechnerisch angreifbare Frage in Hall(25). Gegenlese nötig, nicht durch Gemini.
+
+## Nachtrag 270 – Helium: M/c_T bei q = 7, nicht vererbte Bögen in Hall(25) (PR #771), 26.12.2026
+
+Lieferung: [`HELIUM_Q7_HALL25.md`](HELIUM_Q7_HALL25.md), `scripts/fernziel/helium_q7_hall25/`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` (47 s, Zeugen und Logprüfung) und **die volle Hall(25)-Suche** `FULL_HALL25=1` (248 s auf 2 Kernen): alle 16 Tasks (Typ IIb 0–14, Typ Ib 15) mit aborted = 0, sols = 0; Symmetrie- und Lösungsprüfung OK.
+- **Teil 2 (B-r):** In Hall(25) gibt es in den Lagen IIb (625, {0, 1}) und Ib (625, {0, 650}) **keine nicht vererbten Bögen der Form** (erschöpfende Suche, etwa 10⁹ Knoten, unter dem vollen Lagenstabilisator).
+  - Mit Neons Teil (b) (Nachtrag 269, C) folgt: In diesen Lagentypen von Hall(25) gibt es keine Schicht, unbedingt bis auf Neons Handbeweis.
+  - Die Hall(9)-Ausnahme bleibt eine q = 3-Besonderheit.
+- **Teil 1 (Zeugen B-r, Trend nur Indiz):**
+  - Bei q = 7 liegt das beste gefundene M/c_T im Fenster 7 ≤ c_T ≤ 28 bei **1,32** (Schattenkugel-Konstruktion, c_T = 22, M = 29 = |E|); knapp darüber bei 1,34.
+  - Gemessen ist gegen den Reed–Solomon-Code. Nach Kokkala–Krotov–Östergård (zitiert in Nr. 305) gibt es bei q = 7 nur gruppenaffine OA(7³; 3, 5, 7).
+  - Die gefundenen unteren Schranken fallen von 2,5 bis 2,6 (q = 4, 5) auf 1,32 (q = 7).
+  - Helium gibt einen strukturellen Grund: Das Fenster 4q ist bei q = 7 winzig gegen eine volle Scheibe q^{q−3}.
+  - Das ist kein Beweis, aber ein Indiz gegen wachsendes M/c_T und damit **für** (St_{1/q}).
+- **Status:** THEOREMS Nr. 400 (Hall(25), B-r).
+
+## Nachtrag 271 – MDS obere Kante: Relationsrang und affine Hüllen (Dot, Upload), 26.12.2026
+
+Lieferung (Upload): [`MDS_OBERE_KANTE_RELATIONEN_DOT.md`](MDS_OBERE_KANTE_RELATIONEN_DOT.md); Prüfer-ZIP unverändert unter `scripts/fernziel/mds_obere_kante_dot/` (`SHA256SUMS` von mir ergänzt). Gegenstand: nichtlineare MDS-Vermutung an der oberen Kante, (q+2, q^{q−2}, 5)_q, also R4 und Fables V1 (`R4_MDS_MOONSHOT_FABLE.md` §§3.6–3.8). Kurzabnahme.
+
+- **Reproduziert:** `run.sh` (3 s, nur Standardbibliothek) meldet „Referenzvergleich: identisch“.
+- **Ergebnis (Dot, OpenAI; Handbeweise C, nicht gegengelesen):**
+  - **Dreifach-Stern:** Der Schnitt dreier lateinischer Hüllen L_ij, L_ik, L_iℓ mit gemeinsamer gestrichener Spalte i ist exakt die einfach punktierte Menge E_i (ungerades q ≥ 5, aus Lemma T/T1).
+  - **Relationslemma (p prim, beliebiges Index-1-OA mit 2t > N):** Der Raum separabler Relationen hat Dimension ≤ N − t. Jede Relation hat ≥ t + 1 bijektive Komponenten; der Beweis nutzt die Irreduzibilität des p-ten Kreisteilungspolynoms. Bei Gleichheit gibt es einen linearen [N, N−t, t+1]_p-MDS-Code. Mit Ball (2012) folgt an der Kante dim ≤ N − t − 1.
+  - **Scharfe Punktierung:** Für p ≥ 7 prim gilt dim V(E_i) ≤ 2. Rang 3 würde über Segre (Kegelschnitt in PG(2,p), aus dem Relationsraum gewonnen) und einen Fourier-Erweiterungsschluss (Alderson–Gács-Typ) einen linearen [p+2, p−2, 5]_p-Code erzeugen; den schließt Satz K bzw. Ball aus.
+  - **Hauptergebnis:** Der Graph der gruppenaffinen Hüllen hat Maximalgrad 2. Höchstens p + 2 der C(p+2, 2) Hüllen sind gruppenaffin, bei p = 11 also höchstens 13 von 78. Die Hüllen dürfen dabei verschiedene Symbolkarten haben.
+  - **Offen:** V1, also eine einzelne affine Hülle. Kein Code ist ausgeschlossen.
+- **Einordnung:**
+  - Das ist der erste unbedingte Strukturbeitrag zur oberen Kante seit Fables Moonshot.
+  - Das Relationslemma ist allgemein (beliebiges Index-1-OA über Primalphabet) und könnte über R4 hinaus nützen, etwa für (Lin_q) aus Nachtrag 267. Das ist vermutet und ungeprüft.
+  - Die Neuheit gegenüber der Literatur ist nicht recherchiert.
+  - Gegenlese nötig, nicht durch OpenAI: Opus oder Gemini.
+
+## Nachtrag 272 – Stärke 5: additive Codes (Fable, Upload), 26.12.2026
+
+Lieferung (Upload): [`STAERKE5_ADDITIV_FABLE.md`](STAERKE5_ADDITIV_FABLE.md), Programme unverändert unter `scripts/fernziel/staerke5_additiv/`. Fable hatte keinen Schreibzugriff, deshalb habe ich alles archiviert. Kurzabnahme.
+
+- **Reproduziert:** `SHA256SUMS` ok; `run_all.sh` vollständig (2379 s auf 2 Kernen): `output.txt` **bytegleich** (SHA-256 264ae500…), Ordnungen 9 und 25 vollständig, 27 mit zwei Tripelklassen je Paarbahn. `run_27_full.sh` (etwa 1,5 h) und Teil F (`NOORBIT=1`) habe ich nicht wiederholt.
+- **Ergebnis:**
+  - **Befund Z25 (Rechnung, B-r):** Eigene Aufzählung aller 451 480 normierten Spreizmengen über F₅, 21 Klassen, mit Stabilisatoren per Bahnformel und abgeglichen mit Dovers Tabelle. In **keiner der 20 nicht desarguesschen Translationsebenen der Ordnung 25** gibt es bei irgendeinem Klassenpaar einen Bogen der Form. In PG(2,25) sind es genau 2 je Tripel.
+  - **Satz A25 (Rechnung + Lemma 1, 2; C bis zur Gegenlese):** Es gibt keinen additiven (27, 25⁵, 23)_25-Code. Kein solcher Code, auch kein nichtlinearer, hat einen nach Umbenennung additiven Dreierschnitt; das stützt sich zusätzlich auf Lemma Λ (C) und Satz L (B).
+  - **Befund Z27 / Satz A27:** Dasselbe für q = 27, bedingt auf Dempwolffs Klassifikation (sieben Translationsebenen; Vollständigkeit zitiert, nicht gerechnet). Bögen der Form gibt es nur in der Halbkörperebene an Typ I; dort genau die DO-Bögen, passend zu Nr. 369.
+  - **Folgerungen:**
+    - K25: Additive MDS-Codes über F₂₅ mit k ≥ 5 haben n ≤ k + 21.
+    - P25: (PE) gilt für q = 25, und jeder additive (n, 25³, n−2)_25-Code mit n ≥ 25 ist linear äquivalent. Das stützt sich auf Literatur aus zweiter Hand (Steinke 2000, Casse–Thas–Wild 1985).
+  - **Theorie (C):**
+    - Lemma 1 (verborgene Klassen sind Teilräume), Lemma 2 ((N3) im additiven Fall).
+    - **Lemma D:** Eine additive Fastebene ist genau dann ergänzbar, wenn ein Klassenpaar eine dünne Summe hat.
+    - **Satz RA:** Für q ≥ 15 folgt aus (PE_q) „jeder Pseudo-Bogen aus q Elementen in PG(3h−1, p) liegt in einem Pseudo-Oval“, dass es keinen additiven Code gibt. (PE) ist in der Literatur als offen benannt (Penttila–Van de Voorde 2013).
+    - Lemma WS (Wilson für Spreizmengen, gerechnet an 63 Spreads) und Lemma DT (determinantales Tangentenlemma).
+    - **Vermutung (Z):** Bögen der Form gibt es in Translationsebenen nur in desarguesschen Ebenen oder in Halbkörperebenen an Typ I.
+- **Einordnung:**
+  - Das ist der stärkste MDS-Befund seit Satz K: der **erste Ausschluss in nicht desarguessch-relevanten Ordnungen**, wenn auch nur für additive Codes und Codes mit additivem Dreierschnitt.
+  - Ball–Gamboa–Lavrauw (2023) nennen F₂₅ und F₂₇ ausdrücklich offen. Fable warnt deshalb selbst: **nicht als neu melden**, bevor eine Literaturwache gelaufen ist.
+  - Kleinste offene additive Fälle: q = 49 und 81. (Z₂) für h = 2 ist eine Aussage über Geraden in PG(4,p) und laut Fable angreifbarer als (E_V).
+- **Status:** THEOREMS Nr. 401 (Befunde Z25/Z27 als Rechnung, B-r). Satz A25/A27 und P25 bleiben C bis zur Gegenlese von Lemma 1, Lemma 2 und Lemma D und bis zur Literaturwache.
+
+## Nachtrag 273 – Literaturwache (Lin_q) (Gemini Deep Research, Upload), 26.12.2026
+
+Lieferung (Upload): [`GDR_LINEARITAET_MDS_PRIM.pdf`](GDR_LINEARITAET_MDS_PRIM.pdf) (13 Seiten). Frage aus Nachtrag 267: Ist jedes exakte OA(q³; 3, 5, q) für Primzahlen q gruppenaffin? Kurzabnahme mit eigener Prüfung unter `scripts/fernziel/lin_q_gegenbeispiel/`.
+
+- **Antwort laut GDR:**
+  - **(Lin_q) gilt für q = 5 und 7** (vollständige Klassifikation Kokkala–Östergård 2015 bzw. Kokkala–Krotov–Östergård: je eine Klasse).
+  - **(Lin_q) ist falsch für jede Primzahl q ≥ 11**, und zwar elementar: C(a, θ) = {(x, y, z, x+y+z, x+ay+θ(z))} mit einem quadratischen Orthomorphismus θ, der einen linearen Mate a hat. Die Existenz für jedes ungerade q ≥ 9 folgt aus Fear–Wanless 2017, Satz 11; die Nicht-Gruppenaffinität aus einem Homomorphismusargument.
+- **Eigene Prüfung:** Für q = 11, θ(z) = 6z + 7z⁶, a = 3 sind alle 10 Dreierprojektionen bijektiv (OA(11³; 3, 5, 11)), und θ ist nicht additiv. Die Nicht-Gruppenaffinität im Bericht (Projektion auf die ersten drei Koordinaten ist ein Isomorphismus, also wären σ₄, σ₅ und θ Homomorphismen) habe ich nachvollzogen; sie ist schlüssig, aber nicht formal gegengelesen.
+- **Folgen:**
+  - **Opus' Reduktion Satz F ((Lin_q) ⇒ (F_q), Nachtrag 267) trägt nur für q = 5 und 7.** Für q ≥ 11 ist die Route über (Lin_q) tot, (F_q) selbst ist damit aber nicht widerlegt.
+  - Laut GDR sind die Gegenbeispiele **faserlinear entlang der 3. Koordinate**. Zu prüfen ist, ob Satz F statt voller Gruppenaffinität mit Faseraffinität auskommt; das wäre die Kohärenzfrage aus Nr. 305 §7.2 in anderer Form.
+- **Status:** THEOREMS Nr. 402 (Gegenbeispiel q = 11, B-r).

@@ -1,0 +1,70 @@
+representative 1
+P 1 0 1 sum=52 min=2 max=2
+O 1 orbits=1 sizes: 378 total=378
+S 1 pairs=1 pairs_with_min>=3:0 sum_range=[52,52] nodes=136207903 hist: 2:26
+representative 2
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 2 sum=0 min=0 max=0
+P 1 0 7 sum=0 min=0 max=0
+P 1 0 9 sum=0 min=0 max=0
+P 1 0 13 sum=0 min=0 max=0
+P 1 0 22 sum=0 min=0 max=0
+O 1 orbits=6 sizes: 84 84 84 84 14 28 total=378
+S 1 pairs=6 pairs_with_min>=3:0 sum_range=[0,0] nodes=818006373 hist: 0:156
+representative 3
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 2 sum=0 min=0 max=0
+P 1 0 3 sum=0 min=0 max=0
+P 1 0 5 sum=0 min=0 max=0
+P 1 0 9 sum=0 min=0 max=0
+P 1 0 19 sum=0 min=0 max=0
+O 1 orbits=6 sizes: 81 81 27 81 81 27 total=378
+S 1 pairs=6 pairs_with_min>=3:0 sum_range=[0,0] nodes=818029671 hist: 0:156
+representative 4
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 2 sum=0 min=0 max=0
+P 1 0 3 sum=0 min=0 max=0
+P 1 0 4 sum=0 min=0 max=0
+P 1 0 6 sum=0 min=0 max=0
+P 1 0 8 sum=0 min=0 max=0
+P 1 0 13 sum=0 min=0 max=0
+P 1 0 18 sum=0 min=0 max=0
+P 1 0 22 sum=0 min=0 max=0
+O 1 orbits=9 sizes: 42 42 42 84 84 42 14 14 14 total=378
+S 1 pairs=9 pairs_with_min>=3:0 sum_range=[0,0] nodes=1226984922 hist: 0:234
+representative 5
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 4 sum=0 min=0 max=0
+P 1 0 19 sum=0 min=0 max=0
+O 1 orbits=3 sizes: 182 182 14 total=378
+S 1 pairs=3 pairs_with_min>=3:0 sum_range=[0,0] nodes=409088339 hist: 0:78
+representative 6
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 3 sum=0 min=0 max=0
+P 1 0 5 sum=0 min=0 max=0
+P 1 0 24 sum=0 min=0 max=0
+P 1 0 27 sum=0 min=0 max=0
+P 1 24 27 sum=0 min=0 max=0
+O 1 orbits=6 sizes: 78 78 169 26 26 1 total=378
+S 1 pairs=6 pairs_with_min>=3:0 sum_range=[0,0] nodes=818329264 hist: 0:156
+representative 7
+P 1 0 1 sum=0 min=0 max=0
+P 1 0 6 sum=2 min=0 max=1
+O 1 orbits=2 sizes: 351 27 total=378
+S 1 pairs=2 pairs_with_min>=3:0 sum_range=[0,2] nodes=272796602 hist: 0:50 1:2
+== second program: semifield plane (representative 7), pair {0,6} (type I), first 8 third lines ==
+ l3=1: 0
+ l3=2: 0
+ l3=3: 1
+ l3=4: 0
+ l3=5: 0
+ l3=6: 1
+ l3=7: 0
+ l3=8: 0
+pair 0 6 arcs_mod_translations=2 (over 8 third lines) nodes=152371602
+== second program: Hering plane (representative 5), pair {0,1}, first 4 third lines ==
+ l3=1: 0
+ l3=2: 0
+ l3=3: 0
+ l3=4: 0
+pair 0 1 arcs_mod_translations=0 (over 4 third lines) nodes=76194387
