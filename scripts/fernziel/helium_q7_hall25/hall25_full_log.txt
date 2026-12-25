@@ -1,0 +1,44 @@
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=0/4: done=100 aborted=0 sols=0 nodes=10607317 time=8.595s (1234146 n/s) lc=0
+TOTAL time=8.595s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=1/4: done=100 aborted=0 sols=0 nodes=10581171 time=8.558s (1236428 n/s) lc=0
+TOTAL time=8.558s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=2/4: done=100 aborted=0 sols=0 nodes=10582517 time=8.699s (1216532 n/s) lc=0
+TOTAL time=8.699s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=3/4: done=100 aborted=0 sols=0 nodes=10585353 time=9.213s (1148913 n/s) lc=0
+TOTAL time=9.214s
+TASK  0 IIb u=626 (orb=6) d=0   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81674535 time=85.795s (951969 n/s) lc=0
+TOTAL time=85.796s
+TASK 11 IIb u=645 (orb=6) d=0   (orb=2) shard=0/1: done=386 aborted=0 sols=0 nodes=40921989 time=40.184s (1018357 n/s) lc=0
+TOTAL time=40.185s
+TASK 12 IIb u=645 (orb=6) d=1   (orb=1) shard=0/1: done=202 aborted=0 sols=0 nodes=21418180 time=22.565s (949183 n/s) lc=0
+TOTAL time=22.569s
+TASK 13 IIb u=645 (orb=6) d=3   (orb=2) shard=0/1: done=386 aborted=0 sols=0 nodes=40935252 time=41.605s (983894 n/s) lc=0
+TOTAL time=41.606s
+TASK 14 IIb u=645 (orb=6) d=inf (orb=1) shard=0/1: done=196 aborted=0 sols=0 nodes=20774645 time=22.881s (907924 n/s) lc=0
+TOTAL time=22.882s
+TASK  1 IIb u=626 (orb=6) d=2   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81632605 time=78.061s (1045759 n/s) lc=0
+TOTAL time=78.061s
+TASK  2 IIb u=626 (orb=6) d=4   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81455549 time=76.036s (1071280 n/s) lc=0
+TOTAL time=76.036s
+TASK  3 IIb u=627 (orb=6) d=0   (orb=1) shard=0/1: done=400 aborted=0 sols=0 nodes=42387113 time=37.913s (1118012 n/s) lc=0
+TOTAL time=37.913s
+TASK  4 IIb u=627 (orb=6) d=1   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81522280 time=84.523s (964504 n/s) lc=0
+TOTAL time=84.523s
+TASK  5 IIb u=627 (orb=6) d=2   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81619961 time=79.431s (1027557 n/s) lc=0
+TOTAL time=79.431s
+TASK  6 IIb u=627 (orb=6) d=4   (orb=1) shard=0/1: done=400 aborted=0 sols=0 nodes=42361741 time=42.377s (999635 n/s) lc=0
+TOTAL time=42.377s
+TASK  7 IIb u=630 (orb=6) d=0   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81576080 time=73.132s (1115470 n/s) lc=0
+TOTAL time=73.132s
+TASK  8 IIb u=630 (orb=6) d=1   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81610547 time=86.379s (944798 n/s) lc=0
+TOTAL time=86.379s
+TASK  9 IIb u=630 (orb=6) d=2   (orb=2) shard=0/1: done=770 aborted=0 sols=0 nodes=81695807 time=76.801s (1063736 n/s) lc=0
+TOTAL time=76.801s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=0/4: done=11 aborted=0 sols=0 nodes=25650831 time=29.479s (870153 n/s) lc=0
+TOTAL time=29.479s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=1/4: done=10 aborted=0 sols=0 nodes=23281097 time=27.047s (860756 n/s) lc=0
+TOTAL time=27.048s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=2/4: done=10 aborted=0 sols=0 nodes=23303973 time=27.892s (835513 n/s) lc=0
+TOTAL time=27.892s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=3/4: done=10 aborted=0 sols=0 nodes=23304018 time=26.834s (868441 n/s) lc=0
+TOTAL time=26.835s

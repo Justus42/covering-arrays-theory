@@ -1,0 +1,102 @@
+=== Helium q=7 & Hall(25) Reproduktion ===
+Datum: 2026-12-25T21:18:29Z
+Commit: 7ff6b39
+Verifiers-Check:
+verifiers/ca_verify.c: OK
+verifiers/verify_independent.py: OK
+verifiers/test_verifiers.py: OK
+
+=== Kompilieren ===
+Alle 8 C-Programme ohne Warnungen kompiliert.
+
+=== Teil 1: Verifikation aller 30 q=7-Zeugen (C check_q7 + unabhaengiges Python Blossom) ===
+OK q7_2slice_c16_R004_D024_M020.txt   c=16 |R|= 4 |E|=20 D_RS= 24 D_sw= 24 M=20 M/c=1.25000 ub=1.25000
+OK q7_2slice_c17_R004_D025_M021.txt   c=17 |R|= 4 |E|=21 D_RS= 25 D_sw= 25 M=21 M/c=1.23529 ub=1.23529
+OK q7_2slice_c19_R005_D029_M024.txt   c=19 |R|= 5 |E|=24 D_RS= 29 D_sw= 29 M=24 M/c=1.26316 ub=1.26316
+OK q7_2slice_c20_R005_D030_M025.txt   c=20 |R|= 5 |E|=25 D_RS= 30 D_sw= 30 M=25 M/c=1.25000 ub=1.25000
+OK q7_2slice_c23_R006_D035_M029.txt   c=23 |R|= 6 |E|=29 D_RS= 35 D_sw= 35 M=29 M/c=1.26087 ub=1.26087
+OK q7_2slice_c24_R006_D036_M030.txt   c=24 |R|= 6 |E|=30 D_RS= 36 D_sw= 36 M=30 M/c=1.25000 ub=1.25000
+OK q7_2slice_c27_R007_D041_M034.txt   c=27 |R|= 7 |E|=34 D_RS= 41 D_sw= 41 M=34 M/c=1.25926 ub=1.25926
+OK q7_box2_c13_R003_D019_M016.txt     c=13 |R|= 3 |E|=16 D_RS= 19 D_sw= 19 M=16 M/c=1.23077 ub=1.23077
+OK q7_box2_c18_R004_D026_M022.txt     c=18 |R|= 4 |E|=22 D_RS= 26 D_sw= 26 M=22 M/c=1.22222 ub=1.22222
+OK q7_box2_c28_R008_D044_M036.txt     c=28 |R|= 8 |E|=36 D_RS= 44 D_sw= 44 M=36 M/c=1.28571 ub=1.28571
+OK q7_cf_bridge2_c15_R002.txt         c=15 |R|= 2 |E|=17 D_RS= 19 D_sw= 19 M=17 M/c=1.13333 ub=1.13333
+OK q7_cf_bridge3_c25_R003.txt         c=25 |R|= 3 |E|=28 D_RS= 31 D_sw= 31 M=28 M/c=1.12000 ub=1.12000
+OK q7_cf_chain1_c10_R002.txt          c=10 |R|= 2 |E|=12 D_RS= 14 D_sw= 14 M=12 M/c=1.20000 ub=1.20000
+OK q7_cf_glue4_c28_R007.txt           c=28 |R|= 7 |E|=35 D_RS= 42 D_sw= 42 M=35 M/c=1.25000 ub=1.25000
+OK q7_cf_star_ctx_c05_R001.txt        c= 5 |R|= 1 |E|= 6 D_RS=  7 D_sw=  7 M= 6 M/c=1.20000 ub=1.20000
+OK q7_cf_star_ctx_c06_R001.txt        c= 6 |R|= 1 |E|= 7 D_RS=  8 D_sw=  8 M= 7 M/c=1.16667 ub=1.16667
+OK q7_cf_stars2_c10_R002.txt          c=10 |R|= 2 |E|=12 D_RS= 14 D_sw= 14 M=12 M/c=1.20000 ub=1.20000
+OK q7_cf_stars3_c15_R003.txt          c=15 |R|= 3 |E|=18 D_RS= 21 D_sw= 21 M=18 M/c=1.20000 ub=1.20000
+OK q7_cf_stars5_c25_R005.txt          c=25 |R|= 5 |E|=30 D_RS= 35 D_sw= 35 M=30 M/c=1.20000 ub=1.20000
+OK q7_free_c15_R004_D023_M019.txt     c=15 |R|= 4 |E|=19 D_RS= 23 D_sw= 23 M=19 M/c=1.26667 ub=1.26667
+OK q7_sh2ball_s3_c25_R007_D039_M032.txt c=25 |R|= 7 |E|=32 D_RS= 39 D_sw= 39 M=32 M/c=1.28000 ub=1.28000
+OK q7_shball_p8_c26_R008_D042_M034.txt c=26 |R|= 8 |E|=34 D_RS= 42 D_sw= 42 M=34 M/c=1.30769 ub=1.30769
+OK q7_shball_s2_c08_R002_D012_M010.txt c= 8 |R|= 2 |E|=10 D_RS= 12 D_sw= 12 M=10 M/c=1.25000 ub=1.25000
+OK q7_shball_s3_c14_R004_D022_M018.txt c=14 |R|= 4 |E|=18 D_RS= 22 D_sw= 22 M=18 M/c=1.28571 ub=1.28571
+OK q7_shball_s4_c22_R007_D036_M029.txt c=22 |R|= 7 |E|=29 D_RS= 36 D_sw= 36 M=29 M/c=1.31818 ub=1.31818
+OK q7_shball_s5_c32_R011_D054_M043.txt c=32 |R|=11 |E|=43 D_RS= 54 D_sw= 54 M=43 M/c=1.34375 ub=1.34375
+OK q7_shball_s6_c45_R016_D077_M060.txt c=45 |R|=16 |E|=61 D_RS= 77 D_sw= 77 M=60 M/c=1.33333 ub=1.35556
+OK q7_shpure_s3_c12_R003_D018_M015.txt c=12 |R|= 3 |E|=15 D_RS= 18 D_sw= 18 M=15 M/c=1.25000 ub=1.25000
+OK q7_shpure_s4_c21_R006_D033_M027.txt c=21 |R|= 6 |E|=27 D_RS= 33 D_sw= 33 M=27 M/c=1.28571 ub=1.28571
+OK q7_shpure_s5_c31_R010_D051_M041.txt c=31 |R|=10 |E|=41 D_RS= 51 D_sw= 51 M=41 M/c=1.32258 ub=1.32258
+VERIFIED 30/30 q=7 witnesses independently (full layer, Blossom C==Python).
+
+=== Teil 2: Hall(25) Symmetriereduktion, Verifikation & Positivkontrollen ===
+=== Hall(25) Symmetry Reduction Summary ===
+V=625, m0=5, sigma_D(V)=642
+|Stab_lin(IIb)|=24 (full=600), |Stab_lin(Ib)|=288 (full=7200)
+
+Type IIb (625, {0, 1}) non-inherited tasks:
+  IIb u=626 (inh   , |u_orb|=6) d=0   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=626 (inh   , |u_orb|=6) d=2   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=626 (inh   , |u_orb|=6) d=4   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=627 (inh   , |u_orb|=6) d=0   (|d_orb|=1, |line_stab|= 4): valid_triples=1540 -> 400 reps
+  IIb u=627 (inh   , |u_orb|=6) d=1   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=627 (inh   , |u_orb|=6) d=2   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=627 (inh   , |u_orb|=6) d=4   (|d_orb|=1, |line_stab|= 4): valid_triples=1540 -> 400 reps
+  IIb u=630 (inh   , |u_orb|=6) d=0   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=630 (inh   , |u_orb|=6) d=1   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=630 (inh   , |u_orb|=6) d=2   (|d_orb|=2, |line_stab|= 2): valid_triples=1540 -> 770 reps
+  IIb u=642 (U=m0^5, |u_orb|=1) d=0   (|d_orb|=6, |line_stab|= 4): valid_triples=1540 -> 400 reps
+  IIb u=645 (der   , |u_orb|=6) d=0   (|d_orb|=2, |line_stab|= 2): valid_triples= 772 -> 386 reps
+  IIb u=645 (der   , |u_orb|=6) d=1   (|d_orb|=1, |line_stab|= 4): valid_triples= 772 -> 202 reps
+  IIb u=645 (der   , |u_orb|=6) d=3   (|d_orb|=2, |line_stab|= 2): valid_triples= 772 -> 386 reps
+  IIb u=645 (der   , |u_orb|=6) d=inf (|d_orb|=1, |line_stab|= 4): valid_triples= 760 -> 196 reps
+  TOTAL IIb canonical triple tasks: 8530
+
+Type Ib (625, {0, 650}) non-inherited tasks:
+  Ib d=inf (|d_orb|=6, |line_stab|=48): valid_triples=1760 -> 41 reps
+
+Wrote /tmp/tmp.vxh0rnJkx2/hall25_data.txt (168391 bytes).
+SYMMETRY CHECK OK: 100% coverage of all 25 points u in l_inf\{625}, all 6 D-dirs, and all canonical 3-secant triples.
+SOLUTION CHECK OK: verified 0 SOL lines (0 distinct non-inherited arcs): {}
+TASK  0 IIb u=642 (orb=1) d=pos10 (orb=1) shard=0/1: done=10 aborted=0 sols=10 nodes=1059895 time=0.889s (1191815 n/s) lc=0
+TOTAL time=0.890s
+POSCTRL IIb: 10/10 vererbte Kegelschnitt-Boegen wiedergefunden.
+TASK  0 Ib  u= -1 (orb=1) d=pos5 (orb=1) shard=0/1: done=5 aborted=0 sols=5 nodes=11663877 time=9.657s (1207795 n/s) lc=0
+TOTAL time=9.657s
+POSCTRL Ib: 5/5 vererbte Kegelschnitt-24-Boegen wiedergefunden.
+
+=== Teil 2 (Schnellpruefung): IIb u=642 (alle 400 Reps) + Ib (alle 41 Reps) ===
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=0/4: done=100 aborted=0 sols=0 nodes=10607317 time=11.456s (925928 n/s) lc=0
+TOTAL time=11.456s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=1/4: done=100 aborted=0 sols=0 nodes=10581171 time=11.420s (926582 n/s) lc=0
+TOTAL time=11.420s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=2/4: done=100 aborted=0 sols=0 nodes=10582517 time=11.687s (905471 n/s) lc=0
+TOTAL time=11.689s
+TASK 10 IIb u=642 (orb=1) d=0   (orb=6) shard=3/4: done=100 aborted=0 sols=0 nodes=10585353 time=11.229s (942684 n/s) lc=0
+TOTAL time=11.229s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=0/4: done=11 aborted=0 sols=0 nodes=25650831 time=26.579s (965081 n/s) lc=0
+TOTAL time=26.579s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=1/4: done=10 aborted=0 sols=0 nodes=23281097 time=23.750s (980277 n/s) lc=0
+TOTAL time=23.750s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=2/4: done=10 aborted=0 sols=0 nodes=23303973 time=23.772s (980323 n/s) lc=0
+TOTAL time=23.772s
+TASK 15 Ib  u= -1 (orb=1) d=inf (orb=6) shard=3/4: done=10 aborted=0 sols=0 nodes=23304018 time=23.325s (999107 n/s) lc=0
+TOTAL time=23.325s
+SYMMETRY CHECK OK: 100% coverage of all 25 points u in l_inf\{625}, all 6 D-dirs, and all canonical 3-secant triples.
+SOLUTION CHECK OK: verified 0 SOL lines (0 distinct non-inherited arcs): {}
+(Fuer alle 15 IIb-Tasks inkl. u != 642: FULL_HALL25=1 ./scripts/fernziel/helium_q7_hall25/run_all.sh)
+
+=== FERTIG OK ===
