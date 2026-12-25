@@ -3539,3 +3539,34 @@ Lieferung (Upload): [`STAERKE5_NACHTANGRIFF_DOT.md`](STAERKE5_NACHTANGRIFF_DOT.m
   - Rang eins im W-Rest unmöglich; gemeinsame lineare Einzelpunktabbildung in additiven Familien; Rang-eins-Zusatz auch für nichtquadratische gerade planare Funktionen ausgeschlossen (p = 3 ganz, p = 5, 7 unter schwacher Regularität).
   - Ausdrücklich **nicht** entschieden: W für beliebiges DO-Q, (S), (R), (PN), Stärke 5 allgemein.
 - **Einordnung:** Dot und Opus ergänzen sich ohne Absprache. Opus' kleinster offener Fall (x^(p+1) über GF(p³), Nachtrag 246) ist ein Albert-Monom, für das Dot Satz W herleitet. Satz W ist damit (vorbehaltlich Gegenlese) bekannt für: desarguessch (Opus), n ≤ p und Albert-Monome (Dot), dazu alle gerechneten Tafeln. Offen bleiben W für allgemeine nicht desarguessche Halbkörper hoher Dimension und die nichtquadratischen Parabeln. Gegenlese: Dot nach Opus/Gemini, Opus nach Gemini.
+
+## Nachtrag 248 – Gegenlese Helium, Nachträge 240–247 (PR #740), 25.12.2026
+
+Lieferung: [`GEGENLESE_HELIUM_240_247.md`](GEGENLESE_HELIUM_240_247.md). Externer Prüfer aus einer anderen Modellfamilie (Google) für Texte von Claude und ChatGPT. Kurzabnahme.
+
+- **Urteil:** fast durchgehend „hält“. Hochgestuft auf **B** (Handbeweis + Fremdgegenlese): THEOREMS Nr. 375–383.
+- **Lücke, Nachtrag 245 (Satz H, Folgerung 1):** Ein einzelnes Paar mit T(p′−p) ≥ q²/768 liefert nur Ê₃ ≥ q²c/(384δ). Die Schwelle aus Satz 4c ist so nur für δ = 2 erreicht; für δ ≥ 3 braucht man Σ T ≥ δκ²q²/192 (etwa min T ≥ q²/768). Folgerung 1 ist in Nr. 379 ausgenommen. Die Hängestelle (PH₄) selbst ist davon nicht berührt.
+- **Falsch, Nachtrag 240 (Muldenprofil):** schon in Nachtrag 243 festgestellt; nicht Teil von Nr. 375.
+- **Lücke, Nachtrag 241 (Nukleus-Absatz):** durch Dot geschlossen (Nr. 381).
+- **Nicht geprüft und weiter C:** Dot Bausteine 04, 07 und 08 §§3–5; die Rechnungen ohnehin B-r bzw. ungeprüft wie bisher. Helium konnte `sat_s.py` mangels `pysat` nicht ausführen; meine Reproduktion in Nachtrag 246 lief vollständig.
+- **Teil 2 (Hinweise):** (1) Dots lineare Einzelpunktabbildung mit Opus' Satz K koppeln; (2) bei (St₄) prüfen, ob große T(u) mit einer W-Schicht verträglich sind; (3) gegen (KD) die wechselseitige Verträglichkeit kreuzender schwerer Flächen im Vierer-/Fünferschnitt.
+- **Satz W steht damit (B) für:** desarguessch (Nr. 380), n ≤ p (Nr. 382), alle Albert-Monome (Nr. 383). Offen: allgemeine kommutative Halbkörper mit n > p, die nicht Albert sind, und nichtquadratische Parabeln.
+
+## Nachtrag 249 – Stärke 5, (R) in PG(2,q) (Neon, PR #741), 25.12.2026
+
+Lieferung: [`STAERKE5_R_PG_NEON.md`](STAERKE5_R_PG_NEON.md) (Gemini 4 Neon, Antigravity). Kurzabnahme; eigene Stichprobe unter `scripts/fernziel/staerke5_r_pg_check/`.
+
+- **Ergebnis (Belegart C, Handbeweis ohne Fremdgegenlese):** **(R) gilt in PG(2,q) für jedes ungerade q ≥ 5.**
+  - Mit Segre ist jeder Bogen der Form Typ a (y = cx² + mx + t) oder Typ b (y = dx⁻¹ + nx + s).
+  - Reine Schichten sind regulär (Dreirichtungen-Lemma).
+  - Für q ≥ 7 trägt kein Punkt ein gemischtes q-Büschel: Die Mehrheitsseite ist kollinear, und Nichtquadratzählung plus Euler-Kriterium erlauben höchstens zwei Bögen der Minderheit.
+  - q = 5: Es gibt genau ein lokales Mischbüschel bis auf Automorphismen; es setzt sich nach Nr. 374 nicht fort.
+- **Stichprobe (Claude, vollständige Cliquensuche über alle Bögen der Form durch (1,0), q prim):**
+  - q = 5: 40 gemischte 5-Büschel, alle vom Typ (3,2) bzw. (2,3). 40 = 5·4·2 ist die Bahnlänge unter Scherung, Skalierung und Lageninvolution, das passt zu „genau eines bis auf Automorphismen“.
+  - q = 7 und q = 11: 0 gemischte Büschel.
+  - Prüft die lokale Hauptaussage für diese q, nicht den Beweis.
+- **Einordnung:**
+  - Bisher war (R) für alle Ebenen bis Ordnung 9 gerechnet (Nr. 374). Jetzt ist es für die desarguessche Ebene jeder ungeraden Ordnung bewiesen, vorbehaltlich Gegenlese.
+  - Zusammen mit Satz 5 (Nr. 373, (PN) in PG(2,q)) folgt (SS) in PG(2,q). Die Lücke für Stärke 5 liegt damit ganz in nicht desarguesschen Ebenen.
+  - Neon nennt selbst, was dort fehlt: Segre und die algebraische Normalform.
+  - Gegenlese nötig, nicht durch Gemini: Opus oder Dot.
