@@ -62,12 +62,14 @@ Usage:
   Cases:
     kontrolle
     ohneplanar:unabh:indep
+    lam=<k>   (n=1, prime p >= 5, k in {2, ..., p-2}, modulo {k, k^{-1}})
     unabh:indep
     unabh:dep=3 | unabh:dep=4
     unabh:indep:y3 | unabh:indep:yin=2,0 | unabh:indep:yin=0,2 | unabh:indep:yin=1,2 | unabh:indep:yin=2,1
     all_q25 [drat_dir]
     all_q27 [drat_dir]
 """
+import os
 import sys
 import time
 from pysat.solvers import Solver
@@ -225,6 +227,11 @@ def build_cnf(p, n, fall, use_starter=True, use_im=True, use_dep_break=False):
 
     if fall == 'kontrolle':
         pass
+    elif fall.startswith('lam='):
+        assert n == 1 and p >= 5
+        lam = int(fall.split('=')[1]) % p
+        assert lam not in (0, 1, p - 1)
+        cls.extend([[F(1, 1)], [F(lam, 1)]])
     elif fall == 'unabh:indep':
         assert n >= 2
         cls.extend([[F(e1, e1)], [F(e2, e1)], [F(e1pe2, e2)]])
@@ -277,6 +284,12 @@ def solve_one(p, n, fall, drat_path=None, timeout_s=None):
         if res is False:
             nlines = 0
             if drat_path is not None:
+                os.makedirs(os.path.dirname(drat_path) or '.', exist_ok=True)
+                cnf_p = drat_path[:-5] + '.cnf' if drat_path.endswith('.drat') else drat_path + '.cnf'
+                with open(cnf_p, 'w') as cfp:
+                    cfp.write(f"p cnf {pool.top} {len(cls)}\n")
+                    for c in cls:
+                        cfp.write(' '.join(map(str, c)) + ' 0\n')
                 prf = s.get_proof()
                 with open(drat_path, 'w') as fp:
                     for line in prf:
