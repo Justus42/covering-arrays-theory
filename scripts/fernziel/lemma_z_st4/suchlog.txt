@@ -1,0 +1,53 @@
+Suchprotokoll Lemma Z (St4)/(PH4), 25.12.2026, 4 Kerne (zeitweise 4-6 Prozesse), Python 3.13,
+OR-Tools 9.15, python-sat 1.9 (CaDiCaL 1.9.5, "cadical195"), networkx 3.7.
+Nicht Teil von run_all.sh (ausser wo vermerkt). Zeitgrenzen von aussen (timeout; Exit 124 = offen):
+CaDiCaL 1.9.5 in python-sat ignoriert interrupt(). Jede Zeile: Aufruf | Zeit | Ergebnis. Rohausgaben in logs/.
+
+== Reine W-Phantome (phantom.py q P), SAT
+phantom.py 4 0                  | 1 s   | UNSAT (delta=1, vollstaendig)                       [run_all.sh]
+phantom.py 4 0,u, u in {0,1,4,16,20,22,64,65,66,68,69,70} (alle 12 Faelle delta=2) | je <=1 s |
+     8 reine Phantome (u=1,4,16,22,65,66,68,70; M_W=6,4,5,6,5,6,6,5) -> witness/phantom_q4_r4_P0-u.txt,
+     4 UNSAT (u=0,20,64,69)                                                              [run_all.sh, logs/phantom_q4_d2.log]
+phantom.py 5 0                  | 2 s   | UNSAT (delta=1, vollstaendig)                       [run_all.sh]
+phantom.py 5 0,u, u in {0,26,125,130,137} (u=0 und die 4 Bahnen in B2) | 3-6 s | UNSAT     [run_all.sh]
+phantom.py 5 bahn:i, i=0..8 (9 Bahnen ausserhalb B2) | 3-5 s | UNSAT                       [run_all.sh]
+phantom.py 5 zufall:3:1 mit mehreren --enc/--solver (Kodierungs-/Loeservergleich, Parameter nicht einzeln protokolliert) | 4-8 s | UNSAT
+phantom.py 5 P, P = affine Gerade durch 0 (delta=5), 9 Richtungsbahnen | 6-11 s | UNSAT
+phantom.py 7 0                  | 739 s | UNSAT (delta=1, vollstaendig)                       logs/phantom_q7.log
+phantom.py 8 0                  | 3000 s | offen (timeout)                                     logs/phantom_d1.log
+phantom.py 9 0                  | 3000 s | offen (timeout)                                     logs/phantom_d1.log
+phantom.py 8 bahn:7 (= 0,522)   | 3610 s Wand, 2430 s CPU | offen (abgebrochen)          logs/phantom_q89.log
+phantom.py 9 bahn:9 (= 0,757)   | 3610 s Wand, 2418 s CPU | offen (abgebrochen)
+phantom.py 8 zufall:3:1 (= 0,1100,1719) | 3610 s Wand, 2416 s CPU | offen (abgebrochen)
+phantom.py 9 zufall:3:1 (= 0,1100,4662) | 3610 s Wand, 2438 s CPU | offen (abgebrochen)
+phantom.py 8/9 zufall:4:1       | nicht gestartet (Budget)
+phantom.py 8 0,u, u in {0,1,8,64,72,513,520,521,73,512,523} (delta=2, alle Faelle ausser 522) | je 400 s |
+     alle 11 offen (timeout 400 s)                                                                      logs/phantom_q8_d2.log
+phantom.py 5 zufall:2:1 --r 5 (Korang 5) | >10 min CPU | offen (abgebrochen)
+
+== M_W (w_cpsat.py q delta zeit threads seed [--hint datei]), CP-SAT
+w_cpsat.py 7 1 400 1 1          | 400 s | UNKNOWN, keine zulaessige Loesung (Schranke 1972)
+w_cpsat.py 7 2..5 ohne Hinweis  | abgebrochen (siehe oben)
+w_cpsat.py 7 1 400 1 1 --hint <nah_start.py 7 1 1> | 400 s | FEASIBLE M_W=1 = Startwert (Schranke 694)   logs/mw_q7.log
+w_cpsat.py 7 2 400 1 1 --hint <nah_start.py 7 2 1> | 400 s | FEASIBLE M_W=2 = Startwert (Schranke 42)
+w_cpsat.py 7 3..5               | nicht gestartet (zugunsten der Phantomlaeufe abgebrochen)
+
+== Ferne Schichten (fern.py q delta [--liste]), SAT
+fern.py 4 1 --liste <432 Transversalen> | 300 s  | offen (durch phantom.py 4 0 + Satz E1 erledigt)
+fern.py 4 2 --liste <432 Transversalen> | 5 s    | SAT, ferne Schicht M_W=3, kein Korrekturmultiset -> witness/W_q4_d2_fern.txt
+fern.py 5 1                     | 1500 s | offen (durch phantom.py 5 0 + Satz E1 erledigt)  logs/fern.log
+fern.py 5 2                     | 1500 s | offen                                              logs/fern.log
+
+== Transversalen (transversalen.py q --liste), SAT mit Sperrklauseln
+transversalen.py 4              | <1 s   | 432 (vollstaendig), 378 nichtlinear, alle additiv   [run_all.sh]
+transversalen.py 5              | <1 s   | 66 (vollstaendig), alle linear                       [run_all.sh]
+transversalen.py 7              | 28 s   | 71 (vollstaendig), alle linear                       [run_all.sh]
+transversalen.py 8              | 1114 s | 66 (vollstaendig), alle linear -> witness/transversalen_q8.txt   logs/transversalen.log
+transversalen.py 9              | 2400 s | abgebrochen; 407 gefunden, 67 linear, 54 nicht additiv -> witness/transversalen_q9.txt
+transversalen.py 11             | 2400 s | abgebrochen; 19 gefunden, alle linear -> witness/transversalen_q11.txt
+
+== Partielle Transversalen (partiell.py q zeit threads), CP-SAT
+partiell.py 5 (Parameter nicht protokolliert) | OPTIMAL | groesste ferne partielle Transversale 21, max. Ebenenschnitt 9 -> witness/I_q5_fern21.txt
+partiell.py 7 600 1             | 600 s  | FEASIBLE, ferne partielle Transversale |I|=34 (Schranke 49), max. Ebenenschnitt 33 = Satz V -> witness/I_q7_fern.txt                                  logs/partiell_q7.log
+satzv_test.py 5 200 1           | ~10 s  | Groessen 11..25, max. Schnitt 18 = Schranke        [run_all.sh]
+satzv_test.py 7 30 (Saat nicht protokolliert) | Zeit nicht protokolliert | Groessen 15..49, max. Schnitt 24 <= 33
