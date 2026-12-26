@@ -1,0 +1,20 @@
+Suchlaeufe zu docs/fernziel/LEMMA_Z_LIN_STRICH_OPUS.md (die ersten beiden auch in run_all.sh)
+Datum 26.12.2026, Hardware 4 vCPU, 15 GB RAM, bis zu 4 Laeufe gleichzeitig (Zeiten unter Last).
+Python 3.13, python-sat 1.9.dev27 (CaDiCaL 1.9.5 "cadical195"). Zeitgrenze von aussen (timeout 3600, Exit 124 = offen).
+SAT-Antworten ohne DRAT; erfuellende Belegungen wuerden ohne Loeser geprueft (geo.is_pure_phantom).
+Format: Aufruf | Zeitgrenze | Ergebnis | Loeserzeit / Wandzeit
+
+== A. Fenster (probe_sat.py fenster q ref s t [u]): reines 1-Phantom in [q]^5 = Bezugs-OA ausserhalb der Platte
+fenster 11 cat_x 0 1    | 3600 s | UNSAT | 125 s / 131 s
+fenster 11 cat_z 0 1    | 3600 s | UNSAT | 152 s / 157 s
+fenster 11 lin 0 1      | 3600 s | UNSAT | 137 s / 141 s
+fenster 11 cat_x 0 1 2  | 3600 s | UNSAT | 189 s / 193 s
+fenster 11 cat_z 0 1 2  | 3600 s | UNSAT | 250 s / 256 s
+fenster 13 cat_x 0 1    | 3600 s | UNSAT | 414 s / 421 s
+fenster 13 cat_z 0 1    | 3600 s | UNSAT | 427 s / 435 s
+
+== B. Freie Suche (probe_sat.py frei q n m typ = lemma_z_st1q_klein/phantom_sat.py frei), reines 1-Phantom in [11]^4
+frei 11 4 1 1  | 3600 s | offen (timeout) | - / 3600 s
+frei 11 4 1 2  | 2400 s | offen (timeout) | - / 2400 s (gleichzeitig mit Typ 3, 4 und Typ 1)
+frei 11 4 1 3  | 2400 s | offen (timeout) | - / 2400 s
+frei 11 4 1 4  | 2400 s | offen (timeout) | - / 2400 s

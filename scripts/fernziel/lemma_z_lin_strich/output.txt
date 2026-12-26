@@ -1,0 +1,54 @@
+== 1. Kontrollen (lineare und additive Codes GA, Invarianz unter Umbenennung)
+lin(7,5): exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+lin(8,5): exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+lin(9,5): exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+lin(11,5): exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+lin(13,5): exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+additiv (F_3-linear) q=9 (x,y,z,x+y+z,x+a y+b z^3), a=2, b=3: exakt=True GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+Umbenennung 0: Spalten [3, 2, 4, 0, 1], z jetzt Achse 1: GA=False F={1} PF={1}
+Umbenennung 1: Spalten [2, 3, 0, 1, 4], z jetzt Achse 0: GA=False F={0} PF={0}
+Umbenennung 2: Spalten [2, 4, 0, 1, 3], z jetzt Achse 0: GA=False F={0} PF={0}
+lin(11,5) umbenannt: GA=True F={0,1,2,3,4} PF={0,1,2,3,4}
+== 2. C(a, theta) mit quadratischem Orthomorphismus und linearem Mate, q = 11, 13
+q=11: quadratische Orthomorphismen theta_[A,B] (A != B): 12; Zahl der b mit theta - b bijektiv: [4] (davon 0 und 1, also lineare Mates a != 0, 1: [2]); (p-3)/2 = 4
+q=11: Codes C(a, theta): 24
+  exakt=True GA=False F={2} PF={2} GA-Fasern je Achse=[0, 0, 11, 0, 0]: 24
+q=13: quadratische Orthomorphismen theta_[A,B] (A != B): 20; Zahl der b mit theta - b bijektiv: [5] (davon 0 und 1, also lineare Mates a != 0, 1: [3]); (p-3)/2 = 5
+q=13: Codes C(a, theta): 60
+  exakt=True GA=False F={2} PF={2} GA-Fasern je Achse=[0, 0, 13, 0, 0]: 60
+== 3. GDR-Code der Laenge 6 (q = 11) und seine Fasern
+GDR-Code Laenge 6, q=11, theta = 2z + 5z^6: exakt=True GA=False F={3} PF={3} GA-Fasern je Achse=[0, 0, 0, 11, 0, 0]
+  GDR6 Fasern ueber Achse 0: 11x GA=False F={3} PF={3}
+  GDR6 Fasern ueber Achse 1: 11x GA=False F={3} PF={3}
+  GDR6 Fasern ueber Achse 2: 11x GA=False F={3} PF={3}
+  GDR6 Fasern ueber Achse 3: 11x GA=True F={0,1,2,4,5} PF={0,1,2,4,5}
+  GDR6 Fasern ueber Achse 4: 11x GA=False F={3} PF={3}
+  GDR6 Fasern ueber Achse 5: 11x GA=False F={3} PF={3}
+== 4. C* (q = 9), n = 5, 6, und die Fasern von C*(6)
+C*(5), q=9: exakt=True GA=False F={0} PF={} GA-Fasern je Achse=[9, 0, 0, 0, 0]
+C*(6), q=9: exakt=True GA=False F={0} PF={} GA-Fasern je Achse=[9, 0, 0, 0, 0, 0]
+  C*(6) Fasern ueber Achse 0: 9x GA=True F={1,2,3,4,5} PF={1,2,3,4,5}
+  C*(6) Fasern ueber Achse 1: 9x GA=False F={0} PF={}
+  C*(6) Fasern ueber Achse 2: 9x GA=False F={0,4} PF={}
+  C*(6) Fasern ueber Achse 3: 9x GA=False F={0} PF={}
+  C*(6) Fasern ueber Achse 4: 9x GA=False F={0,2} PF={}
+  C*(6) Fasern ueber Achse 5: 9x GA=False F={0} PF={}
+== 5. Lemma R: quadratische theta, laengste Codes der Form C_lang
+p=11: quadratische theta: 12, |{b : theta - b bijektiv}| in [4], (p-3)/2 = 4, laengster Code der Form C_lang: 6 = (p+1)/2 = 6
+p=13: quadratische theta: 20, |{b : theta - b bijektiv}| in [5], (p-3)/2 = 5, laengster Code der Form C_lang: 7 = (p+1)/2 = 7
+p=17: quadratische theta: 42, |{b : theta - b bijektiv}| in [7], (p-3)/2 = 7, laengster Code der Form C_lang: 9 = (p+1)/2 = 9
+p=19: quadratische theta: 56, |{b : theta - b bijektiv}| in [8], (p-3)/2 = 8, laengster Code der Form C_lang: 10 = (p+1)/2 = 10
+p=23: quadratische theta: 90, |{b : theta - b bijektiv}| in [10], (p-3)/2 = 10, laengster Code der Form C_lang: 12 = (p+1)/2 = 12
+p=11: C_lang mit allen 3 Mates != 0 (A=2, B=6): Laenge 6, exakt=True, GA=False, PF ueber z-Achse 3: True
+p=13: C_lang mit allen 4 Mates != 0 (A=2, B=5): Laenge 7, exakt=True, GA=False, PF ueber z-Achse 4: True
+== 6. Lemma N: alle PF-Codes der Laenge 5 und 6 ueber F_11 (Normalform)
+Laenge 5: exakt=True GA=False F={2} PF={2} GA-Fasern je Achse=[0, 0, 11, 0, 0] (z = Achse 2): 462 Codes
+Laenge 6: exakt=True GA=False F={3} PF={3} GA-Fasern je Achse=[0, 0, 0, 11, 0, 0] (z = Achse 3): 44 Codes
+== 7. Redei-Schranke erschoepfend, p = 11, 13
+p=11: normierte f mit |D(f)| <= (p+1)/2 = 6: {'affin': 1, 'nicht affin': 0}
+p=11: normierte f mit |D(f)| <= (p+3)/2 = 7: {'affin': 1, 'nicht affin': 29}, Verteilung |D|: {1: 1, 7: 29}
+p=13: normierte f mit |D(f)| <= (p+1)/2 = 7: {'affin': 1, 'nicht affin': 0}
+p=13: normierte f mit |D(f)| <= (p+3)/2 = 8: {'affin': 1, 'nicht affin': 46}, Verteilung |D|: {1: 1, 8: 46}
+== 8. Fensterproben q = 11 um C(3, theta): quer (cat_x) und laengs (cat_z) zur Sonderachse (SAT)
+fenster q=11 n=5 ref=cat_x Platte x0 in {0,1}, Phantom in x0=0: UNSAT
+fenster q=11 n=5 ref=cat_z Platte x0 in {0,1}, Phantom in x0=0: UNSAT
