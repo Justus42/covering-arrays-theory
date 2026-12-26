@@ -1,0 +1,12 @@
+run_all.sh wall-clock timings (non-deterministic; excluded from output.txt)
+SUMMARY PG(2,49) p=7 pair=(0,49) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=38.906s throughput=1.287e+06_nodes/s
+SUMMARY Hall(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=39.311s throughput=1.274e+06_nodes/s
+SUMMARY N(2,7) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=37.982s throughput=1.318e+06_nodes/s
+SUMMARY Zassenhaus(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=37.676s throughput=1.329e+06_nodes/s
+SUMMARY Andre_2_4 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=35.906s throughput=1.394e+06_nodes/s
+SUMMARY Andre_2_3 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=33.885s throughput=1.478e+06_nodes/s
+SUMMARY Andre_2_5 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=36.077s throughput=1.388e+06_nodes/s
+SUMMARY Andre_2_3_4 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=35.903s throughput=1.395e+06_nodes/s
+SUMMARY Andre_2_3_6 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=37.837s throughput=1.323e+06_nodes/s
+SUMMARY Fisher(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46 elapsed=37.222s throughput=1.345e+06_nodes/s
+total_wall_clock=256.830s
