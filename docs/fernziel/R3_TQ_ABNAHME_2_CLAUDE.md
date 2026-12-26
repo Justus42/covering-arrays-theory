@@ -4339,3 +4339,64 @@ Lieferung: [`OV5_PRIORITAET_DOT.md`](OV5_PRIORITAET_DOT.md).
   - Das Fernziel ist nur dann leichter, wenn der Beweis die vielen gekoppelten Quotienten eines Codes nutzt (Fables Lemma 2: die Familien N_XY über jeder Ebene A(Z_T)) und nicht über (Z₂^add) für einen einzelnen Quotienten läuft.
   - Das muss in jedem Auftrag ausdrücklich stehen.
 - **Nr. 409:** Die Folgerungen sind ergänzt, Weaver ist vermerkt.
+
+## Nachtrag 293 – Helium: Prüfstein Ordnung 49, additive Suche (#794), 26.12.2026
+
+[`HELIUM_ADD49.md`](HELIUM_ADD49.md) und [`scripts/fernziel/add49/`](../../scripts/fernziel/add49/).
+
+- **Ergebnis:** Eine Messung, kein Ausschluss.
+  - **Volle Suche:** Bei Ordnung 49 ist die vollständige Suche nicht machbar; die Knuth-Schätzung liegt bei etwa 7·10¹² Knoten je Ebene.
+  - **Abbruchkante:** Sie verschiebt sich von Tiefe 6 → 7 (Ordnung 25) auf **8 → 9 (Ordnung 49)**.
+    - Ursache sind überwiegend Rang-1-Kollisionen det(C_k − M_ijk) = 0.
+    - Hall(49), N(2,7) und Zassenhaus(49) sind darin von PG(2,49) nicht zu unterscheiden.
+  - **Skalar-Seed-Teilschnitt:** Er wiederholt das Muster von Ordnung 25. Die drei nichtdesarguesschen Ebenen sterben vollständig bei Tiefe 10–12, PG(2,49) läuft weiter.
+  - **Positivkontrolle:** Parabel und Hyperbel in PG(2,49) werden ab einem gesetzten Präfix exakt gefunden.
+- **Neuer Befund bei Ordnung 25:** In PG(2,25) tragen 22 von 274 Zweigen, nämlich die im F₂₅-Unterkörper, alle tiefen Knoten. In den Tiefen 9–13 sind 100 % der Leerungen exakte Koinzidenzen (Rang 0). Die übrigen Zweige verhalten sich wie Hall(25).
+- **Kopplung zweier Familien in einer gemeinsamen Suche** (`coupled_test.c`): Die Suche **stirbt nicht früher**; bei q = 25 und q = 49 wird dieselbe Maximaltiefe erreicht, mit Knotenlimit.
+  - Das widerspricht Dots Befund (Nachtrag 294) nicht. Dot koppelt vollständige Siebenerpräfixe paarweise samt Fortpflanzung; der Widerspruch entsteht dort ebenfalls erst ab Tiefe 7.
+- **Reproduktion:** `run_all.sh` lief bei mir in 501 s (2 Kerne; das Skript braucht `bash`); `output.txt` identisch.
+- Kein Eintrag.
+
+## Nachtrag 294 – Dot: gekoppelte Quotienten-Spreizungen (Upload), 26.12.2026
+
+Lieferung: [`MDS_QUOTIENTEN_KOPPLUNG_DOT.md`](MDS_QUOTIENTEN_KOPPLUNG_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_kopplung_dot/`](../../scripts/fernziel/mds_kopplung_dot/), mit fremden Eingaben, die als solche gekennzeichnet sind.
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Abbruch in z2add.c:** Die verschobenen singulären Determinantenkegel der Paarinterpolanten P_ik(j) überdecken eine freie Klasse. Tiefenhistogramme unabhängig nachgerechnet, identisch mit Opus.
+  - **Lemma Q:** Zwei Familien eines additiven Stärke-5-Codes über derselben Ebene liefern mit zwei Ankern eine weitere partielle Spreizung aus den Quotienten Q_j = R^r_j (R^s_j)⁻¹. Bei drei Familien kommen die Dreiecksregel (H) und eine 6×6-Rangbedingung (G) dazu.
+    - Nachvollzogen: Ein singuläres Q_j − Q_l gäbe ein Codewort mit fünf Nullstellen, bei Abstand q − 2 sind höchstens vier erlaubt.
+  - **Rechnung Ordnung 25:** Alle 6790 Siebenerpräfixe der 20 nichtdesarguesschen Vertreter (Paar {25,0}) sind paarweise unverträglich (1,46 Mio. Paare, keine Kante). Das ist ein neuer, lokaler Weg; ein neues Ergebnis jenseits von Nr. 401/403/409 ist es nicht.
+  - **Lemma F und Satz A-Kopplung:** Bei drei gekoppelten André-Quotienten mit genügend gemeinsamen unverdrehten Klassen fallen die Körper zusammen (für p ≥ 11, unter einer Mengenbedingung). Daraus folgt eine Frobenius-Paritätsbedingung (5). Bedingt: Dass die Quotienten André-Typ mit passenden Achsen haben, ist nicht hergeleitet.
+  - **Ordnung 49, Piloten:** Tiefe 7 lässt 4920 Kanten, Tiefe 9 null. Das ist ein Pilot (120 Präfixe), kein Volltest.
+- **Reproduktion:** `run.sh` lief in 236 s; beide Referenzvergleiche OK.
+- **Einordnung:**
+  - Der richtige Hebel für das Fernziel: Die Kopplung braucht kein Open problem 3.
+  - Die Brücke von einer beliebigen nichtregulären Ebene zu einem verbotenen markierten Paket fehlt noch.
+  - Beide Prüfsteine (Helium, Dot) zeigen übereinstimmend die Abbruchkante bei Tiefe 9 für Ordnung 49.
+- Gegenlese aus anderer Modellfamilie offen, gebündelt mit dem Hall-Auftrag (Opus), sobald der zurück ist.
+- Kein Eintrag.
+
+## Nachtrag 295 – Opus: Hall-Quotienten additiver Codes (#795), 26.12.2026
+
+[`STAERKE5_HALL_OPUS.md`](STAERKE5_HALL_OPUS.md) und [`scripts/fernziel/staerke5_hall/`](../../scripts/fernziel/staerke5_hall/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Der volle Hall-Ausschluss für alle p ist nicht bewiesen.**
+  - **Für alle p gezeigt:**
+    - Satz H1: Reduktion auf das Kernproblem (HK) mit Bedingungen (B) und (I).
+    - Satz H2: Die Ψ_m sind Komponenten der Spreizung des zweiten Quotienten A(Z_{X,Y,β}). Das ist dieselbe Kopplungsidee wie Dots Lemma Q, unabhängig gefunden.
+    - Satz H3: Nur geerbte Klassen oder nur Baer-Klassen sind jeweils lösbar.
+    - Lemma H4 (duale Bogenform) und Lemma SK (Segre-Kegelschnitt).
+    - **Satz R1:** Bei Rang 1 der Familie über einer Baer-Klasse ist der Code unmöglich, wenn das verborgene Paar vom Typ dd oder dh ist.
+  - **Die Hürde:** Ohne Rang 1 kennt man nur eine Tangente pro Punkt. Beim Typ hh fehlt ein Hüllkurvenschritt für virtuelle Tangentensysteme.
+  - **p = 5:**
+    - Befund T25: Lemma DD hat in allen 8 Paarbahnen von Hall(25) keine Lösung (neues Programm `dd.c`).
+    - Kern K25: 1 Baer- und 11 geerbte Klassen sind unlösbar und minimal.
+    - Rang-1-Schwelle: 11 geerbte Klassen sind lösbar, 12 nicht.
+  - **p = 7:** 1 Baer- und 12 geerbte Klassen sind lösbar; größere Fälle bleiben unentschieden.
+- **Mechanismus:** Er ist eine Baer-Klasse zusammen mit vielen geerbten Klassen. Das deckt sich mit Dots Kegelüberdeckung (Nachtrag 294) und Heliums Abbruchkante (Nachtrag 293).
+- **Reproduktion:** `run_all.sh` lief bei mir in 704 s; `output.txt` identisch.
+- **Einordnung:**
+  - Satz R1 ist der erste körpergrößenunabhängige Ausschluss im Hall-Strang, wenn auch unter der Rang-1-Annahme.
+  - Zusammen mit Dots Lemma F ist die Kopplung zweier oder dreier Quotienten jetzt von zwei Modellfamilien unabhängig als Hebel bestätigt.
+- Gegenlese aus anderer Modellfamilie offen (Google), gebündelt mit Nachtrag 294 (Dot). Kein Eintrag.

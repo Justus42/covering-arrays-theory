@@ -1,0 +1,7 @@
+57 sols=0 nodes=5762 maxdepth=9 status=limit
+114 sols=0 nodes=5734 maxdepth=9 status=limit
+168 sols=0 nodes=4531 maxdepth=9 status=limit
+224 sols=0 nodes=4686 maxdepth=9 status=limit
+records=120 pair4=1035 edges=0 triangles=0 empty=0 AC=49 matching=0 singleton=986
+work/andre49.rec total 4920 singleton 0 min-max 0 0 minmax-dom 20 76
+work/deep49.rec total 4680 singleton 1572 min-max 6 20 minmax-dom 1 9

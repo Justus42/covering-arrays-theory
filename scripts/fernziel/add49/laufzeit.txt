@@ -1,0 +1,23 @@
+# HELIUM-ADD49 timings
+start_utc=2026-12-26T18:20:16Z
+A1_q25_83=18.471s
+A1_q25_7=4.315s
+A1_q25_11=4.200s
+A1_q25_41=4.238s
+A2_q25_branch_split=21.746s
+B_pg49_positive_control=7.192s
+C_q49_knuth=7.565s
+D1_q49_0_49_10M_wall4=260.964s
+D1_pg49_elapsed=258.958 rate=38616.3
+D1_hall49_elapsed=259.802 rate=38490.9
+D1_n27_elapsed=259.779 rate=38494.2
+D1_zass49_elapsed=260.902 rate=38328.6
+D2_q49_0_1_2M_wall4=52.457s
+D2_pg49_elapsed=51.264 rate=39014.1
+D2_hall49_elapsed=50.912 rate=39283.8
+D2_n27_elapsed=52.396 rate=38170.8
+D2_zass49_elapsed=51.018 rate=39201.9
+E_q49_scalar_seed=26.812s
+F_coupled_test=36.324s
+total_wall=449.770s
+end_utc=2026-12-26T18:27:46Z
