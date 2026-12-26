@@ -4064,3 +4064,30 @@ Lieferung (Upload): [`GDR_ADDITIVE_MDS_25_27.pdf`](GDR_ADDITIVE_MDS_25_27.pdf) (
   3. **Konsistenzprüfung für Befund Z25:** Weaver (Dissertation, Delaware 2026) hat nach GDR erschöpfend nach Ovalen in 20 der 21 Translationsebenen der Ordnung 25 gesucht; die Tabellen hat GDR nicht gesehen. Fables Befund Z25 sagt: keine Parabeln, also keine Ovale mit der Translationslinie als Tangente, in nicht desarguesschen Ebenen. Die bekannten Ovale passen dazu: das Rosati-Oval in N(2,5) und die vererbten Kegelschnitte in Hall-Ebenen schneiden ℓ∞ in zwei Punkten. Weavers Tabellen wären der unabhängige Abgleich.
   4. **Hebel für den allgemeinen Fall:** Adriaensen–Ball 2023, Satz 1.2: Zwei disjunkte lineare Projektionen erzwingen Linearität. Penttila–Van de Voorde: Ein einziger desarguesscher induzierter Spread genügt.
 - **Einordnung:** Satz A25 ist nach Stand dieser Wache ein **echtes, bisher unveröffentlichtes Ergebnis** zur additiven MDS-Vermutung und damit ein Einreichungskandidat. Vor einer Einreichung braucht es die maßgebliche Literaturwache (ChatGPT) und die Prüfung der Quanten-Folgerung.
+
+## Nachtrag 279 – Dot: obere MDS-Kante, Packungstest p = 7, Satz G (Upload), 26.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_PACKUNGEN_DOT.md`](MDS_OBERE_KANTE_PACKUNGEN_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_packungen_dot/`](../../scripts/fernziel/mds_packungen_dot/). Kurzabnahme; das ersetzt keine Fremdgegenlese.
+
+- **Reproduktion:** `PYTHONSAFEPATH=1 sh run.sh` lief bei mir in 114 s und gibt „Referenzvergleich: identisch“ aus.
+  - Je Typ 16 752 Matrizen; nach allen sieben Spalten bleibt keine.
+  - Beide Endtests (Färbung und Überdeckung) liefern dieselben Zahlen.
+  - Die SHA256 der Register stimmen mit der Referenz überein.
+- **Selbst nachvollzogen (§3.1, §3.3), alle Schritte stimmen:**
+  - Gleichheit im Dreiecksungleichungsschritt: Jedes Codewort im Abstand 3 von x hat Gewicht 5 und stimmt in a und b mit x überein.
+  - Paarregel an x punktiert in i: m = 1 + deg_i und u = 8 − 2m ∈ {0, 2}, also deg_i ∈ {2, 3}.
+  - Jede Zeile und jede Spalte partitioniert die 35 Tripel.
+  - Die drei Cliquenarten der Färbung: zwei Wörter mit Trägern {a,b,i,j,k} und {a,b,i,j,k′}, die in a (bzw. b) und i übereinstimmen, haben Abstand ≤ 4.
+  - Im Code: Die Cliquen in `matrix_color.cpp` entsprechen genau §3.3. Die Normierung (Bahnvertreter in der ersten Zeile, t nach Teilen sortiert, übrige Zeilen sortiert) benutzt nur echte Umbenennungen.
+- **Einordnung:**
+  - **Satz P7** (kein (9, 7⁵, 5)₇-Code) ist als Aussage bekannt (KKÖ 2015, Kor. III.8). Neu ist die Route: ein körperfreier lokaler Test um ein Spaltenpaar, ohne jede Linearitäts- oder Hüllenannahme.
+    - Ein solcher lokaler Test ist für die Gesamtvermutung interessant, weil er bei keiner algebraischen Struktur ansetzt.
+    - Ob er für p ≥ 11 trägt, ist offen; Dot hat ihn dort nicht begonnen (§3.4).
+  - **§1.2** sagt: Eine einzige lineare doppelte Punktierung schließt C aus (Fourier, Segre, Satz K).
+  - **§1.3** führt V1 auf die Corrádi-Halbkreuzvermutung zurück. Für Halbkreuzgröße 7 ist die Gitterstarrheit laut Bericht bekannt; für p = 11 ist sie offen.
+  - **Satz G** senkt die Schranke für gruppenaffine Hüllen von p + 2 auf p + 1.
+  - Kein THEOREMS-Eintrag vor der Fremdgegenlese, die aus einer anderen Modellfamilie kommen muss (Dot ist OpenAI).
+- **Kontrollpunkte für die Gegenlese:**
+  - Vollständigkeit der Normierung in `registry.py` (Schritt 4/5): Wird jede echte Matrix auf einen Vertreter abgebildet?
+  - §1.2: Herleitung „E = 0“ und Schluss von der Kegelschnittgleichung auf eine einzige Faser.
+  - Satz G: Schritt „Rang 1 je Koordinate ⇒ gemeinsame Karten ⇒ C ⊂ W, dim W = p − 1“.
