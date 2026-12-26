@@ -1,0 +1,102 @@
+== A  Hall-Spreizungen: Bahnen verborgener Paare (Nr, Typ, Groesse, Vertreter)
+p=3
+0 hh 3 0 1 ('h', (0, 1)) ('h', (0, 2))
+1 hh 12 0 2 ('h', (0, 1)) ('h', (1, 1))
+2 dh 24 0 6 ('h', (0, 1)) ('d', (1, 0))
+3 dd 2 6 7 ('d', (1, 0)) ('d', (0, 1))
+4 dd 4 6 8 ('d', (1, 0)) ('d', (1, 1))
+p=5
+0 hh 60 0 1 ('h', (0, 1)) ('h', (0, 2))
+1 hh 10 0 3 ('h', (0, 1)) ('h', (0, 4))
+2 hh 60 0 4 ('h', (0, 1)) ('h', (1, 1))
+3 hh 60 0 5 ('h', (0, 1)) ('h', (1, 2))
+4 dh 120 0 20 ('h', (0, 1)) ('d', (1, 0))
+5 dd 3 20 21 ('d', (1, 0)) ('d', (0, 1))
+6 dd 6 20 22 ('d', (1, 0)) ('d', (1, 1))
+7 dd 6 20 23 ('d', (1, 0)) ('d', (2, 1))
+p=7
+0 hh 168 0 1 ('h', (0, 1)) ('h', (0, 2))
+1 hh 168 0 2 ('h', (0, 1)) ('h', (0, 3))
+2 hh 21 0 5 ('h', (0, 1)) ('h', (0, 6))
+3 hh 168 0 6 ('h', (0, 1)) ('h', (1, 1))
+4 hh 168 0 7 ('h', (0, 1)) ('h', (1, 2))
+5 hh 168 0 9 ('h', (0, 1)) ('h', (1, 4))
+6 dh 336 0 42 ('h', (0, 1)) ('d', (1, 0))
+7 dd 4 42 43 ('d', (1, 0)) ('d', (0, 1))
+8 dd 8 42 44 ('d', (1, 0)) ('d', (1, 1))
+9 dd 8 42 45 ('d', (1, 0)) ('d', (2, 1))
+10 dd 8 42 46 ('d', (1, 0)) ('d', (3, 1))
+== B  Lemma DD vollstaendig in Hall(25), alle 8 Paarbahnen (erwartet sols=0)
+Paar 0 1:
+depths 3:1 4:274 5:29224 6:748979 7:4641 8:4
+sols=0 nodes=783123 status=done
+Paar 0 3:
+depths 3:1 4:274 5:29134 6:745122 7:4951 8:1 9:1
+sols=0 nodes=779484 status=done
+Paar 0 4:
+depths 3:1 4:274 5:29323 6:753643 7:4516 8:1
+sols=0 nodes=787758 status=done
+Paar 0 5:
+depths 3:1 4:274 5:29176 6:746328 7:4909 8:1
+sols=0 nodes=780689 status=done
+Paar 0 20:
+depths 3:1 4:274 5:29118 6:746214 7:4870 8:4 9:1
+sols=0 nodes=780482 status=done
+Paar 20 21:
+depths 3:1 4:274 5:29192 6:748073 7:5043 8:7
+sols=0 nodes=782590 status=done
+Paar 20 22:
+depths 3:1 4:274 5:29190 6:747986 7:5043 8:7
+sols=0 nodes=782501 status=done
+Paar 20 23:
+depths 3:1 4:274 5:29201 6:748343 7:5070 8:7
+sols=0 nodes=782896 status=done
+== B' Positivkontrolle PG(2,25), Paar 0 3 der regulaeren Spreizung (erwartet sols=2)
+depths 3:1 4:274 5:29134 6:746579 7:66803 8:414425 9:1306876 10:549293 11:2923 12:6 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2
+sols=2 nodes=3116338 status=done
+== C  Was toetet die Suche: Kern 1 Baer + 11 geerbte (Paar 0 1), jede Streichung loesbar
+typ d 6 sols=1 nodes=4 status=stopped
+typ h 18 sols=1 nodes=25787 status=stopped
+kern [5, 11, 2, 9, 4, 10, 22, 17, 6, 1, 8, 15] hhhhhhdhhhhh sols=0 nodes=1159762 status=done
+ohne 5 sols=1 nodes=15319 status=stopped
+ohne 11 sols=1 nodes=15203 status=stopped
+ohne 2 sols=1 nodes=16407 status=stopped
+ohne 9 sols=1 nodes=14798 status=stopped
+ohne 4 sols=1 nodes=20466 status=stopped
+ohne 10 sols=1 nodes=20729 status=stopped
+ohne 17 sols=1 nodes=20998 status=stopped
+ohne 6 sols=1 nodes=21744 status=stopped
+ohne 1 sols=1 nodes=20821 status=stopped
+ohne 8 sols=1 nodes=20215 status=stopped
+ohne 15 sols=1 nodes=21109 status=stopped
+== C' Zufallsproben 1 Baer + k geerbte (Seed 1)
+d=1 k=9 [7, 19, 8, 6, 12, 1, 13, 4, 11, 2] sols=1 nodes=518 status=stopped
+d=1 k=9 [11, 3, 17, 7, 5, 8, 0, 18, 14, 12] sols=1 nodes=1465 status=stopped
+d=1 k=11 [17, 3, 4, 11, 6, 0, 19, 16, 14, 7, 10, 1] sols=1 nodes=329672 status=stopped
+d=1 k=11 [5, 16, 6, 11, 18, 7, 3, 1, 12, 2, 8, 17] sols=1 nodes=187111 status=stopped
+d=1 k=13 [14, 15, 1, 2, 9, 13, 8, 17, 12, 18, 4, 6, 11, 16] sols=0 nodes=933345 status=done
+d=1 k=13 [8, 15, 16, 4, 19, 7, 17, 12, 5, 10, 14, 6, 3, 0] sols=0 nodes=941316 status=done
+== D  Rang-1-Fall (Satz R1): p=5, Typ dd (20 Klassen), dh (19), hh (18, alle vier hh-Bahnen)
+sols=0 nodes=28161 status=done
+sols=0 nodes=28500 status=done
+sols=0 nodes=30415 status=done
+sols=0 nodes=29940 status=done
+sols=0 nodes=30214 status=done
+sols=0 nodes=29935 status=done
+Schwelle p=5 (erste K Klassen):
+K=10
+sol 0 1 3 19 2 12 6 13 7 16
+sols=1 nodes=28 status=stopped
+K=11
+sol 5 2 18 3 4 20 14 6 13 17 7
+sols=1 nodes=47847 status=stopped
+K=12
+sols=0 nodes=53208 status=done
+== E  Lemma SK (Segre-Kegelschnitt), vollstaendige Probe
+q=5 getestet=48 treffer=3 fehler=0  Punkte von C0 mit allen Koord.!=0: 3
+q=7 getestet=180 treffer=5 fehler=0  Punkte von C0 mit allen Koord.!=0: 5
+q=9 getestet=448 treffer=7 fehler=0  Punkte von C0 mit allen Koord.!=0: 7
+q=11 getestet=900 treffer=9 fehler=0  Punkte von C0 mit allen Koord.!=0: 9
+q=13 getestet=1584 treffer=11 fehler=0  Punkte von C0 mit allen Koord.!=0: 11
+q=25 getestet=13248 treffer=23 fehler=0  Punkte von C0 mit allen Koord.!=0: 23
+== Ende
