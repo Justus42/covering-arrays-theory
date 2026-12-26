@@ -4277,3 +4277,41 @@ Lieferung: [`GDR_PSEUDO_OVALE_UNGERADE.pdf`](GDR_PSEUDO_OVALE_UNGERADE.pdf) (20 
   2. Unabhängige Bestätigung von Nr. 401 bzw. direkte rechnerische Klassifikation der Pseudo-Ovale in PG(5,5) auf anderem Weg.
   3. Die maßgebliche Literaturwache (ChatGPT) vor jeder Einreichung.
   - Bis dahin keine Außenkommunikation. Satz Ä und Nr. 401 stammen beide aus der Claude-Familie (Opus, Fable); die Gegenlese muss daher von OpenAI oder Google kommen.
+
+## Nachtrag 290 – Astra: Moonshot obere MDS-Kante (#790), 26.12.2026
+
+[`MDS_OBERE_KANTE_MOONSHOT_ASTRA.md`](MDS_OBERE_KANTE_MOONSHOT_ASTRA.md) und [`scripts/fernziel/mds_moonshot_astra/`](../../scripts/fernziel/mds_moonshot_astra/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Ranglücke:** In jedem (p+1, p^{p−2}, 4)_p-Code (p ≥ 7 prim) erzwingen zwei unabhängige separable Relationen Linearität bis auf Symbolkarten. Der Relationsrang springt von ≤ 1 direkt auf 3. Beweismittel: Vergleich zweier Fourierentwicklungen nach Phasenwechsel, dazu Rédei und Segre.
+  - **Folgerung mit Satz K:** Für einen hypothetischen (p+2, p^{p−2}, 5)_p-Code hat jede Punktierung Rang ≤ 1 und der Code Rang ≤ 2. Die gruppenaffinen Hüllen bilden ein Matching, also höchstens (p+1)/2 statt p+1 (Satz G, Nr. 408).
+  - **Reduktion:** Es genügt, 3p − 4 unabhängige Rechteckzeilen auf drei Ausgabespalten auszuschließen.
+  - Die Nichtexistenz für p ≥ 11 bleibt offen.
+- **Reproduktion:** `run_all.sh` lief in 1 s; `diff` gegen `reference.txt` leer.
+- Gegenlese aus anderer Modellfamilie offen, gebündelt mit dem Abschnitt obere Kante (Nachträge 281, 284, 287, 288). Kein Eintrag.
+
+## Nachtrag 291 – Helium: Gegenlese der (OV_5)-Kette und direkte Entscheidung in PG(5,5) (#791), 26.12.2026
+
+[`GEGENLESE_OV5_HELIUM.md`](GEGENLESE_OV5_HELIUM.md) und [`scripts/fernziel/ov5_helium/`](../../scripts/fernziel/ov5_helium/). Gegenleser aus anderer Modellfamilie (Google; Autoren Opus und Fable).
+
+- **Teil A, Gegenlese:**
+  - **Satz Ü hält.** Präzisierungen: Bruck-Schritt, Normierung, duale Spreizung.
+  - **Satz Ä (a) hält**, sogar punktweise. Aus einem Pseudo-Oval entsteht bei A_W die duale Quotientenspreizung S_W = Δ_W^⊥ mit dem Paar {τ_W^⊥, S_k}. „Alle Ebenen, alle Paare“ deckt das ab, weil für p prim jede Translationsebene der Ordnung p² eine GL(4,p)-Bahn von Spreads ist.
+  - **Satz Ä (b) hält mit Korrektur:** Die Selbstdualität der Regularität von 1-Spreads in PG(3,p) muss ausdrücklich dastehen. Casse–Thas–Wild ist in der MDPI-Fassung von Hirschfeld–Thas (2025) Theorem 26, nicht 7.2.
+  - **Nr. 401 deckt p = 5 vollständig ab:** alle 21 Klassen, je 325 Paare in 237 Bahnen.
+  - **Gesamturteil: (OV_5) folgt.**
+- **Teil B, unabhängige direkte Rechnung** ohne Bögen der Form und ohne Casse–Thas–Wild:
+  - Die Spreads von PG(3,5) wurden über die Klein-Quadrik neu klassifiziert: 21 Klassen, Bahnformel OK, Bijektion 21/21 mit Fables `c25.txt`.
+  - Dann direkte Suche nach Pseudo-Ovalen in Normalform, über alle 49 Paare (Spread, Tangente) mit zwei unabhängigen Solvern: einem geometrischen (`pv5_direct`) und einem als additiver Code (`pv5_check2`).
+  - Ergebnis: In den 48 nicht regulären Bahnen keine Lösung; in der regulären Bahn genau der Pseudo-Kegelschnitt (Positivkontrolle).
+  - Kontrolle p = 3: nur elementar, Hall(9) mit DRAT VERIFIED.
+  - Für p = 5 gibt es kein DRAT; drat-trim lief bei Hall(25) ins Zeitlimit.
+- **Reproduktion:** `run_all.sh` lief bei mir in 561 s (2 Kerne, drat-trim aus den Quellen gebaut).
+  - `output.txt` unterscheidet sich nur in drei Zeitangaben (`elapsed_s`, verification time); alle Ergebnisse sind identisch, Hall(9) DRAT VERIFIED.
+- **Bewertung:** (OV_5) ist auf zwei unabhängigen Wegen belegt.
+  - **Weg 1:** Satz Ü/Ä (Opus), fremd gegengelesen (Helium), plus Nr. 401 (Fable, B-r). Das erfüllt die Bedingungen für B.
+  - **Weg 2:** Heliums direkte Klassifikation, zwei Implementierungen, nicht fremd gegengelesen.
+  - THEOREMS **Nr. 409 (B)**.
+  - Satz Ä (b) ist im Eintrag mit der Korrektur zitiert.
+- **Folgerungen** für TGQ der Ordnung (25,25) (T(O) ≅ Q(4,25)) und Elations-Laguerre-Ebenen der Ordnung 25 (miquelsch): nach Payne–Thas, Steinke, Löwen und Joswig, **nur sekundär geprüft**. Bis zur Primärprüfung nicht als Ergebnis führen.
+- **Neuheit:** Laut Literaturwache (Nachtrag 289) ist p = 5 der kleinste offene ungerade Fall von Open problem 3. Vor jeder Außenkommunikation die maßgebliche Literaturwache (ChatGPT). Dazu wünschenswert: DRAT für p = 5 oder ein dritter Solver einer anderen Modellfamilie.

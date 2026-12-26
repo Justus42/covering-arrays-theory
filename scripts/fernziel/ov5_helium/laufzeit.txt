@@ -1,0 +1,5 @@
+total_wall_seconds=305
+cpu_cores=4
+date_utc=2026-12-26T16:07:58Z
+compiler=gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+python=Python 3.12.16
