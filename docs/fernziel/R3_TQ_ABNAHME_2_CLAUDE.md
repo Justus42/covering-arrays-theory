@@ -4164,3 +4164,48 @@ Lieferung: [`MDS_OBERE_KANTE_PACKUNGEN_DOT.md`](MDS_OBERE_KANTE_PACKUNGEN_DOT.md
   - Die Zeitangaben stehen getrennt in `laufzeit.txt`, wie vorgesehen.
 - **Einordnung:** Der rechnerische Weg zu (Z₂) endet bei q = 25 bzw. 27. Jenseits davon braucht es den Beweis (Opus-Auftrag (Z₂), läuft) oder eine neue Reduktion.
 - Kein Eintrag.
+
+## Nachtrag 284 – Dot: V1 bei p = 11 über den Halbkreuz-Anschluss (Upload), 26.12.2026
+
+Lieferung: [`MDS_V1_HALBKREUZ_P11_DOT.md`](MDS_V1_HALBKREUZ_P11_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_v1_halbkreuz_dot/`](../../scripts/fernziel/mds_v1_halbkreuz_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **§1.1:** Jede Nichtnullfrequenz einer einzelnen Farbe hat den Typ T, also (p−1)/2 Doppelwerte und einen Einzelwert. Das folgt aus Parseval über die Wurzelgeraden.
+  - **§1.2:** Die an einem Loch fehlenden Farben liefern p Phasenfunktionen mit disjunkten Fourierträgern.
+  - **§2:** Ein nichtlineares Zentrumssystem hätte bei p = 11 einen Periodenquotienten der Dimension ≥ 4. Dafür werden Rédei für r = 2 und Szabó–Ward 1998 für r = 3 zitiert und nicht nachgerechnet.
+  - **§3:** Die symmetrisierte Zweipunkt-Relaxation verlangt im Mittel mehr als 9/25 nichtquadratische Fourierenergie. Das zeigt ein exaktes rationales duales Zertifikat: 91 455 193 / 252 000 000.
+  - Die Relaxation selbst ist aber erfüllbar; es gibt einen rationalen Primalzeugen, der kein Code ist.
+- **V1 bleibt offen.** Die fehlende Information ist die Phasenkopplung g_rs·g_uv = g_(r+u,s+v).
+- **Reproduktion:** `run.sh` lief in 5 s; beide Referenzvergleiche identisch.
+  - Ich habe `verify.py` gelesen. Die duale Ungleichung wird spaltenweise gegen alle 1449 Frequenzbahnen geprüft, und die Vorzeichen der Multiplikatoren werden kontrolliert.
+  - Die Modellierung (§3.1: Träger von B und C′, Gewichte 20/100, 9/−10, −2/1) habe ich nicht unabhängig hergeleitet. Das ist der Kontrollpunkt für die Gegenlese.
+- **Einordnung:**
+  - Ehrlicher Teilfortschritt ohne Ausschluss.
+  - Die ersten Bausteine (Typ T, Phasenfunktionen) sind brauchbar.
+  - Die Zahl 9/25 ist vorerst nur ein Prüfstein; einen nichtquadratischen Anteil, der echte Codes ausschließt, hat niemand gezeigt.
+- Gegenlese gebündelt mit Astras p = 11 (Nachtrag 281), wenn der p = 11-Abschnitt steht.
+- Kein Eintrag.
+
+## Nachtrag 285 – Opus: Vermutung (Z₂) (#785), 26.12.2026
+
+[`STAERKE5_Z2_OPUS.md`](STAERKE5_Z2_OPUS.md) und [`scripts/fernziel/staerke5_z2/`](../../scripts/fernziel/staerke5_z2/).
+
+- **Kernbefund** (Satz Ä, Handbeweis, ungeprüft):
+  - (Z₂) ist mindestens so schwer wie ein offenes Literaturproblem.
+  - Schon die schwächste Fassung (Z₂^ext) ist gleichwertig zu „jedes Pseudo-Oval in PG(5,p) ist ein Pseudo-Kegelschnitt“. Das ist Open problem 3 bei Hirschfeld–Thas 2025, Fall n = 2.
+  - Die für Codes nötige Fassung (Z₂^add) ist gleichwertig zu (PE_{p²}) zusammen mit diesem Problem (Satz Ä (c)).
+  - Opus hält Satz Ä (b) selbst für eine bekannte Umformulierung.
+- **Weitere Sätze:**
+  - Satz Ü, eine duale Fassung als Äquivalenz.
+  - Lemma DD, der Matrixbogen.
+  - Lemma RL: Der Regulus-Angriff scheitert lokal; jede Regularität muss aus der globalen Zählung kommen.
+  - Lemma T und Lemma B, ohne Ausschluss.
+- **Rechnung:**
+  - Ordnung 9 und 25 mit zwei neuen, von Fable unabhängigen Programmen nachgeprüft, deckt sich mit Nr. 401.
+  - In der additiven Fassung stirbt die Suche in allen 20 nicht desarguesschen Ebenen der Ordnung 25 spätestens bei Tiefe 7 von 24.
+  - Ordnung 49 ist nicht durchführbar, im Einklang mit Helium (Nachtrag 283).
+- **Reproduktion:** `run_all.sh` lief bei mir in 1508 s (2 Kerne); `output.txt` ist identisch.
+- **Folgerung für die Planung:**
+  - Der Weg zu Stärke 5 über (Z₂) läuft in ein bekanntes offenes Problem der endlichen Geometrie (Pseudo-Ovale ungerader Ordnung). Das ist kein Grund zum Aufgeben, aber ein ehrlicher Gradmesser: Ein Beweis von (Z₂) wäre selbst ein Literaturergebnis.
+  - Satz A25 (Nr. 403) bleibt davon unberührt, weil er durch Rechnung bewiesen ist.
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
