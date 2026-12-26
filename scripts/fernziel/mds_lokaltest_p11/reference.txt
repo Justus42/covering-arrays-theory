@@ -1,0 +1,9 @@
+OK 1650 Knoten (T,s), Zellgrößen mit Häufigkeit {16: 50, 17: 50}
+OK 6 x 450 Farbangaben, Cliquen T/s/t = 270/600/600
+OK 3 Negativkontrollen
+partitions 110000 representatives 2750
+91ab070f2e16b6c8bc865ddbc3ff15d3135e68b4251ea356dbc48f67c3d5ae96  -
+unlabelled 550 multiplicities [(5, 550)]
+mode 1 rows 2750 keys 59 pass 10/0/1 720 12 0 nodes 2985316599
+mode 2 rows 2750 keys 59 pass 10/0/1 0 0 0 nodes 234921227
+mode 0 rows 2750 keys 59 pass 10/0/1 804 9 0 nodes 3639154738

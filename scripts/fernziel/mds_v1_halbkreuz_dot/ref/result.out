@@ -1,0 +1,5 @@
+Dual full: columns 1449 rows 76 terms 81 bound 91455193/252000000
+Primal: 320 word classes; {'positive': 939, 'zero': 21} nonquadratic mass 1213390815/3019931399
+Independent sparse permutation checks 55
+Controls: quadratic-only incompatible with dual; perturbed normalization rejected; root correlation zero
+Quotient controls p3,p5: (3, 1, 0) (125, 25, 500)

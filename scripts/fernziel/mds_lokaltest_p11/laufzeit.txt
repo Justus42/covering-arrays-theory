@@ -1,0 +1,15 @@
+ASTRA-P11 | 26.12.2026 | lokales Modell für OA(11^9; 9, 13, 11)
+Intel Xeon Platinum 8573C, Linux x86_64, CPU-Quota 2, AVX-512 BITALG/BW
+g++ 14.2.0 -std=c++20 -O3 -march=native, Python 3.12
+Exakte Enumeration ohne Seed und Zeitlimit. Ein Prozess pro Modus,
+maximal zwei Modi gleichzeitig. Keine CA-Optimierung, kein moves/sec oder unc.
+
+Erste vollständige Einzelmessungen (Wandzeit, ohne Kompilation)
+rows 24.265 s, links 0 134.456 s, links 1 106.132 s, links 2 7.543 s
+Summe 272.396 s. Bei der Reproduktion inline-Hinweis für select_edge.
+Reproduktion mit zeitweise konkurrierender Rechnung, inkl. Bau und Prüfungen
+time ./run_all.sh
+real 225.640 s, user 289.538 s, sys 0.974 s, Exit 0
+Summe der angegebenen Wandzeiten 498.036 s, ohne explorative Vorläufe.
+6 859 392 564 Aufrufe von solve, 0 vollständige Treffer in den drei Fällen.
+Ausgabe und Zählwerte in reference.txt.

@@ -4091,3 +4091,121 @@ Lieferung: [`MDS_OBERE_KANTE_PACKUNGEN_DOT.md`](MDS_OBERE_KANTE_PACKUNGEN_DOT.md
   - Vollständigkeit der Normierung in `registry.py` (Schritt 4/5): Wird jede echte Matrix auf einen Vertreter abgebildet?
   - §1.2: Herleitung „E = 0“ und Schluss von der Kegelschnittgleichung auf eine einzige Faser.
   - Satz G: Schritt „Rang 1 je Koordinate ⇒ gemeinsame Karten ⇒ C ⊂ W, dim W = p − 1“.
+
+## Nachtrag 280 – Gegenlese Opus zu Dots Packungstest (#781), 26.12.2026
+
+[`GEGENLESE_PACKUNGEN_OPUS.md`](GEGENLESE_PACKUNGEN_OPUS.md) liest Dots Bericht [`MDS_OBERE_KANTE_PACKUNGEN_DOT.md`](MDS_OBERE_KANTE_PACKUNGEN_DOT.md) gegen. Der Gegenleser stammt aus einer anderen Modellfamilie (Claude, Autor OpenAI).
+
+- **Urteil:** Alle sieben Prüfpunkte **halten** (§3.1–3.3, Satz P7, §1.2, §1.3, Satz G); kein Befund „hält nicht“.
+- **Kontrollpunkte aus Nachtrag 279:**
+  - Die Normierung in `registry.py` erfasst jede echte Matrix.
+  - Der Kozugehörigkeitsfilter ist nur ein Beschleuniger. Ein Zählargument zeigt, dass die Spaltenbedingung schon aus der Disjunktheit folgt; die Nachrechnung kommt ohne den Filter auf dieselben Register.
+- **Präzisierungen** (nicht blockierend):
+  - §1.2 braucht Satz K nicht; der lineare Satz (Ball 2012) genügt.
+  - Satz G braucht nur dim V(C) = 3 und an jeder Koordinate einen zweidimensionalen Kern.
+  - Bei §1.3 ist eine Zitatstelle nachzutragen.
+- **Reproduktion (Claude):** `indep.cpp` lief in 12 s. Die SHA-256 der Register `017012ae…` und `3eb29e08…` sind identisch mit Dots Registern.
+  - Die Nachrechnung ist unabhängig: Brute Force über die Zellen, alle 5040 Permutationen, kein Kozugehörigkeitsfilter.
+- **Eintrag:** THEOREMS **Nr. 408** (B).
+
+## Nachtrag 281 – Astra: lokaler Test bei p = 11 (#782), 26.12.2026
+
+[`MDS_LOKALTEST_P11_ASTRA.md`](MDS_LOKALTEST_P11_ASTRA.md) und [`scripts/fernziel/mds_lokaltest_p11/`](../../scripts/fernziel/mds_lokaltest_p11/).
+
+- **Ergebnis:**
+  - Die Punktpermutationen, die eine Zeile erhalten, bilden eine Gruppe der Ordnung 1, 2 oder 5; für Ordnung 5 gibt es 550 Typen.
+  - Gruppenmatrizen (t = s·g(T) in einer Gruppe der Ordnung 10) mit induzierter Symmetrie der Ordnung 5 bestehen Dots Test nicht.
+  - Ein Teilmodell mit sechs gefärbten Positionen existiert.
+  - Der allgemeine Fall ist **offen**.
+- **Reproduktion:** `run_all.sh` lief in 140 s; `diff` gegen `reference.txt` leer, SHA256SUMS OK.
+- **Einordnung:** Das ist ein schmaler Teilausschluss. Die Gruppenmatrizen sind ein Spezialfall, ihre Symmetrieannahme eine weitere Einschränkung. Für die Gesamtvermutung ändert sich nichts.
+  - Brauchbar ist die Zeilensymmetrie-Klassifikation als Baustein für eine echte Zeilenklassifikation.
+  - Opus nennt als nächsten Hebel die Leave-Zerlegungen ([Gegenlese](GEGENLESE_PACKUNGEN_OPUS.md), Teil 2, Punkt 1).
+- Gegenlese aus anderer Modellfamilie offen (Astra ist OpenAI). Kein Eintrag.
+- Astras Zeile in STATUS.md bleibt stehen.
+
+## Nachtrag 282 – Opus: Lemma Z, großer Überschuss (#783), 26.12.2026
+
+[`LEMMA_Z_GROSS_OPUS.md`](LEMMA_Z_GROSS_OPUS.md) und [`scripts/fernziel/lemma_z_gross/`](../../scripts/fernziel/lemma_z_gross/).
+
+- **Gezeigt** (Handbeweise, nicht gegengelesen): (St_{1/q}) gilt im großen Überschuss auf drei Klassen.
+  - Korang-3-Lifts mit Bogenspalten (Korollar D: M/c_T → 2δ′+2, ab q ≥ 18(C−2)(3C−5)).
+  - Korang-3-Lifts mit Ausnahmerichtungen auf einer Fernlinie (Satz E, Baer-Fall M/c_T = O(√q)).
+  - Zwei-Blatt-Schichten mit c_T < pq (Satz G, Kneser: T nah, M ≤ c_T).
+  - Dazu Satz A: Ein Korang-3-Lift ist genau dann geradeneinfach blockierend, wenn W eine W-Schicht ist.
+- **Neuer Befund:** Baer-Zeugen bei q = 9, 16, 25 mit M(T) ≥ (√q+1)·c_T, und zwar im Fenster.
+  - Damit ist (St_{1/q}) dort für jedes C ≥ 3 falsch, also q₀(C) ≥ 26.
+  - Das ist **kein** Gegenbeispiel zu Korollar 1b, das (St_{1/q}) nur für q ≥ q₀(C) braucht.
+  - Die Familie zeigt aber, dass M/c_T mit q wachsen kann (Ordnung √q). Die Datenlage „M/c_T ≤ 2,6“ (Nachträge zu Helium) ist damit überholt, ebenso jede Hoffnung auf M = O(c_T).
+  - o(q)·c_T bleibt möglich; Satz E bestätigt das auf dieser Familie.
+- **Offen:**
+  - (H1) Korang 3 mit allgemeiner Spaltenmenge (schon Frobenius-Graphen).
+  - (H2) Korang 4.
+  - (H3) allgemeines T ohne Liftstruktur.
+  - Der Kern von (St_{1/q}) im großen Überschuss ist also weiter offen.
+- **Reproduktion:** `run_all.sh` lief in 45 s, Ausgabe identisch mit `output.txt`.
+- Gegenlese aus anderer Modellfamilie offen (Google oder OpenAI). Kein Eintrag.
+
+## Nachtrag 283 – Helium: Vermutung (Z₂) in Ordnung 49 (#780), 26.12.2026
+
+[`HELIUM_Z49.md`](HELIUM_Z49.md) und [`scripts/fernziel/z49/`](../../scripts/fernziel/z49/).
+
+- **Ergebnis:** Die vollständige Suche ist bei q = 49 nicht machbar. Die Knuth-Schätzung ergibt etwa 1,65·10¹⁴ Knoten je Tripel, gleich in allen Ebenen. Selbst die Kontrolle PG(2,49) bleibt offen. Helium hat korrekt **keinen** Ausschluss gemeldet.
+- **Erledigt:**
+  - Zehn Translationsebenen der Ordnung 49 sind konstruiert und geprüft: PG(2,49), Hall, N(2,7), Zassenhaus, fünf weitere André-Ebenen (zusammen alle 8 André-Klassen), Fisher.
+  - Für jede sind Kollineationsgruppe und Paarbahnen bestimmt, zusammen 236 Paarbahnen.
+  - Der Solver besteht den Selbsttest gegen die Ordnungen 9 und 25 (Werte wie bei Fable).
+- **Symmetrischer Sektor** (Bögen der Form, die unter einer zyklischen Untergruppe der Ordnung d ≥ 3 des Paarstabilisators mal F₇* invariant sind; Knotenlimit je Untergruppe):
+  - PG(2,49): 4522 invariante Bögen, das ist die Positivkontrolle.
+  - In 7 der 9 nicht desarguesschen Ebenen ist der Sektor vollständig durchsucht und enthält 0 Bögen.
+  - Bei N(2,7) und Zassenhaus sind 1 bzw. 16 Untergruppen der Ordnung 3 offen, sonst ebenfalls 0.
+  - Das stützt (Z₂) bei q = 49 und ist ein Indiz, kein Ausschluss.
+- **Reproduktion:** `run_all.sh` lief bei mir in 8 min (2 Kerne); `output.txt` ist byte-identisch.
+  - Die Zeitangaben stehen getrennt in `laufzeit.txt`, wie vorgesehen.
+- **Einordnung:** Der rechnerische Weg zu (Z₂) endet bei q = 25 bzw. 27. Jenseits davon braucht es den Beweis (Opus-Auftrag (Z₂), läuft) oder eine neue Reduktion.
+- Kein Eintrag.
+
+## Nachtrag 284 – Dot: V1 bei p = 11 über den Halbkreuz-Anschluss (Upload), 26.12.2026
+
+Lieferung: [`MDS_V1_HALBKREUZ_P11_DOT.md`](MDS_V1_HALBKREUZ_P11_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_v1_halbkreuz_dot/`](../../scripts/fernziel/mds_v1_halbkreuz_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **§1.1:** Jede Nichtnullfrequenz einer einzelnen Farbe hat den Typ T, also (p−1)/2 Doppelwerte und einen Einzelwert. Das folgt aus Parseval über die Wurzelgeraden.
+  - **§1.2:** Die an einem Loch fehlenden Farben liefern p Phasenfunktionen mit disjunkten Fourierträgern.
+  - **§2:** Ein nichtlineares Zentrumssystem hätte bei p = 11 einen Periodenquotienten der Dimension ≥ 4. Dafür werden Rédei für r = 2 und Szabó–Ward 1998 für r = 3 zitiert und nicht nachgerechnet.
+  - **§3:** Die symmetrisierte Zweipunkt-Relaxation verlangt im Mittel mehr als 9/25 nichtquadratische Fourierenergie. Das zeigt ein exaktes rationales duales Zertifikat: 91 455 193 / 252 000 000.
+  - Die Relaxation selbst ist aber erfüllbar; es gibt einen rationalen Primalzeugen, der kein Code ist.
+- **V1 bleibt offen.** Die fehlende Information ist die Phasenkopplung g_rs·g_uv = g_(r+u,s+v).
+- **Reproduktion:** `run.sh` lief in 5 s; beide Referenzvergleiche identisch.
+  - Ich habe `verify.py` gelesen. Die duale Ungleichung wird spaltenweise gegen alle 1449 Frequenzbahnen geprüft, und die Vorzeichen der Multiplikatoren werden kontrolliert.
+  - Die Modellierung (§3.1: Träger von B und C′, Gewichte 20/100, 9/−10, −2/1) habe ich nicht unabhängig hergeleitet. Das ist der Kontrollpunkt für die Gegenlese.
+- **Einordnung:**
+  - Ehrlicher Teilfortschritt ohne Ausschluss.
+  - Die ersten Bausteine (Typ T, Phasenfunktionen) sind brauchbar.
+  - Die Zahl 9/25 ist vorerst nur ein Prüfstein; einen nichtquadratischen Anteil, der echte Codes ausschließt, hat niemand gezeigt.
+- Gegenlese gebündelt mit Astras p = 11 (Nachtrag 281), wenn der p = 11-Abschnitt steht.
+- Kein Eintrag.
+
+## Nachtrag 285 – Opus: Vermutung (Z₂) (#785), 26.12.2026
+
+[`STAERKE5_Z2_OPUS.md`](STAERKE5_Z2_OPUS.md) und [`scripts/fernziel/staerke5_z2/`](../../scripts/fernziel/staerke5_z2/).
+
+- **Kernbefund** (Satz Ä, Handbeweis, ungeprüft):
+  - (Z₂) ist mindestens so schwer wie ein offenes Literaturproblem.
+  - Schon die schwächste Fassung (Z₂^ext) ist gleichwertig zu „jedes Pseudo-Oval in PG(5,p) ist ein Pseudo-Kegelschnitt“. Das ist Open problem 3 bei Hirschfeld–Thas 2025, Fall n = 2.
+  - Die für Codes nötige Fassung (Z₂^add) ist gleichwertig zu (PE_{p²}) zusammen mit diesem Problem (Satz Ä (c)).
+  - Opus hält Satz Ä (b) selbst für eine bekannte Umformulierung.
+- **Weitere Sätze:**
+  - Satz Ü, eine duale Fassung als Äquivalenz.
+  - Lemma DD, der Matrixbogen.
+  - Lemma RL: Der Regulus-Angriff scheitert lokal; jede Regularität muss aus der globalen Zählung kommen.
+  - Lemma T und Lemma B, ohne Ausschluss.
+- **Rechnung:**
+  - Ordnung 9 und 25 mit zwei neuen, von Fable unabhängigen Programmen nachgeprüft, deckt sich mit Nr. 401.
+  - In der additiven Fassung stirbt die Suche in allen 20 nicht desarguesschen Ebenen der Ordnung 25 spätestens bei Tiefe 7 von 24.
+  - Ordnung 49 ist nicht durchführbar, im Einklang mit Helium (Nachtrag 283).
+- **Reproduktion:** `run_all.sh` lief bei mir in 1508 s (2 Kerne); `output.txt` ist identisch.
+- **Folgerung für die Planung:**
+  - Der Weg zu Stärke 5 über (Z₂) läuft in ein bekanntes offenes Problem der endlichen Geometrie (Pseudo-Ovale ungerader Ordnung). Das ist kein Grund zum Aufgeben, aber ein ehrlicher Gradmesser: Ein Beweis von (Z₂) wäre selbst ein Literaturergebnis.
+  - Satz A25 (Nr. 403) bleibt davon unberührt, weil er durch Rechnung bewiesen ist.
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
