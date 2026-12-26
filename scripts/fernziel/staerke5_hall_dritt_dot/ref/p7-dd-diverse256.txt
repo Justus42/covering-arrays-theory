@@ -1,0 +1,4 @@
+p 7 mode 2 k 42 visits 22268 attempts 105044 empty 82777 solutions 0 records 256 status record-cap
+depth 1:1 2:256 3:256 4:256 5:819 6:20424 7:256
+domain-sizes 1:4850 2:2950 3:1670 4:830 5:314 6:107 7:23 8:6 9:2
+coupling pairs 32640 point 27072 singleton 5532 ac 36 edges 0 triangles 0 H-fail 0 H-skip 0 G-fail 0 full-tests 0 full-pass 0

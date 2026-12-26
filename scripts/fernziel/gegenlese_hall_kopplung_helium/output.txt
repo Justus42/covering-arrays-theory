@@ -1,0 +1,108 @@
+== 1. H1, H2 (Vorzeichenpruefung), Lemma Q, (H), (G) & Brueckenidentitaet ==
+  p=5: RS-Testcode (23 sichtb. Spalten) OK; Vorzeichen L(z+s)=L(s)+z bestaetigt; (Q),(H),(G) OK; Bruecke Q^{rs}_j = Psi^r_j (Psi^s_j)^(-1) exakt fuer alle 21 Spalten.
+  p=7: RS-Testcode (47 sichtb. Spalten) OK; Vorzeichen L(z+s)=L(s)+z bestaetigt; (Q),(H),(G) OK; Bruecke Q^{rs}_j = Psi^r_j (Psi^s_j)^(-1) exakt fuer alle 45 Spalten.
+== 2. Satz H3 (a) geerbt allein, (b) Baer allein + Tangentenebenen Q^-(3,p) ==
+  p=3: H3(a) OK (6 geerbte); H3(b) Q^-(3,p) Ebenen=[1, 4] (2 Tangentenebenen mit je 1 Punkt, 2 mit 4), Kappe 4 Punkte OK.
+  p=5: H3(a) OK (20 geerbte); H3(b) Q^-(3,p) Ebenen=[1, 6] (2 Tangentenebenen mit je 1 Punkt, 4 mit 6), Kappe 6 Punkte OK.
+  p=7: H3(a) OK (42 geerbte); H3(b) Q^-(3,p) Ebenen=[1, 8] (2 Tangentenebenen mit je 1 Punkt, 6 mit 8), Kappe 8 Punkte OK.
+  p=11: H3(a) OK (110 geerbte); H3(b) Q^-(3,p) Ebenen=[1, 12] (2 Tangentenebenen mit je 1 Punkt, 10 mit 12), Kappe 12 Punkte OK.
+== 3. Lemma SK (unabhaengige Pruefung, inkl. Nichtausartung von F_rho) ==
+  q=5: 7 Punkte geprueft, exakt 3 (=q-2) auf C0 mit identischem Gradienten, alle F_rho nicht ausgeartet.
+  q=7: 21 Punkte geprueft, exakt 5 (=q-2) auf C0 mit identischem Gradienten, alle F_rho nicht ausgeartet.
+  q=9: 43 Punkte geprueft, exakt 7 (=q-2) auf C0 mit identischem Gradienten, alle F_rho nicht ausgeartet.
+  q=11: 73 Punkte geprueft, exakt 9 (=q-2) auf C0 mit identischem Gradienten, alle F_rho nicht ausgeartet.
+  q=13: 111 Punkte geprueft, exakt 11 (=q-2) auf C0 mit identischem Gradienten, alle F_rho nicht ausgeartet.
+== 4. Lemma F, §3.2 (Andre r=2 vs Hall), Satz A-Kopplung ==
+  p=3: Lemma F max_s=4 (=2(p-1)); Andre(r=2): |A∩S0|=2, |A∩S1|=10, max|A∩F|=4, Hall=6 -> < Hall? False
+  p=5: Lemma F max_s=8 (=2(p-1)); Andre(r=2): |A∩S0|=14, |A∩S1|=14, max|A∩F|=10, Hall=20 -> < Hall? True
+  p=7: Lemma F max_s=12 (=2(p-1)); Andre(r=2): |A∩S0|=34, |A∩S1|=18, max|A∩F|=8, Hall=42 -> < Hall? True
+  Satz A-Kopplung r=(2,2,2), p=5: LHS=-14, RHS=8, erfuellt? False
+  Satz A-Kopplung r=(2,2,2), p=7: LHS=-2, RHS=12, erfuellt? False
+  Satz A-Kopplung r=(2,2,2), p=11: LHS=46, RHS=20, erfuellt? True
+  Satz A-Kopplung r=(2,2,2), p=13: LHS=82, RHS=24, erfuellt? True
+== 5. Satz R1 Schranke, Kegelgroesse §1.1 & klassische Kontrollen ==
+  p=3: Kegel=33/81; R1(dh) Restsekanten >= -2 (zu klein)
+  p=5: Kegel=145/625; R1(dh) Restsekanten >= 4 (Widerspruch)
+  p=7: Kegel=385/2401; R1(dh) Restsekanten >= 14 (Widerspruch)
+  p=11: Kegel=1441/14641; R1(dh) Restsekanten >= 46 (Widerspruch)
+  p=5: klassische Kontrollen sigma^2, sigma^-1 OK (200 Tripel).
+  p=7: klassische Kontrollen sigma^2, sigma^-1 OK (200 Tripel).
+== Alle algebraischen Gegenpruefungen OK ==
+== 6. Befund T25 (eigener Kegel-Solver dd_cone.c, alle 8 Paarbahnen Hall(25)) ==
+Paar 0 1:
+depths 3:1 4:274 5:29224 6:748979 7:4641 8:4
+sols=0 nodes=783123 status=done
+Paar 0 3:
+depths 3:1 4:274 5:29134 6:745122 7:4951 8:1 9:1
+sols=0 nodes=779484 status=done
+Paar 0 4:
+depths 3:1 4:274 5:29323 6:753643 7:4516 8:1
+sols=0 nodes=787758 status=done
+Paar 0 5:
+depths 3:1 4:274 5:29176 6:746328 7:4909 8:1
+sols=0 nodes=780689 status=done
+Paar 0 20:
+depths 3:1 4:274 5:29118 6:746214 7:4870 8:4 9:1
+sols=0 nodes=780482 status=done
+Paar 20 21:
+depths 3:1 4:274 5:29192 6:748073 7:5043 8:7
+sols=0 nodes=782590 status=done
+Paar 20 22:
+depths 3:1 4:274 5:29190 6:747986 7:5043 8:7
+sols=0 nodes=782501 status=done
+Paar 20 23:
+depths 3:1 4:274 5:29201 6:748343 7:5070 8:7
+sols=0 nodes=782896 status=done
+Positivkontrolle PG(2,25) Paar 0 3:
+depths 3:1 4:274 5:29134 6:746579 7:66803 8:414425 9:1306876 10:549293 11:2923 12:6 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2
+sols=2 nodes=3116338 status=done
+== 7. Kern K25 (Paar 0 1, 1 Baer [22] + 11 geerbte, jede Streichung loesbar) ==
+Kern:
+sols=0 nodes=1159762 status=done
+ohne 5: sols=1 nodes=15319 status=stopped
+ohne 11: sols=1 nodes=15203 status=stopped
+ohne 2: sols=1 nodes=16407 status=stopped
+ohne 9: sols=1 nodes=14798 status=stopped
+ohne 4: sols=1 nodes=20466 status=stopped
+ohne 10: sols=1 nodes=20729 status=stopped
+ohne 17: sols=1 nodes=20998 status=stopped
+ohne 6: sols=1 nodes=21744 status=stopped
+ohne 1: sols=1 nodes=20821 status=stopped
+ohne 8: sols=1 nodes=20215 status=stopped
+ohne 15: sols=1 nodes=21109 status=stopped
+== 8. Vollstaendige Nachrechnung Dot §4.1 (Kegel-Solver + unabhaengiger Quotiententest, alle 20 Klassen) ==
+Klasse 0: sols=0 nodes=777329 status=done | records=274 pair4=1414 empty=0 singleton=1412 AC=2 edges=0
+Klasse 1: sols=0 nodes=776163 status=done | records=293 pair4=1428 empty=0 singleton=1423 AC=5 edges=0
+Klasse 2: sols=0 nodes=777438 status=done | records=271 pair4=1183 empty=0 singleton=1180 AC=3 edges=0
+Klasse 3: sols=0 nodes=776235 status=done | records=318 pair4=1911 empty=0 singleton=1878 AC=33 edges=0
+Klasse 7: sols=0 nodes=776826 status=done | records=1102 pair4=80869 empty=0 singleton=68209 AC=12660 edges=0
+Klasse 8: sols=0 nodes=776069 status=done | records=318 pair4=1946 empty=0 singleton=1912 AC=34 edges=0
+Klasse 11: sols=0 nodes=777116 status=done | records=327 pair4=2321 empty=0 singleton=2273 AC=48 edges=0
+Klasse 16: sols=0 nodes=775157 status=done | records=274 pair4=1273 empty=0 singleton=1269 AC=4 edges=0
+Klasse 17: sols=0 nodes=775669 status=done | records=291 pair4=1486 empty=0 singleton=1483 AC=3 edges=0
+Klasse 41: sols=0 nodes=779310 status=done | records=368 pair4=3312 empty=0 singleton=3249 AC=63 edges=0
+Klasse 213: sols=0 nodes=776365 status=done | records=320 pair4=1814 empty=0 singleton=1803 AC=11 edges=0
+Klasse 214: sols=0 nodes=777114 status=done | records=303 pair4=1563 empty=0 singleton=1553 AC=10 edges=0
+Klasse 5362: sols=0 nodes=779783 status=done | records=293 pair4=1318 empty=0 singleton=1317 AC=1 edges=0
+Klasse 7680: sols=0 nodes=776796 status=done | records=260 pair4=1001 empty=0 singleton=999 AC=2 edges=0
+Klasse 7686: sols=0 nodes=779370 status=done | records=295 pair4=1569 empty=0 singleton=1561 AC=8 edges=0
+Klasse 7688: sols=0 nodes=775836 status=done | records=310 pair4=1673 empty=0 singleton=1667 AC=6 edges=0
+Klasse 7690: sols=0 nodes=775725 status=done | records=299 pair4=1580 empty=0 singleton=1570 AC=10 edges=0
+Klasse 8495: sols=0 nodes=775059 status=done | records=327 pair4=2222 empty=0 singleton=2181 AC=41 edges=0
+Klasse 8812: sols=0 nodes=776062 status=done | records=275 pair4=1200 empty=0 singleton=1198 AC=2 edges=0
+Klasse 8814: sols=0 nodes=776595 status=done | records=272 pair4=1242 empty=0 singleton=1237 AC=5 edges=0
+TOTAL: records=6790 pair4=112325 empty=0 singleton=99374 AC=12951 edges=0
+Kontrolle Klasse 83 (PG(2,25)):
+depths 3:1 4:274 5:29146 6:747377 7:66773 8:414513 9:1307279 10:549772 11:2919 12:4 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2
+sols=2 nodes=3118082 status=done
+== 9. Stichprobe Satz R1 (Rang 1, p=5: dd, dh, 4x hh, K=10/11/12) ==
+dd: sols=0 nodes=28161 status=done
+dh: sols=0 nodes=28500 status=done
+hh (0 1): sols=0 nodes=30415 status=done
+hh (0 3): sols=0 nodes=29940 status=done
+hh (0 4): sols=0 nodes=30214 status=done
+hh (0 5): sols=0 nodes=29935 status=done
+first 10: sols=1 nodes=28 status=stopped
+first 11: sols=1 nodes=47847 status=stopped
+first 12: sols=0 nodes=53208 status=done
+== Ende ==

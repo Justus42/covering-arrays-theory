@@ -1,0 +1,2 @@
+p 5 mode 2 k 11 visits 1002797 attempts 3954906 empty 2952110 solutions 0 records 0 status done
+depth 1:1 2:274 3:29467 4:804088 5:167473 6:1406 7:86 8:2

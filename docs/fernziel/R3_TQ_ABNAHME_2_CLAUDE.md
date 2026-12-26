@@ -4400,3 +4400,41 @@ Lieferung: [`MDS_QUOTIENTEN_KOPPLUNG_DOT.md`](MDS_QUOTIENTEN_KOPPLUNG_DOT.md) un
   - Satz R1 ist der erste körpergrößenunabhängige Ausschluss im Hall-Strang, wenn auch unter der Rang-1-Annahme.
   - Zusammen mit Dots Lemma F ist die Kopplung zweier oder dreier Quotienten jetzt von zwei Modellfamilien unabhängig als Hebel bestätigt.
 - Gegenlese aus anderer Modellfamilie offen (Google), gebündelt mit Nachtrag 294 (Dot). Kein Eintrag.
+
+## Nachtrag 296 – Gegenlese Helium: Hall-Quotienten (Opus) und Quotientenkopplung (Dot) (#798), 26.12.2026
+
+[`GEGENLESE_HALL_KOPPLUNG_HELIUM.md`](GEGENLESE_HALL_KOPPLUNG_HELIUM.md). Gegenleser aus anderer Modellfamilie (Google; Autoren Claude und OpenAI).
+
+- **(A) Opus, Nachtrag 295:**
+  - Satz H1, H3, Lemma H4, Lemma SK und **Satz R1 halten**.
+  - **H2 hält mit Korrektur:** Im Beweis muss es L_j(z + s(u)) = L_j(s(u)) + z heißen, also durchgehend s(u) − z schreiben. Die Spreizeigenschaft und (B) bleiben unberührt.
+  - **R1 geschärft:** ℓ₀ trifft K in höchstens einem Punkt.
+  - T25, Kern K25 und alle 11 Streichungen sind mit eigenem Kegel-Solver (`dd_cone.c`) exakt reproduziert, Knotenzahlen identisch.
+- **(B) Dot, Nachtrag 294:**
+  - Kegelüberdeckung, **Lemma Q, (H), (G), Lemma F**, §3.2 und Satz A-Kopplung **halten**.
+  - Das Vollständigkeitsargument der Ordnung-25-Rechnung hält. Alle Summen sind unabhängig nachgerechnet: 6790 / 112 325 / 99 374 / 12 951 / 0 Kanten.
+- **H2 und Lemma Q:** Es sind verschiedene Kopplungen.
+  - H2 benutzt eine Familie und einen Anker, Lemma Q zwei Familien und zwei Anker.
+  - Bei passender Ankerwahl verbindet sie eine exakte Brückenidentität: Q^{rs}_m = Ψ^r_m (Ψ^s_m)⁻¹. Sie ist an echten RS-Codes über F₂₅ und F₄₉ geprüft.
+- **Reproduktion:** `run_all.sh` lief in 50 s; `output.txt` identisch.
+- **Einträge:** THEOREMS **Nr. 410** (Opus, Hall-Quotienten) und **Nr. 411** (Dot, Quotientenkopplung), beide B.
+
+## Nachtrag 297 – Dot: Hall-Drittquotient (Upload), 26.12.2026
+
+Lieferung: [`STAERKE5_HALL_DRITTQUOTIENT_DOT.md`](STAERKE5_HALL_DRITTQUOTIENT_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_hall_dritt_dot/`](../../scripts/fernziel/staerke5_hall_dritt_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Tangentenabschluss:** An jedem geerbten Bogenpunkt fehlen genau zwei Tangentenorte. Sie sind die verborgenen Komponenten des Nachbarquotienten Z_{XYm} und linear im Parameter (alle Typen).
+  - **Segre-Kongruenz (S):** Sie gilt modulo U^pV − UV^p. Ein algebraisches Gegenbeispiel zeigt, dass daraus im Allgemeinen keine Polynomidentität folgt.
+  - **Hall-H und Lemma C:** B_m = A_m D_m mit festem, spurfreiem Hall-Faktor D_m. Liegen A_m und B_m auf regulären 2-dimensionalen Trägern, gibt es höchstens 2(p+1) Klassen. Daraus folgt (C-Hall): b₀ + b₁ ≥ p² − 3p − h − 2.
+  - **Bedingter Hall-Ausschluss ohne Rang 1:** Zwei desarguessche Nachbarquotienten sind für alle p ≥ 5 unmöglich. Für Hall-Nachbarn mit Achsen im regulären Ausgangsspread gilt das für p ≥ 7.
+  - **Lokales Gegenbeispiel:** Echte additive (p+6, p^10, p+2)-Codes mit Hall-Teilspreizung, zwei Baer-Ankern und Rang 2 erfüllen alle Fünferbedingungen. Rang 1 folgt also nicht lokal aus Q, H und G. Ein Ausschluss muss die volle Menge von q − p − h geerbten Klassen benutzen.
+  - **(H) und (G) allein** erzwingen keine Paarung der verborgenen Werte. Gezeigt mit einer Produktparität über F_q*.
+  - **Rechnungen:** p = 5 reproduziert K25 und T25, der Dreiecksfilter verwirft 57 % der Paar-Dreiecke. Bei p = 7 hat eine Stichprobe mit 256 Präfixen keine Paar-Kante.
+- **Offen:** Hall-Ausschluss ohne Zusatzannahmen.
+- **Reproduktion:** `run.sh` lief in 72 s, Referenzvergleich identisch.
+- **Einordnung:**
+  - Das lokale Gegenbeispiel ist wichtig: Es verhindert einen naheliegenden Fehlschluss.
+  - (C-Hall) gibt einen quantitativen Preis für Nichtregularität in beiden Nachbarquotienten.
+  - Die Lücke ist präzise: Nachbarquotienten, die Hall-Ebenen sind, deren ausgezeichnete Achsen aber abgeleitete Komponenten sind, haben gebrochen-lineare Träger.
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
