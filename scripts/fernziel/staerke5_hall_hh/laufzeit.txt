@@ -1,6 +1,6 @@
 Laufzeiten (26.12.2026, Cloud-Container, 4 Kerne, gcc -O2, python3; ein Kern pro Lauf)
 
-run_all.sh, Gesamt 477 s (Erstlauf; Wiederholung in Kopie zur Pruefung der Determinismus, gleiche Groessenordnung):
+run_all.sh, Gesamt 477 s (Erstlauf); Wiederholung in einer Kopie 478 s, output.txt byte-identisch:
   A  Bahnen p=5,7                                       1 s
   B  p=5: hh (4 Bahnen), dh, dd, je ca. 3e4 Knoten       < 1 s
   B' p=5: Schwelle K=10..13, exaktes Maximum (9.3e8 Kn.) 351 s
