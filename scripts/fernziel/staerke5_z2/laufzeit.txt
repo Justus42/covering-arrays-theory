@@ -1,0 +1,9 @@
+Laufzeit run_all.sh (26.12.2026)
+Hardware: Intel Xeon @ 2.10 GHz, 4 Kerne (Cloud-Container)
+Compiler/Interpreter: gcc 13.3.0 (-O2), Python 3.13 (nur Standardbibliothek)
+Gesamt (Wanduhr, ein Lauf): 902 s = 15 min 02 s
+Einzelmessungen aus frueheren Laeufen derselben Skripte:
+  part_b.sh (Teile B1, B2, B3, C; 4 parallel): 11 min 33 s
+  arcz2, Ordnung 25, eine Klasse: rund 23 s bei 1,4e7 Knoten
+  part_f.sh (Ordnung 49, Knotenlimits, ein Kern): 4 min 14 s
+Nicht enthalten: SAT-Messung mit python-sat (abgebrochen nach mehr als 6 min, siehe Bericht §4).

@@ -1,0 +1,109 @@
+== D/E Proben ohne Suche (check_z2.py) ==
+E1 Lemma T, p=3: genau eine Transversale in 40 von 40 Zufallstripeln
+E2 Lemma RL, p=3: Tripel in einer Hyperebene: 0; Projektionen paarweise windschief: True
+E2 Lemma RL, p=5: Tripel in einer Hyperebene: 0; Projektionen paarweise windschief: True
+E2 Lemma RL, p=7: Tripel in einer Hyperebene: 0; Projektionen paarweise windschief: True
+E3 p=3, c_s=s^2: max/einfach/doppelt = (2, 16, 28), soll (2, 16, 28)
+E3 p=3, c_s=1/s: max/einfach/doppelt = (2, 16, 28)
+E3 p=5, c_s=s^2: max/einfach/doppelt = (2, 48, 276), soll (2, 48, 276)
+E3 p=5, c_s=1/s: max/einfach/doppelt = (2, 48, 276)
+E3 p=7, c_s=s^2: max/einfach/doppelt = (2, 96, 1128), soll (2, 96, 1128)
+E3 p=7, c_s=1/s: max/einfach/doppelt = (2, 96, 1128)
+E3 dual p=3, c_s=s^2: Tripel in Hyperebene, O auf Gerade, Paare mit O in Hyperebene = (0, 0, 0)
+E3 dual p=5, c_s=s^2: Tripel in Hyperebene, O auf Gerade, Paare mit O in Hyperebene = (0, 0, 0)
+E4 p=3: C=s^2: max 2; C=s^-1: max 2; C=s^2 mit Klasse 0 (ext): max 2 (alle soll 2)
+E4 Negativprobe p=3: C=s (Translation, alle Geraden durch einen Punkt): max 8 (soll q-1 = 8); C=s^-1 mit C_0 = 0 (ext): max 3 (soll > 2)
+E4 p=5: C=s^2: max 2; C=s^-1: max 2; C=s^2 mit Klasse 0 (ext): max 2 (alle soll 2)
+E4 Negativprobe p=5: C=s (Translation, alle Geraden durch einen Punkt): max 24 (soll q-1 = 24); C=s^-1 mit C_0 = 0 (ext): max 3 (soll > 2)
+E4 p=7: C=s^2: max 2; C=s^-1: max 2; C=s^2 mit Klasse 0 (ext): max 2 (alle soll 2)
+E4 Negativprobe p=7: C=s (Translation, alle Geraden durch einen Punkt): max 48 (soll q-1 = 48); C=s^-1 mit C_0 = 0 (ext): max 3 (soll > 2)
+E5 des: Spreizung True
+E5 andre_0: Spreizung True
+E5 andre_0_1: Spreizung True
+E5 andre_0_2: Spreizung True
+E5 andre_0_3: Spreizung True
+E5 andre_0_1_2: Spreizung True
+E5 andre_0_1_3: Spreizung True
+E5 andre_0_2_4: Spreizung True
+E5 enf: Spreizung True
+== B1 Ordnung 9, arcz2, alle 45 Paare je Ebene: Boegen mod Translationen ==
+Ebene 0: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ebene 1: 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16 16
+== B2 Ordnung 9, z2add, alle 45 Paare (Loesungszahl; ext = Klasse b sichtbar) ==
+Ebene 0: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ebene 0 ext: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+Ebene 1: 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2 2
+Ebene 1 ext: 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+== B3 Ordnung 25, arcz2, Paar {25,0}, alle 21 Klassen ==
+Klasse 0: 25 0 sols=0 nodes=13975210 status=done
+Klasse 1: 25 0 sols=0 nodes=13966467 status=done
+Klasse 2: 25 0 sols=0 nodes=13980452 status=done
+Klasse 3: 25 0 sols=0 nodes=13980152 status=done
+Klasse 7: 25 0 sols=0 nodes=13995025 status=done
+Klasse 8: 25 0 sols=0 nodes=13997785 status=done
+Klasse 11: 25 0 sols=0 nodes=13979812 status=done
+Klasse 16: 25 0 sols=0 nodes=14003253 status=done
+Klasse 17: 25 0 sols=0 nodes=13992506 status=done
+Klasse 41: 25 0 sols=0 nodes=13978586 status=done
+Klasse 83: 25 0 sols=48 nodes=14012652 status=done
+Klasse 213: 25 0 sols=0 nodes=13958173 status=done
+Klasse 214: 25 0 sols=0 nodes=13982051 status=done
+Klasse 5362: 25 0 sols=0 nodes=13992727 status=done
+Klasse 7680: 25 0 sols=0 nodes=13989045 status=done
+Klasse 7686: 25 0 sols=0 nodes=13988243 status=done
+Klasse 7688: 25 0 sols=0 nodes=13967513 status=done
+Klasse 7690: 25 0 sols=0 nodes=14000271 status=done
+Klasse 8495: 25 0 sols=0 nodes=14003469 status=done
+Klasse 8812: 25 0 sols=0 nodes=13991546 status=done
+Klasse 8814: 25 0 sols=0 nodes=13986112 status=done
+== C Ordnung 25, z2add, Paar {25,0}, alle 21 Klassen, ohne und mit ext; Tiefenhistogramm ==
+Klasse 0: depths 3:1 4:274 5:29188 6:747592 7:274 sols=0 nodes=777329 status=done 
+Klasse 0 ext: depths 3:1 4:274 5:29213 6:744959 7:157 sols=0 nodes=774604 status=done 
+Klasse 1: depths 3:1 4:274 5:29122 6:746473 7:293 sols=0 nodes=776163 status=done 
+Klasse 1 ext: depths 3:1 4:274 5:29177 6:743023 7:161 sols=0 nodes=772636 status=done 
+Klasse 2: depths 3:1 4:274 5:29194 6:747698 7:271 sols=0 nodes=777438 status=done 
+Klasse 2 ext: depths 3:1 4:274 5:29149 6:744076 7:167 sols=0 nodes=773667 status=done 
+Klasse 3: depths 3:1 4:274 5:29142 6:746500 7:318 sols=0 nodes=776235 status=done 
+Klasse 3 ext: depths 3:1 4:274 5:29219 6:745781 7:156 sols=0 nodes=775431 status=done 
+Klasse 7: depths 3:1 4:274 5:29156 6:746293 7:1102 sols=0 nodes=776826 status=done 
+Klasse 7 ext: depths 3:1 4:274 5:29137 6:743194 7:839 sols=0 nodes=773445 status=done 
+Klasse 8: depths 3:1 4:274 5:29198 6:746278 7:318 sols=0 nodes=776069 status=done 
+Klasse 8 ext: depths 3:1 4:274 5:29154 6:743395 7:209 sols=0 nodes=773033 status=done 
+Klasse 11: depths 3:1 4:274 5:29160 6:747354 7:327 sols=0 nodes=777116 status=done 
+Klasse 11 ext: depths 3:1 4:274 5:29124 6:742790 7:150 sols=0 nodes=772339 status=done 
+Klasse 16: depths 3:1 4:274 5:29106 6:745502 7:274 sols=0 nodes=775157 status=done 
+Klasse 16 ext: depths 3:1 4:274 5:29198 6:743466 7:163 sols=0 nodes=773102 status=done 
+Klasse 17: depths 3:1 4:274 5:29151 6:745952 7:291 sols=0 nodes=775669 status=done 
+Klasse 17 ext: depths 3:1 4:274 5:29177 6:744138 7:148 sols=0 nodes=773738 status=done 
+Klasse 41: depths 3:1 4:274 5:29220 6:749447 7:368 sols=0 nodes=779310 status=done 
+Klasse 41 ext: depths 3:1 4:274 5:29297 6:746586 7:298 sols=0 nodes=776456 status=done 
+Klasse 83: depths 3:1 4:274 5:29146 6:747377 7:66773 8:414513 9:1307279 10:549772 11:2919 12:4 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2 sols=2 nodes=3118082 status=done 
+Klasse 83 ext: depths 3:1 4:274 5:29146 6:744173 7:66134 8:411237 9:1272239 10:462033 11:1407 12:2 13:2 14:1 15:1 16:1 17:1 18:1 19:1 20:1 21:1 22:1 23:1 24:1 25:1 sols=1 nodes=2986660 status=done 
+Klasse 213: depths 3:1 4:274 5:29189 6:746581 7:320 sols=0 nodes=776365 status=done 
+Klasse 213 ext: depths 3:1 4:274 5:29464 6:753544 7:154 sols=0 nodes=783437 status=done 
+Klasse 214: depths 3:1 4:274 5:29155 6:747381 7:303 sols=0 nodes=777114 status=done 
+Klasse 214 ext: depths 3:1 4:274 5:29347 6:750869 7:195 sols=0 nodes=780686 status=done 
+Klasse 5362: depths 3:1 4:274 5:29361 6:749854 7:293 sols=0 nodes=779783 status=done 
+Klasse 5362 ext: depths 3:1 4:274 5:29131 6:742577 7:162 sols=0 nodes=772145 status=done 
+Klasse 7680: depths 3:1 4:274 5:29185 6:747076 7:260 sols=0 nodes=776796 status=done 
+Klasse 7680 ext: depths 3:1 4:274 5:29150 6:743877 7:185 sols=0 nodes=773487 status=done 
+Klasse 7686: depths 3:1 4:274 5:29317 6:749483 7:295 sols=0 nodes=779370 status=done 
+Klasse 7686 ext: depths 3:1 4:274 5:29213 6:745385 7:176 sols=0 nodes=775049 status=done 
+Klasse 7688: depths 3:1 4:274 5:29136 6:746115 7:310 sols=0 nodes=775836 status=done 
+Klasse 7688 ext: depths 3:1 4:274 5:29322 6:749745 7:166 sols=0 nodes=779508 status=done 
+Klasse 7690: depths 3:1 4:274 5:29149 6:746002 7:299 sols=0 nodes=775725 status=done 
+Klasse 7690 ext: depths 3:1 4:274 5:29212 6:745494 7:149 sols=0 nodes=775130 status=done 
+Klasse 8495: depths 3:1 4:274 5:29115 6:745342 7:327 sols=0 nodes=775059 status=done 
+Klasse 8495 ext: depths 3:1 4:274 5:29187 6:744828 7:183 sols=0 nodes=774473 status=done 
+Klasse 8812: depths 3:1 4:274 5:29150 6:746362 7:275 sols=0 nodes=776062 status=done 
+Klasse 8812 ext: depths 3:1 4:274 5:29174 6:744130 7:150 sols=0 nodes=773729 status=done 
+Klasse 8814: depths 3:1 4:274 5:29197 6:746851 7:272 sols=0 nodes=776595 status=done 
+Klasse 8814 ext: depths 3:1 4:274 5:29148 6:743286 7:154 sols=0 nodes=772863 status=done 
+== F1 arcz2, PG(2,49), Paar {x=0,y=0}, erster Bogen gesucht, Knotenlimit 2e7 ==
+0 1 sols=0 nodes=20000001 status=limit
+== F2 z2add, andre_0, Paar {x=0,y=0}, Knotenlimit 2e5 ==
+depths 3:1 4:1 5:1 6:55 7:6533 8:192402 9:1008
+sols=0 nodes=200001 status=limit
+== F2 z2add, des, Paar {x=0,y=0}, Knotenlimit 2e5 ==
+depths 3:1 4:1 5:1 6:54 7:6477 8:192165 9:1302
+sols=0 nodes=200001 status=limit
