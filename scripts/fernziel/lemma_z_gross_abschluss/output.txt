@@ -1,0 +1,61 @@
+== E1 Satz F3: Normalform ohne Loeser, q = 9 und q = 27
+q=9: Kandidaten (w0, eps) = 192; reine Phantome mit B >= Quadrate: 24; Typen {'Achse': 8, 'allgemein': 16}; Zwischenschritte an allen Funden ok
+   Achsenfall: Paare verschiedener Quadrate d', d'' != 1 mit d' + d'' = -1: 0
+q=27: Kandidaten (w0, eps) = 5070; reine Phantome mit B >= Quadrate: 0
+   Achsenfall: Paare verschiedener Quadrate d', d'' != 1 mit d' + d'' = -1: 6
+== E2 Lemma A (Formel exakt) und Lemma T an zufaelligen Schichten
+q=9 typ=frob1 |D|=4 delta=1: 5 Schichten, 4 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+q=9 typ=frob1 |D|=4 delta=2: 5 Schichten, 4 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+q=9 typ=frob1 |D|=4 delta=3: 5 Schichten, 4 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 2
+q=16 typ=frob2 |D|=5 delta=3: 3 Schichten, 5 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+q=25 typ=frob1 |D|=6 delta=4: 3 Schichten, 6 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+q=27 typ=frob1 |D|=13 delta=2: 3 Schichten, 26 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+q=27 typ=spur3 |D|=10 delta=2: 3 Schichten, 13 Untergruppen, Formel (A) in allen Nebenklassen ok; leere Nebenklassen insgesamt: 0
+== E3 reine 1-Phantome, ebenes Modell: Kontrollen (h = 2) und F_s-lineare Spalten vom Rang h >= 3
+q=9 typ=frob1 |D|=4 Abschluss-Untergruppen=4 Gleichungen=72 ZEUGE
+q=16 typ=frob2 |D|=5 Abschluss-Untergruppen=5 Gleichungen=160 ZEUGE
+q=25 typ=frob1 |D|=6 Abschluss-Untergruppen=6 Gleichungen=300 ZEUGE
+q=27 typ=frob1 |D|=13 Abschluss-Untergruppen=0 Gleichungen=351 UNSAT
+q=27 typ=frob1 |D|=13 Abschluss-Untergruppen=26 Gleichungen=1053 UNSAT
+q=27 typ=spur3 |D|=10 Abschluss-Untergruppen=0 Gleichungen=270 UNSAT
+q=27 typ=spur3 |D|=10 Abschluss-Untergruppen=13 Gleichungen=621 UNSAT
+q=64 typ=frob2 |D|=21 Abschluss-Untergruppen=42 Gleichungen=4032 UNSAT
+q=81 typ=spur3 |D|=28 Abschluss-Untergruppen=40 Gleichungen=5508 UNSAT
+q=81 typ=frob1 |D|=40 Abschluss-Untergruppen=90 Gleichungen=10530 UNSAT
+== E4 Ueberschuss 2, Richtungen = Quadrate
+q=27: Delta mit Quadratwerten auf allen Quadraten: {'gamma*(X-a)^2': 351, 'gamma*X': 13, 'konstant (Quadrat oder 0)': 14}
+q=81: Delta mit Quadratwerten auf allen Quadraten: {'gamma*(X-a)^2': 3240, 'gamma*X': 40, 'konstant (Quadrat oder 0)': 41}
+q=9: Sollzahlen je Nebenklasse von V_(c,1), alle c: 1/3: 2, 2/3: 8, 4/3: 16, 5/3: 10; nicht ganz: 36 von 36
+q=27: Sollzahlen je Nebenklasse von V_(c,1), alle c: 2/3: 78, 1: 117, 4/3: 156; nicht ganz: 234 von 351
+q=5 Hyperbel xy = -1, 4 Tangenten: ZEUGE
+q=7 Hyperbel xy = -1, 6 Tangenten: ZEUGE
+q=9 Hyperbel xy = -1, 8 Tangenten: UNSAT
+q=11 Hyperbel xy = -1, 10 Tangenten: ZEUGE
+q=13 Hyperbel xy = -1, 12 Tangenten: UNSAT
+q=17 Hyperbel xy = -1, 16 Tangenten: UNSAT
+q=19 Hyperbel xy = -1, 18 Tangenten: UNSAT
+q=27 Hyperbel xy = -1, 26 Tangenten: UNSAT
+q=9 Zentren (0,0), (1, 0): ZEUGE
+q=9 Zentren (0,0), (0, 1): ZEUGE
+q=9 Zentren (0,0), (1, 1): UNSAT
+q=9 Zentren (0,0), (1, 4): ZEUGE
+q=27 Zentren (0,0), (1, 0): UNSAT
+q=27 Zentren (0,0), (0, 1): UNSAT
+q=27 Zentren (0,0), (1, 1): UNSAT
+q=27 Zentren (0,0), (1, 2): UNSAT
+q=27 Zentren (0,0), (1, 0): UNSAT
+q=27 Zentren (0,0), (0, 1): UNSAT
+q=27 Zentren (0,0), (1, 1): UNSAT
+q=27 Zentren (0,0), (1, 2): UNSAT
+q=81 Zentren (0,0), (1, 0): UNSAT
+q=81 Zentren (0,0), (0, 1): UNSAT
+q=81 Zentren (0,0), (1, 1): UNSAT
+q=81 Zentren (0,0), (1, 4): UNSAT
+== E5 groesstes Matching bei q = 9 (Abgleich mit Nachtrag 282)
+q=9 typ=sq |D|=4 delta=2: M_W >= 5 (optimal)
+q=9 typ=sq |D|=4 delta=3: M_W >= 6 (optimal)
+== E6 Paragraph 6 an Baer-Phantomen: Proportionalitaet, beta_1, Produktformel (P), Momente (M)
+q=9 s=3: reines Phantom zu Graph(x^3), |D|=4, |O|=2; (a), (b), (P) fuer i = 0, 1 und (M) fuer 4 Exponenten ok
+q=16 s=4: reines Phantom zu Graph(x^4), |D|=5, |O|=7; (a), (b), (P) fuer i = 0, 1 und (M) fuer 6 Exponenten ok
+q=25 s=5: reines Phantom zu Graph(x^5), |D|=6, |O|=14; (a), (b), (P) fuer i = 0, 1 und (M) fuer 8 Exponenten ok
+q=49 s=7: reines Phantom zu Graph(x^7), |D|=8, |O|=34; (a), (b), (P) fuer i = 0, 1 und (M) fuer 12 Exponenten ok
