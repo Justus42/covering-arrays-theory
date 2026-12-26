@@ -1,6 +1,6 @@
 # Projektstatus (`STATUS.md`)
 
-Stand 2026-12-23. Max. 4.000 Zeichen. [Ansätze](docs/ANSAETZE.md); [Regeln](RULES.md); [Index](docs/INDEX.md); [Abnahme 2](docs/fernziel/R3_TQ_ABNAHME_2_CLAUDE.md) bis Nachtrag 227.
+Stand 2026-12-26. Max. 4.000 Zeichen. [Ansätze](docs/ANSAETZE.md); [Regeln](RULES.md); [Index](docs/INDEX.md); [Abnahme 2](docs/fernziel/R3_TQ_ABNAHME_2_CLAUDE.md) bis Nachtrag 227.
 
 ## Außen
 
@@ -13,6 +13,8 @@ ca-tools gemergt: `#101`, `#111`, `#113` (P8), [`#142`](https://github.com/chris
 3. **R3 / Lemma Z** (t = q, q + 2 Spalten): offen. Geschlossen u. a. Delsarte, Hall, Radius 4, Nelson, Stabilität zu Netzrückzügen, Zweig (b) (366: so stark wie Lemma Z), Mittelung V1 (Kappungsdecke C₁ = 2). Z-T Rang 7/8 mit Potenzgewinn (361, nur asymptotisch); KV-L leer für C₀ < 1/4 (365). Strang pausiert.
 4. **mds-q9 (Lean):** t = 7 unter H7 (combinatorics-lean `#22`, CI grün); `#18`, `#22` geparkt bis zur Neuplanung.
 5. Phase 8 / `M_3(R_3)`: unverändert ([P8-Rest](docs/p8rest/P8_REST_VORPRUEFUNG.md); Paket B, `P1`–`P11`). `42 <= m_3(3) <= 43` ([EXAKT-KLEIN](docs/fernziel/messung/EXAKT_KLEIN.md)); `LIN2D-Q9-BRUEN` `UNKNOWN`; Korang-SDP `(2,8,4)` offen; [Böden](docs/fernziel/boden/BODEN_ABGLEICH.md).
+
+**MDS, obere Kante p = 11.** [Lokaler Test](docs/fernziel/MDS_LOKALTEST_P11_ASTRA.md) schließt Gruppenmatrizen mit induzierter Fünferrotation aus. Allgemeiner Fall offen, Gegenlese ausstehend.
 
 ## Gates
 
