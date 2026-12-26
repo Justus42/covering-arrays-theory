@@ -4315,3 +4315,27 @@ Lieferung: [`GDR_PSEUDO_OVALE_UNGERADE.pdf`](GDR_PSEUDO_OVALE_UNGERADE.pdf) (20 
   - Satz Ä (b) ist im Eintrag mit der Korrektur zitiert.
 - **Folgerungen** für TGQ der Ordnung (25,25) (T(O) ≅ Q(4,25)) und Elations-Laguerre-Ebenen der Ordnung 25 (miquelsch): nach Payne–Thas, Steinke, Löwen und Joswig, **nur sekundär geprüft**. Bis zur Primärprüfung nicht als Ergebnis führen.
 - **Neuheit:** Laut Literaturwache (Nachtrag 289) ist p = 5 der kleinste offene ungerade Fall von Open problem 3. Vor jeder Außenkommunikation die maßgebliche Literaturwache (ChatGPT). Dazu wünschenswert: DRAT für p = 5 oder ein dritter Solver einer anderen Modellfamilie.
+
+## Nachtrag 292 – Maßgebliche Literaturwache zu (OV_5) (Dot, Upload), 26.12.2026
+
+Lieferung: [`OV5_PRIORITAET_DOT.md`](OV5_PRIORITAET_DOT.md).
+
+- **Neuheit:** Ein veröffentlichtes allgemeines Resultat (OV_5) hat Dot nicht gefunden; die Neuheitsannahme ist gut gestützt.
+  - Geprüft im Volltext: Ball–Gamboa–Lavrauw 2023 §8, Monzillo–Penttila–Siciliano 2024, Hirschfeld–Thas 2025, Bamberg–Monzillo–Siciliano 2021, Bamberg–Kealley 2026, Thas 2011, Bamberg–Penttila, Steinke 1993, Blokhuis–Lavrauw–Ball.
+  - Dazu neuere Arbeiten: Pavese–Santonastaso, Krotov–Kurz, Alderson, Thas 2026, Bamberg Dez. 2026, Sanchez Dez. 2026.
+  - Eine absolute Prioritätsgarantie gibt es nicht.
+- **Neuer, einschlägiger Fund: Weaver, Dissertation Delaware 2026**, Kap. 6. Ovale in 19 der 20 nichtklassischen dualen Translationsebenen der Ordnung 25; 17 davon ohne Ovale, b2Dual noch offen. Das ist sehr nah an der Vorarbeit, aber nicht (OV_5). Bei jeder Einreichung zitieren.
+- **Folgerungen, jetzt mit Primärquellen belegt:**
+  - Jedes TGQ der Ordnung (25,25) ist ≅ Q(4,25) (Payne–Thas 8.5, 8.7.1, 3.2.2).
+  - Jede Elations-Laguerre-Ebene der Ordnung 25 ist miquelsch (Joswig 1999, Prop. 2.8, Thm. 2.10, 5.3; Segre).
+  - Die MDS-Fassung ist erweitertes Reed–Solomon [26,3,24]₂₅, bis auf koordinatenweise F₅-lineare Äquivalenz.
+  - Das Casse–Thas–Wild-Kriterium ist in Payne–Thas 8.7.7 nachlesbar und damit belastbarer als die Übersicht.
+- **Formulierung zu Ball–Gamboa–Lavrauw:** Die Autoren berichteten, dass ihnen die Klassifikation der partiellen Spreads von PG(3,5) nicht gelang. Sie haben nicht gezeigt, dass die Rechnung undurchführbar ist.
+- **Einordnung (Dot):** Für sich genommen ist das weniger bedeutend als Satz K. Empfehlung: nicht überstürzen und ein größeres Fernziel wählen, den Ausschluss additiver (p²+2, p^{10}, p²−2)_{p²}-Codes für alle p ≥ 5.
+  - Ansatz: die Spreizungen mehrerer Quotienten koppeln (Lemma DD).
+  - Erster Schritt: ein körpergrößenunabhängiger Ausschluss für Hall-Ebenen.
+  - Dann Ordnung 49 als Prüfstein.
+- **Mein Zusatz:** Nach Satz Ä (c)/(d) ist (Z₂^add) für eine einzelne Ebene schon (PE) ∧ (OV_p), also Open problem 3.
+  - Das Fernziel ist nur dann leichter, wenn der Beweis die vielen gekoppelten Quotienten eines Codes nutzt (Fables Lemma 2: die Familien N_XY über jeder Ebene A(Z_T)) und nicht über (Z₂^add) für einen einzelnen Quotienten läuft.
+  - Das muss in jedem Auftrag ausdrücklich stehen.
+- **Nr. 409:** Die Folgerungen sind ergänzt, Weaver ist vermerkt.
