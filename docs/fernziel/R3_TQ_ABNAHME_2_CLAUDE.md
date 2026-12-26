@@ -3977,3 +3977,53 @@ Lieferung (Upload): [`GDR_LINEARITAET_MDS_PRIM.pdf`](GDR_LINEARITAET_MDS_PRIM.pd
   - **Opus' Reduktion Satz F ((Lin_q) ⇒ (F_q), Nachtrag 267) trägt nur für q = 5 und 7.** Für q ≥ 11 ist die Route über (Lin_q) tot, (F_q) selbst ist damit aber nicht widerlegt.
   - Laut GDR sind die Gegenbeispiele **faserlinear entlang der 3. Koordinate**. Zu prüfen ist, ob Satz F statt voller Gruppenaffinität mit Faseraffinität auskommt; das wäre die Kohärenzfrage aus Nr. 305 §7.2 in anderer Form.
 - **Status:** THEOREMS Nr. 402 (Gegenbeispiel q = 11, B-r).
+
+## Nachtrag 274 – Gegenlese Helium: Nachträge 267/272 (PR #773), 26.12.2026
+
+Lieferung: [`GEGENLESE_HELIUM_267_272.md`](GEGENLESE_HELIUM_267_272.md). Prüfer aus einer anderen Modellfamilie (Google) für die Texte von Fable und Opus. Kurzabnahme.
+
+- **Urteil: alles hält.**
+  - Fable (Nachtrag 272): Lemma 1, Lemma 2, Satz A25 mit Zusatz, Lemma D, Satz RA, Lemma WS und Lemma DT.
+  - Opus (Nachtrag 267): Lemma A′, Lemma W, Satz S′ und Satz N′. Bei N′ präzisiert Helium σ ∈ ℤ.
+  - Helium hat selbst gegengerechnet: `check_moments.py`, `detprod.py`, `schranken.py` (1 997 000 Paare, 0 Verletzungen) und eine eigene Probe zu Lemma WS bei h = 3.
+- **Status:**
+  - THEOREMS Nr. 403 (additive Codes Ordnung 25: Satz A25, Lemma 1/2/D, Satz RA, Lemma WS/DT; B).
+  - Nr. 404 (Satz S′, N′; B).
+  - Satz A27 bleibt auf Dempwolff gestützt; P25 bleibt Literatur aus zweiter Hand.
+  - **Vor jeder Meldung von A25: Literaturwache** zu additiven MDS-Codes über F₂₅ seit Ball–Gamboa–Lavrauw 2023.
+- **Teil 2 (Helium, vermutet):**
+  1. (Z₂) als Aussage über Geraden in PG(4,p) angehen; nötig ist eine konsistente Tangentenwahl, nicht nur Determinanten.
+  2. Der Zusatz zu A25 könnte auf „fast additive“ Dreierschnitte übertragbar sein.
+  3. Opus' Bemerkung 2.5 schließt die Lücke in Nr. 392 vermutlich bis δ ≤ q − 3.
+
+## Nachtrag 275 – Gegenlese Neon: MDS obere Kante (PR #774), 26.12.2026
+
+Lieferung: [`GEGENLESE_OBERE_KANTE_NEON.md`](GEGENLESE_OBERE_KANTE_NEON.md). Prüfer aus einer anderen Modellfamilie (Google) für den Text von Dot (OpenAI). Kurzabnahme.
+
+- **Urteil: alles hält.**
+  - §3 Relationslemma, Teile 1–3, samt Übertrag mit Ball. Randkontrolle: Bei 2t = N gilt das Lemma nicht mehr; Gegenbeispiel ist der lineare [4,2,3]₃-Code mit f_i(z) = z².
+  - §4 dim V(E_i) ≤ 2 mit Segre-Schritt und Fourier-Erweiterung.
+  - §5 Maximalgrad 2.
+  - §2.1 (Stichprobe) und der Prüfer.
+- **Status:** THEOREMS Nr. 405 (B).
+- **Einordnung:** Damit ist unbedingt bewiesen: In einem hypothetischen (p+2, p^{p−2}, 5)_p-Code (p ≥ 7 prim) sind höchstens p + 2 der C(p+2, 2) lateinischen Hüllen gruppenaffin, und keine Spalte trägt drei. Offen bleibt V1, also eine einzelne affine Hülle.
+
+## Nachtrag 276 – Lemma Z: Satz F ohne (Lin_q) (Opus, PR #775), 26.12.2026
+
+Lieferung: [`LEMMA_Z_LIN_STRICH_OPUS.md`](LEMMA_Z_LIN_STRICH_OPUS.md), `scripts/fernziel/lemma_z_lin_strich/`. Kurzabnahme.
+
+- **Reproduziert:** `run_all.sh` meldet „OK: output.txt reproduziert“ (261 s; mit SAT-Fensterproben q = 11).
+- **Ergebnis (Handbeweise C, Rechnungen B-r bzw. SAT ohne DRAT):**
+  - **Satz 4′:** Der Beweis von Nr. 305 Satz 4 braucht nur gruppenaffine gute Scheiben **einer** Achse und zwei **parallel faseraffine** (PF) Zeugen.
+  - **Lemma N:** Für Primzahlen q haben nicht gruppenaffine PF-Codes die Normalform C(β, θ) mit genau einer Sonderachse. Nachgerechnet für alle PF-Codes der Längen 5 und 6 über F₁₁.
+  - **Lemma R** (Rédei): Solche Codes haben Länge ≤ (q+1)/2, und das ist scharf.
+  - **Lemma K, Satz P:** In n ≥ 7 Spalten hat kein reines Phantom lauter PF-Scheiben.
+  - **Korollar P1:** Für Primzahlen q (c ≤ q − 6) folgt (F_q) für c aus **(Lin′_q)[c]**: Jedes exakte OA der Länge q − c ist über einer Achse PF.
+  - Die Gegenbeispiele aus Nr. 402 (C(a, θ), GDR-Code der Länge 6) sind PF, also **keine** Gegenbeispiele zu (Lin′).
+  - Für festes c und große Primzahlen ist (Lin′_q)[c] gleichwertig zu „jedes exakte OA der Länge q − c ist gruppenaffin“. Das ist eine offene Aussage über lange MDS-Codes, mindestens so stark wie die Linearität perfekter (q+1, q^{q−1}, 3)_q-Codes.
+  - Für q = p² hilft (Lin′) nicht, weil C* faseraffin, aber nicht PF ist. Es bleibt (Koh′_q). Der Weg über (U_q) ist tot, (U_q) ist falsch (Rechnung).
+  - SAT-Fenster um C(a, θ) bei q = 11, 13: alle UNSAT. Die freie Suche nach 1-Phantomen in [11]⁴ ist offen.
+- **Einordnung:**
+  - Der Rückschlag aus Nachtrag 273 ist aufgefangen: Die bekannten nichtlinearen Codes brechen (F_q) nicht.
+  - Ehrlich bleibt aber: Für große Primzahlen hängt der kleine Überschuss von (St_{1/q}) an einer **klassischen offenen Frage über lange MDS-Codes** (Linearität langer exakter OAs). Das ist dieselbe Art Wand wie bei Stärke 5, nur von der anderen Seite.
+  - Gegenlese nötig, nicht durch Claude.
