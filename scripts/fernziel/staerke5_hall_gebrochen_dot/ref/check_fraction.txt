@@ -1,0 +1,10 @@
+p 5 irreducible charpolys 10 full standardized derived-derived carrier checks
+both-derived counterexample 20 all geerbte triples fail DD
+one-derived same-mark counterexample 15 multiplicities [(1, 14), (5, 1)] DD triple fails 40 / 455
+affine and reciprocal determinant levels 24 shifts, max <= 6
+projective conjugacy partition 7 [1, 10, 15, 20, 20, 24, 30] total 120
+p 7 irreducible charpolys 21 full standardized derived-derived carrier checks
+both-derived counterexample 42 all geerbte triples fail DD
+one-derived same-mark counterexample 35 multiplicities [(1, 34), (7, 1)] DD triple fails 224 / 6545
+affine and reciprocal determinant levels 48 shifts, max <= 8
+projective conjugacy partition 9 [1, 21, 28, 42, 42, 42, 48, 56, 56] total 336

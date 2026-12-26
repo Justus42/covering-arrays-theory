@@ -1,0 +1,10 @@
+p 5 local carrier counts 6 in both homogeneous carriers
+p 5 N 2 Theta (0, 1, 2, 0) b [1, 2, 3] inherited [1, 23, 8, 7, 22, 4] length 11 all minors 462 rank1 flags False False False
+family 417 253 596 377 224 293
+family 472 363 541 487 169 348
+family 348 169 487 541 363 472
+p 7 local carrier counts 8 in both homogeneous carriers
+p 7 N 3 Theta (1, 1, 2, 6) b [1, 2, 5] inherited [9, 12, 1, 43, 40, 37, 48, 6] length 13 all minors 1287 rank1 flags False False False
+family 119 84 2108 454 1040 2227 1522 384
+family 238 273 2381 538 1194 2262 1676 608
+family 273 238 608 1676 2262 1194 538 2381

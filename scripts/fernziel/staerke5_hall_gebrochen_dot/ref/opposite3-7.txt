@@ -1,0 +1,3 @@
+p 7 fields 21 projective frames 336 anti shifts 48 matched-and-cover-certified 338688 max matching 32 max feasible A 34 max D 40
+matching histogram 4:128 7:256 8:368 10:1024 11:1536 12:7808 13:7296 14:18560 15:18304 16:32416 17:25344 18:57056 19:66560 20:38784 21:22848 22:14912 23:7936 24:7888 25:4880 26:3840 27:896 32:48
+one max case Lgen,Z,C 57 57 91 Kgen 57 C0 91 rho 2
