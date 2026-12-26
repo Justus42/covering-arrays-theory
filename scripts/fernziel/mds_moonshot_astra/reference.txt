@@ -1,0 +1,15 @@
+7 conic patterns 49
+7 pairs of positions 3 unique interior points 24
+7 pairs of positions 4 unique interior points 112
+7 RS rectangles at origin, rank 15
+11 conic patterns 121
+11 pairs of positions 5 unique interior points 960
+11 pairs of positions 6 unique interior points 3968
+11 RS rectangles at origin, rank 27
+13 conic patterns 169
+13 pairs of positions 6 unique interior points 4960
+13 pairs of positions 7 unique interior points 20160
+13 RS rectangles at origin, rank 33
+11 sparsity 2 defects [550, 0, 0]
+11 sparsity 2 defects [540, 10, 0]
+11 sparsity 3 defects [7425, 0, 0, 0]
