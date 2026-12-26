@@ -1,0 +1,22 @@
+Laufzeiten (26.12.2026, Cloud-Container, 4 Kerne, gcc -O2, python3; je ein Kern pro Lauf)
+
+run_all.sh (Standardteil), Gesamt 956 s (real 15 min 57 s):
+  A  Bahnen p=3,5,7                                   < 1 s
+  B  Lemma DD, 8 Paarbahnen Hall(25)                  562 s (je ca. 70 s, je ca. 7.8e5 Knoten)
+  B' Positivkontrolle PG(2,25)                        182 s (3 116 338 Knoten)
+  C  Kern K25 und 11 Streichungen                      70 s (Kern 1 159 762 Knoten, 50 s)
+  C' Zufallsproben 1 Baer + 9/11/13                   137 s
+  D  Rang 1, p=5                                        2 s
+  E  Lemma SK, q=5..25                                  3 s
+  Ein erster Lauf unter Last (3 weitere Rechnungen parallel) brauchte 940 s mit identischem Ergebnis.
+
+Ausserhalb run_all.sh (Teil F/G/H nur mit FULL=1, hier einzeln gemessen):
+  hk, p=5, 1 Baer + 12 geerbte (hk12.in)              558 s, 1 007 316 Knoten, sols=0
+  dd, p=7, Paar 42 43, 1 Baer + 12 geerbte              1.6 s, 19 858 Knoten, loesbar
+  dd, p=7, 1 Baer + 16 geerbte, Limit 2e7             abgebrochen nach 40 min CPU, nicht entschieden
+  dd, p=7, 1 Baer + alle 42 geerbten, Limit 1e8       abgebrochen nach 28 min CPU, nicht entschieden
+  rank1, p=7, 42 Klassen (Typ dd), Limit 2e8          Zeitgrenze 900 s, nicht entschieden (Satz R1: unloesbar)
+  rank1, p=7, 41 Klassen (dh)                         abgebrochen nach 258 s
+  rank1, p=7, 18 zufaellige Klassen, Limit 2e7        81 s bzw. 101 s, Limit erreicht
+  rank1, p=7, 6/10/14 Klassen                         < 1 s, loesbar
+Gesamte Rechenzeit der Sitzung: rund 3 h CPU.
