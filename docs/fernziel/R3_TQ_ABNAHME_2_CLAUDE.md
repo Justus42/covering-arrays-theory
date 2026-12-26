@@ -4209,3 +4209,71 @@ Lieferung: [`MDS_V1_HALBKREUZ_P11_DOT.md`](MDS_V1_HALBKREUZ_P11_DOT.md) und der 
   - Der Weg zu Stärke 5 über (Z₂) läuft in ein bekanntes offenes Problem der endlichen Geometrie (Pseudo-Ovale ungerader Ordnung). Das ist kein Grund zum Aufgeben, aber ein ehrlicher Gradmesser: Ein Beweis von (Z₂) wäre selbst ein Literaturergebnis.
   - Satz A25 (Nr. 403) bleibt davon unberührt, weil er durch Rechnung bewiesen ist.
 - Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
+
+## Nachtrag 286 – Lemma Z, großer Überschuss: Summenpunkt, Phantome, Baer-Familie (#787), 26.12.2026
+
+[`LEMMA_Z_GROSS_PHANTOME.md`](LEMMA_Z_GROSS_PHANTOME.md) und [`scripts/fernziel/lemma_z_gross_phantome/`](../../scripts/fernziel/lemma_z_gross_phantome/). Autor: Claude Code. Geschrieben ohne die Helium-Gegenlese zu Nachtrag 282, die noch aussteht.
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Korollar 4:** Die Baer-Familie gilt für jedes Quadrat q = r² mit r ≥ 3: M = (√q+1)·c_T. Daraus folgt q₀(C) > r² für jede Primzahlpotenz r ≤ 7(C−2).
+  - **Satz 1/2 (Summenpunkt):** Bei Überschuss 1 liefert ein reines Phantom genau dann M_W > 1, wenn K F_s-linear ist mit s ≥ 3. Für Primzahlen q ist im ebenen Modell τ_W ≤ 1.
+  - **Sätze 6/7 (Blokhuis, Szőnyi):** Für Primzahlen q mit zwei reichen Spalten gilt M ≤ 2c_T; auf Kegelschnitt-Lifts gilt (St_{1/q}) schon ab q > 18(C−2)+3 (bei p > 3(C−2)).
+  - **Wo ein Gegenbeispiel sitzen müsste:** bei F_s-linearen Spalten mit kleinem s. Die Phantomfrage (Ph_{s,3}) für MRD-Codes in M_3(F_s) würde (St_{1/q}) bei q = s³ widerlegen. Bei s = 3 sind 26 Symmetrieansätze UNSAT, das volle Modell ist offen.
+- **(St_{1/q}) bleibt offen.** H3 ist unberührt.
+- **Reproduktion:** `run_all.sh` lief in 88 s (CP-SAT, OR-Tools 9.15); Ausgabe identisch.
+- Gegenlese aus anderer Modellfamilie offen, gebündelt mit Nachtrag 282. Kein Eintrag.
+
+## Nachtrag 287 – Opus: lokaler Test bei p = 11 (#788), 26.12.2026
+
+[`MDS_LOKALTEST_P11_OPUS.md`](MDS_LOKALTEST_P11_OPUS.md) und [`scripts/fernziel/mds_lokaltest_p11_opus/`](../../scripts/fernziel/mds_lokaltest_p11_opus/).
+
+- **Ergebnis:**
+  - **Satz 1:** Zeilenprofile (5,5,0), (6,3,1), (7,1,2) und die Leave-Typen, mit Beweis.
+  - **Sternstruktur:** bewiesen.
+  - **Lochbedingung H:** neu, mit Beweis.
+  - **Symmetrische Zeilen:** Keine Zeile hat eine Symmetrie der Ordnung 2 (Kissat UNSAT mit DRAT, CaDiCaL unabhängig). Die symmetrischen Zeilen sind damit genau Astras 550 Typen.
+  - **Symmetrische lokale Modelle:** 3 von 15 Symmetriefällen sind ausgeschlossen (DRAT).
+- **Offen:** das volle lokale Modell, die asymmetrischen Profile (6,3,1)/(7,1,2) und 12 Symmetriefälle.
+- **Reproduktion:** `run_all.sh` lief in 321 s, mit selbst gebautem Kissat, CaDiCaL und drat-trim aus den GitHub-Quellen. Ergebnis: „ALLES GLEICH reference.txt“, alle DRAT-Beweise VERIFIED.
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
+
+## Nachtrag 288 – Dot: V1 bei p = 11, Phasenkopplung (Upload), 26.12.2026
+
+Lieferung: [`MDS_V1_PHASENKOPPLUNG_P11_DOT.md`](MDS_V1_PHASENKOPPLUNG_P11_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_v1_phasen_dot/`](../../scripts/fernziel/mds_v1_phasen_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Summenregel (S):** Ein inaktiver Punkt darf nicht genau ein aktives Sekantenpaar tragen. Das folgt aus F̂ * F̂ = F̂ mit Phasen.
+  - **Satz A:** Ist eine einzige Farbe nach Umbenennung affin, so ist F linear (Segre, Signaturraum, (S)). Damit ist der affine Farbzweig von V1 für alle p ≥ 7 erledigt.
+  - **Fourierträger:** Jede Fehlfarbe hat mindestens 7 Frequenzen, jede Einzelfarbe mindestens 77 (Rédei).
+  - **Primalzeuge:** Der alte Zeuge aus Nachtrag 284 ist nicht realisierbar (zyklotomische Ganzzahligkeit). Die Relaxation selbst ist damit nicht widerlegt.
+  - **Rang 4 bei p = 11:**
+    - Ausgeschlossen für aktive Frequenzen vom Grad ≤ 6.
+    - Ausgeschlossen für U ⊇ ⟨x, x², x³⟩: 55 Resträume in einer Bahn, 2²³ Träger in zwei Volltests.
+    - Jeder Rang-4-Träger braucht mindestens 10 aktive Richtungen.
+- **Offen:** V1, alle anderen Rang-4-Räume, die Ränge 5–9.
+- **Reproduktion:** `run.sh` lief in 19 s, Referenzen identisch.
+- **Einordnung:**
+  - Satz A ist der strukturell stärkste Schritt bisher an der oberen Kante.
+  - Die Rang-4-Ausschlüsse decken nur 2,1 Mio. von 4,6·10¹⁵ normierten Räumen. Das ist ein Prüfstein, kein Durchbruch.
+- Gegenlese aus anderer Modellfamilie offen, gebündelt mit Nachträgen 281, 284, 287 (Abschnitt p = 11). Kein Eintrag.
+
+## Nachtrag 289 – Literaturwache Pseudo-Ovale ungerader Ordnung (Gemini Deep Research, Upload), 26.12.2026
+
+Lieferung: [`GDR_PSEUDO_OVALE_UNGERADE.pdf`](GDR_PSEUDO_OVALE_UNGERADE.pdf) (20 Seiten).
+
+- **Kernaussagen laut GDR:**
+  - Open problem 3 (jedes Pseudo-Oval in PG(5,p) ist elementar) ist allgemein nur für p = 3 entschieden, durch Rechnung.
+  - **p = 5 gilt als offen**, als kleinster offener ungerader Fall auch für TGQ der Ordnung (25,25) und für Elations-Laguerre-Ebenen. Ball–Gamboa–Lavrauw (2023, §8) halten die Klassifikation über partielle Spreads in PG(3,5) für rechnerisch derzeit nicht gangbar.
+  - p = 7 und p = 11 sind offen.
+  - Auf Quadriken ist die Frage erledigt: Q⁺(5,q) durch Shult–Thas 1995, Q⁻(5,q) für alle ungeraden q durch Bamberg–Kealley, arXiv:2607.08135 (Preprint Juli 2026).
+  - Weitere Einschränkungen: Casse–Thas–Wild, Bamberg–Penttila, Steinke.
+- **⚠️ Folgerung, ungeprüft und erst zu bestätigen:**
+  - Nach Opus' Satz Ä (Nachtrag 285) gilt (Z₂)(p) ⇒ (Z₂^ext)(p) ⇔ (OV_p).
+  - Nr. 401 (B-r) zeigt (Z₂) für p = 5: Keine der 20 nicht desarguesschen Translationsebenen der Ordnung 25 trägt bezüglich irgendeines Klassenpaars einen Bogen der Form.
+  - Tragen beide Glieder, so ist jedes Pseudo-Oval in PG(5,5) ein Pseudo-Kegelschnitt. Nach GDR wäre das **neu** und der kleinste offene Fall von Open problem 3.
+  - Opus nannte p = 5 in Nachtrag 285 beiläufig „bekannt bzw. folgt aus Nr. 401“, ohne die Neuheit zu prüfen.
+- **Was vor jeder Aussage nötig ist:**
+  1. Fremdgegenlese von Satz Ä (a)/(b), insbesondere der Richtung (Z₂) ⇒ (Z₂^ext) und der Äquivalenz mit (OV_p) über Casse–Thas–Wild.
+  2. Unabhängige Bestätigung von Nr. 401 bzw. direkte rechnerische Klassifikation der Pseudo-Ovale in PG(5,5) auf anderem Weg.
+  3. Die maßgebliche Literaturwache (ChatGPT) vor jeder Einreichung.
+  - Bis dahin keine Außenkommunikation. Satz Ä und Nr. 401 stammen beide aus der Claude-Familie (Opus, Fable); die Gegenlese muss daher von OpenAI oder Google kommen.
