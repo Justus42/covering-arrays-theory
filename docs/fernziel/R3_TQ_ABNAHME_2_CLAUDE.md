@@ -4027,3 +4027,40 @@ Lieferung: [`LEMMA_Z_LIN_STRICH_OPUS.md`](LEMMA_Z_LIN_STRICH_OPUS.md), `scripts/
   - Der Rückschlag aus Nachtrag 273 ist aufgefangen: Die bekannten nichtlinearen Codes brechen (F_q) nicht.
   - Ehrlich bleibt aber: Für große Primzahlen hängt der kleine Überschuss von (St_{1/q}) an einer **klassischen offenen Frage über lange MDS-Codes** (Linearität langer exakter OAs). Das ist dieselbe Art Wand wie bei Stärke 5, nur von der anderen Seite.
   - Gegenlese nötig, nicht durch Claude.
+
+## Nachtrag 277 – Gegenlese Dot: (Lin′) und Hall-Ebenen (Upload), 26.12.2026
+
+Lieferung (Upload): [`GEGENLESE_LIN_HALL_DOT.md`](GEGENLESE_LIN_HALL_DOT.md). Den eingebetteten Prüfer habe ich als `scripts/fernziel/gegenlese_lin_hall_dot/check.py` herausgelöst (mit `run_all.sh`, `SHA256SUMS`). Gegenstand: Nachtrag 276 (Opus) und Nachtrag 269 (Neon), Teil (b). Kurzabnahme.
+
+- **Reproduziert:** `check.py` (4 s) gibt Dots Ausgabe exakt wieder: freie Steigungen für p = 3, 5, 7, 11 (462/44 PF-Codes der Längen 5/6 bei p = 11, wie im Repo) und die Hall-Proben A–C für q = 3, 5, 7. Dot hat außerdem beide Repo-Prüfer neu laufen lassen, Opus und Neon, mit identischer Ausgabe.
+- **Urteil Dot, Teil A (Opus):**
+  - **Halten:** Satz 4′, Lemma N, die Schranke in Lemma R, Lemma K, Satz P und Korollar P1.
+  - P1 ist ausdrücklich bedingt auf (Lin′_q)[c], 1 ≤ c ≤ q − 6, c + ⌊log₂ c⌋ ≤ q − 2.
+  - Die Literaturstütze, Kokkala–Krotov–Östergård Theorem III.6, hat Dot im Volltext nachgeschlagen.
+  - **Falsch, aber nur am Rand:** „Schärfe für alle Primzahlen“ in Lemma R. Bei p = 5 gibt es keinen nicht gruppenaffinen PF-Code. Korrektur: Schärfe für p ≥ 7 (N ≥ 4) bzw. p ≥ 11 (N ≥ 5). Lemma N, Satz P und P1 sind davon nicht berührt.
+- **Urteil Dot, Teil B (Neon):**
+  - **Halten:** Lemma A (beide Richtungen, eigene Algebra und unabhängige Inzidenzprobe), Lemma B und Lemma C (der Rand q = 3 ist zu Recht ausgenommen) sowie der Hauptsatz in allen fünf Lagentypen mit V ∉ D*.
+  - **Präzisierung:** Der Segre-Schritt ist der Satz über Q-Bögen, angewandt nur auf vererbte Bögen durch geerbte Fernpunkte. Im Fall III sollte „E ∈ (a ∪ b)“ durch das direkte Argument ersetzt werden.
+  - Nicht geprüft: der Zusatz zu V ∈ D* (Ia/IIa).
+  - Die Aussage gilt für **rein vererbte** Schichten, nicht für (R) allgemein. Mit Nr. 400 folgt in den zwei gerechneten Lagen von Hall(25) der Ausschluss jeder Schicht.
+- **Status:** THEOREMS Nr. 406 (Opus' Z-Kette, B, bedingt) und Nr. 407 (Neons Hall-Satz für vererbte Schichten, B).
+- **Teil 2 (Dot, vermutet):**
+  1. In langen exakten OAs über Primkörpern genügt vermutlich eine gemeinsame Gruppenkarte aller Fasern an **einer** gezielt gewählten Achse.
+  2. Grenze n = 6 bei c = 6, q = 11: Ein Vergleich der beiden PF-Strukturen könnte die fehlende Kohärenz liefern.
+  3. Für größere Hall-Ebenen genügt vermutlich eine einzige gesperrte Paarfaser statt einer vollen Bogenklassifikation.
+
+## Nachtrag 278 – Literaturwache: additive MDS-Codes über F₂₅/F₂₇ (Gemini Deep Research, Upload), 26.12.2026
+
+Lieferung (Upload): [`GDR_ADDITIVE_MDS_25_27.pdf`](GDR_ADDITIVE_MDS_25_27.pdf) (14 Seiten). Frage: Ist Satz A25 (Nr. 403) bekannt? Kurzabnahme; Quellen nicht selbst nachgeschlagen.
+
+- **Antwort laut GDR:**
+  - „Es gibt keinen additiven (27, 25⁵, 23)₂₅-Code“ ist **nicht bekannt**, ebenso wenig der Fall (29, 27⁵, 25)₂₇.
+  - Die additive MDS-Vermutung ist für ungerades q ≥ 25, k ≥ 4 offen: Ball–Gamboa–Lavrauw 2023 §8; keine Lösung in Folgearbeiten 2023–2026, darunter Adriaensen–Ball 2023 und Pavese–Santonastaso 2026.
+  - Die Frage von Penttila–Van de Voorde ((PE)) ist ohne Desargues-Annahme nur für q prim und q = 9 beantwortet.
+- **Zusätzliche Hinweise aus dem Bericht (zu prüfen, nicht übernommen):**
+  1. **Quanten-MDS-Bezug:** Nach Ball–Centelles–Huber 2023 folgt die Quanten-MDS-Vermutung für Stabilisatorcodes über F_q erst aus der *additiven* MDS-Vermutung über F_{q²}. Satz A25 wäre laut GDR hinreichend, um einen [[27, 17, 6]]₅-Quanten-MDS-Code auszuschließen. Den Fall d = 5 (k_add = 4) nennt GDR offen.
+     - **Zu prüfen:** Ob Satz K (Nr. 357; kein OA(q⁴; 4, q+2, q) für ungerades q ≥ 7, auch nichtlinear) diesen Fall d = 5 über F₂₅ bereits abdeckt. Die Parameterzuordnung habe ich nicht nachgerechnet.
+  2. **Mögliche Prioritätsüberschneidung:** Barwick–Hui–Jackson, „Inherited conics in André planes of odd order“ (arXiv:2606.11763v2, Nov. 2026), charakterisieren vererbte Bögen und zu Ovalen ergänzbare Sekanten-Kegelschnitte in Hall- und André-Ebenen ungerader Ordnung q², nach GDR für q > 5. Das berührt **Nr. 407** (Neon: rein vererbte Schichten in Hall-Ebenen, Lemma A–C). Neons Lemmas sind vermutlich ganz oder teilweise in dieser Arbeit enthalten. Vor jeder Meldung von Nr. 407: Abgleich mit der Arbeit.
+  3. **Konsistenzprüfung für Befund Z25:** Weaver (Dissertation, Delaware 2026) hat nach GDR erschöpfend nach Ovalen in 20 der 21 Translationsebenen der Ordnung 25 gesucht; die Tabellen hat GDR nicht gesehen. Fables Befund Z25 sagt: keine Parabeln, also keine Ovale mit der Translationslinie als Tangente, in nicht desarguesschen Ebenen. Die bekannten Ovale passen dazu: das Rosati-Oval in N(2,5) und die vererbten Kegelschnitte in Hall-Ebenen schneiden ℓ∞ in zwei Punkten. Weavers Tabellen wären der unabhängige Abgleich.
+  4. **Hebel für den allgemeinen Fall:** Adriaensen–Ball 2023, Satz 1.2: Zwei disjunkte lineare Projektionen erzwingen Linearität. Penttila–Van de Voorde: Ein einziger desarguesscher induzierter Spread genügt.
+- **Einordnung:** Satz A25 ist nach Stand dieser Wache ein **echtes, bisher unveröffentlichtes Ergebnis** zur additiven MDS-Vermutung und damit ein Einreichungskandidat. Vor einer Einreichung braucht es die maßgebliche Literaturwache (ChatGPT) und die Prüfung der Quanten-Folgerung.

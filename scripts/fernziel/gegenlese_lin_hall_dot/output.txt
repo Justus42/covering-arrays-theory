@@ -1,0 +1,7 @@
+PF 3 free slopes: {} L5/L6 0 0 example None
+PF 5 free slopes: {1: 5} L5/L6 0 0 example None
+PF 7 free slopes: {1: 105, 2: 14} L5/L6 0 0 example ((0, 1, 2, 4, 6, 5, 3), [0, 3])
+PF 11 free slopes: {1: 359865, 2: 2640, 3: 330, 4: 44} L5/L6 462 44 example ((0, 1, 2, 3, 4, 6, 7, 10, 5, 8, 9), [0, 8, 9])
+Hall 3 {'A all': 30, 'A surviving': 3, 'B all': 12, 'B surviving after del': 0, 'C all': 12, 'C surviving after del': 6}
+Hall 5 {'A all': 380, 'A surviving': 10, 'B all': 40, 'B surviving after del': 0, 'C all': 40, 'C surviving after del': 0}
+Hall 7 {'A all': 1722, 'A surviving': 21, 'B all': 84, 'B surviving after del': 0, 'C all': 84, 'C surviving after del': 0}
