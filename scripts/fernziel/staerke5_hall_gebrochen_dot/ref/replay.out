@@ -1,0 +1,13 @@
+p 5 fields 10 projective frames 120 anti shifts 24 matched-and-cover-certified 28800 max matching 11 max feasible A 20 max D 20 bound 18
+matching histogram 3:144 4:864 5:2592 6:10368 7:2304 8:4320 9:1296 10:1728 11:5184
+one max case Lgen,Z,C 33 31 204 Kgen 32 rho 2
+p 7 fields 21 projective frames 336 anti shifts 48 matched-and-cover-certified 338688 max matching 23 max feasible A 34 max D 42 bound 32
+matching histogram 5:384 11:1536 12:6144 13:9216 14:92160 16:73728 17:12672 18:18432 20:12288 21:87552 23:24576
+one max case Lgen,Z,C 59 58 454 Kgen 57 rho 2
+p 7 target 27 settings visited 338688 DD searches 944 nodes 37280 maxedges 64 CAP 0 positive 0
+p 7 mode 0 target 27 settings visited 338688 DD searches 848 nodes 4951104 maxedges 81 CAP 0 positive 0
+p 7 mode 1 target 27 settings visited 338688 DD searches 848 nodes 940688 maxedges 81 CAP 0 positive 0
+p 7 target 29 A charpoly types 4 settings visited 126 DD searches 112 nodes 31686963 maxedges 372 maxmatch 42 CAP 0 positive 0
+p 5 clique controls 83 positive 17 negative; independent block-rank comparisons 14628
+p 7 clique controls 98 positive 2 negative; independent block-rank comparisons 18028
+Referenzen identisch.

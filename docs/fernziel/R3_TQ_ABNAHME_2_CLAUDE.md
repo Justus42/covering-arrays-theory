@@ -4438,3 +4438,32 @@ Lieferung: [`STAERKE5_HALL_DRITTQUOTIENT_DOT.md`](STAERKE5_HALL_DRITTQUOTIENT_DO
   - (C-Hall) gibt einen quantitativen Preis für Nichtregularität in beiden Nachbarquotienten.
   - Die Lücke ist präzise: Nachbarquotienten, die Hall-Ebenen sind, deren ausgezeichnete Achsen aber abgeleitete Komponenten sind, haben gebrochen-lineare Träger.
 - Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
+
+## Nachtrag 298 – Dot: gebrochen-lineare Träger, Hall-Test bei Ordnung 49 (Upload), 26.12.2026
+
+Lieferung: [`STAERKE5_HALL_GEBROCHENE_TRAEGER_DOT.md`](STAERKE5_HALL_GEBROCHENE_TRAEGER_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_hall_gebrochen_dot/`](../../scripts/fernziel/staerke5_hall_gebrochen_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Drei Normalformen** regulärer Teilträger einer Hall-Spreizung bei zwei markierten Achsen:
+    - G₀: homogen;
+    - G₁: affin bzw. reziprok-affin, a + cτ, mit Normformel det = N(a) − N(c);
+    - G₂: feste irreduzible Charakteristik, also feste Determinante.
+  - **Lemma C₁ (homogen gegen affin):** höchstens (p+1)²/2 gemeinsame Indizes. Exakt per Matching-Zertifikat: 11 bei p = 5, 23 bei p = 7.
+  - **Lemma C₂ (doppelt abgeleitet gegen anderen Träger):** höchstens p + 1 gemeinsame Indizes.
+  - **Grenze:** Für H₁/H₁ und H₂/H₂ gibt es keine kleine Schranke aus Hall-H allein. Explizite Gegenbeispiele mit p² − p bzw. p² − 2p Indizes erfüllen Hall-H, verletzen aber die Dreierbedingung DD.
+  - **Bedingte Hall-Ausschlüsse (Typen dd/dh):** In vielen Lagen der Nachbarquotienten für alle p ≥ 5 bzw. p ≥ 7 (Tabelle §2.1).
+  - **Ordnung 49, vollständig und ohne Abbruch durch das Suchlimit:**
+    - H₁/H₁ in allen drei Achsenrollen negativ;
+    - H₂/H₂ negativ (112 Cliquenbäume, 31,7 Mio. Knoten).
+    - Folge: Für dd/dh braucht bei p = 7 jedes sichtbare spurfreie Baer-Paar eines Hall-Quotienten mindestens einen Nachbarquotienten, der weder Hall noch desarguessch ist.
+- **Offen:**
+  - Nachbarquotienten beliebiger Translationsebenen;
+  - H₁/H₁ und H₂/H₂ für p ≥ 11;
+  - der Typ hh (läuft bei Opus).
+- **Reproduktion:** `run.sh` lief in 80 s, alle Referenzen identisch.
+  - Die Kontrollen des Cliquenprüfers enthalten positive Fälle (83 bzw. 98 von 100). Der Prüfer erklärt also nicht pauschal alles für negativ.
+- **Einordnung:**
+  - Die Hall-Frage reduziert sich nun auf die Struktur beliebiger Nachbarquotienten.
+  - Bei p = 7 sind die Hall- und desarguesschen Nachbarn vollständig ausgeschlossen.
+  - Gegenlese aus anderer Modellfamilie offen, gebündelt mit Nachtrag 297.
+- Kein Eintrag.

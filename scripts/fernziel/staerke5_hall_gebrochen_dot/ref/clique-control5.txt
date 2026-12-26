@@ -1,0 +1,1 @@
+p 5 clique controls 83 positive 17 negative; independent block-rank comparisons 14628

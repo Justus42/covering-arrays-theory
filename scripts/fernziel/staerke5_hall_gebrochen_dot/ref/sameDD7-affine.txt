@@ -1,0 +1,1 @@
+p 7 mode 0 target 27 settings visited 338688 DD searches 848 nodes 4951104 maxedges 81 CAP 0 positive 0
