@@ -1,0 +1,97 @@
+== E0 Selbsttests (Koerper, PG(2,q), Matching/Ueberdeckung, Spaltenmengen)
+GF(2) ok, PG(2,2) ok
+GF(3) ok, PG(2,3) ok
+GF(4) ok, PG(2,4) ok
+GF(5) ok, PG(2,5) ok
+GF(7) ok, PG(2,7) ok
+GF(8) ok, PG(2,8) ok
+GF(9) ok, PG(2,9) ok
+GF(11) ok, PG(2,11) ok
+GF(13) ok, PG(2,13) ok
+GF(16) ok, PG(2,16) ok
+GF(25) ok
+GF(27) ok
+graphs.py: Matching und tau gegen Vollsuche geprueft (300 Zufallsgraphen)
+kegel {'q': 5, '|Sec|': 10, 's_*': 1, '|Z|': 1, 'Z_Bogen': True}
+linie_punkt {'q': 5, '|Sec|': 5, 's_*': 1, '|Z|': 8, 'Z_Bogen': False}
+zwei_linien {'q': 5, '|Sec|': 8, 's_*': 1, '|Z|': 2, 'Z_Bogen': True}
+kegel {'q': 7, '|Sec|': 21, 's_*': 2, '|Z|': 1, 'Z_Bogen': True}
+linie_punkt {'q': 7, '|Sec|': 7, 's_*': 1, '|Z|': 12, 'Z_Bogen': False}
+zwei_linien {'q': 7, '|Sec|': 14, 's_*': 1, '|Z|': 2, 'Z_Bogen': True}
+kegel {'q': 8, '|Sec|': 28, 's_*': 3, '|Z|': 2, 'Z_Bogen': True}
+linie_punkt {'q': 8, '|Sec|': 8, 's_*': 1, '|Z|': 14, 'Z_Bogen': False}
+zwei_linien {'q': 8, '|Sec|': 18, 's_*': 1, '|Z|': 1, 'Z_Bogen': True}
+kegel {'q': 9, '|Sec|': 36, 's_*': 3, '|Z|': 1, 'Z_Bogen': True}
+linie_punkt {'q': 9, '|Sec|': 9, 's_*': 1, '|Z|': 16, 'Z_Bogen': False}
+zwei_linien {'q': 9, '|Sec|': 22, 's_*': 1, '|Z|': 0, 'Z_Bogen': True}
+kegel {'q': 11, '|Sec|': 55, 's_*': 4, '|Z|': 1, 'Z_Bogen': True}
+linie_punkt {'q': 11, '|Sec|': 11, 's_*': 1, '|Z|': 20, 'Z_Bogen': False}
+zwei_linien {'q': 11, '|Sec|': 32, 's_*': 1, '|Z|': 0, 'Z_Bogen': True}
+korang3.py ok
+== E1 Schranken aus Satz C / Korollar D (exakt, Fractions)
+Satz C, Kegel-Lifts: tau_bar(q,d) fuer kleine q (Schranke fuer tau_W, trivial: q+d)
+ q=  5 d=1:   6.00 d=2:   7.00 d=3:   8.00 d=6:  11.00
+ q=  7 d=1:   7.42 d=2:   9.00 d=3:  10.00 d=6:  13.00
+ q=  8 d=1:   5.22 d=2:  10.00 d=3:  11.00 d=6:  14.00
+ q=  9 d=1:   6.04 d=2:  11.00 d=3:  12.00 d=6:  15.00
+ q= 11 d=1:   5.45 d=2:  13.00 d=3:  14.00 d=6:  17.00
+ q= 13 d=1:   5.13 d=2:  15.00 d=3:  16.00 d=6:  19.00
+ q= 16 d=1:   4.47 d=2:  14.83 d=3:  19.00 d=6:  22.00
+ q= 25 d=1:   4.48 d=2:  14.27 d=3:  28.00 d=6:  31.00
+ q= 49 d=1:   4.22 d=2:  12.99 d=3:  27.45 d=6:  55.00
+ q=101 d=1:   4.10 d=2:  12.45 d=3:  25.47 d=6: 106.49
+asymptotisch tau_bar/d -> 2(d+1); Bedingung 2(d+1) < q/(7(C-2)) fuer d = 3(C-2): q > 14(C-2)(3C-5)
+ C=3: q0(C) (Primpotenzen bis 3000) = 62, Vergleich 14(C-2)(3C-5) = 56
+ C=4: q0(C) (Primpotenzen bis 3000) = 212, Vergleich 14(C-2)(3C-5) = 196
+ C=5: q0(C) (Primpotenzen bis 3000) = 462, Vergleich 14(C-2)(3C-5) = 420
+ C=6: q0(C) (Primpotenzen bis 3000) = 798, Vergleich 14(C-2)(3C-5) = 728
+analytische Schwelle aus Abschnitt 3.4: q >= 18(C-2)(3C-5); Pruefung bis 3000:
+ C=3: 18(C-2)(3C-5) = 72, alle Primpotenzen in [72, 3000] erfuellen die Bedingung: True
+ C=4: 18(C-2)(3C-5) = 252, alle Primpotenzen in [252, 3000] erfuellen die Bedingung: True
+ C=5: 18(C-2)(3C-5) = 540, alle Primpotenzen in [540, 3000] erfuellen die Bedingung: True
+ C=6: 18(C-2)(3C-5) = 936, alle Primpotenzen in [936, 3000] erfuellen die Bedingung: True
+Satz E, Baer-Spalten (q = r^2): groesstes q = r^2 (r <= 400), an dem die Schranke versagt
+ C=3: letzte Ausnahme q = 256
+ C=4: letzte Ausnahme q = 2401
+ C=5: letzte Ausnahme q = 11449
+ C=6: letzte Ausnahme q = 32761
+== E2 W-Schichten zu Kegelschnitt-Spalten (Korollar D) und anderen Spaltenmengen
+ktyp=kegel kseed=0 q=5 delta=1 | |Sec|=10 s_*=1 |Z|=1 Z_Bogen=True | Schichten 6/6 | max M_W=1 max tau_W=1 M_W/delta=1.00 | tau_bar=6.00 ok | Budget: sum P_L=10 >= sum s=10, NichtZ-Paare=5
+ktyp=kegel kseed=0 q=7 delta=1 | |Sec|=21 s_*=2 |Z|=1 Z_Bogen=True | Schichten 2/6 | max M_W=1 max tau_W=1 M_W/delta=1.00 | tau_bar=7.42 ok | Budget: sum P_L=21 >= sum s=21, NichtZ-Paare=7
+ktyp=kegel kseed=0 q=7 delta=2 | |Sec|=21 s_*=2 |Z|=1 Z_Bogen=True | Schichten 6/6 | max M_W=2 max tau_W=2 M_W/delta=1.00 | tau_bar=9.00 ok | Budget: sum P_L=45 >= sum s=45, NichtZ-Paare=15
+ktyp=kegel kseed=0 q=8 delta=2 | |Sec|=28 s_*=3 |Z|=2 Z_Bogen=True | Schichten 6/6 | max M_W=2 max tau_W=2 M_W/delta=1.00 | tau_bar=10.00 ok | Budget: sum P_L=60 >= sum s=60, NichtZ-Paare=15
+ktyp=kegel kseed=0 q=9 delta=2 | |Sec|=36 s_*=3 |Z|=1 Z_Bogen=True | Schichten 4/6 | max M_W=2 max tau_W=2 M_W/delta=1.00 | tau_bar=11.00 ok | Budget: sum P_L=76 >= sum s=76, NichtZ-Paare=19
+ktyp=kegel kseed=0 q=9 delta=3 | |Sec|=36 s_*=3 |Z|=1 Z_Bogen=True | Schichten 3/6 | max M_W=3 max tau_W=3 M_W/delta=1.00 | tau_bar=12.00 ok | Budget: sum P_L=116 >= sum s=116, NichtZ-Paare=29
+ktyp=kegel kseed=0 q=11 delta=1 | |Sec|=55 s_*=4 |Z|=1 Z_Bogen=True | Schichten 2/6 | max M_W=1 max tau_W=1 M_W/delta=1.00 | tau_bar=5.45 ok | Budget: sum P_L=55 >= sum s=55, NichtZ-Paare=11
+ktyp=kegel kseed=0 q=11 delta=2 | |Sec|=55 s_*=4 |Z|=1 Z_Bogen=True | Schichten 1/6 | max M_W=2 max tau_W=2 M_W/delta=1.00 | tau_bar=13.00 ok | Budget: sum P_L=115 >= sum s=115, NichtZ-Paare=23
+ktyp=linie_punkt kseed=0 q=7 delta=3 | |Sec|=7 s_*=1 |Z|=12 Z_Bogen=False | Schichten 6/6 | max M_W=5 max tau_W=6 M_W/delta=1.67 | Budget: sum P_L=24 >= sum s=24, NichtZ-Paare=24
+ktyp=linie_punkt kseed=0 q=9 delta=3 | |Sec|=9 s_*=1 |Z|=16 Z_Bogen=False | Schichten 6/6 | max M_W=6 max tau_W=6 M_W/delta=2.00 | Budget: sum P_L=30 >= sum s=30, NichtZ-Paare=30
+ktyp=zwei_linien kseed=0 q=7 delta=3 | |Sec|=14 s_*=1 |Z|=2 Z_Bogen=True | Schichten 2/6 | max M_W=5 max tau_W=6 M_W/delta=1.67 | Budget: sum P_L=51 >= sum s=51, NichtZ-Paare=36
+ktyp=zwei_linien kseed=0 q=8 delta=2 | |Sec|=18 s_*=1 |Z|=1 Z_Bogen=True | Schichten 0/6
+ktyp=zwei_linien kseed=0 q=9 delta=6 | |Sec|=22 s_*=1 |Z|=0 Z_Bogen=True | Schichten 0/4
+ktyp=zwei_linien kseed=0 q=9 delta=8 | |Sec|=22 s_*=1 |Z|=0 Z_Bogen=True | Schichten 2/4 | max M_W=8 max tau_W=16 M_W/delta=1.00 | Budget: sum P_L=257 >= sum s=257, NichtZ-Paare=136
+ktyp=zufall kseed=1 q=7 delta=2 | |Sec|=12 s_*=1 |Z|=4 Z_Bogen=True | Schichten 2/6 | max M_W=2 max tau_W=2 M_W/delta=1.00 | Budget: sum P_L=24 >= sum s=24, NichtZ-Paare=12
+ktyp=zufall kseed=2 q=7 delta=2 | |Sec|=15 s_*=1 |Z|=1 Z_Bogen=True | Schichten 0/6
+ktyp=zufall kseed=3 q=7 delta=2 | |Sec|=14 s_*=1 |Z|=1 Z_Bogen=True | Schichten 0/6
+== E3 Ebenes Modell: Baer-Spalten (D_K = Baer-Unterlinie) und Frobenius-Graph
+eben ktyp=baer q=9 |D_K|=4 delta=1 | Schichten 30/30 | max M_W=4 | Schranke |D_K| C(delta+1,2)=4
+eben ktyp=baer q=9 |D_K|=4 delta=2 | Schichten 6/6 | max M_W=5 | Schranke |D_K| C(delta+1,2)=12
+eben ktyp=baer q=16 |D_K|=5 delta=1 | Schichten 6/6 | max M_W=5 | Schranke |D_K| C(delta+1,2)=5
+eben ktyp=frob q=27 |D_K|=13 delta=1 | Schichten 4/4 | max M_W=1 | Schranke |D_K| C(delta+1,2)=13
+== E4 Zeugen im Raummodell und Lift in [5]^5
+Teil 1: ebene Baer-Zeugen im Raummodell (K = affine Baer-Unterebene, W in der Ebene w0 = 0)
+  q= 9 |K|=9 |Sec|=12 |W|=10 delta'=1 Konfliktkanten=4 M_W=4 tau_W=4 M_W/delta'=4 (sqrt(q)+1=4)
+  q=16 |K|=16 |Sec|=20 |W|=17 delta'=1 Konfliktkanten=5 M_W=5 tau_W=5 M_W/delta'=5 (sqrt(q)+1=5)
+  q=25 |K|=25 |Sec|=30 |W|=26 delta'=1 Konfliktkanten=6 M_W=6 tau_W=6 M_W/delta'=6 (sqrt(q)+1=6)
+Teil 2: Lift in [5]^5 (q = 5), T = Lambda^{-1}(W) ausgeschrieben
+  kegel        delta'=1: M_W=1 tau_W=1 | c_T=25 M(T)=25 | 25 M_W <= M(T) <= 25 tau_W ok
+  kegel        delta'=2: M_W=3 tau_W=5 | c_T=50 M(T)=87 | 25 M_W <= M(T) <= 25 tau_W ok
+  linie_punkt  delta'=2: M_W=3 tau_W=3 | c_T=50 M(T)=75 | 25 M_W <= M(T) <= 25 tau_W ok
+  zufall       delta'=1: M_W=1 tau_W=1 | c_T=25 M(T)=25 | 25 M_W <= M(T) <= 25 tau_W ok
+  zufall       delta'=2: M_W=3 tau_W=4 | c_T=50 M(T)=87 | 25 M_W <= M(T) <= 25 tau_W ok
+  zwei_linien  delta'=2: M_W=3 tau_W=5 | c_T=50 M(T)=87 | 25 M_W <= M(T) <= 25 tau_W ok
+zeugen.py ok
+== E5 Satz G (Zwei-Blatt, Kneser)
+q=5 (alle 2-Flaechen geprueft): 59 Faelle, davon 18 im Bereich von (G4) (0 mit B nicht leer); G1-G4 ok
+q=7 (G2, G3, G4-Exaktheit): 40 Faelle, davon 14 im Bereich von (G4) (0 mit B nicht leer); ok
+kneser.py ok

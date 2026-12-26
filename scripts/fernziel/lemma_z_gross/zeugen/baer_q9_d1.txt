@@ -1,0 +1,11 @@
+# eben baer q=9 delta=1 M_W=4; Punkte (w1,w2) der Ebene w0=0
+0 6
+2 4
+1 0
+4 8
+8 6
+6 2
+3 1
+5 5
+4 7
+7 3
