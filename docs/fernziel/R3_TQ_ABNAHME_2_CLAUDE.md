@@ -4375,3 +4375,28 @@ Lieferung: [`MDS_QUOTIENTEN_KOPPLUNG_DOT.md`](MDS_QUOTIENTEN_KOPPLUNG_DOT.md) un
   - Beide Prüfsteine (Helium, Dot) zeigen übereinstimmend die Abbruchkante bei Tiefe 9 für Ordnung 49.
 - Gegenlese aus anderer Modellfamilie offen, gebündelt mit dem Hall-Auftrag (Opus), sobald der zurück ist.
 - Kein Eintrag.
+
+## Nachtrag 295 – Opus: Hall-Quotienten additiver Codes (#795), 26.12.2026
+
+[`STAERKE5_HALL_OPUS.md`](STAERKE5_HALL_OPUS.md) und [`scripts/fernziel/staerke5_hall/`](../../scripts/fernziel/staerke5_hall/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Der volle Hall-Ausschluss für alle p ist nicht bewiesen.**
+  - **Für alle p gezeigt:**
+    - Satz H1: Reduktion auf das Kernproblem (HK) mit Bedingungen (B) und (I).
+    - Satz H2: Die Ψ_m sind Komponenten der Spreizung des zweiten Quotienten A(Z_{X,Y,β}). Das ist dieselbe Kopplungsidee wie Dots Lemma Q, unabhängig gefunden.
+    - Satz H3: Nur geerbte Klassen oder nur Baer-Klassen sind jeweils lösbar.
+    - Lemma H4 (duale Bogenform) und Lemma SK (Segre-Kegelschnitt).
+    - **Satz R1:** Bei Rang 1 der Familie über einer Baer-Klasse ist der Code unmöglich, wenn das verborgene Paar vom Typ dd oder dh ist.
+  - **Die Hürde:** Ohne Rang 1 kennt man nur eine Tangente pro Punkt. Beim Typ hh fehlt ein Hüllkurvenschritt für virtuelle Tangentensysteme.
+  - **p = 5:**
+    - Befund T25: Lemma DD hat in allen 8 Paarbahnen von Hall(25) keine Lösung (neues Programm `dd.c`).
+    - Kern K25: 1 Baer- und 11 geerbte Klassen sind unlösbar und minimal.
+    - Rang-1-Schwelle: 11 geerbte Klassen sind lösbar, 12 nicht.
+  - **p = 7:** 1 Baer- und 12 geerbte Klassen sind lösbar; größere Fälle bleiben unentschieden.
+- **Mechanismus:** Er ist eine Baer-Klasse zusammen mit vielen geerbten Klassen. Das deckt sich mit Dots Kegelüberdeckung (Nachtrag 294) und Heliums Abbruchkante (Nachtrag 293).
+- **Reproduktion:** `run_all.sh` lief bei mir in 704 s; `output.txt` identisch.
+- **Einordnung:**
+  - Satz R1 ist der erste körpergrößenunabhängige Ausschluss im Hall-Strang, wenn auch unter der Rang-1-Annahme.
+  - Zusammen mit Dots Lemma F ist die Kopplung zweier oder dreier Quotienten jetzt von zwei Modellfamilien unabhängig als Hebel bestätigt.
+- Gegenlese aus anderer Modellfamilie offen (Google), gebündelt mit Nachtrag 294 (Dot). Kein Eintrag.
