@@ -1,0 +1,31 @@
+Laufzeiten (26.12.2026), Maschine: 4 Kerne, 15 GB RAM, Linux; Laeufe teils parallel.
+Solver selbst gebaut: Kissat Commit 33c079a7, CaDiCaL Commit 601d873c, drat-trim Commit 2e3b2dc0.
+Wandzeit in Sekunden; "Zeitlimit" = timeout ohne Ergebnis (Exit 124).
+
+Entschieden (run_all.sh, Standardlauf):
+  cells.py (8 Leave-Typen, exakte Ueberdeckung)          6
+  Zeile SYM=2 (32010 Var., 133760 Kl.) Kissat UNSAT       4    DRAT 14,6 MB (Text) bzw. 6,7 MB (binaer), drat-trim 6-7 s
+  Zeile SYM=2 CaDiCaL UNSAT                               5,5
+  Zeile SYM=2 mit Profilvorgabe (3 Profile) UNSAT         je < 60
+  Zeile SYM=5 (Kontrolle) SAT                             0,2
+  Symmetriefaelle UNSAT (17 Faelle, Lemma 6.1)            je 2-4, drat-trim je 5-10
+  vcyc p=5, p=7                                           < 1
+  V(7), V(7)+H SAT                                        < 5
+  A(5) UNSAT, lokales Modell p=5 UNSAT                    < 5
+  Positivkontrollen (P=7, NPTS=6/5, LOFORCE=0)            < 10
+  run_all.sh gesamt (unter Last)                           414 (6 min 54 s)
+
+Offen (Zeitlimit, kein Ergebnis):
+  volles lokales Modell p=11 (dot,k3,ij,freq,sym; 1718200 Var., 6635320 Kl.)   1800
+  volles lokales Modell p=11, nur dot,sym (306900 Var., 2882120 Kl.)            1800
+  Dots Modell p=7                                                               100
+  Zeile p=11 ohne Symmetrie: Kissat 100, CP-SAT 60 (auch je Profil); rowsearch/rowanneal/rowtabu je mehrere Minuten
+  Gruppenansatz (enc_group.py, 186670 Var.)                                     ~2000 (abgebrochen)
+  V(11) 110; zyklisches V(9/11/13) Kissat 50-100, CP-SAT 100; vg (p=11) ~1000 abgebrochen
+  vcyc p=11, erster Stern                                                       60 (> 2,5 Mio. Knoten)
+  Symmetriefaelle (dot,k3,ij,freq,symm), je 600, fuenf bis sechs Laeufe parallel:
+    Z5_a0_b2_k2, Z5_a1_b2_k1, Z5_a1_b2_k2, Z5_a2_b2_k0, Z5_a2_b2_k1, Z5_a2_b2_k2,
+    Z5_f6, Z2_k5, Z2_f3, Z2_f5, Z2_f7, Z2_f9
+  mit zusaetzlich hole: Z5_a0_b2_k2 2700, Z2_k5 3600
+  A(7) mit fester Zeile (Dots zwei Bahnvertreter, 40656 Var., 85834 Kl.)   je 3600
+  A(11) (907500 Var., 1768152 Kl.)                                          > 180 (abgebrochen)
