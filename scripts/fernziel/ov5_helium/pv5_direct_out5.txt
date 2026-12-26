@@ -1,0 +1,70 @@
+CASE cls=10 reg=1 orb= 0 line= 0 orbesz=26 sols=1 max_depth=25 nodes=2985777 quad=1
+CASE cls=11 reg=0 orb= 0 line= 0 orbesz=25 sols=0 max_depth=7 nodes=772994 quad=-1
+CASE cls=11 reg=0 orb= 1 line=20 orbesz= 1 sols=0 max_depth=7 nodes=782743 quad=-1
+CASE cls=12 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773557 quad=-1
+CASE cls=12 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=772591 quad=-1
+CASE cls=12 reg=0 orb= 2 line= 3 orbesz= 8 sols=0 max_depth=7 nodes=780635 quad=-1
+CASE cls=13 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=776521 quad=-1
+CASE cls=13 reg=0 orb= 1 line= 2 orbesz= 8 sols=0 max_depth=7 nodes=772588 quad=-1
+CASE cls=13 reg=0 orb= 2 line=12 orbesz= 2 sols=0 max_depth=7 nodes=773493 quad=-1
+CASE cls=14 reg=0 orb= 0 line= 0 orbesz=18 sols=0 max_depth=7 nodes=772792 quad=-1
+CASE cls=14 reg=0 orb= 1 line= 1 orbesz= 6 sols=0 max_depth=7 nodes=773030 quad=-1
+CASE cls=14 reg=0 orb= 2 line= 3 orbesz= 2 sols=0 max_depth=7 nodes=773591 quad=-1
+CASE cls=15 reg=0 orb= 0 line= 0 orbesz=12 sols=0 max_depth=7 nodes=777026 quad=-1
+CASE cls=15 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=772053 quad=-1
+CASE cls=15 reg=0 orb= 2 line= 7 orbesz= 2 sols=0 max_depth=7 nodes=774682 quad=-1
+CASE cls=16 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=772693 quad=-1
+CASE cls=16 reg=0 orb= 1 line= 1 orbesz=20 sols=0 max_depth=7 nodes=771265 quad=-1
+CASE cls=17 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=772344 quad=-1
+CASE cls=17 reg=0 orb= 1 line= 2 orbesz= 4 sols=0 max_depth=7 nodes=772634 quad=-1
+CASE cls=17 reg=0 orb= 2 line= 4 orbesz= 6 sols=0 max_depth=7 nodes=774425 quad=-1
+CASE cls=18 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=772236 quad=-1
+CASE cls=18 reg=0 orb= 1 line= 2 orbesz=10 sols=0 max_depth=7 nodes=774598 quad=-1
+CASE cls=19 reg=0 orb= 0 line= 0 orbesz=26 sols=0 max_depth=7 nodes=772988 quad=-1
+CASE cls=20 reg=0 orb= 0 line= 0 orbesz=26 sols=0 max_depth=7 nodes=773537 quad=-1
+CASE cls= 0 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773243 quad=-1
+CASE cls= 0 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=773687 quad=-1
+CASE cls= 0 reg=0 orb= 2 line= 2 orbesz= 8 sols=0 max_depth=7 nodes=773106 quad=-1
+CASE cls= 1 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=772621 quad=-1
+CASE cls= 1 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=774513 quad=-1
+CASE cls= 1 reg=0 orb= 2 line= 6 orbesz= 4 sols=0 max_depth=7 nodes=773453 quad=-1
+CASE cls= 1 reg=0 orb= 3 line=11 orbesz= 4 sols=0 max_depth=7 nodes=772973 quad=-1
+CASE cls= 2 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773390 quad=-1
+CASE cls= 2 reg=0 orb= 1 line= 1 orbesz=20 sols=0 max_depth=7 nodes=774387 quad=-1
+CASE cls= 3 reg=0 orb= 0 line= 0 orbesz=18 sols=0 max_depth=7 nodes=772407 quad=-1
+CASE cls= 3 reg=0 orb= 1 line=12 orbesz= 8 sols=0 max_depth=7 nodes=775382 quad=-1
+CASE cls= 4 reg=0 orb= 0 line= 0 orbesz=20 sols=0 max_depth=7 nodes=773297 quad=-1
+CASE cls= 4 reg=0 orb= 1 line= 2 orbesz= 6 sols=0 max_depth=8 nodes=776174 quad=-1
+CASE cls= 5 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=772556 quad=-1
+CASE cls= 5 reg=0 orb= 1 line= 3 orbesz= 2 sols=0 max_depth=7 nodes=772246 quad=-1
+CASE cls= 6 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=773519 quad=-1
+CASE cls= 6 reg=0 orb= 1 line=10 orbesz= 2 sols=0 max_depth=7 nodes=771966 quad=-1
+CASE cls= 7 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=772294 quad=-1
+CASE cls= 7 reg=0 orb= 1 line=12 orbesz= 1 sols=0 max_depth=7 nodes=773221 quad=-1
+CASE cls= 7 reg=0 orb= 2 line=23 orbesz= 1 sols=0 max_depth=7 nodes=774045 quad=-1
+CASE cls= 8 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=772991 quad=-1
+CASE cls= 8 reg=0 orb= 1 line= 1 orbesz=18 sols=0 max_depth=7 nodes=772737 quad=-1
+CASE cls= 8 reg=0 orb= 2 line=12 orbesz= 2 sols=0 max_depth=7 nodes=773181 quad=-1
+CASE cls= 9 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=776089 quad=-1
+CASE cls= 9 reg=0 orb= 1 line= 2 orbesz= 2 sols=0 max_depth=7 nodes=772717 quad=-1
+SUMMARY p=5 mode=all cases=1 total_nodes=772988 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=1 total_nodes=773537 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=1 total_nodes=2985777 reg_sols=1 nonreg_sols=0 max_depth_nonreg=0
+SUMMARY p=5 mode=all cases=2 total_nodes=1543958 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1544802 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1545485 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1546834 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1547777 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1547789 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1548806 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=2 total_nodes=1549471 reg_sols=0 nonreg_sols=0 max_depth_nonreg=8
+SUMMARY p=5 mode=all cases=2 total_nodes=1555737 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2318909 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2319403 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2319413 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2319560 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2320036 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2322602 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2323761 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=3 total_nodes=2326783 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7
+SUMMARY p=5 mode=all cases=4 total_nodes=3093560 reg_sols=0 nonreg_sols=0 max_depth_nonreg=7

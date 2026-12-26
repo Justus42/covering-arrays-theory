@@ -1,0 +1,70 @@
+CHK2 cls=10 reg=1 orb= 0 line= 0 orbesz=26 sols=1 max_depth=25 nodes=2985892
+CHK2 cls=11 reg=0 orb= 0 line= 0 orbesz=25 sols=0 max_depth=7 nodes=772707
+CHK2 cls=11 reg=0 orb= 1 line=20 orbesz= 1 sols=0 max_depth=7 nodes=780820
+CHK2 cls=12 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773066
+CHK2 cls=12 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=774114
+CHK2 cls=12 reg=0 orb= 2 line= 3 orbesz= 8 sols=0 max_depth=7 nodes=778342
+CHK2 cls=13 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=772184
+CHK2 cls=13 reg=0 orb= 1 line= 2 orbesz= 8 sols=0 max_depth=7 nodes=773632
+CHK2 cls=13 reg=0 orb= 2 line=12 orbesz= 2 sols=0 max_depth=7 nodes=773224
+CHK2 cls=14 reg=0 orb= 0 line= 0 orbesz=18 sols=0 max_depth=7 nodes=774282
+CHK2 cls=14 reg=0 orb= 1 line= 1 orbesz= 6 sols=0 max_depth=7 nodes=773798
+CHK2 cls=14 reg=0 orb= 2 line= 3 orbesz= 2 sols=0 max_depth=7 nodes=772677
+CHK2 cls=15 reg=0 orb= 0 line= 0 orbesz=12 sols=0 max_depth=7 nodes=774927
+CHK2 cls=15 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=773481
+CHK2 cls=15 reg=0 orb= 2 line= 7 orbesz= 2 sols=0 max_depth=7 nodes=774015
+CHK2 cls=16 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=772912
+CHK2 cls=16 reg=0 orb= 1 line= 1 orbesz=20 sols=0 max_depth=7 nodes=774313
+CHK2 cls=17 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=774770
+CHK2 cls=17 reg=0 orb= 1 line= 2 orbesz= 4 sols=0 max_depth=7 nodes=776665
+CHK2 cls=17 reg=0 orb= 2 line= 4 orbesz= 6 sols=0 max_depth=7 nodes=775669
+CHK2 cls=18 reg=0 orb= 0 line= 0 orbesz=16 sols=0 max_depth=7 nodes=779618
+CHK2 cls=18 reg=0 orb= 1 line= 2 orbesz=10 sols=0 max_depth=7 nodes=772270
+CHK2 cls=19 reg=0 orb= 0 line= 0 orbesz=26 sols=0 max_depth=7 nodes=772697
+CHK2 cls=20 reg=0 orb= 0 line= 0 orbesz=26 sols=0 max_depth=7 nodes=771831
+CHK2 cls= 0 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773359
+CHK2 cls= 0 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=773777
+CHK2 cls= 0 reg=0 orb= 2 line= 2 orbesz= 8 sols=0 max_depth=7 nodes=773043
+CHK2 cls= 1 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=772033
+CHK2 cls= 1 reg=0 orb= 1 line= 1 orbesz=12 sols=0 max_depth=7 nodes=774130
+CHK2 cls= 1 reg=0 orb= 2 line= 6 orbesz= 4 sols=0 max_depth=7 nodes=773008
+CHK2 cls= 1 reg=0 orb= 3 line=11 orbesz= 4 sols=0 max_depth=7 nodes=773229
+CHK2 cls= 2 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=773250
+CHK2 cls= 2 reg=0 orb= 1 line= 1 orbesz=20 sols=0 max_depth=7 nodes=773231
+CHK2 cls= 3 reg=0 orb= 0 line= 0 orbesz=18 sols=0 max_depth=7 nodes=774664
+CHK2 cls= 3 reg=0 orb= 1 line=12 orbesz= 8 sols=0 max_depth=7 nodes=772917
+CHK2 cls= 4 reg=0 orb= 0 line= 0 orbesz=20 sols=0 max_depth=7 nodes=774631
+CHK2 cls= 4 reg=0 orb= 1 line= 2 orbesz= 6 sols=0 max_depth=7 nodes=775142
+CHK2 cls= 5 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=776494
+CHK2 cls= 5 reg=0 orb= 1 line= 3 orbesz= 2 sols=0 max_depth=7 nodes=773555
+CHK2 cls= 6 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=772028
+CHK2 cls= 6 reg=0 orb= 1 line=10 orbesz= 2 sols=0 max_depth=7 nodes=774441
+CHK2 cls= 7 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=770628
+CHK2 cls= 7 reg=0 orb= 1 line=12 orbesz= 1 sols=0 max_depth=7 nodes=774885
+CHK2 cls= 7 reg=0 orb= 2 line=23 orbesz= 1 sols=0 max_depth=7 nodes=774296
+CHK2 cls= 8 reg=0 orb= 0 line= 0 orbesz= 6 sols=0 max_depth=7 nodes=771406
+CHK2 cls= 8 reg=0 orb= 1 line= 1 orbesz=18 sols=0 max_depth=7 nodes=772431
+CHK2 cls= 8 reg=0 orb= 2 line=12 orbesz= 2 sols=0 max_depth=7 nodes=774217
+CHK2 cls= 9 reg=0 orb= 0 line= 0 orbesz=24 sols=0 max_depth=7 nodes=773430
+CHK2 cls= 9 reg=0 orb= 1 line= 2 orbesz= 2 sols=0 max_depth=7 nodes=772021
+CHK2_SUMMARY p=5 mode=all cases=1 total_nodes=771831 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=1 total_nodes=772697 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=1 total_nodes=2985892 reg_sols=1 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1545451 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1546469 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1546481 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1547225 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1547581 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1549773 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1550049 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1551888 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=2 total_nodes=1553527 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2318054 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2319040 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2319809 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2320179 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2320757 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2322423 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2325522 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=3 total_nodes=2327104 reg_sols=0 nonreg_sols=0
+CHK2_SUMMARY p=5 mode=all cases=4 total_nodes=3092400 reg_sols=0 nonreg_sols=0
