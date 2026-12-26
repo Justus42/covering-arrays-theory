@@ -1,0 +1,14 @@
+Laufzeiten (26.12.2026, Cloud-Container, 4 Kerne, gcc -O2, python3; ein Kern pro Lauf)
+
+run_all.sh, Gesamt 477 s (Erstlauf; Wiederholung in Kopie zur Pruefung der Determinismus, gleiche Groessenordnung):
+  A  Bahnen p=5,7                                       1 s
+  B  p=5: hh (4 Bahnen), dh, dd, je ca. 3e4 Knoten       < 1 s
+  B' p=5: Schwelle K=10..13, exaktes Maximum (9.3e8 Kn.) 351 s
+  C  p=7: hh 6 Bahnen je 2e6 Knoten (Limit), Gier 1e5     57 s
+  D  Huellkurvenprobe q=25 (s=4,7), q=49 (s=6,10), Gegenprobe   8 s
+  E  Fall A2 exakt p=5, p=7                              60 s
+  F  Schranken                                         < 1 s
+
+Ausserhalb run_all.sh (Entwicklung): bfrei exist p=7 hh Bahn 0 mit Limit 5e6: 16 s, nicht entschieden;
+kegel.py p=7 erste Fassung (Aufzaehlung ueber PGL(2,49), Fehler bei Sekante = l0) abgebrochen und verworfen.
+Gesamte Rechenzeit der Sitzung: rund 25 min CPU.
