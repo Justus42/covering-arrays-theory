@@ -1,0 +1,286 @@
+== A1: Order 25 validation against z2add.c (pair {25,0}, complete, instrumented) ==
+-- q=25 class 83 --
+sol 0 0 126 126 64 91 311 504 252 311 284 378 284 64 590 217 622 378 622 217 504 252 590 185
+sol 0 0 126 378 504 158 563 469 496 343 252 437 123 405 123 437 252 343 405 469 563 158 504 496
+depths 3:1 4:274 5:29146 6:747377 7:66773 8:414513 9:1307279 10:549772 11:2919 12:4 13:2 14:2 15:2 16:2 17:2 18:2 19:2 20:2 21:2 22:2 23:2 24:2
+wipes 6:8472 7:2017422 8:1842 9:92575 10:1371229 11:547797 12:2915 13:2
+wipe_r0_1 6:90 7:121896 8:582 9:92575 10:1371229 11:547797 12:2915 13:2
+wipe_r1_1 6:726 7:1295838 8:978
+wipe_r0_m 6:1968 7:107418 8:54
+wipe_r1_m 6:5688 7:492270 8:228
+wipe_avg_sz 6:3.33(max=8) 7:1.38(max=8) 8:1.19(max=4) 9:1.00(max=1) 10:1.00(max=1) 11:1.00(max=1) 12:1.00(max=1) 13:1.00(max=1)
+wipe_tdir 0:216257 1:216257 2:216257 3:216257 4:216257 5:216257
+wipe_top_k 3(cls4):723681 5(cls6):587157 6(cls7):444763 7(cls8):300935 8(cls9):241738
+sols=2 nodes=3118082 max_depth=24 status=done
+-- q=25 class 7 --
+depths 3:1 4:274 5:29156 6:746293 7:1102
+wipes 6:7839 7:2032172 8:1102
+wipe_r0_1 6:59 7:117431 8:318
+wipe_r1_1 6:783 7:1312314 8:632
+wipe_r0_m 6:1815 7:106370 8:50
+wipe_r1_m 6:5182 7:496057 8:102
+wipe_avg_sz 6:3.32(max=10) 7:1.38(max=9) 8:1.15(max=5)
+wipe_tdir 0:219179 1:218910 2:219227 3:218984 4:218805 5:218624
+wipe_top_k 3(cls4):623256 5(cls6):471760 6(cls7):314526 7(cls8):201731 8(cls9):136152
+sols=0 nodes=776826 max_depth=8 status=done
+-- q=25 class 11 --
+depths 3:1 4:274 5:29160 6:747354 7:327
+wipes 6:7901 7:2039064 8:327
+wipe_r0_1 6:43 7:116631 8:16
+wipe_r1_1 6:774 7:1318924 8:267
+wipe_r0_m 6:1807 7:105876 8:8
+wipe_r1_m 6:5277 7:497633 8:36
+wipe_avg_sz 6:3.38(max=10) 7:1.38(max=8) 8:1.14(max=3)
+wipe_tdir 0:220274 1:219696 2:219763 3:220527 4:220275 5:219430
+wipe_top_k 3(cls4):650745 5(cls6):441125 6(cls7):289476 7(cls8):222090 8(cls9):139720
+sols=0 nodes=777116 max_depth=8 status=done
+-- q=25 class 41 --
+depths 3:1 4:274 5:29220 6:749447 7:368
+wipes 6:8209 7:2042886 8:368
+wipe_r0_1 6:50 7:117347 8:32
+wipe_r1_1 6:806 7:1321684 8:294
+wipe_r0_m 6:1947 7:107161 8:3
+wipe_r1_m 6:5406 7:496694 8:39
+wipe_avg_sz 6:3.32(max=11) 7:1.38(max=8) 8:1.12(max=3)
+wipe_tdir 0:220492 1:220763 2:219871 3:220259 4:220994 5:220405
+wipe_top_k 3(cls4):656173 4(cls5):457990 6(cls7):303018 7(cls8):187091 8(cls9):157504
+sols=0 nodes=779310 max_depth=8 status=done
+== A2: Order 25 per-C3 branch split (PG(2,25) vs Hall(25)) ==
+q=25 class 83: total_branches=274 branches_gt_10k=22 branches_le_10k=252
+  gt_10k: min=106911 max=110570 sum=2398249
+  le_10k: min=2776 max=2977 median=2864 sum=719833
+q=25 class 7: total_branches=274 branches_gt_10k=0 branches_le_10k=274
+  gt_10k: min=0 max=0 sum=0
+  le_10k: min=2598 max=2971 median=2840 sum=776826
+== B: Order 49 PG(2,49) analytic and seeded positive control ==
+PAIR (0,49) analytic: par=OK hyp=OK bad_diff=0 bad_q=0
+PAIR (0,49) parabola seed_nfix=6 (k=3..8): sols=1 nodes=47731 max_depth=48 status=done exact_match=True
+PAIR (0,49) hyperbola seed_nfix=6 (k=3..8): sols=1 nodes=51923 max_depth=48 status=done exact_match=True
+PAIR (0,1) analytic: par=OK hyp=OK bad_diff=0 bad_q=0
+PAIR (0,1) parabola seed_nfix=6 (k=3..8): sols=1 nodes=57692 max_depth=48 status=done exact_match=True
+PAIR (0,1) hyperbola seed_nfix=6 (k=3..8): sols=1 nodes=55669 max_depth=48 status=done exact_match=True
+== C: Order 49 Knuth tree-size diagnostics (10000 samples, seed=1; DIAGNOSTIC ONLY) ==
+-- PG(2,49) pair 0_49 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1220e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.114e+06 6:3.923e+08 7:4.745e+10 8:1.407e+12 9:1.218e+10
+KNUTH_WIPES 8:14(r0=1,r1=13) 9:9967(r0=417,r1=9550) 10:19(r0=1,r1=18)
+-- PG(2,49) pair 0_1 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1134e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.112e+06 6:3.920e+08 7:4.741e+10 8:1.406e+12 9:1.032e+10
+KNUTH_WIPES 8:15(r0=1,r1=14) 9:9970(r0=376,r1=9594) 10:15(r0=1,r1=14)
+-- Hall(49) pair 0_49 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1012e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.113e+06 6:3.920e+08 7:4.741e+10 8:1.407e+12 9:1.164e+10
+KNUTH_WIPES 8:13(r0=0,r1=13) 9:9972(r0=380,r1=9592) 10:15(r0=0,r1=15)
+-- Hall(49) pair 0_1 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1356e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.112e+06 6:3.919e+08 7:4.741e+10 8:1.407e+12 9:1.239e+10
+KNUTH_WIPES 8:10(r0=0,r1=10) 9:9970(r0=398,r1=9572) 10:20(r0=1,r1=19)
+-- N(2,7) pair 0_49 --
+KNUTH samples=10000 seed=1 mean_nodes=7.0928e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.113e+06 6:3.918e+08 7:4.739e+10 8:1.406e+12 9:3.162e+09
+KNUTH_WIPES 8:18(r0=2,r1=16) 9:9976(r0=355,r1=9621) 10:6(r0=0,r1=6)
+-- N(2,7) pair 0_1 --
+KNUTH samples=10000 seed=1 mean_nodes=7.0789e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.112e+06 6:3.917e+08 7:4.735e+10 8:1.404e+12 9:9.480e+09
+KNUTH_WIPES 8:11(r0=2,r1=9) 9:9971(r0=398,r1=9573) 10:18(r0=0,r1=18)
+-- Zassenhaus(49) pair 0_49 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1066e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.113e+06 6:3.921e+08 7:4.743e+10 8:1.409e+12 9:8.869e+09
+KNUTH_WIPES 8:8(r0=0,r1=8) 9:9978(r0=405,r1=9573) 10:14(r0=0,r1=14)
+-- Zassenhaus(49) pair 0_1 --
+KNUTH samples=10000 seed=1 mean_nodes=7.1121e+12 min_wipe=8 max_wipe=10
+KNUTH_DEPTHS 3:1.000e+00 4:1.406e+03 5:1.113e+06 6:3.921e+08 7:4.742e+10 8:1.406e+12 9:5.018e+09
+KNUTH_WIPES 8:14(r0=0,r1=14) 9:9978(r0=417,r1=9561) 10:8(r0=0,r1=8)
+== D1: Order 49 unseeded Lemma-DD search, pair {0,49}, node_limit=10000000 ==
+-- PG(2,49) pair {0,49} limit=10000000 --
+depths 3:1 4:1 5:8 6:2684 7:324408 8:9604041 9:67188 10:1668 11:2
+wipes 8:12367 9:38285162 10:68550 11:1666 12:2
+wipe_r0_1 8:48 9:700319 10:5717 11:1095 12:2
+wipe_r1_1 8:2299 9:26383821 10:53356 11:364
+wipe_r0_m 8:1107 9:838512 10:887 11:23
+wipe_r1_m 8:8913 9:10362510 10:8590 11:184
+wipe_avg_sz 8:2.88(max=11) 9:1.37(max=11) 10:1.16(max=7) 11:1.15(max=5) 12:1.00(max=1)
+wipe_tdir 0:3305634 1:3306474 2:3304268 3:3305117 4:3305326 5:3301481 6:3304226 7:3307314
+wipe_top_k 4(cls5):4621840 3(cls4):4511447 5(cls6):4026526 7(cls8):3414060 9(cls10):2704257
+sols=0 nodes=10000001 max_depth=12 status=limit
+-- Hall(49) pair {0,49} limit=10000000 --
+depths 3:1 4:1 5:8 6:2694 7:324993 8:9610896 9:61408
+wipes 8:12359 9:38290586 10:61482
+wipe_r0_1 8:57 9:698464 10:1400
+wipe_r1_1 8:2283 9:26399227 10:52406
+wipe_r0_m 8:1098 9:835895 10:397
+wipe_r1_m 8:8921 9:10357000 10:7279
+wipe_avg_sz 8:2.88(max=11) 9:1.37(max=11) 10:1.13(max=6)
+wipe_tdir 0:3306549 1:3305556 2:3306013 3:3307541 4:3308114 5:3307209 6:3305835 7:3307099
+wipe_top_k 4(cls5):4635195 3(cls4):4521597 5(cls6):4025628 7(cls8):3420749 9(cls10):2703718
+sols=0 nodes=10000001 max_depth=10 status=limit
+-- N(2,7) pair {0,49} limit=10000000 --
+depths 3:1 4:1 5:8 6:2688 7:324754 8:9612357 9:60192
+wipes 8:12361 9:38329013 10:60192
+wipe_r0_1 8:48 9:697353 10:1283
+wipe_r1_1 8:2215 9:26431072 10:51554
+wipe_r0_m 8:1089 9:836206 10:366
+wipe_r1_m 8:9009 9:10364382 10:6989
+wipe_avg_sz 8:2.88(max=11) 9:1.37(max=11) 10:1.13(max=5)
+wipe_tdir 0:3310235 1:3312193 2:3311225 3:3308639 4:3310777 5:3311570 6:3307841 7:3312361
+wipe_top_k 3(cls4):5257524 4(cls5):4545708 5(cls6):3890101 7(cls8):3372342 8(cls9):2909613
+sols=0 nodes=10000001 max_depth=10 status=limit
+-- Zassenhaus(49) pair {0,49} limit=10000000 --
+depths 3:1 4:1 5:8 6:2685 7:324285 8:9611041 9:61980
+wipes 8:12332 9:38425631 10:61980
+wipe_r0_1 8:53 9:697319 10:1276
+wipe_r1_1 8:2235 9:26499337 10:53023
+wipe_r0_m 8:1133 9:835509 10:415
+wipe_r1_m 8:8911 9:10393466 10:7266
+wipe_avg_sz 8:2.88(max=11) 9:1.37(max=10) 10:1.13(max=5)
+wipe_tdir 0:3320071 1:3317886 2:3317521 3:3320805 4:3322145 5:3319806 6:3320177 7:3316184
+wipe_top_k 4(cls5):4624854 3(cls4):3903106 5(cls6):3551940 7(cls8):3187920 8(cls9):2825132
+sols=0 nodes=10000001 max_depth=10 status=limit
+== D2: Order 49 unseeded Lemma-DD search, pair {0,1}, node_limit=2000000 ==
+-- PG(2,49) pair {0,1} limit=2000000 --
+depths 3:1 4:1 5:2 6:536 7:64735 8:1922285 9:12441
+wipes 8:2382 9:7685970 10:12441
+wipe_r0_1 8:11 9:140659 10:276
+wipe_r1_1 8:443 9:5303569 10:10598
+wipe_r0_m 8:210 9:166638 10:108
+wipe_r1_m 8:1718 9:2075104 10:1459
+wipe_avg_sz 8:2.93(max=9) 9:1.37(max=10) 10:1.14(max=4)
+wipe_tdir 0:665144 1:663799 2:663522 3:663708 4:665425 5:664293 6:664978 7:663741
+wipe_top_k 3(cls5):1054449 4(cls6):902520 6(cls8):783446 7(cls9):651179 8(cls10):597250
+sols=0 nodes=2000001 max_depth=10 status=limit
+-- Hall(49) pair {0,1} limit=2000000 --
+depths 3:1 4:1 5:2 6:540 7:65034 8:1922072 9:12351
+wipes 8:2478 9:7676838 10:12351
+wipe_r0_1 8:9 9:139571 10:263
+wipe_r1_1 8:441 9:5300839 10:10514
+wipe_r0_m 8:224 9:166367 10:94
+wipe_r1_m 8:1804 9:2070061 10:1480
+wipe_avg_sz 8:2.89(max=9) 9:1.37(max=9) 10:1.14(max=4)
+wipe_tdir 0:663575 1:663348 2:663716 3:665410 4:664524 5:663738 6:663564 7:663919
+wipe_top_k 3(cls5):1053373 4(cls6):904994 6(cls8):781961 7(cls9):671618 8(cls10):605753
+sols=0 nodes=2000001 max_depth=10 status=limit
+-- N(2,7) pair {0,1} limit=2000000 --
+depths 3:1 4:1 5:2 6:541 7:65126 8:1922237 9:12093
+wipes 8:2497 9:7657040 10:12093
+wipe_r0_1 8:8 9:139065 10:252
+wipe_r1_1 8:478 9:5283870 10:10335
+wipe_r0_m 8:211 9:165765 10:72
+wipe_r1_m 8:1800 9:2068340 10:1434
+wipe_avg_sz 8:2.83(max=9) 9:1.37(max=9) 10:1.13(max=4)
+wipe_tdir 0:660475 1:661720 2:662818 3:661401 4:662500 5:661868 6:662762 7:661139
+wipe_top_k 4(cls6):932544 6(cls8):825742 7(cls9):729480 3(cls5):667328 8(cls10):618816
+sols=0 nodes=2000001 max_depth=10 status=limit
+-- Zassenhaus(49) pair {0,1} limit=2000000 --
+depths 3:1 4:1 5:2 6:535 7:64785 8:1922175 9:12502
+wipes 8:2472 9:7697101 10:12502
+wipe_r0_1 8:6 9:140044 10:264
+wipe_r1_1 8:453 9:5314375 10:10673
+wipe_r0_m 8:204 9:166433 10:83
+wipe_r1_m 8:1809 9:2076249 10:1482
+wipe_avg_sz 8:2.91(max=10) 9:1.37(max=10) 10:1.14(max=5)
+wipe_tdir 0:665438 1:665796 2:666418 3:664945 4:665890 5:665629 6:665580 7:665805
+wipe_top_k 3(cls5):1062410 4(cls6):910055 7(cls9):749540 8(cls10):603055 9(cls11):578945
+sols=0 nodes=2000001 max_depth=10 status=limit
+== E: Order 49 F_7-scalar seed comparison (pair {0,49}, fix 3=1032 4=1032 5=2064, limit=1000000) ==
+-- PG(2,49) fix 3=1032 4=1032 5=2064 --
+depths 6:1 7:3 8:67 9:81 10:412 11:4747 12:38196 13:191458 14:491460 15:269117 16:4459
+wipes 9:254 10:65 11:11 13:352 14:45147 15:424187 16:265677 17:4459
+wipe_r0_1 9:1 10:24 11:8 13:352 14:45147 15:424187 16:265677 17:4459
+wipe_r1_1 9:176 10:23 11:2
+wipe_r0_m 9:6 10:1
+wipe_r1_m 9:71 10:17 11:1
+wipe_avg_sz 9:1.42(max=6) 10:1.38(max=5) 11:1.09(max=2) 13:1.00(max=1) 14:1.00(max=1) 15:1.00(max=1) 16:1.00(max=1) 17:1.00(max=1)
+wipe_tdir 0:26 1:16 2:26 3:21 4:29 5:29 6:24 7:30
+wipe_top_k 14(cls15):28605 9(cls10):26525 15(cls16):26158 10(cls11):25679 19(cls20):25649
+sols=0 nodes=1000001 max_depth=17 status=limit
+-- Hall(49) fix 3=1032 4=1032 5=2064 --
+depths 6:1 7:138 8:4791 9:10021 10:1166 11:7
+wipes 9:21000 10:11135 11:1159 12:7
+wipe_r0_1 9:619 10:3861 11:720 12:6
+wipe_r1_1 9:13133 10:4998 11:329 12:1
+wipe_r0_m 9:764 10:600 11:18
+wipe_r1_m 9:6484 10:1676 11:92
+wipe_avg_sz 9:1.46(max=6) 10:1.25(max=6) 11:1.11(max=4) 12:1.00(max=1)
+wipe_tdir 0:2282 1:2289 2:2311 3:2277 4:2343 5:2332 6:2291 7:2336
+wipe_top_k 17(cls18):3680 6(cls7):3215 7(cls8):2774 9(cls10):2268 22(cls23):2203
+sols=0 nodes=16124 max_depth=12 status=done
+-- N(2,7) fix 3=1032 4=1032 5=2064 --
+depths 6:1 7:154 8:5710 9:2539
+wipes 8:16 9:32480 10:2568
+wipe_r0_1 9:839 10:100
+wipe_r1_1 9:20592 10:2074
+wipe_r0_m 9:997 10:28
+wipe_r1_m 8:16 9:10052 10:366
+wipe_avg_sz 8:3.00(max=3) 9:1.45(max=8) 10:1.17(max=4)
+wipe_tdir 0:2876 1:2790 2:2738 3:2869 4:2869 5:2852 6:2844 7:2828
+wipe_top_k 8(cls9):2992 9(cls10):2921 10(cls11):2727 6(cls7):2608 11(cls12):2275
+sols=0 nodes=8404 max_depth=10 status=done
+-- Zassenhaus(49) fix 3=1032 4=1032 5=2064 --
+NOTE: --fix 4=1032 not in domain at depth 4
+NOTE: --fix 5=2064 not in domain at depth 5
+depths 6:1 7:132 8:4220 9:63
+wipes 8:1 9:18488 10:63
+wipe_r0_1 9:334 10:1
+wipe_r1_1 8:1 9:12578 10:52
+wipe_r0_m 9:456
+wipe_r1_m 9:5120 10:10
+wipe_avg_sz 8:1.00(max=1) 9:1.38(max=7) 10:1.17(max=3)
+wipe_tdir 0:1610 1:1559 2:1561 3:1560 4:1573 5:1560 6:1587 7:1621
+wipe_top_k 7(cls8):2126 6(cls7):2101 9(cls10):1798 8(cls9):1678 10(cls11):1396
+sols=0 nodes=4416 max_depth=10 status=done
+== F: Task 3 — Coupled two-quotient test (coupled_test.c, Fable Lemma 2) ==
+-- q=9 PG(2,9) single --
+sol_C 0 0 28 66 66 41 51 28
+sol_C 0 0 28 79 51 51 28 79
+mode=single depths 3:1 4:14 5:12 6:2 7:2 8:2
+wipe_c 5:14 6:12
+wipe_d
+wipe_q
+sols=2 nodes=33 max_depth=8 status=done
+-- q=9 PG(2,9) coupled --
+sol_C 0 0 28 66 66 41 51 28
+sol_D 0 0 28 79 51 51 28 79
+sol_C 0 0 28 79 51 51 28 79
+sol_D 0 0 28 66 66 41 51 28
+mode=coupled depths 3:1 4:102 5:88 6:2 7:2 8:2
+wipe_c 5:110 6:88
+wipe_d 5:71 6:7
+wipe_q 4:94 5:121 6:6
+sols=2 nodes=197 max_depth=8 status=done
+-- q=9 Hall(9) single --
+mode=single depths 3:1 4:14
+wipe_c 5:28
+wipe_d
+wipe_q
+sols=0 nodes=15 max_depth=4 status=done
+-- q=9 Hall(9) coupled --
+mode=coupled depths 3:1 4:102
+wipe_c 5:196
+wipe_d
+wipe_q 4:94
+sols=0 nodes=103 max_depth=4 status=done
+-- q=25 PG(2,25) coupled limit=1000000 --
+mode=coupled depths 3:1 4:1 5:2881 6:997116 7:2
+wipe_c 6:904 7:2719013 8:2
+wipe_d 6:13869 7:3822
+wipe_q 4:16 5:2303 6:1449841 7:8402
+sols=0 nodes=1000001 max_depth=7 status=limit
+-- q=25 Hall(25) coupled limit=1000000 --
+mode=coupled depths 3:1 4:1 5:2948 6:997050 7:1
+wipe_c 6:808 7:2691471 8:1
+wipe_d 6:13783 7:4850
+wipe_q 4:16 5:2283 6:1438206 7:11717
+sols=0 nodes=1000001 max_depth=7 status=limit
+-- q=49 PG(2,49) coupled limit=500000 --
+mode=coupled depths 3:1 4:1 5:1 6:1 7:989 8:498999 9:9
+wipe_c 8:59 9:1913731 10:9
+wipe_d 8:650 9:12468
+wipe_q 4:36 5:42 6:17 7:1140 8:777888 9:26437
+sols=0 nodes=500001 max_depth=9 status=limit
+-- q=49 Hall(49) coupled limit=500000 --
+mode=coupled depths 3:1 4:1 5:1 6:1 7:995 8:498998 9:4
+wipe_c 9:1875880 10:4
+wipe_d 8:668 9:7994
+wipe_q 4:36 5:42 6:17 7:1141 8:775960 9:17791
+sols=0 nodes=500001 max_depth=9 status=limit
