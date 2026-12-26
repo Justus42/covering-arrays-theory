@@ -1,0 +1,78 @@
+== A  Bahnen verborgener geerbter Steigungen unter PGammaL(2,p) (h = 0, 1, 2)
+p=5 h=0: 1 Bahnen, Groessen [1], Summe 1 (=C(20,0))
+p=5 h=1: 1 Bahnen, Groessen [20], Summe 20 (=C(20,1))
+p=5 h=2: 4 Bahnen, Groessen [60, 60, 60, 10], Summe 190 (=C(20,2))
+p=7 h=0: 1 Bahnen, Groessen [1], Summe 1 (=C(42,0))
+p=7 h=1: 1 Bahnen, Groessen [42], Summe 42 (=C(42,1))
+p=7 h=2: 6 Bahnen, Groessen [168, 168, 168, 168, 168, 21], Summe 861 (=C(42,2))
+== B  p=5 vollstaendig: kein b-sekantenfreier Bogen der Groesse q-p-1 (hh, 4 Bahnen), q-p (dh), q-p+1 (dd)
+hh Bahn 0:
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30583 status=vollstaendig
+hh Bahn 1:
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=31630 status=vollstaendig
+hh Bahn 2:
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30072 status=vollstaendig
+hh Bahn 3:
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30129 status=vollstaendig
+dh:
+p=5 k=19 (Bogen 20 Punkte): sols=0 nodes=28539 status=vollstaendig
+dd:
+p=5 k=20 (Bogen 21 Punkte): sols=0 nodes=27345 status=vollstaendig
+== B' p=5 Schwelle (erste K Steigungen) und exaktes Maximum ueber alle Steigungsmengen
+loesung 0 1 3 17 22 6 12 10 15 18
+p=5 k=10 (Bogen 11 Punkte): sols=1 nodes=42 status=gestoppt
+loesung 0 1 17 19 3 21 20 5 6 12 15
+p=5 k=11 (Bogen 12 Punkte): sols=1 nodes=1066 status=gestoppt
+p=5 k=12 (Bogen 13 Punkte): sols=0 nodes=52800 status=vollstaendig
+p=5 k=13 (Bogen 14 Punkte): sols=0 nodes=45775 status=vollstaendig
+p=5 Steigungen=20: groesster Bogen 13 Punkte (mit V_inf), nodes=928690168 status=vollstaendig
+== C  p=7: hh direkt (6 Bahnen, Grenze 2e6 Knoten je Bahn, nicht entscheidbar) und Heuristik
+hh Bahn 0:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+hh Bahn 1:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+hh Bahn 2:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+hh Bahn 3:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+hh Bahn 4:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+hh Bahn 5:
+p=7 k=40 (Bogen 41 Punkte): sols=0 nodes=2000001 status=limit
+p=7 Steigungen=42: groesster gefundener Bogen 20 Punkte (heuristisch, 100000 Laeufe)
+== D  Huellkurvenprobe (Ball-Lavrauw 39 + Abspaltung) an Kegelschnitt minus s Punkte
+p=5 q=25 s=4 t=5 |K|=22 grad=10 Unbekannte=66 Gleichungen=220: dim Loesungsraum=1
+  phi = const * Q * prod (m.Z)^2 an 300 Zufallspunkten: ja
+p=5 q=25 s=7 t=8 |K|=19 grad=16 Unbekannte=153 Gleichungen=304: dim Loesungsraum=1
+  phi = const * Q * prod (m.Z)^2 an 300 Zufallspunkten: ja
+p=7 q=49 s=6 t=7 |K|=44 grad=14 Unbekannte=120 Gleichungen=616: dim Loesungsraum=1
+  phi = const * Q * prod (m.Z)^2 an 300 Zufallspunkten: ja
+p=7 q=49 s=10 t=11 |K|=40 grad=22 Unbekannte=276 Gleichungen=880: dim Loesungsraum=1
+  phi = const * Q * prod (m.Z)^2 an 300 Zufallspunkten: ja
+Gegenprobe ohne Voraussetzung |K| >= 2t+2:
+Hinweis: Voraussetzung |K| >= 2t+2 verletzt (Gegenprobe)
+p=5 q=25 s=8 t=9 |K|=18 grad=18 Unbekannte=190 Gleichungen=324: dim Loesungsraum=2
+Hinweis: Voraussetzung |K| >= 2t+2 verletzt (Gegenprobe)
+p=5 q=25 s=10 t=11 |K|=16 grad=22 Unbekannte=276 Gleichungen=352: dim Loesungsraum=29
+== E  Fall A2 exakt: groesste b-sekantenfreie Teilmenge eines Kegelschnitts, alle Lagen von b
+p=5 Sekante: 130 Baer-Teilgeraden, max |K| je Lage {8: 24, 9: 74, 10: 27, 12: 3, 13: 2}
+p=5 Tangente: 130 Baer-Teilgeraden, max |K| je Lage {9: 100, 11: 30}
+p=5 Passante: 130 Baer-Teilgeraden, max |K| je Lage {7: 13, 8: 91, 9: 26}
+p=5: max |K auf Kegelschnitt| = 13, (q+1)/2 = 13, hh braucht |K| = q-p-1 = 19
+p=7 Sekante: 350 Baer-Teilgeraden, max |K| je Lage {14: 144, 15: 144, 17: 48, 19: 3, 20: 4, 24: 4, 25: 3}
+p=7 Tangente: 350 Baer-Teilgeraden, max |K| je Lage {16: 294, 22: 56}
+p=7 Passante: 350 Baer-Teilgeraden, max |K| je Lage {14: 250, 15: 50, 16: 50}
+p=7: max |K auf Kegelschnitt| = 25, (q+1)/2 = 25, hh braucht |K| = q-p-1 = 41
+== F  Zahlenbedingungen des Handbeweises
+p  q    k   t  V  k>=2t+2 (Ball-Lavrauw 39) | Ab k>2t (Abspaltung) | A2 (q-1)/2>p+2 (Kegelschn.) | A3 2k>q+1 | Bred k>8 | Bsing 2k>q+4p+2 (Weil, g<=2) | Bglatt k>28 (Doppeltang.) | Bglatt 2k>q+1+6p (Weil, g=3)
+3  9    5   6  NEIN NEIN NEIN NEIN NEIN NEIN NEIN NEIN   => Handbeweis greift nicht
+5  25   19  8  ja  ja  ja  ja  ja  NEIN NEIN NEIN   => Handbeweis greift nicht
+7  49   41  10 ja  ja  ja  ja  ja  ja  ja  NEIN   => Handbeweis gilt
+11 121  109 14 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+13 169  155 16 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+17 289  271 20 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+19 361  341 22 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+23 529  505 26 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+29 841  811 32 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+31 961  929 34 ja  ja  ja  ja  ja  ja  ja  ja    => Handbeweis gilt
+== Ende
