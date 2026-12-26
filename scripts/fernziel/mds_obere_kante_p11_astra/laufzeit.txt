@@ -1,0 +1,17 @@
+MDS-P11-ASTRA 26.12.2026, AMD EPYC 9V74, 2 Prozesse, g++ 14.2.0, Python 3.12.14
+time ./run_all.sh
+pair orbits 1836
+orthogonal pairs 75 planes 96247 full 0 joins 5575906 spaces 109800 large 109784 survivors 0
+secant pairs 843 planes 5931168 full 122 joins 538757047 spaces 2016823 large 1883594 survivors 2
+pair orbits 1836
+orthogonal pairs 97 planes 124981 full 0 joins 7260775 spaces 142006 large 141992 survivors 0
+secant pairs 821 planes 5540617 full 63 joins 527352304 spaces 812807 large 702577 survivors 0
+rays 48 pairs 1128
+remaining 48
+remaining 0
+rays 48 pairs 1128
+remaining 0
+
+real	1m21.488s
+user	2m33.136s
+sys	0m0.866s
