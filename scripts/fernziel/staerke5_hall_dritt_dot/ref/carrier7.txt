@@ -1,0 +1,2 @@
+p 7 fields 21 projective Z 336 bilinear ranks 168 26880 121128 max rank2-distinct 16 same-field 8 rank1-matching-upper 12 exact counts 727776
+Hall traceless constant determinant matrices 42 pairwise invertible differences 861

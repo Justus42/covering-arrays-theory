@@ -1,0 +1,35 @@
+K25minus independent point check 10 rank1 up to beta0-translation True
+regular Q/H/G counterexample 5 labels 22 hidden A,B,Q [15, 20] [5, 20] [5, 10] no paired completion
+regular Q/H/G counterexample 7 labels 46 hidden A,B,Q [14, 28] [7, 42] [21, 35] no paired completion
+Segre congruence is not a polynomial identity 5
+Segre congruence is not a polynomial identity 7
+Segre congruence is not a polynomial identity 11
+p 5 N 2 Theta (0, 1, 2, 0) b [1, 2, 3] inherited [1, 23, 8, 7, 22, 4] length 11 all minors 462 rank1 flags False False False
+family 417 253 596 377 224 293
+family 472 363 541 487 169 348
+family 348 169 487 541 363 472
+p 7 N 3 Theta (1, 1, 2, 6) b [1, 2, 5] inherited [9, 12, 1, 43, 40, 37, 48, 6] length 13 all minors 1287 rank1 flags False False False
+family 119 84 2108 454 1040 2227 1522 384
+family 238 273 2381 538 1194 2262 1676 608
+family 273 238 608 1676 2262 1194 538 2381
+p 11 N 2 Theta (1, 3, 4, 10) b [1, 2, 3] inherited [41, 36, 1, 56, 119, 25, 68, 75, 30, 112, 65, 10] length 17 all minors 6188 rank1 flags False False False
+family 759 1012 9563 10926 8068 4166 9750 11685 5529 4738 7024 5342
+family 1199 440 2990 13652 13301 10256 2639 6035 13971 2199 3815 12355
+family 946 187 13048 2737 2386 13399 5782 1946 10003 12102 13718 3562
+p 5 mode 2 k 11 visits 1002709 attempts 3953393 empty 2950685 solutions 0 records 1406 status done
+depth 1:1 2:274 3:29467 4:804088 5:167473 6:1406
+domain-sizes 1:12423 2:2298 3:590 4:127 5:22 6:6
+triple indices 0 56 138
+family 126 37 293 122 -1 -1 90 -1 327 -1 -1
+family 126 74 -1 363 -1 89 -1 -1 31 -1 116
+family 126 81 -1 -1 44 165 -1 -1 -1 235 454
+coupling pairs 987715 point 300878 singleton 427123 ac 84473 edges 175241 triangles 3746829 H-fail 2125599 H-skip 0 G-fail 85764 full-tests 0 full-pass 0
+p 7 mode 2 k 42 visits 22268 attempts 105044 empty 82777 solutions 0 records 256 status record-cap
+depth 1:1 2:256 3:256 4:256 5:819 6:20424 7:256
+domain-sizes 1:4850 2:2950 3:1670 4:830 5:314 6:107 7:23 8:6 9:2
+coupling pairs 32640 point 27072 singleton 5532 ac 36 edges 0 triangles 0 H-fail 0 H-skip 0 G-fail 0 full-tests 0 full-pass 0
+p 5 fields 10 projective Z 120 bilinear ranks 60 3240 8700 max rank2-distinct 12 same-field 6 rank1-matching-upper 8 exact counts 35040
+Hall traceless constant determinant matrices 20 pairwise invertible differences 190
+p 7 fields 21 projective Z 336 bilinear ranks 168 26880 121128 max rank2-distinct 16 same-field 8 rank1-matching-upper 12 exact counts 727776
+Hall traceless constant determinant matrices 42 pairwise invertible differences 861
+Referenzvergleich: identisch

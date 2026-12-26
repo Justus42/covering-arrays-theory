@@ -1,0 +1,6 @@
+K25minus independent point check 10 rank1 up to beta0-translation True
+regular Q/H/G counterexample 5 labels 22 hidden A,B,Q [15, 20] [5, 20] [5, 10] no paired completion
+regular Q/H/G counterexample 7 labels 46 hidden A,B,Q [14, 28] [7, 42] [21, 35] no paired completion
+Segre congruence is not a polynomial identity 5
+Segre congruence is not a polynomial identity 7
+Segre congruence is not a polynomial identity 11

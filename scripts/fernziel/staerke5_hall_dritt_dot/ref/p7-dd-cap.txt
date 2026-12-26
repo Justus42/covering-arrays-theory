@@ -1,0 +1,2 @@
+p 7 mode 2 k 42 visits 2000000 attempts 9889333 empty 7889333 solutions 0 records 0 status cap
+depth 1:1 2:1 3:2 4:525 5:63705 6:1908844 7:26922

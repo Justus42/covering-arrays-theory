@@ -1,0 +1,8 @@
+p 5 mode 2 k 11 visits 1002709 attempts 3953393 empty 2950685 solutions 0 records 1406 status done
+depth 1:1 2:274 3:29467 4:804088 5:167473 6:1406
+domain-sizes 1:12423 2:2298 3:590 4:127 5:22 6:6
+triple indices 0 56 138
+family 126 37 293 122 -1 -1 90 -1 327 -1 -1
+family 126 74 -1 363 -1 89 -1 -1 31 -1 116
+family 126 81 -1 -1 44 165 -1 -1 -1 235 454
+coupling pairs 987715 point 300878 singleton 427123 ac 84473 edges 175241 triangles 3746829 H-fail 2125599 H-skip 0 G-fail 85764 full-tests 0 full-pass 0
