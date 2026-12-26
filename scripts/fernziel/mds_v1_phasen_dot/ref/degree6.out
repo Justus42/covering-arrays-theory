@@ -1,0 +1,12 @@
+P 276
+iter 0 37950 13310
+iter 1 13310 5225
+iter 2 5225 4708
+iter 3 4708 4268
+iter 4 4268 3608
+iter 5 3608 2398
+iter 6 2398 693
+iter 7 693 506
+iter 8 506 506
+edges from x 55
+anchored cliques4 209 rank4 0 sample 

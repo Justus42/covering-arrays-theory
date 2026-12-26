@@ -1,0 +1,57 @@
+== 1 Zellen (Satz 1)
+C4         Zellgroesse 17  beschriftete Zerlegungen 15120
+C7         Zellgroesse 16  beschriftete Zerlegungen 1680
+C3+C4      Zellgroesse 16  beschriftete Zerlegungen 1296
+C10        Zellgroesse 15  beschriftete Zerlegungen 200
+C3+C7      Zellgroesse 15  beschriftete Zerlegungen 168
+C4+C6      Zellgroesse 15  beschriftete Zerlegungen 240
+C5+C5      Zellgroesse 15  beschriftete Zerlegungen 80
+C3+C3+C4   Zellgroesse 15  beschriftete Zerlegungen 144
+== 2 Zeilen (Satz 5)
+r2 p cnf 32010 133760 md5=2006926e0c564f88f953bd9d407b5f8d
+row_sym2 kissat=20 drat=VERIFIED
+row_sym2 cadical=20
+row_sym2_profil_17,16,17,17,17,17,16,16,16,16 kissat=20
+row_sym2_profil_16,15,17,17,17,17,17,17,16,16 kissat=20
+row_sym2_profil_17,16,17,17,17,17,17,17,15,15 kissat=20
+row_sym5 kissat=10
+Profil (n17,n16,n15) = (5, 5, 0) Verletzungen 0
+check_row exit=0
+== 3 Symmetrische lokale Modelle (Lemma 6.1)
+Z5_a0_b0_k0 kissat=20 drat=VERIFIED
+Z5_a0_b0_k1 kissat=20 drat=VERIFIED
+Z5_a0_b0_k2 kissat=20 drat=VERIFIED
+Z5_a0_b1_k0 kissat=20 drat=VERIFIED
+Z5_a0_b1_k1 kissat=20 drat=VERIFIED
+Z5_a0_b1_k2 kissat=20 drat=VERIFIED
+Z5_a0_b2_k0 kissat=20 drat=VERIFIED
+Z5_a0_b2_k1 kissat=20 drat=VERIFIED
+Z5_a1_b1_k0 kissat=20 drat=VERIFIED
+Z5_a1_b1_k1 kissat=20 drat=VERIFIED
+Z5_a1_b1_k2 kissat=20 drat=VERIFIED
+Z5_a1_b2_k0 kissat=20 drat=VERIFIED
+Z2_k0 kissat=20 drat=VERIFIED
+Z2_k1 kissat=20 drat=VERIFIED
+Z2_k2 kissat=20 drat=VERIFIED
+Z2_k3 kissat=20 drat=VERIFIED
+Z2_k4 kissat=20 drat=VERIFIED
+== 4 Teilmodelle
+vcyc p=5 SUMME sigmas 2 knoten 2 treffer 0
+vcyc p=7 SUMME sigmas 8 knoten 363 treffer 8
+V7 kissat=10
+V7 check=0
+V7H kissat=10
+V7H check=0
+A5 kissat=20 drat=VERIFIED
+lokal_p5 kissat=20 drat=VERIFIED
+lokal_p5_dot kissat=20 drat=VERIFIED
+== 5 Positivkontrollen der Kodierung (MDS-Parameter, ohne Gradbedingung)
+kontrolle_n6 kissat=10
+kontrolle_n6 check=0
+kontrolle_n6 H 480
+kontrolle_n6_negativ check=1
+kontrolle_n5 kissat=10
+kontrolle_n5 check=0
+kontrolle_n5 H 996
+kontrolle_n5_negativ check=1
+kontrolle_n5_hole kissat=20 drat=VERIFIED
