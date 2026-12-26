@@ -1,0 +1,47 @@
+sols=2 nodes=3118082 maxdepth=24 status=done
+class depth3 depth4 depth5 depth6 depth7 pairs pointwise singleton AC matching edges
+0 1 274 29188 747592 274 37401 1414 1412 2 0 0
+1 1 274 29122 746473 293 42778 1428 1423 5 0 0
+2 1 274 29194 747698 271 36585 1183 1180 3 0 0
+3 1 274 29142 746500 318 50403 1911 1878 33 0 0
+7 1 274 29156 746293 1102 606651 80869 68209 12660 0 0
+8 1 274 29198 746278 318 50403 1946 1912 34 0 0
+11 1 274 29160 747354 327 53301 2321 2273 48 0 0
+16 1 274 29106 745502 274 37401 1273 1269 4 0 0
+17 1 274 29151 745952 291 42195 1486 1483 3 0 0
+41 1 274 29220 749447 368 67528 3312 3249 63 0 0
+213 1 274 29189 746581 320 51040 1814 1803 11 0 0
+214 1 274 29155 747381 303 45753 1563 1553 10 0 0
+5362 1 274 29361 749854 293 42778 1318 1317 1 0 0
+7680 1 274 29185 747076 260 33670 1001 999 2 0 0
+7686 1 274 29317 749483 295 43365 1569 1561 8 0 0
+7688 1 274 29136 746115 310 47895 1673 1667 6 0 0
+7690 1 274 29149 746002 299 44551 1580 1570 10 0 0
+8495 1 274 29115 745342 327 53301 2222 2181 41 0 0
+8812 1 274 29150 746362 275 37675 1200 1198 2 0 0
+8814 1 274 29197 746851 272 36856 1242 1237 5 0 0
+TOTAL {'AC': 12951, 'edges': 0, 'empty': 0, 'matching': 0, 'pair4': 112325, 'pairs': 1461530, 'records': 6790, 'singleton': 99374, 'triangles': 0}
+hist [(3, 20), (4, 5480), (5, 583591), (6, 14940136), (7, 6790)] tries [(3, 5480), (4, 583591), (5, 15099181), (6, 40721028), (7, 6790)] dead [(3, 0), (4, 0), (5, 159045), (6, 40714238), (7, 6790)]
+domain sizes [(1, 69287), (2, 32325), (3, 10131), (4, 2603), (5, 709), (6, 252), (7, 69), (8, 32), (9, 16), (10, 5), (13, 1)]
+singleton counts per prefix [(1, 9), (2, 17), (3, 47), (4, 95), (5, 162), (6, 239), (7, 329), (8, 571), (9, 886), (10, 1091), (11, 1184), (12, 1015), (13, 676), (14, 337), (15, 99), (16, 32), (17, 1)]
+40 depth-7 records: domains identical by independent incidence enumeration
+p=5: two genuine normalized families pass all four-column block ranks and coupling
+p=5: deliberate coincident fourth matrix rejected
+p=7: two genuine normalized families pass all four-column block ranks and coupling
+p=7: deliberate coincident fourth matrix rejected
+singleton certificate 0 49 positions 4 20 matrices (4, 0, 3, 4) (4, 1, 3, 3) difference determinant 0
+non-singleton AC example 84 227 initial sizes [1, 2, 1, 2, 1, 3, 1, 2, 4, 1, 2, 3, 3, 2, 1, 2, 2, 2, 4, 4, 2, 2]
+ remove at 3 because of 4 : 2 -> 1
+ remove at 3 because of 8 : 1 -> 0
+p=5: 10 embedded fields, distinct triples: max projective x-directions=2
+p=5: two switched norm classes ([2, 3]); marked mixed holes, parity 1; 3 copies violate holonomy
+p=7: 21 embedded fields, distinct triples: max projective x-directions=2
+p=7: two switched norm classes ([2, 3]); marked mixed holes, parity 1; 3 copies violate holonomy
+p=11: 55 embedded fields, distinct triples: max projective x-directions=2
+p=11: two switched norm classes ([2, 3]); marked mixed holes, parity 1; 3 copies violate holonomy
+p=7 branch sample: 57 114 168 224
+57 sols=0 nodes=34 maxdepth=7 status=limit
+114 sols=0 nodes=34 maxdepth=7 status=limit
+168 sols=0 nodes=34 maxdepth=7 status=limit
+224 sols=0 nodes=34 maxdepth=7 status=limit
+records=120 pair4=5220 edges=4920 triangles=79200 empty=0 AC=0 matching=0 singleton=300
