@@ -1,0 +1,187 @@
+== 1. Spread construction note ==
+Fisher 7-clan: [(0, 0, 0), (1, 0, 1), (2, 0, 2), (3, 1, 6), (4, 4, 5), (5, 3, 4), (6, 6, 3)]
+== 2. Independent spread, Lemma WS, Andre equivalence, and PG(2,49) conic witness verification ==
+OK spread+WS: 0 PG(2,49)
+OK spread+WS: 1 Hall(49)
+OK spread+WS: 2 N(2,7)
+OK spread+WS: 3 Zassenhaus(49)
+OK spread+WS: 4 Andre_2_4
+OK spread+WS: 5 Andre_2_3
+OK spread+WS: 6 Andre_2_5
+OK spread+WS: 7 Andre_2_3_4
+OK spread+WS: 8 Andre_2_3_6
+OK spread+WS: 9 Fisher(49)
+  ANDRE DISTINCT: Hall(49) canon=(1,)
+  ANDRE DISTINCT: N(2,7) canon=(1, 2, 4)
+  ANDRE DISTINCT: Andre_2_4 canon=(1, 2)
+  ANDRE DISTINCT: Andre_2_3 canon=(1, 2, 3, 5)
+  ANDRE DISTINCT: Andre_2_5 canon=(1, 2, 5, 6)
+  ANDRE DISTINCT: Andre_2_3_4 canon=(1, 2, 5)
+  ANDRE NOTE: Andre_2_3_5 equivalent to Andre_2_3_4 (canon=(1, 2, 5))
+PG(2,49) algebraic witness check: 2 distinct dual conic arcs verified (parabola, hyperbola); n1=96, n2=1128
+  parabola: hidden class 49 degree-1 support = [((0, 0), 2), ((0, 1), 2), ((0, 2), 2), ((0, 3), 2), ((0, 4), 2), ((0, 5), 2), ((0, 6), 2), ((1, 0), 2), ((1, 1), 2), ((1, 2), 2), ((1, 3), 2), ((1, 4), 2), ((1, 5), 2), ((1, 6), 2), ((2, 0), 2), ((2, 1), 2), ((2, 2), 2), ((2, 3), 2), ((2, 4), 2), ((2, 5), 2), ((2, 6), 2), ((3, 0), 2), ((3, 1), 2), ((3, 2), 2), ((3, 3), 2), ((3, 4), 2), ((3, 5), 2), ((3, 6), 2), ((4, 0), 2), ((4, 1), 2), ((4, 2), 2), ((4, 3), 2), ((4, 4), 2), ((4, 5), 2), ((4, 6), 2), ((5, 0), 2), ((5, 1), 2), ((5, 2), 2), ((5, 3), 2), ((5, 5), 2), ((5, 6), 2), ((6, 0), 2), ((6, 1), 2), ((6, 2), 2), ((6, 3), 2), ((6, 4), 2), ((6, 5), 2), ((6, 6), 2)]; hidden class 0 degree-1 support = [((0, 0), 2), ((0, 2), 2), ((0, 3), 2), ((0, 6), 2), ((1, 0), 2), ((1, 2), 2), ((1, 3), 2), ((1, 6), 2), ((2, 0), 2), ((2, 2), 2), ((2, 4), 2), ((2, 5), 2), ((3, 3), 2), ((3, 4), 2), ((3, 5), 2), ((3, 6), 2), ((4, 1), 48), ((5, 3), 2), ((5, 4), 2), ((5, 5), 2), ((5, 6), 2), ((6, 0), 2), ((6, 2), 2), ((6, 4), 2), ((6, 5), 2)]
+  hyperbola: hidden class 49 degree-1 support = [((0, 0), 2), ((0, 1), 2), ((0, 2), 2), ((0, 3), 2), ((1, 1), 2), ((1, 2), 2), ((1, 4), 2), ((1, 6), 2), ((2, 0), 2), ((2, 3), 2), ((2, 4), 2), ((2, 6), 2), ((3, 0), 2), ((3, 3), 2), ((3, 4), 2), ((3, 6), 2), ((4, 1), 2), ((4, 2), 2), ((4, 4), 2), ((4, 6), 2), ((5, 0), 2), ((5, 1), 2), ((5, 2), 2), ((5, 3), 2), ((6, 5), 48)]; hidden class 0 degree-1 support = [((0, 0), 2), ((0, 1), 2), ((0, 2), 2), ((0, 3), 2), ((0, 4), 2), ((0, 5), 2), ((0, 6), 2), ((1, 0), 2), ((1, 1), 2), ((1, 2), 2), ((1, 3), 2), ((1, 5), 2), ((1, 6), 2), ((2, 0), 2), ((2, 1), 2), ((2, 2), 2), ((2, 3), 2), ((2, 4), 2), ((2, 5), 2), ((2, 6), 2), ((3, 0), 2), ((3, 1), 2), ((3, 2), 2), ((3, 3), 2), ((3, 4), 2), ((3, 5), 2), ((3, 6), 2), ((4, 0), 2), ((4, 1), 2), ((4, 2), 2), ((4, 3), 2), ((4, 4), 2), ((4, 5), 2), ((4, 6), 2), ((5, 0), 2), ((5, 1), 2), ((5, 2), 2), ((5, 3), 2), ((5, 4), 2), ((5, 5), 2), ((5, 6), 2), ((6, 0), 2), ((6, 1), 2), ((6, 2), 2), ((6, 3), 2), ((6, 4), 2), ((6, 5), 2), ((6, 6), 2)]
+== 3. Linear stabilizers in GL(4,7) and pair orbits (analyze_spreads) ==
+p=7 |PGL(2,7)|=336 |GL(2,7)|=2016
+PLANE  0 PG(2,49)       valid=YES stab_PGL4=1881600 stab_GL4=11289600 pair_orbits=  1 sizes: 1225(0,1)  [stab_PGL4({0,49})=1536]
+PLANE  1 Hall(49)       valid=YES stab_PGL4=   5376 stab_GL4=   32256 pair_orbits= 11 sizes: 336(0,17) 168(0,2) 168(0,3) 168(0,9) 168(0,10) 168(0,1) 21(0,49) 8(17,18) 8(17,23) 8(17,26) 4(17,39)  [stab_PGL4({0,49})=256]
+PLANE  2 N(2,7)         valid=YES stab_PGL4=   1536 stab_GL4=    9216 pair_orbits= 13 sizes: 384(1,9) 192(1,17) 96(0,1) 96(1,13) 96(1,14) 96(1,8) 48(1,7) 48(1,2) 48(1,16) 48(1,3) 48(1,19) 24(1,6) 1(0,49)  [stab_PGL4({0,49})=1536]
+PLANE  3 Zassenhaus(49) valid=YES stab_PGL4=   2304 stab_GL4=   13824 pair_orbits=  9 sizes: 288(1,8) 192(1,3) 192(1,2) 144(1,7) 144(1,9) 144(1,13) 96(0,1) 24(1,6) 1(0,49)  [stab_PGL4({0,49})=2304]
+PLANE  4 Andre_2_4      valid=YES stab_PGL4=    256 stab_GL4=    1536 pair_orbits= 48 sizes: 128(1,2) 128(2,9) 128(2,10) 128(2,17) 32(1,12) 32(1,17) 32(1,23) 32(1,9) 32(1,10) 32(1,11) 32(9,17) 32(9,23) 32(9,26) 16(2,8) 16(0,2) 16(0,3) 16(2,13) 16(2,14) 16(0,9) 16(2,21) ... (+28 more)  [stab_PGL4({0,49})=256]
+PLANE  5 Andre_2_3      valid=YES stab_PGL4=    256 stab_GL4=    1536 pair_orbits= 44 sizes: 128(1,3) 128(1,10) 128(2,3) 128(2,10) 32(1,14) 32(1,15) 32(1,20) 32(1,24) 32(1,25) 32(1,9) 32(1,12) 16(0,3) 16(0,9) 16(0,10) 16(0,17) 16(1,16) 16(1,17) 16(1,18) 16(1,19) 16(1,2) ... (+24 more)  [stab_PGL4({0,49})=256]
+PLANE  6 Andre_2_5      valid=YES stab_PGL4=    512 stab_GL4=    3072 pair_orbits= 27 sizes: 256(1,3) 256(1,9) 64(1,17) 64(1,23) 32(1,7) 32(0,2) 32(1,10) 32(1,11) 32(1,14) 32(1,16) 32(0,3) 32(1,19) 32(1,22) 32(0,1) 32(1,24) 32(1,25) 32(1,27) 32(3,9) 32(3,15) 16(1,2) ... (+7 more)  [stab_PGL4({0,49})=512]
+PLANE  7 Andre_2_3_4    valid=YES stab_PGL4=    256 stab_GL4=    1536 pair_orbits= 38 sizes: 128(1,2) 128(1,3) 128(2,9) 64(1,10) 64(2,17) 64(3,9) 32(1,17) 32(1,18) 32(1,20) 32(1,23) 32(1,26) 32(2,8) 32(1,9) 32(2,13) 32(1,12) 32(2,21) 32(1,15) 16(1,7) 16(0,3) 16(0,9) ... (+18 more)  [stab_PGL4({0,49})=256]
+PLANE  8 Andre_2_3_6    valid=YES stab_PGL4=    512 stab_GL4=    3072 pair_orbits= 25 sizes: 256(1,3) 128(1,10) 128(1,17) 64(1,12) 64(1,15) 64(1,9) 64(1,20) 64(3,9) 32(1,14) 32(1,7) 32(1,16) 32(0,2) 32(1,19) 32(0,3) 32(1,24) 32(1,25) 32(0,1) 16(1,5) 16(1,6) 16(3,8) ... (+5 more)  [stab_PGL4({0,49})=512]
+PLANE  9 Fisher(49)     valid=YES stab_PGL4=    336 stab_GL4=    2016 pair_orbits= 20 sizes: 168(0,1) 168(0,2) 168(0,10) 84(0,13) 84(0,17) 84(0,20) 84(0,27) 42(0,14) 42(0,6) 42(0,19) 42(0,12) 42(0,21) 42(0,26) 42(0,7) 42(0,49) 21(0,5) 7(6,13) 7(6,20) 7(6,27) 7(6,49)  [stab_PGL4({0,49})=8]
+== 4. Exact pair stabilizers and L3-orbit symmetry breaking (pair_sym) ==
+PLANE 0 PG(2,49) stab_PGL4=1881600 stab_GL4=11289600 pair_orbits=1
+PLANE_TOTAL 0 PG(2,49) pair_orbits=1 total_l3_orbs=1 (vs 8 without pair stab)
+PLANE 1 Hall(49) stab_PGL4=5376 stab_GL4=32256 pair_orbits=11
+PLANE_TOTAL 1 Hall(49) pair_orbits=11 total_l3_orbs=11 (vs 88 without pair stab)
+PLANE 2 N(2,7) stab_PGL4=1536 stab_GL4=9216 pair_orbits=13
+PLANE_TOTAL 2 N(2,7) pair_orbits=13 total_l3_orbs=17 (vs 104 without pair stab)
+PLANE 3 Zassenhaus(49) stab_PGL4=2304 stab_GL4=13824 pair_orbits=9
+PLANE_TOTAL 3 Zassenhaus(49) pair_orbits=9 total_l3_orbs=13 (vs 72 without pair stab)
+PLANE 4 Andre_2_4 stab_PGL4=256 stab_GL4=1536 pair_orbits=48
+PLANE_TOTAL 4 Andre_2_4 pair_orbits=48 total_l3_orbs=121 (vs 384 without pair stab)
+PLANE 5 Andre_2_3 stab_PGL4=256 stab_GL4=1536 pair_orbits=44
+PLANE_TOTAL 5 Andre_2_3 pair_orbits=44 total_l3_orbs=88 (vs 352 without pair stab)
+PLANE 6 Andre_2_5 stab_PGL4=512 stab_GL4=3072 pair_orbits=27
+PLANE_TOTAL 6 Andre_2_5 pair_orbits=27 total_l3_orbs=55 (vs 216 without pair stab)
+PLANE 7 Andre_2_3_4 stab_PGL4=256 stab_GL4=1536 pair_orbits=38
+PLANE_TOTAL 7 Andre_2_3_4 pair_orbits=38 total_l3_orbs=129 (vs 304 without pair stab)
+PLANE 8 Andre_2_3_6 stab_PGL4=512 stab_GL4=3072 pair_orbits=25
+PLANE_TOTAL 8 Andre_2_3_6 pair_orbits=25 total_l3_orbs=34 (vs 200 without pair stab)
+PLANE 9 Fisher(49) stab_PGL4=336 stab_GL4=2016 pair_orbits=20
+PLANE_TOTAL 9 Fisher(49) pair_orbits=20 total_l3_orbs=36 (vs 160 without pair stab)
+== 5. Solver self-tests on q=9 and q=25 (deterministic, --threads 1) ==
+L3 3 pair=(0,1) triple=(2,3,4) l3=1 wt=2 status=COMPLETE arcs=2 nodes=24 work=6/6
+L3 3 pair=(0,1) triple=(2,3,4) l3=3 wt=2 status=COMPLETE arcs=2 nodes=24 work=6/6
+L3 3 pair=(0,1) triple=(2,3,4) l3=4 wt=2 status=COMPLETE arcs=2 nodes=24 work=6/6
+L3 3 pair=(0,1) triple=(2,3,4) l3=5 wt=2 status=COMPLETE arcs=2 nodes=24 work=6/6
+SUMMARY 3 p=3 pair=(0,1) status=COMPLETE arcs_weighted=16 nodes=96 work=24/24
+L3 9 pair=(0,1) triple=(2,3,4) l3=1 wt=2 status=COMPLETE arcs=0 nodes=24 work=6/6
+L3 9 pair=(0,1) triple=(2,3,4) l3=3 wt=2 status=COMPLETE arcs=0 nodes=24 work=6/6
+L3 9 pair=(0,1) triple=(2,3,4) l3=4 wt=2 status=COMPLETE arcs=0 nodes=26 work=6/6
+L3 9 pair=(0,1) triple=(2,3,4) l3=5 wt=2 status=COMPLETE arcs=0 nodes=26 work=6/6
+SUMMARY 9 p=3 pair=(0,1) status=COMPLETE arcs_weighted=0 nodes=100 work=24/24
+L3 10 pair=(0,1) triple=(2,3,4) l3=1 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+L3 10 pair=(0,1) triple=(2,3,4) l3=5 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+L3 10 pair=(0,1) triple=(2,3,4) l3=6 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+L3 10 pair=(0,1) triple=(2,3,4) l3=7 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+L3 10 pair=(0,1) triple=(2,3,4) l3=8 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+L3 10 pair=(0,1) triple=(2,3,4) l3=9 wt=4 status=COMPLETE arcs=2 nodes=2335871 work=22/22
+SUMMARY 10 p=5 pair=(0,1) status=COMPLETE arcs_weighted=48 nodes=14015226 work=132/132
+L3 1300 pair=(0,1) triple=(2,3,4) l3=1 wt=4 status=COMPLETE arcs=0 nodes=2333987 work=22/22
+L3 1300 pair=(0,1) triple=(2,3,4) l3=5 wt=4 status=COMPLETE arcs=0 nodes=2331926 work=22/22
+L3 1300 pair=(0,1) triple=(2,3,4) l3=6 wt=4 status=COMPLETE arcs=0 nodes=2334143 work=22/22
+L3 1300 pair=(0,1) triple=(2,3,4) l3=7 wt=4 status=COMPLETE arcs=0 nodes=2333906 work=22/22
+L3 1300 pair=(0,1) triple=(2,3,4) l3=8 wt=4 status=COMPLETE arcs=0 nodes=2334142 work=22/22
+L3 1300 pair=(0,1) triple=(2,3,4) l3=9 wt=4 status=COMPLETE arcs=0 nodes=2335340 work=22/22
+SUMMARY 1300 p=5 pair=(0,1) status=COMPLETE arcs_weighted=0 nodes=14003444 work=132/132
+== 6. Knuth tree-size diagnostics on all 10 planes (50000 trials, seed=1) ==
+KNUTH p=7 pair=(0,49) triple=(7,1,2) l3=7 trials=50000 mean=1.658e+14 max=1.016e+15 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.651e+14 max=9.869e+14 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.653e+14 max=9.680e+14 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.649e+14 max=9.448e+14 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.645e+14 max=1.017e+15 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.642e+14 max=1.227e+15 max_depth=18
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.651e+14 max=1.142e+15 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.643e+14 max=1.257e+15 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.644e+14 max=1.056e+15 max_depth=17
+KNUTH p=7 pair=(0,49) triple=(1,2,3) l3=1 trials=50000 mean=1.647e+14 max=1.213e+15 max_depth=17
+== 7. Deterministic bounded full-search prefix (50,000,000 nodes per plane, --threads 1, OPEN) ==
+L3 PG(2,49) pair=(0,49) triple=(7,1,2) l3=7 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY PG(2,49) p=7 pair=(0,49) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Hall(49) pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Hall(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 N(2,7) pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY N(2,7) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Zassenhaus(49) pair=(0,1) triple=(6,7,42) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Zassenhaus(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Andre_2_4 pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Andre_2_4 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Andre_2_3 pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Andre_2_3 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Andre_2_5 pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Andre_2_5 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Andre_2_3_4 pair=(0,1) triple=(2,3,4) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Andre_2_3_4 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Andre_2_3_6 pair=(0,1) triple=(2,5,6) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Andre_2_3_6 p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+L3 Fisher(49) pair=(0,1) triple=(2,3,10) l3=1 wt=1 status=OPEN arcs=0 nodes=50069504 work=0/46
+SUMMARY Fisher(49) p=7 pair=(0,1) status=OPEN arcs_weighted=0 nodes=50069504 work=0/46
+== 8. Exact symmetric-sector search (g-invariant arcs, d >= 3, limit 500,000 nodes per <g>) ==
+SYM_PAIR 0 PG(2,49) (0,1) g_ab_pgl=1536 groups=962 complete=961 aborted=1 arcs=4522
+SYM_PLANE 0 PG(2,49) pair_orbits=1 min_ord=3 groups=962 complete=961 aborted=1 hit_groups=207 total_arcs=4522 max_ord_arc=48 max_ord_aborted=3 nodes=6666530
+SYM_PAIR 1 Hall(49) (0,1) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,2) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,3) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,9) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,10) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,17) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (0,49) g_ab_pgl=256 groups=112 complete=112 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (17,18) g_ab_pgl=672 groups=720 complete=720 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (17,23) g_ab_pgl=672 groups=720 complete=720 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (17,26) g_ab_pgl=672 groups=904 complete=904 aborted=0 arcs=0
+SYM_PAIR 1 Hall(49) (17,39) g_ab_pgl=1344 groups=1624 complete=1624 aborted=0 arcs=0
+SYM_PLANE 1 Hall(49) pair_orbits=11 min_ord=3 groups=4124 complete=4124 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=345222
+SYM_PAIR 2 N(2,7) (0,1) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (0,49) g_ab_pgl=1536 groups=1290 complete=1289 aborted=1 arcs=0
+SYM_PAIR 2 N(2,7) (1,2) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,3) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,6) g_ab_pgl=64 groups=16 complete=16 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,7) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,8) g_ab_pgl=16 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,9) g_ab_pgl=4 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,13) g_ab_pgl=16 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,14) g_ab_pgl=16 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,16) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,17) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 2 N(2,7) (1,19) g_ab_pgl=32 groups=8 complete=8 aborted=0 arcs=0
+SYM_PLANE 2 N(2,7) pair_orbits=13 min_ord=3 groups=1378 complete=1377 aborted=1 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=3 nodes=2249674
+SYM_PAIR 3 Zassenhaus(49) (0,1) g_ab_pgl=24 groups=30 complete=30 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (0,49) g_ab_pgl=2304 groups=2880 complete=2864 aborted=16 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,2) g_ab_pgl=12 groups=12 complete=12 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,3) g_ab_pgl=12 groups=9 complete=9 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,6) g_ab_pgl=96 groups=108 complete=108 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,7) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,8) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,9) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 3 Zassenhaus(49) (1,13) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PLANE 3 Zassenhaus(49) pair_orbits=9 min_ord=3 groups=3053 complete=3037 aborted=16 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=3 nodes=11335452
+SYM_PLANE 4 Andre_2_4 pair_orbits=48 min_ord=3 groups=380 complete=380 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=358662
+SYM_PLANE 5 Andre_2_3 pair_orbits=44 min_ord=3 groups=272 complete=272 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=355590
+SYM_PLANE 6 Andre_2_5 pair_orbits=27 min_ord=3 groups=460 complete=460 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=6109978
+SYM_PLANE 7 Andre_2_3_4 pair_orbits=38 min_ord=3 groups=318 complete=318 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=357702
+SYM_PLANE 8 Andre_2_3_6 pair_orbits=25 min_ord=3 groups=468 complete=468 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=1746354
+SYM_PAIR 9 Fisher(49) (0,1) g_ab_pgl=2 groups=0 complete=0 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,2) g_ab_pgl=2 groups=0 complete=0 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,5) g_ab_pgl=16 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,6) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,7) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,10) g_ab_pgl=2 groups=0 complete=0 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,12) g_ab_pgl=8 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,13) g_ab_pgl=4 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,14) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,17) g_ab_pgl=4 groups=0 complete=0 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,19) g_ab_pgl=8 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,20) g_ab_pgl=4 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,21) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,26) g_ab_pgl=8 groups=4 complete=4 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,27) g_ab_pgl=4 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (0,49) g_ab_pgl=8 groups=2 complete=2 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (6,13) g_ab_pgl=48 groups=60 complete=60 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (6,20) g_ab_pgl=48 groups=60 complete=60 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (6,27) g_ab_pgl=48 groups=60 complete=60 aborted=0 arcs=0
+SYM_PAIR 9 Fisher(49) (6,49) g_ab_pgl=48 groups=60 complete=60 aborted=0 arcs=0
+SYM_PLANE 9 Fisher(49) pair_orbits=20 min_ord=3 groups=272 complete=272 aborted=0 hit_groups=0 total_arcs=0 max_ord_arc=0 max_ord_aborted=0 nodes=112
+== 8b. PG(2,49) symmetric hits summary by subgroup order ==
+  ord=12: 66 hit_subgroups
+  ord=16: 2 hit_subgroups
+  ord=24: 2 hit_subgroups
+  ord=3: 1 hit_subgroups
+  ord=4: 66 hit_subgroups
+  ord=48: 2 hit_subgroups
+  ord=6: 66 hit_subgroups
+  ord=8: 2 hit_subgroups
