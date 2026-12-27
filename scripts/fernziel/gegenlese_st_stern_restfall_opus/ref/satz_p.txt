@@ -1,0 +1,54 @@
+kubik p=5 L0=6 |Z|=6 max|Z∩l|=2 var ok, #s<mu/2=6, P2/B_d=6.0 <= 6p^1.5=67.1
+kegel-1 p=5 L0=10 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=10.0 <= 6p^1.5=67.1
+p-1+1 p=5 L0=5 |Z|=8 max|Z∩l|=4 var ok, #s<mu/2=8, P2/B_d=5.0 <= 6p^1.5=67.1
+2geraden p=5 L0=6 |Z|=6 max|Z∩l|=2 var ok, #s<mu/2=6, P2/B_d=6.0 <= 6p^1.5=67.1
+zufall0 p=5 L0=6 |Z|=6 max|Z∩l|=2 var ok, #s<mu/2=6, P2/B_d=6.0 <= 6p^1.5=67.1
+zufall1 p=5 L0=8 |Z|=2 max|Z∩l|=2 var ok, #s<mu/2=2, P2/B_d=8.0 <= 6p^1.5=67.1
+zufall2 p=5 L0=6 |Z|=6 max|Z∩l|=2 var ok, #s<mu/2=6, P2/B_d=6.0 <= 6p^1.5=67.1
+kubik p=7 L0=11 |Z|=3 max|Z∩l|=3 var ok, #s<mu/2=3, P2/B_d=11.0 <= 6p^1.5=111.1
+kegel-1 p=7 L0=21 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=21.0 <= 6p^1.5=111.1
+p-1+1 p=7 L0=7 |Z|=12 max|Z∩l|=6 var ok, #s<mu/2=12, P2/B_d=7.0 <= 6p^1.5=111.1
+2geraden p=7 L0=11 |Z|=3 max|Z∩l|=3 var ok, #s<mu/2=3, P2/B_d=11.0 <= 6p^1.5=111.1
+zufall0 p=7 L0=11 |Z|=4 max|Z∩l|=2 var ok, #s<mu/2=4, P2/B_d=11.0 <= 6p^1.5=111.1
+zufall1 p=7 L0=12 |Z|=3 max|Z∩l|=2 var ok, #s<mu/2=3, P2/B_d=12.0 <= 6p^1.5=111.1
+zufall2 p=7 L0=15 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=16, P2/B_d=15.0 <= 6p^1.5=111.1
+kubik p=11 L0=25 |Z|=2 max|Z∩l|=2 var ok, #s<mu/2=32, P2/B_d=25.0 <= 6p^1.5=218.9
+kegel-1 p=11 L0=55 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=55.0 <= 6p^1.5=218.9
+p-1+1 p=11 L0=11 |Z|=20 max|Z∩l|=10 var ok, #s<mu/2=20, P2/B_d=11.0 <= 6p^1.5=218.9
+2geraden p=11 L0=27 |Z|=5 max|Z∩l|=5 var ok, #s<mu/2=17, P2/B_d=27.0 <= 6p^1.5=218.9
+zufall0 p=11 L0=34 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=6, P2/B_d=34.0 <= 6p^1.5=218.9
+zufall1 p=11 L0=31 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=10, P2/B_d=31.0 <= 6p^1.5=218.9
+zufall2 p=11 L0=31 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=10, P2/B_d=31.0 <= 6p^1.5=218.9
+kubik p=13 L0=34 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=29, P2/B_d=34.0 <= 6p^1.5=281.2
+kegel-1 p=13 L0=78 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=78.0 <= 6p^1.5=281.2
+p-1+1 p=13 L0=13 |Z|=24 max|Z∩l|=12 var ok, #s<mu/2=24, P2/B_d=13.0 <= 6p^1.5=281.2
+2geraden p=13 L0=38 |Z|=6 max|Z∩l|=6 var ok, #s<mu/2=20, P2/B_d=38.0 <= 6p^1.5=281.2
+zufall0 p=13 L0=43 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=4, P2/B_d=43.0 <= 6p^1.5=281.2
+zufall1 p=13 L0=45 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=2, P2/B_d=45.0 <= 6p^1.5=281.2
+zufall2 p=13 L0=49 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=3, P2/B_d=49.0 <= 6p^1.5=281.2
+kubik p=17 L0=56 |Z|=2 max|Z∩l|=2 var ok, #s<mu/2=2, P2/B_d=56.0 <= 6p^1.5=420.6
+kegel-1 p=17 L0=136 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=136.0 <= 6p^1.5=420.6
+p-1+1 p=17 L0=17 |Z|=32 max|Z∩l|=16 var ok, #s<mu/2=32, P2/B_d=17.0 <= 6p^1.5=420.6
+2geraden p=17 L0=66 |Z|=8 max|Z∩l|=8 var ok, #s<mu/2=26, P2/B_d=66.0 <= 6p^1.5=420.6
+zufall0 p=17 L0=73 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=19, P2/B_d=73.0 <= 6p^1.5=420.6
+zufall1 p=17 L0=77 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=9, P2/B_d=77.0 <= 6p^1.5=420.6
+zufall2 p=17 L0=75 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=10, P2/B_d=75.0 <= 6p^1.5=420.6
+kubik p=19 L0=69 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=69.0 <= 6p^1.5=496.9
+kegel-1 p=19 L0=171 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=171.0 <= 6p^1.5=496.9
+p-1+1 p=19 L0=19 |Z|=36 max|Z∩l|=18 var ok, #s<mu/2=36, P2/B_d=19.0 <= 6p^1.5=496.9
+2geraden p=19 L0=83 |Z|=9 max|Z∩l|=9 var ok, #s<mu/2=30, P2/B_d=83.0 <= 6p^1.5=496.9
+zufall0 p=19 L0=94 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=4, P2/B_d=94.0 <= 6p^1.5=496.9
+zufall1 p=19 L0=95 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=9, P2/B_d=95.0 <= 6p^1.5=496.9
+zufall2 p=19 L0=97 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=5, P2/B_d=97.0 <= 6p^1.5=496.9
+kubik p=23 L0=99 |Z|=2 max|Z∩l|=2 var ok, #s<mu/2=24, P2/B_d=99.0 <= 6p^1.5=661.8
+kegel-1 p=23 L0=253 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=1, P2/B_d=239.1 <= 6p^1.5=661.8
+p-1+1 p=23 L0=23 |Z|=44 max|Z∩l|=22 var ok, #s<mu/2=44, P2/B_d=23.0 <= 6p^1.5=661.8
+2geraden p=23 L0=123 |Z|=11 max|Z∩l|=11 var ok, #s<mu/2=36, P2/B_d=123.0 <= 6p^1.5=661.8
+zufall0 p=23 L0=147 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=10, P2/B_d=147.0 <= 6p^1.5=661.8
+zufall1 p=23 L0=137 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=2, P2/B_d=137.0 <= 6p^1.5=661.8
+zufall2 p=23 L0=135 |Z|=1 max|Z∩l|=1 var ok, #s<mu/2=2, P2/B_d=135.0 <= 6p^1.5=661.8
+(P3) min{...} <= 6 p^{3/2} fuer alle 3 <= p < 150 und alle 1 <= L0 <= N
+Z0 d=1: C(p+d,2) > 6B_d p^1.5 erstmals bei p=142; Dots hinreichende Schwelle (48B_d)^2=2304
+Z0 d=2: C(p+d,2) > 6B_d p^1.5 erstmals bei p=1290; Dots hinreichende Schwelle (48B_d)^2=20736
+Z0 d=3: C(p+d,2) > 6B_d p^1.5 erstmals bei p=5174; Dots hinreichende Schwelle (48B_d)^2=82944
+Z0 d=4: C(p+d,2) > 6B_d p^1.5 erstmals bei p=14386; Dots hinreichende Schwelle (48B_d)^2=230400

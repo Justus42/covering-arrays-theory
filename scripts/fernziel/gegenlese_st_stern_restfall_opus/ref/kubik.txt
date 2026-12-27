@@ -1,0 +1,7 @@
+p=7 a=2: |Sec|=9 (Soll 9), Dreiergeraden=4 (Soll 4), max|K∩L|=3 (Soll 3), m-Werte=[3, 4] (Soll [3, 4]), t0=4, n(t0)=0, reich(d=2)=0, |Z|=8, min #Dreiergeraden durch Innenpunkt=0 (HW-Untergrenze -0.67)
+p=13 a=4: |Sec|=23 (Soll 23), Dreiergeraden=16 (Soll 16), max|K∩L|=5 (Soll 5), m-Werte=[5, 6] (Soll [5, 6]), t0=6, n(t0)=0, reich(d=2)=0, |Z|=0, min #Dreiergeraden durch Innenpunkt=0 (HW-Untergrenze -0.22)
+p=19 a=6: |Sec|=45 (Soll 45), Dreiergeraden=36 (Soll 36), max|K∩L|=7 (Soll 7), m-Werte=[7, 8] (Soll [7, 8]), t0=8, n(t0)=0, reich(d=2)=0, |Z|=0, min #Dreiergeraden durch Innenpunkt=1 (HW-Untergrenze 0.22)
+p=31 a=10: |Sec|=113 (Soll 113), Dreiergeraden=100 (Soll 100), max|K∩L|=11 (Soll 11), m-Werte=[11, 12] (Soll [11, 12]), t0=12, n(t0)=0, reich(d=2)=0, |Z|=0, min #Dreiergeraden durch Innenpunkt=2 (HW-Untergrenze 1.33)
+p=37 a=12: |Sec|=159 (Soll 159), Dreiergeraden=144 (Soll 144), max|K∩L|=13 (Soll 13), m-Werte=[13, 14] (Soll [13, 14]), t0=14, n(t0)=0, reich(d=2)=0, |Z|=0, min #Dreiergeraden durch Innenpunkt=2 (HW-Untergrenze 1.78)
+p=43 a=14: |Sec|=213 (Soll 213), Dreiergeraden=196 (Soll 196), max|K∩L|=15 (Soll 15), m-Werte=[15, 16] (Soll [15, 16]), t0=16, n(t0)=0, reich(d=2)=0, |Z|=0, min #Dreiergeraden durch Innenpunkt=3 (HW-Untergrenze 2.44)
+kubisches Dreieck: alle Angaben aus §6 bestaetigt; Z leer fuer p = 13, 19, 31, 37, 43
