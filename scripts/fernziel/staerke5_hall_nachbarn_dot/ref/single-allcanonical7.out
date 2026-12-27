@@ -1,0 +1,80 @@
+p 7 mask 0 target 41 left multipliers 48 A-orbits 1 Ds 42
+stage 0 D 0 A 57 nodes 65862 maxdepth 5 cap 0 positive 0
+stage 1 D 1 A 57 nodes 12061 maxdepth 5 cap 0 positive 0
+total nodes 77923 CAP 0 positive 0
+p 7 mask 1 target 41 left multipliers 8 A-orbits 6 Ds 42
+stage 0 D 0 A 57 nodes 67144 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 114 nodes 67899 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 67900 maxdepth 5 cap 0 positive 0
+stage 3 D 0 A 356 nodes 67435 maxdepth 5 cap 0 positive 0
+stage 4 D 0 A 515 nodes 67411 maxdepth 5 cap 0 positive 0
+stage 5 D 0 A 688 nodes 67333 maxdepth 5 cap 0 positive 0
+stage 6 D 1 A 57 nodes 12345 maxdepth 5 cap 0 positive 0
+stage 7 D 1 A 114 nodes 12461 maxdepth 5 cap 0 positive 0
+stage 8 D 1 A 171 nodes 12424 maxdepth 5 cap 0 positive 0
+stage 9 D 1 A 356 nodes 12240 maxdepth 5 cap 0 positive 0
+stage 10 D 1 A 515 nodes 12294 maxdepth 5 cap 0 positive 0
+stage 11 D 1 A 688 nodes 12367 maxdepth 5 cap 0 positive 0
+total nodes 479253 CAP 0 positive 0
+p 7 mask 3 target 41 left multipliers 8 A-orbits 6 Ds 42
+stage 0 D 0 A 57 nodes 69008 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 114 nodes 69575 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 69649 maxdepth 5 cap 0 positive 0
+stage 3 D 0 A 356 nodes 68798 maxdepth 5 cap 0 positive 0
+stage 4 D 0 A 531 nodes 69204 maxdepth 5 cap 0 positive 0
+stage 5 D 0 A 688 nodes 68560 maxdepth 5 cap 0 positive 0
+stage 6 D 1 A 57 nodes 12673 maxdepth 5 cap 0 positive 0
+stage 7 D 1 A 114 nodes 12419 maxdepth 5 cap 0 positive 0
+stage 8 D 1 A 171 nodes 12678 maxdepth 5 cap 0 positive 0
+stage 9 D 1 A 356 nodes 12541 maxdepth 5 cap 0 positive 0
+stage 10 D 1 A 531 nodes 12576 maxdepth 5 cap 0 positive 0
+stage 11 D 1 A 688 nodes 12791 maxdepth 5 cap 0 positive 0
+total nodes 490472 CAP 0 positive 0
+p 7 mask 5 target 41 left multipliers 8 A-orbits 6 Ds 42
+stage 0 D 0 A 57 nodes 68728 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 133 nodes 68981 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 68705 maxdepth 5 cap 0 positive 0
+stage 3 D 0 A 356 nodes 69627 maxdepth 5 cap 0 positive 0
+stage 4 D 0 A 515 nodes 69738 maxdepth 5 cap 0 positive 0
+stage 5 D 0 A 688 nodes 68222 maxdepth 5 cap 0 positive 0
+stage 6 D 1 A 57 nodes 12668 maxdepth 5 cap 0 positive 0
+stage 7 D 1 A 133 nodes 12725 maxdepth 5 cap 0 positive 0
+stage 8 D 1 A 171 nodes 12603 maxdepth 5 cap 0 positive 0
+stage 9 D 1 A 356 nodes 12722 maxdepth 5 cap 0 positive 0
+stage 10 D 1 A 515 nodes 12747 maxdepth 5 cap 0 positive 0
+stage 11 D 1 A 688 nodes 12491 maxdepth 5 cap 0 positive 0
+total nodes 489957 CAP 0 positive 0
+p 7 mask 7 target 41 left multipliers 16 A-orbits 3 Ds 42
+stage 0 D 0 A 57 nodes 70520 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 133 nodes 69487 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 69761 maxdepth 5 cap 0 positive 0
+stage 3 D 1 A 57 nodes 12922 maxdepth 5 cap 0 positive 0
+stage 4 D 1 A 133 nodes 12846 maxdepth 5 cap 0 positive 0
+stage 5 D 1 A 171 nodes 12776 maxdepth 5 cap 0 positive 0
+total nodes 248312 CAP 0 positive 0
+p 7 mask 11 target 41 left multipliers 48 A-orbits 1 Ds 42
+stage 0 D 0 A 57 nodes 70558 maxdepth 5 cap 0 positive 0
+stage 1 D 1 A 57 nodes 12823 maxdepth 5 cap 0 positive 0
+total nodes 83381 CAP 0 positive 0
+p 7 mask 12 target 41 left multipliers 16 A-orbits 3 Ds 42
+stage 0 D 0 A 57 nodes 67049 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 133 nodes 67248 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 67210 maxdepth 5 cap 0 positive 0
+stage 3 D 1 A 57 nodes 12160 maxdepth 5 cap 0 positive 0
+stage 4 D 1 A 133 nodes 12228 maxdepth 5 cap 0 positive 0
+stage 5 D 1 A 171 nodes 12298 maxdepth 5 cap 0 positive 0
+total nodes 238193 CAP 0 positive 0
+p 7 mask 13 target 41 left multipliers 8 A-orbits 6 Ds 42
+stage 0 D 0 A 57 nodes 68281 maxdepth 5 cap 0 positive 0
+stage 1 D 0 A 133 nodes 68435 maxdepth 5 cap 0 positive 0
+stage 2 D 0 A 171 nodes 68678 maxdepth 5 cap 0 positive 0
+stage 3 D 0 A 356 nodes 68508 maxdepth 5 cap 0 positive 0
+stage 4 D 0 A 515 nodes 69363 maxdepth 5 cap 0 positive 0
+stage 5 D 0 A 705 nodes 68747 maxdepth 5 cap 0 positive 0
+stage 6 D 1 A 57 nodes 12415 maxdepth 5 cap 0 positive 0
+stage 7 D 1 A 133 nodes 12616 maxdepth 5 cap 0 positive 0
+stage 8 D 1 A 171 nodes 12358 maxdepth 5 cap 0 positive 0
+stage 9 D 1 A 356 nodes 12420 maxdepth 5 cap 0 positive 0
+stage 10 D 1 A 515 nodes 12759 maxdepth 5 cap 0 positive 0
+stage 11 D 1 A 705 nodes 12417 maxdepth 5 cap 0 positive 0
+total nodes 486997 CAP 0 positive 0

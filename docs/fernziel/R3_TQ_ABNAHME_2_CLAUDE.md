@@ -4467,3 +4467,105 @@ Lieferung: [`STAERKE5_HALL_GEBROCHENE_TRAEGER_DOT.md`](STAERKE5_HALL_GEBROCHENE_
   - Bei p = 7 sind die Hall- und desarguesschen Nachbarn vollständig ausgeschlossen.
   - Gegenlese aus anderer Modellfamilie offen, gebündelt mit Nachtrag 297.
 - Kein Eintrag.
+
+## Nachtrag 299 – Opus: Satz R1 für den Typ hh (#801), 27.12.2026
+
+[`STAERKE5_HALL_HH_OPUS.md`](STAERKE5_HALL_HH_OPUS.md) und [`scripts/fernziel/staerke5_hall_hh/`](../../scripts/fernziel/staerke5_hall_hh/).
+
+- **Ergebnis** (Handbeweis, ungeprüft):
+  - **Satz G:** Ein Bogen in PG(2,p²), bei dem kein Punkt einer Baer-Teilgeraden b auf einer Sekante liegt, hat höchstens q − p − 2 Punkte (p ≥ 7). Beweisweg:
+    - Segres Hüllkurve der Klasse 2t in der Fassung Ball–Lavrauw, Satz 39 (Literatur, dort bewiesen);
+    - Lemma A: Die p + 1 Büschel der Punkte von b spalten sich doppelt ab;
+    - es bleibt eine Quartik. Ihre Fälle werden mit der Weil-Schranke und dem Satz über die 28 Doppeltangenten erledigt.
+  - **Folgerung, Satz R1-hh:** Über Lemma N (Normierung auf Lemma B1, Nr. 410) ist eine Familie vom Rang 1 über einer sichtbaren Baer-Klasse für **jeden** Typ (dd, dh, hh) unmöglich, für p ≥ 7 von Hand.
+  - **p = 5:** Alle vier hh-Bahnen sind mit zwei unabhängigen Programmen (`rank1.c`, `bfrei.c`) ohne Lösung, dh und dd ebenso.
+  - **Nebenbefund:** Bei p = 5 hat der größte Bogen ohne Sekante durch b genau 13 = (q+1)/2 Punkte. Satz G ist also weit vom wahren Wert entfernt; vermutet wird ein Maximum von (q+1)/2.
+- **Damit ist der Rang-1-Fall des Hall-Strangs für alle p ≥ 5 geschlossen**, vorbehaltlich der Gegenlese.
+- **Offen:** Rang 2, also der allgemeine Hall-Ausschluss.
+- **Reproduktion:** `run_all.sh` lief in 408 s; `output.txt` identisch.
+- Gegenlese aus anderer Modellfamilie offen. Zu prüfen sind besonders:
+  - die Anwendung von Ball–Lavrauw, Satz 39;
+  - Lemma A;
+  - die Fallunterscheidung bei der Quartik.
+- Kein Eintrag.
+
+## Nachtrag 300 – Astra: Rang 4 im Halbkreuzproblem bei p = 11 (#802), 27.12.2026
+
+[`MDS_OBERE_KANTE_P11_ASTRA.md`](MDS_OBERE_KANTE_P11_ASTRA.md) und [`scripts/fernziel/mds_obere_kante_p11_astra/`](../../scripts/fernziel/mds_obere_kante_p11_astra/).
+
+- **Ergebnis:**
+  - **Breitenlemma (Rédei):** Jede nichtkonstante lineare Auswertung eines normierten aktiven Trägers nimmt mindestens (p+3)/2 Werte an.
+  - **Faltungsregeln:** feinere Paarausschlüsse über die Phasen.
+  - **Rechnung:** Bei p = 11 hat der Spann der aktiven Permutationsrichtungen nie Dimension 4. Das gilt für den **ganzen Rang 4**, auch außerhalb der beiden Familien, die Dot ausgeschlossen hat (Nachtrag 288).
+  - **Folge:** Der Periodenraum der doppelten Punktierung jeder gruppenaffinen Hülle hat Dimension ≤ 5.
+- **Offen:** der Zielcode (13, 11⁹, 5)₁₁ sowie die Ränge 5–9 (V1).
+- **Reproduktion:** `run_all.sh` lief in 149 s; alle Zahlen identisch mit `laufzeit.txt`, Endstand „remaining 0“.
+- Gegenlese aus anderer Modellfamilie offen (Claude oder Google). Kein Eintrag.
+
+## Nachtrag 301 – Gegenlese Opus zu Dots Nachträgen 297/298 (#803), 27.12.2026
+
+[`GEGENLESE_HALL_DOT_297_298_OPUS.md`](GEGENLESE_HALL_DOT_297_298_OPUS.md). Gegenleser aus anderer Modellfamilie (Claude; Autor OpenAI). Alle Programme sind neu geschrieben, Dots Quellen wurden nicht aufgerufen.
+
+- **Urteil zu (A), Drittquotient:** Alle Punkte **halten**:
+  - Tangentenabschluss;
+  - Segre-Kongruenz (S) und das Gegenbeispiel dazu;
+  - Formel (D) und Hall-H;
+  - Lemma C und (C-Hall);
+  - die Tabelle;
+  - das lokale Rang-2-Gegenbeispiel, ein echter GRS-Code, nachgerechnet für p = 5, 7, 11;
+  - die Produktparität.
+- **Urteil zu (B), gebrochen-lineare Träger:** Alle Punkte **halten**:
+  - die Normalformen G₀/G₁/G₂ einschließlich Normformel (N);
+  - die Lemmata C₁ und C₂;
+  - beide Gegenbeispiele;
+  - das Budget (3);
+  - die Suche H₁/H₁ bei Ordnung 49, für die Rolle reziprok/affin mit eigenem Programm.
+  - **H₂/H₂ hält mit Präzisierung:** Zulässig ist nur der exakte Zentralisator von Z, nicht der projektive. Dots Code tut das korrekt.
+- **Verträglichkeit mit Nr. 410:**
+  - Die Vorzeichenkorrektur in H2 hat keinen Einfluss.
+  - Das lokale Rang-2-Beispiel widerlegt die in Nr. 410 erwogene **lokale** Implikation „beide Quotienten Hall ⇒ Rang 1“.
+- **Positivkontrollen** der DD-Suche aus eigenen Programmen:
+  - Maximum 8 bei p = 5;
+  - Treffer bei p = 7 mit Ziel 10.
+  - Die Suche erklärt also nicht pauschal alles für negativ.
+- **Reproduktion:** `run_all.sh` lief in 216 s; „ausgabe_neu.txt identisch mit ausgabe.txt“.
+- **Eintrag:** THEOREMS **Nr. 412** (B).
+
+## Nachtrag 302 – Lemma Z, großer Überschuss: Abschluss, Twist, Satz F3 (#804), 27.12.2026
+
+[`LEMMA_Z_GROSS_ABSCHLUSS.md`](LEMMA_Z_GROSS_ABSCHLUSS.md) und [`scripts/fernziel/lemma_z_gross_abschluss/`](../../scripts/fernziel/lemma_z_gross_abschluss/). Autor: Claude Code, aus dem Fable-Auftrag.
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Lemma A (Abschluss mit Überschuss):** eine exakte Formel für |W ∩ (v+V)|.
+  - **Lemma T (Twist):** Bei Frobenius-Spalten und δ′ ≤ s − 1 ist θ(W) wieder eine W-Schicht.
+  - **Produktformel.**
+  - **Satz F3:** Für q = 3^h ≥ 27 gibt es kein reines 1-Phantom mit B(W) ⊇ Quadrate. Daraus folgt Korollar F3a: Für Frobenius-Spalten Graph(x^{3^e}) mit δ′ = 1 gilt M = τ = c_T. Das ist der gefährlichste Kandidat aus Nachtrag 286 (F_s-lineare Spalten mit kleinem s), für s = 3 und Überschuss 1 jetzt ausgeschlossen.
+  - **Überschuss 2:** Trichotomie, Satz H3 (kein Hyperbelfall für q = 3^h) und Satz F3-2.
+  - **Rechnungen (CP-SAT):** Die offenen Fälle q = 64 (Graph(x⁴)) und q = 81 (Spur) aus Nachtrag 286 sind UNSAT.
+- **Offen:**
+  - (Ph₃,₃);
+  - s ≥ 4;
+  - δ′ ≥ 3;
+  - (H2) und (H3);
+  - (St_{1/q}) allgemein.
+  - **Ein Gegenbeispiel wurde nicht gefunden.**
+- **Reproduktion:** `run_all.sh` lief in 165 s; „Ausgabe identisch mit output.txt“.
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
+
+## Nachtrag 303 – Dot: Einzelnachbartest für Hall-Quotienten, Ordnung 49 (Upload), 27.12.2026
+
+Lieferung: [`STAERKE5_HALL_NACHBARSPREIZUNGEN_DOT.md`](STAERKE5_HALL_NACHBARSPREIZUNGEN_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_hall_nachbarn_dot/`](../../scripts/fernziel/staerke5_hall_nachbarn_dot/).
+
+- **Ergebnis** (Handbeweise, ungeprüft):
+  - **Einzelnachbarprinzip:** Eine einzige markierte Nachbarspreizung genügt für einen vollständigen Test; die zweite darf unbekannt bleiben. Die Rechnung läuft über die Reformulierung (DD-A) als Singularitätsfilter.
+  - **p = 7, als einzelner Nachbar ausgeschlossen (jeweils vollständig, ohne Limitabbruch):** desarguessch, Hall, regulärer Dickson-Fastkörper und Zassenhaus-Fastkörper, jeweils bei beliebiger Markierung.
+  - **p = 7, André-Ebenen:** Jede der acht fällt, wenn mindestens eine ihrer ursprünglichen Achsen markiert ist (99 Familien, 55 Mio. Knoten).
+  - **Abstandslemma:** Ein Spread mit mehr als p² + 1 − 2p gemeinsamen Linien mit einem regulären Spread ist regulär oder Hall. Daraus folgt: Jeder noch mögliche Nachbar bei p = 7 teilt mit jedem regulären Spread höchstens 36 Linien.
+  - **DD erzwingt keinen lokalen Regulusabschluss:** Gezeigt an einem 9-Label-Gegenbeispiel.
+  - **Katalog:** Von 1347 Ebenen der Ordnung 49 sind 4 Typen einzeln ausgeschlossen, 1343 nicht.
+- **Reproduktion:** `run.sh` lief in 726 s; „Referenzvergleich: OK“.
+- **Einordnung:**
+  - Methodisch stark: Der Test entkoppelt beide Nachbarn.
+  - Inhaltlich bleibt bei p = 7 der Großteil der Ebenen ungeprüft.
+  - Ein allgemeiner Satz fehlt (Dots Punkt 3: Deckungssatz für die extrapolierten Ziele).
+- Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.

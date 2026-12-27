@@ -1,0 +1,6 @@
+normalization certificates allmarks7.txt 17760 distinct 10900
+normalization certificates exceptional-marks7.txt 480 distinct 342
+independent block checks {False: 252, True: 1248}
+positive partial model direct 6x6 9 triples 84
+negative DD witness [[2055, 114, 2171], [1310, 1559, 84], [458, 749, 1927]]
+full spread singular neighborhoods [(1, 49), (8, 2352)]

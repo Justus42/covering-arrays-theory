@@ -1,0 +1,3 @@
+single-neighbor cases [(0, 1, 65862), (1, 260, 18312391), (11, 445, 30085783), ('exceptional', 342, 22940864)]
+total 1048 nodes 71404900 CAP 0 positive 0
+candidate plane types not excluded 1343
