@@ -1,0 +1,232 @@
+== gegenbeispiel.py (Satz 3) ==
+Satz 3: fast kollineare Spalten (b = 2), Konstruktion und exakte Pruefung
+p d j var | reich #(m_k>2d) |Sec| (d+1)(p-1) |Z| | (B) (G) tau_W M_W
+ 7 2 1 0   | 0 2 10 18 6 | ja ja 3 3
+ 7 2 1 1   | 2 2 12 18 2 | ja ja 3 3
+ 7 2 2 0   | 0 2 10 18 6 | ja ja 4 4
+ 7 2 2 1   | 2 2 12 18 2 | ja ja 4 4
+11 2 1 0   | 2 2 18 30 6 | ja ja 3 3
+11 2 1 1   | 2 2 20 30 2 | ja ja 3 3
+11 2 2 0   | 2 2 18 30 6 | ja ja 4 4
+11 2 2 1   | 2 2 20 30 2 | ja ja 4 4
+11 3 1 0   | 2 2 18 40 6 | ja ja 4 4
+11 3 1 1   | 2 2 20 40 2 | ja ja 4 4
+11 3 2 0   | 2 2 18 40 6 | ja ja 5 5
+11 3 2 1   | 2 2 20 40 2 | ja ja 5 5
+11 3 3 0   | 2 2 18 40 6 | ja ja 6 6
+11 3 3 1   | 2 2 20 40 2 | ja ja 6 6
+11 4 1 0   | 0 2 18 50 6 | ja ja 5 5
+11 4 1 1   | 2 2 20 50 2 | ja ja 5 5
+11 4 2 0   | 0 2 18 50 6 | ja ja 6 6
+11 4 2 1   | 2 2 20 50 2 | ja ja 6 6
+11 4 3 0   | 0 2 18 50 6 | ja ja 7 7
+11 4 3 1   | 2 2 20 50 2 | ja ja 7 7
+13 2 1 0   | 2 2 22 36 6 | ja ja 3 3
+13 2 1 1   | 2 2 24 36 2 | ja ja 3 3
+13 2 2 0   | 2 2 22 36 6 | ja ja 4 4
+13 2 2 1   | 2 2 24 36 2 | ja ja 4 4
+13 3 1 0   | 2 2 22 48 6 | ja ja 4 4
+13 3 1 1   | 2 2 24 48 2 | ja ja 4 4
+13 3 2 0   | 2 2 22 48 6 | ja ja 5 5
+13 3 2 1   | 2 2 24 48 2 | ja ja 5 5
+13 3 3 0   | 2 2 22 48 6 | ja ja 6 6
+13 3 3 1   | 2 2 24 48 2 | ja ja 6 6
+13 4 1 0   | 2 2 22 60 6 | ja ja 5 5
+13 4 1 1   | 2 2 24 60 2 | ja ja 5 5
+13 4 2 0   | 2 2 22 60 6 | ja ja 6 6
+13 4 2 1   | 2 2 24 60 2 | ja ja 6 6
+13 4 3 0   | 2 2 22 60 6 | ja ja 7 7
+13 4 3 1   | 2 2 24 60 2 | ja ja 7 7
+13 4 4 0   | 2 2 22 60 6 | ja ja 8 8
+13 4 4 1   | 2 2 24 60 2 | ja ja 8 8
+17 2 1 0   | 2 2 30 48 6 | ja ja 3 3
+17 2 1 1   | 2 2 32 48 2 | ja ja 3 3
+17 2 2 0   | 2 2 30 48 6 | ja ja 4 4
+17 2 2 1   | 2 2 32 48 2 | ja ja 4 4
+17 3 1 0   | 2 2 30 64 6 | ja ja 4 4
+17 3 1 1   | 2 2 32 64 2 | ja ja 4 4
+17 3 2 0   | 2 2 30 64 6 | ja ja 5 5
+17 3 2 1   | 2 2 32 64 2 | ja ja 5 5
+17 3 3 0   | 2 2 30 64 6 | ja ja 6 6
+17 3 3 1   | 2 2 32 64 2 | ja ja 6 6
+17 4 1 0   | 2 2 30 80 6 | ja ja 5 5
+17 4 1 1   | 2 2 32 80 2 | ja ja 5 5
+17 4 2 0   | 2 2 30 80 6 | ja ja 6 6
+17 4 2 1   | 2 2 32 80 2 | ja ja 6 6
+17 4 3 0   | 2 2 30 80 6 | ja ja 7 7
+17 4 3 1   | 2 2 32 80 2 | ja ja 7 7
+17 4 4 0   | 2 2 30 80 6 | ja ja 8 8
+17 4 4 1   | 2 2 32 80 2 | ja ja 8 8
+19 2 1 0   | 2 2 34 54 6 | ja ja 3 3
+19 2 1 1   | 2 2 36 54 2 | ja ja 3 3
+19 2 2 0   | 2 2 34 54 6 | ja ja 4 4
+19 2 2 1   | 2 2 36 54 2 | ja ja 4 4
+19 3 1 0   | 2 2 34 72 6 | ja ja 4 4
+19 3 1 1   | 2 2 36 72 2 | ja ja 4 4
+19 3 2 0   | 2 2 34 72 6 | ja ja 5 5
+19 3 2 1   | 2 2 36 72 2 | ja ja 5 5
+19 3 3 0   | 2 2 34 72 6 | ja ja 6 6
+19 3 3 1   | 2 2 36 72 2 | ja ja 6 6
+19 4 1 0   | 2 2 34 90 6 | ja ja 5 5
+19 4 1 1   | 2 2 36 90 2 | ja ja 5 5
+19 4 2 0   | 2 2 34 90 6 | ja ja 6 6
+19 4 2 1   | 2 2 36 90 2 | ja ja 6 6
+19 4 3 0   | 2 2 34 90 6 | ja ja 7 7
+19 4 3 1   | 2 2 36 90 2 | ja ja 7 7
+19 4 4 0   | 2 2 34 90 6 | ja ja 8 8
+19 4 4 1   | 2 2 36 90 2 | ja ja 8 8
+23 2 1 0   | 2 2 42 66 6 | ja ja 3 3
+23 2 1 1   | 2 2 44 66 2 | ja ja 3 3
+23 2 2 0   | 2 2 42 66 6 | ja ja 4 4
+23 2 2 1   | 2 2 44 66 2 | ja ja 4 4
+23 3 1 0   | 2 2 42 88 6 | ja ja 4 4
+23 3 1 1   | 2 2 44 88 2 | ja ja 4 4
+23 3 2 0   | 2 2 42 88 6 | ja ja 5 5
+23 3 2 1   | 2 2 44 88 2 | ja ja 5 5
+23 3 3 0   | 2 2 42 88 6 | ja ja 6 6
+23 3 3 1   | 2 2 44 88 2 | ja ja 6 6
+23 4 1 0   | 2 2 42 110 6 | ja ja 5 5
+23 4 1 1   | 2 2 44 110 2 | ja ja 5 5
+23 4 2 0   | 2 2 42 110 6 | ja ja 6 6
+23 4 2 1   | 2 2 44 110 2 | ja ja 6 6
+23 4 3 0   | 2 2 42 110 6 | ja ja 7 7
+23 4 3 1   | 2 2 44 110 2 | ja ja 7 7
+23 4 4 0   | 2 2 42 110 6 | ja ja 8 8
+23 4 4 1   | 2 2 44 110 2 | ja ja 8 8
+29 2 1 0   | 2 2 54 84 6 | ja ja 3 3
+29 2 1 1   | 2 2 56 84 2 | ja ja 3 3
+29 2 2 0   | 2 2 54 84 6 | ja ja 4 4
+29 2 2 1   | 2 2 56 84 2 | ja ja 4 4
+29 3 1 0   | 2 2 54 112 6 | ja ja 4 4
+29 3 1 1   | 2 2 56 112 2 | ja ja 4 4
+29 3 2 0   | 2 2 54 112 6 | ja ja 5 5
+29 3 2 1   | 2 2 56 112 2 | ja ja 5 5
+29 3 3 0   | 2 2 54 112 6 | ja ja 6 6
+29 3 3 1   | 2 2 56 112 2 | ja ja 6 6
+29 4 1 0   | 2 2 54 140 6 | ja ja 5 5
+29 4 1 1   | 2 2 56 140 2 | ja ja 5 5
+29 4 2 0   | 2 2 54 140 6 | ja ja 6 6
+29 4 2 1   | 2 2 56 140 2 | ja ja 6 6
+29 4 3 0   | 2 2 54 140 6 | ja ja 7 7
+29 4 3 1   | 2 2 56 140 2 | ja ja 7 7
+29 4 4 0   | 2 2 54 140 6 | ja ja 8 8
+29 4 4 1   | 2 2 56 140 2 | ja ja 8 8
+31 2 1 0   | 2 2 58 90 6 | ja ja 3 3
+31 2 1 1   | 2 2 60 90 2 | ja ja 3 3
+31 2 2 0   | 2 2 58 90 6 | ja ja 4 4
+31 2 2 1   | 2 2 60 90 2 | ja ja 4 4
+31 3 1 0   | 2 2 58 120 6 | ja ja 4 4
+31 3 1 1   | 2 2 60 120 2 | ja ja 4 4
+31 3 2 0   | 2 2 58 120 6 | ja ja 5 5
+31 3 2 1   | 2 2 60 120 2 | ja ja 5 5
+31 3 3 0   | 2 2 58 120 6 | ja ja 6 6
+31 3 3 1   | 2 2 60 120 2 | ja ja 6 6
+31 4 1 0   | 2 2 58 150 6 | ja ja 5 5
+31 4 1 1   | 2 2 60 150 2 | ja ja 5 5
+31 4 2 0   | 2 2 58 150 6 | ja ja 6 6
+31 4 2 1   | 2 2 60 150 2 | ja ja 6 6
+31 4 3 0   | 2 2 58 150 6 | ja ja 7 7
+31 4 3 1   | 2 2 60 150 2 | ja ja 7 7
+31 4 4 0   | 2 2 58 150 6 | ja ja 8 8
+31 4 4 1   | 2 2 60 150 2 | ja ja 8 8
+== paarbudget.py (Satz 2, Lemma 3) ==
+Satz 2 / Lemma 3 an Stichproben (zwei reiche Spalten)
+Familie p d | #K mit 2 reichen | (i) (ii) (iii) erfuellt | (ii) verletzt: fast kollinear?
+zufall      11 2 |  35 |  35  35  35 | -
+fastkoll_b2 11 2 |  10 |   0   0   0 | 10/10
+fastkoll_b3 11 2 |  10 |   0   0   0 | 10/10
+fastkoll_b4 11 2 |   9 |   1   9   9 | -
+zufall      11 3 |   8 |   0   8   8 | -
+fastkoll_b2 11 3 |  10 |   0   0   0 | 10/10
+fastkoll_b3 11 3 |   8 |   0   0   0 | 8/8
+fastkoll_b4 11 3 |   2 |   0   0   0 | 2/2
+zufall      13 2 |  40 |  40  40  40 | -
+fastkoll_b2 13 2 |  10 |   0   0   0 | 10/10
+fastkoll_b3 13 2 |  10 |   0   0   0 | 10/10
+fastkoll_b4 13 2 |  10 |   2  10  10 | -
+zufall      13 3 |  26 |  20  26  26 | -
+fastkoll_b2 13 3 |  10 |   0   0   0 | 10/10
+fastkoll_b3 13 3 |  10 |   0   0   0 | 10/10
+fastkoll_b4 13 3 |   9 |   0   0   0 | 9/9
+zufall      17 2 |  40 |  40  40  40 | -
+fastkoll_b2 17 2 |  10 |   0   0   0 | 10/10
+fastkoll_b3 17 2 |  10 |   0   0   0 | 10/10
+fastkoll_b4 17 2 |  10 |  10  10  10 | -
+zufall      17 3 |  39 |  39  39  39 | -
+fastkoll_b2 17 3 |  10 |   0   0   0 | 10/10
+fastkoll_b3 17 3 |  10 |   0   0   0 | 10/10
+fastkoll_b4 17 3 |  10 |   0   0   0 | 10/10
+zufall      19 2 |  40 |  40  40  40 | -
+fastkoll_b2 19 2 |  10 |   0   0   0 | 10/10
+fastkoll_b3 19 2 |  10 |   0   0   0 | 10/10
+fastkoll_b4 19 2 |  10 |  10  10  10 | -
+zufall      19 3 |  40 |  40  40  40 | -
+fastkoll_b2 19 3 |  10 |   0   0   0 | 10/10
+fastkoll_b3 19 3 |  10 |   0   0   0 | 10/10
+fastkoll_b4 19 3 |  10 |   0   0   0 | 10/10
+zufall      23 2 |  40 |  40  40  40 | -
+fastkoll_b2 23 2 |  10 |   0   0   0 | 10/10
+fastkoll_b3 23 2 |  10 |   0   0   0 | 10/10
+fastkoll_b4 23 2 |  10 |  10  10  10 | -
+zufall      23 3 |  40 |  40  40  40 | -
+fastkoll_b2 23 3 |  10 |   0   0   0 | 10/10
+fastkoll_b3 23 3 |  10 |   0   0   0 | 10/10
+fastkoll_b4 23 3 |  10 |   0   0   0 | 10/10
+== ternaer.py (Lemma 4, F6) ==
+(a) Lemma 4 an W-Schichten (W = Gerade in Z-Richtung + d Punkte)
+  Familie        p d | t* | e_j = 0 (d<j<=t*) | (1) bis t*
+  Kegelschnitt  11 2 | 9 | True | True
+  (1,t,t^3)     11 2 | 5 | True | True
+  Kegelschnitt  13 2 | 11 | True | True
+  (1,t,t^3)     13 2 | 6 | True | True
+(b) Gegenbeispiel aus Satz 3 (p = 11, 13; d = 2, j = 1)
+  p = 11: n(t) >= t+1 nur fuer t <= 2; e_3(u(W)) != 0 an 1000 von 1331 Formen
+  p = 13: n(t) >= t+1 nur fuer t <= 2; e_3(u(W)) != 0 an 1728 von 2197 Formen
+(c) F6 zu (1,t,t^3): |Sec|, zerfaellt an allen Sekantennormalen, #Buendel mit Nichtzerfall
+  p = 11: (25, True, 11)
+  p = 13: (34, True, 13)
+  p = 17: (56, True, 17)
+== annullator.py (Lemma 6, Lemma 7, F6) ==
+(a) Kegelschnitt-Gegenbeispiel G = T^2 - (u2^2 - 4u1u3), Rang 3
+    p | Q^2 annulliert | Q annulliert | (s, dim Ann_s, C(s-1,3))
+   11 | True | False | [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 1, 1)]  gleich: True
+   13 | True | False | [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 1, 1), (5, 4, 4)]  gleich: True
+   17 | True | False | [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 1, 1), (5, 4, 4), (6, 10, 10)]  gleich: True
+   23 | True | False | [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 1, 1), (5, 4, 4), (6, 10, 10), (7, 20, 20)]  gleich: True
+   31 | True | False | [(1, 0, 0), (2, 0, 0), (3, 0, 0), (4, 1, 1), (5, 4, 4), (6, 10, 10), (7, 20, 20), (8, 35, 35)]  gleich: True
+(b) Rang 2: G = T^2 - u1 u2
+    p | (s, dim Ann_s, C(s+2,3))
+   11 | [(1, 1, 1), (2, 4, 4), (3, 10, 10), (4, 20, 20)]  gleich: True
+   13 | [(1, 1, 1), (2, 4, 4), (3, 10, 10), (4, 20, 20), (5, 35, 35)]  gleich: True
+   17 | [(1, 1, 1), (2, 4, 4), (3, 10, 10), (4, 20, 20), (5, 35, 35), (6, 56, 56)]  gleich: True
+   23 | [(1, 1, 1), (2, 4, 4), (3, 10, 10), (4, 20, 20), (5, 35, 35), (6, 56, 56), (7, 84, 84)]  gleich: True
+   31 | [(1, 1, 1), (2, 4, 4), (3, 10, 10), (4, 20, 20), (5, 35, 35), (6, 56, 56), (7, 84, 84), (8, 120, 120)]  gleich: True
+(c) e >= 3: je s der kleinste Testgrad, ab dem kein Annullator vom Grad <= s bleibt
+    F6 zu (1,t,t^3), p = 101: [(1, 5), (2, 6), (3, 9), (4, 10), (5, 13), (6, 14), (7, 17), (8, 18), (9, 21)]
+    zufaelliges F vom Grad 3, p = 101: [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7)]
+    zufaelliges F vom Grad 4, p = 101: [(1, 1), (2, 2), (3, 3), (4, 4), (5, 5), (6, 6), (7, 7)]
+== schranken.py (Satz 5) ==
+Satz 5, d <= 2 (gerechnet mit d = 2)
+  p   s3 s2 | t0(p) = max(ceil((p+4)/3), 2 s3 + 2, 4 s2) | (1,t,t^3): t=(p-3)/2 a b c e
+   11  3  4 |  16 (zulaessig: False) | 0 0 0 0
+   13  3  5 |  20 (zulaessig: False) | 0 0 0 0
+   17  3  5 |  20 (zulaessig: False) | 1 0 0 0
+   29  4  7 |  28 (zulaessig: False) | 1 1 0 0
+   41  5  8 |  32 (zulaessig: False) | 1 1 0 0
+   61  6 10 |  40 (zulaessig: True) | 1 1 0 1
+  101  8 13 |  52 (zulaessig: True) | 1 1 0 1
+  127  8 15 |  60 (zulaessig: True) | 1 1 1 1
+  131  9 15 |  60 (zulaessig: True) | 1 1 1 1
+  137  9 16 |  64 (zulaessig: True) | 1 1 1 1
+  139  9 16 |  64 (zulaessig: True) | 1 1 1 1
+  149  9 16 |  64 (zulaessig: True) | 1 1 1 1
+  151  9 17 |  68 (zulaessig: True) | 1 1 1 1
+  157  9 17 |  68 (zulaessig: True) | 1 1 1 1
+  199 10 19 |  76 (zulaessig: True) | 1 1 1 1
+  293 13 23 |  99 (zulaessig: True) | 1 1 1 1
+  307 13 24 | 104 (zulaessig: True) | 1 1 1 1
+  397 15 27 | 134 (zulaessig: True) | 1 1 1 1
+kleinstes p (allgemein, t = t0(p)): 47; danach durchgehend bis 5000: True
+kleinstes p fuer (1,t,t^3) mit t = (p-3)/2: 127; danach durchgehend bis 5000: True
+t0(p) = ceil((p+4)/3) fuer alle Primzahlen p > 257 (gerechnet bis 20000)
+t0(p)/p fuer p = 1009, 10007, 100003: [0.335, 0.3335, 0.3333]
