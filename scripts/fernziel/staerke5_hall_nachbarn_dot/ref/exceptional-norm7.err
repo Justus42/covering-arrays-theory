@@ -1,0 +1,11 @@
+mark 0 mask 0 norms 26
+mark 1 mask 0 norms 1
+mark 2 mask 0 norms 26
+mark 3 mask 0 norms 48
+mark 4 mask 0 norms 48
+mark 5 mask 0 norms 17
+mark 6 mask 0 norms 48
+mark 7 mask 0 norms 48
+mark 8 mask 0 norms 32
+mark 9 mask 0 norms 48
+normalized 342 by mask 0:342
