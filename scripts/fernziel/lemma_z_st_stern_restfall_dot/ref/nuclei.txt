@@ -1,0 +1,9 @@
+11 exhaust normalized low-degree graphs 12 all affine nuclei absent
+11 high-degree two-line graph 6 affine nuclei 0
+11 exceptional graph degree p-1 affine nuclei 19
+13 exhaust normalized low-degree graphs 14 all affine nuclei absent
+13 high-degree two-line graph 7 affine nuclei 0
+13 exceptional graph degree p-1 affine nuclei 23
+17 exhaust normalized low-degree graphs 307 all affine nuclei absent
+17 high-degree two-line graph 9 affine nuclei 0
+17 exceptional graph degree p-1 affine nuclei 31

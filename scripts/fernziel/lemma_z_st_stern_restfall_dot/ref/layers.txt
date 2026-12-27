@@ -1,0 +1,40 @@
+near 11 2 h 0 tau 2 M 2 edges 22
+near 11 2 h 1 tau 3 M 3 edges 22
+near 11 2 h 2 tau 4 M 4 edges 22
+near omitted hypothesis 11 2 failed forms 1080 / 1331
+near 11 3 h 0 tau 3 M 3 edges 33
+near 11 3 h 1 tau 4 M 4 edges 34
+near 11 3 h 2 tau 5 M 5 edges 33
+near 11 3 h 3 tau 6 M 6 edges 33
+near omitted hypothesis 11 3 failed forms 1040 / 1331
+nonnear 11 grid 2 tau 2 M 2 all forms 1331 factor extraction r=d passes
+nonnear 11 grid 3 tau 3 M 3 all forms 1331 factor extraction r=d passes
+nonnear 11 two 2 tau 2 M 2 all forms 1331 factor extraction r=d passes
+nonnear 11 two 3 tau 3 M 3 all forms 1331 factor extraction r=d passes
+near 13 2 h 0 tau 2 M 2 edges 26
+near 13 2 h 1 tau 3 M 3 edges 26
+near 13 2 h 2 tau 4 M 4 edges 26
+near omitted hypothesis 13 2 failed forms 1848 / 2197
+near 13 3 h 0 tau 3 M 3 edges 39
+near 13 3 h 1 tau 4 M 4 edges 40
+near 13 3 h 2 tau 5 M 5 edges 39
+near 13 3 h 3 tau 6 M 6 edges 39
+near omitted hypothesis 13 3 failed forms 1800 / 2197
+nonnear 13 grid 2 tau 2 M 2 all forms 2197 factor extraction r=d passes
+nonnear 13 grid 3 tau 3 M 3 all forms 2197 factor extraction r=d passes
+nonnear 13 two 2 tau 2 M 2 all forms 2197 factor extraction r=d passes
+nonnear 13 two 3 tau 3 M 3 all forms 2197 factor extraction r=d passes
+near 17 2 h 0 tau 2 M 2 edges 34
+near 17 2 h 1 tau 3 M 3 edges 34
+near 17 2 h 2 tau 4 M 4 edges 34
+near omitted hypothesis 17 2 failed forms 4320 / 4913
+near 17 3 h 0 tau 3 M 3 edges 51
+near 17 3 h 1 tau 4 M 4 edges 52
+near 17 3 h 2 tau 5 M 5 edges 51
+near 17 3 h 3 tau 6 M 6 edges 51
+near omitted hypothesis 17 3 failed forms 4256 / 4913
+nonnear 17 grid 2 tau 2 M 2 all forms 4913 factor extraction r=d passes
+nonnear 17 grid 3 tau 3 M 3 all forms 4913 factor extraction r=d passes
+nonnear 17 two 2 tau 2 M 2 all forms 4913 factor extraction r=d passes
+nonnear 17 two 3 tau 3 M 3 all forms 4913 factor extraction r=d passes
+negative control B/G rejected

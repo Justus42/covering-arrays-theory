@@ -1,0 +1,61 @@
+11 near secants 11 maxline 10 m [(2, 10), (10, 1)] Z 20 t0 16
+ d 2 rich 1 conflicts <= 33 safe >= 45 noW from budget False
+ d 3 rich 1 conflicts <= 66 safe >= 25 noW from budget False
+11 two secants 32 maxline 6 m [(6, 6), (7, 5)] Z 2 t0 16
+ d 2 rich 0 conflicts <= 70 safe >= 8 noW from budget False
+ d 3 rich 0 conflicts <= 141 safe >= 0 noW from budget False
+11 grid secants 31 maxline 4 m [(5, 1), (6, 3), (7, 6), (8, 1)] Z 1 t0 16
+ d 2 rich 1 conflicts <= 63 safe >= 15 noW from budget False
+ d 3 rich 0 conflicts <= 126 safe >= 0 noW from budget False
+13 triangle secants 23 maxline 5 m [(5, 8), (6, 5)] Z 0 t0 20
+ offside min 1 max 3
+ d 2 rich 0 conflicts <= 69 safe >= 36 noW from budget True
+ d 3 rich 0 conflicts <= 138 safe >= 0 noW from budget False
+13 near secants 13 maxline 12 m [(2, 12), (12, 1)] Z 24 t0 20
+ d 2 rich 1 conflicts <= 39 safe >= 66 noW from budget False
+ d 3 rich 1 conflicts <= 78 safe >= 42 noW from budget False
+13 two secants 44 maxline 7 m [(7, 7), (8, 6)] Z 2 t0 20
+ d 2 rich 0 conflicts <= 91 safe >= 14 noW from budget False
+ d 3 rich 0 conflicts <= 183 safe >= 0 noW from budget False
+13 grid secants 39 maxline 5 m [(6, 1), (7, 8), (8, 3), (9, 1)] Z 1 t0 20
+ d 2 rich 1 conflicts <= 79 safe >= 26 noW from budget False
+ d 3 rich 0 conflicts <= 159 safe >= 0 noW from budget False
+17 near secants 17 maxline 16 m [(2, 16), (16, 1)] Z 32 t0 20
+ d 2 rich 1 conflicts <= 51 safe >= 120 noW from budget False
+ d 3 rich 1 conflicts <= 102 safe >= 88 noW from budget False
+17 two secants 74 maxline 9 m [(9, 9), (10, 8)] Z 2 t0 20
+ d 2 rich 0 conflicts <= 121 safe >= 50 noW from budget False
+ d 3 rich 0 conflicts <= 242 safe >= 0 noW from budget False
+17 grid secants 69 maxline 5 m [(8, 2), (9, 4), (10, 8), (11, 3)] Z 1 t0 20
+ d 2 rich 3 conflicts <= 94 safe >= 77 noW from budget False
+ d 3 rich 0 conflicts <= 188 safe >= 2 noW from budget False
+19 triangle secants 45 maxline 7 m [(7, 12), (8, 7)] Z 0 t0 24
+ offside min 1 max 3
+ d 2 rich 0 conflicts <= 135 safe >= 75 noW from budget True
+ d 3 rich 0 conflicts <= 270 safe >= 0 noW from budget False
+31 triangle secants 113 maxline 11 m [(11, 20), (12, 11)] Z 0 t0 28
+ offside min 2 max 5
+ d 2 rich 0 conflicts <= 259 safe >= 269 noW from budget True
+ d 3 rich 0 conflicts <= 519 safe >= 42 noW from budget True
+43 triangle secants 213 maxline 15 m [(15, 28), (16, 15)] Z 0 t0 36
+ offside min 4 max 7
+ d 2 rich 0 conflicts <= 351 safe >= 639 noW from budget True
+ d 3 rich 0 conflicts <= 703 safe >= 332 noW from budget True
+61 triangle secants 423 maxline 21 m [(21, 40), (22, 21)] Z 0 t0 40
+ offside min 5 max 9
+ d 2 rich 0 conflicts <= 545 safe >= 1408 noW from budget True
+ d 3 rich 0 conflicts <= 1090 safe >= 926 noW from budget True
+97 triangle secants 1059 maxline 33 m [(33, 64), (34, 33)] Z 0 t0 52
+ offside min 9 max 13
+ d 2 rich 0 conflicts <= 869 safe >= 3982 noW from budget True
+ d 3 rich 0 conflicts <= 1739 safe >= 3211 noW from budget True
+127 triangle secants 1809 maxline 43 m [(43, 84), (44, 43)] Z 0 t0 60
+ offside min 12 max 17
+ d 2 rich 0 conflicts <= 1150 safe >= 7106 noW from budget True
+ d 3 rich 0 conflicts <= 2300 safe >= 6085 noW from budget True
+zero nucleus selected 11 2 necessary pair budget 63 required 78 excluded
+zero nucleus selected 11 3 necessary pair budget 126 required 91 inconclusive
+zero nucleus selected 13 2 necessary pair budget 69 required 105 excluded
+zero nucleus selected 13 3 necessary pair budget 138 required 120 inconclusive
+zero nucleus selected 17 2 necessary pair budget 106 required 171 excluded
+zero nucleus selected 17 3 necessary pair budget 213 required 190 inconclusive
