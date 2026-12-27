@@ -4828,3 +4828,25 @@ Lieferung: [`GEGENLESE_ST_STERN_RAUM_DOT.md`](GEGENLESE_ST_STERN_RAUM_DOT.md) un
   3. Im dünnen Rest ist die Struktur der bestimmten Richtungen stärker als die bloße Zahl n(t).
 - **Reproduktion (Claude):** `run.sh` lief in 2 s; alle vier Referenzvergleiche sind identisch.
 - **Eintrag:** THEOREMS **Nr. 422** (Satz 2, Lemma 3, Satz 3, Lemma 4/6/7, Satz 5), B. Satz 5′ und Vermutung N sind nicht eingetragen.
+
+## Nachtrag 316 – Dot: (St\*) im Raummodell, Restfall – Paarbudget, Ebenenabschälung, Ein-Reich-Linie (Upload), 27.12.2026
+
+Lieferung: [`LEMMA_Z_ST_STERN_RESTFALL_DOT.md`](LEMMA_Z_ST_STERN_RESTFALL_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_st_stern_restfall_dot/`](../../scripts/fernziel/lemma_z_st_stern_restfall_dot/). Kurzabnahme.
+
+- **Ergebnisse (Handbeweise, ungeprüft):**
+  - **Satz P:** Über die Varianz der Sekanteninzidenz gibt es höchstens 6B_d·p^{3/2} Konfliktpaare, für alle K und W, ohne Primkörpereingang.
+    - **Korollar Z0:** Ist Z(K) = ∅, gibt es bei großem p keine W-Schicht.
+  - **p − 1 kollinear plus eine:** τ_W = d + h mit 0 ≤ h ≤ d. Alle Werte bis 2d werden erreicht.
+  - **Satz I:** Bei höchstens einer reichen Spalte, außerhalb dieses Falls, gilt n(⌊p^{0,51}⌋) > ⌊p^{0,51}⌋ (Stevens–de Zeeuw); das liefert das Momentenfenster (M) bis t ≈ p^{0,51}.
+  - **Satz E (Ebenenabschälung):** Liegen alle bis auf r W-Punkte in einer affinen Ebene, mit r + d ≤ t, so gilt r ≤ d. Der ebene Teil ist dann selbst eine W-Schicht, und mit Nr. 419 folgt τ_W = d.
+    - Das gilt für jedes feste d, ohne Ausschluss hochgradiger Faktoren.
+  - **Damit erledigt:** die ganze Ein-Reich-Linie (τ_W = d außerhalb des Falls p − 1 + 1) und **Satz ZL**: Wenige sichere Richtungen außerhalb einer Geraden genügen, ebenso kollineares Z.
+  - **Kubisches Dreieck** (p ≡ 1 mod 3): Das ist eine echte, nicht fast kollineare Restfamilie, aber kernlos und damit über Z0 ausgeschlossen.
+  - **Nukleuskriterium:** Bei Graphgrad e mit e(e−1) < p − 1 ist Z kollinear.
+- **Offen:** keine reiche Spalte, ein verteilter Kern Z (auf keiner Geraden konzentriert), und keine Ebene mit p + d − O(√p) Punkten. Dot schlägt als nächsten Schritt eine Konzentrationsaussage vor (eine fast volle Ebene), die mit Satz E alle festen d zugleich erledigen würde.
+- **Reproduktion (Claude):** `run.sh` lief in 5 s; alle drei Referenzvergleiche sind identisch.
+- **Einordnung:**
+  - Großer Schritt: Die Momentenfrage zu hochgradigen Faktoren (Vermutung N) ist für (St\*) nicht mehr vordringlich.
+  - Offen ist nur noch ein Konzentrationsproblem im kernreichen Fall ohne reiche Spalte.
+  - Die neuen Literatureingänge, Stevens–de Zeeuw Thm 3 und Szőnyi 1996, sind zu prüfen.
+  - Gegenlese aus anderer Modellfamilie (Claude oder Google) offen. Kein Eintrag.
