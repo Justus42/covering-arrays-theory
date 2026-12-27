@@ -1,0 +1,4 @@
+h=0 sets=1 solutions=0 nodes=27610
+h=1 sets=20 solutions=0 nodes=578510
+h=2 sets=190 solutions=0 nodes=5803998
+positive 8 slopes: 0 1 3 10 13 17 9 4

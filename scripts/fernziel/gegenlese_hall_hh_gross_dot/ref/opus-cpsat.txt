@@ -1,0 +1,12 @@
+q=27 Zentren (0,0), (1, 0): UNSAT
+q=27 Zentren (0,0), (0, 1): UNSAT
+q=27 Zentren (0,0), (1, 1): UNSAT
+q=27 Zentren (0,0), (1, 2): UNSAT
+q=27 Zentren (0,0), (1, 0): UNSAT
+q=27 Zentren (0,0), (0, 1): UNSAT
+q=27 Zentren (0,0), (1, 1): UNSAT
+q=27 Zentren (0,0), (1, 2): UNSAT
+q=81 Zentren (0,0), (1, 0): UNSAT
+q=81 Zentren (0,0), (0, 1): UNSAT
+q=81 Zentren (0,0), (1, 1): UNSAT
+q=81 Zentren (0,0), (1, 4): UNSAT

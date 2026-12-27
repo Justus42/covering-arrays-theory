@@ -1,0 +1,9 @@
+p=5 h=0: 1 Bahnen, Groessen [1], Summe 1 (=C(20,0))
+p=5 h=1: 1 Bahnen, Groessen [20], Summe 20 (=C(20,1))
+p=5 h=2: 4 Bahnen, Groessen [60, 60, 60, 10], Summe 190 (=C(20,2))
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30583 status=vollstaendig
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=31630 status=vollstaendig
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30072 status=vollstaendig
+p=5 k=18 (Bogen 19 Punkte): sols=0 nodes=30129 status=vollstaendig
+p=5 k=20 (Bogen 21 Punkte): sols=0 nodes=27345 status=vollstaendig
+p=5 k=19 (Bogen 20 Punkte): sols=0 nodes=28539 status=vollstaendig
