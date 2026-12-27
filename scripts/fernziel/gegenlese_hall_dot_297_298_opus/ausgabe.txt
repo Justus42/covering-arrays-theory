@@ -1,0 +1,827 @@
+== traeger info 5
+p 5 nichtquadrat n 2 rho 2
+eingebettete Koerper 10 (soll p(p-1)/2=10)
+Antiraum je Koerper p^2-1: ja
+Normformel det(a+C)=N(a)-N(c): 6000 Faelle, 0 Abweichungen
+projektive Z 120
+projektive Konjugationsklassen 7: 1 10 15 20 20 24 30 (Summe 120)
+== traeger info 7
+p 7 nichtquadrat n 3 rho 2
+eingebettete Koerper 21 (soll p(p-1)/2=21)
+Antiraum je Koerper p^2-1: ja
+Normformel det(a+C)=N(a)-N(c): 49392 Faelle, 0 Abweichungen
+projektive Z 336
+projektive Konjugationsklassen 9: 1 21 28 42 42 42 48 56 56 (Summe 336)
+== traeger ctrl 5 100 1
+Kontrolle p=5: 100 Tests, Uebereinstimmung 100, max>=6: 19, max<6: 81, Blockrangpruefungen 4490590, F-Formel gegen Blockrang abweichend 0
+== traeger ctrl 7 100 2
+Kontrolle p=7: 100 Tests, Uebereinstimmung 100, max>=6: 95, max<6: 5, Blockrangpruefungen 5588885, F-Formel gegen Blockrang abweichend 0
+== traeger invar 5 300
+Invarianz p=5: Dreier 32818 (je 3 Transformationen), Kantenbedingung verletzt 0, DD-Status geaendert 0
+== traeger invar 7 300
+Invarianz p=7: Dreier 45902 (je 3 Transformationen), Kantenbedingung verletzt 0, DD-Status geaendert 0
+== traeger lemmaC 5
+Lemma C exakt p=5: Einstellungen 1200, max gleicher Koerper 6 (Schranke p+1=6), max verschiedene Koerper 12 (Schranke 2(p+1)=12)
+== traeger lemmaC 7
+Lemma C exakt p=7: Einstellungen 7056, max gleicher Koerper 8 (Schranke p+1=8), max verschiedene Koerper 16 (Schranke 2(p+1)=16)
+== traeger c1 5 1
+C1 affin p=5: Einstellungen 28800, max Matching A/B 11, max exakte Auswahl (A,B,D verschieden) 8, max moegliche A-Werte 20, Schranke (p+1)^2/2=18
+Histogramm Matching: 3:144 4:864 5:2592 6:10368 7:2304 8:4320 9:1296 10:1728 11:5184
+== traeger c1 5 1 1
+C1 reziprok-affin p=5: Einstellungen 28800, max Matching A/B 11, max exakte Auswahl (A,B,D verschieden) 8, max moegliche A-Werte 20, Schranke (p+1)^2/2=18
+Histogramm Matching: 3:144 4:864 5:2592 6:10368 7:2304 8:4320 9:1296 10:1728 11:5184
+== traeger c1 7 0
+C1 affin p=7: Einstellungen 338688, max Matching A/B 23, max exakte Auswahl (A,B,D verschieden) nicht berechnet, max moegliche A-Werte 34, Schranke (p+1)^2/2=32
+Histogramm Matching: 5:384 11:1536 12:6144 13:9216 14:92160 16:73728 17:12672 18:18432 20:12288 21:87552 23:24576
+== traeger c1 7 0 1
+C1 reziprok-affin p=7: Einstellungen 338688, max Matching A/B 23, max exakte Auswahl (A,B,D verschieden) nicht berechnet, max moegliche A-Werte 34, Schranke (p+1)^2/2=32
+Histogramm Matching: 5:384 11:1536 12:6144 13:9216 14:92160 16:73728 17:12672 18:18432 20:12288 21:87552 23:24576
+== traeger h1 5 8 0
+TREFFER f=0 C=40 z=42 verifiziert=1
+TREFFER f=0 C=40 z=43 verifiziert=1
+H1/H1 affin/affin p=5 Ziel 8: Einstellungen 28800, DD-Baeume 17448, Knoten 1032050, max Kanten 37, CAP 0, Treffer 144
+== traeger h1 5 9 0
+H1/H1 affin/affin p=5 Ziel 9: Einstellungen 28800, DD-Baeume 10680, Knoten 476714, max Kanten 37, CAP 0, Treffer 0
+== traeger h1 5 8 1
+TREFFER f=1 C=35 z=127 verifiziert=1
+TREFFER f=1 C=70 z=128 verifiziert=1
+H1/H1 reziprok/reziprok p=5 Ziel 8: Einstellungen 28800, DD-Baeume 17448, Knoten 479368, max Kanten 37, CAP 0, Treffer 288
+== traeger h1 5 9 1
+H1/H1 reziprok/reziprok p=5 Ziel 9: Einstellungen 28800, DD-Baeume 10680, Knoten 175536, max Kanten 37, CAP 0, Treffer 0
+== traeger h1 5 7 2
+TREFFER f=0 C=40 z=159 verifiziert=1
+TREFFER f=0 C=40 z=194 verifiziert=1
+H1/H1 affin/reziprok p=5 Ziel 7: Einstellungen 28800, DD-Baeume 21660, Knoten 1035354, max Kanten 36, CAP 0, Treffer 432
+== traeger h1 5 8 2
+H1/H1 affin/reziprok p=5 Ziel 8: Einstellungen 28800, DD-Baeume 16392, Knoten 398008, max Kanten 36, CAP 0, Treffer 0
+== traeger h1 7 27 0
+H1/H1 affin/affin p=7 Ziel 27: Einstellungen 338688, DD-Baeume 848, Knoten 2443164, max Kanten 81, CAP 0, Treffer 0
+== traeger h1 7 27 1
+H1/H1 reziprok/reziprok p=7 Ziel 27: Einstellungen 338688, DD-Baeume 848, Knoten 86718, max Kanten 81, CAP 0, Treffer 0
+== traeger h1 7 27 2
+H1/H1 affin/reziprok p=7 Ziel 27: Einstellungen 338688, DD-Baeume 944, Knoten 9296, max Kanten 64, CAP 0, Treffer 0
+== traeger h1 7 27 3
+H1/H1 reziprok/affin p=7 Ziel 27: Einstellungen 338688, DD-Baeume 944, Knoten 9296, max Kanten 64, CAP 0, Treffer 0
+== traeger h2 5 8 0
+  A(0,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 10397 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 10428 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=31 B(1,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 3750 treffer 0
+  A(0,2) Z=31 B(4,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 3750 treffer 0
+  A(0,2) Z=32 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 62033 treffer 0
+  A(0,2) Z=32 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 61970 treffer 0
+  A(0,2) Z=35 B(0,3) Kanten 136 erste-Kante-Vertreter 0 Knoten 290934 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=35 B(2,3) Kanten 36 erste-Kante-Vertreter 0 Knoten 403 treffer 0
+  A(0,2) Z=35 B(3,3) Kanten 36 erste-Kante-Vertreter 0 Knoten 403 treffer 0
+  A(0,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4140 treffer 0
+  A(0,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 11577 treffer 0
+  A(0,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 11570 treffer 0
+  A(0,2) Z=37 B(0,3) Kanten 36 erste-Kante-Vertreter 0 Knoten 12 treffer 0
+  A(0,2) Z=37 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 341 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=37 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 332 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=126 B(2,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 19 treffer 1
+TREFFER verifiziert=1
+  A(0,2) Z=126 B(3,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 25 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=30 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 9801 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=30 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8647 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=30 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8639 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=31 B(0,3) Kanten 50 erste-Kante-Vertreter 0 Knoten 3322 treffer 0
+  A(1,1) Z=31 B(2,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 47832 treffer 0
+  A(1,1) Z=31 B(3,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 47939 treffer 0
+  A(1,1) Z=32 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 52375 treffer 0
+  A(1,1) Z=32 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 20529 treffer 0
+  A(1,1) Z=32 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 20464 treffer 0
+  A(1,1) Z=35 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 85591 treffer 0
+  A(1,1) Z=35 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 85559 treffer 0
+  A(1,1) Z=36 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 834 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=36 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 822 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=37 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 15293 treffer 0
+  A(1,1) Z=37 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 15287 treffer 0
+  A(1,1) Z=126 B(0,2) Kanten 120 erste-Kante-Vertreter 1 Knoten 25 treffer 1
+TREFFER verifiziert=1
+  A(1,1) Z=126 B(1,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,1) Z=126 B(4,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 54 treffer 1
+TREFFER verifiziert=1
+  A(1,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 54 treffer 1
+TREFFER verifiziert=1
+  A(1,2) Z=31 B(1,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 47700 treffer 0
+  A(1,2) Z=31 B(4,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 47607 treffer 0
+  A(1,2) Z=32 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 20028 treffer 0
+  A(1,2) Z=32 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 20070 treffer 0
+  A(1,2) Z=35 B(0,3) Kanten 36 erste-Kante-Vertreter 0 Knoten 437 treffer 0
+  A(1,2) Z=35 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 98255 treffer 0
+  A(1,2) Z=35 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 98226 treffer 0
+  A(1,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 10929 treffer 0
+  A(1,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 15149 treffer 0
+  A(1,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 15165 treffer 0
+  A(1,2) Z=37 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 261 treffer 1
+TREFFER verifiziert=1
+  A(1,2) Z=37 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 15244 treffer 0
+  A(1,2) Z=37 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 15204 treffer 0
+  A(1,2) Z=126 B(2,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=126 B(3,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+H2/H2 p=5 Ziel 8 (normiert): A-Typen 3, Z-Klassen 7, Einstellungen 52, DD-Baeume 52, Knoten 1299430, max Kanten 136, CAP 0, Treffer 16
+== traeger h2 5 9 0
+  A(0,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4767 treffer 0
+  A(0,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4824 treffer 0
+  A(0,2) Z=31 B(1,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1658 treffer 0
+  A(0,2) Z=31 B(4,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1660 treffer 0
+  A(0,2) Z=32 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29214 treffer 0
+  A(0,2) Z=32 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29192 treffer 0
+  A(0,2) Z=35 B(0,3) Kanten 136 erste-Kante-Vertreter 0 Knoten 162010 treffer 0
+  A(0,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 1638 treffer 0
+  A(0,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5437 treffer 0
+  A(0,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5483 treffer 0
+  A(0,2) Z=37 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34820 treffer 0
+  A(0,2) Z=37 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34905 treffer 0
+  A(0,2) Z=126 B(2,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 89565 treffer 0
+  A(0,2) Z=126 B(3,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 88701 treffer 0
+  A(1,1) Z=30 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4170 treffer 0
+  A(1,1) Z=30 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8348 treffer 0
+  A(1,1) Z=30 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8376 treffer 0
+  A(1,1) Z=31 B(0,3) Kanten 50 erste-Kante-Vertreter 0 Knoten 1355 treffer 0
+  A(1,1) Z=31 B(2,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24355 treffer 0
+  A(1,1) Z=31 B(3,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24494 treffer 0
+  A(1,1) Z=32 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 22773 treffer 0
+  A(1,1) Z=32 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9936 treffer 0
+  A(1,1) Z=32 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9996 treffer 0
+  A(1,1) Z=35 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43477 treffer 0
+  A(1,1) Z=35 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43491 treffer 0
+  A(1,1) Z=36 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7452 treffer 0
+  A(1,1) Z=36 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7464 treffer 0
+  A(1,1) Z=37 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7633 treffer 0
+  A(1,1) Z=37 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7600 treffer 0
+  A(1,1) Z=126 B(0,2) Kanten 120 erste-Kante-Vertreter 1 Knoten 86325 treffer 0
+  A(1,1) Z=126 B(1,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,1) Z=126 B(4,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8407 treffer 0
+  A(1,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8427 treffer 0
+  A(1,2) Z=31 B(1,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24212 treffer 0
+  A(1,2) Z=31 B(4,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24174 treffer 0
+  A(1,2) Z=32 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9625 treffer 0
+  A(1,2) Z=32 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9595 treffer 0
+  A(1,2) Z=35 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50035 treffer 0
+  A(1,2) Z=35 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50010 treffer 0
+  A(1,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4862 treffer 0
+  A(1,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7440 treffer 0
+  A(1,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7406 treffer 0
+  A(1,2) Z=37 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 26666 treffer 0
+  A(1,2) Z=37 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7056 treffer 0
+  A(1,2) Z=37 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7045 treffer 0
+  A(1,2) Z=126 B(2,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=126 B(3,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+H2/H2 p=5 Ziel 9 (normiert): A-Typen 3, Z-Klassen 7, Einstellungen 52, DD-Baeume 48, Knoten 1056083, max Kanten 136, CAP 0, Treffer 0
+== traeger h2 5 9 1
+  A(0,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4767 treffer 0
+  A(0,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4824 treffer 0
+  A(0,2) Z=31 B(1,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1658 treffer 0
+  A(0,2) Z=31 B(4,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1660 treffer 0
+  A(0,2) Z=32 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29214 treffer 0
+  A(0,2) Z=32 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29192 treffer 0
+  A(0,2) Z=35 B(0,3) Kanten 136 erste-Kante-Vertreter 0 Knoten 162010 treffer 0
+  A(0,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 1638 treffer 0
+  A(0,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5437 treffer 0
+  A(0,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5483 treffer 0
+  A(0,2) Z=37 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34820 treffer 0
+  A(0,2) Z=37 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34905 treffer 0
+  A(0,2) Z=126 B(2,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 89565 treffer 0
+  A(0,2) Z=126 B(3,4) Kanten 120 erste-Kante-Vertreter 1 Knoten 88701 treffer 0
+  A(0,3) Z=30 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 5043 treffer 0
+  A(0,3) Z=30 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 4995 treffer 0
+  A(0,3) Z=31 B(2,4) Kanten 50 erste-Kante-Vertreter 0 Knoten 1697 treffer 0
+  A(0,3) Z=31 B(3,4) Kanten 50 erste-Kante-Vertreter 0 Knoten 1674 treffer 0
+  A(0,3) Z=32 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 28963 treffer 0
+  A(0,3) Z=32 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 28939 treffer 0
+  A(0,3) Z=35 B(0,2) Kanten 136 erste-Kante-Vertreter 0 Knoten 161470 treffer 0
+  A(0,3) Z=36 B(0,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 1678 treffer 0
+  A(0,3) Z=36 B(1,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 5481 treffer 0
+  A(0,3) Z=36 B(4,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 5483 treffer 0
+  A(0,3) Z=37 B(1,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 35337 treffer 0
+  A(0,3) Z=37 B(4,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 35476 treffer 0
+  A(0,3) Z=126 B(1,1) Kanten 120 erste-Kante-Vertreter 1 Knoten 89261 treffer 0
+  A(0,3) Z=126 B(4,1) Kanten 120 erste-Kante-Vertreter 1 Knoten 88635 treffer 0
+  A(1,1) Z=30 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4170 treffer 0
+  A(1,1) Z=30 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8348 treffer 0
+  A(1,1) Z=30 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8376 treffer 0
+  A(1,1) Z=31 B(0,3) Kanten 50 erste-Kante-Vertreter 0 Knoten 1355 treffer 0
+  A(1,1) Z=31 B(2,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24355 treffer 0
+  A(1,1) Z=31 B(3,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24494 treffer 0
+  A(1,1) Z=32 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 22773 treffer 0
+  A(1,1) Z=32 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9936 treffer 0
+  A(1,1) Z=32 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9996 treffer 0
+  A(1,1) Z=35 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43477 treffer 0
+  A(1,1) Z=35 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43491 treffer 0
+  A(1,1) Z=36 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7452 treffer 0
+  A(1,1) Z=36 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7464 treffer 0
+  A(1,1) Z=37 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7633 treffer 0
+  A(1,1) Z=37 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7600 treffer 0
+  A(1,1) Z=126 B(0,2) Kanten 120 erste-Kante-Vertreter 1 Knoten 86325 treffer 0
+  A(1,1) Z=126 B(1,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,1) Z=126 B(4,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8407 treffer 0
+  A(1,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8427 treffer 0
+  A(1,2) Z=31 B(1,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24212 treffer 0
+  A(1,2) Z=31 B(4,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24174 treffer 0
+  A(1,2) Z=32 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9625 treffer 0
+  A(1,2) Z=32 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9595 treffer 0
+  A(1,2) Z=35 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50035 treffer 0
+  A(1,2) Z=35 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50010 treffer 0
+  A(1,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4862 treffer 0
+  A(1,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7440 treffer 0
+  A(1,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7406 treffer 0
+  A(1,2) Z=37 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 26666 treffer 0
+  A(1,2) Z=37 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7056 treffer 0
+  A(1,2) Z=37 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7045 treffer 0
+  A(1,2) Z=126 B(2,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,2) Z=126 B(3,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(2,3) Z=30 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 8437 treffer 0
+  A(2,3) Z=30 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 8440 treffer 0
+  A(2,3) Z=31 B(2,4) Kanten 75 erste-Kante-Vertreter 0 Knoten 24029 treffer 0
+  A(2,3) Z=31 B(3,4) Kanten 75 erste-Kante-Vertreter 0 Knoten 24059 treffer 0
+  A(2,3) Z=32 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 9822 treffer 0
+  A(2,3) Z=32 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 9765 treffer 0
+  A(2,3) Z=35 B(1,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 49223 treffer 0
+  A(2,3) Z=35 B(4,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 49260 treffer 0
+  A(2,3) Z=36 B(0,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 5022 treffer 0
+  A(2,3) Z=36 B(1,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 7301 treffer 0
+  A(2,3) Z=36 B(4,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 7329 treffer 0
+  A(2,3) Z=37 B(0,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 28659 treffer 0
+  A(2,3) Z=37 B(1,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 6743 treffer 0
+  A(2,3) Z=37 B(4,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 6790 treffer 0
+  A(2,3) Z=126 B(1,1) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(2,3) Z=126 B(4,1) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(2,4) Z=30 B(0,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 4059 treffer 0
+  A(2,4) Z=30 B(1,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 8362 treffer 0
+  A(2,4) Z=30 B(4,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 8346 treffer 0
+  A(2,4) Z=31 B(0,2) Kanten 50 erste-Kante-Vertreter 0 Knoten 1279 treffer 0
+  A(2,4) Z=31 B(1,2) Kanten 75 erste-Kante-Vertreter 0 Knoten 24480 treffer 0
+  A(2,4) Z=31 B(4,2) Kanten 75 erste-Kante-Vertreter 0 Knoten 24525 treffer 0
+  A(2,4) Z=32 B(0,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 22813 treffer 0
+  A(2,4) Z=32 B(1,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 10008 treffer 0
+  A(2,4) Z=32 B(4,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 10052 treffer 0
+  A(2,4) Z=35 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 42236 treffer 0
+  A(2,4) Z=35 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 42338 treffer 0
+  A(2,4) Z=36 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 7334 treffer 0
+  A(2,4) Z=36 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 7325 treffer 0
+  A(2,4) Z=37 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 7397 treffer 0
+  A(2,4) Z=37 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 7401 treffer 0
+  A(2,4) Z=126 B(0,3) Kanten 120 erste-Kante-Vertreter 1 Knoten 85707 treffer 0
+  A(2,4) Z=126 B(2,3) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(2,4) Z=126 B(3,3) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(3,3) Z=30 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 8733 treffer 0
+  A(3,3) Z=30 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 8707 treffer 0
+  A(3,3) Z=31 B(2,4) Kanten 75 erste-Kante-Vertreter 0 Knoten 24514 treffer 0
+  A(3,3) Z=31 B(3,4) Kanten 75 erste-Kante-Vertreter 0 Knoten 24546 treffer 0
+  A(3,3) Z=32 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 9935 treffer 0
+  A(3,3) Z=32 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 9957 treffer 0
+  A(3,3) Z=35 B(1,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 48418 treffer 0
+  A(3,3) Z=35 B(4,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 48446 treffer 0
+  A(3,3) Z=36 B(0,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 4944 treffer 0
+  A(3,3) Z=36 B(1,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 7055 treffer 0
+  A(3,3) Z=36 B(4,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 7033 treffer 0
+  A(3,3) Z=37 B(0,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 26228 treffer 0
+  A(3,3) Z=37 B(1,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 6782 treffer 0
+  A(3,3) Z=37 B(4,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 6708 treffer 0
+  A(3,3) Z=126 B(1,1) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(3,3) Z=126 B(4,1) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(3,4) Z=30 B(0,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 4045 treffer 0
+  A(3,4) Z=30 B(1,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 8389 treffer 0
+  A(3,4) Z=30 B(4,2) Kanten 64 erste-Kante-Vertreter 0 Knoten 8375 treffer 0
+  A(3,4) Z=31 B(0,2) Kanten 50 erste-Kante-Vertreter 0 Knoten 1417 treffer 0
+  A(3,4) Z=31 B(1,2) Kanten 75 erste-Kante-Vertreter 0 Knoten 24634 treffer 0
+  A(3,4) Z=31 B(4,2) Kanten 75 erste-Kante-Vertreter 0 Knoten 24732 treffer 0
+  A(3,4) Z=32 B(0,2) Kanten 86 erste-Kante-Vertreter 0 Knoten 22804 treffer 0
+  A(3,4) Z=32 B(1,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 10130 treffer 0
+  A(3,4) Z=32 B(4,2) Kanten 61 erste-Kante-Vertreter 0 Knoten 10131 treffer 0
+  A(3,4) Z=35 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 42824 treffer 0
+  A(3,4) Z=35 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 42808 treffer 0
+  A(3,4) Z=36 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 7480 treffer 0
+  A(3,4) Z=36 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 7499 treffer 0
+  A(3,4) Z=37 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 7749 treffer 0
+  A(3,4) Z=37 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 7676 treffer 0
+  A(3,4) Z=126 B(0,3) Kanten 120 erste-Kante-Vertreter 1 Knoten 87698 treffer 0
+  A(3,4) Z=126 B(2,3) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(3,4) Z=126 B(3,3) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(4,1) Z=30 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4190 treffer 0
+  A(4,1) Z=30 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8384 treffer 0
+  A(4,1) Z=30 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8420 treffer 0
+  A(4,1) Z=31 B(0,3) Kanten 50 erste-Kante-Vertreter 0 Knoten 1491 treffer 0
+  A(4,1) Z=31 B(2,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24619 treffer 0
+  A(4,1) Z=31 B(3,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24708 treffer 0
+  A(4,1) Z=32 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 22928 treffer 0
+  A(4,1) Z=32 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9810 treffer 0
+  A(4,1) Z=32 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9822 treffer 0
+  A(4,1) Z=35 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43484 treffer 0
+  A(4,1) Z=35 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43527 treffer 0
+  A(4,1) Z=36 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7214 treffer 0
+  A(4,1) Z=36 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7206 treffer 0
+  A(4,1) Z=37 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7503 treffer 0
+  A(4,1) Z=37 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7425 treffer 0
+  A(4,1) Z=126 B(0,2) Kanten 120 erste-Kante-Vertreter 1 Knoten 87342 treffer 0
+  A(4,1) Z=126 B(1,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(4,1) Z=126 B(4,2) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(4,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8481 treffer 0
+  A(4,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8477 treffer 0
+  A(4,2) Z=31 B(1,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24507 treffer 0
+  A(4,2) Z=31 B(4,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24548 treffer 0
+  A(4,2) Z=32 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9953 treffer 0
+  A(4,2) Z=32 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9875 treffer 0
+  A(4,2) Z=35 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 49481 treffer 0
+  A(4,2) Z=35 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 49421 treffer 0
+  A(4,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4860 treffer 0
+  A(4,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7431 treffer 0
+  A(4,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7415 treffer 0
+  A(4,2) Z=37 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 27248 treffer 0
+  A(4,2) Z=37 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 6745 treffer 0
+  A(4,2) Z=37 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 6653 treffer 0
+  A(4,2) Z=126 B(2,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(4,2) Z=126 B(3,4) Kanten 20 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+H2/H2 p=5 Ziel 9 (alle Charakteristiken): A-Typen 10, Z-Klassen 7, Einstellungen 174, DD-Baeume 164, Knoten 3232333, max Kanten 136, CAP 0, Treffer 0
+== traeger h2 5 9 2
+  A(0,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4767 treffer 0
+  A(0,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 4824 treffer 0
+  A(0,2) Z=31 B(1,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1658 treffer 0
+  A(0,2) Z=31 B(4,1) Kanten 50 erste-Kante-Vertreter 0 Knoten 1660 treffer 0
+  A(0,2) Z=32 B(1,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29214 treffer 0
+  A(0,2) Z=32 B(4,1) Kanten 86 erste-Kante-Vertreter 0 Knoten 29192 treffer 0
+  A(0,2) Z=35 B(0,3) Kanten 136 erste-Kante-Vertreter 0 Knoten 162010 treffer 0
+  A(0,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 1638 treffer 0
+  A(0,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5437 treffer 0
+  A(0,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 5483 treffer 0
+  A(0,2) Z=37 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34820 treffer 0
+  A(0,2) Z=37 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 34905 treffer 0
+  A(0,2) Z=126 B(2,4) Kanten 120 erste-Kante-Vertreter 0 Knoten 1756048 treffer 0
+  A(0,2) Z=126 B(3,4) Kanten 120 erste-Kante-Vertreter 0 Knoten 1763032 treffer 0
+  A(1,1) Z=30 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4170 treffer 0
+  A(1,1) Z=30 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8348 treffer 0
+  A(1,1) Z=30 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 8376 treffer 0
+  A(1,1) Z=31 B(0,3) Kanten 50 erste-Kante-Vertreter 0 Knoten 1355 treffer 0
+  A(1,1) Z=31 B(2,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24355 treffer 0
+  A(1,1) Z=31 B(3,3) Kanten 75 erste-Kante-Vertreter 0 Knoten 24494 treffer 0
+  A(1,1) Z=32 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 22773 treffer 0
+  A(1,1) Z=32 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9936 treffer 0
+  A(1,1) Z=32 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 9996 treffer 0
+  A(1,1) Z=35 B(2,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43477 treffer 0
+  A(1,1) Z=35 B(3,4) Kanten 86 erste-Kante-Vertreter 0 Knoten 43491 treffer 0
+  A(1,1) Z=36 B(2,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7452 treffer 0
+  A(1,1) Z=36 B(3,4) Kanten 64 erste-Kante-Vertreter 0 Knoten 7464 treffer 0
+  A(1,1) Z=37 B(2,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7633 treffer 0
+  A(1,1) Z=37 B(3,4) Kanten 61 erste-Kante-Vertreter 0 Knoten 7600 treffer 0
+  A(1,1) Z=126 B(0,2) Kanten 120 erste-Kante-Vertreter 0 Knoten 1694366 treffer 0
+  A(1,1) Z=126 B(1,2) Kanten 20 erste-Kante-Vertreter 0 Knoten 25 treffer 0
+  A(1,1) Z=126 B(4,2) Kanten 20 erste-Kante-Vertreter 0 Knoten 25 treffer 0
+  A(1,2) Z=30 B(1,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8407 treffer 0
+  A(1,2) Z=30 B(4,1) Kanten 64 erste-Kante-Vertreter 0 Knoten 8427 treffer 0
+  A(1,2) Z=31 B(1,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24212 treffer 0
+  A(1,2) Z=31 B(4,1) Kanten 75 erste-Kante-Vertreter 0 Knoten 24174 treffer 0
+  A(1,2) Z=32 B(1,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9625 treffer 0
+  A(1,2) Z=32 B(4,1) Kanten 61 erste-Kante-Vertreter 0 Knoten 9595 treffer 0
+  A(1,2) Z=35 B(2,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50035 treffer 0
+  A(1,2) Z=35 B(3,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 50010 treffer 0
+  A(1,2) Z=36 B(0,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 4862 treffer 0
+  A(1,2) Z=36 B(2,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7440 treffer 0
+  A(1,2) Z=36 B(3,3) Kanten 64 erste-Kante-Vertreter 0 Knoten 7406 treffer 0
+  A(1,2) Z=37 B(0,3) Kanten 86 erste-Kante-Vertreter 0 Knoten 26666 treffer 0
+  A(1,2) Z=37 B(2,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7056 treffer 0
+  A(1,2) Z=37 B(3,3) Kanten 61 erste-Kante-Vertreter 0 Knoten 7045 treffer 0
+  A(1,2) Z=126 B(2,4) Kanten 20 erste-Kante-Vertreter 0 Knoten 25 treffer 0
+  A(1,2) Z=126 B(3,4) Kanten 20 erste-Kante-Vertreter 0 Knoten 25 treffer 0
+H2/H2 p=5 Ziel 9 (normiert, ohne Erste-Kante-Reduktion): A-Typen 3, Z-Klassen 7, Einstellungen 52, DD-Baeume 48, Knoten 6005034, max Kanten 136, CAP 0, Treffer 0
+== traeger h2 7 10 0
+  A(0,1) Z=56 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 23867 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=56 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 264 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=56 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 349 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=56 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 23823 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=57 B(2,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 3000 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=57 B(3,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 528 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=57 B(4,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 10 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=57 B(5,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 2974 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=58 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 3023 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=58 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 2746 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=58 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 2736 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=58 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 3011 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=59 B(2,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 192 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=59 B(3,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 800 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=59 B(4,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 782 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=59 B(5,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 192 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=70 B(0,4) Kanten 372 erste-Kante-Vertreter 0 Knoten 40159 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=70 B(1,4) Kanten 176 erste-Kante-Vertreter 0 Knoten 11017 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=70 B(6,4) Kanten 176 erste-Kante-Vertreter 0 Knoten 10907 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=71 B(0,4) Kanten 176 erste-Kante-Vertreter 0 Knoten 18028 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=71 B(1,4) Kanten 274 erste-Kante-Vertreter 0 Knoten 54 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=71 B(6,4) Kanten 274 erste-Kante-Vertreter 0 Knoten 54 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=72 B(0,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 816 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=72 B(1,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 2610 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=72 B(6,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 2686 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=73 B(0,4) Kanten 196 erste-Kante-Vertreter 0 Knoten 2658 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=73 B(1,4) Kanten 196 erste-Kante-Vertreter 0 Knoten 50 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=73 B(6,4) Kanten 196 erste-Kante-Vertreter 0 Knoten 50 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=344 B(0,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 9 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=344 B(2,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 9 treffer 1
+TREFFER verifiziert=1
+  A(0,1) Z=344 B(5,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 65 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=56 B(0,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 364 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=56 B(3,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 16 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=56 B(4,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 16 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=57 B(0,1) Kanten 176 erste-Kante-Vertreter 0 Knoten 3111 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=57 B(3,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 390 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=57 B(4,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 406 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=58 B(0,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 3840 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=58 B(3,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 516 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=58 B(4,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 514 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=59 B(0,1) Kanten 274 erste-Kante-Vertreter 0 Knoten 54 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=59 B(3,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 960 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=59 B(4,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 1070 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=70 B(2,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 304 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=70 B(3,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 392 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=70 B(4,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 390 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=70 B(5,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 304 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=71 B(2,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 98 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=71 B(3,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 2784 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=71 B(4,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 2738 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=71 B(5,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 98 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=72 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 156 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=72 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 284 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=72 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 284 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=72 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 158 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=73 B(2,5) Kanten 196 erste-Kante-Vertreter 0 Knoten 1012 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=73 B(3,5) Kanten 245 erste-Kante-Vertreter 0 Knoten 550 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=73 B(4,5) Kanten 245 erste-Kante-Vertreter 0 Knoten 556 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=73 B(5,5) Kanten 196 erste-Kante-Vertreter 0 Knoten 1016 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=344 B(1,6) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,3) Z=344 B(3,6) Kanten 336 erste-Kante-Vertreter 1 Knoten 9 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=344 B(4,6) Kanten 336 erste-Kante-Vertreter 1 Knoten 21 treffer 1
+TREFFER verifiziert=1
+  A(1,3) Z=344 B(6,6) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,4) Z=56 B(1,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 302 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=56 B(3,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 1342 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=56 B(4,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 1326 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=56 B(6,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 304 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=57 B(1,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 1168 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=57 B(3,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 264 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=57 B(4,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 270 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=57 B(6,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 1160 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=58 B(1,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 34 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=58 B(3,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 270 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=58 B(4,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 266 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=58 B(6,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 34 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=59 B(1,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 1044 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=59 B(3,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 2412 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=59 B(4,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 2424 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=59 B(6,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 1038 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=70 B(0,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 1236 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=70 B(2,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 10 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=70 B(5,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 278 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=71 B(0,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 1110 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=71 B(2,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 2426 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=71 B(5,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 2406 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=72 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 878 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=72 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 868 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=72 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 874 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=73 B(0,2) Kanten 196 erste-Kante-Vertreter 0 Knoten 162 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=73 B(2,2) Kanten 245 erste-Kante-Vertreter 0 Knoten 682 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=73 B(5,2) Kanten 245 erste-Kante-Vertreter 0 Knoten 680 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=344 B(0,1) Kanten 336 erste-Kante-Vertreter 1 Knoten 37 treffer 1
+TREFFER verifiziert=1
+  A(1,4) Z=344 B(3,1) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,4) Z=344 B(4,1) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,6) Z=56 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 60 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=56 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 200 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=56 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 202 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=57 B(0,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 132 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=57 B(2,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 2770 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=57 B(5,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 2744 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=58 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 3202 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=58 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 1012 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=58 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 1014 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=59 B(0,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 838 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=59 B(2,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 454 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=59 B(5,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 454 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=70 B(1,3) Kanten 176 erste-Kante-Vertreter 0 Knoten 1816 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=70 B(2,3) Kanten 274 erste-Kante-Vertreter 0 Knoten 160 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=70 B(5,3) Kanten 274 erste-Kante-Vertreter 0 Knoten 160 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=70 B(6,3) Kanten 176 erste-Kante-Vertreter 0 Knoten 1812 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=71 B(1,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 412 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=71 B(2,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 624 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=71 B(5,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 626 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=71 B(6,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 416 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=72 B(1,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 3581 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=72 B(2,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 350 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=72 B(5,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 352 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=72 B(6,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 3577 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=73 B(1,3) Kanten 245 erste-Kante-Vertreter 0 Knoten 692 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=73 B(2,3) Kanten 196 erste-Kante-Vertreter 0 Knoten 294 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=73 B(5,3) Kanten 196 erste-Kante-Vertreter 0 Knoten 294 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=73 B(6,3) Kanten 245 erste-Kante-Vertreter 0 Knoten 700 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=344 B(2,5) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,6) Z=344 B(3,5) Kanten 336 erste-Kante-Vertreter 1 Knoten 9 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=344 B(4,5) Kanten 336 erste-Kante-Vertreter 1 Knoten 11 treffer 1
+TREFFER verifiziert=1
+  A(1,6) Z=344 B(5,5) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+H2/H2 p=7 Ziel 10 (normiert): A-Typen 4, Z-Klassen 9, Einstellungen 126, DD-Baeume 126, Knoten 234159, max Kanten 372, CAP 0, Treffer 120
+== traeger h2 7 29 0
+  A(0,1) Z=56 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 22805 treffer 0
+  A(0,1) Z=56 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 25782 treffer 0
+  A(0,1) Z=56 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 25781 treffer 0
+  A(0,1) Z=56 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 22827 treffer 0
+  A(0,1) Z=57 B(3,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 585976 treffer 0
+  A(0,1) Z=57 B(4,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 586605 treffer 0
+  A(0,1) Z=58 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 14260 treffer 0
+  A(0,1) Z=58 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 28202 treffer 0
+  A(0,1) Z=58 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 28212 treffer 0
+  A(0,1) Z=58 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 14238 treffer 0
+  A(0,1) Z=59 B(2,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 564253 treffer 0
+  A(0,1) Z=59 B(5,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 564528 treffer 0
+  A(0,1) Z=70 B(0,4) Kanten 372 erste-Kante-Vertreter 0 Knoten 1693051 treffer 0
+  A(0,1) Z=71 B(1,4) Kanten 274 erste-Kante-Vertreter 0 Knoten 630647 treffer 0
+  A(0,1) Z=71 B(6,4) Kanten 274 erste-Kante-Vertreter 0 Knoten 629952 treffer 0
+  A(0,1) Z=72 B(0,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 981 treffer 0
+  A(0,1) Z=72 B(1,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 29546 treffer 0
+  A(0,1) Z=72 B(6,4) Kanten 216 erste-Kante-Vertreter 0 Knoten 29531 treffer 0
+  A(0,1) Z=344 B(0,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 5634217 treffer 0
+  A(0,1) Z=344 B(2,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 5528154 treffer 0
+  A(0,1) Z=344 B(5,2) Kanten 336 erste-Kante-Vertreter 1 Knoten 5559120 treffer 0
+  A(1,3) Z=56 B(0,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 15981 treffer 0
+  A(1,3) Z=56 B(3,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 86494 treffer 0
+  A(1,3) Z=56 B(4,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 86494 treffer 0
+  A(1,3) Z=57 B(3,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 223584 treffer 0
+  A(1,3) Z=57 B(4,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 223795 treffer 0
+  A(1,3) Z=58 B(0,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 11449 treffer 0
+  A(1,3) Z=58 B(3,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 95054 treffer 0
+  A(1,3) Z=58 B(4,1) Kanten 216 erste-Kante-Vertreter 0 Knoten 94963 treffer 0
+  A(1,3) Z=59 B(0,1) Kanten 274 erste-Kante-Vertreter 0 Knoten 243617 treffer 0
+  A(1,3) Z=59 B(3,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 165407 treffer 0
+  A(1,3) Z=59 B(4,1) Kanten 225 erste-Kante-Vertreter 0 Knoten 165618 treffer 0
+  A(1,3) Z=70 B(2,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 1131450 treffer 0
+  A(1,3) Z=70 B(3,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 2589 treffer 0
+  A(1,3) Z=70 B(4,5) Kanten 176 erste-Kante-Vertreter 0 Knoten 2589 treffer 0
+  A(1,3) Z=70 B(5,5) Kanten 274 erste-Kante-Vertreter 0 Knoten 1131083 treffer 0
+  A(1,3) Z=71 B(2,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 153307 treffer 0
+  A(1,3) Z=71 B(3,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 214545 treffer 0
+  A(1,3) Z=71 B(4,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 214555 treffer 0
+  A(1,3) Z=71 B(5,5) Kanten 225 erste-Kante-Vertreter 0 Knoten 153360 treffer 0
+  A(1,3) Z=72 B(2,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 62813 treffer 0
+  A(1,3) Z=72 B(3,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 86533 treffer 0
+  A(1,3) Z=72 B(4,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 86513 treffer 0
+  A(1,3) Z=72 B(5,5) Kanten 216 erste-Kante-Vertreter 0 Knoten 62812 treffer 0
+  A(1,3) Z=73 B(2,5) Kanten 196 erste-Kante-Vertreter 0 Knoten 13325 treffer 0
+  A(1,3) Z=73 B(3,5) Kanten 245 erste-Kante-Vertreter 0 Knoten 552421 treffer 0
+  A(1,3) Z=73 B(4,5) Kanten 245 erste-Kante-Vertreter 0 Knoten 551604 treffer 0
+  A(1,3) Z=73 B(5,5) Kanten 196 erste-Kante-Vertreter 0 Knoten 13327 treffer 0
+  A(1,3) Z=344 B(1,6) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,3) Z=344 B(3,6) Kanten 336 erste-Kante-Vertreter 1 Knoten 6287090 treffer 0
+  A(1,3) Z=344 B(4,6) Kanten 336 erste-Kante-Vertreter 1 Knoten 6255239 treffer 0
+  A(1,3) Z=344 B(6,6) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,4) Z=56 B(1,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 82651 treffer 0
+  A(1,4) Z=56 B(3,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 85578 treffer 0
+  A(1,4) Z=56 B(4,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 85608 treffer 0
+  A(1,4) Z=56 B(6,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 82660 treffer 0
+  A(1,4) Z=57 B(1,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 205823 treffer 0
+  A(1,4) Z=57 B(3,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 193053 treffer 0
+  A(1,4) Z=57 B(4,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 192969 treffer 0
+  A(1,4) Z=57 B(6,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 205899 treffer 0
+  A(1,4) Z=58 B(1,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 87934 treffer 0
+  A(1,4) Z=58 B(3,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 86976 treffer 0
+  A(1,4) Z=58 B(4,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 87002 treffer 0
+  A(1,4) Z=58 B(6,6) Kanten 216 erste-Kante-Vertreter 0 Knoten 87874 treffer 0
+  A(1,4) Z=59 B(1,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 230022 treffer 0
+  A(1,4) Z=59 B(3,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 204924 treffer 0
+  A(1,4) Z=59 B(4,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 205052 treffer 0
+  A(1,4) Z=59 B(6,6) Kanten 225 erste-Kante-Vertreter 0 Knoten 229670 treffer 0
+  A(1,4) Z=70 B(2,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 1127042 treffer 0
+  A(1,4) Z=70 B(5,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 1131736 treffer 0
+  A(1,4) Z=71 B(0,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 244218 treffer 0
+  A(1,4) Z=71 B(2,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 1757 treffer 0
+  A(1,4) Z=71 B(5,2) Kanten 176 erste-Kante-Vertreter 0 Knoten 1757 treffer 0
+  A(1,4) Z=72 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 24390 treffer 0
+  A(1,4) Z=72 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 60420 treffer 0
+  A(1,4) Z=72 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 60378 treffer 0
+  A(1,4) Z=73 B(2,2) Kanten 245 erste-Kante-Vertreter 0 Knoten 470046 treffer 0
+  A(1,4) Z=73 B(5,2) Kanten 245 erste-Kante-Vertreter 0 Knoten 461278 treffer 0
+  A(1,4) Z=344 B(0,1) Kanten 336 erste-Kante-Vertreter 1 Knoten 5036027 treffer 0
+  A(1,4) Z=344 B(3,1) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,4) Z=344 B(4,1) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,6) Z=56 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 19258 treffer 0
+  A(1,6) Z=56 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 86458 treffer 0
+  A(1,6) Z=56 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 86489 treffer 0
+  A(1,6) Z=57 B(0,2) Kanten 274 erste-Kante-Vertreter 0 Knoten 253584 treffer 0
+  A(1,6) Z=57 B(2,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 170936 treffer 0
+  A(1,6) Z=57 B(5,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 170569 treffer 0
+  A(1,6) Z=58 B(0,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 21175 treffer 0
+  A(1,6) Z=58 B(2,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 90405 treffer 0
+  A(1,6) Z=58 B(5,2) Kanten 216 erste-Kante-Vertreter 0 Knoten 90445 treffer 0
+  A(1,6) Z=59 B(2,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 221731 treffer 0
+  A(1,6) Z=59 B(5,2) Kanten 225 erste-Kante-Vertreter 0 Knoten 221734 treffer 0
+  A(1,6) Z=70 B(1,3) Kanten 176 erste-Kante-Vertreter 0 Knoten 2997 treffer 0
+  A(1,6) Z=70 B(2,3) Kanten 274 erste-Kante-Vertreter 0 Knoten 1159351 treffer 0
+  A(1,6) Z=70 B(5,3) Kanten 274 erste-Kante-Vertreter 0 Knoten 1156566 treffer 0
+  A(1,6) Z=70 B(6,3) Kanten 176 erste-Kante-Vertreter 0 Knoten 3005 treffer 0
+  A(1,6) Z=71 B(1,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 205101 treffer 0
+  A(1,6) Z=71 B(2,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 144740 treffer 0
+  A(1,6) Z=71 B(5,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 144883 treffer 0
+  A(1,6) Z=71 B(6,3) Kanten 225 erste-Kante-Vertreter 0 Knoten 204790 treffer 0
+  A(1,6) Z=72 B(1,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 87116 treffer 0
+  A(1,6) Z=72 B(2,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 57637 treffer 0
+  A(1,6) Z=72 B(5,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 57660 treffer 0
+  A(1,6) Z=72 B(6,3) Kanten 216 erste-Kante-Vertreter 0 Knoten 87103 treffer 0
+  A(1,6) Z=73 B(1,3) Kanten 245 erste-Kante-Vertreter 0 Knoten 573648 treffer 0
+  A(1,6) Z=73 B(2,3) Kanten 196 erste-Kante-Vertreter 0 Knoten 11957 treffer 0
+  A(1,6) Z=73 B(5,3) Kanten 196 erste-Kante-Vertreter 0 Knoten 11949 treffer 0
+  A(1,6) Z=73 B(6,3) Kanten 245 erste-Kante-Vertreter 0 Knoten 574252 treffer 0
+  A(1,6) Z=344 B(2,5) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+  A(1,6) Z=344 B(3,5) Kanten 336 erste-Kante-Vertreter 1 Knoten 6048852 treffer 0
+  A(1,6) Z=344 B(4,5) Kanten 336 erste-Kante-Vertreter 1 Knoten 5975676 treffer 0
+  A(1,6) Z=344 B(5,5) Kanten 42 erste-Kante-Vertreter 1 Knoten 1 treffer 0
+H2/H2 p=7 Ziel 29 (normiert): A-Typen 4, Z-Klassen 9, Einstellungen 126, DD-Baeume 112, Knoten 69519096, max Kanten 372, CAP 0, Treffer 0
+== python3 -I algebra.py
+== A-1.2 Segre homogen, Zufallsboegen (Punkt- und Tangentenvertreter zufaellig)
+q=25: Dreiecke 40, Identitaet T_P(Q)T_Q(R)T_R(P)=(-1)^(t+1)T_P(R)T_Q(P)T_R(Q) gilt 40, verletzt 0; Negativkontrolle (Sekante statt Tangente) erkannt 40/40
+q=49: Dreiecke 15, Identitaet T_P(Q)T_Q(R)T_R(P)=(-1)^(t+1)T_P(R)T_Q(P)T_R(Q) gilt 15, verletzt 0; Negativkontrolle (Sekante statt Tangente) erkannt 15/15
+== A-1.2 Kongruenz (S) an linearer Kegelschnittfamilie (Positivkontrolle)
+p=5 h=0 |M|=20 t=6: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+p=5 h=1 |M|=19 t=7: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+p=5 h=2 |M|=18 t=8: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+p=7 h=0 |M|=42 t=8: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+p=7 h=1 |M|=41 t=9: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+p=7 h=2 |M|=40 t=10: (S) mit Restquotient vom Grad h in 20/20 Paaren, davon linke Seite identisch 0: 20
+== A-1.2 Gegenbeispiel P-Q = (al^p-al)(U^pV-UV^p), P=Q auf F_p^2
+p=5: alle al ausserhalb F_p: 20, Abweichungen 0
+p=7: alle al ausserhalb F_p: 42, Abweichungen 0
+p=11: alle al ausserhalb F_p: 110, Abweichungen 0
+== A-2.1 Matrix (D) per Schnittpunkt (Brute Force)
+p=5: {'n': 20, 'formula': 20, 'tr0': True, 'det': True, 'sq': True, 'distinct': True, 'klasse': True, 'diffs': True, 'richtung': True, 'baer': 6, 'paare': 3, 'fix': 0}
+p=7: {'n': 42, 'formula': 42, 'tr0': True, 'det': True, 'sq': True, 'distinct': True, 'klasse': True, 'diffs': True, 'richtung': True, 'baer': 8, 'paare': 4, 'fix': 0}
+p=11: {'n': 110, 'formula': 110, 'tr0': True, 'det': True, 'sq': True, 'distinct': True, 'klasse': True, 'diffs': True, 'richtung': True, 'baer': 12, 'paare': 6, 'fix': 0}
+== A-3.3 Produktparitaet
+p=5: {'q': 25, 'idx': 22, 'inj': True, 'qinj': True, 'H': True, 'G': True, 'fehlend': (2, 2, 2), 'paarungen_ok': 0, 'prod_alle': (4, 0)}
+p=7: {'q': 49, 'idx': 46, 'inj': True, 'qinj': True, 'H': True, 'G': True, 'fehlend': (2, 2, 2), 'paarungen_ok': 0, 'prod_alle': (6, 0)}
+== B-1.2 Normalformen an der Hall-Spreizung (zufaellige Achsen und Basen) [G0, G1, G1 reziprok, G2]
+p=5: [(True, True, True, True), (True, True, True, True), (True, True, True, True)]
+p=7: [(True, True, True, True), (True, True, True, True), (True, True, True, True)]
+== B-1.4 Determinantenstufen (C2): max. Urbilder je Nichtnullstufe, affin / homogen
+p=5: Koerper 10, affin max 6, homogen max 6 (Schranke p+1=6)
+p=7: Koerper 21, affin max 8, homogen max 8 (Schranke p+1=8)
+== B-1.5 Gegenbeispiel G2/G2 [(|D|, Struktur ok, alle Dreier DD-negativ) je lambda]
+p=5: [(20, True, True), (20, True, True), (20, True, True), (20, True, True)]
+p=7: [(42, True, True), (42, True, True), (42, True, True), (42, True, True), (42, True, True), (42, True, True)]
+== B-1.5 Gegenbeispiel G1/G1 [(#A, #D, Vielfachheiten, Differenzen ok, DD-negative Dreier, Dreier, Regulus/Gegenregulus ok)]
+p=5: [(19, 15, [(1, 14), (5, 1)], True, 40, 455, True), (19, 15, [(1, 14), (5, 1)], True, 40, 455, True), (19, 15, [(1, 14), (5, 1)], True, 40, 455, True), (19, 15, [(1, 14), (5, 1)], True, 40, 455, True), (19, 15, [(1, 14), (5, 1)], True, 40, 455, True), (19, 15, [(1, 14), (5, 1)], True, 40, 455, True)]
+p=7: [(41, 35, [(1, 34), (7, 1)], True, 224, 6545, True), (41, 35, [(1, 34), (7, 1)], True, 224, 6545, True), (41, 35, [(1, 34), (7, 1)], True, 224, 6545, True), (41, 35, [(1, 34), (7, 1)], True, 224, 6545, True)]
+== Tabellen
+A-2.3 5 0 RR True R+H(Achsen regulaer) True HH False
+A-2.3 5 1 RR True R+H(Achsen regulaer) True HH False
+A-2.3 5 2 RR True R+H(Achsen regulaer) False HH False
+A-2.3 7 0 RR True R+H(Achsen regulaer) True HH True
+A-2.3 7 1 RR True R+H(Achsen regulaer) True HH True
+A-2.3 7 2 RR True R+H(Achsen regulaer) True HH True
+A-2.3 11 0 RR True R+H(Achsen regulaer) True HH True
+A-2.3 11 1 RR True R+H(Achsen regulaer) True HH True
+A-2.3 11 2 RR True R+H(Achsen regulaer) True HH True
+A-2.3 13 0 RR True R+H(Achsen regulaer) True HH True
+A-2.3 13 1 RR True R+H(Achsen regulaer) True HH True
+A-2.3 13 2 RR True R+H(Achsen regulaer) True HH True
+B-2.1 5 0 {'R/R': (20, 12, True), 'R/H0': (14, 12, True), 'R/H1': (15, 18.0, False), 'R/H2': (16, 6, True), 'H0/H0': (8, 12, False), 'H0/H1': (9, 18.0, False), 'H0/H2': (10, 6, True), 'H1/H2': (11, 6, True)}
+B-2.1 5 1 {'R/R': (19, 12, True), 'R/H0': (13, 12, True), 'R/H1': (14, 18.0, False), 'R/H2': (15, 6, True), 'H0/H0': (7, 12, False), 'H0/H1': (8, 18.0, False), 'H0/H2': (9, 6, True), 'H1/H2': (10, 6, True)}
+B-2.1 7 0 {'R/R': (42, 16, True), 'R/H0': (34, 16, True), 'R/H1': (35, 32.0, True), 'R/H2': (36, 8, True), 'H0/H0': (26, 16, True), 'H0/H1': (27, 32.0, False), 'H0/H2': (28, 8, True), 'H1/H2': (29, 8, True)}
+B-2.1 7 1 {'R/R': (41, 16, True), 'R/H0': (33, 16, True), 'R/H1': (34, 32.0, True), 'R/H2': (35, 8, True), 'H0/H0': (25, 16, True), 'H0/H1': (26, 32.0, False), 'H0/H2': (27, 8, True), 'H1/H2': (28, 8, True)}
+B-2.1 11 0 {'R/R': (110, 24, True), 'R/H0': (98, 24, True), 'R/H1': (99, 72.0, True), 'R/H2': (100, 12, True), 'H0/H0': (86, 24, True), 'H0/H1': (87, 72.0, True), 'H0/H2': (88, 12, True), 'H1/H2': (89, 12, True)}
+B-2.1 11 1 {'R/R': (109, 24, True), 'R/H0': (97, 24, True), 'R/H1': (98, 72.0, True), 'R/H2': (99, 12, True), 'H0/H0': (85, 24, True), 'H0/H1': (86, 72.0, True), 'H0/H2': (87, 12, True), 'H1/H2': (88, 12, True)}
+B-2.1 13 0 {'R/R': (156, 28, True), 'R/H0': (142, 28, True), 'R/H1': (143, 98.0, True), 'R/H2': (144, 14, True), 'H0/H0': (128, 28, True), 'H0/H1': (129, 98.0, True), 'H0/H2': (130, 14, True), 'H1/H2': (131, 14, True)}
+B-2.1 13 1 {'R/R': (155, 28, True), 'R/H0': (141, 28, True), 'R/H1': (142, 98.0, True), 'R/H2': (143, 14, True), 'H0/H0': (127, 28, True), 'H0/H1': (128, 98.0, True), 'H0/H2': (129, 14, True), 'H1/H2': (130, 14, True)}
+== python3 -I shortcode.py
+{'p': 5, 'laenge': 11, 'mds': '462/462', 'identifikation': True, 'familien': {'t1t2': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't1t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't2t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}}}
+p=5: Positivkontrolle Rang-1-Test (synthetische Rang-1-Familie, Treffer > 0): 1
+p=5: echter additiver MDS-Code der Laenge 11, Hall-H und Rang 2 in allen drei Familien: True
+{'p': 7, 'laenge': 13, 'mds': '1287/1287', 'identifikation': True, 'familien': {'t1t2': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't1t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't2t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}}}
+p=7: Positivkontrolle Rang-1-Test (synthetische Rang-1-Familie, Treffer > 0): 1
+p=7: echter additiver MDS-Code der Laenge 13, Hall-H und Rang 2 in allen drei Familien: True
+{'p': 11, 'laenge': 17, 'mds': '6188/6188', 'identifikation': True, 'familien': {'t1t2': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't1t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}, 't2t3': {'hallH': True, 'rangA': 2, 'rangB': 2, 'rang1_beta0': 0, 'rang1_beta1': 0}}}
+p=11: Positivkontrolle Rang-1-Test (synthetische Rang-1-Familie, Treffer > 0): 1
+p=11: echter additiver MDS-Code der Laenge 17, Hall-H und Rang 2 in allen drei Familien: True
