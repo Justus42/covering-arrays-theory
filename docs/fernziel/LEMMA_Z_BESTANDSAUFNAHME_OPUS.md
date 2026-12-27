@@ -2,7 +2,7 @@ Außerhalb der Stufen. Entscheidungsdokument, kein Status. Eine einzige eigene R
 
 # Lemma Z (R3, t = q): Bestandsaufnahme und Empfehlung
 
-27.12.2026 · Opus (Claude Code) · Lesestand `main @ 2356f14` (nach Nachtrag 304, Nr. 414) · Auftrag: belastbare Karte des Beweisbaums und Empfehlung für den nächsten Angriff. Keine Skripte. `RUN_LOG`, `THEOREMS`, `STATUS` nicht angefasst.
+27.12.2026 · Opus (Claude Code) · Lesestand `main @ 2356f14` (nach Nachtrag 304, Nr. 414) · Auftrag: belastbare Karte des Beweisbaums und Empfehlung für den nächsten Angriff. Keine Skripte. `RUN_LOG`, `THEOREMS`, `STATUS` nicht angefasst. Zusatz vom selben Tag (Stufe-Ä-Glieder, relative Fassung von `(Lin′_q)`): §8, Angriffspunkt 2 neu.
 
 Gelesen: [THEOREMS](../THEOREMS.md) Nr. 283–316, 365–414; [Abnahme 2](R3_TQ_ABNAHME_2_CLAUDE.md) Nachträge 220–304, soweit Lemma Z; [Korollar 1b](LEMMA_Z_LS_NEON.md) §2 vollständig; [Gegenlese 1b](GEGENLESE_259_260_OPUS.md) A1–A4; [Konfliktpaare](R3_TQ_KONFLIKTPAARE_PHANTOM_DOT.md) §1 mit [Gegenlese K2](R3_TQ_GEGENLESE_266_297_GEMINI.md); Köpfe von [GROSS_OPUS](LEMMA_Z_GROSS_OPUS.md), [GROSS_PHANTOME](LEMMA_Z_GROSS_PHANTOME.md), [ST1Q_KLEIN](LEMMA_Z_ST1Q_KLEIN_OPUS.md), [Schichtstabilität](R3_TQ_SCHICHTSTABILITAET_ASTRA.md), [Glied Astra](LEMMA_Z_GLIED_ASTRA.md); [ANSAETZE](../ANSAETZE.md) Zeilen TQ-*.
 
@@ -14,7 +14,8 @@ Gelesen: [THEOREMS](../THEOREMS.md) Nr. 283–316, 365–414; [Abnahme 2](R3_TQ_
 2. **Die Reduktion Nr. 283 → 285 (Dot, B) ist mindestens so gut wie Korollar 1b, und sie ist älter.** Sie braucht ein einziges Ankerpaar und keine Geradeneinfachheit. Sie verlangt `M_λ < q·c_λ/(8C)` auf `Q/(8q³) ≤ c_λ ≤ 4CQ/q`. Schon die gemittelte Fassung genügt (§6.3). Ich empfehle, den Baum auf diese Route umzustellen (Route A in §3).
 3. **Offen ist damit genau eine Schichtaussage im Fenster `c_T ∈ [Θ(Q/q³), Θ(Q/q)]`**, also im „großen Überschuss“. Sie zerfällt in (H1) Korang-3-Lifts, (H2) Korang-4-Lifts und (H3) Schichten ohne Liftstruktur. Kleiner Überschuss in Lift-Koordinaten (`δ′ = 1, 2`, `δ = 1`) liegt **im** Fenster; Nr. 414 und die Phantomfrage dort bleiben relevant.
 4. **Alle bekannten Mechanismen für großes `M/c_T` brauchen einen echten Teilkörper.** Dazu gehören die Baer-Familie, das Baer-Phantom `q = 81` und die MRD-Phantome `(Ph_{s,h})`. Bei Primzahlen gibt es keinen bekannten Mechanismus mit wachsendem `M/c_T`. Korollar 1b und Route A gelten punktweise in `q`, also folgt Lemma Z für Primzahlen aus der Schichtaussage für Primzahlen allein.
-5. **Route B ((St) + (FC₀)) parken.** (FC₀) ist nach Satz M (Nr. 375) die Ausschlussfrage selbst. Lokale Zählungen sind erschöpft, ebenso das 2×2-SDP (Nr. 387) und das 3-Punkt-SDP (Nachtrag 231). Hüllenmengen haben maximalen Überdeckungsverlust (Nr. 390). Über `L(S)` ist dort nichts zu gewinnen.
+5. **Die relative Fassung von `(Lin′_q)[c]` hängt nicht mehr am klassischen Problem (§8.1).** Sie verlangt die Aussage nur für gute Scheiben reiner Phantome. Dann bricht die Kette zur Linearität perfekter Codes: Kein bekannter Weg macht aus einem nichtlinearen langen Code ein Phantom. Die relative Fassung ist gleichwertig zu `(F_q)` selbst und bei `q = 11, 13` in gefesselten Fassungen rechnerisch angreifbar. Sie ist jetzt Angriffspunkt 2. Hält §6.2, ist sie für Lemma Z eine Versicherung und kein Pflichtglied.
+6. **Route B ((St) + (FC₀)) parken.** (FC₀) ist nach Satz M (Nr. 375) die Ausschlussfrage selbst. Lokale Zählungen sind erschöpft, ebenso das 2×2-SDP (Nr. 387) und das 3-Punkt-SDP (Nachtrag 231). Hüllenmengen haben maximalen Überdeckungsverlust (Nr. 390). Über `L(S)` ist dort nichts zu gewinnen.
 
 ---
 
@@ -43,7 +44,28 @@ Gelesen: [THEOREMS](../THEOREMS.md) Nr. 283–316, 365–414; [Abnahme 2](R3_TQ_
 
 **Teilerfolg.** (a) vollständig für Primzahlen. Das schließt (H1) für Primzahlen und macht das Teilkörper-Kriterium zum Satz: Bei Korang 3 entsteht großes `M/c_T` nur über einem echten Teilkörper. Zweiter Teilerfolg: (b) bei `δ = 1` für alle Primzahlen (`(PH₄)_p`).
 
-### 1.3 Angriffspunkt 2 (neue Ideen; schwer): Struktursatz für (H3) über Primzahlen
+**Gegenprobe (High-risk; in der ersten Fassung eigener Punkt 3).** Die Teilkörper-Phantomfrage `(Ph_{s,h})` aus Nachtrag 286 §7 bleibt als Kontrollfrage zu Punkt 1 bestehen. Gemeint ist: reine Phantome von MRD-Codes in `M_h(F_s)` für festes `s` und unendlich viele `h`, mit `M ≥ (q−1)/(s−1)·c_T`. Gibt es sie, ist (St\*) für unendlich viele Primzahlpotenzen falsch, und die Schichtroute bleibt auf Primzahlen beschränkt. Ein erster Teilerfolg wäre, `(Ph_{3,3})` zu entscheiden; das volle Modell blieb nach 1500 s offen. Werkzeuge kommen aus der Rangmetrik: Gabidulin-Codes, Rangverteilung, Delsarte-Dualität.
+
+### 1.3 Angriffspunkt 2 (neue Ideen; Versicherung): relative Fassung von `(Lin′_q)`
+
+Herleitung und Fassungen stehen in §8.1. Dort steht auch, warum diese Fassung nicht mehr nachweislich klassisch schwer ist.
+
+**Zielaussage.** Für Primzahlen `q` und `1 ≤ c ≤ q − 6` (mit `c + ⌊log₂ c⌋ ≤ q − 2`) gilt (Lin′_rel,1)[c]: In jedem reinen Phantom `S′` in `q − c + 1` Spalten, das aus einer fernen Schicht entsteht, gibt es Achsen `s, i, j, k`, so dass die Codes `S′ ∩ {x_s = 0, x_i = a}` GA sind und je ein Zeuge auf `j` und `k` PF über `i` ist. Mit Satz 4′ und Satz F folgt (F_q)[c].
+
+Erster Schritt ist Dots Fassung (Dot_rel): eine gemeinsame Gruppenkarte aller Fasern an einer gezielt gewählten Achse `s`, nämlich der Sonderachse einer nicht-GA Scheibe. Dazu kommt das Lemma „gemeinsame Karte ⇒ Parallelität“ für gute Scheiben eines Phantoms.
+
+**Warum hier.**
+- **Keine Literaturwand mehr.** Die absolute Fassung ist mindestens so stark wie die Linearität perfekter Codes. Die relative darf die gemeinsame Struktur der Scheiben benutzen: gemeinsame Fasern der Länge `n − 2 ≥ 5`, Nichtverklebbarkeit (Satz 3a), Vererbung am Defekt (Satz F) und Ferne von jedem exakten OA (Satz S′). Keine bekannte Reduktion führt von ihr auf ein Literaturproblem zurück.
+- **Nur ein Fall bleibt.** Satz P lässt nur eine gute Scheibe offen, die weder GA noch PF ist. Über Primkörpern ist kein solcher Code bekannt.
+- **Übertragbar ins Fenster.** Dieselbe Phantomtechnik ist die offene Hälfte von (H2) bei `δ = 1`: Lemma 8 macht daraus eine reine Phantomfrage. Ein Argument „Phantom mit gemeinsamer Struktur ist unmöglich“ hilft also auch dort, wo Lemma Z es braucht.
+- **Versicherung.** Hält §6.2, ist der kleine Überschuss für Lemma Z entbehrlich, und dieser Punkt ist nur eine Absicherung. Fällt §6.2, wird er Pflicht. Priorität deshalb nach Punkt 1.
+
+**Teilerfolg.**
+- Das Lemma „gemeinsame Karte an `s` ⇒ PF_s“ für gute Scheiben eines Phantoms (`n ≥ 7`). Es führt (Lin′_rel) auf (Dot_rel) zurück.
+- Oder (Lin′_rel) für `c < (q−1)/2`, wo PF = GA ist: Die guten Scheiben langer Phantome sind linear.
+- Oder rechnerisch einer der Fälle aus §8.1 (c): das Fenster um den GDR-Code bei `q = 11`, `n = 6` (Dots Punkt 2), oder die gefesselte 6-Spalten-Fassung bei `q = 11`, `c = 5`.
+
+### 1.4 Angriffspunkt 3 (neue Ideen; schwer, High-risk im Ausgang): Struktursatz für (H3) über Primzahlen
 
 **Zielaussage (Strukturlemma).** Für Primzahlen `q` und jede geradeneinfache blockierende Schicht `T` im Fenster aus §1.1 mit `τ(T) ≥ θqc_T` gibt es einen Teil `T′ ⊆ T` mit diesen Eigenschaften:
 - `T′` trägt einen festen Anteil der Konfliktpaare;
@@ -72,29 +94,9 @@ Astras Schichtstabilität (Nr. 299, B) ist der passende Rahmen. Sie gibt `τ = o
 
 Gleichwertig nützlich: ein Gegenbeispiel ohne Liftstruktur mit `M/c_T → ∞` bei Primzahlen. Damit wäre die Route über Schichten für Primzahlen beendet.
 
-### 1.4 Angriffspunkt 3 (High-risk): Teilkörper-Phantome entscheiden, dann Lemma Z bei `q = s^h` direkt testen
-
-**Zielaussage.** Für ein festes `s ∈ {3, 4, 5, 7}` gilt eines von beiden:
-- (i) Für unendlich viele `h` gibt es ein reines Phantom eines MRD-Codes in `M_h(F_s)` (`(Ph_{s,h})`, Nachtrag 286 §7). Das ergibt Schichten mit `M(T) ≥ (q−1)/(s−1)·c_T = Θ(q)·c_T` bei `q = s^h`.
-- (ii) Für alle `h ≥ h₀` gibt es keines.
-
-Bei (i) folgt der zweite Schritt: aus diesen Schichten ein Fensterarray bei `q = s^h` bauen, also Lemma Z selbst dort angreifen.
-
-**Warum High-risk.**
-- (i) widerlegt `(St_{1/q})` und (St\*) asymptotisch für unendlich viele Primzahlpotenzen. Die Schichtroute bliebe dann nur für Primzahlen (oder Teilkörper-arme `q`) übrig.
-- Eine Gegenrichtung zu Lemma Z ist unwahrscheinlich. Bekannte kleinste Arrays haben `d/Q = 2; 4,5; 9` bei `q = 3, 4, 5`, wachsend.
-- Gelänge sie, wäre der R3-Strang erledigt, und die Frage wäre eine ganz andere.
-- (ii) schließt dagegen (H1) und den Korang-`(h+1)`-Teil von (H2) auch für Primzahlpotenzen.
-
-Die Werkzeuge kommen aus der Rangmetrik: Gabidulin-Codes, Rangverteilung (schon erzwungen und ganzzahlig, §7 in Nachtrag 286), Delsarte-Dualität. Das ist eine Gemeinschaft, die bisher nicht beteiligt war.
-
-**Teilerfolg.**
-- `(Ph_{3,3})` entschieden: Das volle Modell blieb nach 1500 s offen; nötig sind ein Zertifikat oder ein Zeuge.
-- Oder ein Rangmetrik-Satz, der `(Ph_{s,h})` für `h ≥ h₀(s)` ausschließt.
-
 ### 1.5 Nicht mehr verfolgen (für Lemma Z)
 
-- Kleiner Überschuss `c_T ≤ q − 3`: Satz S′/N′ verfeinern, `(F_q)`, `(Lin′_q)`, `(Koh′_q)`, Phantome in 4 und 5 Spalten (TQ-ST1Q-*). Grund: §6.2.
+- Kleiner Überschuss `c_T ≤ q − 3` als **Pflichtglied**: Satz S′/N′ verfeinern, `(F_q)`, die **absolute** Fassung von `(Lin′_q)`, `(Koh′_q)`, freie Phantomsuchen in 4 und 5 Spalten (TQ-ST1Q-*). Grund: §6.2. Ausnahme: die relative Fassung als Versicherung (Punkt 2).
 - (FC₀)/(KD)/(LV)_W und Route B insgesamt. Grund: §5, Zeilen 8–10.
 - Weitere lokale Bilanzen, 2×2- und 3-Punkt-SDP. Grund: Nr. 314, 387, Nachträge 231, 243, 258.
 
@@ -283,8 +285,8 @@ Skala:
 | 8 | (FC₀) / (KD) | Ä | Satz M (Nr. 375): für ein festes Array gleichwertig zur Ausschlussfrage; Zählungen, Bilanzen, 2×2- und 3-Punkt-SDP ausgeschöpft |
 | 9 | (LV)_W | Ä | auf der Hüllenklasse gleichwertig zu Lemma Z (Nr. 390 Satz B); Hüllenmengen sättigen `L` |
 | 10 | Z-T (Stabilitätssatz lateinischer Hyperwürfel) | Ä (Teilklasse) | Lemma Z auf der Hüllenklasse; bewiesen periodisch-linear bis Rang 7, rangunabhängig offen |
-| 11 | `(F_q)` / `(Lin′_q)[c]`, `q` prim | Ä, aber entbehrlich | für festes `c` und große Primzahlen gleichwertig zur Gruppenaffinität langer exakter OAs, mindestens so stark wie die Linearität perfekter `(q+1, q^{q−1}, 3)_q`-Codes (Nr. 406) |
-| 12 | `(Koh′_q)`, `q = p²` | S, entbehrlich | ohne Werkzeug; §6.2 macht sie unnötig |
+| 11 | `(F_q)` / `(Lin′_q)[c]`, `q` prim | absolut Ä, relativ S; entbehrlich | absolut: für festes `c` und große Primzahlen gleichwertig zur Gruppenaffinität langer exakter OAs, mindestens so stark wie die Linearität perfekter `(q+1, q^{q−1}, 3)_q`-Codes (Nr. 406; Offenheit nur von GDR behauptet). Relativ (nur gute Scheiben eines Phantoms): gleichwertig zu `(F_q)[c]`, keine Reduktion auf ein Literaturproblem bekannt (§8.1) |
+| 12 | `(Koh′_q)`, `q = p²` | S, entbehrlich | schon relativ formuliert; ohne Werkzeug; `(U_q)` falsch; §6.2 macht sie unnötig (§8.2) |
 | 13 | Nicht geradeneinfache Arrays | M bis S | Route A deckt sie ab, sobald (St\*) für duplikatfreie Schichten mit Abstand-≤2-Konflikten gilt; Abstand-1-Paare sind in Schichten harmlos (Nr. 285 bucht sie mit) |
 
 ---
@@ -344,7 +346,7 @@ Vorteile gegenüber 1b:
 
 Nachteil: Die Konstante ist bei `C` nahe 2 schlechter. Durch den Sockel `C > 4` spielt das keine Rolle.
 
-**Was die Mittelung kauft.** Keine bekannte Familie verletzt die punktweise Fassung asymptotisch. Die Mittelung ist eine Reserve für den Fall, dass Angriffspunkt 3 eine Teilkörperfamilie mit `M/c_T = Θ(q)` liefert. Dann müsste man zeigen, dass ein Fensterarray keinen festen `c`-gewichteten Anteil seines Überschusses in solchen Schichten tragen kann. Das ist eine Kopplungsaussage zwischen Schichten (vgl. Nr. 370). Ein Werkzeug dafür gibt es noch nicht.
+**Was die Mittelung kauft.** Keine bekannte Familie verletzt die punktweise Fassung asymptotisch. Die Mittelung ist eine Reserve für den Fall, dass die Gegenprobe zu Angriffspunkt 1 (`(Ph_{s,h})`) eine Teilkörperfamilie mit `M/c_T = Θ(q)` liefert. Dann müsste man zeigen, dass ein Fensterarray keinen festen `c`-gewichteten Anteil seines Überschusses in solchen Schichten tragen kann. Das ist eine Kopplungsaussage zwischen Schichten (vgl. Nr. 370). Ein Werkzeug dafür gibt es noch nicht.
 
 ### 6.4 Spielraum 3: nur Primzahlen
 
@@ -398,4 +400,127 @@ Route A (Nr. 285) setzt keine Geradeneinfachheit voraus. Mit (St\*) für duplika
 - Die Stufen in §5 sind Einschätzungen.
 - §6.2 und §6.3 sind eigene, elementare Rechnungen. Sie bauen auf Nr. 285 §1 (B), Nr. 283 (B) und dem Beweis von Nr. 393 (B) auf. Belegart C; vor jeder Registeränderung braucht es eine Gegenlese aus anderer Modellfamilie.
 - Literaturhinweise in §1.2 (Blokhuis, Ball, Szőnyi, Voloch) sind Zeiger aus dem Repo (Nachtrag 286, [Dossier](DOSSIER_NETZE_PRIM_OPUS.md)), nicht neu geprüft.
-- Dasselbe gilt für Freiman/Balog–Szemerédi–Gowers in §1.3 und die Rangmetrik in §1.4: Sie sind als Werkzeugvorschlag gemeint, nicht als Beleg.
+- Dasselbe gilt für Freiman/Balog–Szemerédi–Gowers in §1.4 und die Rangmetrik in §1.2: Sie sind als Werkzeugvorschlag gemeint, nicht als Beleg.
+- §8 (Zusatz) enthält keine neue Rechnung. Der „Kollaps“ (relative Fassung ⟺ `(F_q)[c]`) ist rein logisch aus Satz P. Die Einschätzung „keine bekannte Reduktion“ ist ein Befund über das Repo und die zitierte Literatur, kein Beweis. Die Größen in §8.1 (c) und §8.2 (c) sind Abschätzungen, nicht gerechnet. Die Literaturfragen sind ungeprüft formuliert.
+
+---
+
+## 8. Zusatz: Glieder der Stufe Ä – relative Fassung, Beleglage, kleine Fälle
+
+Zusatzauftrag vom 27.12. Er betrifft alle Glieder, die §5 als **Ä** einstuft (Zeilen 8–11), dazu `(Koh′_q)` (Zeile 12, Stufe S). Je Glied: (a) welche Fassung der Beweis braucht, (b) worauf „offen“ beruht, (c) kleine Fälle. Ich rechne nichts; Größen sind Abschätzungen. Gelesen dafür: [LIN_STRICH](LEMMA_Z_LIN_STRICH_OPUS.md) §§0–7, [Gegenlese Dot](GEGENLESE_LIN_HALL_DOT.md) Teil A und Teil 2, Abnahme 2 Nachträge 273, 276, 277.
+
+### 8.1 `(Lin′_q)[c]`, `q` prim (Nr. 406, Nachträge 276/277)
+
+**(a) Welche Fassung braucht der Beweis?**
+
+Die Kette ist: ferne Schicht `T` mit `c_T = c` ⇒ reines Phantom `S′` in `n ≥ q − c + 1` Spalten (Nr. 287, Lemma E′, Nr. 305 Satz 2a) ⇒ nach Satz F eines in genau `n = q − c + 1 ≥ 7` Spalten ⇒ Widerspruch, falls die guten Scheiben passend strukturiert sind (Satz P, Satz 4′). Die Annahme wird nur auf gute Scheiben **dieses** Phantoms angewandt. Die relative Fassung lautet:
+
+> **(Lin′_rel)[c]** (`q` prim, `1 ≤ c ≤ q − 6`, `c + ⌊log₂ c⌋ ≤ q − 2`). Ist `S′ ⊆ [q]^{q−c+1} ∖ {0}` ein reines Phantom, das nach Satz 2a und Satz F aus einer fernen Schicht mit `c_T = c` entsteht, so ist jede gute Scheibe von `S′` über einer Achse PF.
+
+Schwächer, und für den Beweis genügend, ist die **Ein-Achsen-Fassung** (Satz 4′, in `B_{\{s\}}` nach Satz F):
+
+> **(Lin′_rel,1)[c]** In einem solchen `S′` gibt es paarweise verschiedene Achsen `s, i, j, k` mit diesen Eigenschaften: Die `q − 1` Codes `S′ ∩ {x_s = 0, x_i = a}` (`a ≠ 0`) sind GA, und je ein Code `S′ ∩ {x_s = 0, x_j = b}` bzw. `S′ ∩ {x_s = 0, x_k = b′}` ist PF über `i`.
+
+Das sind `q + 1` exakte OAs der Länge `q − c − 1`. Alle liegen in der einen Hyperebene `{x_s = 0}` durch den Defekt.
+
+Sie haben eine Struktur gemeinsam, die beliebige exakte OAs nicht haben:
+1. **Gemeinsame Fasern.** Zwei gute Scheiben auf Achsen `j ≠ k` schneiden sich in einem exakten OA der Länge `n − 2 ≥ 5`. Das ist der Hebel von Lemma K.
+2. **Nichtverklebbarkeit.** Die `q − 1` guten Scheiben einer Achse kleben nie zu einem exakten OA zusammen (Nr. 305 Satz 3a).
+3. **Vererbung am Defekt.** Die Verkürzungen auf `x_s = 0` sind wieder gute Scheiben eines reinen Phantoms (Satz F). Die Fessel wandert also mit, wenn man Spalten abbaut.
+4. **Zählung.** `T` ist weit von jedem exakten OA (Satz S′: `|C₀ ∖ T| > (q−4)(q+1)/2 − c`, mit Lemma A′ für die Schatten). Die Scheiben lassen sich also auch nicht näherungsweise zu einem exakten OA ergänzen.
+
+**Beobachtung (Kollaps).** (Lin′_rel)[c] ist gleichwertig zu (F_q)[c], also dazu, dass es keine ferne Schicht mit `c_T = c` gibt. In die eine Richtung folgt das aus Satz P. In die andere: Ohne ferne Schicht gibt es kein solches Phantom, und die Aussage gilt leer. Dasselbe gilt für (Lin′_rel,1). Die relative Fassung ist also kein Hilfssatz mehr, sondern das Ziel selbst, umformuliert in die Struktur, die ein Beweis benutzen darf. Das ist rein logisch und braucht keine Gegenlese über Satz P hinaus.
+
+**Ist sie noch nachweislich so schwer wie das offene Problem? Nein, die Äquivalenz fällt weg.**
+
+Die Härte der absoluten Fassung kommt aus ihrer Allgemeinheit. Jede 5-spaltige Verkürzung eines perfekten `(q+1, q^{q−1}, 3)_q`-Codes ist Verkürzung *irgendeines* exakten OA der Länge `q − c`, und (Lin′) gilt für alle diese OAs. Mit KKÖ III.6 folgt daraus die Linearität des perfekten Codes (Nachtrag 276; Dot hat das Argument nachvollzogen).
+
+Für die relative Fassung müsste man aus einem nichtlinearen langen Code ein reines Phantom bauen, das ihn als gute Scheibe trägt. Eine solche Konstruktion ist nicht bekannt, und drei Befunde sprechen gegen sie:
+- Satz 3a: die Scheiben einer Achse kleben nie;
+- Satz P: ein Phantom aus lauter GA- und PF-Scheiben ist unmöglich;
+- die SAT-Fenster (LIN_STRICH §4.3): Selbst um lineare Bezugs-OAs entsteht in den Fenstern kein Phantom.
+
+Umgekehrt widerlegt ein nichtlinearer perfekter Code nur die absolute Fassung. Damit gibt es keine bekannte Reduktion, in keine Richtung. Die richtige Stufe für (Lin′_rel) ist **S**: schwer, ohne bekanntes Äquivalent, Schwierigkeit gleich der von (F_q)[c]. Leichter ist sie damit nicht bewiesen, nur nicht mehr nachweislich klassisch.
+
+**Dots Vermutung** (Nachtrag 277, Teil 2, Punkt 1: eine gemeinsame Gruppenkarte aller Fasern an einer gezielt gewählten Achse genügt). Relativ formuliert:
+
+> **(Dot_rel)** Es gibt eine Achse `s`, über der die Fasern `S′ ∩ {x_s = v, x_j = b}` aller guten Scheiben in **einer** Umbenennung der Spalten `≠ s` GA sind (die Untergruppen dürfen von `(v, j, b)` abhängen).
+
+Einordnung:
+- **Zwischen den Fassungen.** (Dot_rel) liegt zwischen „alle Scheiben F_s“ (Korollar F2, ohne Kohärenz zu schwach) und „alle Scheiben PF_s“ (Satz 4′ reicht).
+- **Was fehlt.** Zu Satz 4′ fehlt nur die **Parallelität**, also gleiche Untergruppe je Scheibe über `x_s`. In Satz 4′ kommt sie aus den Zeugen (Schritt „Parallelität“: `K_a = K_{a′}`). Für (Dot_rel) müsste sie aus den gemeinsamen Fasern (1) folgen.
+- **Nächster Schritt.** Ein Lemma „gemeinsame Karte an `s` ⇒ PF_s für gute Scheiben eines Phantoms, `n ≥ 7`“. Es ist plausibel technisch und ein Teilerfolg für sich: Es würde (Lin′_rel) auf (Dot_rel) zurückführen.
+- **Gezielte Achse.** Sie ist im Beweis von Satz P schon vorgezeichnet: `s` als Sonderachse einer nicht-GA Scheibe.
+- **Prüfstein.** Dots Hinweis auf die Querfasern einer nicht-PF-Scheibe trifft genau den einzigen Fall, den Satz P offenlässt: eine gute Scheibe, die weder GA noch PF ist.
+
+**(b) Worauf stützt sich „offen“?**
+
+| Aussage | Stand | Quelle |
+|---|---|---|
+| (Lin′)[c] ⇒ Linearität perfekter `(q+1, q^{q−1}, 3)_q`-Codes (über KKÖ Thm III.6) | **geprüft**: Dot hat Thm III.6 im Volltext nachgeschlagen (Primalphabet, zwei orthogonale lateinische Hyperwürfel, `k ≥ 4`, lineare Würfelpaarungen) und die Anwendung nachvollzogen | Nachtrag 277; [Dot](GEGENLESE_LIN_HALL_DOT.md) Teil A |
+| Für `c < (q−1)/2`: PF ⟺ GA (Lemma R) | **geprüft** (Gegenlese Dot; Schärfe-Korrektur: erst ab `p ≥ 7` bzw. 11). Rédei bzw. Lovász–Schrijver nur zitiert, für `p = 11, 13` erschöpfend nachgerechnet | Nachtrag 276/277 |
+| (Lin_q) falsch für `p ≥ 11` (`C(a, θ)`) | **geprüft** (eigene Rechnung, Nr. 402) | Nachtrag 273 |
+| (Lin_q) wahr für `q = 5, 7` (vollständige Klassifikation) | **nur zitiert** (GDR nach Kokkala–Östergård, KKÖ) | Nachtrag 273 |
+| Linearität perfekter `(p+1, p^{p−1}, 3)_p`-Codes für Primzahlen `p ≥ 11` ist **offen** (Heden 2008 teilweise) | **nur behauptet** (GDR §2), im Repo nicht nachgelesen | GDR-PDF, Nachtrag 276 |
+| Die bekannten nichtlinearen Codes über Primkörpern sind genau die Orthomorphismen-Konstruktionen | **nur behauptet** (GDR §1–2, „nicht nachgelesen“) | LIN_STRICH §4.1 |
+| (Lin′_rel)[c] / (F_q)[c] offen | eigener Stand des Repos: kein Beweis, kein Gegenbeispiel; Fenster UNSAT, freie Suche in `[11]⁴` offen | LIN_STRICH §4.3 |
+
+Die Einstufung **Ä** der absoluten Fassung ruht also auf einer geprüften Implikation und einer **ungeprüften Offenheitsbehauptung**. Die relative Fassung hängt an keiner Literaturbehauptung.
+
+**Literaturfrage (ein Satz, für die Literaturwache):**
+
+> Ist für Primzahlen `p ≥ 11` bekannt (bewiesen, widerlegt oder ausdrücklich als offen ausgewiesen, jeweils mit Fundstelle), ob jeder Code mit Parametern `(N, p^{N−2}, 3)_p` und `(p+1)/2 < N ≤ p + 1` – insbesondere jeder perfekte `(p+1, p^{p−1}, 3)_p`-Code – nach spaltenweiser Symbolumbenennung linear ist, und gibt es über Primkörpern überhaupt einen nichtlinearen solchen Code mit `N ≥ 5`, der nicht von der Orthomorphismen-Form `{(z, x, z + Σx, θ(z) + Σβ_r x_r)}` ist?
+
+(Der zweite Halbsatz ist der Fall „weder GA noch PF“, also der einzige, der Satz P entgeht. Wenn nur ein Satz geht, ist er der wichtigere.)
+
+**(c) Kleine Fälle.**
+
+Es gibt eine Gegenläufigkeit. Kleines `c` heißt viele Spalten (`n = q − c + 1`), und genau dort ist die Rechnung unerreichbar. Erreichbar ist nur der Rand `c ≈ q − 6`, also `n = 7`, und die Grenzfälle `n = 6, 5` darunter, wo Satz P nicht mehr greift.
+
+Zum Maßstab: Die freie Suche nach reinen 1-Phantomen in `[11]⁴` (14 641 Zellen) blieb nach 40–60 min offen. Fensterproben in 5 Spalten mit Platte `{0, 1}` (`2·11⁴ ≈ 2,9·10⁴` freie Zellen) liefen 2–4 min, bei `q = 13` rund 7 min.
+
+| Fall | relevant für | Objekt | Größe (freie Zellen) | Einschätzung |
+|---|---|---|---|---|
+| `q = 11`, `c = 6`, `n = 6`: Fenster um den GDR-Code der Länge 6 (nicht GA, PF), Platte `{0,1}` quer bzw. längs zur Sonderachse | Dots Punkt 2 (Grenze `n = 6`); (F_11)[6] (Nr. 287 erlaubt `c ≤ 7`) | reines Phantom in `[11]⁶`, außerhalb der Platte = GDR6 | `2·11⁵ ≈ 3,2·10⁵`; `15·11⁴ ≈ 2,2·10⁵` Genau-eins-Bedingungen | entscheidbar, geschätzt Stunden (Faktor ~11 über §4.3) |
+| `q = 11`, `c = 5`, `n = 7`: (Lin′_rel,1) in `B_{\{s\}}`, 6 Spalten: Scheiben einer Achse `i` linear vorgegeben (GRS-Klassen der Länge 5, wenige), Hyperebene `x_i = 0` frei | erster Fall, in dem Satz P greift und GDR6-Scheiben möglich sind | Phantom in `[11]⁶` mit gefesselter Achse | `11⁵ ≈ 1,6·10⁵` je Vorgabe; Zahl der Vorgaben klein nach Synchronisation (Satz 4′), sonst groß | entscheidbar je Vorgabe (Stunden); vollständig nur mit Symmetriereduktion |
+| `q = 11`, `c = 5`, `n = 7`: Fenster um einen linearen Code der Länge 7 | Gegenstück zu §4.3 in 7 Spalten | Phantom in `[11]⁷` | `2·11⁶ ≈ 3,5·10⁶` | Grenzfall, Tage, ohne Garantie; mit Translationssymmetrie `F_11⁵` reduzierbar |
+| `q = 13`, `c = 7`, `n = 7`: Fenster um `C(β, θ)` der Länge 7 (= `(13+1)/2`, Lemma R scharf) | erster Fall mit langem nichtlinearen PF-Code als Scheibe | Phantom in `[13]⁷` | `2·13⁶ ≈ 9,7·10⁶` | außer Reichweite ohne neue Fessel |
+| `c ≤ 4` bei `q = 11` (`n ≥ 8`) | eigentlicher Fall „festes `c`, `q` groß“ | `11⁸ ≈ 2,1·10⁸` Zellen | — | außer Reichweite |
+
+`q = 7` ist kein Testfall: (Lin_7) gilt nach Klassifikation, also auch die relative Fassung.
+
+### 8.2 `(Koh′_q)`, `q = p²` (Nachtrag 276, LIN_STRICH §2.6)
+
+**(a)** `(Koh′_q)` ist schon relativ formuliert: eine Aussage über reine Phantome in `n ≥ 7` Spalten mit faseraffinen guten Scheiben (Korollar F2). Ein bekanntes offenes Problem als Äquivalent gibt es nicht, deshalb Stufe S, nicht Ä.
+
+Das absolute Gegenstück `(U_q)` ist falsch: Die Fasern von `C*(6)` sind über zwei Achsen faseraffin. Damit fällt der Beweis von Lemma K weg, weil die Faserachse nicht mehr eindeutig ist (Lemma N (c) gilt nur für PF).
+
+Dots Vermutung passt hier am besten. (Dot_rel) mit `s` = Achse 0 der `C*`-artigen Scheiben ist genau die Kohärenz, die Korollar F2 verlangt, und das schon auf **einer** Achse `i` mit zwei Zeugen. Der einzige Unterschied zu `q` prim: Parallelität kann hier nicht aus Lemma N kommen, weil `C*` nicht PF ist.
+
+Kollaps wie in 8.1: Die relative Fassung (mit „aus fernen Schichten“) ist gleichwertig zu `(F_q)` für Quadrate.
+
+**(b)** „Offen“ beruht nur auf dem Repo:
+- Rechnungen: `(U_q)` falsch, `C*(5)` und `C*(6)` nur über Achse 0 faseraffin, PF = ∅ (`struktur.py`).
+- Keine Literaturbehauptung. Nachtrag 278 (Literaturwache additive MDS-Codes über `F₂₅/F₂₇`) berührt die Frage nur am Rand.
+
+Literaturfrage:
+
+> Gibt es eine Klassifikation oder Strukturaussage für nicht additive Codes `(N, q^{N−2}, 3)_q` über `q = p²` (zuerst `q = 9`, `N = 6, 7`), aus der folgt, ob jeder solche Code über höchstens einer Achse faseradditiv ist oder ob es außer `C*`-artigen Codes weitere gibt?
+
+**(c)** `q = 9`, `c ≤ 3`, also `n = 7, 8, 9`. Ein Fenster um `C*(6)` in `B_{\{s\}}` (6 Spalten, Platte `{0,1}`) hat `2·9⁵ ≈ 1,2·10⁵` freie Zellen und ist entscheidbar (Stunden). Es setzt die Fenster aus ST1Q_KLEIN §5 von 5 auf 6 Spalten fort. Das volle 7-Spalten-Fenster um `C*(7)` hat `2·9⁶ ≈ 1,1·10⁶` freie Zellen, ein Grenzfall. `q = 25` liegt außer Reichweite.
+
+### 8.3 `(FC₀)/(KD)`, `(LV)_W`, Z-T (Zeilen 8–10)
+
+**(a)** Diese drei sind schon relative Fassungen: Sie handeln von einem hypothetischen Fensterarray bzw. von der Hüllenklasse. Ihre Äquivalenz ist eine zu **Lemma Z selbst** oder zu Lemma Z auf einer Teilklasse, kein Literaturproblem:
+- Satz M (Nr. 375): für ein festes Array;
+- Nr. 390 Satz B: auf der Hüllenklasse.
+
+Eine weitere Relativierung ist nicht möglich, ohne die Äquivalenz zu verlieren, und die Äquivalenz bleibt bestehen. Deshalb gilt §1.5: parken.
+
+**(b)** „Offen“ heißt hier „Lemma Z offen“. Für (FC₀) und (LV)_W gibt es keine Literaturfrage.
+
+Für Z-T fragt nur der Teil „Stabilität lateinischer Hyperwürfel“ nach Literatur. Er ist im Repo ohne geprüfte Fundstelle („rangunabhängig offen“ ist Repo-Stand, TQ-ZT). Literaturfrage, falls gewünscht:
+
+> Gibt es Stabilitätssätze der Form „eine Familie von `q^{q−1}(1 − ε)` Wörtern eines lateinischen Hyperwürfels der Ordnung `q` und Dimension `~q`, die fast alle Linien genau einmal trifft, liegt nahe an einem lateinischen Hyperwürfel, der in Richtung einer Untergruppe periodisch ist“, und wenn ja, mit welchen Fehlerschranken in `q`?
+
+**(c)** Lemma Z ist asymptotisch. Kleine `q` (bekannte Minima `d/Q = 2; 4,5; 9` bei `q = 3, 4, 5`) entscheiden keines dieser Glieder.
