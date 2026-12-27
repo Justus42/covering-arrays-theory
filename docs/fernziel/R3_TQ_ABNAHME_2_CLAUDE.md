@@ -4763,3 +4763,45 @@ Lieferung: [`GEGENLESE_RANG5_DDMAX_DOT.md`](GEGENLESE_RANG5_DDMAX_DOT.md) und de
 - **Reproduktion (Claude):** `run.sh` lief in 43 s; alle sechs Referenzvergleiche sind identisch.
 - **Einträge:** THEOREMS **Nr. 420** (Rang 5, mit K2) und **Nr. 421** (DD-Test p = 7, neun Typen), beide B.
   - Der Einzelregel-Fehler in `rang5.c` ist im Bericht #813 nicht korrigiert. Maßgeblich ist dieser Nachtrag.
+
+## Nachtrag 313 – Dot: Katalog der 1347 Spreizungen von PG(3,7) (Upload), 27.12.2026
+
+Lieferung: [`KATALOG_SPREIZUNGEN_49_DOT.md`](KATALOG_SPREIZUNGEN_49_DOT.md) und die Daten mit Prüfer unter [`scripts/fernziel/katalog_spreizungen_49_dot/`](../../scripts/fernziel/katalog_spreizungen_49_dot/) (`catalogue49.txt`, Metadaten, Originaldateien in `source/` mit eigener SHA-256-Liste). Datenbeschaffung, kein Satz.
+
+- **Quelle:** Royles Masterdatei `data49` (Mathon–Royle 1995) aus dem Webarchiv, vollständig: 1347 Datensätze mit expliziten Spreizungen y = xA.
+  - Zweite, unabhängige Quelle: Dempwolffs `49_spreadsetsZ_7` (Charnes–Dempwolff 1998). Ihre 973 Vertreter sind bis auf Polarität eindeutig den Royle-Nummern zugeordnet.
+- **Dots Prüfungen:**
+  - Alle 1347 sind Spreizungen (1 584 072 Determinanten).
+  - Regulusprofil und Conway–Charnes-Fingerprint sind neu berechnet und stimmen mit der Quelle überein.
+  - Für die 374 Polarpaare hat ein exakter Äquivalenztest über PGL(2,7)-Konjugation entschieden; damit sind alle 1347 paarweise GL(4,7)-inäquivalent.
+  - Kernordnungen und Gruppenordnungen stimmen mit Dempwolff überein.
+- **Die neun getesteten Typen (Nr. 421)** haben die Royle-IDs 973 (regulär), 972 (Hall), 965 (Dickson), 967 (außergewöhnlicher Fastkörper) sowie 971, 969, 950, 970 und 954 (André). Es bleiben **1338**.
+- **Literatur:** Kein Struktursatz erledigt den DD-Test für die übrigen Spreizungen. 383 Spreizungen haben trivialen Stabilisator, also je 2450 Markierungsklassen.
+  - Dot empfiehlt einen markierungsunabhängigen Filter statt eines blinden Volllaufs.
+- **Format:** `catalogue49.txt` hat je Zeile eine Royle-ID und 48 Matrizen. `export.py` erzeugt das 50-Zeilen-Format, das `marken.c` liest (Konvention wie `common.h`).
+- **Reproduktion (Claude):** `run.sh` lief in 7 s; die Referenzausgabe und die Katalogdateien sind identisch.
+- **Status:** Die Vollständigkeit der Klassifikation ist aus der Literatur übernommen (L). Kein Eintrag.
+
+## Nachtrag 314 – Opus: (St\*)_p im Raummodell – Paarbudget, Gegenbeispiel, Satz 5 (#819), 27.12.2026
+
+Lieferung: [`LEMMA_Z_ST_STERN_RAUM_OPUS.md`](LEMMA_Z_ST_STERN_RAUM_OPUS.md) und [`scripts/fernziel/lemma_z_st_stern_raum/`](../../scripts/fernziel/lemma_z_st_stern_raum/). Kurzabnahme.
+
+- **Satz 2 (H):** Bei zwei reichen Spalten gilt τ_W = d, wenn eine von drei Bedingungen erfüllt ist:
+  - (i) |Sec(K)| > (d+1)(p−1), schärfer als die Vermutung mit 2d;
+  - (ii) mindestens d + 2 Spalten haben m_k > 2d;
+  - (iii) β(K) > 2d.
+- **Lemma 3 (H):** Ist (ii) verletzt, ist K **fast kollinear**. Dort gilt d ≤ τ_W ≤ d + ⌊d/(b−1)⌋.
+- **Satz 3 (Gegenbeispiel, H und R für p ≤ 31, d ≤ 4):** Für p − 2 kollineare Spalten plus 2 gibt es Schichten mit **τ_W = M_W = 2d**, ohne Teilkörper.
+  - Die starke Form τ_W = d ist damit falsch, und Satz 6 (τ_W ≤ 2d) ist scharf.
+  - **(St\*) selbst ist nicht berührt:** M/c_T ≤ 2 ist beschränkt.
+- **Lemma 4, 6, 7 (H):** Lemma 4: Koeffizienten verschwinden als ternäre Formen. Lemma 6: Annullator Q² bei Rang 3. Lemma 7: Rang 2 über Nr. 419.
+- **Satz 5 (H):** Das Raummodell gilt für d ≤ 2 **ohne Kleben**: τ_W = d für p ≥ 47, wenn n(t) ≥ t + 1 für ein t ∈ [t₀(p), p−2]. Das gilt auch für (1,t,t³) ab p ≥ 127.
+  - Satz 5′, d.h. dasselbe für beliebiges D ohne Faktoren vom Grad ≥ 3, ist nur skizziert.
+- **Offen:**
+  - Faktoren vom Grad e ≥ 3: Für (1,t,t³) gibt es einen Faktor F₆, dazu Vermutung N, §3.6.
+  - Lagen ohne zwei reiche Spalten und mit wenig Sekanten, etwa p − 1 kollineare Spalten plus eine.
+- **Reproduktion (Claude):** `run_all.sh` lief in 9 s; die Ausgabe ist identisch mit `ausgabe.txt`.
+- **Einordnung:**
+  - Der Ersatz für Astras Klebeschritt ist für d ≤ 2 gelungen.
+  - Das Gegenbeispiel zeigt: Die richtige Zielform ist τ_W ≤ C·d, nicht τ_W = d.
+  - Fremdgegenlese (OpenAI oder Google) offen; kein Eintrag.
