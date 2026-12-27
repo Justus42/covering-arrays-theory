@@ -180,7 +180,7 @@ C99 (gnu99) und Python 3, nur Standardbibliotheken, kein Solver, feste Seeds (Se
 
 ```text
 branch: claude/gifted-mendel-euhksg
-commit: siehe PR (letzter Commit dieses Branches)
+commit: cf49091 (Ergebnis; danach nur diese Zeile)
 target: obere MDS-Kante p = 11, Halbkreuzproblem, Rang 6
 live_record: unverändert (keine CA-Zelle betroffen)
 run_log_last3: LEMMA-Z-ST-STERN-RAUM | GEGENLESE-ST-STERN-RAUM | LEMMA-Z-ST-STERN-RESTFALL (main @ 631b063)
