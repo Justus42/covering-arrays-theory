@@ -4593,3 +4593,45 @@ Lieferung: [`GEGENLESE_HALL_HH_GROSS_ABSCHLUSS_DOT.md`](GEGENLESE_HALL_HH_GROSS_
 - **Einträge:** THEOREMS **Nr. 413** (Satz G, R1 für alle Typen) und **Nr. 414** (Lemma Z, großer Überschuss: Lemma A/T/R, F3, F3a, H3, F3-2), beide B, mit den Korrekturen K1–K6.
   - Der fehlerhafte Satz nach F3a ist **nicht** Teil des Eintrags.
   - In LEMMA_Z_GROSS_ABSCHLUSS.md ist er nicht korrigiert. Maßgeblich ist dieser Nachtrag.
+
+## Nachtrag 305 – Gegenlese Opus zu Astra p = 11 Rang 4 (Nachtrag 300) und Dot Einzelnachbartest (Nachtrag 303) (#808), 27.12.2026
+
+Lieferung: [`GEGENLESE_P11_NACHBARN_OPUS.md`](GEGENLESE_P11_NACHBARN_OPUS.md) und [`scripts/fernziel/gegenlese_p11_nachbarn_opus/`](../../scripts/fernziel/gegenlese_p11_nachbarn_opus/). Gegenleser aus anderer Modellfamilie (Claude; Autoren OpenAI). Fünf eigene Programme; Astras `rank.cpp` läuft nur zur Reproduktion mit.
+
+- **(A) Astra, Nachtrag 300: hält.**
+  - **Ergänzungen:** Für r ≤ p − 2 fehlte der Grund (Koeffizientensumme 0). Bei |A| ≥ 10 fehlte ein Schritt (jede Paargerade enthält einen Nicht-Permutationspunkt).
+  - **Korrektur:** §2 Anwendung 2 gilt nur für Ebenen mit aktivem Punkt. Alle Verwendungen erfüllen das.
+  - Opus' Nachzählung: 1836 Paarbahnen. `rank.cpp` ist zeilengleich reproduziert. Für sechs Ankerbahnen hat Opus die Räume unabhängig erzeugt; beide Überlebenden Astras wurden wiedergefunden, keiner übersteht den Regelfixpunkt.
+  - **Grenze:** Die Vollständigkeit der Enumeration ist von Hand am Code geprüft. Unabhängig gerechnet sind nur 6 von 1664 nichtorthogonalen Ankerbahnen. Ein voller unabhängiger Lauf wäre etwa 10 CPU-Stunden.
+  - Die Folgerung „Periodenraum ≤ 5“ hält bedingt: Ihre Eingänge (Dot, Halbkreuz §2, und Nr. 408) hat Opus nicht gegengelesen. Nr. 408 ist B.
+- **(B) Dot, Nachtrag 303: hält vollständig.** Geprüft sind Regulus-Gegenprobe, Abstandslemma, André-Träger, Fastkörper-Graphsatz (|G| = 48), Einzelnachbarprinzip, (DD-A), Normierung und Katalogeinordnung.
+  - Opus hat 24 Markierungen bei p = 7 **ohne** Symmetriereduktion gerechnet (96 Mio. Knoten): 0 positiv.
+  - Nicht nachgerechnet: Dots Bahnzahlen und die Vollständigkeit über alle 2450 Markierungen je Typ. Die Literatur (Zassenhaus, Mathon–Royle, Dover) ist nicht im Original geprüft.
+- **Teil 2 (vermutet):**
+  1. Das DD-Maximum unter jeder festen Spreizung der Ordnung 49 ist vermutlich klein (≤ 16 statt der nötigen 41). Dann fielen alle 1347 Typen einzeln.
+  2. Ein Segre-artiger Deckungssatz für die Ziele T_k.
+  3. Rang 5 ist mit iterierter Differenzregel und gewichteten Summen vermutlich entscheidbar; das Hindernis ist nur die Raumerzeugung.
+- **Reproduktion:** `run_all.sh` lief in 566 s (Worktree); Ausgabe identisch mit `ausgabe.txt`.
+- **Einträge:** THEOREMS **Nr. 415** (Astra, Rang 4 bei p = 11) und **Nr. 416** (Dot, Einzelnachbartest bei p = 7), beide B.
+
+## Nachtrag 306 – Lemma Z: Bestandsaufnahme und Empfehlung (Opus, #807), 27.12.2026
+
+Lieferung: [`LEMMA_Z_BESTANDSAUFNAHME_OPUS.md`](LEMMA_Z_BESTANDSAUFNAHME_OPUS.md). Entscheidungsdokument mit Zusatz §8 (relative Fassung von (Lin′_q)). Keine Skripte. Kurzabnahme.
+
+- **Kernbefund (§6.2, Korollar 1b′, C):** Der kleine Überschuss ist für Lemma Z **entbehrlich**.
+  - Die triviale Schranke M(T) ≤ C(q,2)·c_T (Nr. 285 §1, B) begrenzt alle Schichten mit c_λ < ηQ/q³ zusammen auf ηB/(2q). Das passt in den Schlupf von Korollar 1b.
+  - Es genügt also (St_{1/q}) auf Q/(21(C−2)q³) ≤ c_T ≤ 3(C−2)Q/q. Der Ast c_T ≤ q − 3 (Nr. 404, 406, (F_q), (Lin′_q), (Koh′_q)) liegt darunter.
+  - Diese untere Grenze stand schon in K2 zu Nr. 285 (B), war aber nicht in die 1b-Kette übernommen. Opus' Präzisierung (c) in Gegenlese 259/260 ist damit überholt.
+  - **Achtung:** In Lift-Koordinaten bleibt jedes δ ≥ 1 im Fenster. Nr. 414 und die Phantomfrage bei δ = 1 bleiben nötig.
+- **Route A (§6.3):** Die Reduktion Nr. 283 → 285 (B) braucht ein einziges Ankerpaar und keine Geradeneinfachheit; die gemittelte Fassung genügt. Opus empfiehlt sie als Hauptkette.
+- **Zielaussage (St\*)** im Fenster c_T ∈ [Θ(Q/q³), Θ(Q/q)] als einzige offene Aussage. Bei Primzahlen ist kein Mechanismus mit wachsendem M/c_T bekannt. Alle bekannten brauchen einen echten Teilkörper.
+- **Empfehlung:**
+  1. **Angriffspunkt 1 (Astra):** (St\*)_p auf Lifts kleinen Korangs (Korang 3, dann Korang 4 bei δ = 1). Gegenprobe (Ph_{s,h}).
+  2. **Angriffspunkt 2 (Versicherung):** die relative Fassung von (Lin′_q). Sie hängt nach §8.1 nicht mehr an der Linearität perfekter Codes.
+  3. **Angriffspunkt 3 (High-risk):** ein inverser Struktursatz für (H3) (Freiman/BSG über F_p^q).
+  4. Route B ((FC₀)) und lokale Bilanzen/SDP parken.
+- **Einordnung (Claude):**
+  - §6.2 ist elementar und plausibel: höchstens q² Ankerwerte, je M ≤ (q²/2)·c_λ. Er ist aber für den ganzen Baum folgenreich.
+  - **Fremdgegenlese von §6.2/§6.3 vor jeder Umstellung von ANSAETZE/STATUS.**
+  - Bis dahin bleibt der kleine Überschuss als „vermutlich entbehrlich“ markiert, nicht als geparkt.
+- Kein THEOREMS-Eintrag (Belegart C).
