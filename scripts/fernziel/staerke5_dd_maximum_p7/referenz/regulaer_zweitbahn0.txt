@@ -1,0 +1,10 @@
+# Befehl: ZBMAX=1 VERB2=1 ./exakt2 andre:0 0 1 0 0   (Intel Xeon 2.3 GHz, ein Kern, 834 s; Zeit auf stderr, hier nicht enthalten)
+# Exakt: Maximum der Auswahlen durch v und den Vertreter der Zweitbahn 0 = 12. Gesamtergebnis nur Untergrenze.
+andre:0 Marke (0,1): (P,Q)-Paare 4608, Kantenbahnen 4: 96 384 768 768
+ Stufe-1-Bahn 0 (Groesse 96, Vertreter d=1 a=0): |Stab| 96, Zweitkanten 1606 in 133 Bahnen
+   D-Menge des Teilproblems: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 (42)
+   Zweitbahn 0/133 (Groesse 1): 12, Knoten 72425860
+   Zweitbahnen ab 1/133 nicht gerechnet (ZBMAX)
+ Stufe-1-Bahn 0: Maximum 12 (Schranke 12), Knoten 72425860
+ERGEBNIS andre:0 Marke (0,1): DD-Maximum >= 12 (Schranke 12), Knoten 72425860, Zeuge 6x6: ja
+ZEUGE (D=140,A=70,B=2064) (D=252,A=140,B=688) (D=629,A=414,B=2261) (D=664,A=1376,B=1557) (D=747,A=505,B=1848) (D=901,A=1032,B=2346) (D=1103,A=2134,B=195) (D=1187,A=344,B=1187) (D=1613,A=2225,B=264) (D=1697,A=484,B=1964) (D=2053,A=2064,B=747) (D=2171,A=2204,B=1761)
