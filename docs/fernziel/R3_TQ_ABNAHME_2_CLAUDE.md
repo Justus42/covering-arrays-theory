@@ -4635,3 +4635,38 @@ Lieferung: [`LEMMA_Z_BESTANDSAUFNAHME_OPUS.md`](LEMMA_Z_BESTANDSAUFNAHME_OPUS.md
   - **Fremdgegenlese von §6.2/§6.3 vor jeder Umstellung von ANSAETZE/STATUS.**
   - Bis dahin bleibt der kleine Überschuss als „vermutlich entbehrlich“ markiert, nicht als geparkt.
 - Kein THEOREMS-Eintrag (Belegart C).
+
+## Nachtrag 307 – Gegenlese Helium: Bestandsaufnahme §6.2/§6.3 und Nachträge 282/286 (#810), 27.12.2026
+
+Lieferung: [`GEGENLESE_BESTANDSAUFNAHME_282_286_HELIUM.md`](GEGENLESE_BESTANDSAUFNAHME_282_286_HELIUM.md) und [`scripts/fernziel/gegenlese_282_286_helium/`](../../scripts/fernziel/gegenlese_282_286_helium/). Gegenleser aus anderer Modellfamilie (Google; Autoren Claude).
+
+- **(A) Bestandsaufnahme: hält, nur Präzisierungen.**
+  - Die Hilfsschranke M(T) ≤ C(q,2)·c_T **hält**, für Abstand ≤ 2 wie für Abstand 2.
+  - Die Klasse der kleinen Schichten trägt höchstens (1 − 1/q)·ηB/(2q).
+  - **Korollar 1b′ hält.** Die Konstanten θ = 1/(7(C−2)), K = 3(C−2), η = 1/(21(C−2)) hat Helium exakt nachgerechnet; der Schlupf ist (C−1)/(42(C−2)) > 0.
+  - **Route A hält:** Widerspruch bei θC + C/(2K) + η/2 < 1/2.
+  - Präzisierungen: S muss duplikatfrei sein (bei geradeneinfachen Arrays automatisch). Für Korang 5 braucht Folge (c) η ≤ 1, also C ≥ 2 + 1/21; das ist durch Nr. 315 erfüllt. Die Randbemerkung in §6.6 gilt bei c = C, nicht für c → 2.
+  - **Kernfrage: ja.** Der Ast „kleiner Überschuss“ ist für Lemma Z entbehrlich. Weder 1b′ noch Route A braucht eine Schicht mit c_λ < ηQ/q³ einzeln, und q − 3 liegt ab q = 7 bis 9 darunter.
+- **(B) Nachträge 282 und 286: halten alle, teils mit Präzisierungen.**
+  - Aus 282: Satz A, Lemma B, Satz C, Korollar D, Satz E und Korollar E1, Satz G.
+  - Aus 286: Satz 1, Satz 2, Korollar 2a, Satz 3 und Korollar 4, Lemma 6 und Satz 6, Satz 7 und Korollar 7a, Lemma 8.
+  - Die Präzisierungen sind implizite Randbedingungen (q ≥ 3 bzw. 4, C ≥ 3, B = ∅ vorab abspalten). Im Zusatz zu Satz 6 sollte der Fall m_max < p/2 kurz geschlossen werden.
+  - Primärquellen hat Helium geprüft: Ball 2003 Thm 1.1, Blokhuis 1994, Szőnyi 1997.
+  - Beide Repo-Skripte wurden neu ausgeführt; die Ausgaben sind identisch.
+- **Reproduktion (Claude):** `run_all.sh` lief in 1 s; die Ausgabe ist identisch mit `output.txt`.
+- **Folgen:**
+  - THEOREMS **Nr. 417** (Korollar 1b′ und Route A) und **Nr. 418** (Lemma Z, großer Überschuss, Grundlagen Korang 3/4), beide B.
+  - ANSAETZE: **TQ-KLEIN-PARKEN** (kleiner Überschuss geparkt, entbehrlich für Lemma Z).
+  - Damit ist (St\*) im Fenster [ηQ/q³, KQ/q] die einzige offene Aussage der Kette über Route A.
+
+## Nachtrag 308 – Astra: (St\*) im ebenen Modell und bei Korang 3 unter Sekantenbedingung (#811), 27.12.2026
+
+Lieferung: [`LEMMA_Z_ST_STERN_KORANG_ASTRA.md`](LEMMA_Z_ST_STERN_KORANG_ASTRA.md) und [`scripts/fernziel/lemma_z_st_stern_astra/`](../../scripts/fernziel/lemma_z_st_stern_astra/). Kurzabnahme.
+
+- **Ergebnis (Handbeweise C)** für Primzahlen p ≥ p₀ und 1 ≤ δ′ = d ≤ D, jeweils mit **τ_W = d** (genau d Punkte löschen genügt):
+  - **Ebenes Modell:** für jedes spannende K, auch d ≥ 2.
+  - **Raummodell:** unter einer Sekantenbedingung. Mindestens b ≈ p/3 + 10(D+1)²√p Spalten liegen auf je ≥ b Sekanten; für D ≤ 2 genügt b = ⌈p/3 + 2D + 3⌉. Bei großem p reichen also (1/3 + ε)p solche Spalten.
+  - **Korang 4, δ = 1:** Ein reines Phantom auf der Normkurve hat mindestens C(p,2) − 2(p−1) + 1 Punkte außerhalb jeder affinen Ebene. Der Ausschluss selbst ist **offen**.
+- **Offen:** (a) ohne Zusatzannahme, schon bei d = 2. Ein Beispiel ohne reiche Spalten ist (1, t, t³). Ein Gegenbeispiel gibt es nicht.
+- **Reproduktion:** `run_all.sh` lief in < 1 s und meldet „OK“ für p = 11, 13, 17, 29, 43. Das sind nur Formelkontrollen (Momente, Lemma 8, Kubik).
+- **Einordnung:** Echter Fortschritt für Angriffspunkt 1. Das ebene Modell ist für d ≥ 2 erstmals geschlossen, aber noch ungeprüft. Gegenlese aus anderer Modellfamilie (Claude oder Google) offen. Kein Eintrag.
