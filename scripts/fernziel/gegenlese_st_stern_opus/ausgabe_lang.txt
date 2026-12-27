@@ -1,0 +1,8 @@
+### Lang: p=11, d=3, alle Bahnen
+p=11 d=3 |D|=7 D=[0, 1, 2, 5, 8, 9, 11] nicht realisierbar: reine Schichten=60 (exakte Zahl, Knoten 406167076)
+    W=[(0, 0), (0, 1), (1, 3), (2, 9), (3, 1), (3, 8), (4, 7), (5, 9), (6, 10), (7, 6), (8, 1), (8, 5), (9, 4), (10, 2)]  tau_W=9
+    W=[(0, 0), (0, 1), (1, 5), (2, 1), (2, 4), (3, 8), (4, 1), (4, 2), (5, 9), (6, 7), (7, 10), (8, 3), (9, 10), (10, 6)]  tau_W=9
+p=11 d=3 |D|=7 D=[0, 2, 6, 7, 8, 10, 11] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 94378490)
+p=11 d=3 |D|=8 D=[0, 1, 2, 5, 7, 8, 9, 11] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 167960567)
+p=11 d=3 |D|=8 D=[0, 1, 2, 5, 8, 9, 10, 11] realisierbar: reine Schichten=0 (exakte Zahl, Knoten 164732219)
+p=11 d=3: reine Schichten zu realisierbaren D_K: keine
