@@ -1,0 +1,33 @@
+== 0 Eingaenge: Pruefsummen dieses Pakets und des Rang-5-Pakets
+rang6.c: OK
+analyse_raeume6.py: OK
+zusammenfassung.py: OK
+run_all.sh: OK
+rang5.c: OK
+pruefe_raeume.py: OK
+analyse_raeume.py: OK
+run_all.sh: OK
+ausgabe.txt: OK
+laufzeit.txt: OK
+== 1 Selbsttest: Zerlegung modulo pi, Rahmenformel gegen direkte Regelrechnung
+Paarbahnen 1836, nichtorthogonal 1664
+Selbsttest Rahmen: 30 Rahmen (19 mit 6, 11 mit 4 nichtorthogonalen Paaren), Zerlegung modulo pi 10886400/10886400 richtig
+Selbsttest Rahmenformel aussen: 12000 Paare gegen direkte Regelrechnung (alle nichtorth. Rahmenpaare, alle D), 12000 gleich, 60676 erfuellte Forderungen
+Selbsttest Rahmenformel innen: 188 Paare, 188 gleich
+Selbsttest Ankerblock gegen Rang-5-Formel: 6000 Paare, 6000 gleich
+== 2 Gepflanzte Positivkontrollen der Rahmen-Erzeugung
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 6, Anker 600, Variante 0: 10 gepflanzte Raeume, 10 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 0 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 6, Anker 600, Variante 1: 10 gepflanzte Raeume, 0 direkt gefunden, 10 ueber volle Hyperebene (Gerade), 0 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 6, Anker 600, Variante 2: 10 gepflanzte Raeume, 0 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 10 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 6, Anker 300, Variante 0: 5 gepflanzte Raeume, 5 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 0 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 5, Anker 600, Variante 0: 10 gepflanzte Raeume, 10 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 0 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 5, Anker 600, Variante 1: 10 gepflanzte Raeume, 0 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 10 ueber volle Gruppe, 0 verfehlt
+Paarbahnen 1836, nichtorthogonal 1664
+Kontrolle Rang 5, Anker 300, Variante 0: 5 gepflanzte Raeume, 5 direkt gefunden, 0 ueber volle Hyperebene (Gerade), 0 ueber volle Gruppe, 0 verfehlt
+== 3 Kontrolle: Rahmen-Erzeugung bei Rang 5, alle 1664 nichtorthogonalen Anker

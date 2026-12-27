@@ -1706,8 +1706,12 @@ Nachgepruefte Raeume: 1
 Raum 1 (Anker 3): kleinster nichtorthogonaler Paartyp unter allen Permutationen des Raums: Bahnvertreter-Code 1; Anker (X, y) hat Code 7
 Raum 1 (Anker 3): 384 Permutationsrichtungen; Stabilisator in S_11: Ordnung 3840, davon affin 10; Zyklentypen {(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1): 1, (2, 1, 1, 1, 1, 1, 1, 1, 1, 1): 5, (2, 2, 1, 1, 1, 1, 1, 1, 1): 30, (2, 2, 2, 1, 1, 1, 1, 1): 70, (2, 2, 2, 2, 1, 1, 1): 125, (2, 2, 2, 2, 2, 1): 81, (3, 3, 1, 1, 1, 1, 1): 80, (3, 3, 2, 1, 1, 1): 160, (3, 3, 2, 2, 1): 240, (4, 1, 1, 1, 1, 1, 1, 1): 20, (4, 2, 1, 1, 1, 1, 1): 60, (4, 2, 2, 1, 1, 1): 180, (4, 2, 2, 2, 1): 140, (4, 3, 3, 1): 160, (4, 4, 1, 1, 1): 300, (4, 4, 2, 1): 300, (5, 5, 1): 384, (6, 1, 1, 1, 1, 1): 80, (6, 2, 1, 1, 1): 160, (6, 2, 2, 1): 240, (6, 4, 1): 160, (8, 1, 1, 1): 240, (8, 2, 1): 240, (10, 1): 384}
 Analysierte Raeume: 1
-== 7 Einzelregeln am Kandidatenraum von Anker 3
-  [D] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 1, Kern 0, Breite 0, UEBERLEBEND 0
+== 7 Einzelregeln am Kandidatenraum von Anker 3 (Gradfilter K nur mit K; korrigiert nach Nachtrag 312)
+  [D]   Regeln D: Restpaare 68741
+  [D] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 0, Kern 0, Breite 0, UEBERLEBEND 0
   [G] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 1, Kern 0, Breite 0, UEBERLEBEND 0
-  [S] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 1, Kern 0, Breite 0, UEBERLEBEND 0
+  [S]   Regeln S: Restpaare 68841
+  [S] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 0, Kern 0, Breite 0, UEBERLEBEND 0
+  [DSK]   Regeln DSK: Restpaare 68741
+  [DSK] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 0, Kern 0, Breite 0, UEBERLEBEND 0
   [DGSK] Summe: Raeume 1, klein 0, Rang<R 0, Fixpunkt 1, Kern 0, Breite 0, UEBERLEBEND 0
