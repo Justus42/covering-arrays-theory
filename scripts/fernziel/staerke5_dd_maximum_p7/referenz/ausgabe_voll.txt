@@ -1,0 +1,1363 @@
+== Kontrollen
+D-Klasse: |D| = 42, mu = 5, rho = 2
+D^2 = mu I, Differenzen invertierbar: Fehler 0
+andre:0: Spreizung mit 50 Komponenten, gueltig 1
+andre:1: Spreizung mit 50 Komponenten, gueltig 1
+andre:3: Spreizung mit 50 Komponenten, gueltig 1
+andre:5: Spreizung mit 50 Komponenten, gueltig 1
+andre:7: Spreizung mit 50 Komponenten, gueltig 1
+andre:11: Spreizung mit 50 Komponenten, gueltig 1
+andre:12: Spreizung mit 50 Komponenten, gueltig 1
+andre:13: Spreizung mit 50 Komponenten, gueltig 1
+nearfield: Spreizung mit 50 Komponenten, gueltig 1
+Fastkoerpergruppe: Ordnung 48, det!=1 0, singulaere Differenzen 0
+Zufallsdreier 20000 (DD positiv 16770): DD-A = 6x6 20000, Steigung S 20000, Steigung T 20000
+Invarianz: (P,Q)-Basiswechsel 20000, Vorzeichen (-D,-B) 20000, Uebertrag (B,muA,D) 20000
+== Subregulaere Spreizungen (Teil 4)
+subregulaer: 3 disjunkte Kreise: 77 228 202 -> Spreizung sr3.txt
+subregulaer: 3 disjunkte Kreise: 105 327 349 -> Spreizung sr3b.txt
+subregulaer: 4 disjunkte Kreise: 77 228 202 12 -> Spreizung sr4.txt
+subregulaer: 5 disjunkte Kreise: 275 97 22 288 177 -> Spreizung sr5.txt
+subregulaer: 6 disjunkte Kreise: 275 97 22 288 177 123 -> Spreizung sr6.txt
+== Markierungsklassen
+andre:0: 2450 Marken, 1 Klassen
+klasse 0 vertreter 0 1 bahn 2450 fp c8976a1dcf97731b
+andre:1: 2450 Marken, 12 Klassen
+klasse 0 vertreter 0 1 bahn 42 fp db25aaf8f63e7963
+klasse 1 vertreter 0 2 bahn 336 fp 1542911d2a0e4f5f
+klasse 2 vertreter 0 3 bahn 336 fp 166461d42d9685ef
+klasse 3 vertreter 0 4 bahn 336 fp c9134bcbd431233f
+klasse 4 vertreter 0 9 bahn 336 fp 2e5e888fb4d41c6b
+klasse 5 vertreter 0 10 bahn 336 fp 284e4f08dbb4dd37
+klasse 6 vertreter 0 17 bahn 336 fp e200873ce06185f3
+klasse 7 vertreter 4 0 bahn 336 fp 6ce4ce1b4e5ef113
+klasse 8 vertreter 4 5 bahn 8 fp 45f9dabfa389d63b
+klasse 9 vertreter 4 8 bahn 16 fp 403a835ba3b59d2b
+klasse 10 vertreter 4 16 bahn 16 fp cf01095bf22c7bff
+klasse 11 vertreter 4 21 bahn 16 fp 9daf1c6d30c683f7
+andre:11: 2450 Marken, 14 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 1582e63b7c6bdd97
+klasse 1 vertreter 0 2 bahn 96 fp caf39b0cd1f3bb83
+klasse 2 vertreter 2 0 bahn 96 fp 915588aed7a722db
+klasse 3 vertreter 2 3 bahn 96 fp 0640086563ac5207
+klasse 4 vertreter 2 4 bahn 96 fp 0871e40554a68b37
+klasse 5 vertreter 2 7 bahn 48 fp 65468224f26fd63b
+klasse 6 vertreter 2 8 bahn 192 fp fde19cd31865a3df
+klasse 7 vertreter 2 9 bahn 768 fp b0d1a5f944dbeacb
+klasse 8 vertreter 2 10 bahn 384 fp eaeb6c563a0ca0cf
+klasse 9 vertreter 2 11 bahn 192 fp a8170ea67e9b4faf
+klasse 10 vertreter 2 12 bahn 192 fp 775b62f64dcce4c7
+klasse 11 vertreter 2 15 bahn 96 fp c726adcbeb8e291b
+klasse 12 vertreter 2 24 bahn 96 fp 59d93b884683958f
+klasse 13 vertreter 2 27 bahn 96 fp da75de5c4feadbe7
+nearfield: 2450 Marken, 10 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 149e9cdfe78cf69f
+klasse 1 vertreter 0 2 bahn 96 fp 3274cd8453552243
+klasse 2 vertreter 2 0 bahn 96 fp f6580aea45e9f07b
+klasse 3 vertreter 2 3 bahn 288 fp 680940904ff71e2b
+klasse 4 vertreter 2 5 bahn 384 fp edce21af9cf45e03
+klasse 5 vertreter 2 6 bahn 576 fp aaeb45a992a08b8b
+klasse 6 vertreter 2 7 bahn 48 fp 2daf371957ee33d3
+klasse 7 vertreter 2 9 bahn 384 fp 586c66b078e0ac27
+klasse 8 vertreter 2 10 bahn 288 fp 73cf1c9d4d11472f
+klasse 9 vertreter 2 36 bahn 288 fp 9980b6e9edb9e0fb
+andre:3: 2450 Marken, 69 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 6117ca7c362d9d3b
+klasse 1 vertreter 0 2 bahn 16 fp 0ba8da92f6c308d7
+klasse 2 vertreter 0 3 bahn 16 fp 8115e67f7db4f427
+klasse 3 vertreter 0 4 bahn 16 fp 41cd235b884eb7cf
+klasse 4 vertreter 0 9 bahn 16 fp 10249f0e447910fb
+klasse 5 vertreter 0 10 bahn 16 fp c3b03f48c203b70b
+klasse 6 vertreter 0 17 bahn 16 fp ece4f45e74ad13cf
+klasse 7 vertreter 2 0 bahn 16 fp c54725c47bc1f08f
+klasse 8 vertreter 2 3 bahn 128 fp 88a2aee9e10da983
+klasse 9 vertreter 2 7 bahn 8 fp e20296826d0a1ed7
+klasse 10 vertreter 2 9 bahn 32 fp d4f635499706a67f
+klasse 11 vertreter 2 10 bahn 32 fp d055632bf1ba7553
+klasse 12 vertreter 2 14 bahn 32 fp b1f84ca07eea3dcb
+klasse 13 vertreter 2 15 bahn 16 fp 4cf6bab322d4130b
+klasse 14 vertreter 2 18 bahn 32 fp 6944d3e5d69a8127
+klasse 15 vertreter 2 19 bahn 32 fp 1473bca0a7db973b
+klasse 16 vertreter 2 24 bahn 16 fp 03c27fbcd0a9c333
+klasse 17 vertreter 2 25 bahn 32 fp d1c881c8c206e9cb
+klasse 18 vertreter 2 27 bahn 16 fp d3de94e351759e17
+klasse 19 vertreter 3 0 bahn 16 fp 4933d31b48936c5b
+klasse 20 vertreter 3 1 bahn 16 fp a11d1b9da7e9df93
+klasse 21 vertreter 3 2 bahn 128 fp 560bd275be607873
+klasse 22 vertreter 3 4 bahn 16 fp c69d9b9816f5c49b
+klasse 23 vertreter 3 5 bahn 16 fp 3ba56764db0a3d1f
+klasse 24 vertreter 3 6 bahn 16 fp 1c0c9df49ff9669f
+klasse 25 vertreter 3 8 bahn 32 fp 9f518be8501d72ef
+klasse 26 vertreter 3 9 bahn 128 fp cab8881495af44ef
+klasse 27 vertreter 3 10 bahn 128 fp 4273c83ea7794a8b
+klasse 28 vertreter 3 11 bahn 32 fp b13bd12a46ff9a0b
+klasse 29 vertreter 3 12 bahn 32 fp 6530ea4ad9722b47
+klasse 30 vertreter 3 16 bahn 32 fp 81ed75a2cc5e6203
+klasse 31 vertreter 3 17 bahn 128 fp ac295bdf859c1de7
+klasse 32 vertreter 3 21 bahn 32 fp ed54f843ee8d43f3
+klasse 33 vertreter 3 22 bahn 32 fp dbc1a630a10c895f
+klasse 34 vertreter 9 0 bahn 16 fp e168b81e07a024bf
+klasse 35 vertreter 9 1 bahn 16 fp bb55fd5d4ed6a8fb
+klasse 36 vertreter 9 2 bahn 32 fp ad6a1356f481813f
+klasse 37 vertreter 9 3 bahn 128 fp f461cf3f1232c8f3
+klasse 38 vertreter 9 4 bahn 128 fp 4b0fbd2171247c73
+klasse 39 vertreter 9 7 bahn 32 fp c7fc44ee7f744e13
+klasse 40 vertreter 9 10 bahn 32 fp 2d1c2bb439e78233
+klasse 41 vertreter 9 13 bahn 32 fp 462ae8d55593afcf
+klasse 42 vertreter 9 14 bahn 32 fp 6398401c079d17ab
+klasse 43 vertreter 9 15 bahn 32 fp cdf7b5b27356e913
+klasse 44 vertreter 9 17 bahn 16 fp ee76df3fc4b2f013
+klasse 45 vertreter 9 18 bahn 32 fp d436d04f6d5ae383
+klasse 46 vertreter 9 20 bahn 32 fp 30923500ef292b7f
+klasse 47 vertreter 9 23 bahn 32 fp 17dd2b47eee15153
+klasse 48 vertreter 9 25 bahn 16 fp 5dfc98e4f83bab07
+klasse 49 vertreter 9 26 bahn 32 fp ef664b3da23e0e27
+klasse 50 vertreter 9 28 bahn 32 fp cf2dcfe4448e936b
+klasse 51 vertreter 9 31 bahn 32 fp fc91575346d2f47b
+klasse 52 vertreter 9 33 bahn 16 fp 25dbd44072dc246f
+klasse 53 vertreter 9 39 bahn 32 fp de62e0e5a40e42d3
+klasse 54 vertreter 9 41 bahn 16 fp 1a1f020590fa14ff
+klasse 55 vertreter 9 49 bahn 16 fp 15d9ef6c62ac58ab
+klasse 56 vertreter 10 0 bahn 16 fp fa06565049e341bf
+klasse 57 vertreter 10 2 bahn 32 fp a1868f3a710c2b9b
+klasse 58 vertreter 10 3 bahn 128 fp c61734b6319c1acb
+klasse 59 vertreter 10 9 bahn 32 fp ef516b1b1b8bb007
+klasse 60 vertreter 10 13 bahn 16 fp 4f6ae52356af8153
+klasse 61 vertreter 10 14 bahn 32 fp 929773857fe5e8d3
+klasse 62 vertreter 10 15 bahn 32 fp 575914824e53a563
+klasse 63 vertreter 10 18 bahn 32 fp 012d1d168e8ddebf
+klasse 64 vertreter 10 19 bahn 16 fp fc9739d5210d4b13
+klasse 65 vertreter 10 26 bahn 16 fp 6334c46d6ebdcd07
+klasse 66 vertreter 10 28 bahn 16 fp de097ab3fadeaea7
+klasse 67 vertreter 10 33 bahn 16 fp aa1ddc383cc2bf73
+klasse 68 vertreter 10 48 bahn 8 fp 50b060eaf4a9caab
+andre:5: 2450 Marken, 63 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 6adcd6557faeea7b
+klasse 1 vertreter 0 2 bahn 16 fp 52e59615b030c933
+klasse 2 vertreter 0 3 bahn 16 fp 32fc3b100dd555cb
+klasse 3 vertreter 0 4 bahn 16 fp deda747bf581aa1b
+klasse 4 vertreter 0 9 bahn 16 fp d9acbe9e6f7b17f3
+klasse 5 vertreter 0 10 bahn 16 fp 1d700db17e21459f
+klasse 6 vertreter 0 17 bahn 16 fp 13718bc19a5d2e3f
+klasse 7 vertreter 2 0 bahn 16 fp db2846395ae83fff
+klasse 8 vertreter 2 1 bahn 16 fp a340d81af218fbf3
+klasse 9 vertreter 2 3 bahn 16 fp c0dc1366dd4e1bdf
+klasse 10 vertreter 2 4 bahn 128 fp 9a1ead09c6b85823
+klasse 11 vertreter 2 6 bahn 16 fp 92ab2c5fa26a492f
+klasse 12 vertreter 2 7 bahn 16 fp 3830c778996ffd7f
+klasse 13 vertreter 2 9 bahn 32 fp 69d0e72dfc35347f
+klasse 14 vertreter 2 10 bahn 128 fp 19efd5e9b7827c5f
+klasse 15 vertreter 2 11 bahn 32 fp 848a66ca9f17d1e3
+klasse 16 vertreter 2 12 bahn 32 fp 450aad5a4eceaf1b
+klasse 17 vertreter 2 14 bahn 32 fp 8a56c227a7797eef
+klasse 18 vertreter 2 15 bahn 32 fp e871ad4fea3ab1ab
+klasse 19 vertreter 2 17 bahn 32 fp 4efc94af4a55ca6f
+klasse 20 vertreter 2 18 bahn 32 fp dd887fd6f7233073
+klasse 21 vertreter 2 19 bahn 32 fp 7ea0edcf67eaa36f
+klasse 22 vertreter 2 20 bahn 32 fp 14ac5a7636e702ab
+klasse 23 vertreter 2 22 bahn 32 fp 6c1f1b7c36ab87a3
+klasse 24 vertreter 2 23 bahn 32 fp da2ad85e21231db7
+klasse 25 vertreter 2 24 bahn 32 fp 3d4efff50bd5b797
+klasse 26 vertreter 2 27 bahn 32 fp b46d8b3ac37a2363
+klasse 27 vertreter 2 28 bahn 32 fp ba8825de7a124c33
+klasse 28 vertreter 3 0 bahn 16 fp 887009f0c16617df
+klasse 29 vertreter 3 1 bahn 16 fp f5a5d69af4569a83
+klasse 30 vertreter 3 2 bahn 16 fp 4a9f3e04b351fd23
+klasse 31 vertreter 3 4 bahn 128 fp db27caf56a8b91db
+klasse 32 vertreter 3 6 bahn 16 fp 640dec3dd5a89617
+klasse 33 vertreter 3 7 bahn 16 fp 6f20aac08b0b47cb
+klasse 34 vertreter 3 9 bahn 32 fp 5623d20c8dd8c4df
+klasse 35 vertreter 3 10 bahn 128 fp c38c59d328c8903f
+klasse 36 vertreter 3 11 bahn 32 fp d76fb35639eb24b3
+klasse 37 vertreter 3 12 bahn 32 fp aa48407622da2173
+klasse 38 vertreter 3 14 bahn 32 fp 3f687f1362ef1c77
+klasse 39 vertreter 3 15 bahn 32 fp 6d3074420ded5e43
+klasse 40 vertreter 3 17 bahn 32 fp 3d19530056182b63
+klasse 41 vertreter 3 18 bahn 32 fp dab64dd680778ad3
+klasse 42 vertreter 3 19 bahn 32 fp 3e20af0d68be0e47
+klasse 43 vertreter 3 20 bahn 32 fp 12f0c2094e51b9f3
+klasse 44 vertreter 3 22 bahn 32 fp cc3b069a285f2943
+klasse 45 vertreter 3 23 bahn 32 fp 7c8c4ddfd37c2e67
+klasse 46 vertreter 3 24 bahn 32 fp bfc0cc1c58e80a2f
+klasse 47 vertreter 3 27 bahn 32 fp b9bdbc88636a108f
+klasse 48 vertreter 3 28 bahn 32 fp 618574c3f04c1407
+klasse 49 vertreter 4 0 bahn 16 fp 02ecce91799094ef
+klasse 50 vertreter 4 1 bahn 16 fp cb8e19ac84e572c3
+klasse 51 vertreter 4 2 bahn 128 fp 9b1c67aca4c9fdef
+klasse 52 vertreter 4 3 bahn 128 fp 0e6751a54d5f92ff
+klasse 53 vertreter 4 5 bahn 16 fp b2d4bec7724715b7
+klasse 54 vertreter 4 8 bahn 32 fp 379fdb6a9b40efab
+klasse 55 vertreter 4 9 bahn 128 fp eea3f2cf0c2f3e2b
+klasse 56 vertreter 4 10 bahn 32 fp d7c44ac229d3cd9b
+klasse 57 vertreter 4 13 bahn 32 fp e66574d6da1b642f
+klasse 58 vertreter 4 16 bahn 32 fp cd513887f5959fdf
+klasse 59 vertreter 4 17 bahn 128 fp f16917868d3a6e93
+klasse 60 vertreter 4 21 bahn 32 fp 8821093f479060ff
+klasse 61 vertreter 4 25 bahn 32 fp b8507422d24db2d3
+klasse 62 vertreter 4 26 bahn 32 fp 60432d4b9356e0bf
+andre:7: 2450 Marken, 33 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp add939cd0fb9a36f
+klasse 1 vertreter 0 2 bahn 32 fp 83deb2167f77de6f
+klasse 2 vertreter 0 3 bahn 32 fp bbc012996f2c24e3
+klasse 3 vertreter 0 4 bahn 32 fp f86b57b6afac78c7
+klasse 4 vertreter 2 0 bahn 32 fp 0b85abb1d06e3aab
+klasse 5 vertreter 2 3 bahn 256 fp 6616ea038460c3f3
+klasse 6 vertreter 2 7 bahn 16 fp bc17a09756ded7ff
+klasse 7 vertreter 2 9 bahn 64 fp e4ae47fcd135f5a7
+klasse 8 vertreter 2 10 bahn 128 fp d9046f07435b4b87
+klasse 9 vertreter 2 14 bahn 64 fp 041c4ef98cd262a3
+klasse 10 vertreter 2 15 bahn 32 fp 016072a6a763805f
+klasse 11 vertreter 2 18 bahn 64 fp 5614f49596fcbbfb
+klasse 12 vertreter 2 19 bahn 64 fp a7b3dc926896d7bb
+klasse 13 vertreter 2 24 bahn 32 fp ce84d0b4df416a53
+klasse 14 vertreter 2 27 bahn 32 fp f9dda434e99d2f23
+klasse 15 vertreter 3 0 bahn 32 fp 5df7dcb1c03c584f
+klasse 16 vertreter 3 1 bahn 32 fp e9c4975c35ed96a7
+klasse 17 vertreter 3 2 bahn 256 fp 8222446332971bab
+klasse 18 vertreter 3 4 bahn 32 fp 89c6c56a12565df7
+klasse 19 vertreter 3 5 bahn 32 fp c798e7691099efef
+klasse 20 vertreter 3 6 bahn 32 fp f874e2d458e74adb
+klasse 21 vertreter 3 8 bahn 64 fp 43d746e5907e2adb
+klasse 22 vertreter 3 9 bahn 256 fp a1f609cff5b07af7
+klasse 23 vertreter 3 10 bahn 64 fp eb2e1a4816f300af
+klasse 24 vertreter 3 11 bahn 64 fp 7847510aba4f6ecb
+klasse 25 vertreter 3 12 bahn 64 fp 67f0fc3346a5a4bb
+klasse 26 vertreter 3 13 bahn 64 fp 9b83674f4a592d1f
+klasse 27 vertreter 3 16 bahn 64 fp 7e851941886aaf27
+klasse 28 vertreter 3 17 bahn 256 fp 33f5c6d5a864b67b
+klasse 29 vertreter 3 21 bahn 64 fp 2fdb70d149c7129b
+klasse 30 vertreter 3 22 bahn 64 fp 7f8a60b6adc05627
+klasse 31 vertreter 3 25 bahn 64 fp 6c23203b5c16f7df
+klasse 32 vertreter 3 26 bahn 64 fp 170205b498ed435f
+andre:12: 2450 Marken, 34 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 1279ca66452e298b
+klasse 1 vertreter 0 2 bahn 32 fp ebbf37efe97c0e7b
+klasse 2 vertreter 0 3 bahn 32 fp d568dc6c630ccdbb
+klasse 3 vertreter 0 4 bahn 32 fp 7414eeecb10e818f
+klasse 4 vertreter 2 0 bahn 32 fp 00084bc23ba4754f
+klasse 5 vertreter 2 3 bahn 256 fp db528838f5f9cfdb
+klasse 6 vertreter 2 7 bahn 16 fp a281e6b563738fe7
+klasse 7 vertreter 2 9 bahn 256 fp 356e070eaf370f93
+klasse 8 vertreter 2 10 bahn 64 fp 557b9b32cd7b7c3f
+klasse 9 vertreter 2 15 bahn 32 fp b0b7fcbd74362443
+klasse 10 vertreter 2 24 bahn 32 fp 42e33363bd60e077
+klasse 11 vertreter 2 25 bahn 64 fp f9e876a1f1d901fb
+klasse 12 vertreter 2 27 bahn 32 fp b99b27c2e47049bf
+klasse 13 vertreter 3 0 bahn 32 fp 5ae4fe19d6a4fd8f
+klasse 14 vertreter 3 1 bahn 32 fp 22cf9729a73e3127
+klasse 15 vertreter 3 2 bahn 256 fp 8cf89ca816482857
+klasse 16 vertreter 3 4 bahn 32 fp 7869e56bbea7386f
+klasse 17 vertreter 3 5 bahn 32 fp 3bcc9463936946f3
+klasse 18 vertreter 3 6 bahn 32 fp eb7a7437e4babb4b
+klasse 19 vertreter 3 8 bahn 64 fp 5903813636031abf
+klasse 20 vertreter 3 9 bahn 64 fp ca3e39fe4fc8a633
+klasse 21 vertreter 3 10 bahn 256 fp 4f6c23fb22688c33
+klasse 22 vertreter 3 11 bahn 64 fp 8ec7c265582c97bb
+klasse 23 vertreter 3 12 bahn 64 fp 1fcdec3f3047f9af
+klasse 24 vertreter 3 14 bahn 64 fp 0c25440fae322b0f
+klasse 25 vertreter 3 16 bahn 64 fp 6c9efca7225532c7
+klasse 26 vertreter 3 17 bahn 64 fp 8a80b6f1a6bd8cfb
+klasse 27 vertreter 3 18 bahn 64 fp 45eb57e207d7dd17
+klasse 28 vertreter 3 19 bahn 64 fp 049c4696d1ac3397
+klasse 29 vertreter 3 20 bahn 64 fp c07dbff93005c8eb
+klasse 30 vertreter 3 21 bahn 64 fp f7d578fe7db7bd43
+klasse 31 vertreter 3 22 bahn 64 fp 7f891fc9fc9ce93f
+klasse 32 vertreter 3 23 bahn 64 fp dd9a6191e680b813
+klasse 33 vertreter 3 28 bahn 64 fp 8f8bfb6c1cbfb63f
+andre:13: 2450 Marken, 60 Klassen
+klasse 0 vertreter 0 1 bahn 2 fp 4d22db6db05bd423
+klasse 1 vertreter 0 2 bahn 16 fp 2ffba15d1a82d4cf
+klasse 2 vertreter 0 3 bahn 16 fp de8eee750fa829af
+klasse 3 vertreter 0 4 bahn 16 fp f72fe81696977fdf
+klasse 4 vertreter 0 9 bahn 16 fp bbbb3400c43f62ef
+klasse 5 vertreter 0 10 bahn 16 fp 87091565b3efe8d3
+klasse 6 vertreter 0 17 bahn 16 fp a0819b74ea179663
+klasse 7 vertreter 2 0 bahn 16 fp 37d1794a62f13ae7
+klasse 8 vertreter 2 1 bahn 16 fp 32a4e71dd1bbc26f
+klasse 9 vertreter 2 3 bahn 128 fp 41b41f1bf8b367a3
+klasse 10 vertreter 2 4 bahn 16 fp 108adf3e73b09a47
+klasse 11 vertreter 2 5 bahn 16 fp d5f17c154438b4e3
+klasse 12 vertreter 2 7 bahn 16 fp 705f2e09473d9433
+klasse 13 vertreter 2 8 bahn 32 fp ae7d7feff3831cb3
+klasse 14 vertreter 2 9 bahn 128 fp 5f6e2e05d34d17bf
+klasse 15 vertreter 2 10 bahn 32 fp dcc269b543ea21af
+klasse 16 vertreter 2 13 bahn 32 fp 74a07e69a78b3f0b
+klasse 17 vertreter 2 15 bahn 32 fp d58b7244f9bb269b
+klasse 18 vertreter 2 16 bahn 32 fp ced029e0f9d64a4b
+klasse 19 vertreter 2 17 bahn 128 fp 3cf1fd971686c3df
+klasse 20 vertreter 2 21 bahn 32 fp 73028765261d10e7
+klasse 21 vertreter 2 24 bahn 32 fp 1269c259b9e387ff
+klasse 22 vertreter 2 25 bahn 32 fp edfeaac802363c9b
+klasse 23 vertreter 2 26 bahn 32 fp 65092b16e2b0cf07
+klasse 24 vertreter 2 27 bahn 32 fp ac90fa5a7d85ad53
+klasse 25 vertreter 3 0 bahn 16 fp 22247dc748d059af
+klasse 26 vertreter 3 1 bahn 16 fp b0db5413af662aeb
+klasse 27 vertreter 3 2 bahn 128 fp 98a5eb41097b9b63
+klasse 28 vertreter 3 4 bahn 128 fp 11f6b192275f98ab
+klasse 29 vertreter 3 6 bahn 16 fp 9901c4c6f6751a77
+klasse 30 vertreter 3 9 bahn 32 fp d25f7f978ccbdff3
+klasse 31 vertreter 3 10 bahn 128 fp 125158702ef1ebcb
+klasse 32 vertreter 3 11 bahn 32 fp 25fbcf09f419257b
+klasse 33 vertreter 3 12 bahn 32 fp e7684fb16912fa2f
+klasse 34 vertreter 3 14 bahn 32 fp f424f9de4950c1f7
+klasse 35 vertreter 3 17 bahn 32 fp 1ae2425903a7019f
+klasse 36 vertreter 3 18 bahn 32 fp acc5daf390b36b0b
+klasse 37 vertreter 3 19 bahn 32 fp b76268a6db732e67
+klasse 38 vertreter 3 20 bahn 32 fp caef87fe4fb60187
+klasse 39 vertreter 3 22 bahn 32 fp 08e76f0d352c5a67
+klasse 40 vertreter 3 23 bahn 32 fp d7005fae239b185b
+klasse 41 vertreter 3 28 bahn 32 fp a75330c960cbbeab
+klasse 42 vertreter 4 0 bahn 16 fp e2a467bdf77eea23
+klasse 43 vertreter 4 1 bahn 16 fp b277f6cc26750033
+klasse 44 vertreter 4 2 bahn 16 fp 2ef148ea5e55031f
+klasse 45 vertreter 4 3 bahn 128 fp e8834208325b20e3
+klasse 46 vertreter 4 5 bahn 16 fp b4caca3c0c91752f
+klasse 47 vertreter 4 7 bahn 16 fp 2e28ca74a19063c7
+klasse 48 vertreter 4 8 bahn 32 fp b354ef8b98120dfb
+klasse 49 vertreter 4 9 bahn 128 fp 6dae90b58fc07bcf
+klasse 50 vertreter 4 10 bahn 32 fp e37ed70b8e1d676b
+klasse 51 vertreter 4 13 bahn 32 fp 977d425210289cd3
+klasse 52 vertreter 4 15 bahn 32 fp 3289bb4f054f1a97
+klasse 53 vertreter 4 16 bahn 32 fp 96786c89f6bcc027
+klasse 54 vertreter 4 17 bahn 128 fp da846627efabda83
+klasse 55 vertreter 4 21 bahn 32 fp e0d6fd4d7a6d89d7
+klasse 56 vertreter 4 24 bahn 32 fp 58db5a2a72162577
+klasse 57 vertreter 4 25 bahn 32 fp 7c779a92752a8ecf
+klasse 58 vertreter 4 26 bahn 32 fp 11aa61a77c0d2533
+klasse 59 vertreter 4 27 bahn 32 fp 7b7ad7deb7d0b8e3
+datei:sr3.txt: 2450 Marken, 242 Klassen
+datei:sr3b.txt: 2450 Marken, 242 Klassen
+datei:sr4.txt: 2450 Marken, 81 Klassen
+datei:sr5.txt: 2450 Marken, 12 Klassen
+datei:sr6.txt: 2450 Marken, 1 Klassen
+== Aequivalenztest (gemeinsame kanonische Markierungsform)
+andre:0 ~ andre:1: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:11: verschieden (gemeinsame Klassen 0)
+andre:0 ~ nearfield: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:3: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:5: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:7: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:0 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:0 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:0 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:0 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:0 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:0 ~ datei:sr6.txt: AEQUIVALENT (gemeinsame Klassen 1)
+andre:1 ~ andre:11: verschieden (gemeinsame Klassen 0)
+andre:1 ~ nearfield: verschieden (gemeinsame Klassen 0)
+andre:1 ~ andre:3: verschieden (gemeinsame Klassen 0)
+andre:1 ~ andre:5: verschieden (gemeinsame Klassen 0)
+andre:1 ~ andre:7: verschieden (gemeinsame Klassen 0)
+andre:1 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:1 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:1 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:1 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:1 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:1 ~ datei:sr5.txt: AEQUIVALENT (gemeinsame Klassen 12)
+andre:1 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:11 ~ nearfield: verschieden (gemeinsame Klassen 0)
+andre:11 ~ andre:3: verschieden (gemeinsame Klassen 0)
+andre:11 ~ andre:5: verschieden (gemeinsame Klassen 0)
+andre:11 ~ andre:7: verschieden (gemeinsame Klassen 0)
+andre:11 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:11 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:11 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:11 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:11 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:11 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:11 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+nearfield ~ andre:3: verschieden (gemeinsame Klassen 0)
+nearfield ~ andre:5: verschieden (gemeinsame Klassen 0)
+nearfield ~ andre:7: verschieden (gemeinsame Klassen 0)
+nearfield ~ andre:12: verschieden (gemeinsame Klassen 0)
+nearfield ~ andre:13: verschieden (gemeinsame Klassen 0)
+nearfield ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+nearfield ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+nearfield ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+nearfield ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+nearfield ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:3 ~ andre:5: verschieden (gemeinsame Klassen 0)
+andre:3 ~ andre:7: verschieden (gemeinsame Klassen 0)
+andre:3 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:3 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:3 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:3 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:3 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:3 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:3 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:5 ~ andre:7: verschieden (gemeinsame Klassen 0)
+andre:5 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:5 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:5 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:5 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:5 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:5 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:5 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:7 ~ andre:12: verschieden (gemeinsame Klassen 0)
+andre:7 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:7 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:7 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:7 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:7 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:7 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:12 ~ andre:13: verschieden (gemeinsame Klassen 0)
+andre:12 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:12 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:12 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:12 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:12 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+andre:13 ~ datei:sr3.txt: verschieden (gemeinsame Klassen 0)
+andre:13 ~ datei:sr3b.txt: verschieden (gemeinsame Klassen 0)
+andre:13 ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+andre:13 ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+andre:13 ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3.txt ~ datei:sr3b.txt: AEQUIVALENT (gemeinsame Klassen 242)
+datei:sr3.txt ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3.txt ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3.txt ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3b.txt ~ datei:sr4.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3b.txt ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+datei:sr3b.txt ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+datei:sr4.txt ~ datei:sr5.txt: verschieden (gemeinsame Klassen 0)
+datei:sr4.txt ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+datei:sr5.txt ~ datei:sr6.txt: verschieden (gemeinsame Klassen 0)
+== Ziel 41 (vollstaendige Suche je Klasse)
+andre:0 klasse 0 marke (0,1) ziel 41: keine, Knoten 6686019
+andre:0: 1 Klassen, Ziel 41, positiv 0, Knoten 6686019
+andre:1 klasse 0 marke (0,1) ziel 41: keine, Knoten 7115083
+andre:1 klasse 1 marke (0,2) ziel 41: keine, Knoten 6805545
+andre:1 klasse 2 marke (0,3) ziel 41: keine, Knoten 6826136
+andre:1 klasse 3 marke (0,4) ziel 41: keine, Knoten 6668413
+andre:1 klasse 4 marke (0,9) ziel 41: keine, Knoten 6747711
+andre:1 klasse 5 marke (0,10) ziel 41: keine, Knoten 6773182
+andre:1 klasse 6 marke (0,17) ziel 41: keine, Knoten 6850349
+andre:1 klasse 7 marke (4,0) ziel 41: keine, Knoten 6980479
+andre:1 klasse 8 marke (4,5) ziel 41: keine, Knoten 13101757
+andre:1 klasse 9 marke (4,8) ziel 41: keine, Knoten 9442967
+andre:1 klasse 10 marke (4,16) ziel 41: keine, Knoten 9093735
+andre:1 klasse 11 marke (4,21) ziel 41: keine, Knoten 9037237
+andre:1: 12 Klassen, Ziel 41, positiv 0, Knoten 95442594
+andre:11 klasse 0 marke (0,1) ziel 41: keine, Knoten 7574259
+andre:11 klasse 1 marke (0,2) ziel 41: keine, Knoten 6795012
+andre:11 klasse 2 marke (2,0) ziel 41: keine, Knoten 6877262
+andre:11 klasse 3 marke (2,3) ziel 41: keine, Knoten 6922277
+andre:11 klasse 4 marke (2,4) ziel 41: keine, Knoten 7075526
+andre:11 klasse 5 marke (2,7) ziel 41: keine, Knoten 8431029
+andre:11 klasse 6 marke (2,8) ziel 41: keine, Knoten 6920945
+andre:11 klasse 7 marke (2,9) ziel 41: keine, Knoten 6853982
+andre:11 klasse 8 marke (2,10) ziel 41: keine, Knoten 6841034
+andre:11 klasse 9 marke (2,11) ziel 41: keine, Knoten 6860892
+andre:11 klasse 10 marke (2,12) ziel 41: keine, Knoten 6976960
+andre:11 klasse 11 marke (2,15) ziel 41: keine, Knoten 7678644
+andre:11 klasse 12 marke (2,24) ziel 41: keine, Knoten 7249216
+andre:11 klasse 13 marke (2,27) ziel 41: keine, Knoten 7100612
+andre:11: 14 Klassen, Ziel 41, positiv 0, Knoten 100157650
+nearfield klasse 0 marke (0,1) ziel 41: keine, Knoten 11226147
+nearfield klasse 1 marke (0,2) ziel 41: keine, Knoten 6943504
+nearfield klasse 2 marke (2,0) ziel 41: keine, Knoten 6914338
+nearfield klasse 3 marke (2,3) ziel 41: keine, Knoten 7163591
+nearfield klasse 4 marke (2,5) ziel 41: keine, Knoten 7184373
+nearfield klasse 5 marke (2,6) ziel 41: keine, Knoten 6789055
+nearfield klasse 6 marke (2,7) ziel 41: keine, Knoten 7368725
+nearfield klasse 7 marke (2,9) ziel 41: keine, Knoten 6818934
+nearfield klasse 8 marke (2,10) ziel 41: keine, Knoten 6857245
+nearfield klasse 9 marke (2,36) ziel 41: keine, Knoten 6772041
+nearfield: 10 Klassen, Ziel 41, positiv 0, Knoten 74037953
+andre:3 klasse 0 marke (0,1) ziel 41: keine, Knoten 7368371
+andre:3 klasse 1 marke (0,2) ziel 41: keine, Knoten 6826000
+andre:3 klasse 2 marke (0,3) ziel 41: keine, Knoten 6751149
+andre:3 klasse 3 marke (0,4) ziel 41: keine, Knoten 6803802
+andre:3 klasse 4 marke (0,9) ziel 41: keine, Knoten 6796108
+andre:3 klasse 5 marke (0,10) ziel 41: keine, Knoten 6820391
+andre:3 klasse 6 marke (0,17) ziel 41: keine, Knoten 6867871
+andre:3 klasse 7 marke (2,0) ziel 41: keine, Knoten 6858639
+andre:3 klasse 8 marke (2,3) ziel 41: keine, Knoten 6727109
+andre:3 klasse 9 marke (2,7) ziel 41: keine, Knoten 7396541
+andre:3 klasse 10 marke (2,9) ziel 41: keine, Knoten 6893400
+andre:3 klasse 11 marke (2,10) ziel 41: keine, Knoten 6815870
+andre:3 klasse 12 marke (2,14) ziel 41: keine, Knoten 6854013
+andre:3 klasse 13 marke (2,15) ziel 41: keine, Knoten 6934032
+andre:3 klasse 14 marke (2,18) ziel 41: keine, Knoten 6773660
+andre:3 klasse 15 marke (2,19) ziel 41: keine, Knoten 6920084
+andre:3 klasse 16 marke (2,24) ziel 41: keine, Knoten 7160042
+andre:3 klasse 17 marke (2,25) ziel 41: keine, Knoten 6900804
+andre:3 klasse 18 marke (2,27) ziel 41: keine, Knoten 7063899
+andre:3 klasse 19 marke (3,0) ziel 41: keine, Knoten 6888775
+andre:3 klasse 20 marke (3,1) ziel 41: keine, Knoten 6959981
+andre:3 klasse 21 marke (3,2) ziel 41: keine, Knoten 6850834
+andre:3 klasse 22 marke (3,4) ziel 41: keine, Knoten 6905085
+andre:3 klasse 23 marke (3,5) ziel 41: keine, Knoten 6984674
+andre:3 klasse 24 marke (3,6) ziel 41: keine, Knoten 9663752
+andre:3 klasse 25 marke (3,8) ziel 41: keine, Knoten 6851559
+andre:3 klasse 26 marke (3,9) ziel 41: keine, Knoten 6837989
+andre:3 klasse 27 marke (3,10) ziel 41: keine, Knoten 6853058
+andre:3 klasse 28 marke (3,11) ziel 41: keine, Knoten 7742567
+andre:3 klasse 29 marke (3,12) ziel 41: keine, Knoten 7860955
+andre:3 klasse 30 marke (3,16) ziel 41: keine, Knoten 6949110
+andre:3 klasse 31 marke (3,17) ziel 41: keine, Knoten 6874969
+andre:3 klasse 32 marke (3,21) ziel 41: keine, Knoten 6881063
+andre:3 klasse 33 marke (3,22) ziel 41: keine, Knoten 8320518
+andre:3 klasse 34 marke (9,0) ziel 41: keine, Knoten 6838555
+andre:3 klasse 35 marke (9,1) ziel 41: keine, Knoten 6883841
+andre:3 klasse 36 marke (9,2) ziel 41: keine, Knoten 6896866
+andre:3 klasse 37 marke (9,3) ziel 41: keine, Knoten 6720365
+andre:3 klasse 38 marke (9,4) ziel 41: keine, Knoten 6760568
+andre:3 klasse 39 marke (9,7) ziel 41: keine, Knoten 6833672
+andre:3 klasse 40 marke (9,10) ziel 41: keine, Knoten 6836894
+andre:3 klasse 41 marke (9,13) ziel 41: keine, Knoten 6922019
+andre:3 klasse 42 marke (9,14) ziel 41: keine, Knoten 6917402
+andre:3 klasse 43 marke (9,15) ziel 41: keine, Knoten 6916243
+andre:3 klasse 44 marke (9,17) ziel 41: keine, Knoten 6775499
+andre:3 klasse 45 marke (9,18) ziel 41: keine, Knoten 7108601
+andre:3 klasse 46 marke (9,20) ziel 41: keine, Knoten 6852027
+andre:3 klasse 47 marke (9,23) ziel 41: keine, Knoten 6865809
+andre:3 klasse 48 marke (9,25) ziel 41: keine, Knoten 7067097
+andre:3 klasse 49 marke (9,26) ziel 41: keine, Knoten 6914479
+andre:3 klasse 50 marke (9,28) ziel 41: keine, Knoten 6907615
+andre:3 klasse 51 marke (9,31) ziel 41: keine, Knoten 6773798
+andre:3 klasse 52 marke (9,33) ziel 41: keine, Knoten 6903045
+andre:3 klasse 53 marke (9,39) ziel 41: keine, Knoten 6920718
+andre:3 klasse 54 marke (9,41) ziel 41: keine, Knoten 6866897
+andre:3 klasse 55 marke (9,49) ziel 41: keine, Knoten 7400248
+andre:3 klasse 56 marke (10,0) ziel 41: keine, Knoten 6834723
+andre:3 klasse 57 marke (10,2) ziel 41: keine, Knoten 6806504
+andre:3 klasse 58 marke (10,3) ziel 41: keine, Knoten 6750084
+andre:3 klasse 59 marke (10,9) ziel 41: keine, Knoten 6849334
+andre:3 klasse 60 marke (10,13) ziel 41: keine, Knoten 6908371
+andre:3 klasse 61 marke (10,14) ziel 41: keine, Knoten 6926366
+andre:3 klasse 62 marke (10,15) ziel 41: keine, Knoten 6901679
+andre:3 klasse 63 marke (10,18) ziel 41: keine, Knoten 6912180
+andre:3 klasse 64 marke (10,19) ziel 41: keine, Knoten 6912890
+andre:3 klasse 65 marke (10,26) ziel 41: keine, Knoten 7096657
+andre:3 klasse 66 marke (10,28) ziel 41: keine, Knoten 7065722
+andre:3 klasse 67 marke (10,33) ziel 41: keine, Knoten 6911289
+andre:3 klasse 68 marke (10,48) ziel 41: keine, Knoten 7483569
+andre:3: 69 Klassen, Ziel 41, positiv 0, Knoten 483198300
+andre:5 klasse 0 marke (0,1) ziel 41: keine, Knoten 7420699
+andre:5 klasse 1 marke (0,2) ziel 41: keine, Knoten 6894772
+andre:5 klasse 2 marke (0,3) ziel 41: keine, Knoten 6861967
+andre:5 klasse 3 marke (0,4) ziel 41: keine, Knoten 6794459
+andre:5 klasse 4 marke (0,9) ziel 41: keine, Knoten 6827760
+andre:5 klasse 5 marke (0,10) ziel 41: keine, Knoten 6788803
+andre:5 klasse 6 marke (0,17) ziel 41: keine, Knoten 6929239
+andre:5 klasse 7 marke (2,0) ziel 41: keine, Knoten 6898577
+andre:5 klasse 8 marke (2,1) ziel 41: keine, Knoten 6964566
+andre:5 klasse 9 marke (2,3) ziel 41: keine, Knoten 7014941
+andre:5 klasse 10 marke (2,4) ziel 41: keine, Knoten 6733155
+andre:5 klasse 11 marke (2,6) ziel 41: keine, Knoten 6828482
+andre:5 klasse 12 marke (2,7) ziel 41: keine, Knoten 7275980
+andre:5 klasse 13 marke (2,9) ziel 41: keine, Knoten 6890452
+andre:5 klasse 14 marke (2,10) ziel 41: keine, Knoten 6723128
+andre:5 klasse 15 marke (2,11) ziel 41: keine, Knoten 6925872
+andre:5 klasse 16 marke (2,12) ziel 41: keine, Knoten 6919435
+andre:5 klasse 17 marke (2,14) ziel 41: keine, Knoten 6879912
+andre:5 klasse 18 marke (2,15) ziel 41: keine, Knoten 7021970
+andre:5 klasse 19 marke (2,17) ziel 41: keine, Knoten 6958630
+andre:5 klasse 20 marke (2,18) ziel 41: keine, Knoten 6826169
+andre:5 klasse 21 marke (2,19) ziel 41: keine, Knoten 6824229
+andre:5 klasse 22 marke (2,20) ziel 41: keine, Knoten 6859792
+andre:5 klasse 23 marke (2,22) ziel 41: keine, Knoten 6863238
+andre:5 klasse 24 marke (2,23) ziel 41: keine, Knoten 6755167
+andre:5 klasse 25 marke (2,24) ziel 41: keine, Knoten 6970796
+andre:5 klasse 26 marke (2,27) ziel 41: keine, Knoten 6967037
+andre:5 klasse 27 marke (2,28) ziel 41: keine, Knoten 6761609
+andre:5 klasse 28 marke (3,0) ziel 41: keine, Knoten 6865498
+andre:5 klasse 29 marke (3,1) ziel 41: keine, Knoten 6851024
+andre:5 klasse 30 marke (3,2) ziel 41: keine, Knoten 7030589
+andre:5 klasse 31 marke (3,4) ziel 41: keine, Knoten 6744844
+andre:5 klasse 32 marke (3,6) ziel 41: keine, Knoten 7183014
+andre:5 klasse 33 marke (3,7) ziel 41: keine, Knoten 6849860
+andre:5 klasse 34 marke (3,9) ziel 41: keine, Knoten 6910076
+andre:5 klasse 35 marke (3,10) ziel 41: keine, Knoten 6753250
+andre:5 klasse 36 marke (3,11) ziel 41: keine, Knoten 7046293
+andre:5 klasse 37 marke (3,12) ziel 41: keine, Knoten 6961950
+andre:5 klasse 38 marke (3,14) ziel 41: keine, Knoten 6809059
+andre:5 klasse 39 marke (3,15) ziel 41: keine, Knoten 6864356
+andre:5 klasse 40 marke (3,17) ziel 41: keine, Knoten 6894525
+andre:5 klasse 41 marke (3,18) ziel 41: keine, Knoten 6791417
+andre:5 klasse 42 marke (3,19) ziel 41: keine, Knoten 6898017
+andre:5 klasse 43 marke (3,20) ziel 41: keine, Knoten 6883514
+andre:5 klasse 44 marke (3,22) ziel 41: keine, Knoten 7022200
+andre:5 klasse 45 marke (3,23) ziel 41: keine, Knoten 6825963
+andre:5 klasse 46 marke (3,24) ziel 41: keine, Knoten 6915008
+andre:5 klasse 47 marke (3,27) ziel 41: keine, Knoten 6918069
+andre:5 klasse 48 marke (3,28) ziel 41: keine, Knoten 6826643
+andre:5 klasse 49 marke (4,0) ziel 41: keine, Knoten 6943053
+andre:5 klasse 50 marke (4,1) ziel 41: keine, Knoten 6959805
+andre:5 klasse 51 marke (4,2) ziel 41: keine, Knoten 6861300
+andre:5 klasse 52 marke (4,3) ziel 41: keine, Knoten 6863205
+andre:5 klasse 53 marke (4,5) ziel 41: keine, Knoten 9647701
+andre:5 klasse 54 marke (4,8) ziel 41: keine, Knoten 8102607
+andre:5 klasse 55 marke (4,9) ziel 41: keine, Knoten 6846604
+andre:5 klasse 56 marke (4,10) ziel 41: keine, Knoten 6795412
+andre:5 klasse 57 marke (4,13) ziel 41: keine, Knoten 6920043
+andre:5 klasse 58 marke (4,16) ziel 41: keine, Knoten 8121452
+andre:5 klasse 59 marke (4,17) ziel 41: keine, Knoten 6861053
+andre:5 klasse 60 marke (4,21) ziel 41: keine, Knoten 7922602
+andre:5 klasse 61 marke (4,25) ziel 41: keine, Knoten 6896616
+andre:5 klasse 62 marke (4,26) ziel 41: keine, Knoten 7008034
+andre:5: 63 Klassen, Ziel 41, positiv 0, Knoten 440975492
+andre:7 klasse 0 marke (0,1) ziel 41: keine, Knoten 7624083
+andre:7 klasse 1 marke (0,2) ziel 41: keine, Knoten 6888170
+andre:7 klasse 2 marke (0,3) ziel 41: keine, Knoten 6817703
+andre:7 klasse 3 marke (0,4) ziel 41: keine, Knoten 6895009
+andre:7 klasse 4 marke (2,0) ziel 41: keine, Knoten 6960933
+andre:7 klasse 5 marke (2,3) ziel 41: keine, Knoten 6799926
+andre:7 klasse 6 marke (2,7) ziel 41: keine, Knoten 8181937
+andre:7 klasse 7 marke (2,9) ziel 41: keine, Knoten 6881182
+andre:7 klasse 8 marke (2,10) ziel 41: keine, Knoten 6816101
+andre:7 klasse 9 marke (2,14) ziel 41: keine, Knoten 6974592
+andre:7 klasse 10 marke (2,15) ziel 41: keine, Knoten 7351449
+andre:7 klasse 11 marke (2,18) ziel 41: keine, Knoten 6782993
+andre:7 klasse 12 marke (2,19) ziel 41: keine, Knoten 6828023
+andre:7 klasse 13 marke (2,24) ziel 41: keine, Knoten 7375964
+andre:7 klasse 14 marke (2,27) ziel 41: keine, Knoten 7435481
+andre:7 klasse 15 marke (3,0) ziel 41: keine, Knoten 6876807
+andre:7 klasse 16 marke (3,1) ziel 41: keine, Knoten 6966610
+andre:7 klasse 17 marke (3,2) ziel 41: keine, Knoten 6785002
+andre:7 klasse 18 marke (3,4) ziel 41: keine, Knoten 6879723
+andre:7 klasse 19 marke (3,5) ziel 41: keine, Knoten 6949510
+andre:7 klasse 20 marke (3,6) ziel 41: keine, Knoten 7988803
+andre:7 klasse 21 marke (3,8) ziel 41: keine, Knoten 6860137
+andre:7 klasse 22 marke (3,9) ziel 41: keine, Knoten 6759863
+andre:7 klasse 23 marke (3,10) ziel 41: keine, Knoten 6783238
+andre:7 klasse 24 marke (3,11) ziel 41: keine, Knoten 7329505
+andre:7 klasse 25 marke (3,12) ziel 41: keine, Knoten 7236687
+andre:7 klasse 26 marke (3,13) ziel 41: keine, Knoten 6822728
+andre:7 klasse 27 marke (3,16) ziel 41: keine, Knoten 6945183
+andre:7 klasse 28 marke (3,17) ziel 41: keine, Knoten 6785596
+andre:7 klasse 29 marke (3,21) ziel 41: keine, Knoten 6968915
+andre:7 klasse 30 marke (3,22) ziel 41: keine, Knoten 7495753
+andre:7 klasse 31 marke (3,25) ziel 41: keine, Knoten 6883396
+andre:7 klasse 32 marke (3,26) ziel 41: keine, Knoten 6968555
+andre:7: 33 Klassen, Ziel 41, positiv 0, Knoten 232899557
+andre:12 klasse 0 marke (0,1) ziel 41: keine, Knoten 6991411
+andre:12 klasse 1 marke (0,2) ziel 41: keine, Knoten 6773976
+andre:12 klasse 2 marke (0,3) ziel 41: keine, Knoten 6843318
+andre:12 klasse 3 marke (0,4) ziel 41: keine, Knoten 6859666
+andre:12 klasse 4 marke (2,0) ziel 41: keine, Knoten 6890824
+andre:12 klasse 5 marke (2,3) ziel 41: keine, Knoten 6854516
+andre:12 klasse 6 marke (2,7) ziel 41: keine, Knoten 9498493
+andre:12 klasse 7 marke (2,9) ziel 41: keine, Knoten 6858707
+andre:12 klasse 8 marke (2,10) ziel 41: keine, Knoten 6848491
+andre:12 klasse 9 marke (2,15) ziel 41: keine, Knoten 7949150
+andre:12 klasse 10 marke (2,24) ziel 41: keine, Knoten 8034091
+andre:12 klasse 11 marke (2,25) ziel 41: keine, Knoten 6958864
+andre:12 klasse 12 marke (2,27) ziel 41: keine, Knoten 8004203
+andre:12 klasse 13 marke (3,0) ziel 41: keine, Knoten 6849373
+andre:12 klasse 14 marke (3,1) ziel 41: keine, Knoten 6869422
+andre:12 klasse 15 marke (3,2) ziel 41: keine, Knoten 6721280
+andre:12 klasse 16 marke (3,4) ziel 41: keine, Knoten 6989038
+andre:12 klasse 17 marke (3,5) ziel 41: keine, Knoten 7067929
+andre:12 klasse 18 marke (3,6) ziel 41: keine, Knoten 7169448
+andre:12 klasse 19 marke (3,8) ziel 41: keine, Knoten 6782863
+andre:12 klasse 20 marke (3,9) ziel 41: keine, Knoten 6897900
+andre:12 klasse 21 marke (3,10) ziel 41: keine, Knoten 6773802
+andre:12 klasse 22 marke (3,11) ziel 41: keine, Knoten 7045578
+andre:12 klasse 23 marke (3,12) ziel 41: keine, Knoten 7013170
+andre:12 klasse 24 marke (3,14) ziel 41: keine, Knoten 6904369
+andre:12 klasse 25 marke (3,16) ziel 41: keine, Knoten 6874709
+andre:12 klasse 26 marke (3,17) ziel 41: keine, Knoten 6930847
+andre:12 klasse 27 marke (3,18) ziel 41: keine, Knoten 6830453
+andre:12 klasse 28 marke (3,19) ziel 41: keine, Knoten 6832052
+andre:12 klasse 29 marke (3,20) ziel 41: keine, Knoten 6778563
+andre:12 klasse 30 marke (3,21) ziel 41: keine, Knoten 6802180
+andre:12 klasse 31 marke (3,22) ziel 41: keine, Knoten 6957602
+andre:12 klasse 32 marke (3,23) ziel 41: keine, Knoten 6926943
+andre:12 klasse 33 marke (3,28) ziel 41: keine, Knoten 6824844
+andre:12: 34 Klassen, Ziel 41, positiv 0, Knoten 240208075
+andre:13 klasse 0 marke (0,1) ziel 41: keine, Knoten 7262171
+andre:13 klasse 1 marke (0,2) ziel 41: keine, Knoten 6865022
+andre:13 klasse 2 marke (0,3) ziel 41: keine, Knoten 6807371
+andre:13 klasse 3 marke (0,4) ziel 41: keine, Knoten 6860113
+andre:13 klasse 4 marke (0,9) ziel 41: keine, Knoten 6832329
+andre:13 klasse 5 marke (0,10) ziel 41: keine, Knoten 6827545
+andre:13 klasse 6 marke (0,17) ziel 41: keine, Knoten 6863242
+andre:13 klasse 7 marke (2,0) ziel 41: keine, Knoten 6909895
+andre:13 klasse 8 marke (2,1) ziel 41: keine, Knoten 6877041
+andre:13 klasse 9 marke (2,3) ziel 41: keine, Knoten 6768817
+andre:13 klasse 10 marke (2,4) ziel 41: keine, Knoten 6925244
+andre:13 klasse 11 marke (2,5) ziel 41: keine, Knoten 7040646
+andre:13 klasse 12 marke (2,7) ziel 41: keine, Knoten 8059450
+andre:13 klasse 13 marke (2,8) ziel 41: keine, Knoten 6847472
+andre:13 klasse 14 marke (2,9) ziel 41: keine, Knoten 6797847
+andre:13 klasse 15 marke (2,10) ziel 41: keine, Knoten 6869430
+andre:13 klasse 16 marke (2,13) ziel 41: keine, Knoten 6805498
+andre:13 klasse 17 marke (2,15) ziel 41: keine, Knoten 7412718
+andre:13 klasse 18 marke (2,16) ziel 41: keine, Knoten 6913535
+andre:13 klasse 19 marke (2,17) ziel 41: keine, Knoten 6791220
+andre:13 klasse 20 marke (2,21) ziel 41: keine, Knoten 6858657
+andre:13 klasse 21 marke (2,24) ziel 41: keine, Knoten 7280649
+andre:13 klasse 22 marke (2,25) ziel 41: keine, Knoten 6904974
+andre:13 klasse 23 marke (2,26) ziel 41: keine, Knoten 6949637
+andre:13 klasse 24 marke (2,27) ziel 41: keine, Knoten 7266813
+andre:13 klasse 25 marke (3,0) ziel 41: keine, Knoten 6851448
+andre:13 klasse 26 marke (3,1) ziel 41: keine, Knoten 6894399
+andre:13 klasse 27 marke (3,2) ziel 41: keine, Knoten 6784278
+andre:13 klasse 28 marke (3,4) ziel 41: keine, Knoten 6797975
+andre:13 klasse 29 marke (3,6) ziel 41: keine, Knoten 8001930
+andre:13 klasse 30 marke (3,9) ziel 41: keine, Knoten 6938963
+andre:13 klasse 31 marke (3,10) ziel 41: keine, Knoten 6860615
+andre:13 klasse 32 marke (3,11) ziel 41: keine, Knoten 7501302
+andre:13 klasse 33 marke (3,12) ziel 41: keine, Knoten 7444358
+andre:13 klasse 34 marke (3,14) ziel 41: keine, Knoten 6917271
+andre:13 klasse 35 marke (3,17) ziel 41: keine, Knoten 6929978
+andre:13 klasse 36 marke (3,18) ziel 41: keine, Knoten 6834950
+andre:13 klasse 37 marke (3,19) ziel 41: keine, Knoten 6872333
+andre:13 klasse 38 marke (3,20) ziel 41: keine, Knoten 6888079
+andre:13 klasse 39 marke (3,22) ziel 41: keine, Knoten 7287923
+andre:13 klasse 40 marke (3,23) ziel 41: keine, Knoten 6951800
+andre:13 klasse 41 marke (3,28) ziel 41: keine, Knoten 6825257
+andre:13 klasse 42 marke (4,0) ziel 41: keine, Knoten 6904126
+andre:13 klasse 43 marke (4,1) ziel 41: keine, Knoten 6928384
+andre:13 klasse 44 marke (4,2) ziel 41: keine, Knoten 6917448
+andre:13 klasse 45 marke (4,3) ziel 41: keine, Knoten 6779758
+andre:13 klasse 46 marke (4,5) ziel 41: keine, Knoten 7993259
+andre:13 klasse 47 marke (4,7) ziel 41: keine, Knoten 7018838
+andre:13 klasse 48 marke (4,8) ziel 41: keine, Knoten 7430034
+andre:13 klasse 49 marke (4,9) ziel 41: keine, Knoten 6784719
+andre:13 klasse 50 marke (4,10) ziel 41: keine, Knoten 6810554
+andre:13 klasse 51 marke (4,13) ziel 41: keine, Knoten 6957772
+andre:13 klasse 52 marke (4,15) ziel 41: keine, Knoten 6853363
+andre:13 klasse 53 marke (4,16) ziel 41: keine, Knoten 7288735
+andre:13 klasse 54 marke (4,17) ziel 41: keine, Knoten 6759506
+andre:13 klasse 55 marke (4,21) ziel 41: keine, Knoten 7262132
+andre:13 klasse 56 marke (4,24) ziel 41: keine, Knoten 6845512
+andre:13 klasse 57 marke (4,25) ziel 41: keine, Knoten 6921568
+andre:13 klasse 58 marke (4,26) ziel 41: keine, Knoten 6887700
+andre:13 klasse 59 marke (4,27) ziel 41: keine, Knoten 6924077
+andre:13: 60 Klassen, Ziel 41, positiv 0, Knoten 420447680
+datei:sr3.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 6873778
+datei:sr3.txt klasse 21 marke (1,6) ziel 41: keine, Knoten 6893541
+datei:sr3.txt klasse 42 marke (3,9) ziel 41: keine, Knoten 6891541
+datei:sr3.txt klasse 63 marke (5,1) ziel 41: keine, Knoten 6848253
+datei:sr3.txt klasse 84 marke (6,5) ziel 41: keine, Knoten 6965352
+datei:sr3.txt klasse 105 marke (6,34) ziel 41: keine, Knoten 6770478
+datei:sr3.txt klasse 126 marke (8,2) ziel 41: keine, Knoten 6907606
+datei:sr3.txt klasse 147 marke (8,24) ziel 41: keine, Knoten 7181461
+datei:sr3.txt klasse 168 marke (10,17) ziel 41: keine, Knoten 6822481
+datei:sr3.txt klasse 189 marke (15,11) ziel 41: keine, Knoten 6800373
+datei:sr3.txt klasse 210 marke (26,20) ziel 41: keine, Knoten 6805603
+datei:sr3.txt klasse 231 marke (42,8) ziel 41: keine, Knoten 6763850
+datei:sr3.txt: 12 Klassen, Ziel 41, positiv 0, Knoten 82524317
+datei:sr3b.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 7034013
+datei:sr3b.txt klasse 21 marke (0,22) ziel 41: keine, Knoten 7297667
+datei:sr3b.txt klasse 42 marke (1,23) ziel 41: keine, Knoten 6904885
+datei:sr3b.txt klasse 63 marke (3,1) ziel 41: keine, Knoten 7018992
+datei:sr3b.txt klasse 84 marke (3,23) ziel 41: keine, Knoten 6966346
+datei:sr3b.txt klasse 105 marke (4,16) ziel 41: keine, Knoten 6874618
+datei:sr3b.txt klasse 126 marke (7,9) ziel 41: keine, Knoten 6943609
+datei:sr3b.txt klasse 147 marke (8,1) ziel 41: keine, Knoten 7030881
+datei:sr3b.txt klasse 168 marke (12,7) ziel 41: keine, Knoten 6862537
+datei:sr3b.txt klasse 189 marke (15,12) ziel 41: keine, Knoten 7121386
+datei:sr3b.txt klasse 210 marke (26,18) ziel 41: keine, Knoten 6824653
+datei:sr3b.txt klasse 231 marke (34,8) ziel 41: keine, Knoten 6793076
+datei:sr3b.txt: 12 Klassen, Ziel 41, positiv 0, Knoten 83672663
+datei:sr4.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 6851563
+datei:sr4.txt klasse 7 marke (0,9) ziel 41: keine, Knoten 6819403
+datei:sr4.txt klasse 14 marke (1,2) ziel 41: keine, Knoten 6912518
+datei:sr4.txt klasse 21 marke (1,9) ziel 41: keine, Knoten 6909992
+datei:sr4.txt klasse 28 marke (1,16) ziel 41: keine, Knoten 6997475
+datei:sr4.txt klasse 35 marke (3,1) ziel 41: keine, Knoten 7093859
+datei:sr4.txt klasse 42 marke (3,11) ziel 41: keine, Knoten 6999198
+datei:sr4.txt klasse 49 marke (4,2) ziel 41: keine, Knoten 6786441
+datei:sr4.txt klasse 56 marke (18,3) ziel 41: keine, Knoten 6798244
+datei:sr4.txt klasse 63 marke (18,17) ziel 41: keine, Knoten 6797875
+datei:sr4.txt klasse 70 marke (18,28) ziel 41: keine, Knoten 6825477
+datei:sr4.txt klasse 77 marke (18,38) ziel 41: keine, Knoten 6766990
+datei:sr4.txt: 12 Klassen, Ziel 41, positiv 0, Knoten 82559035
+datei:sr5.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 9037237
+datei:sr5.txt klasse 1 marke (0,2) ziel 41: keine, Knoten 6980479
+datei:sr5.txt klasse 2 marke (0,4) ziel 41: keine, Knoten 13101757
+datei:sr5.txt klasse 3 marke (0,5) ziel 41: keine, Knoten 9093735
+datei:sr5.txt klasse 4 marke (0,8) ziel 41: keine, Knoten 9442967
+datei:sr5.txt klasse 5 marke (2,0) ziel 41: keine, Knoten 6668413
+datei:sr5.txt klasse 6 marke (2,3) ziel 41: keine, Knoten 7115083
+datei:sr5.txt klasse 7 marke (2,10) ziel 41: keine, Knoten 6850349
+datei:sr5.txt klasse 8 marke (2,18) ziel 41: keine, Knoten 6805545
+datei:sr5.txt klasse 9 marke (2,26) ziel 41: keine, Knoten 6773182
+datei:sr5.txt klasse 10 marke (2,34) ziel 41: keine, Knoten 6826136
+datei:sr5.txt klasse 11 marke (2,42) ziel 41: keine, Knoten 6747711
+datei:sr5.txt: 12 Klassen, Ziel 41, positiv 0, Knoten 95442594
+datei:sr6.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 6686019
+datei:sr6.txt: 1 Klassen, Ziel 41, positiv 0, Knoten 6686019
+== Untergrenzen (lokale Suche, Zeugen)
+andre:0 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 817/1032 1166/484 1843/575 1292/414 1983/1972 747/1698 538/2295 2374/1354 1271/2064 1445/1376 957/1881
+andre:0: Untergrenzen min 11 max 11
+andre:1 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 2136/849 1697/2386 461/2134 1445/2204 552/1607 901/688 217/1951 2053/1102 2171/1537 1292/2225 1166/322
+andre:1 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 747/2064 1697/575 817/1607 1187/1284 84/849 308/936 1355/1102 2171/2134 461/1881 217/1537 2248/414
+andre:1 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 901/2225 664/1446 873/2386 2136/1537 1927/1032 461/91 552/119 1899/758 2374/828 1271/2311 1292/601
+andre:1 klasse 3 marke (0,4): Untergrenze 11, Zeuge: 1187/1586 1983/1333 2053/1221 2171/1312 1271/119 538/1565 957/533 1166/1151 2136/1769 175/2113 1697/989
+andre:1 klasse 4 marke (0,9): Untergrenze 11, Zeuge: 629/2253 140/1516 901/1446 817/592 873/505 2374/2064 1508/940 1697/1698 1613/2295 1187/575 1529/354
+andre:1 klasse 5 marke (0,10): Untergrenze 11, Zeuge: 901/849 957/2155 664/1537 1899/2386 426/1516 1927/505 873/1263 1027/2183 2136/2295 1508/676 1529/1597
+andre:1 klasse 6 marke (0,17): Untergrenze 11, Zeuge: 2374/1720 1529/1972 2262/227 140/2042 252/1010 901/505 1899/70 2136/849 1508/2134 1927/2225 629/1284
+andre:1 klasse 7 marke (4,0): Untergrenze 11, Zeuge: 2374/638 2053/1453 1773/1249 552/1418 2171/2358 140/1024 1445/1755 1292/1944 1899/2085 1634/1138 175/91
+andre:1 klasse 8 marke (4,5): Untergrenze 12, Zeuge: 1773/633 901/1718 252/1483 1187/1586 2248/2031 817/1242 2374/1317 308/2004 1529/796 629/1903 538/527 2339/1348
+andre:1 klasse 9 marke (4,8): Untergrenze 12, Zeuge: 1166/307 1445/1254 2374/2359 140/886 873/2064 1292/1041 629/570 175/1105 664/1409 1927/804 252/123 2262/1894
+andre:1 klasse 10 marke (4,16): Untergrenze 12, Zeuge: 538/1739 1899/163 140/697 552/1330 1445/2311 1166/1502 2248/574 1027/1083 2374/915 1843/119 873/1381 1613/2230
+andre:1 klasse 11 marke (4,21): Untergrenze 12, Zeuge: 84/566 2262/1298 1292/1971 2053/93 1613/1603 1166/644 1634/1753 1983/1069 426/121 1508/491 747/842 1899/1629
+andre:1: Untergrenzen min 11 max 12
+andre:11 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 2262/1537 175/1794 1445/2204 1613/691 957/1446 1843/666 1899/1607 2339/210 629/1138 1103/315 901/182
+andre:11 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 426/1110 2374/2164 2053/1165 1927/105 2136/2032 664/2004 1983/978 901/287 873/315 1445/589 1697/2106
+andre:11 klasse 2 marke (2,0): Untergrenze 11, Zeuge: 2171/1375 1843/1348 1529/1690 1187/1748 1613/737 1292/926 84/1958 664/1110 461/105 2339/77 1166/351
+andre:11 klasse 3 marke (2,3): Untergrenze 11, Zeuge: 901/2225 664/688 1292/575 1355/2135 957/1140 2136/828 873/505 1103/321 1027/2348 252/1628 1899/1720
+andre:11 klasse 4 marke (2,4): Untergrenze 11, Zeuge: 1613/2042 1508/2240 1697/636 1166/1661 1529/919 1634/344 1773/290 461/1557 957/505 1271/2268 84/1585
+andre:11 klasse 5 marke (2,7): Untergrenze 11, Zeuge: 1983/1720 1445/1607 1271/2349 1927/344 2136/688 2374/1452 1899/2273 175/555 1843/1537 901/70 2053/2167
+andre:11 klasse 6 marke (2,8): Untergrenze 11, Zeuge: 2339/469 1445/2316 957/1961 1927/252 1508/1790 1027/849 873/786 175/2238 1697/2029 1773/414 2136/2134
+andre:11 klasse 7 marke (2,9): Untergrenze 14, Zeuge: 2136/2140 1843/2038 140/2243 217/649 1292/314 2339/930 1613/1052 1355/358 1187/1864 747/2346 252/2373 308/1524 1697/957 664/186
+andre:11 klasse 8 marke (2,10): Untergrenze 11, Zeuge: 461/97 1292/938 84/927 2248/1877 1613/2240 1508/1107 2053/2399 175/1821 901/1801 552/279 140/165
+andre:11 klasse 9 marke (2,11): Untergrenze 11, Zeuge: 1292/921 817/2174 1271/2251 1187/140 140/2295 2262/1009 2248/1263 1634/502 1927/1975 1697/322 552/607
+andre:11 klasse 10 marke (2,12): Untergrenze 12, Zeuge: 538/204 629/623 2136/1537 901/1010 664/1607 873/70 2374/484 1927/1172 426/140 1899/1446 1613/546 1634/281
+andre:11 klasse 11 marke (2,15): Untergrenze 11, Zeuge: 1027/2263 1355/2340 873/1645 140/2149 1983/161 1103/1972 308/1607 1773/704 1634/1284 538/125 901/895
+andre:11 klasse 12 marke (2,24): Untergrenze 11, Zeuge: 2339/2399 1843/805 1899/1193 84/1629 1187/1603 1697/1951 1166/947 2262/666 817/1446 2053/1402 2171/842
+andre:11 klasse 13 marke (2,27): Untergrenze 11, Zeuge: 217/828 2171/601 1697/2299 2248/1083 1634/638 1027/574 1529/163 957/1767 1103/252 1187/1712 552/1537
+andre:11: Untergrenzen min 11 max 14
+nearfield klasse 0 marke (0,1): Untergrenze 11, Zeuge: 1027/2119 2053/1313 1773/274 1697/915 461/2289 217/1381 426/601 538/732 957/681 2339/232 747/1564
+nearfield klasse 1 marke (0,2): Untergrenze 11, Zeuge: 1445/1079 901/1381 2374/854 461/732 873/1597 1355/2224 84/1509 538/337 1103/1886 140/2289 1508/1775
+nearfield klasse 2 marke (2,0): Untergrenze 11, Zeuge: 2053/1291 1983/2289 747/328 2262/2128 2339/62 2171/1249 308/474 1166/760 1027/1032 957/914 1292/1612
+nearfield klasse 3 marke (2,3): Untergrenze 13, Zeuge: 217/1798 901/616 1634/853 308/355 1983/915 140/2289 426/1269 1899/162 1773/697 2339/1668 1271/467 1445/1823 538/1561
+nearfield klasse 4 marke (2,5): Untergrenze 11, Zeuge: 817/393 1843/229 1271/828 175/970 2053/1207 552/549 1983/1816 1529/769 140/383 426/2289 1187/1082
+nearfield klasse 5 marke (2,6): Untergrenze 11, Zeuge: 664/913 1027/582 217/1699 1613/1368 873/1812 1445/396 1187/380 747/128 2171/853 1292/2367 1899/65
+nearfield klasse 6 marke (2,7): Untergrenze 11, Zeuge: 2339/1110 308/133 747/2339 175/301 140/1369 1927/1941 1187/1145 817/2213 1271/1655 901/1690 1292/344
+nearfield klasse 7 marke (2,9): Untergrenze 11, Zeuge: 252/362 957/1022 1697/2045 538/642 817/274 1508/401 2136/1297 1634/1449 426/1858 2339/1157 461/2125
+nearfield klasse 8 marke (2,10): Untergrenze 12, Zeuge: 747/2241 84/2064 2171/1303 957/835 2339/2010 1843/239 1634/2394 629/1628 1187/374 1271/743 1927/1229 1613/1812
+nearfield klasse 9 marke (2,36): Untergrenze 11, Zeuge: 1027/1153 1983/1338 1613/443 1292/626 252/702 84/919 2262/2148 175/1572 1355/158 1508/1504 538/1631
+nearfield: Untergrenzen min 11 max 13
+andre:3 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 1899/287 664/2032 2053/105 1773/1284 1103/1972 1508/1006 2248/1951 1166/414 1613/1794 217/182 140/210
+andre:3 klasse 1 marke (0,2): Untergrenze 12, Zeuge: 1613/698 538/189 1634/2171 1355/1102 217/1860 2248/1032 1899/1697 664/112 252/936 552/1355 2171/2381 1697/414
+andre:3 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 140/182 2374/287 1773/105 1027/1927 426/308 1355/2007 2339/2211 1634/1411 308/561 1445/1320 84/2099
+andre:3 klasse 3 marke (0,4): Untergrenze 11, Zeuge: 2339/1060 1271/645 2248/2059 1899/210 2053/1243 1027/989 461/2269 1508/1656 84/1769 1355/349 175/2253
+andre:3 klasse 4 marke (0,9): Untergrenze 11, Zeuge: 426/1102 957/1827 2053/940 1634/70 1103/1380 1843/1904 1445/1972 1027/194 901/828 1899/1698 1355/2176
+andre:3 klasse 5 marke (0,10): Untergrenze 11, Zeuge: 817/1806 957/676 1271/414 1899/1172 629/96 2248/1881 461/1628 1027/1263 217/322 140/2078 1843/1354
+andre:3 klasse 6 marke (0,17): Untergrenze 12, Zeuge: 1899/70 426/688 140/1839 817/1253 1927/2064 747/332 2136/1172 2374/414 901/2042 664/1102 873/484 252/1811
+andre:3 klasse 7 marke (2,0): Untergrenze 11, Zeuge: 1508/1159 84/259 538/1881 1445/596 2248/1102 2374/344 873/70 1187/575 629/1720 1899/2316 426/1263
+andre:3 klasse 8 marke (2,3): Untergrenze 11, Zeuge: 2339/1615 1634/538 1508/1801 873/129 1899/844 426/998 140/963 175/1034 217/1643 664/1531 1027/616
+andre:3 klasse 9 marke (2,7): Untergrenze 11, Zeuge: 1927/2295 426/1951 2374/2204 217/2031 308/425 901/1354 1899/1516 2136/828 1843/1007 664/596 1773/2137
+andre:3 klasse 10 marke (2,9): Untergrenze 11, Zeuge: 2248/1720 1634/758 629/1951 1843/2323 461/1102 140/2134 1187/815 901/70 1613/344 817/1604 873/919
+andre:3 klasse 11 marke (2,10): Untergrenze 11, Zeuge: 426/1628 1773/140 664/1362 957/838 252/414 1292/2295 461/1172 175/1284 308/940 1927/1972 1983/2064
+andre:3 klasse 12 marke (2,14): Untergrenze 11, Zeuge: 664/2386 1899/575 2171/2151 2136/2064 873/1376 1927/1972 426/1516 175/397 2374/1446 2262/811 84/1737
+andre:3 klasse 13 marke (2,15): Untergrenze 12, Zeuge: 2339/2316 817/1685 1613/2131 2374/2204 664/919 2136/1376 1927/849 1634/1105 901/688 1899/1607 747/1894 426/1972
+andre:3 klasse 14 marke (2,18): Untergrenze 11, Zeuge: 1166/1263 1843/1881 1292/2134 1445/1205 2262/1924 2171/688 873/58 1899/1338 84/849 217/1010 747/1284
+andre:3 klasse 15 marke (2,19): Untergrenze 11, Zeuge: 84/2301 1292/758 2248/666 252/1473 1529/575 664/1720 957/919 1027/2386 1445/414 2136/505 1697/2225
+andre:3 klasse 16 marke (2,24): Untergrenze 11, Zeuge: 552/1236 1634/2367 1166/688 817/940 140/919 2374/1951 629/2134 1445/2064 1983/1578 1292/1313 538/1010
+andre:3 klasse 17 marke (2,25): Untergrenze 12, Zeuge: 1899/1951 461/1789 552/1447 2136/575 664/322 2374/1032 1927/2134 873/758 426/1628 1355/519 901/1284 1103/652
+andre:3 klasse 18 marke (2,27): Untergrenze 11, Zeuge: 1927/849 2136/1354 1983/1446 1634/2391 873/666 2374/1193 1899/1032 426/2134 901/1537 1508/551 664/322
+andre:3 klasse 19 marke (3,0): Untergrenze 11, Zeuge: 2339/1298 873/2346 901/2183 1697/2241 1027/77 1508/1060 1445/873 2136/2032 461/2141 1983/1081 1529/1235
+andre:3 klasse 20 marke (3,1): Untergrenze 11, Zeuge: 1773/231 140/2244 1103/2165 2374/1825 1697/78 1445/979 629/345 2262/1898 1634/767 2248/1102 84/1032
+andre:3 klasse 21 marke (3,2): Untergrenze 13, Zeuge: 2248/537 1613/158 308/348 901/2213 1773/1613 664/1159 1529/1116 538/551 552/331 2374/1299 1634/1638 2171/1953 140/687
+andre:3 klasse 22 marke (3,4): Untergrenze 11, Zeuge: 1187/1516 1899/1446 1529/1607 1697/79 2262/664 538/2163 629/1032 2374/1716 2171/828 1445/1698 1103/211
+andre:3 klasse 23 marke (3,5): Untergrenze 11, Zeuge: 1103/688 747/186 175/1375 552/559 140/2034 629/661 1927/2166 84/1140 1613/849 217/1345 817/1107
+andre:3 klasse 24 marke (3,6): Untergrenze 11, Zeuge: 84/1348 1103/1903 1634/2375 2339/1690 2248/1317 629/869 1613/231 2374/1034 461/1263 817/344 1508/322
+andre:3 klasse 25 marke (3,8): Untergrenze 11, Zeuge: 1927/1553 140/758 84/1051 2171/1952 552/272 1445/2114 1103/1307 308/1079 461/1686 664/688 2262/1628
+andre:3 klasse 26 marke (3,9): Untergrenze 11, Zeuge: 2171/83 2248/1471 1613/1083 1697/125 552/1633 1927/704 2053/376 2339/238 1445/1823 957/1934 175/764
+andre:3 klasse 27 marke (3,10): Untergrenze 11, Zeuge: 1634/1288 252/2240 901/68 957/174 2248/1535 1187/1625 873/1444 2171/879 1697/2030 1271/1610 1103/1748
+andre:3 klasse 28 marke (3,11): Untergrenze 11, Zeuge: 664/732 1166/2064 2262/1472 2339/666 1445/140 84/301 252/1919 817/2215 873/2012 426/1885 1027/2320
+andre:3 klasse 29 marke (3,12): Untergrenze 11, Zeuge: 1166/1859 2339/237 552/1533 1103/657 2136/484 252/140 1899/303 1697/2234 901/1158 217/524 2374/2119
+andre:3 klasse 30 marke (3,16): Untergrenze 14, Zeuge: 1899/708 2248/1504 2374/2398 84/1790 552/1119 252/366 629/486 1271/172 1634/1252 140/281 901/623 1697/140 538/828 2262/736
+andre:3 klasse 31 marke (3,17): Untergrenze 11, Zeuge: 1355/1823 252/1575 308/1067 873/1418 1166/2147 552/2167 1927/984 1843/591 901/2002 2053/2038 1773/314
+andre:3 klasse 32 marke (3,21): Untergrenze 11, Zeuge: 1027/2064 1634/1870 1843/1937 1773/575 957/2334 1983/1567 1271/1308 217/1053 1613/940 1166/1446 1508/140
+andre:3 klasse 33 marke (3,22): Untergrenze 11, Zeuge: 217/570 1927/1102 1445/1279 1983/804 1103/2295 1843/2064 1508/1172 2374/344 873/2172 1529/401 2136/231
+andre:3 klasse 34 marke (9,0): Untergrenze 11, Zeuge: 664/1972 2262/1951 873/143 1027/1783 1899/1516 2339/1010 252/380 1187/1446 1983/2204 1355/1860 1927/228
+andre:3 klasse 35 marke (9,1): Untergrenze 11, Zeuge: 2374/1172 1697/919 664/161 2136/828 2053/1354 873/231 2171/558 461/2140 217/109 175/1659 1843/940
+andre:3 klasse 36 marke (9,2): Untergrenze 11, Zeuge: 2262/1354 140/344 817/2042 1529/1516 175/1858 2171/1677 1983/596 1773/673 2374/1174 1355/940 552/568
+andre:3 klasse 37 marke (9,3): Untergrenze 11, Zeuge: 1697/1521 629/1131 2262/1998 1843/57 957/660 747/2064 552/947 217/2149 1187/186 140/1777 2053/775
+andre:3 klasse 38 marke (9,4): Untergrenze 14, Zeuge: 1508/1789 1843/1079 2136/1387 957/984 217/1947 2171/1524 84/1463 175/62 629/1052 2053/717 2248/1575 2374/2167 1271/744 461/591
+andre:3 klasse 39 marke (9,7): Untergrenze 11, Zeuge: 1529/2182 461/1951 140/140 252/1177 1613/252 1843/858 629/2017 664/2154 1634/1698 1355/2295 175/1542
+andre:3 klasse 40 marke (9,10): Untergrenze 12, Zeuge: 664/1951 1355/1497 426/2042 1445/1068 2053/63 1927/231 1697/1571 1899/2064 901/1354 1983/168 1103/2153 2136/758
+andre:3 klasse 41 marke (9,13): Untergrenze 11, Zeuge: 2262/1607 1773/1312 1634/1032 817/1235 308/1516 1613/2204 140/414 2248/1938 1166/252 461/1881 84/2147
+andre:3 klasse 42 marke (9,14): Untergrenze 11, Zeuge: 2374/1376 1927/1010 1899/1698 901/2064 873/2295 426/596 664/1537 1271/2012 1292/1062 1773/1189 2136/1881
+andre:3 klasse 43 marke (9,15): Untergrenze 11, Zeuge: 1773/985 2248/2011 252/2316 308/161 1613/587 1529/1607 84/1860 140/1537 2171/2134 873/1193 1103/666
+andre:3 klasse 44 marke (9,17): Untergrenze 11, Zeuge: 2248/1172 1355/1821 1103/2373 1292/635 2262/575 1529/828 873/1554 217/423 1773/1284 552/849 84/661
+andre:3 klasse 45 marke (9,18): Untergrenze 11, Zeuge: 664/1491 2053/886 140/1193 873/1010 1445/2204 1843/758 1529/1790 2262/2042 2136/725 538/1720 1292/95
+andre:3 klasse 46 marke (9,20): Untergrenze 11, Zeuge: 1899/1881 426/70 901/1607 552/940 1927/344 2374/1193 873/1376 664/140 1843/733 1773/1815 2136/1628
+andre:3 klasse 47 marke (9,23): Untergrenze 12, Zeuge: 2374/758 873/484 252/2324 1927/1284 2262/395 140/62 664/161 1899/2204 2171/1051 2136/575 901/1516 426/1860
+andre:3 klasse 48 marke (9,25): Untergrenze 11, Zeuge: 2374/1790 873/1881 1899/70 664/1972 426/1698 901/2225 552/108 2136/231 1103/454 1355/2346 461/1316
+andre:3 klasse 49 marke (9,26): Untergrenze 11, Zeuge: 426/2134 1899/2225 873/1172 1292/1520 1634/913 1613/1360 1271/361 664/252 2136/1607 901/1446 1927/1951
+andre:3 klasse 50 marke (9,28): Untergrenze 11, Zeuge: 1983/322 140/1860 1355/1446 461/484 747/1622 2136/546 873/1607 1103/2145 1899/1698 2339/623 1187/2225
+andre:3 klasse 51 marke (9,31): Untergrenze 11, Zeuge: 461/849 2136/2051 957/231 1529/131 308/1429 1355/2295 817/70 1697/822 175/1698 217/1639 426/1376
+andre:3 klasse 52 marke (9,33): Untergrenze 11, Zeuge: 2136/1446 1899/1263 1927/344 217/1901 873/575 426/1720 2374/1032 84/107 901/1972 175/973 664/1860
+andre:3 klasse 53 marke (9,39): Untergrenze 12, Zeuge: 1103/2329 1027/1158 957/1368 873/2042 2374/2064 1927/140 1355/1777 426/1193 2136/1102 1899/1698 664/2225 901/1628
+andre:3 klasse 54 marke (9,41): Untergrenze 11, Zeuge: 2248/1102 1103/1790 175/1139 217/252 84/1245 629/1321 552/2386 538/317 252/1446 1027/2134 308/2243
+andre:3 klasse 55 marke (9,49): Untergrenze 11, Zeuge: 1927/322 873/688 461/527 426/1607 1899/2295 2374/1537 901/1376 2136/2042 140/1348 552/897 664/1172
+andre:3 klasse 56 marke (10,0): Untergrenze 11, Zeuge: 901/688 1899/231 308/1577 957/76 217/970 1027/2128 664/140 873/1376 2136/1790 426/1951 2374/484
+andre:3 klasse 57 marke (10,2): Untergrenze 11, Zeuge: 664/344 817/1669 1927/140 426/1010 538/405 1899/1790 629/2325 2374/688 2136/849 747/1061 901/2042
+andre:3 klasse 58 marke (10,3): Untergrenze 11, Zeuge: 1843/1517 2248/2382 817/1168 426/1983 664/365 1445/763 1103/1915 901/695 1027/1423 1508/61 461/2155
+andre:3 klasse 59 marke (10,9): Untergrenze 12, Zeuge: 2248/1605 664/1446 2339/921 1927/140 2374/1537 873/1284 1271/733 2136/1698 1292/1815 1899/344 426/2042 901/1951
+andre:3 klasse 60 marke (10,13): Untergrenze 11, Zeuge: 901/1263 426/2316 1027/739 957/1395 308/1368 1773/275 1927/596 1843/987 2374/2134 217/1158 1899/1881
+andre:3 klasse 61 marke (10,14): Untergrenze 11, Zeuge: 1355/828 817/954 2339/161 2262/1125 175/1882 1166/484 2248/849 461/1446 84/1607 957/2134 2136/70
+andre:3 klasse 62 marke (10,15): Untergrenze 12, Zeuge: 1773/174 2136/919 1899/1032 426/1881 873/1516 308/1529 664/2316 1843/2121 1927/140 217/1292 901/2295 2374/1376
+andre:3 klasse 63 marke (10,18): Untergrenze 11, Zeuge: 175/2316 2053/1860 1271/1714 664/1172 2374/1209 1613/1790 1843/2026 873/161 1773/281 84/394 2171/366
+andre:3 klasse 64 marke (10,19): Untergrenze 12, Zeuge: 1899/828 664/919 1983/83 873/1010 2374/1881 2136/688 1927/758 2053/2373 426/140 2339/1322 901/414 2248/2166
+andre:3 klasse 65 marke (10,26): Untergrenze 11, Zeuge: 1355/895 2136/344 1843/231 217/2386 1529/1093 252/1076 629/1972 2374/1516 957/2042 1983/1816 1697/1376
+andre:3 klasse 66 marke (10,28): Untergrenze 11, Zeuge: 552/2240 1899/2042 175/1010 664/1243 1445/1557 426/1032 1773/1720 1613/2268 2136/2134 1292/1354 1529/1585
+andre:3 klasse 67 marke (10,33): Untergrenze 12, Zeuge: 426/1860 308/859 1927/1951 140/754 873/1698 664/1628 901/596 252/1885 2136/1720 1899/1516 217/1780 2374/140
+andre:3 klasse 68 marke (10,48): Untergrenze 11, Zeuge: 1613/1010 901/1972 873/555 140/1193 664/633 1508/70 1983/451 2171/1135 1773/758 817/344 1697/1698
+andre:3: Untergrenzen min 11 max 14
+andre:5 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 1634/2346 1899/2059 1166/2295 1927/2225 664/666 1508/1628 252/1172 1292/1972 2339/140 140/2164 1843/1284
+andre:5 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 2339/1354 2136/1102 252/1607 461/1564 1166/2204 1697/2381 957/1698 901/1951 664/671 1445/252 1103/70
+andre:5 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 873/161 664/666 2374/1628 1927/1860 140/2311 1103/2073 1899/940 1355/496 426/2386 2136/849 252/601
+andre:5 klasse 3 marke (0,4): Untergrenze 14, Zeuge: 140/1565 84/2344 664/2004 552/1748 2248/1242 957/1333 873/1033 1292/1769 2136/2164 901/454 1271/716 308/393 1927/210 2053/119
+andre:5 klasse 4 marke (0,9): Untergrenze 11, Zeuge: 2136/1102 1271/666 1927/575 2171/1607 1899/2295 426/252 664/2386 2053/1220 2374/1284 1634/592 873/1446
+andre:5 klasse 5 marke (0,10): Untergrenze 11, Zeuge: 1271/1138 957/1841 308/1342 1613/907 2053/1717 1508/472 1529/128 1166/2094 747/1251 1773/1321 426/796
+andre:5 klasse 6 marke (0,17): Untergrenze 11, Zeuge: 1027/2204 2262/1284 1697/1607 308/1010 1445/2295 873/596 426/688 2374/1951 1899/1193 1271/332 2136/1032
+andre:5 klasse 7 marke (2,0): Untergrenze 11, Zeuge: 2262/828 1613/596 1166/1522 2136/943 1983/657 1445/1578 2248/1881 1027/2134 308/414 2374/1655 426/2367
+andre:5 klasse 8 marke (2,1): Untergrenze 12, Zeuge: 1927/1354 664/1172 426/919 2136/1720 901/940 1843/530 2374/414 1899/2386 1773/1926 1292/1689 1271/767 873/1263
+andre:5 klasse 9 marke (2,3): Untergrenze 11, Zeuge: 2374/484 664/919 1983/1554 2053/214 873/688 2136/1860 629/1698 901/2316 1899/70 426/1446 1927/1972
+andre:5 klasse 10 marke (2,4): Untergrenze 15, Zeuge: 1899/138 217/2232 1773/1336 1103/1202 84/1543 957/2154 1634/340 1445/1034 873/1772 1271/457 426/779 175/1166 2374/1711 1508/1292 1613/345
+andre:5 klasse 11 marke (2,6): Untergrenze 12, Zeuge: 873/2064 901/1446 629/1347 664/414 1927/849 426/1881 2136/1032 538/1109 1899/2386 2262/293 2374/1193 2171/2163
+andre:5 klasse 12 marke (2,7): Untergrenze 11, Zeuge: 1697/1558 873/1690 1983/252 461/1718 140/2295 2136/322 629/769 1843/2064 552/2375 426/575 538/1516
+andre:5 klasse 13 marke (2,9): Untergrenze 12, Zeuge: 1187/2023 1027/313 901/1951 2374/70 957/1890 1927/2064 873/1172 664/1607 1899/140 426/666 2136/252 1166/180
+andre:5 klasse 14 marke (2,10): Untergrenze 11, Zeuge: 552/852 308/1445 84/954 252/767 2262/525 957/1210 1613/399 1697/89 1166/1521 817/165 1529/1068
+andre:5 klasse 15 marke (2,11): Untergrenze 11, Zeuge: 1773/1126 664/1698 2374/70 175/575 873/140 2136/1376 1899/252 1843/2180 426/1720 901/484 1927/1537
+andre:5 klasse 16 marke (2,12): Untergrenze 11, Zeuge: 426/940 1899/1446 2374/414 2136/505 1927/1972 664/2204 2171/1596 901/666 1697/1419 873/1263 1445/1817
+andre:5 klasse 17 marke (2,14): Untergrenze 12, Zeuge: 873/252 426/666 2136/2225 2374/1172 1927/1881 1613/2262 901/688 664/1516 1634/629 1508/1445 1899/1010 1529/1103
+andre:5 klasse 18 marke (2,15): Untergrenze 11, Zeuge: 2053/1032 2339/1698 1355/2042 84/344 175/1516 2374/1172 2136/2064 1927/849 1899/505 217/1570 873/1881
+andre:5 klasse 19 marke (2,17): Untergrenze 11, Zeuge: 2136/1172 1899/484 308/1994 217/2364 426/322 1843/1089 901/1720 873/2225 1773/1641 664/2204 2374/414
+andre:5 klasse 20 marke (2,18): Untergrenze 11, Zeuge: 2136/1284 1843/1951 1983/1888 2171/1747 629/849 2374/596 1355/414 252/1102 1927/1516 84/1972 1899/2295
+andre:5 klasse 21 marke (2,19): Untergrenze 11, Zeuge: 1927/270 1843/1959 629/849 2339/1032 1292/161 1773/1790 1271/575 873/2042 175/60 664/344 1899/1263
+andre:5 klasse 22 marke (2,20): Untergrenze 11, Zeuge: 817/919 252/2064 2053/244 1445/688 1027/252 1271/755 1983/940 1187/70 552/1881 1508/2296 1927/2386
+andre:5 klasse 23 marke (2,22): Untergrenze 12, Zeuge: 664/1516 1899/1354 1166/2114 2136/1446 873/2042 2262/1553 2171/2370 1927/1032 901/1628 1187/272 2374/161 426/849
+andre:5 klasse 24 marke (2,23): Untergrenze 11, Zeuge: 538/849 1271/2064 1508/140 817/445 1103/2386 1355/161 1773/666 252/389 2136/927 1899/1785 217/1193
+andre:5 klasse 25 marke (2,24): Untergrenze 11, Zeuge: 1027/70 747/1533 1697/1516 2262/2367 1613/140 1103/1376 252/252 1292/1354 817/1102 1271/1720 2374/2042
+andre:5 klasse 26 marke (2,27): Untergrenze 11, Zeuge: 1103/1416 308/504 1187/1698 1773/1328 1697/2064 217/231 1445/2204 1927/1432 538/1472 2171/1172 1271/1790
+andre:5 klasse 27 marke (2,28): Untergrenze 12, Zeuge: 1027/1314 2248/1551 1899/1193 873/1446 2339/1684 901/1376 426/940 1187/413 1166/71 957/1921 1927/1790 664/1881
+andre:5 klasse 28 marke (3,0): Untergrenze 11, Zeuge: 84/1354 2339/1720 1899/2386 1166/496 538/2295 2374/859 2248/1494 217/1780 1983/301 1773/1885 2053/919
+andre:5 klasse 29 marke (3,1): Untergrenze 11, Zeuge: 664/2064 1103/868 873/1516 2374/1010 426/2134 1445/631 901/1032 1899/1951 1927/688 1697/449 1355/212
+andre:5 klasse 30 marke (3,2): Untergrenze 11, Zeuge: 1634/1790 1843/1239 664/1972 1927/1455 2136/2295 84/1102 2339/315 538/1662 1166/1354 1445/344 1983/940
+andre:5 klasse 31 marke (3,4): Untergrenze 11, Zeuge: 873/92 2262/1978 2374/405 552/685 426/1162 629/691 175/302 664/2064 1843/1288 1292/218 1899/1675
+andre:5 klasse 32 marke (3,6): Untergrenze 12, Zeuge: 308/1793 901/140 1899/1446 217/663 2136/344 664/828 2374/322 1927/2386 426/161 873/1516 1271/1374 1292/690
+andre:5 klasse 33 marke (3,7): Untergrenze 11, Zeuge: 873/1284 1187/1607 2248/140 84/870 1843/1720 2374/2134 461/1687 1697/2240 1166/2064 957/977 2339/2386
+andre:5 klasse 34 marke (3,9): Untergrenze 12, Zeuge: 664/1376 629/332 901/596 1899/1446 2171/2018 2262/964 426/70 538/1253 873/1698 2136/484 2374/666 1927/1172
+andre:5 klasse 35 marke (3,10): Untergrenze 11, Zeuge: 817/1605 252/972 1445/253 1697/1249 1927/1912 1843/123 217/731 2136/497 2053/2064 1027/1991 747/1857
+andre:5 klasse 36 marke (3,11): Untergrenze 11, Zeuge: 1773/91 2136/688 426/849 664/1032 873/161 901/758 84/2046 2374/1720 1899/2386 1843/119 175/915
+andre:5 klasse 37 marke (3,12): Untergrenze 11, Zeuge: 901/1446 1927/2042 2339/777 1899/2295 2248/121 747/1629 252/302 426/2225 2374/2064 817/1971 140/616
+andre:5 klasse 38 marke (3,14): Untergrenze 12, Zeuge: 2374/2134 2136/484 1634/335 1899/70 664/1628 1613/2282 1529/1861 1508/2203 873/1446 426/252 901/575 1927/161
+andre:5 klasse 39 marke (3,15): Untergrenze 11, Zeuge: 664/2221 1187/1032 2374/1371 252/2134 1355/2042 1634/2316 461/1010 1983/919 901/161 1773/1860 2053/267
+andre:5 klasse 40 marke (3,17): Untergrenze 11, Zeuge: 2171/1667 2339/1367 461/414 217/1537 817/2042 1355/1604 1843/1628 140/243 2248/1102 1634/1284 901/688
+andre:5 klasse 41 marke (3,18): Untergrenze 11, Zeuge: 461/1881 2262/1288 426/849 1773/1403 2374/231 664/1446 1927/1010 2136/2225 2171/157 1899/2042 1843/1327
+andre:5 klasse 42 marke (3,19): Untergrenze 12, Zeuge: 873/1720 84/818 175/2396 664/1951 1927/1354 426/1284 901/1376 1899/688 2374/1537 1773/1196 2136/1607 1843/2222
+andre:5 klasse 43 marke (3,20): Untergrenze 11, Zeuge: 2339/137 538/1191 1166/1860 140/322 2171/2042 84/70 175/2316 901/2386 1529/919 629/1528 1843/484
+andre:5 klasse 44 marke (3,22): Untergrenze 11, Zeuge: 664/252 901/828 1927/1516 426/484 1103/1357 873/2064 2136/414 2374/1010 1899/1284 252/895 1355/2383
+andre:5 klasse 45 marke (3,23): Untergrenze 11, Zeuge: 901/2225 1292/1881 1445/1193 1697/2204 1508/1446 1103/862 1983/688 1271/322 957/2295 747/575 84/1818
+andre:5 klasse 46 marke (3,24): Untergrenze 11, Zeuge: 1927/1193 664/344 2248/655 2374/1284 426/849 1899/1516 873/231 2136/1607 1529/2148 901/70 1508/2281
+andre:5 klasse 47 marke (3,27): Untergrenze 11, Zeuge: 1355/996 1166/1537 901/1860 2136/322 873/1972 2374/231 664/1881 1103/863 1927/1032 426/484 1899/344
+andre:5 klasse 48 marke (3,28): Untergrenze 11, Zeuge: 2262/2175 817/758 2171/1010 629/1207 1508/505 461/1032 1529/596 1166/688 1445/2316 1103/1114 1697/1910
+andre:5 klasse 49 marke (4,0): Untergrenze 11, Zeuge: 2262/796 1613/1214 664/2164 2136/1899 2339/1690 1697/582 2053/1277 2171/1109 1773/1944 1271/105 747/603
+andre:5 klasse 50 marke (4,1): Untergrenze 11, Zeuge: 2053/1516 1508/2386 252/2064 957/1719 1983/2272 747/2244 1613/449 84/979 664/2134 1697/1689 2171/1354
+andre:5 klasse 51 marke (4,2): Untergrenze 11, Zeuge: 2262/347 2136/568 1271/227 2053/2239 1027/691 1927/858 1445/2117 1103/2281 1292/1374 1187/1633 426/628
+andre:5 klasse 52 marke (4,3): Untergrenze 11, Zeuge: 901/625 1271/2176 2171/1884 2248/903 252/1599 2374/1772 217/1505 629/2344 664/779 1445/2279 1355/181
+andre:5 klasse 53 marke (4,5): Untergrenze 11, Zeuge: 1187/2064 629/663 1613/1374 2339/796 1508/690 1634/1317 1292/1007 461/1793 217/2204 747/1348 1529/2137
+andre:5 klasse 54 marke (4,8): Untergrenze 11, Zeuge: 552/1685 1292/1570 308/164 1355/1958 140/1409 2136/886 1508/401 1983/442 1166/881 2171/1041 1027/279
+andre:5 klasse 55 marke (4,9): Untergrenze 11, Zeuge: 252/2122 2374/69 817/438 664/130 1697/1307 1529/2232 140/564 1843/305 1927/782 1292/1665 629/2311
+andre:5 klasse 56 marke (4,10): Untergrenze 14, Zeuge: 552/952 2248/1563 1271/484 1773/596 1899/521 175/541 140/1338 1445/328 1508/1860 1927/883 1187/1405 1166/1010 84/2266 957/1169
+andre:5 klasse 57 marke (4,13): Untergrenze 14, Zeuge: 747/2301 1843/325 2262/562 1027/866 1355/1959 426/231 1445/1075 2374/344 1983/1638 2136/1263 2339/270 1103/1965 1697/1098 1927/1790
+andre:5 klasse 58 marke (4,16): Untergrenze 11, Zeuge: 2248/697 1634/91 426/1381 1187/119 1983/935 140/161 1927/1607 1355/915 84/828 873/1712 1899/666
+andre:5 klasse 59 marke (4,17): Untergrenze 11, Zeuge: 1166/504 629/1012 817/1969 2248/1581 747/546 538/1229 1634/2224 1355/1521 1103/2010 2136/133 2374/1452
+andre:5 klasse 60 marke (4,21): Untergrenze 11, Zeuge: 1445/1914 1773/2064 426/2316 2136/2276 1103/491 1613/1753 461/235 1166/1284 2339/1222 747/2399 217/2225
+andre:5 klasse 61 marke (4,25): Untergrenze 11, Zeuge: 1899/396 552/596 252/724 2171/89 217/1422 1983/1974 1927/2232 1697/264 1529/1628 1634/1394 1355/508
+andre:5 klasse 62 marke (4,26): Untergrenze 14, Zeuge: 629/1697 538/1507 873/1032 1697/2171 2248/2333 461/1631 1773/2361 1927/322 2136/849 1634/823 84/1097 175/2010 1187/642 1445/1526
+andre:5: Untergrenzen min 11 max 15
+andre:7 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 2248/1516 1899/2346 308/1284 1773/2032 817/1354 140/666 2136/182 901/105 175/1720 664/414 957/1881
+andre:7 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 538/1487 552/112 217/1881 1445/2276 1529/1010 252/433 140/217 629/2381 664/1860 1355/828 1166/1564
+andre:7 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 2339/1138 1983/652 461/531 2374/901 1027/835 175/217 308/1249 664/2059 2262/77 2171/1006 901/1776
+andre:7 klasse 3 marke (0,4): Untergrenze 11, Zeuge: 2262/349 664/1495 1187/624 1445/1452 1508/1930 1355/807 817/1375 2136/1333 461/989 1166/1656 1697/210
+andre:7 klasse 4 marke (2,0): Untergrenze 11, Zeuge: 217/596 1027/922 1697/259 1899/1655 629/524 2053/140 84/657 957/1711 1103/1010 1843/1047 2374/943
+andre:7 klasse 5 marke (2,3): Untergrenze 11, Zeuge: 1983/1685 140/998 1773/462 1445/928 1271/1919 629/2247 957/2261 84/963 2262/1461 2053/1836 747/311
+andre:7 klasse 6 marke (2,7): Untergrenze 11, Zeuge: 1634/161 1292/1348 2136/1822 1355/425 1529/231 873/596 664/1452 461/1586 2171/505 217/2031 1103/919
+andre:7 klasse 7 marke (2,9): Untergrenze 11, Zeuge: 664/2064 1927/1102 2136/703 175/180 1529/1025 1899/2204 252/578 140/1045 1292/758 901/484 1027/1860
+andre:7 klasse 8 marke (2,10): Untergrenze 11, Zeuge: 552/466 252/508 747/1409 2053/1681 1613/189 140/89 1355/1612 1445/1445 664/767 2136/1964 1634/1478
+andre:7 klasse 9 marke (2,14): Untergrenze 14, Zeuge: 1927/1284 873/1172 664/666 2374/70 1445/2047 1508/1445 426/1032 629/811 1166/397 1613/1765 1529/1103 2339/308 1634/369 1292/629
+andre:7 klasse 10 marke (2,15): Untergrenze 14, Zeuge: 1355/1172 1529/1958 1983/2027 1843/1409 217/1853 664/442 1773/743 84/70 2053/279 538/1570 873/1552 1634/2131 1697/2225 2171/1446
+andre:7 klasse 11 marke (2,18): Untergrenze 11, Zeuge: 901/849 1899/322 1271/268 873/414 2374/2064 2136/1284 252/883 140/380 1927/484 1292/742 664/1032
+andre:7 klasse 12 marke (2,19): Untergrenze 11, Zeuge: 308/2229 84/505 1697/414 1634/1720 1292/1537 538/344 1529/1790 901/688 140/231 2248/322 747/866
+andre:7 klasse 13 marke (2,24): Untergrenze 11, Zeuge: 2262/2234 873/1446 1899/344 2171/657 1927/231 2136/596 426/2064 747/92 2374/1354 664/1860 817/462
+andre:7 klasse 14 marke (2,27): Untergrenze 11, Zeuge: 84/1537 873/1707 2248/1416 175/1472 217/1193 2374/1602 1355/484 1773/2134 664/1120 1634/2225 2171/1263
+andre:7 klasse 15 marke (3,0): Untergrenze 11, Zeuge: 1103/1727 84/1144 2136/77 1529/421 552/2346 664/1690 1613/1404 629/1060 1899/463 252/1320 1773/1557
+andre:7 klasse 16 marke (3,1): Untergrenze 11, Zeuge: 1843/2244 873/1477 1166/291 1508/1376 629/1926 1613/231 308/322 1355/1898 747/70 1983/1798 2262/1560
+andre:7 klasse 17 marke (3,2): Untergrenze 11, Zeuge: 629/1869 2339/191 957/677 1773/120 1103/1529 552/411 1292/1116 538/537 426/1236 252/930 2248/2334
+andre:7 klasse 18 marke (3,4): Untergrenze 11, Zeuge: 1445/79 1292/2005 1613/111 140/1823 664/1951 1187/2134 175/1446 1529/1217 1508/1109 1843/1001 1927/1321
+andre:7 klasse 19 marke (3,5): Untergrenze 11, Zeuge: 2374/919 1529/214 2339/186 2248/1375 552/2042 1027/559 426/2064 217/2003 1983/1881 140/287 84/105
+andre:7 klasse 20 marke (3,6): Untergrenze 11, Zeuge: 1773/869 873/2375 175/1452 2374/322 1899/70 1697/666 1634/1034 252/2137 1983/1483 2339/1690 2248/1110
+andre:7 klasse 21 marke (3,8): Untergrenze 11, Zeuge: 629/1446 461/2042 1166/2370 2248/814 664/1686 1613/2324 175/395 817/758 901/1952 2339/849 2171/1193
+andre:7 klasse 22 marke (3,9): Untergrenze 11, Zeuge: 817/1159 1634/704 1445/1237 175/1590 1983/1073 629/1758 1187/1119 747/2329 1697/1530 2053/1475 1355/1823
+andre:7 klasse 23 marke (3,10): Untergrenze 11, Zeuge: 817/341 1103/1429 664/2267 629/75 2262/2225 1508/666 552/1354 1271/1471 1613/252 1697/849 1187/1785
+andre:7 klasse 24 marke (3,11): Untergrenze 11, Zeuge: 2339/849 1899/1881 2053/2386 873/1790 461/1860 2171/1698 1292/1102 252/1263 308/1472 175/2320 1103/1432
+andre:7 klasse 25 marke (3,12): Untergrenze 12, Zeuge: 664/484 1508/1533 1927/414 1843/1395 873/1881 1773/739 2374/575 901/1720 1529/165 426/1951 1899/140 2136/2064
+andre:7 klasse 26 marke (3,13): Untergrenze 11, Zeuge: 1508/919 1773/841 901/2134 1292/1516 1899/1607 426/666 2374/2386 873/1032 552/413 538/1881 2136/1446
+andre:7 klasse 27 marke (3,16): Untergrenze 11, Zeuge: 175/1860 1271/919 1697/828 2248/688 1529/67 873/1032 664/1119 2262/1964 1899/1951 140/623 308/1726
+andre:7 klasse 28 marke (3,17): Untergrenze 14, Zeuge: 2262/1067 1843/1079 2171/1524 1187/1962 2136/1387 1355/280 664/489 629/2373 461/591 957/1493 140/649 1166/2236 1271/744 1983/177
+andre:7 klasse 29 marke (3,21): Untergrenze 11, Zeuge: 1027/1937 1899/1490 252/854 1508/2295 426/667 2136/1193 1529/2362 1187/322 1271/2174 629/1102 552/203
+andre:7 klasse 30 marke (3,22): Untergrenze 11, Zeuge: 84/570 1899/743 140/505 873/1102 1292/611 552/1720 1697/849 1187/2331 2374/725 217/164 901/886
+andre:7 klasse 31 marke (3,25): Untergrenze 11, Zeuge: 2053/2064 629/688 1983/1982 1697/484 2339/1354 426/1516 1927/1391 2374/1102 140/2296 1899/1263 901/755
+andre:7 klasse 32 marke (3,26): Untergrenze 11, Zeuge: 1927/1065 747/1951 538/505 957/252 84/828 1187/322 552/852 1508/2064 1166/914 140/1598 1103/1994
+andre:7: Untergrenzen min 11 max 14
+andre:12 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 1529/344 2374/1662 901/1585 2339/2064 747/1698 1292/2225 217/1951 957/2134 308/140 1271/77 1445/1102
+andre:12 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 84/1762 1634/1074 308/2032 2339/2106 1529/1006 747/2218 175/730 1927/1874 2248/821 1292/2379 1103/933
+andre:12 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 664/1698 2136/1628 1927/2204 426/666 2374/1951 2339/1969 2248/943 1292/2206 957/484 873/1284 901/1790
+andre:12 klasse 3 marke (0,4): Untergrenze 11, Zeuge: 1613/2042 1355/1720 461/1711 2374/414 1103/922 957/1054 1445/1284 2171/259 2136/1369 1529/1607 84/140
+andre:12 klasse 4 marke (2,0): Untergrenze 11, Zeuge: 2171/2344 873/1215 1697/426 1927/1138 1166/1467 552/2162 1843/1123 2248/947 747/1046 1529/442 461/2374
+andre:12 klasse 5 marke (2,3): Untergrenze 11, Zeuge: 1355/2064 2171/1338 1508/1841 2248/611 2374/1161 2339/538 1027/998 461/2325 140/1615 664/774 1773/844
+andre:12 klasse 6 marke (2,7): Untergrenze 11, Zeuge: 2136/1214 1445/1374 1927/690 957/1665 817/1793 217/1135 426/2375 873/527 308/1242 84/897 1634/2064
+andre:12 klasse 7 marke (2,9): Untergrenze 11, Zeuge: 1445/1651 957/1094 1355/2038 217/74 1697/204 1187/591 1773/1418 664/358 1634/649 461/1189 1292/314
+andre:12 klasse 8 marke (2,10): Untergrenze 11, Zeuge: 957/252 1187/418 1843/1845 538/1607 1899/1130 461/828 1271/1913 252/1628 1103/1543 2053/2064 1773/1713
+andre:12 klasse 9 marke (2,15): Untergrenze 11, Zeuge: 817/895 426/2225 2248/1760 2053/2263 664/1023 1983/1076 1292/1874 873/1594 1187/234 1773/2134 1103/1673
+andre:12 klasse 10 marke (2,24): Untergrenze 11, Zeuge: 817/2143 217/566 175/1088 538/2219 252/358 2248/1222 1773/1298 1613/718 2339/302 1103/644 629/984
+andre:12 klasse 11 marke (2,25): Untergrenze 11, Zeuge: 1773/335 140/1331 252/1699 1508/1303 538/1861 1187/1773 2136/1537 1613/362 426/647 1292/2316 1355/230
+andre:12 klasse 12 marke (2,27): Untergrenze 11, Zeuge: 1899/2125 1292/1905 1773/1302 629/2194 817/575 2171/2386 1271/1273 2053/1516 2374/915 217/119 140/1168
+andre:12 klasse 13 marke (3,0): Untergrenze 11, Zeuge: 1445/1724 1927/1354 873/70 1899/1010 2136/2316 1697/936 217/189 2374/919 308/112 664/1376 426/1951
+andre:12 klasse 14 marke (3,1): Untergrenze 11, Zeuge: 1899/231 817/658 2053/979 426/1284 901/1951 873/1446 2136/1881 1983/2165 664/596 2374/140 747/78
+andre:12 klasse 15 marke (3,2): Untergrenze 11, Zeuge: 1027/1921 1927/2142 2053/537 84/1561 1508/2267 957/551 2374/1033 1773/1575 2262/771 1529/65 2136/1840
+andre:12 klasse 16 marke (3,4): Untergrenze 11, Zeuge: 1508/348 2374/1193 84/426 2136/1172 2262/1376 1103/2374 1773/1263 1843/484 1529/828 1445/505 664/1790
+andre:12 klasse 17 marke (3,5): Untergrenze 11, Zeuge: 901/596 2374/1796 1445/1454 1613/2241 1271/1140 140/666 252/1537 84/484 2339/161 2262/1516 175/70
+andre:12 klasse 18 marke (3,6): Untergrenze 11, Zeuge: 817/1790 252/666 1899/1628 538/1102 2248/1034 1634/1263 1445/2316 1271/1586 664/769 308/2204 217/1317
+andre:12 klasse 19 marke (3,8): Untergrenze 11, Zeuge: 1187/1628 2171/1595 1103/2204 2374/140 2262/1881 1166/1125 1927/1032 1899/344 175/1523 747/919 873/1462
+andre:12 klasse 20 marke (3,9): Untergrenze 11, Zeuge: 1634/1951 140/1037 1927/1698 664/575 426/1193 901/1376 2248/414 84/2204 1613/919 1271/828 629/505
+andre:12 klasse 21 marke (3,10): Untergrenze 15, Zeuge: 817/2377 84/1991 901/739 2171/972 308/365 1613/507 1927/2347 1773/1503 217/2194 1027/230 1292/620 2374/1390 175/253 1445/1424 140/731
+andre:12 klasse 22 marke (3,11): Untergrenze 11, Zeuge: 1927/2386 2136/414 426/1284 901/1516 1899/1446 252/1172 1355/537 664/758 2374/322 873/2225 1103/1828
+andre:12 klasse 23 marke (3,12): Untergrenze 11, Zeuge: 2171/566 2262/1860 1927/2225 957/1698 426/596 461/1564 1899/1446 2136/1102 873/161 2053/2386 2374/849
+andre:12 klasse 24 marke (3,14): Untergrenze 11, Zeuge: 817/335 175/1607 84/1951 1634/230 252/1730 957/1860 1166/1032 1355/1263 1843/2316 747/2064 873/1284
+andre:12 klasse 25 marke (3,16): Untergrenze 11, Zeuge: 1634/639 2171/2204 1773/1701 2374/2295 1697/1644 1103/1596 747/919 538/575 1271/2328 664/779 957/981
+andre:12 klasse 26 marke (3,17): Untergrenze 12, Zeuge: 2374/1284 901/2204 252/1178 426/1972 664/161 1927/484 1899/2316 873/2225 2136/1607 140/703 1187/1625 1166/599
+andre:12 klasse 27 marke (3,18): Untergrenze 12, Zeuge: 2136/1972 664/2225 308/1669 1927/1881 217/1061 1613/2325 426/2295 1983/1940 1634/405 901/1193 2053/677 2374/849
+andre:12 klasse 28 marke (3,19): Untergrenze 11, Zeuge: 426/919 664/322 2136/1516 1271/582 1508/1985 1899/231 901/2386 1529/1433 1292/477 2374/596 1927/2204
+andre:12 klasse 29 marke (3,20): Untergrenze 11, Zeuge: 1292/1698 1927/596 901/344 1166/666 2171/242 2374/1446 2136/940 1271/1258 252/414 873/1972 664/484
+andre:12 klasse 30 marke (3,21): Untergrenze 11, Zeuge: 1927/2042 84/1060 2374/596 175/1326 901/414 1899/1607 1445/2180 1613/586 873/1790 1634/1849 664/70
+andre:12 klasse 31 marke (3,22): Untergrenze 12, Zeuge: 175/140 1697/1516 1187/1874 140/2064 1529/2134 1027/1816 1166/1698 1634/681 664/1951 1445/471 1843/344 2339/252
+andre:12 klasse 32 marke (3,23): Untergrenze 11, Zeuge: 901/1607 1271/1498 664/1376 873/2064 1843/1980 1773/2217 426/919 2374/1193 1292/340 2136/484 1899/596
+andre:12 klasse 33 marke (3,28): Untergrenze 12, Zeuge: 2136/1860 901/1516 664/2042 308/1740 2374/231 426/484 873/1172 1899/1881 538/1340 1927/2295 629/1207 217/1426
+andre:12: Untergrenzen min 11 max 15
+andre:13 klasse 0 marke (0,1): Untergrenze 11, Zeuge: 538/1698 2136/1972 2171/1032 1529/1320 1697/315 552/1215 461/691 2248/2386 1983/1138 1166/2225 252/636
+andre:13 klasse 1 marke (0,2): Untergrenze 11, Zeuge: 1166/105 1292/664 252/1874 747/2032 1445/63 629/315 1103/498 1697/2004 1634/2218 2339/1691 426/691
+andre:13 klasse 2 marke (0,3): Untergrenze 11, Zeuge: 538/1152 1773/91 2171/1180 175/849 426/915 1899/1881 217/161 1292/2295 1103/363 2136/1466 84/2386
+andre:13 klasse 3 marke (0,4): Untergrenze 11, Zeuge: 2171/533 1927/1110 1843/1565 2136/873 901/1138 1899/1927 664/2004 426/978 2262/2344 873/287 1773/1312
+andre:13 klasse 4 marke (0,9): Untergrenze 12, Zeuge: 664/1354 2136/1248 140/354 2374/140 1271/1607 252/1618 747/1115 873/1516 426/1720 1529/2253 1027/327 957/2037
+andre:13 klasse 5 marke (0,10): Untergrenze 11, Zeuge: 873/768 1927/2269 2374/182 426/2136 1899/1717 252/998 140/1251 84/1771 175/128 664/636 2136/1110
+andre:13 klasse 6 marke (0,17): Untergrenze 11, Zeuge: 664/436 1927/1881 2053/575 1355/2209 1445/1811 873/1193 1697/596 552/1253 1773/940 2262/255 1271/701
+andre:13 klasse 7 marke (2,0): Untergrenze 11, Zeuge: 1634/1123 1445/1033 873/2136 1773/947 84/442 2171/1748 2339/315 426/2253 2248/77 1899/1138 1166/1769
+andre:13 klasse 8 marke (2,1): Untergrenze 11, Zeuge: 1508/316 84/2378 175/505 1773/1010 1613/1446 461/1798 873/1477 217/2165 1529/2140 1027/2225 538/1354
+andre:13 klasse 9 marke (2,3): Untergrenze 13, Zeuge: 1634/1531 308/774 2136/497 1697/122 2374/69 901/1643 747/427 2262/1030 1027/1338 1613/1615 84/651 252/844 1103/335
+andre:13 klasse 10 marke (2,4): Untergrenze 11, Zeuge: 1634/1881 308/2268 2248/2134 1899/1972 1927/1284 1355/1010 1187/1030 1773/977 538/666 175/575 1697/1720
+andre:13 klasse 11 marke (2,5): Untergrenze 13, Zeuge: 1927/1662 873/1320 664/252 817/213 747/1211 140/2270 2374/691 1899/575 901/505 426/315 2136/1032 1508/902 252/874
+andre:13 klasse 12 marke (2,7): Untergrenze 11, Zeuge: 901/70 1983/2031 2262/633 873/252 461/451 426/1860 538/1242 1529/1903 1927/322 552/828 2171/2064
+andre:13 klasse 13 marke (2,8): Untergrenze 11, Zeuge: 2339/1510 901/1010 2374/1354 1899/1193 873/414 1927/161 1445/596 2136/1263 426/1698 1529/2327 1508/1091
+andre:13 klasse 14 marke (2,9): Untergrenze 11, Zeuge: 2136/1935 747/485 1899/2038 461/1155 552/1703 1529/757 1103/2140 84/1189 2262/2346 140/145 1927/1734
+andre:13 klasse 15 marke (2,10): Untergrenze 12, Zeuge: 873/252 1187/2116 217/2326 308/748 1166/958 2136/1010 901/919 1899/1354 664/1628 426/1951 1927/1881 2374/1193
+andre:13 klasse 16 marke (2,13): Untergrenze 11, Zeuge: 426/828 664/2134 1927/596 1271/241 1843/1054 2374/344 901/1860 1899/1790 1773/1424 1292/1162 2136/1516
+andre:13 klasse 17 marke (2,15): Untergrenze 11, Zeuge: 252/1376 1899/514 1634/1803 1271/1198 2262/828 1529/2064 1773/351 873/1010 461/231 1508/688 1843/1076
+andre:13 klasse 18 marke (2,16): Untergrenze 11, Zeuge: 2262/70 2136/1263 1292/731 217/1904 1529/1073 1103/1284 1697/940 175/522 1927/1628 1187/1129 2053/919
+andre:13 klasse 19 marke (2,17): Untergrenze 11, Zeuge: 2053/791 1697/1577 2262/1555 552/2396 629/239 1271/481 1634/1258 1899/1426 461/1791 140/1196 308/570
+andre:13 klasse 20 marke (2,21): Untergrenze 11, Zeuge: 873/195 426/231 1027/1972 2171/2064 2136/2133 1355/827 1634/1516 1697/118 1292/1032 1187/1172 217/688
+andre:13 klasse 21 marke (2,24): Untergrenze 11, Zeuge: 817/1516 1166/167 175/805 426/718 217/414 664/919 957/2042 2053/940 873/1193 1508/984 1697/1971
+andre:13 klasse 22 marke (2,25): Untergrenze 11, Zeuge: 1983/335 817/1537 538/884 308/1331 175/1861 2339/1613 1103/2225 552/230 2262/252 1773/1166 1027/1508
+andre:13 klasse 23 marke (2,26): Untergrenze 11, Zeuge: 1899/1516 84/2064 538/2018 664/161 1697/1607 901/2122 2374/1670 1187/2193 1292/1195 217/344 461/140
+andre:13 klasse 24 marke (2,27): Untergrenze 11, Zeuge: 1613/1941 2136/1516 664/847 538/304 957/276 2339/1273 1773/372 140/1330 1899/2046 901/1860 84/2064
+andre:13 klasse 25 marke (3,0): Untergrenze 12, Zeuge: 664/2042 308/1124 426/2134 1899/1628 252/859 1927/231 2374/1032 873/1010 217/1494 901/919 140/1780 2136/1951
+andre:13 klasse 26 marke (3,1): Untergrenze 11, Zeuge: 1271/868 747/797 1697/140 552/252 2248/449 1187/631 461/2134 2374/1628 2339/2244 140/1032 1529/1172
+andre:13 klasse 27 marke (3,2): Untergrenze 11, Zeuge: 217/1907 175/2267 1187/1302 1103/1374 2374/1781 1927/1033 2248/876 1773/158 873/2142 538/1921 901/474
+andre:13 klasse 28 marke (3,4): Untergrenze 11, Zeuge: 664/1978 747/460 2171/347 1983/2117 1843/2171 538/302 1103/286 1634/118 873/1675 1355/992 2339/1085
+andre:13 klasse 29 marke (3,6): Untergrenze 11, Zeuge: 2053/1628 2248/575 2339/1558 461/1354 1271/1102 84/2375 426/1860 175/425 1292/1793 552/1034 2136/633
+andre:13 klasse 30 marke (3,9): Untergrenze 11, Zeuge: 252/2122 1103/252 901/1720 957/1811 308/1376 1187/992 1292/2204 2136/1037 2248/1698 538/1193 1271/1607
+andre:13 klasse 31 marke (3,10): Untergrenze 14, Zeuge: 2339/1780 175/2019 1843/1249 873/167 1529/893 252/2268 2262/1390 1899/1991 1271/863 1697/230 461/1434 538/1714 1103/91 1613/2064
+andre:13 klasse 32 marke (3,11): Untergrenze 11, Zeuge: 2339/1941 1292/231 901/1698 957/601 629/2046 2171/276 2374/1032 252/1607 1927/758 1613/1302 1773/1263
+andre:13 klasse 33 marke (3,12): Untergrenze 11, Zeuge: 308/2386 1529/121 1983/644 2262/566 1187/2225 538/1564 1927/1354 2248/1222 461/1629 1613/616 2374/302
+andre:13 klasse 34 marke (3,14): Untergrenze 13, Zeuge: 1899/252 1927/723 2136/2387 426/114 252/191 1355/362 2374/2316 461/2282 1187/561 901/1032 1292/2203 1271/1861 175/1331
+andre:13 klasse 35 marke (3,17): Untergrenze 11, Zeuge: 84/1537 1899/1790 747/2393 538/138 2248/836 901/1667 1355/1178 140/1401 2374/243 1773/1625 1529/1102
+andre:13 klasse 36 marke (3,18): Untergrenze 11, Zeuge: 426/1972 1773/1403 2136/344 901/1010 873/688 1899/505 1843/1327 1187/1940 664/1516 2374/1263 1927/231
+andre:13 klasse 37 marke (3,19): Untergrenze 11, Zeuge: 629/1599 1292/2295 1271/260 1529/602 1927/2186 1166/1704 1355/1516 252/1172 1634/2134 2339/70 1613/1985
+andre:13 klasse 38 marke (3,20): Untergrenze 11, Zeuge: 1899/161 175/982 1983/1633 1927/1172 1445/1737 1529/1284 1292/1860 664/1942 2339/1881 2262/2151 1697/1032
+andre:13 klasse 39 marke (3,22): Untergrenze 11, Zeuge: 1899/1516 1927/688 664/1628 2339/1023 175/1193 2248/471 2136/2064 1445/1803 873/2225 2262/895 426/252
+andre:13 klasse 40 marke (3,23): Untergrenze 11, Zeuge: 2374/1498 2339/344 252/828 2053/2042 1529/596 1927/1537 2248/484 1271/1172 2136/73 1292/1818 629/1099
+andre:13 klasse 41 marke (3,28): Untergrenze 10, Zeuge: 552/1114 901/2295 2053/2064 1634/1247 1773/338 1445/1284 817/2128 664/1768 747/2386 1166/1516
+andre:13 klasse 42 marke (4,0): Untergrenze 11, Zeuge: 957/1480 1355/210 2248/91 629/2269 1634/2164 1187/1558 2374/182 252/2346 1508/691 1843/428 873/1452
+andre:13 klasse 43 marke (4,1): Untergrenze 11, Zeuge: 1292/558 1634/1825 2262/2347 1355/420 747/1588 817/2244 1983/1005 2248/2272 1271/1898 1843/1284 1445/767
+andre:13 klasse 44 marke (4,2): Untergrenze 11, Zeuge: 217/211 2136/70 426/1032 308/525 873/688 461/426 1899/1446 901/1698 1927/484 664/2064 552/2374
+andre:13 klasse 45 marke (4,3): Untergrenze 11, Zeuge: 1445/1543 2248/1631 140/520 1103/181 538/1996 629/2237 901/562 1027/1202 1927/1375 175/1828 1697/60
+andre:13 klasse 46 marke (4,5): Untergrenze 11, Zeuge: 308/70 1613/161 1927/1110 2374/2273 1843/1516 1103/1034 461/322 84/1452 1697/2204 1027/2004 140/978
+andre:13 klasse 47 marke (4,7): Untergrenze 11, Zeuge: 84/186 1292/1554 538/1796 1843/940 308/596 2053/1692 461/2034 1271/2348 1773/1454 1187/1263 901/344
+andre:13 klasse 48 marke (4,8): Untergrenze 11, Zeuge: 2374/1881 2171/231 2136/344 1355/725 461/1041 175/743 1613/2064 217/2331 873/886 1292/1790 1445/307
+andre:13 klasse 49 marke (4,9): Untergrenze 11, Zeuge: 426/2311 175/1327 1899/1548 1697/1665 2339/316 901/495 1166/1778 1634/158 1843/1307 1983/1088 2171/595
+andre:13 klasse 50 marke (4,10): Untergrenze 11, Zeuge: 1697/1032 901/1563 957/1888 629/2316 1899/952 1843/58 552/1116 1529/879 217/1628 873/1010 1634/722
+andre:13 klasse 51 marke (4,13): Untergrenze 11, Zeuge: 664/1790 461/617 2374/1376 1899/2064 873/1537 1927/484 308/1428 426/505 2136/940 217/270 552/645
+andre:13 klasse 52 marke (4,15): Untergrenze 11, Zeuge: 629/1698 461/534 2248/940 1166/2064 426/1720 1613/2225 1634/1291 217/253 1355/1354 664/1032 252/1010
+andre:13 klasse 53 marke (4,16): Untergrenze 11, Zeuge: 1529/2046 2171/1055 308/1905 2262/601 217/460 175/1354 84/1941 664/414 1292/252 629/2204 1166/915
+andre:13 klasse 54 marke (4,17): Untergrenze 12, Zeuge: 1899/969 1103/1581 957/431 308/504 538/327 817/546 140/660 2053/1926 84/389 1983/1969 1445/1012 426/1409
+andre:13 klasse 55 marke (4,21): Untergrenze 11, Zeuge: 461/2189 901/1145 2136/947 2171/1487 957/1847 1927/1720 175/1222 84/1603 2262/2399 1529/358 1166/666
+andre:13 klasse 56 marke (4,24): Untergrenze 11, Zeuge: 747/1446 664/2134 1773/1263 1166/2174 2053/1605 2374/1804 1634/65 901/2042 175/2362 2248/940 1355/854
+andre:13 klasse 57 marke (4,25): Untergrenze 11, Zeuge: 217/1698 1508/396 552/2064 1529/801 175/1220 2339/1143 308/2386 1027/89 140/1628 1843/1513 2248/1799
+andre:13 klasse 58 marke (4,26): Untergrenze 11, Zeuge: 873/2064 2374/1172 664/1516 426/1860 1166/1097 1927/140 2136/596 1271/1261 901/1032 1292/577 1187/1886
+andre:13 klasse 59 marke (4,27): Untergrenze 11, Zeuge: 2136/2042 957/989 1027/961 1927/1881 426/919 901/2064 2053/1714 1983/2188 1103/1540 2374/828 1355/67
+andre:13: Untergrenzen min 10 max 14
+datei:sr3.txt klasse 0 marke (0,1): Untergrenze 14, Zeuge: 2136/849 2248/1601 629/1621 538/1383 817/1716 1899/2134 461/1347 175/2382 901/919 552/1109 2374/1790 1445/2208 1697/1049 2339/2048
+datei:sr3.txt klasse 21 marke (1,6): Untergrenze 11, Zeuge: 1292/322 2136/2308 901/1537 629/905 426/849 1508/575 308/1353 2374/414 1983/221 1927/2385 84/1263
+datei:sr3.txt klasse 42 marke (3,9): Untergrenze 11, Zeuge: 2262/1969 1927/919 2374/2316 664/505 84/1263 957/943 2248/140 747/1881 2136/755 2339/1180 308/575
+datei:sr3.txt klasse 63 marke (5,1): Untergrenze 11, Zeuge: 817/2134 1697/484 2171/2295 175/1972 1927/937 84/1199 901/252 1529/1356 1292/1429 2248/1032 1271/403
+datei:sr3.txt klasse 84 marke (6,5): Untergrenze 11, Zeuge: 140/1878 664/2204 873/2042 2374/1516 175/727 252/852 901/322 426/758 2136/2134 84/2256 1927/1537
+datei:sr3.txt klasse 105 marke (6,34): Untergrenze 11, Zeuge: 1271/1578 1773/1133 1027/222 2374/1638 217/1203 461/1885 1445/254 1613/1508 2136/1952 252/1419 140/639
+datei:sr3.txt klasse 126 marke (8,2): Untergrenze 12, Zeuge: 1899/2042 2136/1720 901/688 664/1102 426/1193 1697/1255 1634/1611 1983/585 2374/596 2053/1506 1445/1018 1613/480
+datei:sr3.txt klasse 147 marke (8,24): Untergrenze 11, Zeuge: 957/1590 901/696 747/1516 1166/505 1634/1006 252/1457 1508/1951 552/349 1355/321 1292/828 1271/1881
+datei:sr3.txt klasse 168 marke (10,17): Untergrenze 13, Zeuge: 1187/70 1529/1261 426/158 1027/1860 2262/1152 1103/577 140/363 252/1631 629/709 84/1307 461/2073 817/1010 1843/919
+datei:sr3.txt klasse 189 marke (15,11): Untergrenze 11, Zeuge: 2136/2255 252/2311 1027/1941 140/1676 461/2134 2248/161 1292/1446 538/1047 1529/666 1103/1860 2262/1020
+datei:sr3.txt klasse 210 marke (26,20): Untergrenze 11, Zeuge: 1187/805 629/544 1927/1322 175/970 84/1065 1843/1231 957/1699 140/1618 461/688 217/1557 817/2245
+datei:sr3.txt klasse 231 marke (42,8): Untergrenze 11, Zeuge: 2262/1689 1634/1579 1843/273 84/1765 1027/499 1166/1156 664/738 1927/943 1355/865 1697/1312 1187/819
+datei:sr3.txt: Untergrenzen min 11 max 14
+datei:sr3b.txt klasse 0 marke (0,1): Untergrenze 12, Zeuge: 1983/290 873/2134 2374/344 2136/1446 1927/688 1529/1506 664/596 2053/1134 1899/2225 1508/585 901/2316 426/2042
+datei:sr3b.txt klasse 21 marke (0,22): Untergrenze 11, Zeuge: 957/349 552/1720 1613/1794 2374/2184 1027/1291 1529/940 629/182 2262/2295 2339/1639 2136/849 1271/579
+datei:sr3b.txt klasse 42 marke (1,23): Untergrenze 11, Zeuge: 1508/1536 1271/113 2136/711 1843/575 957/1010 1927/940 2248/1423 817/2289 175/1802 1899/1158 1166/237
+datei:sr3b.txt klasse 63 marke (3,1): Untergrenze 11, Zeuge: 2374/1102 426/1010 1529/1312 873/70 2136/1951 1927/1607 1508/1235 901/1790 217/1483 1899/1698 308/2349
+datei:sr3b.txt klasse 84 marke (3,23): Untergrenze 11, Zeuge: 252/363 2053/1815 140/620 747/2129 1983/419 461/203 1103/1607 1445/1466 1292/789 1927/1152 1634/68
+datei:sr3b.txt klasse 105 marke (4,16): Untergrenze 12, Zeuge: 873/1720 217/156 2374/2386 1927/2204 2136/1537 84/1472 901/1284 426/2225 1445/1416 1899/1263 308/945 664/919
+datei:sr3b.txt klasse 126 marke (7,9): Untergrenze 11, Zeuge: 1187/2042 1927/1674 2248/919 1355/2316 140/417 552/1376 873/140 2339/575 84/1951 2053/1102 1529/2106
+datei:sr3b.txt klasse 147 marke (8,1): Untergrenze 11, Zeuge: 747/919 817/1354 1843/1446 252/1860 1697/130 1187/2134 217/624 84/1183 873/1077 2262/1875 1355/344
+datei:sr3b.txt klasse 168 marke (12,7): Untergrenze 11, Zeuge: 1613/369 1355/252 664/1607 2262/1516 957/688 175/1633 1843/1260 747/1172 2339/2386 2136/576 1166/234
+datei:sr3b.txt klasse 189 marke (15,12): Untergrenze 12, Zeuge: 426/1972 1899/1720 873/688 1634/2171 1927/2316 2136/758 901/919 1613/538 1271/461 2374/1172 664/161 1292/2248
+datei:sr3b.txt klasse 210 marke (26,18): Untergrenze 11, Zeuge: 1166/2316 252/1242 1508/1823 1697/1108 2171/898 538/1139 664/1559 2374/1374 747/1901 426/211 1529/2134
+datei:sr3b.txt klasse 231 marke (34,8): Untergrenze 11, Zeuge: 252/1977 1613/116 1773/159 1187/774 1529/2030 1271/498 957/377 1445/615 1983/92 308/1045 175/1253
+datei:sr3b.txt: Untergrenzen min 11 max 12
+datei:sr4.txt klasse 0 marke (0,1): Untergrenze 11, Zeuge: 1634/1860 1292/1590 1697/564 1529/452 1613/1660 1843/2223 426/136 175/634 1103/1406 1773/696 1166/1881
+datei:sr4.txt klasse 7 marke (0,9): Untergrenze 14, Zeuge: 426/1213 217/1008 1445/414 1613/216 1899/1936 1529/2002 1983/1594 1271/1280 1634/351 175/2240 2053/188 664/2068 2262/2383 1292/1461
+datei:sr4.txt klasse 14 marke (1,2): Untergrenze 11, Zeuge: 2374/2225 2248/504 1634/1328 873/2295 1773/143 1927/2316 1613/1746 2136/1698 901/414 2339/162 1166/283
+datei:sr4.txt klasse 21 marke (1,9): Untergrenze 11, Zeuge: 1613/1843 426/666 552/272 1773/1376 84/232 901/2386 1187/1739 1355/62 1843/971 2053/1055 308/391
+datei:sr4.txt klasse 28 marke (1,16): Untergrenze 11, Zeuge: 252/1235 1927/2258 2136/821 1899/2225 426/305 1187/446 1445/926 1508/1777 1103/514 308/1758 217/2204
+datei:sr4.txt klasse 35 marke (3,1): Untergrenze 11, Zeuge: 1166/236 957/1632 552/1892 1292/70 1613/1075 873/484 747/1769 2262/2204 1773/866 175/2113 1103/2025
+datei:sr4.txt klasse 42 marke (3,11): Untergrenze 11, Zeuge: 1027/1902 901/1930 1613/414 1843/155 1773/1860 308/136 2262/1607 1899/1748 2053/1162 2339/683 664/1539
+datei:sr4.txt klasse 49 marke (4,2): Untergrenze 11, Zeuge: 747/1512 817/1777 1027/1054 1927/1533 2171/70 2374/2225 1773/1628 1103/821 1292/926 629/2259 1899/2119
+datei:sr4.txt klasse 56 marke (18,3): Untergrenze 14, Zeuge: 873/826 1927/1606 1899/1157 957/123 308/1893 629/439 1166/1922 552/1483 461/1376 1983/88 252/861 1445/1814 1697/770 84/940
+datei:sr4.txt klasse 63 marke (18,17): Untergrenze 11, Zeuge: 2248/582 1445/1278 1355/495 747/1575 1697/698 1508/1497 2171/1682 1187/937 901/262 175/2108 461/798
+datei:sr4.txt klasse 70 marke (18,28): Untergrenze 11, Zeuge: 1899/532 1103/934 1508/2328 1355/2193 1292/1824 1634/1199 2339/456 1697/1373 140/1453 2171/1902 2374/235
+datei:sr4.txt klasse 77 marke (18,38): Untergrenze 14, Zeuge: 2374/807 2136/846 1843/2045 1529/2171 1271/344 1899/1015 817/1480 1697/224 629/1412 140/504 1027/1818 2171/413 426/965 1508/1097
+datei:sr4.txt: Untergrenzen min 11 max 14
+datei:sr5.txt klasse 0 marke (0,1): Untergrenze 12, Zeuge: 1166/1720 1529/240 175/1223 1634/1329 2053/1063 2171/445 2374/964 2248/2267 140/1261 1773/819 1899/1460 901/1526
+datei:sr5.txt klasse 1 marke (0,2): Untergrenze 12, Zeuge: 957/741 84/713 1445/2037 2053/2253 1899/828 1187/354 1697/1602 2171/327 1027/94 552/1120 308/2286 538/1148
+datei:sr5.txt klasse 2 marke (0,4): Untergrenze 12, Zeuge: 308/986 1634/720 2053/1167 217/1993 901/105 1103/171 84/1528 552/1956 957/66 1187/1282 1899/2021 1355/1765
+datei:sr5.txt klasse 3 marke (0,5): Untergrenze 12, Zeuge: 2248/2196 2339/126 1773/1886 1027/1959 664/2301 538/1354 308/993 1292/731 2374/184 2136/1854 1166/1264 1983/1781
+datei:sr5.txt klasse 4 marke (0,8): Untergrenze 12, Zeuge: 1613/1801 1634/908 1927/1881 1027/1382 1843/1040 1773/348 1445/1347 1697/839 252/172 175/2292 308/1266 817/1540
+datei:sr5.txt klasse 5 marke (2,0): Untergrenze 11, Zeuge: 308/1413 252/2363 84/485 1983/1783 1103/1032 1187/505 1927/1330 1508/1888 2374/2125 629/143 901/2335
+datei:sr5.txt klasse 6 marke (2,3): Untergrenze 11, Zeuge: 1103/978 308/2346 873/2032 538/140 1697/2225 84/1717 1271/1032 2262/1927 217/796 1983/1662 817/768
+datei:sr5.txt klasse 7 marke (2,10): Untergrenze 11, Zeuge: 1899/1194 873/955 901/95 1927/631 426/916 538/183 664/1799 629/1835 1187/1148 2136/543 2374/870
+datei:sr5.txt klasse 8 marke (2,18): Untergrenze 11, Zeuge: 2374/815 84/489 1927/898 664/1408 2248/2212 873/981 426/1940 2136/2023 901/860 175/231 1899/732
+datei:sr5.txt klasse 9 marke (2,26): Untergrenze 12, Zeuge: 2374/2028 1927/187 552/261 461/1577 426/1816 2248/1077 901/1759 873/2112 1899/1890 2339/474 2136/903 664/318
+datei:sr5.txt klasse 10 marke (2,34): Untergrenze 11, Zeuge: 1103/429 2136/1622 1927/493 1899/1878 2339/2225 873/2081 84/1404 664/546 901/659 2374/1445 426/226
+datei:sr5.txt klasse 11 marke (2,42): Untergrenze 11, Zeuge: 2248/1046 664/2092 461/73 1843/2338 1697/1299 957/1817 2171/2109 1445/365 538/1727 1166/618 1355/1365
+datei:sr5.txt: Untergrenzen min 11 max 12
+datei:sr6.txt klasse 0 marke (0,1): Untergrenze 11, Zeuge: 664/1717 1445/2059 2374/901 1927/1110 873/768 901/1662 140/2374 1899/1006 1271/1348 2136/636 426/2004
+datei:sr6.txt: Untergrenzen min 11 max 11
+== Lange lokale Suche
+andre:11 klasse 7 marke (2,9): Untergrenze 13, Zeuge: 1843/512 2136/1734 1697/1524 2339/314 1899/571 1927/1497 957/717 426/427 817/1204 1187/2373 1983/1292 2171/2270 175/2167
+andre:11: Untergrenzen min 13 max 13
+nearfield klasse 3 marke (2,3): Untergrenze 14, Zeuge: 1843/697 538/1207 664/2289 1927/1269 2248/301 426/2064 84/915 2053/2010 252/2177 817/293 2171/977 140/1145 1355/467 1445/2252
+nearfield: Untergrenzen min 14 max 14
+== Blockschranken (Bloecke zu 12 D)
+  Block D[0..11]: Maximum 10, Knoten 25094086
+  Block D[12..23]: Maximum 10, Knoten 21656956
+  Block D[24..35]: Maximum 10, Knoten 19722477
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:0 Marke (0,1) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 66473534
+andre:0 Bloecke 12: Schranke ueber alle Klassen DD-Maximum <= 36
+  Block D[0..11]: Maximum 10, Knoten 31907069
+  Block D[12..23]: Maximum 10, Knoten 23179468
+  Block D[24..35]: Maximum 10, Knoten 24630866
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,1) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 79717418
+  Block D[0..11]: Maximum 10, Knoten 28983968
+  Block D[12..23]: Maximum 10, Knoten 25458923
+  Block D[24..35]: Maximum 10, Knoten 23544749
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,2) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 77987655
+  Block D[0..11]: Maximum 11, Knoten 13172789
+  Block D[12..23]: Maximum 10, Knoten 25010941
+  Block D[24..35]: Maximum 10, Knoten 23349930
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,3) Bloecke 12: Schranke DD-Maximum <= 37, Knoten 61533675
+  Block D[0..11]: Maximum 10, Knoten 25744803
+  Block D[12..23]: Maximum 10, Knoten 24626685
+  Block D[24..35]: Maximum 10, Knoten 25102532
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,4) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 75474035
+  Block D[0..11]: Maximum 10, Knoten 28412202
+  Block D[12..23]: Maximum 10, Knoten 25369348
+  Block D[24..35]: Maximum 10, Knoten 23618436
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,9) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 77400001
+  Block D[0..11]: Maximum 10, Knoten 28199526
+  Block D[12..23]: Maximum 11, Knoten 13370349
+  Block D[24..35]: Maximum 11, Knoten 7478832
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,10) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 49048722
+  Block D[0..11]: Maximum 10, Knoten 28315559
+  Block D[12..23]: Maximum 10, Knoten 27070590
+  Block D[24..35]: Maximum 10, Knoten 23677341
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (0,17) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 79063505
+  Block D[0..11]: Maximum 10, Knoten 26182193
+  Block D[12..23]: Maximum 10, Knoten 25789595
+  Block D[24..35]: Maximum 10, Knoten 26379687
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (4,0) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 78351490
+  Block D[0..11]: Maximum 11, Knoten 22584134
+  Block D[12..23]: Maximum 11, Knoten 7707741
+  Block D[24..35]: Maximum 11, Knoten 7087602
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (4,5) Bloecke 12: Schranke DD-Maximum <= 39, Knoten 37379492
+  Block D[0..11]: Maximum 10, Knoten 35637424
+  Block D[12..23]: Maximum 11, Knoten 9217305
+  Block D[24..35]: Maximum 11, Knoten 7619864
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (4,8) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 52474608
+  Block D[0..11]: Maximum 11, Knoten 5966792
+  Block D[12..23]: Maximum 10, Knoten 36372681
+  Block D[24..35]: Maximum 10, Knoten 33040630
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (4,16) Bloecke 12: Schranke DD-Maximum <= 37, Knoten 75380118
+  Block D[0..11]: Maximum 10, Knoten 36441809
+  Block D[12..23]: Maximum 11, Knoten 8526308
+  Block D[24..35]: Maximum 11, Knoten 8345876
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:1 Marke (4,21) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 53314008
+andre:1 Bloecke 12: Schranke ueber alle Klassen DD-Maximum <= 39
+  Block D[0..11]: Maximum 10, Knoten 31400468
+  Block D[12..23]: Maximum 10, Knoten 29595315
+  Block D[24..35]: Maximum 10, Knoten 28164512
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (0,1) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 89160310
+  Block D[0..11]: Maximum 10, Knoten 23690335
+  Block D[12..23]: Maximum 10, Knoten 23983342
+  Block D[24..35]: Maximum 10, Knoten 24297293
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (0,2) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 71970985
+  Block D[0..11]: Maximum 10, Knoten 26659212
+  Block D[12..23]: Maximum 10, Knoten 25985685
+  Block D[24..35]: Maximum 10, Knoten 26345136
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,0) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 78990048
+  Block D[0..11]: Maximum 10, Knoten 26594337
+  Block D[12..23]: Maximum 10, Knoten 27741410
+  Block D[24..35]: Maximum 10, Knoten 25965598
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,3) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 80301360
+  Block D[0..11]: Maximum 10, Knoten 29485695
+  Block D[12..23]: Maximum 10, Knoten 26942778
+  Block D[24..35]: Maximum 10, Knoten 26239044
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,4) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 82667532
+  Block D[0..11]: Maximum 10, Knoten 38618108
+  Block D[12..23]: Maximum 11, Knoten 6231424
+  Block D[24..35]: Maximum 11, Knoten 14078735
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,7) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 58928282
+  Block D[0..11]: Maximum 10, Knoten 30101162
+  Block D[12..23]: Maximum 10, Knoten 27685427
+  Block D[24..35]: Maximum 10, Knoten 25377957
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,8) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 83164561
+  Block D[0..11]: Maximum 10, Knoten 29239207
+  Block D[12..23]: Maximum 10, Knoten 27143620
+  Block D[24..35]: Maximum 10, Knoten 25310595
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,9) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 81693437
+  Block D[0..11]: Maximum 10, Knoten 29873090
+  Block D[12..23]: Maximum 11, Knoten 10691105
+  Block D[24..35]: Maximum 11, Knoten 18918023
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,10) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 59482233
+  Block D[0..11]: Maximum 10, Knoten 27836548
+  Block D[12..23]: Maximum 10, Knoten 25765957
+  Block D[24..35]: Maximum 10, Knoten 25373802
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,11) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 78976322
+  Block D[0..11]: Maximum 10, Knoten 33409665
+  Block D[12..23]: Maximum 10, Knoten 25677929
+  Block D[24..35]: Maximum 10, Knoten 24663122
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,12) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 83750731
+  Block D[0..11]: Maximum 10, Knoten 33777470
+  Block D[12..23]: Maximum 10, Knoten 30173001
+  Block D[24..35]: Maximum 10, Knoten 27488710
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,15) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 91439196
+  Block D[0..11]: Maximum 11, Knoten 5942645
+  Block D[12..23]: Maximum 10, Knoten 27300803
+  Block D[24..35]: Maximum 10, Knoten 30146318
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,24) Bloecke 12: Schranke DD-Maximum <= 37, Knoten 63389781
+  Block D[0..11]: Maximum 10, Knoten 26969362
+  Block D[12..23]: Maximum 10, Knoten 28871715
+  Block D[24..35]: Maximum 10, Knoten 25955470
+  Block D[36..41]: Maximum 6, Knoten 15
+andre:11 Marke (2,27) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 81796562
+andre:11 Bloecke 12: Schranke ueber alle Klassen DD-Maximum <= 38
+  Block D[0..11]: Maximum 10, Knoten 47682949
+  Block D[12..23]: Maximum 11, Knoten 9230927
+  Block D[24..35]: Maximum 11, Knoten 6105539
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (0,1) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 63019430
+  Block D[0..11]: Maximum 10, Knoten 26085033
+  Block D[12..23]: Maximum 11, Knoten 6051990
+  Block D[24..35]: Maximum 11, Knoten 8690350
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (0,2) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 40827388
+  Block D[0..11]: Maximum 10, Knoten 25541955
+  Block D[12..23]: Maximum 11, Knoten 3949665
+  Block D[24..35]: Maximum 11, Knoten 7740427
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,0) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 37232062
+  Block D[0..11]: Maximum 11, Knoten 24860763
+  Block D[12..23]: Maximum 11, Knoten 25372816
+  Block D[24..35]: Maximum 11, Knoten 6316318
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,3) Bloecke 12: Schranke DD-Maximum <= 39, Knoten 56549912
+  Block D[0..11]: Maximum 10, Knoten 29624237
+  Block D[12..23]: Maximum 10, Knoten 24880015
+  Block D[24..35]: Maximum 10, Knoten 25342793
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,5) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 79847060
+  Block D[0..11]: Maximum 11, Knoten 19543018
+  Block D[12..23]: Maximum 10, Knoten 24159261
+  Block D[24..35]: Maximum 10, Knoten 24736287
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,6) Bloecke 12: Schranke DD-Maximum <= 37, Knoten 68438581
+  Block D[0..11]: Maximum 11, Knoten 9200872
+  Block D[12..23]: Maximum 11, Knoten 5460707
+  Block D[24..35]: Maximum 11, Knoten 19097362
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,7) Bloecke 12: Schranke DD-Maximum <= 39, Knoten 33758956
+  Block D[0..11]: Maximum 10, Knoten 24560430
+  Block D[12..23]: Maximum 11, Knoten 8649412
+  Block D[24..35]: Maximum 11, Knoten 16761988
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,9) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 49971845
+  Block D[0..11]: Maximum 10, Knoten 26682567
+  Block D[12..23]: Maximum 10, Knoten 24732300
+  Block D[24..35]: Maximum 10, Knoten 25116440
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,10) Bloecke 12: Schranke DD-Maximum <= 36, Knoten 76531322
+  Block D[0..11]: Maximum 10, Knoten 26263987
+  Block D[12..23]: Maximum 11, Knoten 4581701
+  Block D[24..35]: Maximum 11, Knoten 23293914
+  Block D[36..41]: Maximum 6, Knoten 15
+nearfield Marke (2,36) Bloecke 12: Schranke DD-Maximum <= 38, Knoten 54139617
+nearfield Bloecke 12: Schranke ueber alle Klassen DD-Maximum <= 39
+== Exakt auf den 16er-Bahnen (regulaer, Marke (0,1))
+andre:0 Marke (0,1): (P,Q)-Paare 4608, Kantenbahnen 4: 96 384 768 768
+ Stufe-1-Bahn 3 (Groesse 768, Vertreter d=12 a=0): |Stab| 12, Zweitkanten 592 in 303 Bahnen
+   D-Menge des Teilproblems: 12 13 16 17 19 20 21 22 25 26 27 28 30 31 34 35 (16)
+ Stufe-1-Bahn 3: Maximum 11 (Schranke 11), Knoten 17120525
+ERGEBNIS andre:0 Marke (0,1): DD-Maximum >= 11 (Schranke 11), Knoten 17120525, Zeuge 6x6: ja
+ZEUGE (D=747,A=70,B=633) (D=817,A=140,B=530) (D=1271,A=828,B=1488) (D=1292,A=940,B=790) (D=1508,A=1698,B=1630) (D=1529,A=1354,B=1701) (D=1613,A=1032,B=1990) (D=1634,A=1720,B=2276) (D=1773,A=1860,B=2158) (D=1843,A=1102,B=1811) (D=2053,A=505,B=945)
+andre:0 Marke (0,1): (P,Q)-Paare 4608, Kantenbahnen 4: 96 384 768 768
+ Stufe-1-Bahn 3 (Groesse 768, Vertreter d=0 a=0): |Stab| 12, Zweitkanten 592 in 301 Bahnen
+   D-Menge des Teilproblems: 0 2 3 5 7 8 9 10 18 23 24 29 37 38 39 40 (16)
+ Stufe-1-Bahn 3: Maximum 11 (Schranke 11), Knoten 14951604
+ERGEBNIS andre:0 Marke (0,1): DD-Maximum >= 11 (Schranke 11), Knoten 14951604, Zeuge 6x6: ja
+ZEUGE (D=84,A=70,B=1718) (D=175,A=140,B=347) (D=461,A=575,B=933) (D=552,A=1790,B=2310) (D=1103,A=2042,B=1809) (D=1355,A=758,B=1153) (D=1445,A=1376,B=922) (D=1697,A=322,B=1242) (D=2171,A=1516,B=163) (D=2248,A=1628,B=1876) (D=2262,A=505,B=730)
+== Basisrelaxationen (Teil 3, Untergrenzen)
+andre:0 Marke (0,1), 0 Basiskante(n): Kandidaten 2016, Relaxationsauswahl 38 weitere Kanten (also 38 mit Basis), geprueft ja; Dreier ohne Basiskante: 8436, davon DD-verletzt 1544
+andre:0 Marke (0,1), 1 Basiskante(n): Kandidaten 1606, Relaxationsauswahl 20 weitere Kanten (also 21 mit Basis), geprueft ja; Dreier ohne Basiskante: 1140, davon DD-verletzt 194
+andre:0 Marke (0,1), 2 Basiskante(n): Kandidaten 1059, Relaxationsauswahl 14 weitere Kanten (also 16 mit Basis), geprueft ja; Dreier ohne Basiskante: 364, davon DD-verletzt 67
+andre:1 Marke (0,1), 0 Basiskante(n): Kandidaten 2016, Relaxationsauswahl 38 weitere Kanten (also 38 mit Basis), geprueft ja; Dreier ohne Basiskante: 8436, davon DD-verletzt 1680
+andre:1 Marke (0,1), 1 Basiskante(n): Kandidaten 1606, Relaxationsauswahl 21 weitere Kanten (also 22 mit Basis), geprueft ja; Dreier ohne Basiskante: 1330, davon DD-verletzt 208
+andre:1 Marke (0,1), 2 Basiskante(n): Kandidaten 1103, Relaxationsauswahl 14 weitere Kanten (also 16 mit Basis), geprueft ja; Dreier ohne Basiskante: 364, davon DD-verletzt 56
+nearfield Marke (0,1), 0 Basiskante(n): Kandidaten 2016, Relaxationsauswahl 40 weitere Kanten (also 40 mit Basis), geprueft ja; Dreier ohne Basiskante: 9880, davon DD-verletzt 1739
+nearfield Marke (0,1), 1 Basiskante(n): Kandidaten 1620, Relaxationsauswahl 21 weitere Kanten (also 22 mit Basis), geprueft ja; Dreier ohne Basiskante: 1330, davon DD-verletzt 259
+nearfield Marke (0,1), 2 Basiskante(n): Kandidaten 1073, Relaxationsauswahl 18 weitere Kanten (also 20 mit Basis), geprueft ja; Dreier ohne Basiskante: 816, davon DD-verletzt 51
+Zeugen geprueft: 349 bestanden, 0 fehlerhaft; groesste Zeugen je Typ: {'andre:0': 11, 'andre:1': 12, 'andre:11': 14, 'andre:12': 15, 'andre:13': 14, 'andre:3': 14, 'andre:5': 15, 'andre:7': 14, 'datei:sr3.txt': 14, 'datei:sr3b.txt': 12, 'datei:sr4.txt': 14, 'datei:sr5.txt': 12, 'datei:sr6.txt': 11, 'nearfield': 14}

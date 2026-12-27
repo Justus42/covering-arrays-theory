@@ -1,0 +1,10 @@
+# Abgebrochener exakter Teillauf: regulaer, Marke (0,1), Stufe-1-Bahn 0 (Groesse 96), Zweitbahnen 0-3 von 133.
+# Befehl: VERB2=1 nice -n 19 ./exakt2 andre:0 0 1 0 0   (Quelle vor Einfuehrung von ZBMAX, sonst gleich)
+# Nach 3657 s Wandzeit (ein Kern, nice 19, parallel zu anderen Laeufen) von Hand beendet.
+andre:0 Marke (0,1): (P,Q)-Paare 4608, Kantenbahnen 4: 96 384 768 768
+ Stufe-1-Bahn 0 (Groesse 96, Vertreter d=1 a=0): |Stab| 96, Zweitkanten 1606 in 133 Bahnen
+   D-Menge des Teilproblems: 0 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 (42)
+   Zweitbahn 0/133 (Groesse 1): 12, Knoten 72425860
+   Zweitbahn 1/133 (Groesse 1): 12, Knoten 63099186
+   Zweitbahn 2/133 (Groesse 1): 12, Knoten 74247884
+   Zweitbahn 3/133 (Groesse 1): 12, Knoten 68815326
