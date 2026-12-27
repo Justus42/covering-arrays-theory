@@ -1,0 +1,6 @@
+orbits 1836 orth 172 nonorth 1664 points 362880
+odd space permutations 384 candidates 374 initial edges 68841
+rule D round 1 edges 68741 anchor present
+rule D round 2 edges 68741 anchor present
+rule G round 1 edges 41339 anchor absent
+rule S round 1 edges 68841 anchor present

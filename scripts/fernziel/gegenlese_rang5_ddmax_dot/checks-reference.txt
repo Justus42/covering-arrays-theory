@@ -1,0 +1,2 @@
+F formula 300 pairs 16500 checks 3717 true
+DD rank6/steep/swap/mark 5000 checks 4197 true

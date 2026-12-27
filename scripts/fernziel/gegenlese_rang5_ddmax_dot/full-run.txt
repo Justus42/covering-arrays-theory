@@ -1,0 +1,15 @@
+orbits 1836 orth 172 nonorth 1664 points 362880
+odd space permutations 384 candidates 374 initial edges 68841
+rule D round 1 edges 68741 anchor present
+rule D round 2 edges 68741 anchor present
+rule G round 1 edges 41339 anchor absent
+rule S round 1 edges 68841 anchor present
+Dickson graph matrices 48 D 42 target 41
+nodes 4098434 result NO
+Dickson graph matrices 48 D 42 target 3
+nodes 4 result YES
+84/63 140/189 1271/126 
+F formula 300 pairs 16500 checks 3717 true
+DD rank6/steep/swap/mark 5000 checks 4197 true
+all six reference comparisons identical
+rc=0 wall_seconds=66
