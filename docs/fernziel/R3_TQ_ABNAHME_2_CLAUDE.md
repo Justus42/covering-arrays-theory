@@ -4670,3 +4670,21 @@ Lieferung: [`LEMMA_Z_ST_STERN_KORANG_ASTRA.md`](LEMMA_Z_ST_STERN_KORANG_ASTRA.md
 - **Offen:** (a) ohne Zusatzannahme, schon bei d = 2. Ein Beispiel ohne reiche Spalten ist (1, t, t³). Ein Gegenbeispiel gibt es nicht.
 - **Reproduktion:** `run_all.sh` lief in < 1 s und meldet „OK“ für p = 11, 13, 17, 29, 43. Das sind nur Formelkontrollen (Momente, Lemma 8, Kubik).
 - **Einordnung:** Echter Fortschritt für Angriffspunkt 1. Das ebene Modell ist für d ≥ 2 erstmals geschlossen, aber noch ungeprüft. Gegenlese aus anderer Modellfamilie (Claude oder Google) offen. Kein Eintrag.
+
+## Nachtrag 309 – Opus: Rang 5 im Halbkreuzproblem bei p = 11 ausgeschlossen (#813), 27.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG5_OPUS.md`](MDS_OBERE_KANTE_P11_RANG5_OPUS.md) und [`scripts/fernziel/mds_obere_kante_p11_rang5/`](../../scripts/fernziel/mds_obere_kante_p11_rang5/). Kurzabnahme.
+
+- **Ergebnis:** Bei p = 11 hat der Spann der aktiven Permutationsrichtungen nie Dimension 5.
+  - **Lemma W (Witt-Index):** Ab Rang 5 gibt es ein nichtorthogonales aktives Paar; den total isotropen Fall gibt es nicht. Allgemein ist der Witt-Index ≤ (p−3)/2.
+  - **(B⁺) starke Breite** aus Astras Breitenlemma.
+  - **(F) Forderungslemma:** Ein nichtorthogonales Paar stellt 550 Forderungen, mit geschlossener Formel (gegen direkte Rechnung geprüft).
+  - Die Erzeugung läuft über alle 1664 nichtorthogonalen Paarbahnen. Genau ein Kandidatenraum erreicht die Prüfstufe (der Raum der bezüglich einer Punktspiegelung ungeraden Formen, 384 Permutationsrichtungen). Jede der drei Regeln streicht ihn allein, er ist unabhängig nachgeprüft. Es bleibt **kein Überlebender**.
+  - **Nebenbefunde:**
+    - Die Rang-4-Gegenprobe mit anderer Erzeugung findet 0 Kandidaten; das bestätigt Astras Fall 4.2.
+    - Rangunabhängig gilt: Für 728 der 1664 nichtorthogonalen Typen ist eine Ankerforderung unerfüllbar.
+- **Folgerung (Eingänge Dot, L):** Der Periodenraum der doppelten Punktierung jeder gruppenaffinen Hülle eines (13, 11⁹, 5)₁₁-Codes hat 1 ≤ dim V ≤ 4. Offen bleibt nur **6 ≤ r ≤ 9**.
+  - Rang 6 ist mit dieser Erzeugung nicht machbar (Hochrechnung etwa 8·10¹⁰ Raumprüfungen).
+  - Der Zielcode bleibt offen.
+- **Reproduktion:** `run_all.sh` lief in 1923 s auf zwei Kernen (Opus: 2245 s); die Ausgabe ist identisch mit `ausgabe.txt`.
+- **Status:** Handbeweise H, Rechnungen reproduziert. Die Gegenlese aus anderer Modellfamilie (OpenAI oder Google) ist offen, daher kein Eintrag.

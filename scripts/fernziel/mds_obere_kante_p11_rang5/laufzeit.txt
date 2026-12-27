@@ -1,0 +1,4 @@
+Laufzeit run_all.sh: 2245 s Wandzeit (4 Kerne verfuegbar, hoechstens zwei Prozesse gleichzeitig)
+CPU: Intel(R) Xeon(R) Processor @ 2.60GHz; gcc 13.3.0; Python 3.13.18
+Zeit je Anker, Rang 5 (Summe):
+  1664 Anker, 2809 CPU-s
