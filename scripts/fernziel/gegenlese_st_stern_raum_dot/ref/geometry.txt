@@ -1,0 +1,23 @@
+explicit W 7 2 2 [(0, 2, 2), (0, 3, 3), (0, 4, 4), (0, 5, 5), (0, 6, 6), (0, 0, 1), (0, 1, 0), (1, 6, 1), (1, 0, 2)]
+layer 7 2 2 missing [0, 1] sec 12 Z 2 alpha 5 tau 4 M 4 search_nodes 7
+layer 7 2 2 missing [6, 2] sec 12 Z 2 alpha 5 tau 4 M 4 search_nodes 6
+layer 11 2 2 missing [0, 1] sec 20 Z 2 alpha 9 tau 4 M 4 search_nodes 7
+layer 11 2 2 missing [4, 1] sec 20 Z 2 alpha 9 tau 4 M 4 search_nodes 6
+layer 11 3 3 missing [0, 1, 2] sec 20 Z 2 alpha 8 tau 6 M 6 search_nodes 12
+layer 11 3 3 missing [6, 7, 2] sec 20 Z 2 alpha 8 tau 6 M 6 search_nodes 11
+layer 13 4 4 missing [0, 1, 2, 3] sec 24 Z 2 alpha 9 tau 8 M 8 search_nodes 24
+layer 13 4 4 missing [4, 8, 0, 11] sec 24 Z 2 alpha 9 tau 8 M 8 search_nodes 20
+layer 17 5 5 missing [0, 1, 2, 3, 4] sec 32 Z 2 alpha 12 tau 10 M 10 search_nodes 48
+layer 17 5 5 missing [13, 7, 11, 5, 4] sec 32 Z 2 alpha 12 tau 10 M 10 search_nodes 23
+layer 19 6 6 missing [0, 1, 2, 3, 4, 5] sec 36 Z 2 alpha 13 tau 12 M 12 search_nodes 96
+layer 19 6 6 missing [3, 4, 8, 9, 13, 1] sec 36 Z 2 alpha 13 tau 12 M 12 search_nodes 72
+layer 23 7 7 missing [0, 1, 2, 3, 4, 5, 6] sec 44 Z 2 alpha 16 tau 14 M 14 search_nodes 192
+layer 23 7 7 missing [18, 7, 19, 8, 11, 9, 14] sec 44 Z 2 alpha 16 tau 14 M 14 search_nodes 31
+layer 31 10 10 missing [0, 1, 2, 3, 4, 5, 6, 7, 8, 9] sec 60 Z 2 alpha 21 tau 20 M 20 search_nodes 1536
+layer 31 10 10 missing [29, 14, 24, 1, 8, 28, 3, 23, 0, 17] sec 60 Z 2 alpha 21 tau 20 M 20 search_nodes 147
+explicit W 7 2 1 [(0, 0, 0), (0, 1, 1), (0, 2, 2), (0, 4, 4), (0, 5, 5), (0, 6, 6), (0, 3, 4), (1, 2, 4), (1, 3, 3)]
+layer 7 2 1 missing [3] sec 12 Z 2 alpha 6 tau 3 M 3 search_nodes 4
+layer 11 2 1 missing [3] sec 20 Z 2 alpha 10 tau 3 M 3 search_nodes 4
+layer 13 2 1 missing [3] sec 24 Z 2 alpha 12 tau 3 M 3 search_nodes 4
+layer 31 2 1 missing [3] sec 60 Z 2 alpha 30 tau 3 M 3 search_nodes 4
+all layer checks passed
