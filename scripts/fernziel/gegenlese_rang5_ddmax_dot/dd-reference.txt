@@ -1,0 +1,2 @@
+Dickson graph matrices 48 D 42 target 41
+nodes 4098434 result NO

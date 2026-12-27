@@ -1,0 +1,12 @@
+cb828640fa6430ec8e5a847005886a442c540d86 https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/MDS_OBERE_KANTE_P11_RANG5_OPUS.md
+d1b5dac86b79b0bfefff6335e9b6512a854e6c7f https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/STAERKE5_DD_MAXIMUM_P7_OPUS.md
+f123d82fbfc605267ac75beb1b5da30399e41da5 https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/mds_obere_kante_p11_rang5/rang5.c
+3660b3e23f3586e1ab38bc2a49edf8cc04c7a777 https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/mds_obere_kante_p11_rang5/pruefe_raeume.py
+edfda8abe4c77640f2c7c192c732622e6c63dd97 https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/staerke5_dd_maximum_p7/marken.c
+191bf9bbd7b0daa3ff1b0f72f81bfd01b9ccdabe https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/staerke5_dd_maximum_p7/decide.h
+d649f88c8574d2bb82d45a4e0015a2188dd8a7f8 https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/MDS_OBERE_KANTE_P11_ASTRA.md
+c7d02313b2c7e1ff3a69c4e00c41202b846def5c https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/mds_obere_kante_p11_rang5/run_all.sh
+4aca62357db30ab98b64b2d5e2aadf0cd4112f55 https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/mds_obere_kante_p11_rang5/laufzeit.txt
+7ba7ca539890eb952b71af8340da7899110d3060 https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/staerke5_dd_maximum_p7/ziel41.c
+f91a8b6cd9ab9ec50c1833bc8e833a7ef0af0f6a https://github.com/Justus42/covering-arrays-theory/blob/main/docs/fernziel/GEGENLESE_P11_NACHBARN_OPUS.md
+9c9f8a4abc1d65caffddecf16c0adf009bae507c https://github.com/Justus42/covering-arrays-theory/blob/main/scripts/fernziel/staerke5_dd_maximum_p7/common.h

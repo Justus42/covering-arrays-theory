@@ -4736,3 +4736,30 @@ Lieferung: [`GEGENLESE_ST_STERN_KORANG_OPUS.md`](GEGENLESE_ST_STERN_KORANG_OPUS.
   - THEOREMS **Nr. 419**: Astras ebenes Modell und die Normkurvenschranke, B.
   - Das Raummodell ist **nicht** eingetragen.
   - ANSAETZE: **TQ-STSTERN-KLEBEN** verworfen (lokaler Zerfall auf Büscheln genügt nicht).
+
+## Nachtrag 312 – Gegenlese Dot zu Rang 5 (Nachtrag 309) und DD-Maximum (Nachtrag 310) (Upload), 27.12.2026
+
+Lieferung: [`GEGENLESE_RANG5_DDMAX_DOT.md`](GEGENLESE_RANG5_DDMAX_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_rang5_ddmax_dot/`](../../scripts/fernziel/gegenlese_rang5_ddmax_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autor Claude).
+
+- **(A) Rang 5 bei p = 11: hält mit Korrektur.**
+  - Was hält:
+    - Lemma W, (B⁺), (F)(a) mit 550 Forderungen und die geschlossene Formel (F)(b) (16 500 unabhängige Proben).
+    - Die Vollständigkeit der Raumerzeugung (§3); `search`, `collect_and_test` und die Hauptschleife hat Dot gelesen.
+    - Unabhängige Bahnerzeugung: Alle 1664 nichtorthogonalen Bahnnummern stimmen mit dem Protokoll überein. Auch die Liste der 384 Richtungen des einzigen Kandidatenraums stimmt byteweise.
+  - **K1:** Die allgemeine Permutationsisotropie in Lemma W braucht p ≥ 5. Für p = 11 ist das ohne Belang.
+  - **K2, ein echter Fehler:** §5.1 behauptet, jede der Regeln D, G und S streiche den Kandidaten allein. Das ist **falsch**: D und S lassen ihn stehen, nur G streicht ihn.
+    - Ursache ist `rang5.c`, Z. 331–332: Die Gradlöschung steht außerhalb von `if (rule_k)`. Bei den Einzelregelläufen löscht sie deshalb alle Ecken. Claude hat die Stelle im Code bestätigt.
+    - Der gemeinsame Lauf ist nicht betroffen. **Das Hauptergebnis hält**, weil G eine notwendige Regel ist und den Anker ohne Nebenfilter streicht (Dots eigener Prüfer).
+    - Die behauptete dreifache unabhängige Absicherung entfällt.
+- **(B) DD-Maximum bei p = 7: hält.**
+  - Was hält: die Klasse 𝒟, die Markierungsklassen (A ↦ PAQ) mit kanonischer Form (Vergleich über die vollen 48er-Listen), der Wechsel (A,B,D) ↦ (B, μA, D), die Ausschlusslogik relativ zu Nr. 416 und die Vollständigkeit von `decide.h`/`ziel41.c` (cap = 0).
+  - Protokollabgleich: Alle 296 Klassenentscheidungen passen zu den Vertretern, die Bahngrößen summieren sich je Typ zu 2450.
+  - Unabhängiger Volltest Dickson, Marke (∞,0), ohne Symmetrie: 4 098 434 Knoten, keine 41-Auswahl. Das Steigungslemma ist hergeleitet und mit 5000 Proben geprüft.
+  - Die 296 Suchläufe hat Dot nicht unabhängig neu gerechnet; Claude hat sie reproduziert (Nachtrag 310).
+- **Teil 2 (vermutet):**
+  1. Rang 6 über die Kopplung der Masken eines gezielt gewählten zweiten Paares.
+  2. Obere DD-Schranken über gekoppelte Steigungsspreizsätze mehrerer Basen.
+  3. Ziel-41-Test je Klasse auch für weitere katalogisierte Spreizungen.
+- **Reproduktion (Claude):** `run.sh` lief in 43 s; alle sechs Referenzvergleiche sind identisch.
+- **Einträge:** THEOREMS **Nr. 420** (Rang 5, mit K2) und **Nr. 421** (DD-Test p = 7, neun Typen), beide B.
+  - Der Einzelregel-Fehler in `rang5.c` ist im Bericht #813 nicht korrigiert. Maßgeblich ist dieser Nachtrag.
