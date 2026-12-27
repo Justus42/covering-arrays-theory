@@ -1,0 +1,37 @@
+random rich 11 2 10 [((True, True, True), 10)]
+random rich 13 2 10 [((True, True, True), 10)]
+random rich 17 3 10 [((True, True, True), 10)]
+near-collinear 17 2 2 sec 30 m outside [15, 15] tau upper 4
+near-collinear 17 2 3 sec 40 m outside [14, 14, 14] tau upper 3
+near-collinear 37 3 2 sec 70 m outside [35, 35] tau upper 6
+near-collinear 37 3 3 sec 100 m outside [34, 34, 34] tau upper 4
+near-collinear 37 3 4 sec 129 m outside [33, 34, 33, 34] tau upper 4
+near-collinear 59 4 2 sec 114 m outside [57, 57] tau upper 8
+near-collinear 59 4 3 sec 168 m outside [57, 57, 56] tau upper 6
+near-collinear 59 4 4 sec 217 m outside [55, 55, 56, 56] tau upper 5
+near-collinear 59 4 5 sec 261 m outside [54, 54, 54, 54, 54] tau upper 5
+pair budget 7 2 j*n 4 pairs 24 incidence sum 28 upper 36
+pair budget 11 3 j*n 6 pairs 60 incidence sum 72 upper 120
+pair budget 13 4 j*n 8 pairs 96 incidence sum 120 upper 240
+pair budget 19 6 j*n 12 pairs 216 incidence sum 276 upper 756
+thresholds all primes 47..20000 checked
+threshold 43 sigmas 5 9 t0 36 cube_t 20 cube False
+threshold 47 sigmas 5 9 t0 36 cube_t 22 cube False
+threshold 101 sigmas 8 13 t0 52 cube_t 49 cube False
+threshold 113 sigmas 8 14 t0 56 cube_t 55 cube False
+threshold 127 sigmas 8 15 t0 60 cube_t 62 cube True
+threshold 131 sigmas 9 15 t0 60 cube_t 64 cube True
+threshold 257 sigmas 12 22 t0 88 cube_t 127 cube True
+threshold 263 sigmas 12 22 t0 89 cube_t 130 cube True
+threshold 269 sigmas 12 22 t0 91 cube_t 133 cube True
+threshold 271 sigmas 12 22 t0 92 cube_t 134 cube True
+threshold 277 sigmas 12 23 t0 94 cube_t 137 cube True
+threshold 281 sigmas 12 23 t0 95 cube_t 139 cube True
+threshold 283 sigmas 12 23 t0 96 cube_t 140 cube True
+bridges 127,131 and 263..281 valid
+cube K 7 m 3 4 n((p-3)/2) 7
+cube K 11 m 5 6 n((p-3)/2) 11
+cube K 13 m 6 7 n((p-3)/2) 13
+cube K 17 m 8 9 n((p-3)/2) 17
+cube K 127 m 63 64 n((p-3)/2) 127
+cube K 131 m 65 66 n((p-3)/2) 131

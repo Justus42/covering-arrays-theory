@@ -1,0 +1,16 @@
+rank3 11 [(0, 0), (1, 0), (2, 0), (3, 0)] radial tests 420 Q not ann = 2
+rank3 13 [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1)] radial tests 784 Q not ann = 2
+rank3 17 [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1), (5, 4), (6, 10)] radial tests 2160 Q not ann = 2
+rank3 23 [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1), (5, 4), (6, 10), (7, 20), (8, 35), (9, 56)] radial tests 4015 Q not ann = 2
+rank3 31 [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1), (5, 4), (6, 10), (7, 20), (8, 35), (9, 56), (10, 84)] radial tests 4015 Q not ann = 2
+rank3 47 [(0, 0), (1, 0), (2, 0), (3, 0), (4, 1), (5, 4), (6, 10), (7, 20), (8, 35), (9, 56), (10, 84), (11, 120)] radial tests 4015 Q not ann = 2
+rank2 11 ann dimensions [(0, 0), (1, 1), (2, 4)]
+rank2 13 ann dimensions [(0, 0), (1, 1), (2, 4)]
+rank2 17 ann dimensions [(0, 0), (1, 1), (2, 4), (3, 10)]
+rank2 23 ann dimensions [(0, 0), (1, 1), (2, 4), (3, 10), (4, 20), (5, 35)]
+rank2 31 ann dimensions [(0, 0), (1, 1), (2, 4), (3, 10), (4, 20), (5, 35), (6, 56), (7, 84)]
+rank2 47 ann dimensions [(0, 0), (1, 1), (2, 4), (3, 10), (4, 20), (5, 35), (6, 56), (7, 84), (8, 120), (9, 165), (10, 220), (11, 286)]
+rank2 127 ann dimensions [(0, 0), (1, 1), (2, 4), (3, 10), (4, 20), (5, 35), (6, 56), (7, 84), (8, 120), (9, 165), (10, 220), (11, 286), (12, 364)]
+N literal shifted cubic 11 x3-1 annihilates
+N literal shifted cubic 17 x3-1 annihilates
+N literal shifted cubic 101 x3-1 annihilates

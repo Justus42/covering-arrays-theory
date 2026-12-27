@@ -4805,3 +4805,26 @@ Lieferung: [`LEMMA_Z_ST_STERN_RAUM_OPUS.md`](LEMMA_Z_ST_STERN_RAUM_OPUS.md) und 
   - Der Ersatz für Astras Klebeschritt ist für d ≤ 2 gelungen.
   - Das Gegenbeispiel zeigt: Die richtige Zielform ist τ_W ≤ C·d, nicht τ_W = d.
   - Fremdgegenlese (OpenAI oder Google) offen; kein Eintrag.
+
+## Nachtrag 315 – Gegenlese Dot zu (St\*) im Raummodell (Nachtrag 314) (Upload), 27.12.2026
+
+Lieferung: [`GEGENLESE_ST_STERN_RAUM_DOT.md`](GEGENLESE_ST_STERN_RAUM_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_st_stern_raum_dot/`](../../scripts/fernziel/gegenlese_st_stern_raum_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autor Claude). Dot hat keinen Repo-Code übernommen.
+
+- **Satz 3, das Gegenbeispiel τ_W = M_W = 2d, hält.** Dot hat die Konstruktion eigenständig nachgebaut und exakt gerechnet (p ≤ 31, d ≤ 10, auch j = 1); die Lift-Folgerung M/c_T = 2 hält ebenfalls.
+- **Lemma 1, Satz 2 (i)–(iii) und Lemma 3 halten.** Präzisierung: „scheitert genau an fast kollinearen“ gilt nur für den Zweig n(2d) ≤ d+1.
+- **Lemma 4 hält mit Präzisierung; Lemma 6 (Annullator Q²) und Lemma 7 halten.** Dot hat Momentenmatrizen und Nullitäten unabhängig berechnet.
+- **Satz 5 (Raummodell d ≤ 2 ohne Kleben) hält mit Korrektur.**
+  - Beide Schwellen tragen, p ≥ 47 und für (1,t,t³) p ≥ 127; Astras Matroid- und Ebenenschritt sind nachvollzogen.
+  - Korrektur 1: t₀ = ⌈(p+4)/3⌉ folgt aus der groben Abschätzung erst ab p ≥ 283. Die fünf Primzahlen 263–281 hat Dot direkt geprüft.
+  - Korrektur 2: Der Nebensatz „t₀(p) > p−2 für p ≤ 43“ ist falsch (p = 43: t₀ = 36) und zu streichen. Die Annahme p ≥ 47 bleibt.
+- **Satz 5′:** plausibel als asymptotische Skizze, mit Korrektur (zielabhängige Wahl des Annullators); keine expliziten Konstanten. Nicht abgenommen.
+- **Vermutung N:** In wörtlicher Fassung **falsch**.
+  - Gegenbeispiel: F = (T−u₃)³ − u₁²u₂ ist irreduzibel, hat aber einen Annullator vom Grad 1 (x₃ − 1).
+  - Reparatur: Nichtzylindrizität modulo T ↦ T + ℓ(u) fordern und das Gradfenster ausdrücklich vorgeben.
+  - Die F₆-Kontrolle hält: Galoisgruppe S₃, irreduzibel, Zerfall an den Sekantennormalen.
+- **Teil 2 (vermutet):**
+  1. Affine Nichtzylindrizität als erste Bedingung für N; F₆ bei wachsendem p testen.
+  2. Rang-2-Gewichtspaarung mit kürzeren Tests, für Kubikspalten unter p = 127.
+  3. Im dünnen Rest ist die Struktur der bestimmten Richtungen stärker als die bloße Zahl n(t).
+- **Reproduktion (Claude):** `run.sh` lief in 2 s; alle vier Referenzvergleiche sind identisch.
+- **Eintrag:** THEOREMS **Nr. 422** (Satz 2, Lemma 3, Satz 3, Lemma 4/6/7, Satz 5), B. Satz 5′ und Vermutung N sind nicht eingetragen.

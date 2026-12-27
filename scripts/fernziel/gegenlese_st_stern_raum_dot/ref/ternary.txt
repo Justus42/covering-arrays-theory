@@ -1,0 +1,12 @@
+ternary all forms 11 2 t 9 checks 1331 extra [(0, 1, 0), (0, 1, 1)]
+ternary all forms 11 3 t 5 checks 1331 extra [(0, 0, 1), (0, 0, 2)]
+ternary hypothesis removed 11 e3 nonzero 1000 of 1331
+ternary all forms 13 2 t 11 checks 2197 extra [(0, 1, 0), (0, 1, 1)]
+ternary all forms 13 3 t 6 checks 2197 extra [(0, 1, 0), (0, 1, 1)]
+ternary hypothesis removed 13 e3 nonzero 1728 of 2197
+ternary all forms 17 2 t 15 checks 4913 extra [(0, 1, 0), (0, 1, 1)]
+ternary all forms 17 3 t 8 checks 4913 extra [(0, 0, 1), (0, 0, 2)]
+ternary hypothesis removed 17 e3 nonzero 4096 of 4913
+F6 sextic root identity 11 25 normals
+F6 sextic root identity 13 34 normals
+F6 sextic root identity 17 56 normals
