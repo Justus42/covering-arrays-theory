@@ -4688,3 +4688,51 @@ Lieferung: [`MDS_OBERE_KANTE_P11_RANG5_OPUS.md`](MDS_OBERE_KANTE_P11_RANG5_OPUS.
   - Der Zielcode bleibt offen.
 - **Reproduktion:** `run_all.sh` lief in 1923 s auf zwei Kernen (Opus: 2245 s); die Ausgabe ist identisch mit `ausgabe.txt`.
 - **Status:** Handbeweise H, Rechnungen reproduziert. Die Gegenlese aus anderer Modellfamilie (OpenAI oder Google) ist offen, daher kein Eintrag.
+
+## Nachtrag 310 – Opus: DD-Maximum unter fester Spreizung, p = 7 (#815), 27.12.2026
+
+Lieferung: [`STAERKE5_DD_MAXIMUM_P7_OPUS.md`](STAERKE5_DD_MAXIMUM_P7_OPUS.md) und [`scripts/fernziel/staerke5_dd_maximum_p7/`](../../scripts/fernziel/staerke5_dd_maximum_p7/). Kurzabnahme.
+
+- **Hauptergebnis (R mit H):** Alle **neun** Spreizungstypen der Ordnung 49 in André- oder Fastkörperbauart fallen als einzelner Nachbar eines Hall-Quotienten, und zwar bei **jeder** Markierung (dd und dh).
+  - Die neun Typen: regulär, Hall, Dickson-Fastkörper, außergewöhnlicher Fastkörper und fünf André-Typen.
+  - Grundlage ist eine vollständige Suche „keine DD-Auswahl der Größe 41“ über alle 296 Markierungsklassen; das sind alle 9 · 2450 geordneten Markierungen.
+  - Die Achsenrestriktion für die André-Typen aus Nr. 416 entfällt damit.
+  - Die Reduktion auf Klassen (A ↦ PAQ) ist von Hand begründet. Auch der Übergang zur zweiten Spreizung ist begründet: (A,B,D) ↦ (B, μA, D).
+- **Vermutung DD-Max ≤ 16:** weder widerlegt noch bewiesen.
+  - Der größte Zeuge ist 15 (André {1,3} und {3,4}).
+  - Die bewiesenen oberen Schranken liegen bei 32–40. Ein exaktes Maximum ist zu teuer (regulärer Typ geschätzt 10²–10³ CPU-Stunden).
+- **Nebenbefunde:**
+  - **Steigungslemma:** DD(i,j,k) ⇔ det(S^i_k − S^i_j) ≠ 0.
+  - Ein Deckungssatz mit festem Paar liefert höchstens 16, beim außergewöhnlichen Fastkörper nicht einmal das.
+  - Zwei neue subreguläre Spreizungen (3 bzw. 4 ersetzte Reguli) bestehen den Test nur stichprobenartig (je etwa 12 Klassen).
+- **Reproduktion (Claude):** `JOBS=2 bash run_all.sh` lief in 6029 s mit „Referenzvergleich: OK“. `VOLL=1` habe ich nicht gerechnet.
+- **Status:** Gegenlese aus anderer Modellfamilie offen. Sie soll gebündelt mit Nachtrag 309 (Rang 5) erfolgen. Bis dahin kein Eintrag.
+
+## Nachtrag 311 – Gegenlese Opus zu Astra (St\*) Korang (Nachtrag 308) (#816), 27.12.2026
+
+Lieferung: [`GEGENLESE_ST_STERN_KORANG_OPUS.md`](GEGENLESE_ST_STERN_KORANG_OPUS.md) und [`scripts/fernziel/gegenlese_st_stern_opus/`](../../scripts/fernziel/gegenlese_st_stern_opus/). Gegenleser aus anderer Modellfamilie (Claude; Autor OpenAI). Alle Programme sind neu geschrieben.
+
+- **Ebenes Modell (A2): hält mit Korrektur.** Der Beweis ist lückenlos.
+  - p₀(D) wächst nach dem Beweis wie 2^{O(D)}.
+  - Für kleine p ist die Aussage **falsch**: Bei p = 5 und 7, d = 2, K = Graph(x^{(p+1)/2}) gibt es reine Schichten mit τ_W = 4 bzw. 5.
+  - Vollständige Suche bestätigt die Aussage für d = 2 bei p = 11, 13, 17 und für d = 3 bei p = 11, 13. Den Fall p = 17, d = 3 hat Opus nach 83 min abgebrochen.
+  - Zitat präzisiert: Aubry–Perret statt „Hasse–Weil mit Reserve“.
+- **§2 Zerfall auf Büscheln (A3): hält.** **§3 keine Kegelschnittfaktoren (A4): hält mit Präzisierung** (Polkoeffizient nur bei Ordnungsabstand ≤ (p−5)/2 sicher ≠ 0).
+- **§4 Klebeschritt (A5): falsch.**
+  - Gegenbeispiel: Kegelschnittspalten mit G = T² − (u₂² − 4u₁u₃). G zerfällt auf allen p Büscheln und ist trotzdem absolut irreduzibel.
+  - **Das Raummodell (A6) ist damit unbewiesen** (nicht widerlegt).
+  - Für Kegelschnittspalten gilt die Aussage trotzdem, aus Satz 6 und einem Paarbudget, für p > 4d.
+- **Sekantenbedingung (A7): hält mit Korrektur.** Verlangt sind (1/3+ε)p Spalten mit **je** ≥ (1/3+ε)p Sekanten. Für D ≥ 3 ist die explizite Formel unterhalb p ≈ 2,9·10⁵ leer.
+- **Weitere Punkte:**
+  - **§6 Normkurve (A8): hält**; die Schranke ist um 1 verbesserbar.
+  - **Beispiel (1,t,t³) (A9): hält mit Korrektur** (m_k = (p−1)/2 nur für t = 0).
+  - **Kontrollen (A10): halten.**
+- **Teil 2 (vermutet):**
+  1. Den Zerfall dreidimensional statt durch Kleben zeigen: über ternäre Quadriken mit Diskriminante vom Rang 3.
+  2. Ein Stabilitätslemma für das projektive Dreieck (Gács 2003), damit p₀(D) linear wird.
+  3. Satz 6 plus Paarbudget allgemein: Bei zwei reichen Spalten und |Sec(K)| > 2d(p−1) folgt vermutlich τ_W = d. Offen bliebe dann nur der Fall ohne reiche Spalten.
+- **Reproduktion (Claude):** `sh run_all.sh` lief in 1807 s auf zwei Kernen, parallel zu #815; die Ausgabe ist identisch mit `ausgabe.txt`.
+- **Einträge:**
+  - THEOREMS **Nr. 419**: Astras ebenes Modell und die Normkurvenschranke, B.
+  - Das Raummodell ist **nicht** eingetragen.
+  - ANSAETZE: **TQ-STSTERN-KLEBEN** verworfen (lokaler Zerfall auf Büscheln genügt nicht).
