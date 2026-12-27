@@ -1,0 +1,28 @@
+Original Royle: 1347 Dempwolff: 973
+data49 29cb58864779548dc51291c6b247baef543e864b4c224c49bd417d2896f28178
+INDEX 32fc2eaf34389777a94496ed3be6ad30a8c6f994219b243d550322d3cb8ddbd0
+49_spreadsetsZ_7 91da4905a2b63795abe4ba2f6365a1a5be440c929cd9b40521649a0b4b9ab719
+Exact transposed pairs: 374 singletons: 599
+Distinct source RC, FC: 1347 1347
+Distinct source (G,K,R,F): 1069
+Trivial projective stabilizers (source): 383
+Royle valid spreads: 1347; independently confirmed R and F: 1347
+Ordered matrices pairs per spread (including zero): 2352; unordered: 1176
+Distinct (R,F) keys: 973
+Exact GL4 inequivalence tests in colliding buckets: 374; max bucket 2; duplicates 0
+Dempwolff independent matched (up to polarity source coverage): 973
+Dempwolff distinct Royle base IDs: 973
+Kernel (973 reps) 7: 972
+Kernel (973 reps) 49: 1
+Type regular Royle 973 witness 0,1,2 -> 0,1,2 conj=56
+Type Hall Royle 972 witness 4,5,8 -> 4,44,20 conj=56
+Type Dickson Royle 965 witness 0,1,2 -> 15,36,0 conj=68
+Type Andre3 Royle 971 witness 0,1,2 -> 15,36,2 conj=68
+Type Andre5 Royle 969 witness 0,1,2 -> 4,36,9 conj=56
+Type Andre7 Royle 950 witness 0,1,2 -> 46,47,0 conj=56
+Type Andre12 Royle 970 witness 0,1,2 -> 21,37,3 conj=72
+Type Andre13 Royle 954 witness 0,1,2 -> 21,37,4 conj=72
+Type Zassenhaus Royle 967 witness 0,1,2 -> 2,28,0 conj=70
+Control changed axes: equivalent
+Control duplicate matrix: singular difference
+Independent source metadata: all 973 group orders (factor 6) and kernels agree
