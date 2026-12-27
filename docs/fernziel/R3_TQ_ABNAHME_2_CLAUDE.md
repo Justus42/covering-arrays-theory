@@ -4569,3 +4569,27 @@ Lieferung: [`STAERKE5_HALL_NACHBARSPREIZUNGEN_DOT.md`](STAERKE5_HALL_NACHBARSPRE
   - Inhaltlich bleibt bei p = 7 der Großteil der Ebenen ungeprüft.
   - Ein allgemeiner Satz fehlt (Dots Punkt 3: Deckungssatz für die extrapolierten Ziele).
 - Gegenlese aus anderer Modellfamilie offen. Kein Eintrag.
+
+## Nachtrag 304 – Gegenlese Dot zu Nachtrag 299 (Hall-hh) und 302 (Lemma Z großer Überschuss) (Upload), 27.12.2026
+
+Lieferung: [`GEGENLESE_HALL_HH_GROSS_ABSCHLUSS_DOT.md`](GEGENLESE_HALL_HH_GROSS_ABSCHLUSS_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_hall_hh_gross_dot/`](../../scripts/fernziel/gegenlese_hall_hh_gross_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autoren Claude).
+
+- **(A) Hall-hh: hält mit Korrektur.**
+  - Ball–Lavrauw, Satz 39, hat Dot im Original gelesen; die Anwendung ist richtig.
+  - Lemma A, Satz G (alle Quartikfälle A0–A3, zerfallend, singulär, glatt mit 28 Doppeltangenten), Satz R1-hh und das Korollar dd/dh **halten**.
+  - **K1:** Der Stabilisator in Lemma N ist PGL(2,p) erweitert um den relativen Frobenius, nicht wörtlich PΓL(2,p).
+  - **K2:** Lemma K0 gilt nur für |K| ≥ 2t + 2; wörtlich ist es falsch (Dreieck als Gegenbeispiel). Der Beweis benutzt nur die reparierte Fassung.
+  - **p = 5:** Mit eigenem Programm unabhängig nachgerechnet, über **alle** 1 + 20 + 190 verborgenen Mengen und ohne Bahnreduktion: keine Lösung.
+- **(B) Lemma Z: hält mit Korrektur.**
+  - Lemma A, Lemma T (mit Zentrenzusatz), Satz F3, Korollar F3a, Lemma H, Satz H3 und Satz F3-2 **halten**.
+  - **K3:** Lemma R hält, mit Präzisierung (Bijektion auf Nebenklassen).
+  - **K4, ein echter Fehler:** Der Satz direkt nach F3a, die Ausdehnung auf alle D_K ⊆ a□ + b, **hält nicht**.
+    - Gegenbeispiel: ein reines Baer-Phantom bei q = 81 zu x ↦ x⁹ mit M = τ = 10·c_T.
+    - F3a selbst (ggT(e,h) = 1) bleibt richtig. Es ist eine weitere Instanz von Korollar 4 aus Nachtrag 286 und widerlegt (St_{1/q}) asymptotisch nicht.
+  - **K5:** Die Trichotomie gilt erst ab q ≥ 23; Gegenbeispiel q = 5. Satz F3-2 ist davon nicht betroffen.
+  - **K6:** Im Graphen der Zwei-Zentren-Phantome bilden die Punkte auf der gemeinsamen Quadratgeraden ein isoliertes Dreieck. Die Matching-Folgerung bleibt richtig.
+  - Die Zwei-Zentren-Fälle q = 27 und 81 sind unabhängig und **ohne Solver** entschieden: kein reines Zwei-Zentren-Phantom.
+- **Reproduktion:** `run.sh` lief in 47 s; „Referenzvergleich: OK“.
+- **Einträge:** THEOREMS **Nr. 413** (Satz G, R1 für alle Typen) und **Nr. 414** (Lemma Z, großer Überschuss: Lemma A/T/R, F3, F3a, H3, F3-2), beide B, mit den Korrekturen K1–K6.
+  - Der fehlerhafte Satz nach F3a ist **nicht** Teil des Eintrags.
+  - In LEMMA_Z_GROSS_ABSCHLUSS.md ist er nicht korrigiert. Maßgeblich ist dieser Nachtrag.
