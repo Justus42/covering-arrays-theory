@@ -1,0 +1,6 @@
+Laufzeiten (nicht Teil der Referenzausgabe), 28.12.2026, Intel Xeon @ 2.30GHz, gcc 13.3.0, Python 3.13
+LANG=0 bash run_all.sh (Abschnitte 0-3, 5-7a, NPROC=1): 1303 s Wandzeit
+Abschnitt 4 (lokal6 3, ein Prozess): 2412 s CPU
+Abschnitt 8 (rang7, 1645 Geraden, zwei Prozesse): 8870 s CPU in den Fixpunkten (Summe), hoechstens 86 s je Gerade
+Abgebrochen, nicht in ausgabe.txt: e = 0 (|P| = 5760) 30 CPU-min, e = 2571 (|P| = 5760) rund 11 CPU-min
+Gesamtverbrauch der Sitzung einschliesslich Vorversuche (langsamer Fixpunkt, Abbrueche): rund 7 CPU-h
