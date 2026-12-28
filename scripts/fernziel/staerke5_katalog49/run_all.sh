@@ -31,20 +31,19 @@ for t in $T2; do
   f="$W/s0_$(echo $t | tr : _)"
   if diff <(grep " ziel 41: " "$f") <(grep "^$t klasse .* ziel 41: " $REF7) > /dev/null; then echo "$t: $(grep -c ' ziel 41: ' "$f") Klassen, Zeilen identisch mit ziel41"; else echo "$t: ABWEICHUNG"; fi
 done
-echo "== 3. SYM=1 (Vorzeichennormierung) auf den neun Typen: Ziel 41"
+echo "== 3. SYM=1 (Vorzeichennormierung) auf denselben Typen: Ziel 41"
 printf '%s\n' $T2 | xargs -P "$JOBS" -I{} sh -c 'SYM=1 "'"$W"'/z41f" {} 41 < "'"$W"'/m_$(echo {} | tr : _)" > "'"$W"'/s1_$(echo {} | tr : _)"'
 for t in $T2; do tail -n 1 "$W/s1_$(echo $t | tr : _)"; done
 echo "== 4. Positivkontrollen (Ziel 10, 11; Zeugen unten unabhaengig in Python geprueft)"
 for y in 0 1; do for t in 10 11; do echo "klasse 8 vertreter 4 5" | SYM=$y "$W/z41f" andre:1 $t | grep -v ': 1 Klassen' | sed "s/^/SYM=$y /"; done; done
 python3 -I ../katalog_spreizungen_49_dot/export.py 964 > "$W/sp_964.txt"
-grep '^klasse 0 ' "$(mk andre:0)" > /dev/null
 echo "klasse 0 vertreter 0 1" | SYM=1 "$W/z41f" "datei:$W/sp_964.txt" 11 | grep -v ': 1 Klassen' | sed "s#$W/##; s/^/SYM=1 /"
 echo "== 5. Katalogstichprobe: die drei ersten erledigten Eintraege (referenz/erledigt.txt), voll"
 for id in $(head -n 3 referenz/erledigt.txt); do ./lauf.sh "$W" "$W" "$id"; tail -n 1 "$W/z_$id.txt"; done
 } > ausgabe.neu
 # Zeugen unabhaengig pruefen (pruefe_zeugen.py aus staerke5_dd_maximum_p7)
 sed 's/^SYM=[01] //' ausgabe.neu | sed "s#datei:sp_964.txt#datei:$W/sp_964.txt#" > "$W/zeugen.txt"
-python3 -I ../staerke5_dd_maximum_p7/pruefe_zeugen.py "$W/zeugen.txt" >> ausgabe.neu
+python3 -I ../staerke5_dd_maximum_p7/pruefe_zeugen.py "$W/zeugen.txt" | sed "s#$W/##g" >> ausgabe.neu
 REF=referenz/ausgabe.txt
 if [ "${VOLL:-0}" = 1 ]; then
   REF=referenz/ausgabe_voll.txt
