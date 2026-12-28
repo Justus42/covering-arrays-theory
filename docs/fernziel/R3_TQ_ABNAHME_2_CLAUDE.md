@@ -5127,3 +5127,38 @@ Lieferung: [`GEGENLESE_P11_RANG7_MOONSHOT_HELIUM.md`](GEGENLESE_P11_RANG7_MOONSH
   3. Rang 8: Paarverbote mit (B⁺) bzw. dim⟨A⟩ = 8 kombinieren.
 - **Reproduktion (Claude):** `bash run_all.sh` lief in 114 s; die Ausgabe ist identisch.
 - **Einträge:** THEOREMS **Nr. 429** (Astra: Fourierprodukt-Regel und Anker 3 über Uodd(3) bei Rang 7) und **Nr. 430** (Opus: Uodd-Zerlegung, Lemma Q/M, S1/S2, Lemma U (a), (b)), beide B.
+
+## Nachtrag 331 – Astra: Rang 7 – alle 50 Anker im ungeraden Raum, Breite in Rang 7/8 (#839), 28.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_ASTRA.md`](MDS_OBERE_KANTE_P11_RANG7_ASTRA.md) und [`scripts/fernziel/mds_obere_kante_p11_rang7_astra/`](../../scripts/fernziel/mds_obere_kante_p11_rang7_astra/). Kurzabnahme.
+
+- **Rang 7 bleibt offen.**
+- **(a) ist vollständig (H + R):** In jedem Siebenerraum über einem ungeraden Raum O sind je zwei aktive Richtungen in O orthogonal, da ⟨A∩O⟩ total isotrop ist.
+  - Das erledigt alle 50 Ankerbahnen mit Zentrum, darunter 5, 7 und 9 (50 × 16 226 Inzidenzen).
+- **(b) Räume ohne O:** Anker 3 fällt in 11 159 091 Siebenerräumen aus 63 Familien, berechnet ohne Deckungsvoraussetzung.
+  - Darunter sind alle Räume mit einer zusätzlichen Gleichung auf drei Stellen und alle mit sechsdimensionalem Schnitt mit Opus' Beispielen.
+  - Es ist keine Vollaufzählung.
+- **Neue notwendige Bedingung (H aus L):** Es gibt mindestens 9 (Rang 7) bzw. 10 (Rang 8) aktive Richtungen außerhalb jeder Hyperebene.
+- **Reproduktion (Claude):** `bash run_all.sh` lief in 132 s, Referenzvergleich ohne Abweichung.
+- **Status:** Gegenlese (Claude oder Google) offen; kein Eintrag.
+
+## Nachtrag 332 – Dot: Lemma Z, schwerer Kern im Raummodell (Upload), 28.12.2026
+
+Lieferung: [`LEMMA_Z_SCHWERE_KERNE_DOT.md`](LEMMA_Z_SCHWERE_KERNE_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_schwere_kerne_dot/`](../../scripts/fernziel/lemma_z_schwere_kerne_dot/). Kurzabnahme.
+
+- **Der allgemeine Restfall bleibt offen, ist aber stark verschärft.** Kein Gegenbeispiel-Kandidat.
+- **Satz KH:** Statt der einmaligen p/4-Schwelle gilt ein iterativer (1−ε)p-Kern C_ε(Z). Alle tatsächlich benutzten sicheren Richtungen liegen nach O(√p) Löschungen in ihm.
+  - **Dreierkomponenten:** Sind alle Komponenten des Kerndreier-Hypergraphen kollinear, gilt τ_W = d.
+  - Es genügt dafür, dass keine zwei Dreiergeraden einen Kernpunkt gemeinsam haben.
+- **Satz J (Jacobi-Summen):** Zwei volle Nebenklassen auf verschiedenen Strahlen erzwingen, dass Z kollinear ist. Die ganze Vierstrahlfamilie des p = 17-Beispiels fällt damit für p ≥ 61; von p = 13 bis 53 gibt es nur die Ausnahme p = 17.
+- **p = 17, f = x¹³ + 6x⁵:** τ_W = d für d = 1, 2 und **alle** W.
+  - G zerfällt: 1 508 598 Quadriken vollständig geprüft.
+  - Dazu kommen zwei ganzzahlige Radialzeugnisse.
+- **Weitere Sätze:**
+  - **Satz AK:** Ein Kern auf einer Kurve festen Grades ergibt τ_W = d, außer einem Ebenenbüschel-Rest.
+  - **Satz AΔ:** Mehrträger-Abschälung.
+  - **Drei-Strahl-Satz.**
+  - **Momenten-Dualität:** Nichtlineare Faktoren von G erzwingen planare duale Kurven, bei E = o(t²) bleibt nur linear zerfallendes G.
+- **Offen:** ein nichtkollinearer, dreier-gekoppelter Endkern und, bei linearem G, ein universelles Radialzeugnis.
+- **Reproduktion (Claude):** `run.sh` lief in 2 s; alle fünf Referenzvergleiche OK.
+- **Status:** Gegenlese (Claude oder Google) offen; kein Eintrag.
