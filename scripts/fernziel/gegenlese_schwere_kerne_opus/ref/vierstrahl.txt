@@ -1,0 +1,66 @@
+(a) p=13: affine Kernpunkte je c [(0, 13)]; c mit affinen Kernpunkten []
+(a) p=17: affine Kernpunkte je c [(0, 15), (8, 2)]; c mit affinen Kernpunkten [(6, 8), (11, 8)]
+(a) p=29: affine Kernpunkte je c [(0, 29)]; c mit affinen Kernpunkten []
+(a) p=37: affine Kernpunkte je c [(0, 37)]; c mit affinen Kernpunkten []
+(a) p=41: affine Kernpunkte je c [(0, 41)]; c mit affinen Kernpunkten []
+(a) p=53: affine Kernpunkte je c [(0, 53)]; c mit affinen Kernpunkten []
+(a) p=61: affine Kernpunkte je c [(0, 61)]; c mit affinen Kernpunkten []
+(b) r=3 p=13: min N=0, Schranke (J)=-0.246
+(b) r=3 p=19: min N=1, Schranke (J)=0.254  [(J) > 0]
+(b) r=3 p=31: min N=2, Schranke (J)=1.318  [(J) > 0]
+(b) r=3 p=37: min N=2, Schranke (J)=1.870  [(J) > 0]
+(b) r=3 p=43: min N=3, Schranke (J)=2.432  [(J) > 0]
+(b) r=3 p=61: min N=5, Schranke (J)=4.153  [(J) > 0]
+(b) r=3 p=67: min N=6, Schranke (J)=4.737  [(J) > 0]
+(b) r=3 p=73: min N=6, Schranke (J)=5.324  [(J) > 0]
+(b) r=3 p=97: min N=9, Schranke (J)=7.700  [(J) > 0]
+(b) r=3 p=109: min N=10, Schranke (J)=8.902  [(J) > 0]
+(b) r=3 p=139: min N=12, Schranke (J)=11.936  [(J) > 0]
+(b) r=3 p=157: min N=15, Schranke (J)=13.771  [(J) > 0]
+(b) r=3 p=181: min N=17, Schranke (J)=16.233  [(J) > 0]
+(b) r=3 p=193: min N=18, Schranke (J)=17.468  [(J) > 0]
+(b) r=3 p=241: min N=24, Schranke (J)=22.439  [(J) > 0]
+(b) r=3 p=277: min N=27, Schranke (J)=26.190  [(J) > 0]
+(b) r=3 p=313: min N=30, Schranke (J)=29.957  [(J) > 0]
+(b) r=3 p=337: min N=34, Schranke (J)=32.476  [(J) > 0]
+(b) r=3 p=397: min N=40, Schranke (J)=38.794  [(J) > 0]
+(b) r=3 p=409: min N=41, Schranke (J)=40.061  [(J) > 0]
+(b) r=4 p=13: min N=0, Schranke (J)=-1.227
+(b) r=4 p=37: min N=1, Schranke (J)=-0.656
+(b) r=4 p=61: min N=2, Schranke (J)=0.196  [(J) > 0]
+(b) r=4 p=73: min N=2, Schranke (J)=0.671  [(J) > 0]
+(b) r=4 p=97: min N=2, Schranke (J)=1.682  [(J) > 0]
+(b) r=4 p=109: min N=4, Schranke (J)=2.210  [(J) > 0]
+(b) r=4 p=157: min N=7, Schranke (J)=4.426  [(J) > 0]
+(b) r=4 p=181: min N=8, Schranke (J)=5.580  [(J) > 0]
+(b) r=4 p=193: min N=8, Schranke (J)=6.165  [(J) > 0]
+(b) r=4 p=241: min N=12, Schranke (J)=8.553  [(J) > 0]
+(b) r=4 p=277: min N=14, Schranke (J)=10.384  [(J) > 0]
+(b) r=4 p=313: min N=14, Schranke (J)=12.241  [(J) > 0]
+(b) r=4 p=337: min N=17, Schranke (J)=13.491  [(J) > 0]
+(b) r=4 p=397: min N=21, Schranke (J)=16.653  [(J) > 0]
+(b) r=4 p=409: min N=20, Schranke (J)=17.291  [(J) > 0]
+(b) r=6 p=13: min N=0, Schranke (J)=-2.114
+(b) r=6 p=19: min N=0, Schranke (J)=-2.366
+(b) r=6 p=31: min N=0, Schranke (J)=-2.704
+(b) r=6 p=37: min N=0, Schranke (J)=-2.824
+(b) r=6 p=43: min N=0, Schranke (J)=-2.921
+(b) r=6 p=61: min N=0, Schranke (J)=-3.117
+(b) r=6 p=67: min N=0, Schranke (J)=-3.159
+(b) r=6 p=73: min N=0, Schranke (J)=-3.191
+(b) r=6 p=97: min N=0, Schranke (J)=-3.249
+(b) r=6 p=109: min N=0, Schranke (J)=-3.245
+(b) r=6 p=139: min N=0, Schranke (J)=-3.161
+(b) r=6 p=157: min N=0, Schranke (J)=-3.072
+(b) r=6 p=181: min N=2, Schranke (J)=-2.919
+(b) r=6 p=193: min N=4, Schranke (J)=-2.829
+(b) r=6 p=241: min N=5, Schranke (J)=-2.402
+(b) r=6 p=277: min N=0, Schranke (J)=-2.024
+(b) r=6 p=313: min N=6, Schranke (J)=-1.607
+(b) r=6 p=337: min N=4, Schranke (J)=-1.310
+(b) r=6 p=397: min N=6, Schranke (J)=-0.514
+(b) r=6 p=409: min N=6, Schranke (J)=-0.347
+(c) p=13 r=4: Jacobi-Betraege bestaetigt, Anzahl |J|^2=p: 6, |J|=1: 9
+(c) p=37 r=6: Jacobi-Betraege bestaetigt, Anzahl |J|^2=p: 20, |J|=1: 15
+(c) p=61 r=4: Jacobi-Betraege bestaetigt, Anzahl |J|^2=p: 6, |J|=1: 9
+(c) p=97 r=6: Jacobi-Betraege bestaetigt, Anzahl |J|^2=p: 20, |J|=1: 15
