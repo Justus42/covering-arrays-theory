@@ -1,0 +1,1002 @@
+Zeugen: Bogen K(u) je u in PG(1,7) (8 Vertreter), Baer-Buendel Pi_lam (8 Teilebenen durch 0)
+hall12 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=82
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:37 1:12 2:11 8:6
+    Teilebenen des Buendels mit Sekante (je u): 5:6 6:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:3 6:3 7:4 8:4 9:2
+    freie Punkte auf b0 (von 8): 1:2 2:4 3:2
+    freie Punkte gesamt: 318:1 329:1 335:1 336:3 337:1 341:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 0:7 1:1
+hall12-2.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=69
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:25 1:7 2:7 8:6
+    Teilebenen des Buendels mit Sekante (je u): 4:2 5:5 6:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 8:1 9:4 10:2 11:5 12:2
+    freie Punkte auf b0 (von 8): 1:2 2:4 3:2
+    freie Punkte gesamt: 630:1 634:2 643:1 645:2 650:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 11:2 12:3 13:1 15:2
+hall12-2.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=52
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:28 1:6 2:7 8:4
+    Teilebenen des Buendels mit Sekante (je u): 4:2 5:4 6:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:1 9:2 10:2 11:7 12:4
+    freie Punkte auf b0 (von 8): 3:3 4:4 5:1
+    freie Punkte gesamt: 634:2 640:1 642:1 648:1 649:2 658:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 9:1 10:2 12:1 13:3 14:1
+hall12-2.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=46
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:27 1:8 2:7 8:3
+    Teilebenen des Buendels mit Sekante (je u): 4:7 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:1 9:3 10:3 11:5 12:4
+    freie Punkte auf b0 (von 8): 4:8
+    freie Punkte gesamt: 640:1 641:1 644:2 646:2 648:1 652:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 6:1 9:2 12:1 15:1 16:3
+hall12-4.0 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=46
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:14 1:6 2:4 8:4
+    Teilebenen des Buendels mit Sekante (je u): 3:1 4:5 5:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 12:1 13:3 14:4 15:3 16:4 17:1
+    freie Punkte auf b0 (von 8): 3:4 4:4
+    freie Punkte gesamt: 1058:1 1061:1 1066:1 1068:5
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+hall12-4.1 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=31
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:16 1:5 2:5 8:2
+    Teilebenen des Buendels mit Sekante (je u): 3:4 4:4
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:2 14:6 15:7 16:1
+    freie Punkte auf b0 (von 8): 5:8
+    freie Punkte gesamt: 1059:1 1060:1 1061:1 1062:1 1067:2 1069:1 1071:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+hall12-4.2 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=22
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 3/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:17 1:6 2:4 8:1
+    Teilebenen des Buendels mit Sekante (je u): 2:4 3:4
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:2 14:3 15:5 16:4 17:2
+    freie Punkte auf b0 (von 8): 6:8
+    freie Punkte gesamt: 1060:1 1062:1 1064:1 1065:1 1067:1 1068:1 1070:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+dickson14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:2 4:12 5:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 148:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+dickson14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:2 6:12 7:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 328:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+dickson14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 5:10 6:2 7:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 330:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+dickson14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:2 7:8 8:4 9:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 341:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+dickson14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:4 9:6 10:2 11:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 643:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 10:8
+dickson14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 10:8 11:6 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 651:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 24:8
+dickson14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:2 9:10 10:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 658:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 13:8
+ausfk14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:4 4:6 5:2 6:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 146:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+ausfk14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 5:2 6:2 7:6 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 338:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+ausfk14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:8 7:4 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 331:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+ausfk14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 5:4 6:4 7:2 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 338:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+ausfk14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:6 10:8 11:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 648:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 10:8
+ausfk14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:6 10:4 11:2 12:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 631:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 6:8
+ausfk14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:2 9:2 10:4 11:4 12:2 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 640:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 15:8
+andre12_14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 1:2 2:2 3:2 4:2 5:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 156:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre12_14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:6 7:6 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 334:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre12_14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:4 6:2 7:6 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 330:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre12_14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:4 6:6 7:2 8:2 9:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 336:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre12_14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:4 9:2 10:6 11:2 12:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 640:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+andre12_14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 9:4 10:6 11:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 652:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+andre12_14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:4 9:4 10:2 11:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 643:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 17:8
+andre13_15 |M|=15 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:105
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 34:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 1:2 2:2 3:6 4:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 97:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre13_15-2.0 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:2 4:6 5:2 6:4 7:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 230:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre13_15-2.1 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:10 5:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 236:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre13_15-2.2 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:2 4:2 5:8 6:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 226:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre13_15-4.0 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:4 8:4 9:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 478:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 4:8
+andre13_15-4.1 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 8:4 9:6 10:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 470:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 2:8
+andre13_15-4.2 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:6 7:4 8:4 9:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 480:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre123_14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:2 4:4 5:8 6:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 141:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre123_14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:2 6:2 7:12
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 342:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre123_14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:8 8:6 9:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 319:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre123_14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:2 6:2 7:4 8:2 9:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 325:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre123_14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:2 10:8 11:4 12:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 647:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 10:8
+andre123_14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 9:2 10:8 11:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 652:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 16:8
+andre123_14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:4 10:4 11:4 12:2 14:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 641:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+andre34_15 |M|=15 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:105
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 34:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 1:4 2:8 3:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 90:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre34_15-2.0 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:2 4:6 5:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 234:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre34_15-2.1 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 2:6 3:6 4:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 226:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre34_15-2.2 |M|=13 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:78
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 36:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:4 4:10 6:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 224:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre34_15-4.0 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:4 8:4 9:6 10:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 475:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre34_15-4.1 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 8:8 9:4 10:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 472:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 4:8
+andre34_15-4.2 |M|=11 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:55
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 38:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:6 8:4 9:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 486:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre134_14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:4 4:8 5:2 6:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 151:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre134_14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 5:2 6:8 7:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 321:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre134_14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 5:2 6:6 7:4 8:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 346:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre134_14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 6:6 7:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 332:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+andre134_14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:4 10:6 11:2 12:2 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 651:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+andre134_14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:2 9:2 10:6 11:2 12:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 658:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+andre134_14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:8 10:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 645:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 13:8
+sr3_14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 3:6 5:4 6:4 8:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 150:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr3_14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:2 7:8 8:2 9:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 331:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 2:8
+sr3_14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:2 6:2 7:2 8:4 9:6
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 327:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr3_14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:8 8:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 319:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr3_14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:2 9:2 10:4 11:4 12:2 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 641:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 14:8
+sr3_14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:8 10:6 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 656:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 23:8
+sr3_14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:2 10:8 11:2 12:2 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 646:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 10:8
+sr4_14 |M|=14 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:91
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 35:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 2:4 3:4 4:2 5:4 6:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 141:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr4_14-2.0 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:6 6:4 7:2 8:4
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 329:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr4_14-2.1 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:4 6:6 8:4 9:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 344:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr4_14-2.2 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:66
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 4:2 6:6 7:6 8:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 335:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 1:8
+sr4_14-4.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 8:8 9:2 10:2 11:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 642:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 9:8
+sr4_14-4.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:2 9:6 10:8
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 638:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 11:8
+sr4_14-4.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=0
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 8/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 8/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:45
+    Teilebenen des Buendels mit Sekante (je u): 0:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:8 9:2 10:4 13:2
+    freie Punkte auf b0 (von 8): 8:8
+    freie Punkte gesamt: 644:8
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 13:8
+regulaer12 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=66
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:24 1:18 2:24
+    Teilebenen des Buendels mit Sekante (je u): 5:8
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 6:4 7:10 9:2
+    freie Punkte auf b0 (von 8): 2:8
+    freie Punkte gesamt: 324:2 335:2 337:2 345:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 0:8
+regulaer12-2.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=45
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:17 1:11 2:17
+    Teilebenen des Buendels mit Sekante (je u): 3:1 4:3 5:4
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:1 10:3 11:11 12:1
+    freie Punkte auf b0 (von 8): 2:2 3:3 4:3
+    freie Punkte gesamt: 639:1 647:1 649:1 650:1 652:2 657:1 658:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 9:1 11:1 13:1 14:1 15:1 18:2 19:1
+regulaer12-2.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=49
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:17 1:7 2:21
+    Teilebenen des Buendels mit Sekante (je u): 3:1 4:4 5:3
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:1 10:3 11:12
+    freie Punkte auf b0 (von 8): 2:2 3:2 4:4
+    freie Punkte gesamt: 638:1 641:1 643:1 644:1 645:1 647:1 648:1 650:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 9:1 14:1 15:2 18:2 19:1 22:1
+regulaer12-2.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=44
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:16 1:14 2:15
+    Teilebenen des Buendels mit Sekante (je u): 3:2 4:4 5:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 10:6 11:8 12:2
+    freie Punkte auf b0 (von 8): 2:2 3:4 4:2
+    freie Punkte gesamt: 633:2 646:2 651:4
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 11:2 12:2 15:2 18:2
+regulaer12-4.0 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=21
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:14 1:7 2:7
+    Teilebenen des Buendels mit Sekante (je u): 1:2 2:4 3:1 4:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:1 14:12 15:2 17:1
+    freie Punkte auf b0 (von 8): 3:1 5:1 6:2 7:4
+    freie Punkte gesamt: 1057:1 1060:1 1062:2 1064:1 1067:1 1068:1 1071:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+regulaer12-4.1 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=29
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:10 1:7 2:11
+    Teilebenen des Buendels mit Sekante (je u): 2:2 3:4 4:1 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 14:12 15:1 16:2 17:1
+    freie Punkte auf b0 (von 8): 4:1 5:5 6:2
+    freie Punkte gesamt: 1058:1 1060:2 1061:1 1063:1 1066:1 1067:1 1068:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+regulaer12-4.2 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=28
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:10 1:8 2:10
+    Teilebenen des Buendels mit Sekante (je u): 2:4 3:1 4:3
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 12:8 14:2 15:3 16:3
+    freie Punkte auf b0 (von 8): 4:4 5:1 6:3
+    freie Punkte gesamt: 1056:1 1059:1 1060:2 1066:1 1067:1 1069:1 1072:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=47
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:19 1:5 2:21
+    Teilebenen des Buendels mit Sekante (je u): 1:1 2:1 4:1 5:3 6:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 7:1 8:3 9:2 10:5 11:4 13:1
+    freie Punkte auf b0 (von 8): 2:3 3:1 4:3 7:1
+    freie Punkte gesamt: 637:1 641:1 642:1 643:2 645:1 647:1 648:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 7:2 8:1 12:1 13:1 14:1 15:1 17:1
+r885_z10-2.0 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=32
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:11 1:2 2:15
+    Teilebenen des Buendels mit Sekante (je u): 1:1 2:1 3:1 4:4 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:1 14:3 15:12
+    freie Punkte auf b0 (von 8): 3:2 4:3 5:2 7:1
+    freie Punkte gesamt: 1056:1 1062:1 1063:1 1064:2 1067:1 1069:1 1071:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10-2.1 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=28
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 1/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:13 1:2 2:13
+    Teilebenen des Buendels mit Sekante (je u): 0:1 2:1 3:1 4:3 5:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 11:1 12:1 13:4 14:2 15:4 16:3 17:1
+    freie Punkte auf b0 (von 8): 3:2 4:1 5:3 6:1 8:1
+    freie Punkte gesamt: 1055:2 1056:1 1058:1 1063:1 1067:1 1071:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10-2.2 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=32
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:11 1:2 2:15
+    Teilebenen des Buendels mit Sekante (je u): 1:1 2:1 3:1 4:4 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:1 14:3 15:12
+    freie Punkte auf b0 (von 8): 3:2 4:3 5:2 7:1
+    freie Punkte gesamt: 1056:1 1062:1 1063:1 1064:2 1067:1 1069:1 1071:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10-4.0 |M|=6 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=13
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 2/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:8 1:1 2:6
+    Teilebenen des Buendels mit Sekante (je u): 0:2 1:3 2:1 4:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 43:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 19:1 20:6 21:6 22:3
+    freie Punkte auf b0 (von 8): 4:1 5:1 6:1 7:3 8:2
+    freie Punkte gesamt: 1537:1 1538:3 1539:1 1540:1 1541:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10-4.1 |M|=6 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=16
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 1/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:7 2:8
+    Teilebenen des Buendels mit Sekante (je u): 0:1 1:2 2:3 3:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 43:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 20:2 21:9 22:5
+    freie Punkte auf b0 (von 8): 5:3 6:1 7:3 8:1
+    freie Punkte gesamt: 1537:1 1538:6 1540:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z10-4.2 |M|=6 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=18
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 1/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:5 1:2 2:8
+    Teilebenen des Buendels mit Sekante (je u): 0:1 1:2 2:2 3:1 4:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 43:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 19:3 20:2 21:10 22:1
+    freie Punkte auf b0 (von 8): 4:1 5:2 6:3 7:1 8:1
+    freie Punkte gesamt: 1536:1 1539:3 1540:4
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z12 |M|=12 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=58
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:31 1:12 2:23
+    Teilebenen des Buendels mit Sekante (je u): 4:2 5:4 6:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 37:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 5:2 6:2 7:10 8:2
+    freie Punkte auf b0 (von 8): 1:2 3:6
+    freie Punkte gesamt: 335:2 341:2 346:2 350:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 0:8
+r885_z12-2.0 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=35
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:24 1:7 2:14
+    Teilebenen des Buendels mit Sekante (je u): 2:2 3:2 4:4
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:1 9:5 10:5 11:5
+    freie Punkte auf b0 (von 8): 3:3 4:1 5:3 6:1
+    freie Punkte gesamt: 639:1 645:1 648:1 649:1 653:3 654:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 7:2 9:2 10:1 13:1 14:1 15:1
+r885_z12-2.1 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=40
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:22 1:6 2:17
+    Teilebenen des Buendels mit Sekante (je u): 4:5 5:3
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 9:3 10:3 11:6 12:3 13:1
+    freie Punkte auf b0 (von 8): 3:3 4:4 5:1
+    freie Punkte gesamt: 637:1 642:1 645:2 646:1 649:1 653:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 7:1 9:1 10:1 11:1 13:1 14:1 15:2
+r885_z12-2.2 |M|=10 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=44
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:19 1:8 2:18
+    Teilebenen des Buendels mit Sekante (je u): 2:1 3:1 4:2 5:3 6:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 39:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 8:1 9:3 10:8 11:4
+    freie Punkte auf b0 (von 8): 1:1 3:2 4:3 5:2
+    freie Punkte gesamt: 635:1 637:1 638:1 639:1 644:1 649:1 650:1 653:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): 6:1 7:1 11:1 12:2 16:2 17:1
+r885_z12-4.0 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=24
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:14 1:4 2:10
+    Teilebenen des Buendels mit Sekante (je u): 2:4 3:2 4:1 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:2 14:3 15:6 16:3 17:2
+    freie Punkte auf b0 (von 8): 4:2 5:2 6:4
+    freie Punkte gesamt: 1059:1 1060:1 1064:2 1065:1 1066:1 1070:2
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z12-4.1 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=25
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:14 1:3 2:11
+    Teilebenen des Buendels mit Sekante (je u): 1:1 2:1 3:4 4:2
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 12:2 14:3 15:5 16:5 17:1
+    freie Punkte auf b0 (von 8): 4:2 5:4 6:2
+    freie Punkte gesamt: 1061:1 1063:1 1067:3 1068:2 1069:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8
+r885_z12-4.2 |M|=8 DD=ja Bogen=8/8 ZB(Pi0,Pi1)=8/8 Spurformel=8/8 Sekanten im Buendel (Summe)=23
+    Drehung (A,B)->(AE,BE): DD erhalten 8/8, gedrehtes A partieller Spreizsatz 2/8
+    Satz F je Scheibe: drei Kriterien gleich 8/8, b0 frei an 0/8
+    Paarformen Z (Anzahl u mit u dA || u dB): 0:14 1:5 2:9
+    Teilebenen des Buendels mit Sekante (je u): 1:1 2:3 3:2 4:1 5:1
+    aeussere Pi-Geraden (Anzahl, je u und Pi0/Pi1): 41:16
+    max. aeussere Geraden durch einen Punkt != V: 7:16
+    volle Buendel (7 aeussere durch einen Punkt): 13:1 14:7 15:6 16:2
+    freie Punkte auf b0 (von 8): 4:1 5:4 6:2 7:1
+    freie Punkte gesamt: 1060:2 1062:1 1065:3 1067:1 1069:1
+    freie Baer-Teilgeraden (-1: nicht gezaehlt, |M| < 10): -1:8

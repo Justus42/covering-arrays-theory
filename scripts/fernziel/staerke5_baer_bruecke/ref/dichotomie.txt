@@ -1,0 +1,17 @@
+Lemma D an Kegelschnitt minus s Punkten (q = 49): s, |K|, t, 2t, Ziehungen, freie Punkte (min-max),
+  max tau ausserhalb freier Punkte, Verletzungen 2t < tau < |K|, Paritaetsfehler, Summenprobe externe Gerade
+  s= 1 |K|=49 t= 2 2t= 4  4  frei 1-1  max tau  3  Verl. 0  Paritaet 0  Summe 801/801
+  s= 2 |K|=48 t= 3 2t= 6  4  frei 2-2  max tau  4  Verl. 0  Paritaet 0  Summe 801/801
+  s= 3 |K|=47 t= 4 2t= 8  4  frei 3-3  max tau  5  Verl. 0  Paritaet 0  Summe 801/801
+  s= 4 |K|=46 t= 5 2t=10  4  frei 4-4  max tau  6  Verl. 0  Paritaet 0  Summe 801/801
+  s= 5 |K|=45 t= 6 2t=12  4  frei 5-5  max tau  7  Verl. 0  Paritaet 0  Summe 801/801
+  s= 6 |K|=44 t= 7 2t=14  4  frei 6-6  max tau  8  Verl. 0  Paritaet 0  Summe 801/801
+  s= 7 |K|=43 t= 8 2t=16  4  frei 7-7  max tau  9  Verl. 0  Paritaet 0  Summe 801/801
+  s= 8 |K|=42 t= 9 2t=18  4  frei 8-8  max tau 10  Verl. 0  Paritaet 0  Summe 801/801
+  s= 9 |K|=41 t=10 2t=20  4  frei 9-9  max tau 11  Verl. 0  Paritaet 0  Summe 801/801
+  s=10 |K|=40 t=11 2t=22  4  frei 10-10  max tau 12  Verl. 0  Paritaet 0  Summe 801/801
+  s=11 |K|=39 t=12 2t=24  4  frei 11-11  max tau 13  Verl. 0  Paritaet 0  Summe 801/801
+  s=12 |K|=38 t=13 2t=26  4  frei 12-12  max tau 14  Verl. 0  Paritaet 0  Summe 801/801
+  s=13 |K|=37 t=14 2t=28  4  frei 13-13  max tau 15  Verl. 0  Paritaet 0  Summe 801/801
+  s=14 |K|=36 t=15 2t=30  4  frei 14-14  max tau 16  Verl. 0  Paritaet 0  Summe 801/801
+  s=15 |K|=35 t=16 2t=32  4  frei 15-15  max tau 17  Verl. 0  Paritaet 0  Summe 801/801
