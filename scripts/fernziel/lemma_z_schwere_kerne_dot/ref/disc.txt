@@ -1,0 +1,2 @@
+normals=60 forms=1508598 candidates=307 rank1=307 rank>=2=0
+normals=2 forms=1508598 candidates=840430 rank1=307 rank>=2=840123 example=1,1,0,0,0,0

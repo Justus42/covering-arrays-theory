@@ -1,0 +1,10 @@
+Repository https://github.com/Justus42/covering-arrays-theory
+main: 48dae8bcbc306eb9509af3ebdb0e82af36280d59
+docs/fernziel/LEMMA_Z_KERN_STRUKTUR_OPUS.md 18d172631f34563ee76dc58f094642c288b55e6e
+docs/fernziel/GEGENLESE_KERN_STRUKTUR_DOT.md 39e9aac0073594172395b594b9778ca44a773dae
+docs/fernziel/LEMMA_Z_ST_STERN_RESTFALL_DOT.md b18c01c19ae61bb99af4871f2f72c7818470f92f
+docs/fernziel/LEMMA_Z_ST_STERN_RAUM_OPUS.md 48537ce41630099418872ba46f12196d537a3e33
+docs/fernziel/LEMMA_Z_ST_STERN_KORANG_ASTRA.md 899d8f446e0a0da7308490e4bb90d051dcb26cde
+docs/THEOREMS.md Nr. 418,419,422,423,426
+GSS Corollary 3.5: https://www.academia.edu/69422683/Two_Remarks_on_Blocking_Sets_and_Nuclei_in_Planes_of_Prime_Order
+Ball-Gacs-Sziklai: https://web.mat.upc.edu/simeon.michael.ball/thegacsway.pdf

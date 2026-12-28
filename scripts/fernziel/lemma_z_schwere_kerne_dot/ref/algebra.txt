@@ -1,0 +1,14 @@
+phase triangle order 4 triples 36 degenerate zero-first 6
+phase triangle order 5 triples 144 degenerate zero-first 12
+phase triangle order 6 triples 400 degenerate zero-first 20
+phase triangle order 7 triples 900 degenerate zero-first 30
+phase triangle order 8 triples 1764 degenerate zero-first 42
+phase triangle order 9 triples 3136 degenerate zero-first 56
+phase triangle order 10 triples 5184 degenerate zero-first 72
+phase triangle order 12 triples 12100 degenerate zero-first 110
+phase triangle order 15 triples 33124 degenerate zero-first 182
+three-ray M example 13 directions 183 t 3 next degree fails; 2 outside factors
+three-ray M example 19 directions 381 t 5 next degree fails; 2 outside factors
+three-ray M example 31 directions 993 t 9 next degree fails; 2 outside factors
+three-ray M example 61 directions 3783 t 19 next degree fails; 2 outside factors
+short-window control t=1: 3 outliers, d=1; peeling inequality not valid
