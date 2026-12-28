@@ -1,0 +1,4 @@
+p=11: 367 Binome (M0<=p-2); max b=4 bei (k,j,c,|Z|)=(8, 3, 1, 6); max |Z|=6 bei (k,j,c,b)=(8, 3, 1, 4); b>=3: 2, davon Bogen: 2; Vergleich x^(p-1): |Z|=20 b=10
+p=13: 669 Binome (M0<=p-2); max b=0 bei (k,j,c,|Z|)=(3, 2, 0, 1); max |Z|=6 bei (k,j,c,b)=(7, 2, 0, 0); b>=3: 0, davon Bogen: 0; Vergleich x^(p-1): |Z|=24 b=12
+p=17: 1693 Binome (M0<=p-2); max b=8 bei (k,j,c,|Z|)=(13, 5, 6, 12); max |Z|=12 bei (k,j,c,b)=(13, 5, 6, 8); b>=3: 2, davon Bogen: 0; Vergleich x^(p-1): |Z|=32 b=16
+p=19: 2463 Binome (M0<=p-2); max b=8 bei (k,j,c,|Z|)=(14, 5, 1, 10); max |Z|=10 bei (k,j,c,b)=(14, 5, 1, 8); b>=3: 2, davon Bogen: 2; Vergleich x^(p-1): |Z|=36 b=18

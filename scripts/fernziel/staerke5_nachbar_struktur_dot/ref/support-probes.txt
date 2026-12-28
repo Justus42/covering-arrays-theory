@@ -1,0 +1,2 @@
+independent minimal-chain enumeration: 14 equals support search
+350 Baer circles: all 19600 triples appear once

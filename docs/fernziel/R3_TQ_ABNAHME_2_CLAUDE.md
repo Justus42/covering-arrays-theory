@@ -4931,3 +4931,44 @@ Lieferung: [`GEGENLESE_RANG6_KATALOG49_DOT.md`](GEGENLESE_RANG6_KATALOG49_DOT.md
   3. Kleine inkompatible Stützmengen über Markierungen hinweg wiederverwenden.
 - **Reproduktion (Claude):** `NPROC=2 sh run.sh` lief in 131 s mit „Gesamt: Referenzvergleich OK“.
 - **Einträge:** THEOREMS **Nr. 424** (Rang 6) und **Nr. 425** (Katalog 49, 184 Typen), beide B.
+
+## Nachtrag 321 – Dot: Nachbarstruktur für Hall-Quotienten – Baer-Bögen und Regulusabstand (Upload), 28.12.2026
+
+Lieferung: [`STAERKE5_NACHBAR_STRUKTUR_DOT.md`](STAERKE5_NACHBAR_STRUKTUR_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_nachbar_struktur_dot/`](../../scripts/fernziel/staerke5_nachbar_struktur_dot/). Auftrag: struktureller Ersatz für den Katalog-Restlauf (≈ 460 CPU-h, geparkt). Kurzabnahme.
+
+- **Bogenroute (Handbeweise, für alle ungeraden p):**
+  - **Zwei-Baer-Bogenlemma:** Jede DD-Auswahl mit ≥ p²−p−2 Elementen liefert für jedes u ≠ 0 einen Bogen K(u) in PG(2,p²). Er hat keine Sekante aus zwei markierten Baer-Teilebenen, und beide duale Baer-Ebenen enthalten q+1−h seiner Tangenten.
+  - **Kegelschnitt-Ausschluss:** gilt für p ≥ 7 ohne Rang-1-Annahme.
+  - **Ausschluss zyklischer (Kestenband-)Bögen:** Lemma N4 sagt, dass höchstens 4p+1 Tangenten in einer Baer-Teilebene liegen.
+  - **Hermitescher Rangpreis (Satz HR):** Die Veronese-Auswertung von K(u) hat Rang ≥ 8.
+  - Offen ist die Brücke: ein Satz, der eine große DD-Auswahl in mindestens einer Scheibe auf einen Kegelschnitt oder in die zyklische Familie zwingt. Dann fiele der ganze Einzelnachbartest.
+- **Abstandsroute:**
+  - **Satz Abstand+ (H):** Ist δ < (p+1)(p+3)/4, ist die Änderung gegenüber der regulären Spreizung eine Menge disjunkter Reguluswechsel. Am Rand tritt genau eine Bruen-Kette auf.
+  - Dazu kommt ein Fourierfilter für gemischte Reguluswechsel.
+  - Bei p = 7 hat Dot den regulären Nahbereich vollständig klassifiziert: 26 Royle-Typen mit δ ≤ 28.
+  - Neu getestet sind davon nur **885, 896, 920 und 925**: 1366 Klassen, alle negativ. Dafür ist der gegengelesene Entscheider aus Nr. 425 übernommen; je Typ hat Dot eine Klasse unabhängig geprüft.
+  - Stand: **197/1347**. Jeder noch mögliche Nachbar teilt höchstens 21 Komponenten mit jeder regulären und höchstens 29 mit jeder Hall-Spreizung.
+  - Offen ist auch hier die Brücke, also dass eine DD-Auswahl reguläre Nähe erzwingt.
+- **Neue Literatur:** Dover, arXiv:2610.05514 (Nester, Daten auf Zenodo); Jungnickel 1987; Penttila–Van de Voorde (greift nicht).
+- **Reproduktion (Claude):** `FAST=1 sh run.sh` lief in 444 s; „structural and independent probes compared OK“.
+  - Die 1366 Ziel-41-Klassen habe ich nicht wiederholt. Dot hat sie getrennt gerechnet, die Referenzen liegen bei.
+- **Status:** Gegenlese aus anderer Modellfamilie offen; kein Eintrag.
+  - Der Katalog-Restlauf bleibt geparkt, nach Justus' Entscheidung vom 28.12.: zu lang, struktureller Weg bevorzugt.
+
+## Nachtrag 322 – Opus: Struktur der Kernmenge Z(K) (#828), 28.12.2026
+
+Lieferung: [`LEMMA_Z_KERN_STRUKTUR_OPUS.md`](LEMMA_Z_KERN_STRUKTUR_OPUS.md) und [`scripts/fernziel/lemma_z_kern_struktur/`](../../scripts/fernziel/lemma_z_kern_struktur/). Kurzabnahme.
+
+- **Literatur:** Es gibt keinen Satz „Z liegt fast auf einer Geraden“, nur Anzahlschranken (Gács–Sziklai–Szőnyi |Z| ≤ 2(p−1)) und Sätze für (q+1)-Mengen.
+- **Satz H (Gegenbeispiel zur Strukturvermutung aus Nachtrag 317):** Für p ≡ 3 mod 4 enthält Z bei einem halben Kegelschnitt plus halber Sekante einen Bogen mit (p+1)/2 Punkten.
+  - Die Vermutung in ihrer Form ist damit falsch, aber **kein Gegenbeispiel zu Lemma Z**.
+- **Satz B (H):** Gibt es eine Gerade ℓ mit ρ(z) ≤ p/4 für alle z ∈ Z∖ℓ, liegen alle bis auf O(B_d√p) Punkte von W in einer Ebene. Mit Satz E und Satz I folgt τ_W = d.
+  - Korollare: Satz ZL gilt schon mit |Z∖ℓ| ≤ √p/2, und **jeder Bogenkern** ergibt τ_W = d.
+- **Lemma P (Polarität)** charakterisiert, wann Z einen Kegelschnitt enthält.
+- **Rechnungen:**
+  - Bei p = 5, 7 vollständig: R(Z) = 0 außer im Sonderfall „p − 1 kollinear plus eine“.
+  - Bei p ≤ 19 einzelne Abweichung p = 17, f = x¹³ + 6x⁵.
+  - Alle gefundenen W-Schichten sind eben, τ_W = d. **Kein Gegenbeispiel-Kandidat.**
+- **Offen:** Z hat für jede Gerade einen Punkt außerhalb mit ρ(z) > p/4, also zwei „schwere“ Kernstrukturen.
+- **Reproduktion (Claude):** `run_all.sh` lief in 814 s; alle sieben Referenzvergleiche bestanden.
+- **Status:** Gegenlese aus anderer Modellfamilie offen; kein Eintrag.

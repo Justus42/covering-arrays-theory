@@ -1,0 +1,12 @@
+885
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+given graph marking (0,1), goal 41: NO ; nodes 3737976, forced omissions 224574, forced failures 0, max depth 5
+896
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+given graph marking (0,1), goal 41: NO ; nodes 3757622, forced omissions 227889, forced failures 0, max depth 5
+920
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+given graph marking (0,1), goal 41: NO ; nodes 3889369, forced omissions 247124, forced failures 0, max depth 5
+925
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+given graph marking (0,1), goal 41: NO ; nodes 3704505, forced omissions 219385, forced failures 0, max depth 5

@@ -1,0 +1,17 @@
+0 nodes 0 closed 0
+1 nodes 0 closed 0
+2 nodes 7 closed 0
+3 nodes 385 closed 0
+4 nodes 20804 closed 0
+5 nodes 503743 closed 14
+6 nodes 1009162 closed 114
+7 nodes 389255 closed 502
+8 nodes 87728 closed 5469
+9 nodes 8802 closed 4029
+10 nodes 137 closed 137
+11 nodes 0 closed 0
+12 nodes 0 closed 0
+13 nodes 0 closed 0
+14 nodes 0 closed 0
+15 nodes 0 closed 0
+16 nodes 0 closed 0

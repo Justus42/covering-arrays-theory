@@ -1,0 +1,14 @@
+p=7: Z wie behauptet: False; |Z|=7; Bogen: False; b=4; M0=4; max m_k=4; reich(d=1): 0; n(t0)=0 (t0=4)
+p=11: Z wie behauptet: True; |Z|=6; Bogen: True; b=4; M0=6; max m_k=6; reich(d=1): 0; n(t0)=6 (t0=5)
+p=19: Z wie behauptet: True; |Z|=10; Bogen: True; b=8; M0=10; max m_k=10; reich(d=1): 0; n(t0)=10 (t0=8)
+p=23: Z wie behauptet: True; |Z|=12; Bogen: True; b=10; M0=12; max m_k=12; reich(d=1): 0; n(t0)=12 (t0=9)
+p=31: Z wie behauptet: True; |Z|=16; Bogen: True; b=14; M0=16; max m_k=16; reich(d=1): 0; n(t0)=16 (t0=12)
+p=43: Z wie behauptet: True; |Z|=22; Bogen: True; b=20; M0=22; max m_k=22; reich(d=1): 0; n(t0)=22 (t0=16)
+p=47: Z wie behauptet: True; |Z|=24; Bogen: True; b=22; M0=24; max m_k=24; reich(d=1): 0; n(t0)=24 (t0=17)
+p=59: Z wie behauptet: True; |Z|=30; Bogen: True; b=28; M0=30; max m_k=30; reich(d=1): 0; n(t0)=30 (t0=21)
+Zwei-Klassen p=13: max (b,|Z|,R,m,c)=(-1,); max (R,b,|Z|,m,c)=(-1,); p/4=3.25
+Zwei-Klassen p=17: max (b,|Z|,R,m,c)=(8, 12, 6, 13, 9); max (R,b,|Z|,m,c)=(6, 8, 12, 13, 9); p/4=4.25
+Zwei-Klassen p=19: max (b,|Z|,R,m,c)=(8, 10, 0, 14, 0); max (R,b,|Z|,m,c)=(0, 8, 10, 14, 0); p/4=4.75
+Zwei-Klassen p=23: max (b,|Z|,R,m,c)=(10, 12, 0, 17, 0); max (R,b,|Z|,m,c)=(0, 10, 12, 17, 0); p/4=5.75
+Zwei-Klassen p=29: max (b,|Z|,R,m,c)=(-1,); max (R,b,|Z|,m,c)=(-1,); p/4=7.25
+Zwei-Klassen p=31: max (b,|Z|,R,m,c)=(14, 16, 0, 23, 0); max (R,b,|Z|,m,c)=(0, 14, 16, 23, 0); p/4=7.75

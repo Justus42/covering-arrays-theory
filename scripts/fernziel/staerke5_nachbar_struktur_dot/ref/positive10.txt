@@ -1,0 +1,3 @@
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+given graph marking (0,1), goal 10: YES ; nodes 205, forced omissions 470, forced failures 0, max depth 10
+witness: 2374/66 2339/154 2171/272 1927/238 1613/754 308/1858 664/1019 2262/134 1529/1223 217/1720
