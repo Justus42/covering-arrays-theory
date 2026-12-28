@@ -1,0 +1,8 @@
+Halbkegelschnitt p=11 d=2: 4 Schichten aus 6 Laeufen; tau in [2]; groesste Ebenenbelegung in [13] (|W|=13)
+Halbkegelschnitt p=11 d=3: 2 Schichten aus 6 Laeufen; tau in [3]; groesste Ebenenbelegung in [14] (|W|=14)
+Halbkegelschnitt p=19 d=2: 1 Schichten aus 6 Laeufen; tau in [2]; groesste Ebenenbelegung in [21] (|W|=21)
+Halbkegelschnitt p=19 d=3: 1 Schichten aus 6 Laeufen; tau in [3]; groesste Ebenenbelegung in [22] (|W|=22)
+Bogenkern p=13 d=2: 2 Schichten aus 6 Laeufen; tau in [2]; groesste Ebenenbelegung in [15] (|W|=15)
+Bogenkern p=13 d=3: 2 Schichten aus 6 Laeufen; tau in [3]; groesste Ebenenbelegung in [16] (|W|=16)
+x^13+6x^5 p=17 d=2: 3 Schichten aus 6 Laeufen; tau in [2]; groesste Ebenenbelegung in [19] (|W|=19)
+x^13+6x^5 p=17 d=3: 3 Schichten aus 6 Laeufen; tau in [3]; groesste Ebenenbelegung in [20] (|W|=20)
