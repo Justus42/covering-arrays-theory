@@ -1,0 +1,57 @@
+== 1. Exact DFT verification of Astra §1 and §2 at p = 5 ==
+  p=5 shifted linear complement (non-symmetric under (1,2)): |F|=125
+  Pairs at w=a+s(a): 3, rows: 30, max |Mz| = 1.910e-18
+  251 prime check: True
+  Involution z -> -1/conj(z): confirmed involutive and fixed-point-free
+
+== 2. Algebra of W, U_odd(3), U_odd(3)^perp, and completeness of 16,226 spaces ==
+  dim S_0 = 10, dim rad(dot|_{S_0}) = 1 (spanned by 1) -> dim W = 9, nondegenerate
+  sum k^2 mod 11 = 0 (every permutation isotropic)
+  dim U_odd(3) = 5, dim U_odd(3)^perp = 4, Gram rank on W^+ = 4 (nondegenerate)
+  Explicit 2D totally isotropic subspace in U_odd(3) (y_1..y_5): (1, 1, 3, 0, 0), (0, 1, 7, 0, 4) -> Witt index = 2
+  Gaussian binomial [4 choose 2]_11 = 16226; unique RREF pairs enumerated = 16226
+
+== 3. Opus: Anker 3, Lemma U, fibers >= 6 candidates, Lemma Q, 50 anchors, non-U_odd examples ==
+  Anker 3 confirmed: b = (0, 1, 2, 3, 4, 5, 6, 8, 7, 10, 9), orb = 3, a.b = 9 mod 11
+  Total pair orbits = 1836, nonorthogonal = 1664
+  Nonorthogonal anchors in U_odd(3): [3, 5, 7, 9]
+  Nonorthogonal anchors in some U_odd(c): 50 (first 5: [(1, [4]), (3, [3]), (5, [3]), (7, [3]), (9, [3])])
+  U_odd(3): 384 perms; fibers: 1464, size [128, 768]
+  Lemma U(b) closed: anchor-3 candidates per fiber across ALL 1464 fibers: min = 128, max = 760
+  Lemma U(a) Anker 3 in U_odd(3): 550/550 covered, min excess = 3
+  Lemma Q: 8 random non-odd pairs hitting U_odd (all same fiber); Q(c) 3000/3000 exact
+  Non-U_odd(3) example 06AAA784092 904893A3A37: |P(U)|=2992, U_odd(c)<=U for c=[], cov=550/550
+  Non-U_odd(3) example 028336016A5 A1336360968: |P(U)|=3020, U_odd(c)<=U for c=[], cov=550/550
+
+== 4. Independent exact-Q check of Astra §3 rank-7 sample ==
+  Checking all 5 Opus undecided |P|=5760 lines over Q:
+    e=    0 [   0    1] |P|=5760 -> direct kill failed for t=1..9 (t=10 hit=None); second-step case
+    e= 1330 [  10   21] |P|=5760 -> direct kill failed for t=1..9 (t=10 hit=None); second-step case
+    e= 2571 [  20  152] |P|=5760 -> KILLED directly over Q at t=4 (cols=93)
+    e=14753 [ 120  241] |P|=5760 -> KILLED directly over Q at t=3 (cols=82)
+    e=14907 [ 122  243] |P|=5760 -> direct kill failed for t=1..9 (t=10 hit=None); second-step case
+  Checking 10 deterministic random rank-7 spaces over U_odd(3) over Q:
+    idx= 1482 |P|=3200 -> KILLED directly over Q at t=3 (cols=45)
+    idx= 6206 |P|=3200 -> KILLED directly over Q at t=3 (cols=53)
+    idx= 6732 |P|=3456 -> KILLED directly over Q at t=3 (cols=53)
+    idx= 6811 |P|=3264 -> KILLED directly over Q at t=3 (cols=47)
+    idx= 7910 |P|=3360 -> KILLED directly over Q at t=3 (cols=49)
+    idx= 8012 |P|=3136 -> KILLED directly over Q at t=3 (cols=49)
+    idx= 8202 |P|=3296 -> KILLED directly over Q at t=3 (cols=59)
+    idx= 8479 |P|=3072 -> KILLED directly over Q at t=3 (cols=55)
+    idx=10115 |P|=4096 -> KILLED directly over Q at t=3 (cols=74)
+    idx=10623 |P|=3232 -> KILLED directly over Q at t=3 (cols=54)
+
+== 5. Independent check of 5 triangles from Astra §4 (triangles.txt) ==
+  Triangle ix=0 : |P|=32976, orbit-sum full rank over F_1000003 (=> Q, C): [89, 97, 97], 550/550 witnesses, 0 transpositions
+  Triangle ix=24: |P|=33088, orbit-sum full rank over F_1000003 (=> Q, C): [90, 96, 97], 550/550 witnesses, 0 transpositions
+  Triangle ix=50: |P|=32896, orbit-sum full rank over F_1000003 (=> Q, C): [79, 95, 98], 550/550 witnesses, 0 transpositions
+  Triangle ix=75: |P|=33032, orbit-sum full rank over F_1000003 (=> Q, C): [95, 100, 90], 550/550 witnesses, 0 transpositions
+  Triangle ix=99: |P|=33228, orbit-sum full rank over F_1000003 (=> Q, C): [76, 89, 93], 550/550 witnesses, 0 transpositions
+
+ALL HELIUM INDEPENDENT CHECKS PASSED.
+== Independent exact-Q check of 3 of Astra's 19 second-step rank-7 spaces ==
+  e=0 (h4=h5=h6=1, g7=1): |P|=5760, direct_hits(t=1..10)=[], second-step KILLED over Q at t=3 (cols=85, dropped=2, last_reason=('(b,x)', 4))
+  e=14907 (h4=1, g5=1): |P|=5760, direct_hits(t=1..10)=[], second-step KILLED over Q at t=3 (cols=85, dropped=26, last_reason=('(a,x)', 2))
+  #5 (h5=1, g7=1): |P|=5760, direct_hits(t=1..10)=[], second-step KILLED over Q at t=3 (cols=77, dropped=7, last_reason=('(a,x)', 2))
+ALL 3 SECOND-STEP EXACT-Q CHECKS PASSED
