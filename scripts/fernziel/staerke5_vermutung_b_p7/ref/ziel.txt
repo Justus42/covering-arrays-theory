@@ -1,0 +1,14 @@
+ziel p=7 Ziel 6, Seed 20261228, 400 Neustarts zu je 1000000 Knoten: beste Paarzahl 6
+  beste Paarzahl je Neustart: 5:1 6:1
+ZEUGE 11:47:2 19:47:39 34:13:18 15:13:5 8:22:29 37:22:28 35:26:20 41:26:3 13:25:39 24:25:35 39:38:8 40:38:25
+  |M|=12 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..6),(0,1); Spalten s = 0..6, inf:
+     0  2  0  2  0  1  1  6   max 6
+     3  2  2  0  2  0  2  1   max 3
+     0  3  1  2  0  3  1  0   max 3
+     1  0  0  1  3  2  2  0   max 3
+     2  3  2  0  0  0  1  0   max 3
+     1  1  0  2  2  1  1  0   max 2
+     0  0  2  2  0  0  0  1   max 2
+     3  0  1  1  2  2  0  1   max 3
+  min ueber u von max ueber s: 2

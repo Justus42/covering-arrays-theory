@@ -1,0 +1,14 @@
+symlns p=7 j=0 Seed 6, 200 Runden, Knotenlimit 1000000: beste Paarzahl 7
+  Paarzahl je Runde: 7:200
+ZEUGE 7:24:20 42:24:36 8:8:30 48:8:26 14:38:31 35:38:25 19:18:5 37:18:2 21:45:44 28:45:12 24:16:37 32:16:19 25:12:1 31:12:6
+  |M|=14 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..6),(0,1); Spalten s = 0..6, inf:
+     0  2  1  0  0  1  2  7   max 7
+     2  0  7  0  0  4  0  2   max 7
+     1  5  1  1  1  1  2  1   max 5
+     1  1  1  5  2  1  1  1   max 5
+     1  1  1  2  5  1  1  1   max 5
+     1  2  1  1  1  1  5  1   max 5
+     2  0  4  0  0  7  0  2   max 7
+     7  0  1  2  2  1  0  0   max 7
+  min ueber u von max ueber s: 5

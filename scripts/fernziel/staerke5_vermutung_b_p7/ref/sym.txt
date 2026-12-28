@@ -1,0 +1,100 @@
+sym p=5 Gruppenordnung 4, Knotenlimit -1 (-1: vollstaendig), Neustarts 1, Seed 1
+  Variante k=0 j=0: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=1: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=2: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=3: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=0: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=1: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=2: Knoten 2981, beste Paarzahl 4, je Lauf: 4:1
+  Variante k=1 j=3: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=2 j=0: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=2 j=1: Knoten 3142, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=2 j=2: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=2 j=3: Knoten 6, beste Paarzahl 0, je Lauf: 0:1
+sym p=5 Ordnung 4: beste Paarzahl an (u=(1,0),P_inf) = 4
+ZEUGE 5:6:9 10:24:17 20:6:21 15:24:13 7:18:3 14:12:4 23:18:2 16:12:1
+  |M|=8 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..4),(0,1); Spalten s = 0..4, inf:
+     0  1  1  1  1  4   max 4
+     1  0  2  0  2  1   max 2
+     1  2  2  0  0  1   max 2
+     1  0  0  2  2  1   max 2
+     1  2  0  2  0  1   max 2
+     4  1  1  1  1  0   max 4
+  min ueber u von max ueber s: 2
+sym p=7 Gruppenordnung 6, Knotenlimit -1 (-1: vollstaendig), Neustarts 1, Seed 1
+  Variante k=0 j=0: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=1: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=2: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=3: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=4: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=5: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=0: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=1: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=2: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=3: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=1 j=4: Knoten 32623, beste Paarzahl 6, je Lauf: 6:1
+  Variante k=1 j=5: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=0: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=1: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=2: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=3: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=4: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=3 j=5: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=4 j=0: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=4 j=1: Knoten 24109, beste Paarzahl 6, je Lauf: 6:1
+  Variante k=4 j=2: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=4 j=3: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=4 j=4: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=4 j=5: Knoten 8, beste Paarzahl 0, je Lauf: 0:1
+sym p=7 Ordnung 6: beste Paarzahl an (u=(1,0),P_inf) = 6
+ZEUGE 7:8:9 21:16:38 14:32:29 42:8:47 28:16:18 35:32:27 10:24:47 23:48:18 20:40:27 46:24:9 33:48:38 36:40:29
+  |M|=12 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..6),(0,1); Spalten s = 0..6, inf:
+     0  1  1  1  1  1  1  6   max 6
+     0  0  0  1  0  1  1  0   max 1
+     3  0  0  0  0  0  0  0   max 3
+     3  1  1  1  1  1  1  0   max 3
+     3  1  1  1  1  1  1  0   max 3
+     3  0  0  0  0  0  0  0   max 3
+     0  1  1  0  1  0  0  0   max 1
+     6  0  0  0  0  0  0  6   max 6
+  min ueber u von max ueber s: 1
+sym p=7 Gruppenordnung 3, Knotenlimit 2000000 (-1: vollstaendig), Neustarts 3, Seed 33
+  Variante k=0 j=0: Knoten 45, beste Paarzahl 0, je Lauf: 0:3
+  Variante k=0 j=1: Knoten 45, beste Paarzahl 0, je Lauf: 0:3
+  Variante k=0 j=2: Knoten 45, beste Paarzahl 0, je Lauf: 0:3
+  Variante k=1 j=0: Knoten 45, beste Paarzahl 0, je Lauf: 0:3
+  Variante k=1 j=1: Knoten 6000003, beste Paarzahl 6, je Lauf: 6:3
+  Variante k=1 j=2: Knoten 45, beste Paarzahl 0, je Lauf: 0:3
+sym p=7 Ordnung 3: beste Paarzahl an (u=(1,0),P_inf) = 6
+ZEUGE 13:20:9 19:10:29 31:33:18 24:29:36 48:18:46 40:9:23 8:33:29 16:20:18 32:10:9 25:9:46 43:29:23 37:18:36
+  |M|=12 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..6),(0,1); Spalten s = 0..6, inf:
+     0  2  2  0  2  0  0  6   max 6
+     0  0  0  6  0  6  6  0   max 6
+     0  2  2  2  2  2  2  0   max 2
+     6  0  0  2  0  2  2  0   max 6
+     6  2  2  0  2  0  0  0   max 6
+     0  6  6  0  6  0  0  0   max 6
+     0  2  2  2  2  2  2  0   max 2
+     0  0  0  2  0  2  2  6   max 6
+  min ueber u von max ueber s: 2
+sym p=7 Gruppenordnung 2, Knotenlimit 3000000 (-1: vollstaendig), Neustarts 1, Seed 5
+  Variante k=0 j=0: Knoten 22, beste Paarzahl 0, je Lauf: 0:1
+  Variante k=0 j=1: Knoten 3000001, beste Paarzahl 4, je Lauf: 4:1
+  Variante k=1 j=0: Knoten 3000001, beste Paarzahl 6, je Lauf: 6:1
+  Variante k=1 j=1: Knoten 22, beste Paarzahl 0, je Lauf: 0:1
+sym p=7 Ordnung 2: beste Paarzahl an (u=(1,0),P_inf) = 6
+ZEUGE 7:31:32 42:31:24 10:8:17 46:8:39 22:17:7 34:17:42 17:27:33 39:27:23 25:22:1 31:22:6 9:48:23 47:48:33
+  |M|=12 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..6),(0,1); Spalten s = 0..6, inf:
+     0  0  2  2  2  2  0  6   max 6
+     1  1  0  2  0  1  1  1   max 2
+     1  2  0  1  2  2  2  1   max 2
+     0  1  2  0  2  0  2  0   max 2
+     0  2  0  2  0  2  1  0   max 2
+     1  2  2  2  1  0  2  1   max 2
+     1  1  1  0  2  0  1  1   max 2
+     6  1  0  1  1  0  1  2   max 6
+  min ueber u von max ueber s: 2
