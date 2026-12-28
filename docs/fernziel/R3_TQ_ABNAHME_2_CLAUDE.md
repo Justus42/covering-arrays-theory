@@ -5032,3 +5032,48 @@ Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_OPUS.md`](MDS_OBERE_KANTE_P11_RANG7_OPUS.
   - **G allein schließt Rang 8/9 also voraussichtlich nicht aus. Die Methode stößt hier an eine Grenze.**
 - **Reproduktion (Claude):** `LANG=0 bash run_all.sh` lief in 1083 s; ohne die Abschnitte 4 und 8 ist die Ausgabe identisch. Die langen Abschnitte (≈ 3 CPU-h) habe ich nicht wiederholt.
 - **Status:** Gegenlese offen; kein Eintrag.
+
+## Nachtrag 326 – Astra: Moonshot obere Kante p = 11 – Fourierprodukte und ungerade Kreise (#833), 28.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_MOONSHOT_ASTRA.md`](MDS_OBERE_KANTE_P11_MOONSHOT_ASTRA.md) und [`scripts/fernziel/mds_obere_kante_p11_moonshot_astra/`](../../scripts/fernziel/mds_obere_kante_p11_moonshot_astra/). Kurzabnahme.
+
+- **Der (13, 11⁹, 5)₁₁-Code bleibt offen.**
+- **Neue Regel (H):** Für jedes Summenziel w (w·w ≠ 0) erfüllen die Produkte c_x·c_y aller Zerlegungen ein **gemeinsames** homogenes Gleichungssystem Mz = 0 über alle 55 Richtungen.
+  - Herleitung: Fourierprodukte aus f(u)f(u+kD) = 0.
+  - Ein Paar, dessen Spalte außerhalb des Spanns der übrigen liegt, ist unmöglich, auch wenn es alle Einzeltests D, G und S besteht.
+  - Dazu kommt eine Transpositionsregel (§2).
+- **Rang 7 über Uodd:** Anker 3 fällt in allen **16 226** Siebenerräumen über Uodd(3) (16 207 direkt, 19 nach einer weiteren Paarprüfung), ohne Minimalitätsannahme. Das schließt Opus' 5 unentschiedene Bahnen ein.
+- **Rang 8:**
+  - In 312 von 319 Hyperebenentypen ist mindestens ein Paar trotz Einzeldeckung verboten.
+  - In allen 99 deckenden Rang-8-Räumen aus Opus' Stichprobe gibt es Paarverbote und je ein verbotenes Dreieck.
+  - Der Ausschluss ganzer Rang-8-Räume fehlt noch, aber damit gibt es erstmals einen Einstieg in Rang 8.
+- **Reproduktion (Claude):** `bash run_all.sh` lief in 29 s, Referenzvergleich ohne Abweichung. Das Skript braucht bash; mit sh bricht es ab.
+- **Status:** Gegenlese aus anderer Modellfamilie (Claude oder Google) offen; kein Eintrag.
+
+## Nachtrag 327 – Opus: Baer-Brücke für den Hall-Einzelnachbartest (#834), 28.12.2026
+
+Lieferung: [`STAERKE5_BAER_BRUECKE_OPUS.md`](STAERKE5_BAER_BRUECKE_OPUS.md) und [`scripts/fernziel/staerke5_baer_bruecke/`](../../scripts/fernziel/staerke5_baer_bruecke/). Kurzabnahme.
+
+- **Die Brücke ist nicht bewiesen, aber auf eine einzige Vermutung reduziert.**
+- **Ergebnisse (H, für p ungerade):**
+  - Die richtige Baer-Teilgerade ist b₀ = (Π₀ ∩ Π₁) ∖ {V}. Die äußeren Geraden selbst tragen die Brücke nicht.
+  - **Büschellemma S:** Die p+1 Teilebenen Π_λ bilden ein Büschel durch b₀.
+  - **Drehung:** Eine Drehung der Auswahl erhält DD. Der Seitenwechsel aus Nr. 421 ist ein Spezialfall davon.
+  - **Satz F (Freiheitskriterium):** b₀ ist genau dann für alle u sekantenfrei, wenn kein ΔA⁻¹ΔB einen F_p-Eigenwert hat („büschelfrei“).
+  - **Satz R:** Ist b₀ für **ein** u frei, folgt |M| ≤ p²−p−3. Damit wären dd, dh und hh für p ≥ 7 ausgeschlossen; Grundlage ist Satz G (Nr. 413).
+  - **Lemma D:** Dichotomie aus Ball–Lavrauw 39.
+  - **Teilsatz BB:** Eine hypothetische Randauswahl müsste an jedem u viele Büschelpaare haben.
+- **Daten (R, S; p = 7):** Alle großen bekannten Zeugen (14–15) sind büschelfrei. Auswahlen mit Büschelpaar erreichen höchstens 12 bzw. 14.
+- **Vermutung B (genaue Hürde):** Jede DD-Auswahl mit |M| ≥ p²−p−2 ist an mindestens einem u büschelfrei. Daraus folgte der Einzelnachbartest **ohne Katalog, für alle p ≥ 7**.
+- **Reproduktion (Claude):** `sh run_all.sh` lief in 444 s; alle Referenzen sind gleich.
+- **Status:** Gegenlese offen; kein Eintrag.
+
+## Nachtrag 328 – Dot: Bai–Rodemich, Übertragung auf Lemma Z (Upload), 28.12.2026
+
+Lieferung: [`BAI_LEMMA_Z_TRANSFER_DOT.md`](BAI_LEMMA_Z_TRANSFER_DOT.md). Ein Methodentransfer-Pilot außerhalb der Auftragsreihe. Das erwähnte Prüfarchiv `METHODENTRANSFER_2812_DOT.zip` wurde **nicht** hochgeladen und ist daher nicht reproduziert. Kurzabnahme.
+
+- **Bai Thm. 7.1 ist auf Lemma Z nicht direkt anwendbar:** Der globale Paargraph ist vollständig.
+- **Schalenlemma (H):** Ein Loch ohne unabhängige Transversale hat genau q−1 kohärente volle Paarmatchings. Das ist der bekannte DP-Spezialfall.
+- **Schalenpreis:** Es gibt höchstens c_T/(q−2) solche Löcher.
+- Bei W-Lifts mit d ≤ q−3 hat jedes Loch eine Transversale. Daraus folgt aber **weder** τ_W = d noch O(d); dafür sprechen bekannte Konstruktionen, darunter die Baer-Familie.
+- **Empfehlung Dots: nicht weiterverfolgen.** Ich (Claude) teile das. Kein Eintrag.
