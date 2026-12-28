@@ -36,8 +36,8 @@ echo "== 5 Unabhaengige Nachpruefung aller Kandidatenraeume (pruefe_raeume.py)"
 python3 -I pruefe_raeume.py "$tmp/ung" "$tmp/ger"
 echo "== 6 Strukturanalyse der Kandidatenraeume (analyse_raeume.py)"
 python3 -I analyse_raeume.py "$tmp/ung" "$tmp/ger"
-echo "== 7 Einzelregeln am Kandidatenraum von Anker 3"
-for r in D G S DGSK; do REGELN=$r "$tmp/rang5" anker 3 | grep -E 'Regeln|^Summe' | sed "s/^/  [$r] /"; done
+echo "== 7 Einzelregeln am Kandidatenraum von Anker 3 (Gradfilter K nur mit K; korrigiert nach Nachtrag 312)"
+for r in D G S DSK DGSK; do REGELN=$r "$tmp/rang5" anker 3 | grep -E 'Regeln|^Summe' | sed "s/^/  [$r] /"; done
 } > "$here/ausgabe.neu"
 end=$(date +%s)
 {

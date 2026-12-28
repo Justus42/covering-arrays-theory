@@ -1,0 +1,34 @@
+== 1. Markierungsklassen: marken2 gegen marken (Kopfzeile und Vertreter/Bahn je Klasse)
+andre:0: 2450 Marken, 1 Klassen -- gleich
+andre:1: 2450 Marken, 12 Klassen -- gleich
+andre:11: 2450 Marken, 14 Klassen -- gleich
+nearfield: 2450 Marken, 10 Klassen -- gleich
+andre:3: 2450 Marken, 69 Klassen -- gleich
+andre:5: 2450 Marken, 63 Klassen -- gleich
+andre:7: 2450 Marken, 33 Klassen -- gleich
+andre:12: 2450 Marken, 34 Klassen -- gleich
+andre:13: 2450 Marken, 60 Klassen -- gleich
+== 2. Baumgleichheit: z41f mit SYM=0 gegen ziel41 (Referenzzeilen, gleiche Knotenzahlen)
+andre:1: 12 Klassen, Zeilen identisch mit ziel41
+andre:11: 14 Klassen, Zeilen identisch mit ziel41
+nearfield: 10 Klassen, Zeilen identisch mit ziel41
+== 3. SYM=1 (Vorzeichennormierung) auf denselben Typen: Ziel 41
+andre:1: 12 Klassen, Ziel 41, positiv 0, Knoten 49693817
+andre:11: 14 Klassen, Ziel 41, positiv 0, Knoten 51068447
+nearfield: 10 Klassen, Ziel 41, positiv 0, Knoten 37711268
+== 4. Positivkontrollen (Ziel 10, 11; Zeugen unten unabhaengig in Python geprueft)
+SYM=0 andre:1 klasse 8 marke (4,5): Untergrenze 10, Zeuge: 84/2064 426/344 747/1374 1983/1214 1187/555 1927/2031 217/1317 1027/2004 629/2375 1843/1690
+SYM=0 andre:1 klasse 8 marke (4,5) ziel 10: AUSWAHL, Knoten 264
+SYM=0 andre:1 klasse 8 marke (4,5): Untergrenze 11, Zeuge: 84/2064 426/344 747/1374 1983/1214 1613/2349 538/796 552/897 217/252 1697/1586 1355/2273 2374/2167
+SYM=0 andre:1 klasse 8 marke (4,5) ziel 11: AUSWAHL, Knoten 2643
+SYM=1 andre:1 klasse 8 marke (4,5): Untergrenze 10, Zeuge: 84/2064 426/344 747/1374 1983/1214 1187/555 1927/2031 217/1317 1027/2004 629/2375 1843/1690
+SYM=1 andre:1 klasse 8 marke (4,5) ziel 10: AUSWAHL, Knoten 264
+SYM=1 andre:1 klasse 8 marke (4,5): Untergrenze 11, Zeuge: 84/2064 426/344 747/1374 1983/1214 1613/2349 538/796 552/897 217/252 1697/1586 1355/2273 2374/2167
+SYM=1 andre:1 klasse 8 marke (4,5) ziel 11: AUSWAHL, Knoten 2643
+SYM=1 datei:sp_964.txt klasse 0 marke (0,1): Untergrenze 11, Zeuge: 84/65 140/238 538/134 1292/474 2171/902 308/2122 1187/1299 957/2326 426/1577 1271/2242 1697/1116
+SYM=1 datei:sp_964.txt klasse 0 marke (0,1) ziel 11: AUSWAHL, Knoten 110815
+== 5. Katalogstichprobe: die drei ersten erledigten Eintraege (referenz/erledigt.txt), voll
+768: 12 Klassen, Ziel 41, positiv 0, Knoten 43620653
+757: 13 Klassen, Ziel 41, positiv 0, Knoten 46294470
+964: 13 Klassen, Ziel 41, positiv 0, Knoten 48802842
+Zeugen geprueft: 5 bestanden, 0 fehlerhaft; groesste Zeugen je Typ: {'andre:1': 11, 'datei:sp_964.txt': 11}

@@ -328,9 +328,12 @@ static int test_space(int *Pl, int nP) {
       changed = 1;
     }
     /* Grad >= 9 (|A| >= 10, A ist Clique) */
-    if (rule_k) for (int i = 0; i < n; i++) { deg[i] = 0; if (vivo[i]) for (int j = 0; j < n; j++) if (j != i && vivo[j] && alive[i][j]) deg[i]++; }
-    for (int i = 0; i < n; i++) if (vivo[i] && deg[i] < 9) { vivo[i] = 0; changed = 1;
-      for (int j = 0; j < n; j++) alive[i][j] = alive[j][i] = 0; }
+    /* Korrektur nach Gegenlese Dot (Nachtrag 312, A.4): Gradberechnung UND Loeschung nur bei rule_k */
+    if (rule_k) {
+      for (int i = 0; i < n; i++) { deg[i] = 0; if (vivo[i]) for (int j = 0; j < n; j++) if (j != i && vivo[j] && alive[i][j]) deg[i]++; }
+      for (int i = 0; i < n; i++) if (vivo[i] && deg[i] < 9) { vivo[i] = 0; changed = 1;
+        for (int j = 0; j < n; j++) alive[i][j] = alive[j][i] = 0; }
+    }
     if (!vivo[iX] || !vivo[iY] || !alive[iX][iY]) { st.fix++; return 0; }
   }
   last_pairs = 0; for (int i = 0; i < n; i++) for (int j = i + 1; j < n; j++) last_pairs += alive[i][j];
