@@ -1,0 +1,13 @@
+A: Rahmen, Register, G-Stichprobe: Referenzvergleich OK
+Rang 5 Anker 3 Raeume 1 Kurzzeugnis 1 G-Fixpunkt 0
+Rang 6 Anker 3 Raeume 1464 Kurzzeugnis 1287 G-Fixpunkt 177
+Rang 6 Anker 5 Raeume 5 Kurzzeugnis 5 G-Fixpunkt 0
+Alle 1470 geprueft, alle fallen mit G allein.
+A: voller G-Lauf: Referenzvergleich OK
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+Royle 697, marking (0,1), goal 41: NO ; nodes 3791672, forced omissions 232205, forced failures 0, max depth 5
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+Royle 697, marking (0,1), goal 10: YES ; nodes 95, forced omissions 208, forced failures 0, max depth 10
+witness: 2374/94 2339/122 2262/234 817/179 1927/1284 1445/1624 461/821 747/1547 552/688 901/1464
+B: Referenzvergleich OK
+Gesamt: Referenzvergleich OK

@@ -1,0 +1,4 @@
+Rang 5 Anker 3 Raeume 1 Kurzzeugnis 1 G-Fixpunkt 0
+Rang 6 Anker 3 Raeume 1464 Kurzzeugnis 1287 G-Fixpunkt 177
+Rang 6 Anker 5 Raeume 5 Kurzzeugnis 5 G-Fixpunkt 0
+Alle 1470 geprueft, alle fallen mit G allein.
