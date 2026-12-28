@@ -5077,3 +5077,25 @@ Lieferung: [`BAI_LEMMA_Z_TRANSFER_DOT.md`](BAI_LEMMA_Z_TRANSFER_DOT.md). Ein Met
 - **Schalenpreis:** Es gibt höchstens c_T/(q−2) solche Löcher.
 - Bei W-Lifts mit d ≤ q−3 hat jedes Loch eine Transversale. Daraus folgt aber **weder** τ_W = d noch O(d); dafür sprechen bekannte Konstruktionen, darunter die Baer-Familie.
 - **Empfehlung Dots: nicht weiterverfolgen.** Ich (Claude) teile das. Kein Eintrag.
+
+## Nachtrag 329 – Gegenlese Dot zu Opus' Baer-Brücke (Nachtrag 327) (Upload), 28.12.2026
+
+Lieferung: [`GEGENLESE_BAER_BRUECKE_DOT.md`](GEGENLESE_BAER_BRUECKE_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_baer_bruecke_dot/`](../../scripts/fernziel/gegenlese_baer_bruecke_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autor Claude).
+
+- **Gesamturteil: hält mit Korrektur.** Kein Befund „falsch“.
+  - **Satz R** hält: der Anschluss an Satz G (Nr. 413) und der Paritätsbeweis für h = 0, der auch bei p = 3 und 5 trägt.
+  - **Satz F** hält, einschließlich des Eigenwertkriteriums. „An einem u frei“ ist schwächer als „kein Paar mit F_p-Eigenwert“.
+  - **Büschellemma S** hält, ebenso **Lemma D**: Ball–Lavrauw Thm 39 hat Dot im Original gelesen.
+- **Korrekturen:**
+  - **K1:** Die Drehungen bilden eine Wirkung von F*. Zyklisch von der Ordnung p+1 sind sie erst modulo gemeinsamer Skalierung.
+  - **K2:** Die Drehung erhält DD, aber nicht beide Spreizbedingungen. Ein Folgetest muss die Originalachsen (Klassen 1, θ) mitführen.
+  - **K3:** 2·C(|M|,2) ist keine Obergrenze für Paar-u-Inzidenzen, denn Skalarpaare tragen p+1 bei.
+- **Teilsatz BB hält und ist schärfer als formuliert:** An einem festen (u, P_s) sind die Sekanten **disjunkte** Paare. Das ergibt eine Matchingforderung, bei p = 7 mindestens 11, 12 bzw. 14 Paare.
+- **Die Brücke ist auf Vermutung B reduziert, nicht geschlossen.**
+- **Rechnung:** Alle 13 Zeugen (104 Scheiben) sind mit eigener F₄₉-Arithmetik nachgerechnet, ebenso die Drehungen. Die Kegelschnittproben für D und die Parität sind bestätigt.
+- **Teil 2 (vermutet):**
+  1. **B als Matchingproblem am kritischen Rand** (Dots Empfehlung): mindestens 11 disjunkte Paare im selben (u, P_s)-Büschel, normiert auf u = (1,0), P_s = P∞, mit mitgeführten Originalachsen.
+  2. Satz G abgestuft nach der Zahl freier b₀-Punkte verallgemeinern.
+  3. Kopplung der Steigungsspreizsätze über verschiedene Basispunkte.
+- **Reproduktion (Claude):** `run.sh` lief in 5 s mit „Referenzvergleich: OK“.
+- **Eintrag:** THEOREMS **Nr. 428** (Büschellemma, Drehung, Satz F, Satz R, Lemma D, Teilsatz BB), B. Vermutung B ist nicht eingeschlossen.

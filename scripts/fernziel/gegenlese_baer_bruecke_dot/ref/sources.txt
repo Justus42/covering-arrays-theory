@@ -1,0 +1,6 @@
+Main: 0639f6332dcbb6c7004a574d4993d76d80c3e6c3
+Source Opus: docs/fernziel/STAERKE5_BAER_BRUECKE_OPUS.md, blob a52d314f33fba0b8807840418f7551be1b5e355b
+Source witness: scripts/fernziel/staerke5_baer_bruecke/zeugen.txt, blob 7fdb9ac2c7cd9c9ae5c9f918b6b2c34bdba17c1c, byte-identical.
+BL39: https://arxiv.org/pdf/1908.10772
+Satz G: docs/fernziel/STAERKE5_HALL_HH_OPUS.md §3
+Nr. 427: docs/fernziel/STAERKE5_NACHBAR_STRUKTUR_DOT.md §1.1
