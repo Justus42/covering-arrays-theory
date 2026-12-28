@@ -4850,3 +4850,59 @@ Lieferung: [`LEMMA_Z_ST_STERN_RESTFALL_DOT.md`](LEMMA_Z_ST_STERN_RESTFALL_DOT.md
   - Offen ist nur noch ein Konzentrationsproblem im kernreichen Fall ohne reiche Spalte.
   - Die neuen Literatureingänge, Stevens–de Zeeuw Thm 3 und Szőnyi 1996, sind zu prüfen.
   - Gegenlese aus anderer Modellfamilie (Claude oder Google) offen. Kein Eintrag.
+
+## Nachtrag 317 – Gegenlese Opus zu Dots Restfall (Nachtrag 316) (#823), 28.12.2026
+
+Lieferung: [`GEGENLESE_ST_STERN_RESTFALL_OPUS.md`](GEGENLESE_ST_STERN_RESTFALL_OPUS.md) und [`scripts/fernziel/gegenlese_st_stern_restfall_opus/`](../../scripts/fernziel/gegenlese_st_stern_restfall_opus/). Gegenleser aus anderer Modellfamilie (Claude; Autor OpenAI).
+
+- **Satz E (Ebenenabschälung) hält.**
+  - E1 braucht nur t ≥ max(r, d).
+  - E2 hält auch ohne den Umweg über logarithmische Ableitungen.
+  - E3 und der Übergang zu Nr. 419 halten. Auch der Zusatz hält: Die konfliktfreie p-Menge ist eine Gerade, W ist eben.
+- **Weitere Teile, die halten:**
+  - Satz P mit (P1)–(P3) und Korollar Z0, Konstanten richtig.
+  - Der Momenteneingang (M), mit ergänztem Translationsargument.
+  - §1, §3 (p − 1 kollinear plus eine, τ_W = d + h), wobei Opus die Richtung der Blokhuis-Geraden ergänzt hat.
+  - §5.1, Satz ZL mit den Konstanten 64, 16, 12, §6 (kubisches Dreieck), §7 (Nukleuskriterium).
+- **Satz I: hält mit Korrektur.** Stevens–de Zeeuw Thm 3 ist richtig angewandt.
+  - „p hinreichend groß“ ist aber **nicht effektiv** und astronomisch. §5.1, Satz ZL und §8 Punkt 2/4 sind entsprechend als nicht effektiv zu kennzeichnen.
+  - Für Lemma Z (q ≥ q₀(C)) genügt das.
+- **§8** ist eine vollständige Liste notwendiger Restbedingungen. Opus ergänzt zwei Punkte, darunter eine schärfere Form von Punkt 4 über Parallelebenen.
+- **Teil 2 (vermutet):**
+  1. §5.1 effektiv über Vinhs Inzidenzschranke, mit Schwelle p ≳ d².
+  2. Konzentration als Parallelebenen-Zählung.
+  3. **Strukturvermutung für Z:** Ist |Z| ≥ c√p, liegt Z bis auf O(√p) Punkte auf einer Geraden, oder K ist nahe am §3-Typ. Mit Satz ZL schlösse das den Restfall. Vorher ist die Nuklei-Literatur zu prüfen (Blokhuis–Wilbrink, Gács–Sziklai–Szőnyi).
+- **Reproduktion (Claude):** `run_all.sh` lief in 82 s; alle vier Referenzvergleiche bestanden.
+- **Eintrag:** THEOREMS **Nr. 423** (Dots Restfall: Satz P, Z0, Satz I, Satz E, §3, §5, §6, §7), B. Die Kennzeichnung „nicht effektiv“ ist übernommen.
+
+## Nachtrag 318 – Opus: Rang 6 über Dreierrahmen ausgeschlossen, p = 11 (#824), 28.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG6_OPUS.md`](MDS_OBERE_KANTE_P11_RANG6_OPUS.md) und [`scripts/fernziel/mds_obere_kante_p11_rang6/`](../../scripts/fernziel/mds_obere_kante_p11_rang6/). Dazu die Korrektur des Rang-5-Ordners. Kurzabnahme.
+
+- **Vorab, Rang-5-Korrektur:** In `rang5.c` sind Gradberechnung und Löschung jetzt im selben Block.
+  - Die Einzelregeltests ergeben genau Dots Zahlen: Nur G streicht den Kandidaten.
+  - §5.1 des Rang-5-Berichts ist berichtigt; Referenzausgabe und SHA256SUMS sind erneuert. Nr. 420 bleibt unverändert gültig.
+- **Ergebnis (H + R):** Rang 6 ist im Halbkreuzproblem bei p = 11 **ausgeschlossen**.
+  - Die neue Erzeugung über Dreierrahmen folgt Dots Vorschlag (Lemmata R1, R2, F′).
+  - Über alle 1664 Anker gibt es 1469 Kandidatenräume vom Rang 6 (1464 an Anker 3, 5 an Anker 5). Alle enthalten den ungeraden Raum zum Zentrum 3, und an allen fällt das Ankerpaar. **0 Überlebende.**
+  - Kontrolle: Bei Rang 5 findet die neue Erzeugung genau den bekannten Raum.
+  - Offen ist damit nur noch **7 ≤ r ≤ 9**.
+- **Reproduktion (Claude), teilweise:** Den Volllauf (≈ 8,7 CPU-Stunden) habe ich nicht wiederholt.
+  - Selbst nachgerechnet habe ich 104 Anker (zwei Restklassen modulo 32): alle Blöcke sind zeilengleich mit der Referenz.
+  - Anker 5 ist vollständig nachgerechnet; seine 5 Räume sind identisch.
+  - Bei Anker 3 brach mein Lauf nach etwa 50 min ab. Bis dahin stimmten die ersten 1408 der 1464 Raumzeilen in Reihenfolge mit der Referenz überein.
+  - Die Abschnitte 0–2 (Selbsttest, gepflanzte Kontrollen) und der Rang-5-Teil sind nicht eigens wiederholt.
+- **Status:** Gegenlese aus anderer Modellfamilie offen; kein Eintrag.
+
+## Nachtrag 319 – Opus: Einzelnachbartest Ziel 41 auf dem Katalog 49 (#825), 28.12.2026
+
+Lieferung: [`STAERKE5_KATALOG49_EINZELNACHBAR_OPUS.md`](STAERKE5_KATALOG49_EINZELNACHBAR_OPUS.md) und [`scripts/fernziel/staerke5_katalog49/`](../../scripts/fernziel/staerke5_katalog49/). Kurzabnahme.
+
+- **Ergebnis (R + H):** **184** weitere Spreizungstypen fallen als einzelner Nachbar bei jeder Markierung: keine DD-Auswahl der Größe 41 in allen 21 899 Klassen, 7,56·10¹⁰ Knoten.
+  - Mit Nr. 421 sind damit **193 von 1347** Typen erledigt. Kein positiver Fund.
+- **Rest:** 1154 Typen mit 1 660 238 Markierungsklassen, darunter alle 383 Typen mit trivialem Stabilisator. Die Hochrechnung ergibt etwa **460 CPU-Stunden**; die Rechnung ist gleichförmig und beliebig verteilbar.
+- **Vorfilter:** Opus hat sieben Ideen geprüft; keine ist billig, notwendig und unabhängig von der Markierung.
+  - Eingesetzt sind stattdessen eine exakte Vorzeichensymmetrie (d,a) ↦ (−d,a), gültig ab Ziel 41 (Faktor ≈ 2), und ein baumgleicher, schnellerer Entscheider `z41f` (Faktor ≈ 7).
+  - Seine Knotenzahlen stimmen bei SYM=0 für alle 296 Klassen von Nr. 421 mit `ziel41` überein.
+- **Reproduktion (Claude):** `JOBS=1 bash run_all.sh` lief in 281 s mit „Referenzvergleich: OK“. Den Volllauf `VOLL=1` habe ich nicht gerechnet.
+- **Einordnung:** Ein Abschluss der Ordnung 49 per Rechnung bräuchte etwa 460 CPU-Stunden. Ob sich das lohnt oder ob es einen strukturellen Weg gibt, ist eine Entscheidung. Gegenlese offen; kein Eintrag.
