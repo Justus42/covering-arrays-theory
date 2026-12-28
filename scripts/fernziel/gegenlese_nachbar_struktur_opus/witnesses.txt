@@ -1,0 +1,5 @@
+# DD-Auswahlen D/A (Kodierung der 2x2-Matrizen zur Basis 7), Royle 885, Markierung (oo,0).
+# Erzeugt mit dd_independent.cpp aus scripts/fernziel/staerke5_nachbar_struktur_dot (Ziel 10 bzw. 12);
+# hier nur Daten, DD wird in boegen.py selbst per 6x6-Rang geprueft.
+z10: 2374/66 2339/154 2171/272 1927/238 1613/754 308/1858 664/1019 2262/134 1529/1223 217/1720
+z12: 2374/66 2339/154 2171/344 901/678 2262/134 1983/1223 1529/1032 1508/1358 1027/1921 873/602 629/413 552/2311

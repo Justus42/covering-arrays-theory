@@ -4972,3 +4972,63 @@ Lieferung: [`LEMMA_Z_KERN_STRUKTUR_OPUS.md`](LEMMA_Z_KERN_STRUKTUR_OPUS.md) und 
 - **Offen:** Z hat für jede Gerade einen Punkt außerhalb mit ρ(z) > p/4, also zwei „schwere“ Kernstrukturen.
 - **Reproduktion (Claude):** `run_all.sh` lief in 814 s; alle sieben Referenzvergleiche bestanden.
 - **Status:** Gegenlese aus anderer Modellfamilie offen; kein Eintrag.
+
+## Nachtrag 323 – Gegenlese Dot zu Opus' Kernstruktur (Nachtrag 322) (Upload), 28.12.2026
+
+Lieferung: [`GEGENLESE_KERN_STRUKTUR_DOT.md`](GEGENLESE_KERN_STRUKTUR_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_kern_struktur_dot/`](../../scripts/fernziel/gegenlese_kern_struktur_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autor Claude).
+
+- **Gesamturteil: hält mit Korrektur.**
+  - Lemma S und **Satz B** (Konstanten 28, 40, 76) halten, ebenso der Anschluss an Satz I/E: asymptotisch, unter den Restfallvoraussetzungen.
+  - Korollar B1 (|Z∖ℓ| ≤ √p/2, unabhängig von d) hält.
+- **Korollar B2 (Bogenkern) hält mit Korrektur:** nur unter den Restfallvoraussetzungen (höchstens eine reiche Spalte, nicht p−1 kollinear plus eine). In wörtlicher Fassung ist es falsch: Nr. 422 Satz 3 hat Z aus zwei Punkten (ein Bogen) und τ_W = 2d.
+- **Satz H** (i)–(iii) hält. Zu (iv) hat Dot eine Lücke **geschlossen:** Z = Z_H gilt für alle p ≡ 3 mod 4, p ≥ 11 (Charaktersumme plus Hasse, p = 11 gerechnet). Die m_k-Verteilung ist allgemein hergeleitet. Damit ist Satz H für (St\*) harmlos.
+- **Lemma P (Polarität)** hält. Die Aussage „nur p = 5, 7“ ist auf die geprüften p ≤ 19 einzuschränken; p = 3 hat ebenfalls einen Kernkegelschnitt.
+- **Falsch:** die Aussage „bei p = 5, 7 haben alle Nicht-Sonderfälle R = 0“ (Tafel Nr. 5).
+  - Bei p = 7 haben **1092** Nicht-Sonderfall-Graphen R > 0.
+  - Ursache: Das Skript prüft R nur an Rekordhaltern.
+- **Hürde (Punkt 8), präzisiert:** Offen bleibt genau H_ρ = {z : ρ(z) > p/4} nicht kollinear. Die Behauptung „bekannt nur der Sonderfall“ ist falsch, denn p = 17, f = x¹³ + 6x⁵ hat zwölf schwere Punkte (kein Gegenbeispiel zu (St\*)).
+- **Teil 2 (vermutet):**
+  1. Zielaussage: Die schweren Kernpunkte sind für große p kollinear.
+  2. Der Halbkegelschnitt als Positivtest.
+  3. Literatur zu exterior sets of conics (Van de Voorde arXiv:1201.0484, Blokhuis–Seress–Wilbrink).
+- **Reproduktion (Claude):** `run.sh` lief in 14 s; alle drei Referenzen sind bestätigt.
+- **Eintrag:** THEOREMS **Nr. 426** (Satz B mit B1, B2 mit Voraussetzungen, Satz H mit Dots Reparatur, Lemma P), B. Tafel Nr. 5 und „nur p = 5, 7“ sind **nicht** eingeschlossen.
+
+## Nachtrag 324 – Gegenlese Opus zu Dots Nachbarstruktur (Nachtrag 321) (#830), 28.12.2026
+
+Lieferung: [`GEGENLESE_NACHBAR_STRUKTUR_OPUS.md`](GEGENLESE_NACHBAR_STRUKTUR_OPUS.md) und [`scripts/fernziel/gegenlese_nachbar_struktur_opus/`](../../scripts/fernziel/gegenlese_nachbar_struktur_opus/). Gegenleser aus anderer Modellfamilie (Claude; Autor OpenAI).
+
+- **Kein Befund „falsch“.** Folgendes hält, jeweils von Hand geprüft und mit eigenen Rechnungen belegt:
+  - Zwei-Baer-Bogenlemma (ZB), Tangentenzählung und DD-Übersetzung;
+  - Kegelschnitt-Ausschluss; zyklischer Bogen mit (NK); Satz HR;
+  - (W), Abstand+, (A+), (PH) und Fourier-System;
+  - die Nahbereichsaufzählung (10 265 / 65 531 Träger, gleiche Histogramme) und die Typlisten, global am Katalog bestätigt.
+- **Lemma N4:** hält mit Korrektur der Darstellung. Gemessen sind höchstens 16 von erlaubten 29 Tangenten.
+- **Verschärfung:** Mit den vorhandenen Ausschlüssen gilt |S∩S₀| ≤ **20** (regulär) und ≤ **28** (Hall).
+- **Die 1366 Klassen der Typen 885/896/920/925** sind übernommen (L, Entscheider Nr. 425); nicht unabhängig wiederholt.
+- **Teil 2 (vermutet):**
+  1. Der Abstandsweg endet vermutlich bei |S∩S₀| ≤ 18, die Brücke ist dort nicht zu erwarten.
+  2. **Die p + h äußeren Baer-Geraden:** Sind sie strukturiert (Büschel oder duale Baer-Teilgerade), entsteht eine Baer-Teilgerade ohne K-Sekante. Dann griffe **Satz G (Nr. 413)** direkt, denn |K| = q − p + 1 − h > q − p − 2.
+  3. N4 ist weit von scharf; vermutlich gilt etwa 2p + 2.
+- **Reproduktion (Claude):** `run_all.sh` lief in 31 s; alle Referenzen sind gleich.
+- **Eintrag:** THEOREMS **Nr. 427** (Bogenlemma, Kegelschnitt- und zyklischer Ausschluss, Satz HR, Abstand+, Nahbereich p = 7), B. Stand Katalog: **197/1347**. Die vier Randtypen sind mit dem übernommenen Entscheider gerechnet.
+
+## Nachtrag 325 – Opus: Rang 7 bei p = 11 – Uodd-Lemma, G im Quotienten, Teilrechnung (#831), 28.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_OPUS.md`](MDS_OBERE_KANTE_P11_RANG7_OPUS.md) und [`scripts/fernziel/mds_obere_kante_p11_rang7/`](../../scripts/fernziel/mds_obere_kante_p11_rang7/). Kurzabnahme.
+
+- **Rang 7 ist nicht ausgeschlossen;** offen bleibt 7 ≤ r ≤ 9.
+- **Theorie (H):**
+  - W = Uodd ⊥ E.
+  - **Lemma Q:** G-Ziele in Uodd werden nur von Paaren in Uodd oder aus derselben Faser dargestellt.
+  - **Lemma M:** Antimonotonie des Fixpunkts.
+  - **Sätze S1/S2:** gleichmäßige Zeugnisse.
+  - **Lemma U:** Uodd deckt allein alle 550 Forderungen von Anker 3. Das erklärt die 1464 Räume. „Nur Uodd“ ist unbewiesen (V).
+- **Rechnung (R):**
+  - **Rang 6:** Stufe 1 streicht Anker 3 an allen 1464 Punkten gleichmäßig.
+  - **Rang 7:** Der exakte G-Fixpunkt streicht das Ankerpaar an 1645 von 1650 Bahnvertretern einer Stichprobe (jede fünfte Bahn). 5 Vertreter mit |P| = 5760 sind unentschieden, 0 Überlebende.
+- **Außerhalb Uodd:** Es gibt deckende Rang-7-Räume ohne Uodd, hochgerechnet etwa 6·10⁷ allein für Anker 3. Die Rahmen-Erzeugung ist dafür nicht machbar.
+  - Bei Rang 8 decken fast alle Räume alle Forderungen. In 6 Rang-8-Räumen fällt keines von 180 Paaren im ersten G-Schritt.
+  - **G allein schließt Rang 8/9 also voraussichtlich nicht aus. Die Methode stößt hier an eine Grenze.**
+- **Reproduktion (Claude):** `LANG=0 bash run_all.sh` lief in 1083 s; ohne die Abschnitte 4 und 8 ist die Ausgabe identisch. Die langen Abschnitte (≈ 3 CPU-h) habe ich nicht wiederholt.
+- **Status:** Gegenlese offen; kein Eintrag.
