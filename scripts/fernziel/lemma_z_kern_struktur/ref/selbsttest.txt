@@ -1,0 +1,1 @@
+Selbsttest zset_graph = zset_proj: 150 Zufallsgraphen bestanden

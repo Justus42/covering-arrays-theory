@@ -1,0 +1,4 @@
+p=5: max |S| = 6 (kollinear: True); max nicht kollinear = 5; Rueckuebersetzung: |Z(K)| = 6, enthaelt dualen Kegelschnitt: True
+p=7: max |S| = 8 (kollinear: True); max nicht kollinear = 7; Rueckuebersetzung: |Z(K)| = 8, enthaelt dualen Kegelschnitt: True
+p=11: max |S| = 12 (kollinear: True); max nicht kollinear = 8
+p=13: max |S| = 14 (kollinear: True); max nicht kollinear = 9
