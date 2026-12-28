@@ -1,0 +1,13 @@
+D 27 rmax 16
+geschlossene Familien 10265, davon mit Phasenloesung 151, Loesungen 348, Bahnen unter globaler Skalierung 151
+(|U|, r): Familien | mit Loesung | Verteilung Loesungszahl
+(20, 5): 14 | 14 | 2:14
+(24, 6): 114 | 114 | 2:114
+(24, 7): 105 | 0 | 0:105
+(26, 7): 97 | 7 | 0:90 4:7
+(26, 8): 1845 | 16 | 0:1829 4:16
+(26, 9): 1161 | 0 | 0:1161
+(26, 10): 137 | 0 | 0:137
+(27, 7): 300 | 0 | 0:300
+(27, 8): 3624 | 0 | 0:3624
+(27, 9): 2868 | 0 | 0:2868
