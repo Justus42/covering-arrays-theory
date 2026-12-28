@@ -1,0 +1,24 @@
+hall12 12 Z [(0, 37), (1, 12), (2, 11), (8, 6)] free 0 rot DD 8 rot spread 2
+  subline sample u=(1,0) (335, 0, False)
+dickson14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+ausfk14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+andre12_14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+andre13_15 15 Z [(0, 105)] free 8 rot DD 8 rot spread 8
+  subline sample u=(1,0) (97, 1, True)
+andre123_14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+andre34_15 15 Z [(0, 105)] free 8 rot DD 8 rot spread 8
+andre134_14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+sr3_14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+sr4_14 14 Z [(0, 91)] free 8 rot DD 8 rot spread 8
+regulaer12 12 Z [(0, 24), (1, 18), (2, 24)] free 0 rot DD 8 rot spread 2
+r885_z10 10 Z [(0, 19), (1, 5), (2, 21)] free 0 rot DD 8 rot spread 2
+r885_z12 12 Z [(0, 31), (1, 12), (2, 23)] free 0 rot DD 8 rot spread 2
+conic 0 k 50 t 1 max nonfree tangents 2 free outside 0
+conic 1 k 49 t 2 max nonfree tangents 3 free outside 1
+conic 2 k 48 t 3 max nonfree tangents 4 free outside 2
+conic 7 k 43 t 8 max nonfree tangents 9 free outside 7
+conic 10 k 40 t 11 max nonfree tangents 12 free outside 10
+conic 15 k 35 t 16 max nonfree tangents 17 free outside 15
+BB p=7 h 0 k 43 t 8 min 14
+BB p=7 h 1 k 42 t 9 min 12
+BB p=7 h 2 k 41 t 10 min 11
