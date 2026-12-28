@@ -1,0 +1,168 @@
+dot3 p=11 d=2 h=0: r=2 t_M=9 tau=2 M=2
+dot3 p=11 d=2 h=1: r=2 t_M=2 tau=3 M=3
+dot3 p=11 d=2 h=2: r=2 t_M=2 tau=4 M=4
+dot3 p=11 d=3 h=0: r=3 t_M=9 tau=3 M=3
+dot3 p=11 d=3 h=1: r=3 t_M=3 tau=4 M=4
+dot3 p=11 d=3 h=2: r=3 t_M=3 tau=5 M=5
+dot3 p=11 d=3 h=3: r=3 t_M=3 tau=6 M=6
+dot3 p=13 d=2 h=0: r=2 t_M=9 tau=2 M=2
+dot3 p=13 d=2 h=1: r=2 t_M=2 tau=3 M=3
+dot3 p=13 d=2 h=2: r=2 t_M=2 tau=4 M=4
+dot3 p=13 d=3 h=0: r=3 t_M=9 tau=3 M=3
+dot3 p=13 d=3 h=1: r=3 t_M=3 tau=4 M=4
+dot3 p=13 d=3 h=2: r=3 t_M=3 tau=5 M=5
+dot3 p=13 d=3 h=3: r=3 t_M=3 tau=6 M=6
+dot3 p=17 d=2 h=0: r=2 t_M=9 tau=2 M=2
+dot3 p=17 d=2 h=1: r=2 t_M=2 tau=3 M=3
+dot3 p=17 d=2 h=2: r=2 t_M=2 tau=4 M=4
+dot3 p=17 d=3 h=0: r=3 t_M=9 tau=3 M=3
+dot3 p=17 d=3 h=1: r=3 t_M=3 tau=4 M=4
+dot3 p=17 d=3 h=2: r=3 t_M=3 tau=5 M=5
+dot3 p=17 d=3 h=3: r=3 t_M=3 tau=6 M=6
+opus3 p=11 d=2: r=2 t_M=2 tau=4 M=4
+opus3 p=11 d=3: r=3 t_M=3 tau=6 M=6
+opus3 p=13 d=2: r=2 t_M=2 tau=4 M=4
+opus3 p=13 d=3: r=3 t_M=3 tau=6 M=6
+opus3 p=17 d=2: r=2 t_M=2 tau=4 M=4
+opus3 p=17 d=3: r=3 t_M=3 tau=6 M=6
+gerade p=11 K=kubik |Z|=2 n(2d)=11 d=2 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 2]
+gerade p=11 K=kubik |Z|=2 n(2d)=11 d=2 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kubik |Z|=2 n(2d)=11 d=2 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kubik |Z|=2 n(2d)=0 d=3 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 3]
+gerade p=11 K=kubik |Z|=2 n(2d)=0 d=3 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kubik |Z|=2 n(2d)=0 d=3 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kubik |Z|=2 n(2d)=0 d=3 j=3: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=2 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 2]
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=2 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=2 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=3 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 3]
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=3 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=3 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=kegel-1 |Z|=1 n(2d)=11 d=3 j=3: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=zufall |Z|=1 n(2d)=11 d=2 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 2]
+gerade p=11 K=zufall |Z|=1 n(2d)=11 d=2 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=zufall |Z|=1 n(2d)=11 d=2 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=zufall |Z|=1 n(2d)=7 d=3 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 3]
+gerade p=11 K=zufall |Z|=1 n(2d)=7 d=3 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=zufall |Z|=1 n(2d)=7 d=3 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=zufall |Z|=1 n(2d)=7 d=3 j=3: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=2geraden |Z|=5 n(2d)=10 d=2 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 2]
+gerade p=11 K=2geraden |Z|=5 n(2d)=10 d=2 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=2geraden |Z|=5 n(2d)=10 d=2 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=2geraden |Z|=5 n(2d)=0 d=3 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 3]
+gerade p=11 K=2geraden |Z|=5 n(2d)=0 d=3 j=1: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=2geraden |Z|=5 n(2d)=0 d=3 j=2: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=2geraden |Z|=5 n(2d)=0 d=3 j=3: gefunden 0/5; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=2 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 2]
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=2 j=1: gefunden 5/5; (r_min, t_M, tau, eben) = [(1, 2, 3, False), (2, 2, 3, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=2 j=2: gefunden 5/5; (r_min, t_M, tau, eben) = [(2, 2, 3, False), (2, 2, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=3 j=0: gefunden 5/5; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 60, dort r in [0, 3]
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=3 j=1: gefunden 5/5; (r_min, t_M, tau, eben) = [(2, 3, 4, False), (3, 3, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=3 j=2: gefunden 5/5; (r_min, t_M, tau, eben) = [(3, 3, 5, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=11 K=dot3 |Z|=20 n(2d)=1 d=3 j=3: gefunden 5/5; (r_min, t_M, tau, eben) = [(3, 3, 5, False), (3, 3, 6, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kubik |Z|=1 n(2d)=13 d=2 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 2]
+gerade p=13 K=kubik |Z|=1 n(2d)=13 d=2 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kubik |Z|=1 n(2d)=13 d=2 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kubik |Z|=1 n(2d)=12 d=3 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 3]
+gerade p=13 K=kubik |Z|=1 n(2d)=12 d=3 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kubik |Z|=1 n(2d)=12 d=3 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kubik |Z|=1 n(2d)=12 d=3 j=3: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=2 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 2]
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=2 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=2 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=3 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 3]
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=3 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=3 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=kegel-1 |Z|=1 n(2d)=13 d=3 j=3: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=2 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 2]
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=2 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=2 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=3 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 3]
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=3 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=3 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=zufall |Z|=1 n(2d)=13 d=3 j=3: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=2 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 2]
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=2 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=2 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=3 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 3]
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=3 j=1: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=3 j=2: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=2geraden |Z|=6 n(2d)=12 d=3 j=3: gefunden 0/4; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=2 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 2]
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=2 j=1: gefunden 4/4; (r_min, t_M, tau, eben) = [(1, 2, 3, False), (2, 2, 3, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=2 j=2: gefunden 4/4; (r_min, t_M, tau, eben) = [(2, 2, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=3 j=0: gefunden 4/4; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 56, dort r in [0, 3]
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=3 j=1: gefunden 4/4; (r_min, t_M, tau, eben) = [(2, 3, 4, False), (3, 3, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=3 j=2: gefunden 4/4; (r_min, t_M, tau, eben) = [(3, 3, 4, False), (3, 3, 5, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=13 K=dot3 |Z|=24 n(2d)=1 d=3 j=3: gefunden 4/4; (r_min, t_M, tau, eben) = [(3, 3, 5, False), (3, 3, 6, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=2 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 2]
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=2 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=2 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=3 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 3]
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=3 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=3 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kubik |Z|=2 n(2d)=17 d=3 j=3: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=2 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 2]
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=2 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=2 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=3 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 3]
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=3 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=3 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=kegel-1 |Z|=1 n(2d)=17 d=3 j=3: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=2 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 2]
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=2 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=2 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=3 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 3]
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=3 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=3 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=zufall |Z|=1 n(2d)=17 d=3 j=3: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=2 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 2]
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=2 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=2 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=3 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 3]
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=3 j=1: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=3 j=2: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=2geraden |Z|=8 n(2d)=16 d=3 j=3: gefunden 0/3; (r_min, t_M, tau, eben) = []; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=2 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 2, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 2]
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=2 j=1: gefunden 3/3; (r_min, t_M, tau, eben) = [(2, 2, 3, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=2 j=2: gefunden 3/3; (r_min, t_M, tau, eben) = [(2, 2, 3, False), (2, 2, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=3 j=0: gefunden 3/3; (r_min, t_M, tau, eben) = [(0, 9, 3, True)]; Ebenen mit r+d<=t_M: 54, dort r in [0, 3]
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=3 j=1: gefunden 3/3; (r_min, t_M, tau, eben) = [(2, 3, 4, False), (3, 3, 4, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=3 j=2: gefunden 3/3; (r_min, t_M, tau, eben) = [(3, 3, 5, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+gerade p=17 K=dot3 |Z|=32 n(2d)=1 d=3 j=3: gefunden 3/3; (r_min, t_M, tau, eben) = [(3, 3, 5, False), (3, 3, 6, False)]; Ebenen mit r+d<=t_M: 0, dort r in []
+Zusammenfassung (Schluessel): Anzahl
+  ('dot3', 'r=2', 't_M<r+d', 'tau=3') 3
+  ('dot3', 'r=2', 't_M<r+d', 'tau=4') 3
+  ('dot3', 'r=2', 't_M>=r+d', 'tau=2') 3
+  ('dot3', 'r=3', 't_M<r+d', 'tau=4') 3
+  ('dot3', 'r=3', 't_M<r+d', 'tau=5') 3
+  ('dot3', 'r=3', 't_M<r+d', 'tau=6') 3
+  ('dot3', 'r=3', 't_M>=r+d', 'tau=3') 3
+  ('dot3-alle', 'rmin=0', 't_M>=rmin+d', 'tau=2', 'eben') 3
+  ('dot3-alle', 'rmin=0', 't_M>=rmin+d', 'tau=3', 'eben') 3
+  ('dot3-alle', 'rmin=2', 't_M<rmin+d', 'tau=3', 'nicht eben') 3
+  ('dot3-alle', 'rmin=2', 't_M<rmin+d', 'tau=4', 'nicht eben') 3
+  ('dot3-alle', 'rmin=3', 't_M<rmin+d', 'tau=4', 'nicht eben') 3
+  ('dot3-alle', 'rmin=3', 't_M<rmin+d', 'tau=5', 'nicht eben') 3
+  ('dot3-alle', 'rmin=3', 't_M<rmin+d', 'tau=6', 'nicht eben') 3
+  ('dot3-alle-ebene', 'r=0', 't_M>=r+d', 'tau=2') 3
+  ('dot3-alle-ebene', 'r=0', 't_M>=r+d', 'tau=3') 3
+  ('dot3-alle-ebene', 'r=2', 't_M>=r+d', 'tau=2') 41
+  ('dot3-alle-ebene', 'r=3', 't_M>=r+d', 'tau=3') 41
+  ('gerade', 'rmin=0', 't_M>=rmin+d', 'tau=2', 'eben') 60
+  ('gerade', 'rmin=0', 't_M>=rmin+d', 'tau=3', 'eben') 60
+  ('gerade', 'rmin=1', 't_M<rmin+d', 'tau=3', 'nicht eben') 2
+  ('gerade', 'rmin=2', 't_M<rmin+d', 'tau=3', 'nicht eben') 12
+  ('gerade', 'rmin=2', 't_M<rmin+d', 'tau=4', 'nicht eben') 17
+  ('gerade', 'rmin=3', 't_M<rmin+d', 'tau=4', 'nicht eben') 6
+  ('gerade', 'rmin=3', 't_M<rmin+d', 'tau=5', 'nicht eben') 17
+  ('gerade', 'rmin=3', 't_M<rmin+d', 'tau=6', 'nicht eben') 6
+  ('gerade-ebene', 'r=0', 't_M>=r+d', 'tau=2') 60
+  ('gerade-ebene', 'r=0', 't_M>=r+d', 'tau=3') 60
+  ('gerade-ebene', 'r=2', 't_M>=r+d', 'tau=2') 790
+  ('gerade-ebene', 'r=3', 't_M>=r+d', 'tau=3') 790
+  ('opus3', 'r=2', 't_M<r+d', 'tau=4') 3
+  ('opus3', 'r=3', 't_M<r+d', 'tau=6') 3
+  ('opus3-alle', 'rmin=2', 't_M<rmin+d', 'tau=4', 'nicht eben') 3
+  ('opus3-alle', 'rmin=3', 't_M<rmin+d', 'tau=6', 'nicht eben') 3
+Satz E: keine Verletzung von E1/E2/E3/Zusatz in allen Faellen.

@@ -7,7 +7,7 @@ Belegarten: **H** = Handbeweis in diesem Bericht, **R** = Rechnung mit eigenem P
 
 ## Ergebnis zuerst
 
-**Bei p = 11 hat der Spann der aktiven Permutationsrichtungen eines Halbkreuzkomplements nie Dimension 5.** Die Raumerzeugung läuft über alle 1664 nichtorthogonalen Paarbahnen. Den total isotropen Fall gibt es bei Rang 5 nicht (Witt-Index 4). Genau ein Kandidatenraum erreicht die Prüfstufe: der Raum der bezüglich einer Punktspiegelung der Stellen ungeraden Formen, mit 384 Permutationsrichtungen. Ihn streicht jede der drei Regeln schon allein. Es gibt **keinen Überlebenden**.
+**Bei p = 11 hat der Spann der aktiven Permutationsrichtungen eines Halbkreuzkomplements nie Dimension 5.** Die Raumerzeugung läuft über alle 1664 nichtorthogonalen Paarbahnen. Den total isotropen Fall gibt es bei Rang 5 nicht (Witt-Index 4). Genau ein Kandidatenraum erreicht die Prüfstufe: der Raum der bezüglich einer Punktspiegelung der Stellen ungeraden Formen, mit 384 Permutationsrichtungen. Ihn streicht die Regel der gewichteten Summen (G) schon allein; Differenzregel (D) und (S) allein streichen ihn nicht (korrigiert nach [Gegenlese Dot](GEGENLESE_RANG5_DDMAX_DOT.md), Nachtrag 312, siehe §5.1). Es gibt **keinen Überlebenden**.
 
 | Ergebnis | Belegart | Geltungsbereich |
 |---|---|---|
@@ -128,9 +128,20 @@ Anker 3: X = id, y = (0,1,2,3,4,5,6,8,7,10,9). Der Raum U hat **384 Permutations
 
 - **Struktur (R, `analyse_raeume.py`):** U = {λ : λ(i) + λ(6−i) = 2λ(3)}, die bezüglich der Punktspiegelung i ↦ 6 − i der Stellen ungeraden Formen. Bis auf eine Stellenverschiebung ist das U_odd = {λ(i) + λ(−i) = 2λ(0)}, dim = 6 − 1 = 5. Seine Permutationen sind genau die „vorzeichenbehafteten Permutationen“ π(−i) = −π(i) (nach Normierung π(0) = 0): 2⁵·5! = 3840 Stück, projektiv 384. Der Stabilisator in S₁₁ hat Ordnung **3840** = |B₅| (Hyperoktaedergruppe auf den fünf Paaren {i, 6−i}, ein Fixpunkt). Bis auf Symmetrie gibt es nur einen solchen Raum, denn alle Involutionen mit genau einem Fixpunkt sind konjugiert.
 - **Warum er nur bei Anker 3 erscheint:** Unter seinen Permutationen gibt es auch nichtorthogonale Paare vom Typ 1 (R). Als Anker vom Typ 1 deckt er die 550 Forderungen aber nicht: Der Anker-1-Lauf erzeugt keinen Raum. Als Anker vom Typ 3 deckt er sie. Dabei fallen die zehn Permutationen als Kandidaten weg, die mit X oder y ein Paar vom Typ 1 oder 2 bilden.
-- **Prüfung (R, beide Programme):** Fixpunkt: Der Anker fällt. Einzeln getestet streichen die Differenzregel allein, die gewichteten Summen allein und (S) allein jeweils das Paar (X, y) (`REGELN=D|G|S`). `pruefe_raeume.py` (unabhängig, Python) zählt alle Permutationen über 11⁵ Koeffizienten nach (384, Liste vollständig) und kommt zum selben Ergebnis: „Anker fällt“.
+- **Prüfung (R, beide Programme):** Fixpunkt aller Regeln: Der Anker fällt. `pruefe_raeume.py` (unabhängig, Python) zählt alle Permutationen über 11⁵ Koeffizienten nach (384, Liste vollständig) und kommt zum selben Ergebnis: „Anker fällt“.
+- **Einzelregeln (korrigiert, Nachtrag 312).** Die ursprüngliche Fassung behauptete, jede der Regeln D, G, S streiche den Anker schon allein. Das war falsch. In `rang5.c` (alte Z. 331–334) stand die Löschschleife für Ecken mit Grad < 9 außerhalb des Blocks `if (rule_k)`. Ohne `K` war `deg` überall 0, und jeder Einzelregellauf löschte alle Ecken, unabhängig von der Regel. Gefunden hat das Dot ([Gegenlese](GEGENLESE_RANG5_DDMAX_DOT.md), A.4). Jetzt stehen Gradberechnung und Löschung im selben Block. Die Neurechnung (`run_all.sh`, Abschnitt 7; R) bestätigt Dots unabhängige Rechnung genau:
 
-Der ungerade Raum ist der natürliche Rang-5-Kandidat mit sehr großer Symmetrie. Er besteht die Abdeckung aller 550 Forderungen des Ankers, scheitert aber an der Iteration.
+  | Regeln | Ergebnis am Raum von Anker 3 |
+  |---|---|
+  | D allein | Anker bleibt, Fixpunkt mit 68 741 Restpaaren |
+  | G allein | **Anker fällt** |
+  | S allein | Anker bleibt, Fixpunkt mit 68 841 Restpaaren (keine Streichung) |
+  | D, S und Grad (ohne G) | Anker bleibt, 68 741 Restpaare |
+  | alle (D, G, S, Grad) | Anker fällt |
+
+  Der Ausschluss hängt also an G allein. G ist eine notwendige Regel, das Hauptergebnis bleibt. Falsch war nur die behauptete dreifache Absicherung. Der gemeinsame Lauf setzt `rule_k = 1` und war vom Fehler nicht betroffen: Die Abschnitte 0–6 der neuen Referenzausgabe sind byteweise gleich der alten.
+
+Der ungerade Raum ist der natürliche Rang-5-Kandidat mit sehr großer Symmetrie. Er besteht die Abdeckung aller 550 Forderungen des Ankers, scheitert aber an der Iteration der gewichteten Summen.
 
 ## 6. Kontrollen
 
@@ -168,7 +179,7 @@ sha256sum -c SHA256SUMS
 bash run_all.sh        # schreibt ausgabe.neu (ohne Zeiten) und laufzeit.neu, vergleicht mit ausgabe.txt
 ```
 
-C99 (gnu99) und Python 3, nur Standardbibliotheken, kein Solver, kein Zufall außer festen Seeds (Selbsttest 20261227, Kontrollen 1–7). Die Ausgabe ist deterministisch und enthält keine Zeiten. Die Wandzeit steht in `laufzeit.txt`. Ein zweiter vollständiger Lauf (46 min Wandzeit, 3 608 CPU-s im Rang-5-Teil) war byteweise identisch mit `ausgabe.txt` (SHA-256 `7f31bf35…`). `ausgabe.neu` und `laufzeit.neu` werden nicht eingecheckt. Für jeden Anker stehen in `ausgabe.txt` alle Zähler. Einzelanker: `rang5 anker k`, nur Erzeugung: `rang5 schaetz k`, Hochrechnung: `rang5 stichprobe 40`.
+C99 (gnu99) und Python 3, nur Standardbibliotheken, kein Solver, kein Zufall außer festen Seeds (Selbsttest 20261227, Kontrollen 1–7). Die Ausgabe ist deterministisch und enthält keine Zeiten. Die Wandzeit steht in `laufzeit.txt`. Ein zweiter vollständiger Lauf (46 min Wandzeit, 3 608 CPU-s im Rang-5-Teil) war byteweise identisch mit der ursprünglichen `ausgabe.txt` (SHA-256 `7f31bf35…`). **Nachtrag 312:** Nach der Korrektur von `rang5.c` lief `run_all.sh` am 27.12.2026 neu (43 min Wandzeit, 3 278 CPU-s im Rang-5-Teil, Xeon 2,8 GHz). Die Abschnitte 0–6 sind byteweise gleich, Abschnitt 7 ist korrigiert (§5.1). Neue SHA-256 von `ausgabe.txt` in `SHA256SUMS`. `ausgabe.neu` und `laufzeit.neu` werden nicht eingecheckt. Für jeden Anker stehen in `ausgabe.txt` alle Zähler. Einzelanker: `rang5 anker k`, nur Erzeugung: `rang5 schaetz k`, Hochrechnung: `rang5 stichprobe 40`.
 
 ## 9. Offene Punkte für die Gegenlese
 

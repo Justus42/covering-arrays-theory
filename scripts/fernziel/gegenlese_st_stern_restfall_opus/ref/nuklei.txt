@@ -1,0 +1,4 @@
+p=11: niedriggradig (e(e-1)<p-1) 22 Polynome ohne affine Nuklei; Grad: geprueft/mit Nuklei -> e=2:11/0, e=3:11/0, e=6:1/0, e=8:1/0, e=9:5/1, e=10:55/5
+p=13: niedriggradig (e(e-1)<p-1) 26 Polynome ohne affine Nuklei; Grad: geprueft/mit Nuklei -> e=2:13/0, e=3:13/0, e=7:1/0, e=10:1/1, e=11:3/0, e=12:57/1
+p=17: niedriggradig (e(e-1)<p-1) 323 Polynome ohne affine Nuklei; Grad: geprueft/mit Nuklei -> e=2:17/0, e=3:17/0, e=4:289/0, e=9:1/0, e=13:1/0, e=15:2/0, e=16:58/1
+Permutationsform, fehlende Steigung f'(a) und r-1-Schranke in allen Faellen bestaetigt.
