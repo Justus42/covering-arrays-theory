@@ -1,0 +1,8 @@
+histogram [((20, 5, True), 14), ((24, 6, True), 114), ((24, 7, False), 105), ((26, 7, False), 90), ((26, 7, True), 7), ((26, 8, False), 1829), ((26, 8, True), 16), ((26, 9, False), 1161), ((26, 10, False), 137), ((27, 7, False), 300), ((27, 8, False), 3624), ((27, 9, False), 2868)]
+supports 10265 phase-count histogram [(0, 10114), (2, 128), (4, 23)] scalar-quotient models 151 distinct normalized graphs 151
+mixed graph count 151
+phase-pattern histogram [((20, 5, ((2, 20),), ((4, 5),), True), 14), ((24, 6, ((2, 24),), ((4, 6),), True), 114), ((26, 7, ((2, 24), (4, 2)), ((2, 4), (6, 3)), False), 7), ((26, 8, ((2, 14), (3, 12)), ((2, 4), (4, 3), (6, 1)), False), 16)]
+mixed+full graphs 0
+disjoint double and triple graphs 77
+control: all reconstructed spreads cover 400 points with pairwise invertible graph differences
+counterprobe phase-bit flip rejected

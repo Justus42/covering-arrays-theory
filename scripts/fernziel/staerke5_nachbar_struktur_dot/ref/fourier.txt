@@ -1,0 +1,17 @@
+delta 20 nest 1 ordersmask 1 count 14
+delta 24 nest 0 ordersmask 0 count 105
+delta 24 nest 1 ordersmask 1 count 114
+delta 26 nest 0 ordersmask 0 count 616
+delta 26 nest 0 ordersmask 1 count 2135
+delta 26 nest 0 ordersmask 3 count 256
+delta 26 nest 0 ordersmask 5 count 96
+delta 26 nest 0 ordersmask 7 count 137
+delta 27 nest 0 ordersmask 0 count 4356
+delta 27 nest 0 ordersmask 1 count 2436
+delta 28 nest 0 ordersmask 0 count 29781
+delta 28 nest 0 ordersmask 1 count 22611
+delta 28 nest 0 ordersmask 3 count 1836
+delta 28 nest 0 ordersmask 5 count 90
+delta 28 nest 0 ordersmask 7 count 330
+delta 28 nest 1 ordersmask 1 count 618
+total 65531 excluded by Fourier 62040 (no character 34858, single order non-nest 27182)

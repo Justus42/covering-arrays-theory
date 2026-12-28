@@ -1,0 +1,5 @@
+p 5 primitive polynomial lower coefficients [2, 1, 0, 0, 0, 0] arc size 21 line intersections [(0, 315), (1, 126), (2, 210)]
+tangent trace-pencil and norm-conic equal all exact tangent lines: 126
+Baer sections 74 tangent counts min/max 2 11 bound 21 dependent-basis mutation rejected
+conics: 20 exact counts 2S+T=q+1+pN, T<=4
+cyclic Hermitian Veronese rank 7; adding an external point raises to 8
