@@ -1,0 +1,3 @@
+Incidence-vs-determinant: 2401 matrices x 48; DD rank + sign tests 9314 OK
+Royle 697, marking (0,1), goal 10: YES ; nodes 95, forced omissions 208, forced failures 0, max depth 10
+witness: 2374/94 2339/122 2262/234 817/179 1927/1284 1445/1624 461/821 747/1547 552/688 901/1464

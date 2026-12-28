@@ -1,0 +1,6 @@
+datei:spread697.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 7099934
+datei:spread697.txt: 1 Klassen, Ziel 41, positiv 0, Knoten 7099934
+datei:spread697.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 7099934
+datei:spread697.txt: 1 Klassen, Ziel 41, positiv 0, Knoten 7099934
+datei:spread697.txt klasse 0 marke (0,1) ziel 41: keine, Knoten 3555696
+datei:spread697.txt: 1 Klassen, Ziel 41, positiv 0, Knoten 3555696

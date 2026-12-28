@@ -4906,3 +4906,28 @@ Lieferung: [`STAERKE5_KATALOG49_EINZELNACHBAR_OPUS.md`](STAERKE5_KATALOG49_EINZE
   - Seine Knotenzahlen stimmen bei SYM=0 für alle 296 Klassen von Nr. 421 mit `ziel41` überein.
 - **Reproduktion (Claude):** `JOBS=1 bash run_all.sh` lief in 281 s mit „Referenzvergleich: OK“. Den Volllauf `VOLL=1` habe ich nicht gerechnet.
 - **Einordnung:** Ein Abschluss der Ordnung 49 per Rechnung bräuchte etwa 460 CPU-Stunden. Ob sich das lohnt oder ob es einen strukturellen Weg gibt, ist eine Entscheidung. Gegenlese offen; kein Eintrag.
+
+## Nachtrag 320 – Gegenlese Dot zu Rang 6 (Nachtrag 318) und Katalog 49 (Nachtrag 319) (Upload), 28.12.2026
+
+Lieferung: [`GEGENLESE_RANG6_KATALOG49_DOT.md`](GEGENLESE_RANG6_KATALOG49_DOT.md) und der Prüfer unter [`scripts/fernziel/gegenlese_rang6_katalog49_dot/`](../../scripts/fernziel/gegenlese_rang6_katalog49_dot/). Gegenleser aus anderer Modellfamilie (OpenAI; Autor Claude).
+
+- **(A) Rang 6: hält mit zwei Präzisierungen.**
+  - R1, R2 und F′ hat Dot hergeleitet und mit eigener F₁₁-Arithmetik geprüft.
+  - Die Vollständigkeit der Erzeugung hat Dot am Code geprüft. Den Ankerregister hat er unabhängig erzeugt: 1836 Paarbahnen, davon 1664 nichtorthogonal; alle Summen stimmen.
+  - **Alle 1469 Räume nachgerechnet,** mit eigenem Programm: Rang, Uodd ⊆ U und die Permutationszahlen stimmen.
+  - **G allein streicht das Ankerpaar in jedem der 1469 Räume** (`fullcert.cpp`, exakt). Die 1464 Räume an Anker 3 sind genau alle (11⁴−1)/10 Rang-6-Erweiterungen von Uodd.
+  - **K1:** Die Zahlen 9834/28926 in §2.2 beziehen sich auf die 38 351 nicht sofort toten Rahmen (9834/28 517). Ohne Auswirkung.
+  - **K2:** Der Leer-REQ-Zweig in `search` (Z. 699–700) und der Fall „Gruppe voll“ sind keine Ausschlussregeln, sondern unimplementierte Zweige. Beide traten im Volllauf nicht auf. Für ein Rang-7-Programm sind sie zu implementieren oder hart abzubrechen.
+  - Die Rang-5-Korrektur hält.
+- **(B) Katalog 49: hält mit Präzisierungen.**
+  - Vorzeichenlemma (Ziel ≥ 41) und Baumgleichheit z41f/ziel41 (SYM=0) halten.
+  - Dots unabhängiger Entscheider (projektive Zeilenauswertung) erledigt die Stichprobe Royle 697, Klasse 0: keine 41-Auswahl; die Originalprogramme hat Dot ebenfalls neu ausgeführt.
+  - Die übrigen 21 898 Klassen sind übernommen (L).
+  - „Kein billiger Filter gefunden“ trägt, „es gibt keinen“ nicht. Die Werte 38–40 und 16–21 sind Zeugengrößen, keine oberen Schranken.
+  - Textkorrektur in §4 Punkt 1: 102 Typen (33 934 Klassen, ≈ 9,4 CPU-h), nicht 145.
+- **Teil 2 (vermutet):**
+  1. Rang 7: G direkt auf dem Quotienten W/Uodd.
+  2. DD-Auswahlen als Pseudobögen in PG(5,7).
+  3. Kleine inkompatible Stützmengen über Markierungen hinweg wiederverwenden.
+- **Reproduktion (Claude):** `NPROC=2 sh run.sh` lief in 131 s mit „Gesamt: Referenzvergleich OK“.
+- **Einträge:** THEOREMS **Nr. 424** (Rang 6) und **Nr. 425** (Katalog 49, 184 Typen), beide B.

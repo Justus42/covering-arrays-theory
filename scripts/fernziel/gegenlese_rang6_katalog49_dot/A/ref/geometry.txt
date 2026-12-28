@@ -1,0 +1,2 @@
+Verschiedene Rahmen 10 davon 4 bzw. 6 nichtorthogonale Paare 8 2
+Fprime direkte gewichtete Tests 978 Differenztests 232 alle gleich; Erfuellungen/R1 335

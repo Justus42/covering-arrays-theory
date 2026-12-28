@@ -1,0 +1,31 @@
+Permutationsrichtungen 362880, Bahnen 1837, nichtorthogonal 1664
+Log Rang 5: Anker 1664, Rahmen 38760, Symmetrie 2003, tot 409, volle Gruppe 0, volle Hyperebene 0, Funde 1, verschieden 1, ueberlebend 0
+Log Rang 6: Anker 1664, Rahmen 38760, Symmetrie 2003, tot 409, volle Gruppe 0, volle Hyperebene 1, Funde 1660, verschieden 1469, ueberlebend 0
+Uodd Rang 5, Permutationen 384, nichtleere Quotientenfasern 1464
+Kanten 68841 -> 64035, Runden 1 G 5 3 1 q=0 P=384 E=374 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 636237 -> 199387, Runden 1 G 6 3 1 q=a0100 P=1152 E=1134 faellt D=4,6 t=6 Anzahl=2 Ziel=aa1605a49
+Kanten 141001 -> 64035, Runden 1 G 6 3 2 q=87421 P=544 E=534 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 279686 -> 64067, Runden 1 G 6 3 3 q=90101 P=768 E=752 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 285033 -> 64075, Runden 1 G 6 3 100 q=33221 P=768 E=758 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 158313 -> 64035, Runden 1 G 6 3 200 q=24221 P=576 E=566 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 177033 -> 64035, Runden 1 G 6 3 300 q=80941 P=608 E=598 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 196585 -> 64047, Runden 1 G 6 3 400 q=551a1 P=640 E=630 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 238761 -> 64058, Runden 1 G 6 3 500 q=2810 P=704 E=694 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 158505 -> 64035, Runden 1 G 6 3 600 q=16031 P=576 E=566 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 196585 -> 64035, Runden 1 G 6 3 700 q=99861 P=640 E=630 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 196585 -> 64038, Runden 1 G 6 3 800 q=44761 P=640 E=630 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 158505 -> 64038, Runden 1 G 6 3 900 q=22601 P=576 E=566 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 158505 -> 64035, Runden 1 G 6 3 1000 q=83461 P=576 E=566 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 282650 -> 64072, Runden 1 G 6 3 1100 q=10901 P=768 E=756 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 141001 -> 64035, Runden 1 G 6 3 1200 q=26491 P=544 E=534 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 177033 -> 64035, Runden 1 G 6 3 1300 q=80671 P=608 E=598 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 158505 -> 64035, Runden 1 G 6 3 1400 q=46651 P=576 E=566 faellt D=2,3 t=6 Anzahl=2 Ziel=220043210a9
+Kanten 277791 -> 58893, Runden 1 G 6 5 1 q=2aaa1 P=768 E=750 faellt D=1,6 t=4 Anzahl=1 Ziel=95951357902
+Kanten 273541 -> 58937, Runden 1 G 6 5 2 q=13331 P=768 E=746 faellt D=1,6 t=4 Anzahl=1 Ziel=95951357902
+Kanten 272334 -> 58934, Runden 1 G 6 5 3 q=5051 P=768 E=744 faellt D=1,6 t=4 Anzahl=1 Ziel=95951357902
+Kanten 277695 -> 58984, Runden 1 G 6 5 4 q=35111 P=768 E=750 faellt D=1,6 t=4 Anzahl=1 Ziel=95951357902
+Kanten 275192 -> 58906, Runden 1 G 6 5 5 q=8111 P=768 E=748 faellt D=1,6 t=4 Anzahl=1 Ziel=95951357902
+Register 503 1 verschiedene, G faellt 1, G bleibt 0
+Register 603 1464 verschiedene, G faellt 17, G bleibt 0
+Register 605 5 verschiedene, G faellt 5, G bleibt 0
+Register gesamt 1470, G geprüft 23
