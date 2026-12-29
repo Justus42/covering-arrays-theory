@@ -5281,3 +5281,17 @@ Lieferung: [`LEMMA_Z_REPARATUR_ASTRA.md`](LEMMA_Z_REPARATUR_ASTRA.md), [`LEMMA_Z
   - Astra greift (St*) zum ersten Mal **direkt** an, ohne Korang-Zerlegung. Der Weg führt über Blätter, Schnitte und OA-Reparatur. Für allgemeine Schichten bleibt (St*) offen.
   - Beide Lieferungen sind reine Handbeweise mit wenig Rechnung. **Eine Fremdgegenlese (Claude oder Google) gebündelt über 339 und 340 ist nötig**, Schwerpunkte wie in #848 benannt: Reparatur §§1, 3, 5, 6; Struktur §3, §3.2, §4.
   - Kein Eintrag.
+
+## Nachtrag 341 – Vorläufige Literaturwache (Gemini Deep Research) zum Hall-Ausschluss; Eintrag Nr. 432, 29.12.2026
+
+Lieferung: [`GDR_LITERATURWACHE_HALL_TRANSLATIONSPUNKT.pdf`](GDR_LITERATURWACHE_HALL_TRANSLATIONSPUNKT.pdf) (Upload). Gegenstand: Nachtrag 335/336, in der dualen Fassung „kein s²-Bogen durch den Translationspunkt der dualen Hall-Ebene“.
+
+- **Urteil GDR: vermutlich neu, nicht widerlegt.**
+  - Kein bekanntes Oval oder s²-Bogen durch den Translationspunkt für ungerades s ≥ 7.
+  - Alle klassifizierten vererbten Ovale in Hall(s²) (s > 5 ungerade) sind Hyperbeln, schneiden die Ferngerade also als Sekante; ihre dualen Tangentenovale meiden den Translationspunkt. Grundlage: Blokhuis–Kovács–Nagy–Szőnyi 2019, Satz 6.1/7.1–7.3/8.1, und Barwick–Hui–Jackson 2026.
+  - Bekannt war die Nichtexistenz nur für s = 3 (Denniston 1971, Steinke 1992, Computer) sowie für vererbte Parabeln (Korchmáros 1986).
+  - Parabolische Ovale (also Ovale durch den Translationspunkt im Dualen) gibt es in kommutativen Halbkörperebenen ungerader Ordnung. Das passt zu Fables Vermutung (Z).
+- **Satzprüfung:** Ball–Lavrauw Satz 39 (arXiv-Fassung v2) und *Planar arcs* Satz 2 stimmen; Satz 2 gilt für alle q = p^{2h}, p ungerade. In Satz 40 der Preprintfassung steht ein Druckfehler im Nenner, der hier nicht benutzt wird. Deckt sich mit Opus' Prüfung im Original (Nachtrag 336).
+- **Bezug zu Codes:** Payne–Thas (TGQ der Ordnung 9) und Monzillo–Penttila–Siciliano 2024 benutzen denselben Mechanismus (keine Ovale durch das Translationszentrum in dualen Translationsebenen), aber nur für Ordnung 9 und 16. Die bekannten Linearitätskriterien für additive MDS-Codes (Ball–Gamboa–Lavrauw 2023, Adriaensen–Ball 2023, Penttila–Van de Voorde 2013) setzen alle eine desarguessche Projektion voraus; ein Ausschluss des Hall-Spreads deckt genau die komplementäre Seite ab.
+- **Restprüfungen vor einer Einreichung** (aus dem Bericht): Volltext von Rinaldi 1996 und Korchmáros 1976 (Moulton-Ebenen); Weaver 2026 (Ordnung 25, Ebenenzuordnung); zbMATH-Suche nach Polverino, Kiss und Kantor. Die maßgebliche Literaturwache vor einer Einreichung bleibt bei ChatGPT.
+- **Eintrag (Claude):** Nr. 432 (B), Dots Hall-Ausschluss in der Fassung von Opus' K3, mit dualer Formulierung (K4).
