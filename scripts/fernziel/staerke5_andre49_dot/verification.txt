@@ -1,0 +1,11 @@
+audit: identisch
+extend: identisch
+conics: identisch
+fixedtop: identisch
+extra: identisch
+segre: identisch
+independent: identisch
+outlier: identisch
+Referenzvergleich: OK
+Erweiterte Segre-Kontrollen: identisch (separater Lauf)
+Kleiner Ein-Ausnahme-Test: identisch (separater Lauf, JOBS=6, PYTHONSAFEPATH=1)

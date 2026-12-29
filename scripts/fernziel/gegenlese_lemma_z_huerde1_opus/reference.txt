@@ -1,0 +1,41 @@
+(a) p=5 Varianzidentitaet (3) an 4 signierten Gewichten: gilt
+(a) p=7 Varianzidentitaet (3) an 4 signierten Gewichten: gilt
+(b) p=13 Restklassenschranke an 2000 Zufallsvektoren: gilt
+(b) p=19 Restklassenschranke an 2000 Zufallsvektoren: gilt
+(b) p=31 Restklassenschranke an 2000 Zufallsvektoren: gilt
+(c) p= 5 p%3=2 Formen=  13 min(5)=    60 Budget(4)=   110 T offen
+(c) p= 7 p%3=1 Formen=  24 min(5)=   210 Budget(4)=   308 T offen
+(c) p=11 p%3=2 Formen=  58 min(5)=  1122 Budget(4)=  1232 T offen
+(c) p=13 p%3=1 Formen=  81 min(5)=  2106 Budget(4)=  2054 T folgt
+(c) p=17 p%3=2 Formen= 139 min(5)=  6256 Budget(4)=  4658 T folgt
+(c) p=19 p%3=1 Formen= 174 min(5)=  8892 Budget(4)=  6536 T folgt
+(c) p=23 p%3=2 Formen= 256 min(5)= 19734 Budget(4)= 11684 T folgt
+(c) p=29 p%3=2 Formen= 409 min(5)= 52200 Budget(4)= 23606 T folgt
+(c) p=31 p%3=1 Formen= 468 min(5)= 68820 Budget(4)= 28892 T folgt
+(c) p=37 p%3=1 Formen= 669 min(5)=137640 Budget(4)= 49358 T folgt
+(c) p=41 p%3=2 Formen= 823 min(5)=207460 Budget(4)= 67322 T folgt
+(c) p=43 p%3=1 Formen= 906 min(5)=253098 Budget(4)= 77744 T folgt
+(d) grobe Schranke p(p-1)(p^2-1)/32 > Budget fuer alle Primzahlen 37 <= p < 5000
+p=7 p%3=1 sichere_Punkte=267 sichere_Geraden=71 max_durch_Punkt=4 Punkte_mit_>=3=112 dual=71
+p=11 p%3=2 sichere_Punkte=903 sichere_Geraden=122 max_durch_Punkt=4 Punkte_mit_>=3=220 dual=122
+p=11 Ebene x0=0: sichere_Geraden=12 max_durch_Punkt=2 durch_P_inf=1
+p=13 p%3=1 sichere_Punkte=1431 sichere_Geraden=157 max_durch_Punkt=2 Punkte_mit_>=3=0 dual=157
+p=17 p%3=2 sichere_Punkte=3027 sichere_Geraden=290 max_durch_Punkt=4 Punkte_mit_>=3=816
+p=19 p%3=1 sichere_Punkte=4143 sichere_Geraden=343 max_durch_Punkt=2 Punkte_mit_>=3=0
+(j) p=5 erschoepfend: min Richtungen nichtkollinear = 4 >= (p+3)/2 = 4
+(j) p=7 erschoepfend: min Richtungen nichtkollinear = 5 >= (p+3)/2 = 5
+(k) p=11 fehlende Richtungen <= s(d) <= (p-1)/2 in 3000 Zufallsgraphen
+(k) p=13 fehlende Richtungen <= s(d) <= (p-1)/2 in 3000 Zufallsgraphen
+(l) p=5 planare Faktorisierung: 10620 nichtkollineare A geprueft, Partner stets Gerade
+(e) p=5 Stammform: dF(u) = V(u) an allen u in F_p^4, 3 Zufallsgewichte
+(e) p=7 Stammform: dF(u) = V(u) an allen u in F_p^4, 3 Zufallsgewichte
+(f) p=5 Zylinder: Vektorsumme 0 auf allen Ebenen <=> Σh=0, 30 Faelle
+(g) p=5 Σ_x A(x)B(x) = 0 in 200 Faellen (abh. und unabh. Argumente)
+(f) p=7 Zylinder: Vektorsumme 0 auf allen Ebenen <=> Σh=0, 30 Faelle
+(g) p=7 Σ_x A(x)B(x) = 0 in 200 Faellen (abh. und unabh. Argumente)
+(f) p=11 Zylinder: Vektorsumme 0 auf allen Ebenen <=> Σh=0, 30 Faelle
+(g) p=11 Σ_x A(x)B(x) = 0 in 200 Faellen (abh. und unabh. Argumente)
+(h) p=7 c=6 Kerndimension nach p-1, p, p+1 Geraden: [6, 4, 3]
+(h) p=13 c=12 Kerndimension nach p-1, p, p+1 Geraden: [6, 4, 3]
+(h) p=19 c=11 Kerndimension nach p-1, p, p+1 Geraden: [6, 4, 3]
+(i) Zaehlung §7.3: (p^2+p+1)(p+1) > (p^2+1)(p+1) fuer alle p

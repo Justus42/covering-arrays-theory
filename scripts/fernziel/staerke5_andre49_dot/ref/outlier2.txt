@@ -1,0 +1,30 @@
+BOUND 2 0 n,r,t,d,arc,need 34 14 16 32 35 34 BL True extension_min 0 best_gap,b,k,U,threshold (277, 14, 7, 504, 781)
+BOUND 2 1 n,r,t,d,arc,need 33 15 17 34 34 36 BL False extension_min 1 best_gap,b,k,U,threshold (339, 15, 7, 525, 864)
+BOUND 2 2 n,r,t,d,arc,need 32 16 18 36 33 38 BL False extension_min 2 best_gap,b,k,U,threshold (407, 16, 7, 544, 951)
+BOUND 3 0 n,r,t,d,arc,need 26 22 24 48 27 50 BL False extension_min 8 best_gap,b,k,U,threshold (989, 22, 8, 616, 1605)
+BOUND 3 1 n,r,t,d,arc,need 25 23 25 50 26 52 BL False extension_min 9 best_gap,b,k,U,threshold (1151, 23, 9, 621, 1772)
+BOUND 3 2 n,r,t,d,arc,need 24 24 26 52 25 54 BL False extension_min 10 best_gap,b,k,U,threshold (1271, 24, 9, 624, 1895)
+SMALL (1, 2) 49 [('empty', 11532), ('excluded', 2084)]
+SMALL (1, 2) 0 [('empty', 11532), ('excluded', 2084)]
+SMALL (1, 2) 1 [('empty', 0), ('excluded', 1176), ('pole', 12440)]
+SMALL (1, 2) 3 [('empty', 0), ('excluded', 1176), ('pole', 12440)]
+SMALL (1, 2) 15 [('empty', 5024), ('excluded', 8592)]
+SMALL (1, 2) 2 [('empty', 0), ('excluded', 13616)]
+SMALL (1, 2) 8 [('empty', 7387), ('excluded', 6229)]
+SMALL (1, 2) 10 [('empty', 7387), ('excluded', 6229)]
+SMALL (1, 3) 49 [('empty', 10184), ('excluded', 3432)]
+SMALL (1, 3) 0 [('empty', 10184), ('excluded', 3432)]
+SMALL (1, 3) 1 [('empty', 626), ('excluded', 550), ('pole', 12440)]
+SMALL (1, 3) 3 [('empty', 5180), ('excluded', 8436)]
+SMALL (1, 3) 15 [('empty', 626), ('excluded', 550), ('pole', 12440)]
+SMALL (1, 3) 2 [('empty', 8085), ('excluded', 5531)]
+SMALL (1, 3) 8 [('empty', 5180), ('excluded', 8436)]
+SMALL (1, 3) 10 [('empty', 8085), ('excluded', 5531)]
+SMALL (3, 4) 49 [('empty', 11880), ('excluded', 1736)]
+SMALL (3, 4) 0 [('empty', 11880), ('excluded', 1736)]
+SMALL (3, 4) 1 [('empty', 8120), ('excluded', 5496)]
+SMALL (3, 4) 3 [('empty', 8120), ('excluded', 5496)]
+SMALL (3, 4) 15 [('empty', 0), ('excluded', 1176), ('pole', 12440)]
+SMALL (3, 4) 2 [('empty', 0), ('excluded', 1176), ('pole', 12440)]
+SMALL (3, 4) 8 [('empty', 8120), ('excluded', 5496)]
+SMALL (3, 4) 10 [('empty', 8120), ('excluded', 5496)]

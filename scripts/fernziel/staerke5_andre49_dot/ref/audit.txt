@@ -1,0 +1,54 @@
+BOUND 2 0 n,r,t,d,arc,need 34 14 16 32 35 34 BL True extension_min 0 best_gap,b,k,U,threshold (277, 14, 7, 504, 781)
+BOUND 2 1 n,r,t,d,arc,need 33 15 17 34 34 36 BL False extension_min 1 best_gap,b,k,U,threshold (339, 15, 7, 525, 864)
+BOUND 2 2 n,r,t,d,arc,need 32 16 18 36 33 38 BL False extension_min 2 best_gap,b,k,U,threshold (407, 16, 7, 544, 951)
+BOUND 3 0 n,r,t,d,arc,need 26 22 24 48 27 50 BL False extension_min 8 best_gap,b,k,U,threshold (989, 22, 8, 616, 1605)
+BOUND 3 1 n,r,t,d,arc,need 25 23 25 50 26 52 BL False extension_min 9 best_gap,b,k,U,threshold (1151, 23, 9, 621, 1772)
+BOUND 3 2 n,r,t,d,arc,need 24 24 26 52 25 54 BL False extension_min 10 best_gap,b,k,U,threshold (1271, 24, 9, 624, 1895)
+CONIC (1, 2) (0, (0, 2)) pairs 28 empty inherited direction 20 survive 8 example ((3, 22), 1, 25, 123)
+CONIC (1, 2) (0, (1, 1)) pairs 64 empty inherited direction 48 survive 16 example ((1, 3), 2, 25, 134)
+CONIC (1, 2) (0, (2, 0)) pairs 28 empty inherited direction 8 survive 20 example ((1, 6), 1, 25, 145)
+CONIC (1, 2) (1, (0, 1)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (1, 2) (1, (1, 0)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (1, 2) (2, (0, 0)) pairs 561 empty inherited direction 561 survive 0 example None
+CONIC (1, 3) (0, (0, 2)) pairs 28 empty inherited direction 0 survive 28 example ((15, 20), 1, 25, 143)
+CONIC (1, 3) (0, (1, 1)) pairs 64 empty inherited direction 16 survive 48 example ((1, 15), 1, 25, 142)
+CONIC (1, 3) (0, (2, 0)) pairs 28 empty inherited direction 20 survive 8 example ((1, 12), 1, 25, 146)
+CONIC (1, 3) (1, (0, 1)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (1, 3) (1, (1, 0)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (1, 3) (2, (0, 0)) pairs 561 empty inherited direction 561 survive 0 example None
+CONIC (3, 4) (0, (0, 2)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (3, 4) (0, (1, 1)) pairs 64 empty inherited direction 32 survive 32 example ((2, 24), 1, 33, 126)
+CONIC (3, 4) (0, (2, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (3, 4) (1, (0, 1)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (3, 4) (1, (1, 0)) pairs 272 empty inherited direction 272 survive 0 example None
+CONIC (3, 4) (2, (0, 0)) pairs 561 empty inherited direction 561 survive 0 example None
+CONIC (1, 2, 3) (0, (0, 0, 2)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 3) (0, (0, 1, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 3) (0, (0, 2, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 3) (0, (1, 0, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 3) (0, (1, 1, 0)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 3) (0, (2, 0, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 3) (1, (0, 0, 1)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 3) (1, (0, 1, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 3) (1, (1, 0, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 3) (2, (0, 0, 0)) pairs 325 empty inherited direction 325 survive 0 example None
+CONIC (1, 3, 4) (0, (0, 0, 2)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 3, 4) (0, (0, 1, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 3, 4) (0, (0, 2, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 3, 4) (0, (1, 0, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 3, 4) (0, (1, 1, 0)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 3, 4) (0, (2, 0, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 3, 4) (1, (0, 0, 1)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 3, 4) (1, (0, 1, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 3, 4) (1, (1, 0, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 3, 4) (2, (0, 0, 0)) pairs 325 empty inherited direction 325 survive 0 example None
+CONIC (1, 2, 4) (0, (0, 0, 2)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 4) (0, (0, 1, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 4) (0, (0, 2, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 4) (0, (1, 0, 1)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 4) (0, (1, 1, 0)) pairs 64 empty inherited direction 64 survive 0 example None
+CONIC (1, 2, 4) (0, (2, 0, 0)) pairs 28 empty inherited direction 28 survive 0 example None
+CONIC (1, 2, 4) (1, (0, 0, 1)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 4) (1, (0, 1, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 4) (1, (1, 0, 0)) pairs 208 empty inherited direction 208 survive 0 example None
+CONIC (1, 2, 4) (2, (0, 0, 0)) pairs 325 empty inherited direction 325 survive 0 example None

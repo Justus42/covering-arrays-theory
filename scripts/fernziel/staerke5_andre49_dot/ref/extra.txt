@@ -1,0 +1,17 @@
+BOUND 2 0 n,r,t,d,arc,need 34 14 16 32 35 34 BL True extension_min 0 best_gap,b,k,U,threshold (277, 14, 7, 504, 781)
+BOUND 2 1 n,r,t,d,arc,need 33 15 17 34 34 36 BL False extension_min 1 best_gap,b,k,U,threshold (339, 15, 7, 525, 864)
+BOUND 2 2 n,r,t,d,arc,need 32 16 18 36 33 38 BL False extension_min 2 best_gap,b,k,U,threshold (407, 16, 7, 544, 951)
+BOUND 3 0 n,r,t,d,arc,need 26 22 24 48 27 50 BL False extension_min 8 best_gap,b,k,U,threshold (989, 22, 8, 616, 1605)
+BOUND 3 1 n,r,t,d,arc,need 25 23 25 50 26 52 BL False extension_min 9 best_gap,b,k,U,threshold (1151, 23, 9, 621, 1772)
+BOUND 3 2 n,r,t,d,arc,need 24 24 26 52 25 54 BL False extension_min 10 best_gap,b,k,U,threshold (1271, 24, 9, 624, 1895)
+Optimistic degree frontier (no extra tangent deletion charged):
+2 0 t_max 12 additional points at least 4 b,k 14 7
+2 1 t_max 12 additional points at least 5 b,k 15 7
+2 2 t_max 12 additional points at least 6 b,k 16 7
+3 0 t_max 13 additional points at least 11 b,k 22 8
+3 1 t_max 12 additional points at least 13 b,k 23 9
+3 2 t_max 12 additional points at least 14 b,k 24 9
+deletion probe 3 U 141 crossings omitted 33 budget 39
+deletion probe 7 U 301 crossings omitted 49 budget 63
+deletion probe 8 U 336 crossings omitted 48 budget 64
+deletion probe 14 U 504 crossings omitted 0 budget 28

@@ -5357,3 +5357,50 @@ Lieferung: [`LEMMA_Z_HUERDE1_ASTRA.md`](LEMMA_Z_HUERDE1_ASTRA.md), Kontrollen [`
   - Wenn das hält, ist Hürde 1 für die Normkurve bei kleinem Überschuss gelöst und die Kette E₄ ⇒ Satz S ⇒ R₄\* dort geschlossen. Offen bleiben δ ≥ 2 und allgemeine Spaltenmengen.
   - Nötig sind eine **Fremdgegenlese (Claude oder Google)**, Schwerpunkt Lemma T (§2) und §§5–7 (δ = 1), und eine kurze **Prüfung der beiden Zylinder-Preprints** (Wortlaut von Satz 1.1, Voraussetzungen, Status).
   - Kein Eintrag.
+
+## Nachtrag 346 – Dot: André- und subreguläre Ebenen der Ordnung 49 (Upload), 29.12.2026
+
+Lieferung: [`STAERKE5_ANDRE49_DOT.md`](STAERKE5_ANDRE49_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre49_dot/`](../../scripts/fernziel/staerke5_andre49_dot/) (Dots `SHA256SUMS`, geprüft; `verification.txt` von Dot). Kurzabnahme.
+
+- **Negativbefund (C):** Der reduzierte Hüllraumtest kann **keinen** der sechs André-Typen der Ordnung 49 ausschließen.
+  - Satz 39 liefert die Hülle nur bei K_eff = 2, h_I = 0.
+  - Selbst dort ist der Test schon nach der Dimension unmöglich: Die Zeilenzahl b·n ≤ 476 liegt unter den 528 freien Koeffizienten der Hülle vom Grad 32, und das gilt für jede Teilblockgröße und jeden Multiplikatorgrad.
+  - Eine Kappenaufzählung dafür ist also überflüssig. Die Schranke (B) ist als Vorfilter auch für größere s und K nützlich.
+- **Teilsatz (C):** Bei allen sechs André-Typen liegt weder der geerbte noch der gemeinsame ersetzte Dualbogen auf einem Kegelschnitt durch V∞. Beide müssen sogar um mindestens zwei sichtbare Offsets von jeder solchen Konik abweichen.
+  - Grundlage: 117 600 bzw. 1 593 600 markierte Fälle, vollständig und ohne Suchgrenze, mit einem zweiten, unabhängigen Programm.
+  - Index 2 ist stets André; der Beweis der Skizze aus Nachtrag 337 ist vervollständigt.
+- **Neues Werkzeug (C):** eine lineare Lochbilanz (L2) aus Segres skaliertem Tangentenlemma. Sie braucht keine Hülle, keine BL-Schwelle und keine Planarität: je geerbte Gerade nur zwei unbekannte Lochkoeffizienten. Positive Kontrollen an zwei regulären Bogenformen; ein Negativbeispiel in André {1,3} mit sechs dreierschnittfreien Geraden, die sich nicht ergänzen lassen.
+- **Reproduktion (Claude):** `JOBS=2 sh run.sh` in 452 s, alle neun Stufen „identisch“, „Referenzvergleich: OK“.
+- **Einordnung (Claude):**
+  - Die Hüllkurvenmethode ist für die übrigen Ebenen der Ordnung 49 erschöpft, und das ist jetzt bewiesen statt nur vermutet.
+  - (L2) ist der natürliche nächste Hebel: eine gestufte Suche über Baer-Kappen und geerbte Geraden mit linearer Konsistenzprüfung.
+  - Für eine Registerzeile fehlt eine Fremdgegenlese. Sie lohnt sich gebündelt, wenn (L2) als Suche getragen hat.
+  - Kein Eintrag.
+
+## Nachtrag 347 – Gegenlese Opus zu Astras Hürde 1 (Nachtrag 345), #857, 29.12.2026
+
+Lieferung: [`GEGENLESE_LEMMA_Z_HUERDE1_OPUS.md`](GEGENLESE_LEMMA_Z_HUERDE1_OPUS.md), Prüfskripte [`scripts/fernziel/gegenlese_lemma_z_huerde1_opus/`](../../scripts/fernziel/gegenlese_lemma_z_huerde1_opus/). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil: Satz H hält**, Belegart unter Literaturinput Z. Jeder Schritt in §§1–7 ist von Hand nachvollzogen, die kleinen Teilschritte (a)–(l) mit eigenem Code nachgerechnet.
+- **Literaturinput Z:** Beide Preprints im LaTeX-Quelltext gelesen, Satz 1.1 jeweils wörtlich passend: p prim, echte Menge S ⊆ F_p³, |S| = p², jede affine Ebene ≡ 0 mod p ⇒ p parallele Geraden. Astra prüft den Indikator jeweils korrekt.
+  - **Korrektur der Belegart:** Es sind zwei unbegutachtete Preprints vom 8./9. November 2026. Beide nennen KI aus der Astra-Familie, Sziklai zusätzlich Claude Opus 5.5.
+- **Korrektur der Geltung:** Lemma T gilt für jede Primzahl p ≥ 13; p ≡ 1 mod 3 wird nur über Satz A gebraucht.
+- **Nebenbefund zu Nachtrag 343 (F1, p = 11):** Die 12 sicheren Geraden der Ebene x₀ = 0 laufen nicht alle durch P∞; durch jeden Punkt gehen höchstens zwei. Die Zahl und Hürde 2 bleiben unberührt.
+- **Teil 2 (vermutet):**
+  - p ≡ 1 mod 3 ist vermutlich ganz entbehrlich.
+  - Über Thas' Satz (k-Bögen in PG(3,q) auf einer Normkurve) reicht Satz H vielleicht für alle p-Bögen ab etwa p > 81.
+  - Bei δ ≥ 2 trägt Lemma T wohl weiter; der Engpass ist das Vorzeichen.
+- **Reproduktion (Claude):** `bash run_all.sh` in 100 s, „OK: Ausgabe stimmt mit reference.txt überein“.
+- **Eintrag (Claude):** Nr. 435 (B unter Literaturinput Z).
+
+## Nachtrag 348 – Opus: Zwei-Blatt-Klasse, Randlöschung statt Blattlöschung, #855, 29.12.2026
+
+Lieferung: [`LEMMA_Z_ZWEIBLATT_SCHARF_OPUS.md`](LEMMA_Z_ZWEIBLATT_SCHARF_OPUS.md), Skripte [`scripts/fernziel/lemma_z_zweiblatt_scharf/`](../../scripts/fernziel/lemma_z_zweiblatt_scharf/). Kurzabnahme.
+
+- **Ergebnis (C):** τ ≤ C·c ist **nicht** erreicht; die beste unbedingte Schranke bleibt Satz 1 (Nr. 433).
+  - **Satz M:** eine Potentialform für τ und zwei exakte Zählungen mit den Außen-Außen-Paaren.
+  - **Satz R:** τ ≤ (14H_p + 10)c + L·τ(Γ). Der ganze Faktor √p sitzt im Übergangsgraphen Γ.
+  - Bedingte Schranken: Konstante unter (Kernrand) bzw. (Harnack), polylog unter (Breite_κ).
+- **Hürde:** die Vereinigung über die Richtungen. Zwei Grenzbeispiele zeigen, dass Faserinformation allein nicht weiterträgt (Simplex) und dass reines Kantenzählen um einen Faktor ≳ p/(4(t+1)) scheitert (Nullstellen-Schwelle, exakt bis p = 10007).
+- **Reproduktion (Claude):** `bash run_all.sh` in 62 s, „Ausgabe identisch mit referenz.txt“.
+- **Einordnung (Claude):** Ein sauber begründeter Negativbefund. Für Lemma Z selbst reicht die asymptotische Schranke aus Nr. 433. Die Konstante ist Kosmetik, solange (St\*) für allgemeine Schichten offen ist. Kein Eintrag (C).
