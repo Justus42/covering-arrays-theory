@@ -1,0 +1,60 @@
+=== zerfall.py
+(a) p=7 Spalte 0: 349 Formen (erwartet p^3+p-1=349); Rang 0/1/2/3: 1/342/0/6; Rang 3 proportional: True; Tangente k_b': True; k_0', k_b' unabhaengig: True
+(a) p=11 Spalte 0: 1341 Formen (erwartet p^3+p-1=1341); Rang 0/1/2/3: 1/1330/0/10; Rang 3 proportional: True; Tangente k_b': True; k_0', k_b' unabhaengig: True
+(a) p=13 Spalte 0: 2209 Formen (erwartet p^3+p-1=2209); Rang 0/1/2/3: 1/2196/0/12; Rang 3 proportional: True; Tangente k_b': True; k_0', k_b' unabhaengig: True
+(b) p=5 Lemma Q: 745 Formen mit Rang <= 1 auf allen U_ab^perp (erwartet p^4=625); Rangverteilung {0: 1, 1: 624, 3: 120}
+    p=5: Lemma Q falsch (Beweis braucht p >= 7: Kegelschnitt durch p-1 >= 5 Punkte)
+(b) p=7 Lemma Q: 2401 Formen mit Rang <= 1 auf allen U_ab^perp (erwartet p^4=2401); Rangverteilung {0: 1, 1: 2400}
+=== lemma_t2.py
+(a) Bilanz (5) gegen Budget p(Sigma m^2 - p), alle Formen in H_0
+    p | min(5) | B(d=1) | B(d=2,+4) | B(d=2,+6) | d_max
+     5 |      60 |     110 |     120 |     130 |   -1  - -
+     7 |     210 |     308 |     322 |     336 |   -1  - -
+    11 |    1122 |    1232 |    1254 |    1276 |   -1  - -
+    13 |    2106 |    2054 |    2080 |    2106 |    1  T1 T2*
+    17 |    6256 |    4658 |    4692 |    4726 |    9  T1 T2
+    19 |    8892 |    6536 |    6574 |    6612 |   10  T1 T2
+    23 |   19734 |   11684 |   11730 |   11776 |   18  T1 T2
+    29 |   52200 |   23606 |   23664 |   23722 |   30  T1 T2
+    31 |   68820 |   28892 |   28954 |   29016 |   35  T1 T2
+    37 |  137640 |   49358 |   49432 |   49506 |   48  T1 T2
+    41 |  207460 |   67322 |   67404 |   67486 |   57  T1 T2
+    43 |  253098 |   77744 |   77830 |   77916 |   63  T1 T2
+    47 |  361336 |  101708 |  101802 |  101896 |   73  T1 T2
+    53 |  578760 |  146174 |  146280 |  146386 |   89  T1 T2
+    59 |  873082 |  202016 |  202134 |  202252 |  106  T1 T2
+    61 | 1004304 |  223382 |  223504 |  223626 |  112  T1 T2
+(b) grobe Schranke mit d=floor(sqrt p), 37<=p<5000: Ausnahmen []
+    p=37: groesstes d mit grober Schranke = 13 (sqrt p = 6.1)
+    p=101: groesstes d mit grober Schranke = 147 (sqrt p = 10.0)
+    p=1009: groesstes d mit grober Schranke = 5571 (sqrt p = 31.8)
+    p=4999: groesstes d mit grober Schranke = 62274 (sqrt p = 70.7)
+(c) p=13 Ausnahmefall (i): min_C Sum_[u] F(C N_0(u)) = 26104, Budget p^2(Sigma mu^2 - 1) = 29068: kein Widerspruch
+    dieselbe Summe gegen Budget bei z1=z2 (Sigma mu^2 = p^2+6): 29406: kein Widerspruch (nur |A|=1)
+=== schichten.py
+p=13 T_inf        : |W|=171, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 78 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 2028, Sigma m^2 - p^2 je Spalte in [0]
+p=13 imag. Sehne  : |W|=171, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 78 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 2028, Sigma m^2 - p^2 je Spalte in [0]
+p=13 imag. Achse  : |W|=171, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 78 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 2028, Sigma m^2 - p^2 je Spalte in [0]
+p=17 T_inf        : |W|=291, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 136 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 4624, Sigma m^2 - p^2 je Spalte in [0]
+p=17 imag. Sehne  : |W|=291, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 136 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 4624, Sigma m^2 - p^2 je Spalte in [0]
+p=17 reelle Achse : |W|=291, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 136 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 4624, Sigma m^2 - p^2 je Spalte in [0]
+p=19 T_inf        : |W|=363, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 171 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 6498, Sigma m^2 - p^2 je Spalte in [0]
+p=19 imag. Sehne  : |W|=363, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 171 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 6498, Sigma m^2 - p^2 je Spalte in [0]
+p=19 imag. Achse  : |W|=363, (B),(G) ok, Ueberschuss = Bilder von q1,q2 in allen 171 U_ab, Momente bis p-2 ok, zulaessige Zusatzpunkte 6498, Sigma m^2 - p^2 je Spalte in [0]
+=== zaehlungen.py
+(a) p=13: freie Formen 81 = 3+p(p-1)/2; phi = 2+kappa auf allen Nicht-Spaltengeraden: True; Verteilung phi: {2: 2, 6: 60, 7: 102, 8: 7}
+(a) p=17: freie Formen 139 = 3+p(p-1)/2; phi = 2+kappa auf allen Nicht-Spaltengeraden: True; Verteilung phi: {2: 2, 8: 112, 9: 168, 10: 9}
+(a) p=19: freie Formen 174 = 3+p(p-1)/2; phi = 2+kappa auf allen Nicht-Spaltengeraden: True; Verteilung phi: {2: 2, 9: 144, 10: 207, 11: 10}
+(b) p=7: wurzelfreie Formen 134 (Formel 134); minus eine Ebene (57) = 77 > (p^2+3p)/2 = 35.0: True
+(b) p=11: wurzelfreie Formen 496 (Formel 496); minus eine Ebene (133) = 363 > (p^2+3p)/2 = 77.0: True
+(b) p=13: wurzelfreie Formen 807 (Formel 807); minus eine Ebene (183) = 624 > (p^2+3p)/2 = 104.0: True
+(c) 3<=p<1000: Zaehlung 4D Ausnahmen [], Zaehlung 3D Ausnahmen [], wurzelfreies Budget (p>=7) Ausnahmen []
+(d) p=5: F(u) = Phi(u) - lambda(u) an allen 625 Formen: gilt (F != 0 an 456 Formen)
+(d) p=7: F(u) = Phi(u) - lambda(u) an allen 2401 Formen: gilt (F != 0 an 2052 Formen)
+=== gewichts_z.py
+p=3 Typ allgemein negative Punkte 1: |S|=10, alle affinen Ebenen = 0 mod p: Gegenbeispiel bestaetigt
+p=3 Typ allgemein negative Punkte 2: |S|=11, alle affinen Ebenen = 0 mod p: Gegenbeispiel bestaetigt
+p=5 Typ allgemein negative Punkte 1: |S|=26, alle affinen Ebenen = 0 mod p: Gegenbeispiel bestaetigt
+p=5 Typ allgemein negative Punkte 2: |S|=27, alle affinen Ebenen = 0 mod p: Gegenbeispiel bestaetigt
+p=3 Typ graph     negative Punkte 1: |S|=10, alle affinen Ebenen = 0 mod p, jede e3-Gerade Masse 1: Gegenbeispiel bestaetigt
+p=5 Typ graph     negative Punkte 1: |S|=26, alle affinen Ebenen = 0 mod p, jede e3-Gerade Masse 1: Gegenbeispiel bestaetigt
