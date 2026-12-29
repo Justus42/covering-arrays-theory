@@ -5509,3 +5509,63 @@ Lieferung: [`GEGENLESE_LEMMA_Z_TRANSPORT_OPUS.md`](GEGENLESE_LEMMA_Z_TRANSPORT_O
 - **Eine sachliche Korrektur:** **Dots Satz T** hält als Implikation, liefert aber **keinen neuen Bereich von (St\*)**. Seine Klasse ist bis auf Konstanten genau „O(c)-nah an einem affinen MDS-Blatt“; er ist ein Starrheitssatz. Das Korollar über polynomiale Graphträger ist im Fenster für großes p leer, außer alle Träger sind Geraden (P4).
 - **Reproduktion (Claude):** `bash run_all.sh` in 43 s, „OK: Ausgabe gleich referenz.txt“.
 - **Eintrag (Claude):** Nr. 436 (Astra: Satz V, A, R) und Nr. 437 (Dot: Satz G, S, B, mit der Einordnung von Satz T), beide B. Damit entfällt in Satz V die Voraussetzung gemeinsamer Symbolnamen. Offen bleibt die eigentliche Kernfrage: die lokalen affinen Blätter überhaupt zu finden (Dot §11, additive Kopplung).
+
+## Nachtrag 357 – Astra: blockierende Schichten mit großem gemischtem Testfehler bei Länge p (Fermat-Bau), #867, 29.12.2026
+
+Lieferung: [`LEMMA_Z_KOPPLUNG_ASTRA.md`](LEMMA_Z_KOPPLUNG_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_kopplung_astra/`. Moonshot-Auftrag (Option c). Kurzabnahme.
+
+- **Bau (C):** n = p − 1 eine Primzahlpotenz, Alphabet F_n ∪ {∗}, Achsen F_n ∪ {∞}, Spaltenbeiträge v_i(t) = (t, it), v_i(∗) = (0,1), v_∞(t) = (0,t), v_∞(∗) = (1,0); T = alle Wörter mit Σ v_i(x_i) = 0.
+  - T ist blockierend und hat Mindestabstand 2.
+  - |T|/Q = (p/n)² + O(1/Q), also pc/Q = 2 + O(1/p), im Fenster für jedes feste K > 2.
+  - **M/(pc) ≥ (1 − e⁻²)/4 − o(1) ≈ 0,216**, über eine explizite fixpunktfreie Involution im Abstand 2.
+- **Additive Kopplung (C):** Für n eine Zweierpotenz scheitert der gemischte Rechteckstest für jeden aus T gewählten Graphen, jede Ausgabewahl und jede Benennung in Z/p mit Wahrscheinlichkeit ≥ 1/2 − O(1/p), der Vier-Werte-Test mit ≥ 1/8 − O(1/p).
+- **Teilantwort zu Dots Vermutung (C):** Unter einem gemeinsamen abelschen Gruppenmodell erzwingen die Projektionen Gruppenordnung p oder p − 1; im zweiten Fall elementar abelsch von Zweierpotenzordnung, genau wie im Bau.
+- **Reichweite:**
+  - Für Primzahlen greift der Bau genau bei Fermat-Primzahlen (17, 257, 65537). (St\*) über Primzahlen ist damit nicht asymptotisch widerlegt. Umgekehrt würde ein Beweis von M = o(pc) für alle großen Primzahlen mit festem K > 2 die Endlichkeit der Fermat-Primzahlen beweisen.
+  - Für allgemeine Alphabetgrößen p = 2^h + 1 scheitert die **punktweise** Schichtenforderung von Route A unbedingt.
+  - Nicht widerlegt sind die gemittelte Route A, das engere Fenster K ≤ 2 und Lemma Z selbst; offen ist auch, ob solche Schichten in einem Gesamtarray gemeinsam auftreten.
+- **Reproduktion (Claude):** `bash run_all.sh` in 0,2 s, Ausgabe gleich `reference.txt` (p = 5, 17; Schranken für 17, 257, 65537).
+- **Einordnung (Claude):**
+  - Das ist der wichtigste Lemma-Z-Befund seit Route A. Der bisherige Satz „große M/c brauchen einen Teilkörper“ (Nr. 418) ist für Primzahlen falsch, sobald p − 1 eine Zweierpotenz ist.
+  - Die punktweise Fassung von (St\*) ist im Fenster K > 2 als Beweisziel unerreichbar, solange die Fermat-Frage offen ist.
+  - Für die Strategie heißt das: Route A gemittelt fassen, das Fenster auf K ≤ 2 einschränken (falls Lemma Z das erlaubt) oder die Einbettung ins Gesamtarray nutzen.
+  - **Fremdgegenlese dringend.** Kein Eintrag bis dahin.
+
+## Nachtrag 358 – Dot: Methodentransfer aus constantterm/gln (Upload), 29.12.2026
+
+Lieferung: [`GLN_METHODENTRANSFER_DOT.md`](GLN_METHODENTRANSFER_DOT.md) und Skripte unter `scripts/fernziel/gln_methodentransfer_dot/` (Dots `SHA256SUMS`, geprüft). Werkzeugprüfung für mehrere Projekte (N2M, CA, SIRS); hier archiviert wegen des CA-Teils.
+
+- **CA-relevant (§4, §5):**
+  - **Duales Zertifikat (DS) für die Lochbilanz L2:** Eine lineare Inkonsistenz hat eine kurze, direkt prüfbare Urkunde über lokale Momente und Lagrange-Interpolation; jeder nichtisolierte Knoten braucht mindestens d + 1 Stresskanten.
+  - Am bekannten André-{1,2}-Negativzeugen nachgerechnet: kürzester Zeuge 12 von 15 Kanten. Keine neue Ausschlussklasse.
+  - Kleine Lean-Bausteine: projektive Jetmatrix, Charakterorthogonalität und Parseval über F_q^d (nur `import Mathlib`).
+- **N2M-Teil (§§2–3):** Büschelpreis (FQ), Rang-zwei-Struktursatz (R2, Literatur: de Seguins Pazzis), Matroid-Schnitt-Auswahltest. Gehört in das N2M-Projekt.
+- **SIRS:** kein Fund.
+- **Reproduktion (Claude):** `sh run.sh` in wenigen Sekunden, „All 3 reference outputs identical.“
+- **Einordnung (Claude):** Werkzeug, kein Ergebnis; kein Eintrag. Das DS-Zertifikat passt zu Astras Satz 2 (Nachtrag 355) als formal prüfbare Urkunde.
+
+## Nachtrag 359 – Gegenlese Helium zu Astras Rang 7 (Nachtrag 331) und (Z₂) (Nachtrag 355), #869, 30.12.2026
+
+Lieferung: [`GEGENLESE_RANG7_Z2_HELIUM.md`](GEGENLESE_RANG7_Z2_HELIUM.md), Prüfskripte unter `scripts/fernziel/gegenlese_rang7_z2_helium/` (eigener Code). Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Teil A, obere MDS-Kante p = 11, Rang 7:**
+  - Aussage (a) und Satz (H) halten; zwei Präzisierungen in (H) (Diagonale u = v; keine Lücke).
+  - Alle 50 × 16 226 Inzidenzen sind unabhängig nachgerechnet.
+  - Teil (b): Geometrie und Zählung 11 159 091 stimmen; eine Stichprobe von 31 500 Räumen ergibt 0 offene. Präzisiert wird, dass „ohne O“ eine Überlappung mit dem ungeraden Fall hat. Rang 7 bleibt offen.
+- **Teil B, (Z₂):** Satz 1 (beide Bereiche) und Satz 2 halten; „sechs Richtungen reichen“ in André {1,2} ist unabhängig nachgerechnet, mit identischen Kennzahlen.
+- **Reproduktion (Claude):** `NPROC=2 bash run_all.sh` in 178 s; die Ausgabe ist identisch mit `output.txt`.
+- **Eintrag (Claude):** Nr. 438 (Rang 7: (a) und (H)) und Nr. 439 ((Z₂): Satz 1 und 2), beide B.
+
+## Nachtrag 360 – Astra: Entropie verkleinert das Schichtfenster auf Q/q², Ausschluss additiver Modelle, #870, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ENTROPIE_ASTRA.md`](LEMMA_Z_ENTROPIE_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_entropie_astra/`. Eigenständige Fortsetzung nach dem Fermat-Bau (Nachtrag 357). Kurzabnahme.
+
+- **Satz E (C):** Existiert ein geradeneinfaches Fensterarray S (d = |S| − B ≤ CQ), so erfüllen für fast jedes Ankerpaar fast alle Schichten **gleichzeitig** c_T = (1+o(1))d/q², M(T) ≥ (1−o(1))Q/q und P₂(T) ≥ (1/2−o(1))qQ. Das obere Schichtfenster sinkt damit um den Faktor q auf etwa Q/q², und die Aussage überträgt sich auf r = o(q/log q) fixierte Achsen.
+- **Satz G (C):** Eine geradeneinfache blockierende Schicht aus einer einzigen additiven Gleichung über einer beliebigen endlichen abelschen Gruppe hat für q ≥ 1000 entweder c_T = 0 oder c_T > Q/(10q). Der Fermat-Bau (c ≈ 2Q/q) liegt also außerhalb des neuen Fensters.
+- **Satz U (C):** Eine typische Schicht wie in (E) braucht mindestens Ω_C(q^{1/4}) Modelle mit großen Summenmengen, für die Familie aus #867 sogar Ω_C(q) Kopien, auch bei o(Q/q²) Ausnahmen.
+- **Urteil Astra:** Das breite Fenster bis KQ/q als Beweisziel aufgeben. Lemma Z bleibt ein geeignetes Ziel; offen ist der Ausschluss einer allgemeinen blockierenden Schicht mit allen drei Eigenschaften (E).
+- **Reproduktion (Claude):** `bash run_all.sh` in 0,5 s, Ausgabe gleich `reference.txt` (q = 3, 4, 5).
+- **Einordnung (Claude):**
+  - Das ist die Antwort auf den Fermat-Bau. Route A wird nicht aufgegeben, sondern **neu zugeschnitten**: kleineres Fenster (c ≈ Q/q²), dafür als zusätzliche Information sehr viele Abstand-2-Paare und ein großes Matching zugleich.
+  - Die Strategiefrage aus dem Gegenleseauftrag zu Nachtrag 357 ist damit teilweise vorbeantwortet. Die Gegenlese sollte Satz E, G und U mitprüfen.
+  - Kein Eintrag.

@@ -1,0 +1,3 @@
+500 brute matroid counterchecks OK
+separate rank+capacity false positive 3 2 0 2
+CQ8 models max common rank [(('new', 1, 5, 5), 24), (('old', 1, 2, 2), 6), (('old', 1, 4, 4), 48), (('old', 2, 4, 4), 5), (('zero', 0, 2, 2), 27), (('zero', 0, 3, 3), 121), (('zero', 0, 4, 4), 11)]

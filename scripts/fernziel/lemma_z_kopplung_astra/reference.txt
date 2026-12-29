@@ -1,0 +1,7 @@
+p=5 rows 196 faces [(1, 623), (2, 544), (3, 83)] matching 68
+p=5 channel 3, rectangle failures /3125, names [(1260, 120)]
+p=17 syndrome counts [(1, 30464), (2, 4216), (3, 136)] rows 3231407272993502986 matching 1315399484998561808
+p  pc/Q  M/(pc) lower  rectangle lower  (floor in millionths)
+17 2191406 152995 261491
+257 2011734 211740 489716
+65537 2000045 216148 499961

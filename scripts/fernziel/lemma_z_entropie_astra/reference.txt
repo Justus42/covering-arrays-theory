@@ -1,0 +1,3 @@
+q 3 rows 57 d 30 matching 28 P2 402 marginals 30
+q 4 rows 691 d 435 matching 345 P2 11400 marginals 90
+one-star q=5 rows 196 P2 793 energy deficit 180

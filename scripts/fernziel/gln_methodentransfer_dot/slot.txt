@@ -1,0 +1,308 @@
+PASS ('new', 1, 4, 0, 4, 1, (257, 1171), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (386, 1239), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (808, 3287), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (2851, 3155), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (2337, 3185), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (296, 3317), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (898, 1269), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (771, 1201), 0, 1, 4, 2, 12, 23) cap 7 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (691, 1476), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (691, 1476), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (816, 1409), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (1848, 257), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (2866, 1285), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (2609, 3398), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (771, 1304), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (1923, 272), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (2851, 1360), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (840, 273), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (840, 273), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (898, 1365), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (808, 1365), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 4, 1, (771, 1426), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (2579, 3428), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('new', 1, 4, 0, 2, 4, (816, 1441), 0, 1, 4, 2, 12, 23) cap 6 rankI 34 rankSI 34
+PASS ('old', 1, 2, 0, 2, 1, (4, 1), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 0, 2, 1, (5, 1), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 0, 2, 1, (12, 3), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 1, 2, 1, (12, 3), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 0, 2, 1, (15, 3), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 1, 2, 1, (15, 3), -1, -1, -1, -1, -1, -1) cap 12 rankI 36 rankSI 37
+PASS ('old', 1, 2, 0, 4, 4, (48, 17), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (48, 20), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (48, 21), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (51, 16), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (51, 20), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 1, (51, 21), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (51, 21), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (60, 16), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (60, 17), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 2, 4, (60, 21), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (60, 21), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (63, 16), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 1, (63, 17), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (63, 17), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 2, 4, (63, 20), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 2, 0, 4, 4, (63, 20), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (320, 65), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (320, 72), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (320, 73), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (325, 64), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (325, 72), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 1, (325, 73), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (325, 73), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (360, 64), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (360, 65), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 2, 4, (360, 73), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (360, 73), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (365, 64), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 1, (365, 65), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (365, 65), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 2, 4, (365, 72), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (365, 72), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (448, 195), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (448, 216), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (448, 219), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (455, 192), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (455, 216), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 1, (455, 219), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (455, 219), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (504, 192), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (504, 195), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 2, 4, (504, 219), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (504, 219), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (511, 192), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 1, (511, 195), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (511, 195), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 2, 4, (511, 216), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 1, 3, 0, 4, 4, (511, 216), -1, -1, -1, -1, -1, -1) cap 8 rankI 35 rankSI 35
+PASS ('old', 2, 2, 0, 2, 1, (21, 12, 3), -1, -1, -1, -1, -1, -1) cap 9 rankI 31 rankSI 32
+PASS ('old', 2, 2, 0, 2, 1, (63, 4, 1), -1, -1, -1, -1, -1, -1) cap 9 rankI 31 rankSI 32
+PASS ('old', 2, 3, 0, 2, 1, (365, 8, 1), -1, -1, -1, -1, -1, -1) cap 6 rankI 31 rankSI 32
+PASS ('old', 2, 3, 0, 2, 1, (511, 24, 3), -1, -1, -1, -1, -1, -1) cap 6 rankI 31 rankSI 32
+PASS ('old', 2, 3, 1, 2, 1, (511, 24, 3), -1, -1, -1, -1, -1, -1) cap 5 rankI 31 rankSI 32
+PASS ('zero', 0, 4, 0, 2, 4, (2113,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2113,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 2, 4, (2115,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2115,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (2068,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2068,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2129,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (267,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (267,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (2100,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2100,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (281,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (281,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 4, (2163,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 4, 4, (16,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (388,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 2, 4, (388,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (388,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 4, 1, (17,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (17,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (2369,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 2, 4, (2369,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (98,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (98,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (99,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 2, 4, (20,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (20,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (2324,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (2324,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 2, 1, (21,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 2, 4, (21,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 1, (21,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (21,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 3, 0, 2, 1, (330,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (330,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (84,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (84,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (337,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (337,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (114,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (339,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (92,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (346,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (161,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (163,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (140,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (169,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (169,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (169,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (394,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (394,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (395,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (395,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (395,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (401,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (401,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (403,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (403,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (156,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (409,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (409,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (409,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (410,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (410,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (187,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (187,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 4, (187,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 4, 4, (48,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (900,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 2, 4, (900,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (900,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (225,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (226,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (226,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 4, 1, (51,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (51,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (2883,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 2, 4, (2883,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (204,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (458,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (212,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (212,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (465,), -1, -1, -1, 0, 18, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (242,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (467,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 4, (467,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 2, 4, (60,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (60,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 4, 0, 2, 1, (2868,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 0, 4, 1, (2868,), -1, -1, -1, 0, 18, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 2, 1, (474,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 0, 4, 1, (474,), -1, -1, -1, 0, 18, 26) cap 10 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 0, 2, 1, (63,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 2, 4, (63,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 1, (63,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 0, 4, 4, (63,), -1, -1, -1, 2, 12, 27) cap 12 rankI 40 rankSI 40
+PASS ('zero', 0, 3, 1, 4, 4, (266,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (98,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (98,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (99,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (99,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (330,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (330,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (331,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (331,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 2, 4, (26,), -1, -1, -1, 3, 14, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 2, 4, (114,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 2, 4, (27,), -1, -1, -1, 3, 14, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 2, 4, (339,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (346,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (123,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (140,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (140,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 4, 1, (37,), -1, -1, -1, 3, 14, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 4, 1, (169,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (394,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (394,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (395,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (156,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (156,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 4, 1, (45,), -1, -1, -1, 3, 14, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 4, 1, (409,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (410,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 4, (410,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (187,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 4, 4, (48,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 3, 1, 2, 4, (228,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 4, 1, (228,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 4, 1, 2, 1, (900,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 1, 2, 4, (900,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 1, 4, 1, (900,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (225,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (225,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 4, 1, (51,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 1, 4, 4, (51,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 3, 1, 2, 1, (483,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 2, 4, (483,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 4, 1, 2, 1, (2883,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 1, 2, 4, (2883,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (233,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (212,), -1, -1, -1, 0, 16, 26) cap 6 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (212,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 2, 1, (57,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 2, 1, (465,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (242,), -1, -1, -1, 0, 16, 26) cap 5 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (467,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 4, (467,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 2, 4, (60,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 1, 4, 4, (60,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 3, 1, 2, 1, (476,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 3, 1, 4, 1, (476,), -1, -1, -1, 3, 16, 26) cap 7 rankI 38 rankSI 38
+PASS ('zero', 0, 4, 1, 2, 1, (2868,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 4, 1, 4, 1, (2868,), -1, -1, -1, 0, 16, 26) cap 7 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 2, 1, (473,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 3, 1, 4, 1, (473,), -1, -1, -1, 0, 16, 26) cap 8 rankI 39 rankSI 39
+PASS ('zero', 0, 2, 1, 2, 1, (63,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 1, 2, 4, (63,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 1, 4, 1, (63,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+PASS ('zero', 0, 2, 1, 4, 4, (63,), -1, -1, -1, 2, 9, 27) cap 9 rankI 40 rankSI 40
+('new', 1, 'capacity') 2311
+('new', 1, 'cross span') 144
+('new', 1, 'lost keys', 3) 4
+('new', 1, 'lost keys', 4) 12
+('new', 1, 'lost keys', 5) 40
+('new', 1, 'lost keys', 6) 116
+('new', 1, 'lost keys', 7) 142
+('new', 1, 'lost keys', 8) 144
+('new', 1, 'lost keys', 9) 96
+('new', 1, 'lost keys', 10) 101
+('new', 1, 'lost keys', 11) 96
+('new', 1, 'lost keys', 12) 272
+('new', 1, 'lost keys', 13) 450
+('new', 1, 'lost keys', 14) 382
+('new', 1, 'lost keys', 15) 418
+('new', 1, 'lost keys', 16) 190
+('new', 1, 'lost keys', 17) 16
+('new', 1, 'pass') 24
+('new', 1, 'pass shape', 23, 6, 5, 34, 4) 16
+('new', 1, 'pass shape', 23, 7, 5, 34, 4) 8
+('new', 1, 'total') 2479
+('new', 2, 'capacity') 14
+('new', 2, 'cross span') 6
+('new', 2, 'lost keys', 6) 8
+('new', 2, 'lost keys', 7) 6
+('new', 2, 'lost keys', 8) 2
+('new', 2, 'lost keys', 9) 2
+('new', 2, 'lost keys', 10) 2
+('new', 2, 'total') 20
+('old', 1, 'lost keys', 0) 54
+('old', 1, 'pass') 54
+('old', 1, 'pass shape', 24, 8, 4, 35, -1) 48
+('old', 1, 'pass shape', 25, 12, 2, 36, -1) 6
+('old', 1, 'total') 54
+('old', 2, 'lost keys', 0) 5
+('old', 2, 'pass') 5
+('old', 2, 'pass shape', 22, 5, 4, 31, -1) 1
+('old', 2, 'pass shape', 22, 6, 4, 31, -1) 2
+('old', 2, 'pass shape', 22, 9, 4, 31, -1) 2
+('old', 2, 'total') 5
+('zero', 0, 'capacity') 217
+('zero', 0, 'cross span') 172
+('zero', 0, 'lost keys', 0) 27
+('zero', 0, 'lost keys', 5) 6
+('zero', 0, 'lost keys', 6) 6
+('zero', 0, 'lost keys', 7) 4
+('zero', 0, 'lost keys', 8) 73
+('zero', 0, 'lost keys', 9) 18
+('zero', 0, 'lost keys', 10) 122
+('zero', 0, 'lost keys', 11) 29
+('zero', 0, 'lost keys', 12) 141
+('zero', 0, 'lost keys', 13) 28
+('zero', 0, 'lost keys', 14) 76
+('zero', 0, 'lost keys', 15) 4
+('zero', 0, 'lost keys', 16) 14
+('zero', 0, 'pass') 159
+('zero', 0, 'pass shape', 26, 5, 3, 39, -1) 7
+('zero', 0, 'pass shape', 26, 6, 3, 39, -1) 26
+('zero', 0, 'pass shape', 26, 7, 3, 39, -1) 11
+('zero', 0, 'pass shape', 26, 7, 4, 38, -1) 11
+('zero', 0, 'pass shape', 26, 8, 3, 39, -1) 53
+('zero', 0, 'pass shape', 26, 10, 3, 39, -1) 24
+('zero', 0, 'pass shape', 27, 9, 2, 40, -1) 9
+('zero', 0, 'pass shape', 27, 12, 2, 40, -1) 18
+('zero', 0, 'total') 548
+witnesses {('new', 1, 'cross span'): ('new', 1, 4, 0, 4, 4, (768, 1153), 0, 1, 4, 2, 12, 23), ('new', 2, 'cross span'): ('new', 2, 4, 0, 2, 1, (840, 16, 1), 1, 1, 4, 3, 12, 21), ('zero', 0, 'cross span'): ('zero', 0, 3, 0, 2, 4, (265,), -1, -1, -1, 3, 18, 26)}
