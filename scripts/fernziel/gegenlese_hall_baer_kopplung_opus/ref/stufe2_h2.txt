@@ -1,0 +1,8 @@
+255 10 01 01 05 03 01 ueberlebt [('beispiel', [((7, 8), 27, 2037), ((7, 9), 27, 2037)]), ('kern', 36), ('ueberlebende', 861)]
+255 10 01 03 01 60 50 ausgeschlossen [('beispiel', []), ('codim<0', 861), ('kern', 7), ('ueberlebende', 0)]
+255 10 01 10 63 41 51 ausgeschlossen [('beispiel', []), ('codim<0', 861), ('kern', 6), ('ueberlebende', 0)]
+255 10 01 12 05 45 61 gemeinsame_geraden_stufe1 [('geraden', 9), ('kern', 10), ('schranke', 7)]
+255 10 01 22 33 66 22 gemeinsame_geraden_stufe1 [('geraden', 9), ('kern', 10), ('schranke', 7)]
+255 10 01 10 46 36 05 ausgeschlossen [('beispiel', []), ('codim<0', 861), ('kern', 6), ('ueberlebende', 0)]
+255 10 01 10 25 55 04 ausgeschlossen [('beispiel', []), ('codim<0', 861), ('kern', 6), ('ueberlebende', 0)]
+255 10 01 01 05 03 65 gemeinsame_geraden_stufe1 [('geraden', 9), ('kern', 10), ('schranke', 7)]

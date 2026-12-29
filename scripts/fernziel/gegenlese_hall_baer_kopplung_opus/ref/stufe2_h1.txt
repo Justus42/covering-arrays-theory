@@ -1,0 +1,8 @@
+127 10 01 01 05 03 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 63), ('ueberlebende', 0)]
+127 10 01 02 01 05 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 29), ('ueberlebende', 0)]
+127 10 01 10 20 20 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 63), ('ueberlebende', 0)]
+127 10 01 24 15 25 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 63), ('ueberlebende', 0)]
+127 10 01 41 46 16 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 63), ('ueberlebende', 0)]
+127 10 01 43 66 63 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 29), ('ueberlebende', 0)]
+127 10 01 55 25 51 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 29), ('ueberlebende', 0)]
+127 10 01 60 30 10 ausgeschlossen [('beispiel', []), ('bilanz', 42), ('kern', 10), ('max_obere', 29), ('ueberlebende', 0)]

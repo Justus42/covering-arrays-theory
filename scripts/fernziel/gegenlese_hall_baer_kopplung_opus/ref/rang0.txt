@@ -1,0 +1,3 @@
+h=0 roh 79800 kappen 51940
+h=0 bahnen 3338 bahnsumme 51940
+h=0 D=21 C=237 schwelle=229 vertreter=3338 rest=0

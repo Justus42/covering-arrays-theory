@@ -5217,3 +5217,67 @@ Lieferung: [`STAERKE5_HALL_BAER_KOPPLUNG_DOT.md`](STAERKE5_HALL_BAER_KOPPLUNG_DO
   - Das ist das bisher stärkste MDS-Ergebnis seit OV₅.
   - **Eine gründliche Fremdgegenlese (Claude oder Google) ist zwingend**, vor allem für §2.2, §4, §8.2/8.3 und §9.1/9.3.
   - Kein Eintrag.
+
+## Nachtrag 336 – Gegenlese Opus zu Nachtrag 335 (Dot, Hall-Baer-Kopplung), #845, 29.12.2026
+
+Lieferung: [`GEGENLESE_HALL_BAER_KOPPLUNG_OPUS.md`](GEGENLESE_HALL_BAER_KOPPLUNG_OPUS.md), Prüfer [`scripts/fernziel/gegenlese_hall_baer_kopplung_opus/`](../../scripts/fernziel/gegenlese_hall_baer_kopplung_opus/). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil: Der Ausschluss hält.** Keine Aussage kippt. Vier Korrekturen (K1–K4) und drei Präzisierungen (P1–P3) ändern kein Ergebnis.
+  - K1: „keine drei kopunktal“ ohne Additivität über den Mindestabstand begründen (c und z stimmen an fünf Stellen überein), nicht über c − z.
+  - K2: *Planar arcs* in der korrigierten Fassung arXiv:1705.10940v4 zitieren; Satz 2 ist dort unverändert.
+  - K3: Registerfassung „jede ungerade Primzahlpotenz s ≥ 7, s ≠ 9; für s = 9 nur dd“ (s = 5 nach Nr. 401).
+  - K4: Duale Fassung ausdrücklich: **Die duale Hall-Ebene der Ordnung s² hat keinen q-Bogen und damit kein Oval durch den Translationspunkt.**
+- **Literatur im Original geprüft:** Ball–Lavrauw arXiv:1908.10772v2 Satz 39 und *Planar arcs* v4 Satz 2, Wortlaut und Voraussetzungen passen. Für s ≥ 17 werden nur Lemma 2a, Satz 39, Segres Ovalsatz und Zählung gebraucht; die Kegelschnittschranke nur für s = 7, 9, 11, 13.
+- **s = 7 unabhängig nachgerechnet** (eigene F₄₉-Arithmetik): Kappenzahl, Bahnen, Stufe 1 auf allen Vertretern, Restmengen identisch mit Dot (h = 1: 8, h = 2: 419), Stufe 2 für h = 1 vollständig, für h = 2 an 8 Resten; Kurvenidentität (C) für s = 7, 11, 13.
+- **Reproduktion (Claude):** `NPROC=2 sh run_all.sh` lief in 875 s, „Referenzvergleich: OK (10 Dateien)“, beide Restmengen identisch.
+- **Einordnung (Claude):**
+  - Damit ist Dots Hall-Ausschluss Belegart B. Der Hall-Strang des Stärke-5-Programms ist für alle ungeraden Primzahlen p ≥ 7 geschlossen; Nr. 416, 427, 428 sind für die Frage „Dreierschnitt Hall?“ nicht mehr nötig. Offen bleiben die nicht-Hall-Ebenen der Ordnung 49 und s = 9 dh/hh.
+  - **Registerzeile zurückgestellt:** Die vorläufige Literaturwache (Gemini Deep Research, Schwerpunkt: bekanntes Oval durch den Translationspunkt einer dualen Hall-Ebene) läuft. Eintrag als Nr. 432 mit ihrem Ergebnis.
+
+## Nachtrag 337 – Opus: Baer-Kosetten-/Hüllkurvenmethode für André- und subreguläre Ebenen, #846, 29.12.2026
+
+Lieferung: [`STAERKE5_ANDRE_BAER_OPUS.md`](STAERKE5_ANDRE_BAER_OPUS.md), Skripte [`scripts/fernziel/staerke5_andre_baer/`](../../scripts/fernziel/staerke5_andre_baer/). Kurzabnahme.
+
+- **Ergebnis (C):** Kein allgemeiner Satz für André-Ebenen mit K ≥ 2 ersetzten Reguli. Die Methode bricht an genau einer Stelle, der **Planarität der Baer-Kappe**: Ab K ≥ 2 erzwingt keine Dreierebene einen freien Punkt, und die verdrehte Kubik (s+1 Kosetten, keine vier koplanar) besteht alle übertragenen Bedingungen.
+- **Teilsätze (C, mit Vermerk M für übernommene Schritte Dots):**
+  - Bogenform in subregulären Ebenen (Zählung n, r, t, Fernform der Hülle) und André-Dualform;
+  - Lemma V: eine ganz sichtbare ersetzte Familie hat keine ebene Kappe;
+  - **Satz PB:** Für K ≤ (s−4)/5 hat keine Familie s−1 koplanare Kosetten (K = 2 ab s ≥ 13, K = 3 ab 17, K = 4 ab 23);
+  - Satz FF (Freiheitsfenster) und Teilsatz T: jede Familienkappe hat höchstens s−2 Punkte je Ebene.
+- **Gegenproben:** q = 25, 27 mit eigenem Programm: 0 Bögen der Form in Hall, André {1,2}, {1,4}, einer subregulären Nicht-André-Ebene und André 27; Positivkontrollen PG(2,25) 48, PG(2,27) 52, wie bei Fable. Bei p = 7 erfasst die Methode nur Hall.
+- **Reproduktion (Claude):** `JOBS=2 bash run_all.sh` lief in 1196 s mit „Referenzvergleich: OK“ (alle Strukturprüfungen, Schwellen, Kubik, Typen und die unabhängige Bogensuche).
+- **Einordnung (Claude):** Mit Nachtrag 336 ist die Grundlage (Dots Schritte, Vermerk M) jetzt B. Der genaue Bruchpunkt ist benannt: nichtplanare Kappen wie die verdrehte Kubik. Kein Eintrag (C).
+
+## Nachtrag 338 – Opus: Lemma Z, (St*) bei Korang 4, #847, 29.12.2026
+
+Lieferung: [`LEMMA_Z_KORANG4_OPUS.md`](LEMMA_Z_KORANG4_OPUS.md), Skripte [`scripts/fernziel/lemma_z_korang4/`](../../scripts/fernziel/lemma_z_korang4/) mit Zeugen. Kurzabnahme.
+
+- **Ergebnis (C):** Die Reduktion „Korang 4 ⇒ Hyperebene ⇒ kleinerer Fall“ gelingt **unter einer Konzentrationsannahme**, nicht allgemein.
+  - Übertragen mit Beweis: Paarbudget (P1), Momentenfenster (M₄), Lemma I₄ (elementar bis t ≈ √p), **Satz E₄** (Abschälung auf eine Hyperebene).
+  - Neu: Rédei-Lemma RB, **Satz S** (Scheiben: A3-Modell ⇒ ebenes Modell), **Satz 8′** (δ = 1 für jeden Korang r ≥ 3), Reduktionssatz R₄.
+  - Nicht übertragbar: Varianzschritt von Satz P und alle Konzentrationssätze über sichere Richtungen (B, KH, AΔ, Drei-Strahl, ZL), weil Z(K) im Korang 4 mindestens die halbe PG(3,p) ist.
+- **Zwei Hürden:** (1) Konzentration einer W-Schicht mit kleinem δ auf eine Hyperebene; exakt (δ = 0) bei p = 5, 7 für alle getesteten nichtentarteten Spaltenmengen wahr (CP-SAT, UNSAT), für entartete falsch. (2) Nr. 419 braucht ≥ (p+3)/2 Richtungen; die Normkurvenscheiben haben bei p ≡ 2 mod 3 eine zu wenig.
+- **Nächster Teilfall:** Normkurve bei p ≡ 1 mod 3, dort schließt die Kette E₄ ⇒ S ⇒ Nr. 419, sobald Hürde 1 gezeigt ist.
+- **Reproduktion (Claude):** Standardlauf `bash run_all.sh` in 105 s, „OK: Ausgabe gleich referenz.txt“ (E1, E5, Zeugenprüfung). CP-SAT-Läufe (`--sat`, 1–2 h) nicht wiederholt; die abgelegten Zeugen sind geprüft.
+- **Einordnung (Claude):** Erster ernsthafter Korang-4-Stand. Satz 8′ gilt für jeden Korang und ist für sich wertvoll. Kein Eintrag (C).
+
+## Nachtrag 339 – Astra: (St*) für zwei parallele lineare Blätter über Primkörpern, #844, 29.12.2026
+
+Lieferung: [`LEMMA_Z_ALLGEMEIN_ASTRA.md`](LEMMA_Z_ALLGEMEIN_ASTRA.md), Kontrollen [`scripts/fernziel/lemma_z_allgemein_astra/`](../../scripts/fernziel/lemma_z_allgemein_astra/). Moonshot-Auftrag. Kurzabnahme.
+
+- **Satz 1 (C):** Für große Primzahlen p, einen linearen [p, p−2, 3]-Code C und T ⊆ C ∪ (y+C), das jede 2-Fläche trifft, gilt M(T) ≤ τ(T) ≤ (256√p + O(log¹⁰ p))·c. Die Teilmengen beider Blätter sind frei, eine gemeinsame Translationssymmetrie ist nicht nötig.
+- **Folge (C):** (St*) für diese Klasse im ganzen Fenster ηQ/p³ ≤ c ≤ KQ/p. Das hebt Satz G im Primfall in den Bereich von Route A (Nr. 417). Dies ist die **erste Aussage über Schichten, die keine Lifts kleinen Korangs sind**.
+- **Strategie §5:** Fixieren von bis zu √p zufälligen Koordinaten erhält fast alle Matchingkanten; es genügt, die Hälfte der Kanten in Schnitten zu kontrollieren.
+- **Reproduktion (Claude):** `bash run_all.sh` < 1 s, Ausgabe gleich `reference.txt`. Die Kontrollen sind klein; das Gewicht liegt auf dem Handbeweis.
+
+## Nachtrag 340 – Astra: OA-Reparatur und beliebige Dreierlisten, #848, 29.12.2026
+
+Lieferung: [`LEMMA_Z_REPARATUR_ASTRA.md`](LEMMA_Z_REPARATUR_ASTRA.md), [`LEMMA_Z_STRUKTUR_ASTRA.md`](LEMMA_Z_STRUKTUR_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_reparatur_astra/` und `scripts/fernziel/lemma_z_struktur_astra/`. Eigenständige Fortsetzung zu #844 §5.5. Kurzabnahme.
+
+- **Satz A (C):** Bei Syndromen in einer arithmetischen Folge der Länge k gibt es ein exaktes OA A mit M(T) ≤ τ(T) ≤ |T ∖ A| ≤ (log p)^{O_k(1)}[mc + (m + p/√m)e]. Mit k² log log p = o(log p) darf k wachsen; ohne Ausnahmen M ≤ p^{1/2+o(1)}c, (St*) auch mit bis zu p^{1/3−γ}c Ausnahmen.
+- **Satz S (C):** Matchingschranke für beliebige drei parallele Blätter, auch nichtkollineare Syndrome. Ein Gegenbeispiel bräuchte bei r ≤ p^{1/3−γ} fixierten Achsen mindestens p^{1/3−o(1)}c Punkte außerhalb der optimalen zulässigen Listen; bei einem Syndrom je Schnitt Ω(pc).
+- **Reproduktion (Claude):** beide `run_all.sh` < 2 s, Ausgaben gleich den Referenzen.
+- **Einordnung (Claude zu 339/340):**
+  - Astra greift (St*) zum ersten Mal **direkt** an, ohne Korang-Zerlegung. Der Weg führt über Blätter, Schnitte und OA-Reparatur. Für allgemeine Schichten bleibt (St*) offen.
+  - Beide Lieferungen sind reine Handbeweise mit wenig Rechnung. **Eine Fremdgegenlese (Claude oder Google) gebündelt über 339 und 340 ist nötig**, Schwerpunkte wie in #848 benannt: Reparatur §§1, 3, 5, 6; Struktur §3, §3.2, §4.
+  - Kein Eintrag.

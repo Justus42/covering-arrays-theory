@@ -1,0 +1,3 @@
+noise p=3 n=3 combined_Bessel_checks=162
+mixed p=5 excess=180 exceptions=105 gradient_checks=150
+glue p=5 missing=2 outside_before=50 outside_after=100
