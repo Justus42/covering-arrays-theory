@@ -1,0 +1,44 @@
+maske 63 kanonische_nichtebene_kappen 1855
+maske 95 kanonische_nichtebene_kappen 1855
+maske 111 kanonische_nichtebene_kappen 1855
+maske 119 kanonische_nichtebene_kappen 1855
+maske 123 kanonische_nichtebene_kappen 1855
+maske 125 kanonische_nichtebene_kappen 1855
+maske 126 kanonische_nichtebene_kappen 1855
+maske 159 kanonische_nichtebene_kappen 1855
+maske 175 kanonische_nichtebene_kappen 1855
+maske 183 kanonische_nichtebene_kappen 1855
+maske 187 kanonische_nichtebene_kappen 1855
+maske 189 kanonische_nichtebene_kappen 1855
+maske 190 kanonische_nichtebene_kappen 1855
+maske 207 kanonische_nichtebene_kappen 1855
+maske 215 kanonische_nichtebene_kappen 1855
+maske 219 kanonische_nichtebene_kappen 1855
+maske 221 kanonische_nichtebene_kappen 1855
+maske 222 kanonische_nichtebene_kappen 1855
+maske 231 kanonische_nichtebene_kappen 1855
+maske 235 kanonische_nichtebene_kappen 1855
+maske 237 kanonische_nichtebene_kappen 1855
+maske 238 kanonische_nichtebene_kappen 1855
+maske 243 kanonische_nichtebene_kappen 1855
+maske 245 kanonische_nichtebene_kappen 1855
+maske 246 kanonische_nichtebene_kappen 1855
+maske 249 kanonische_nichtebene_kappen 1855
+maske 250 kanonische_nichtebene_kappen 1855
+maske 252 kanonische_nichtebene_kappen 1855
+h=0 roh 79800 kappen 51940
+h=0 bahnen 3338 bahnsumme 51940
+maske 127 kanonische_nichtebene_kappen 64905
+maske 191 kanonische_nichtebene_kappen 64905
+maske 223 kanonische_nichtebene_kappen 64905
+maske 239 kanonische_nichtebene_kappen 64905
+maske 247 kanonische_nichtebene_kappen 64905
+maske 251 kanonische_nichtebene_kappen 64905
+maske 253 kanonische_nichtebene_kappen 64905
+maske 254 kanonische_nichtebene_kappen 64905
+h=1 roh 1120400 kappen 519240
+h=1 bahnen 32580 bahnsumme 519240
+maske 255 kanonische_nichtebene_kappen 1965258
+h=2 roh 6865251 kappen 1965258
+h=2 bahnen 123490 bahnsumme 1965258
+brute maske 63: kappen rang2 3739680 (= 1855 * 2016 ? ja), rang<=1 (eben) 96
