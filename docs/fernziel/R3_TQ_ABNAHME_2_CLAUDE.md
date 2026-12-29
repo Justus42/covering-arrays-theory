@@ -5509,3 +5509,37 @@ Lieferung: [`GEGENLESE_LEMMA_Z_TRANSPORT_OPUS.md`](GEGENLESE_LEMMA_Z_TRANSPORT_O
 - **Eine sachliche Korrektur:** **Dots Satz T** hält als Implikation, liefert aber **keinen neuen Bereich von (St\*)**. Seine Klasse ist bis auf Konstanten genau „O(c)-nah an einem affinen MDS-Blatt“; er ist ein Starrheitssatz. Das Korollar über polynomiale Graphträger ist im Fenster für großes p leer, außer alle Träger sind Geraden (P4).
 - **Reproduktion (Claude):** `bash run_all.sh` in 43 s, „OK: Ausgabe gleich referenz.txt“.
 - **Eintrag (Claude):** Nr. 436 (Astra: Satz V, A, R) und Nr. 437 (Dot: Satz G, S, B, mit der Einordnung von Satz T), beide B. Damit entfällt in Satz V die Voraussetzung gemeinsamer Symbolnamen. Offen bleibt die eigentliche Kernfrage: die lokalen affinen Blätter überhaupt zu finden (Dot §11, additive Kopplung).
+
+## Nachtrag 357 – Astra: blockierende Schichten mit großem gemischtem Testfehler bei Länge p (Fermat-Bau), #867, 29.12.2026
+
+Lieferung: [`LEMMA_Z_KOPPLUNG_ASTRA.md`](LEMMA_Z_KOPPLUNG_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_kopplung_astra/`. Moonshot-Auftrag (Option c). Kurzabnahme.
+
+- **Bau (C):** n = p − 1 eine Primzahlpotenz, Alphabet F_n ∪ {∗}, Achsen F_n ∪ {∞}, Spaltenbeiträge v_i(t) = (t, it), v_i(∗) = (0,1), v_∞(t) = (0,t), v_∞(∗) = (1,0); T = alle Wörter mit Σ v_i(x_i) = 0.
+  - T ist blockierend und hat Mindestabstand 2.
+  - |T|/Q = (p/n)² + O(1/Q), also pc/Q = 2 + O(1/p), im Fenster für jedes feste K > 2.
+  - **M/(pc) ≥ (1 − e⁻²)/4 − o(1) ≈ 0,216**, über eine explizite fixpunktfreie Involution im Abstand 2.
+- **Additive Kopplung (C):** Für n eine Zweierpotenz scheitert der gemischte Rechteckstest für jeden aus T gewählten Graphen, jede Ausgabewahl und jede Benennung in Z/p mit Wahrscheinlichkeit ≥ 1/2 − O(1/p), der Vier-Werte-Test mit ≥ 1/8 − O(1/p).
+- **Teilantwort zu Dots Vermutung (C):** Unter einem gemeinsamen abelschen Gruppenmodell erzwingen die Projektionen Gruppenordnung p oder p − 1; im zweiten Fall elementar abelsch von Zweierpotenzordnung, genau wie im Bau.
+- **Reichweite:**
+  - Für Primzahlen greift der Bau genau bei Fermat-Primzahlen (17, 257, 65537). (St\*) über Primzahlen ist damit nicht asymptotisch widerlegt. Umgekehrt würde ein Beweis von M = o(pc) für alle großen Primzahlen mit festem K > 2 die Endlichkeit der Fermat-Primzahlen beweisen.
+  - Für allgemeine Alphabetgrößen p = 2^h + 1 scheitert die **punktweise** Schichtenforderung von Route A unbedingt.
+  - Nicht widerlegt sind die gemittelte Route A, das engere Fenster K ≤ 2 und Lemma Z selbst; offen ist auch, ob solche Schichten in einem Gesamtarray gemeinsam auftreten.
+- **Reproduktion (Claude):** `bash run_all.sh` in 0,2 s, Ausgabe gleich `reference.txt` (p = 5, 17; Schranken für 17, 257, 65537).
+- **Einordnung (Claude):**
+  - Das ist der wichtigste Lemma-Z-Befund seit Route A. Der bisherige Satz „große M/c brauchen einen Teilkörper“ (Nr. 418) ist für Primzahlen falsch, sobald p − 1 eine Zweierpotenz ist.
+  - Die punktweise Fassung von (St\*) ist im Fenster K > 2 als Beweisziel unerreichbar, solange die Fermat-Frage offen ist.
+  - Für die Strategie heißt das: Route A gemittelt fassen, das Fenster auf K ≤ 2 einschränken (falls Lemma Z das erlaubt) oder die Einbettung ins Gesamtarray nutzen.
+  - **Fremdgegenlese dringend.** Kein Eintrag bis dahin.
+
+## Nachtrag 358 – Dot: Methodentransfer aus constantterm/gln (Upload), 29.12.2026
+
+Lieferung: [`GLN_METHODENTRANSFER_DOT.md`](GLN_METHODENTRANSFER_DOT.md) und Skripte unter `scripts/fernziel/gln_methodentransfer_dot/` (Dots `SHA256SUMS`, geprüft). Werkzeugprüfung für mehrere Projekte (N2M, CA, SIRS); hier archiviert wegen des CA-Teils.
+
+- **CA-relevant (§4, §5):**
+  - **Duales Zertifikat (DS) für die Lochbilanz L2:** Eine lineare Inkonsistenz hat eine kurze, direkt prüfbare Urkunde über lokale Momente und Lagrange-Interpolation; jeder nichtisolierte Knoten braucht mindestens d + 1 Stresskanten.
+  - Am bekannten André-{1,2}-Negativzeugen nachgerechnet: kürzester Zeuge 12 von 15 Kanten. Keine neue Ausschlussklasse.
+  - Kleine Lean-Bausteine: projektive Jetmatrix, Charakterorthogonalität und Parseval über F_q^d (nur `import Mathlib`).
+- **N2M-Teil (§§2–3):** Büschelpreis (FQ), Rang-zwei-Struktursatz (R2, Literatur: de Seguins Pazzis), Matroid-Schnitt-Auswahltest. Gehört in das N2M-Projekt.
+- **SIRS:** kein Fund.
+- **Reproduktion (Claude):** `sh run.sh` in wenigen Sekunden, „All 3 reference outputs identical.“
+- **Einordnung (Claude):** Werkzeug, kein Ergebnis; kein Eintrag. Das DS-Zertifikat passt zu Astras Satz 2 (Nachtrag 355) als formal prüfbare Urkunde.
