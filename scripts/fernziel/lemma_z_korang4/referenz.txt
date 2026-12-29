@@ -1,0 +1,65 @@
+== E1 Geometrie: Sekanten, Z, Varianz, Momentenfenster, Lemma I4, sichere Geraden, A3-Richtungen
+p = 7, |PG(3,p)| = 400
+normkurve    |Sec|= 21  Konfliktrichtungen= 126  |Z|= 267  mu=21/50=0.420  Punkte mit s>=2 ausserhalb K:   0  lambda=2  max t mit n(t)>t: 5  I4:True
+             sichere Geraden (ganz in Z): 71
+             A3: |D|=21, |D cap m| ueber 57 Fernlinien: min 0, max 6, Verteilung {0: 1, 2: 21, 3: 28, 6: 7}; (p+3)/2=5; Linien mit |D cap m| > p/3 ueberdecken D: True
+kegel_plus   |Sec|= 21  Konfliktrichtungen=  85  |Z|= 308  mu=21/50=0.420  Punkte mit s>=2 ausserhalb K:  37  lambda=2  max t mit n(t)>t: 5  I4:True
+             sichere Geraden (ganz in Z): 24
+zwei_kegel   |Sec|= 21  Konfliktrichtungen= 114  |Z|= 279  mu=21/50=0.420  Punkte mit s>=2 ausserhalb K:  12  lambda=2  max t mit n(t)>t: 5  I4:True
+             sichere Geraden (ganz in Z): 37
+             A3: |D|=19, |D cap m| ueber 57 Fernlinien: min 1, max 6, Verteilung {1: 10, 2: 18, 3: 17, 4: 7, 5: 3, 6: 2}; (p+3)/2=5; Linien mit |D cap m| > p/3 ueberdecken D: True
+linie_plus2  |Sec|= 12  Konfliktrichtungen=  69  |Z|= 324  mu=6/25=0.240  Punkte mit s>=2 ausserhalb K:   0  lambda=5  max t mit n(t)>t: 2  I4:True
+             sichere Geraden (ganz in Z): 216
+linie_plus3  |Sec|= 14  Konfliktrichtungen=  81  |Z|= 312  mu=7/25=0.280  Punkte mit s>=2 ausserhalb K:   0  lambda=4  max t mit n(t)>t: 3  I4:True
+             sichere Geraden (ganz in Z): 144
+moment4      |Sec|= 21  Konfliktrichtungen= 112  |Z|= 281  mu=21/50=0.420  Punkte mit s>=2 ausserhalb K:  13  lambda=2  max t mit n(t)>t: 5  I4:True
+             sichere Geraden (ganz in Z): 27
+             A3: |D|=19, |D cap m| ueber 57 Fernlinien: min 0, max 6, Verteilung {0: 3, 1: 2, 2: 24, 3: 17, 4: 6, 5: 3, 6: 2}; (p+3)/2=5; Linien mit |D cap m| > p/3 ueberdecken D: True
+zufall1      |Sec|= 17  Konfliktrichtungen=  98  |Z|= 295  mu=17/50=0.340  Punkte mit s>=2 ausserhalb K:   2  lambda=3  max t mit n(t)>t: 4  I4:True
+             sichere Geraden (ganz in Z): 94
+zufall2      |Sec|= 19  Konfliktrichtungen= 103  |Z|= 290  mu=19/50=0.380  Punkte mit s>=2 ausserhalb K:  10  lambda=3  max t mit n(t)>t: 4  I4:True
+             sichere Geraden (ganz in Z): 52
+p = 11, |PG(3,p)| = 1464
+normkurve    |Sec|= 55  Konfliktrichtungen= 550  |Z|= 903  mu=55/122=0.451  Punkte mit s>=2 ausserhalb K:   0  lambda=2  max t mit n(t)>t: 9  I4:True
+             sichere Geraden (ganz in Z): 122
+             A3: |D|=55, |D cap m| ueber 133 Fernlinien: min 0, max 6, Verteilung {0: 12, 5: 66, 6: 55}; (p+3)/2=7; Linien mit |D cap m| > p/3 ueberdecken D: True
+kegel_plus   |Sec|= 55  Konfliktrichtungen= 221  |Z|=1232  mu=55/122=0.451  Punkte mit s>=2 ausserhalb K: 121  lambda=2  max t mit n(t)>t: 9  I4:True
+             sichere Geraden (ganz in Z): 40
+zwei_kegel   |Sec|= 53  Konfliktrichtungen= 434  |Z|=1019  mu=53/122=0.434  Punkte mit s>=2 ausserhalb K:  88  lambda=3  max t mit n(t)>t: 8  I4:True
+             sichere Geraden (ganz in Z): 11
+             A3: |D|=43, |D cap m| ueber 133 Fernlinien: min 1, max 9, Verteilung {1: 1, 2: 23, 3: 37, 4: 37, 5: 13, 6: 15, 7: 4, 9: 3}; (p+3)/2=7; Linien mit |D cap m| > p/3 ueberdecken D: True
+linie_plus2  |Sec|= 20  Konfliktrichtungen= 193  |Z|=1260  mu=10/61=0.164  Punkte mit s>=2 ausserhalb K:   0  lambda=9  max t mit n(t)>t: 2  I4:True
+             sichere Geraden (ganz in Z): 600
+linie_plus3  |Sec|= 26  Konfliktrichtungen= 253  |Z|=1200  mu=13/61=0.213  Punkte mit s>=2 ausserhalb K:   0  lambda=8  max t mit n(t)>t: 3  I4:True
+             sichere Geraden (ganz in Z): 240
+moment4      |Sec|= 55  Konfliktrichtungen= 466  |Z|= 987  mu=55/122=0.451  Punkte mit s>=2 ausserhalb K:  81  lambda=2  max t mit n(t)>t: 9  I4:True
+             sichere Geraden (ganz in Z): 1
+             A3: |D|=51, |D cap m| ueber 133 Fernlinien: min 0, max 8, Verteilung {0: 1, 1: 2, 3: 30, 4: 40, 5: 35, 7: 15, 8: 10}; (p+3)/2=7; Linien mit |D cap m| > p/3 ueberdecken D: True
+zufall1      |Sec|= 53  Konfliktrichtungen= 477  |Z|= 976  mu=53/122=0.434  Punkte mit s>=2 ausserhalb K:  50  lambda=3  max t mit n(t)>t: 8  I4:True
+             sichere Geraden (ganz in Z): 9
+zufall2      |Sec|= 55  Konfliktrichtungen= 493  |Z|= 960  mu=55/122=0.451  Punkte mit s>=2 ausserhalb K:  57  lambda=2  max t mit n(t)>t: 9  I4:True
+             sichere Geraden (ganz in Z): 6
+== E5 Normkurve, Fernebene x0 = 0: |D cap m| und volle Linien
+p= 7 (p mod 3 = 1): |D|=21, Verteilung |D cap m|: {0: 1, 2: 21, 3: 28, 6: 7}; max=6, (p+3)/2=5; Linien mit p-1 Richtungen: 7, ueberdecken D: True; Vorhersage erfuellt: True
+p=11 (p mod 3 = 2): |D|=55, Verteilung |D cap m|: {0: 12, 5: 66, 6: 55}; max=6, (p+3)/2=7; Linien mit p-1 Richtungen: 0, ueberdecken D: False; Vorhersage erfuellt: True
+p=13 (p mod 3 = 1): |D|=78, Verteilung |D cap m|: {0: 1, 5: 78, 6: 91, 12: 13}; max=12, (p+3)/2=8; Linien mit p-1 Richtungen: 13, ueberdecken D: True; Vorhersage erfuellt: True
+p=17 (p mod 3 = 2): |D|=136, Verteilung |D cap m|: {0: 18, 8: 153, 9: 136}; max=9, (p+3)/2=10; Linien mit p-1 Richtungen: 0, ueberdecken D: False; Vorhersage erfuellt: True
+p=19 (p mod 3 = 1): |D|=171, Verteilung |D cap m|: {0: 1, 8: 171, 9: 190, 18: 19}; max=18, (p+3)/2=11; Linien mit p-1 Richtungen: 19, ueberdecken D: True; Vorhersage erfuellt: True
+p=23 (p mod 3 = 2): |D|=253, Verteilung |D cap m|: {0: 24, 11: 276, 12: 253}; max=12, (p+3)/2=13; Linien mit p-1 Richtungen: 0, ueberdecken D: False; Vorhersage erfuellt: True
+p=29 (p mod 3 = 2): |D|=406, Verteilung |D cap m|: {0: 30, 14: 435, 15: 406}; max=15, (p+3)/2=16; Linien mit p-1 Richtungen: 0, ueberdecken D: False; Vorhersage erfuellt: True
+p=31 (p mod 3 = 1): |D|=465, Verteilung |D cap m|: {0: 1, 14: 465, 15: 496, 30: 31}; max=30, (p+3)/2=17; Linien mit p-1 Richtungen: 31, ueberdecken D: True; Vorhersage erfuellt: True
+== Zeugen (nur Standardbibliothek)
+a3_p11_normkurve_schicht_d2_s1.txt               p=11 A3 trifft alle D-Geraden=True |W|-p^2=2 Konflikte=111 tau=2
+a3_p11_normkurve_schicht_d2_s2.txt               p=11 A3 trifft alle D-Geraden=True |W|-p^2=2 Konflikte=110 tau=2
+exakt_p5_linie_plus2_keine_hyperebene.txt        p=5 linie_plus2 (B)=True (G)=True delta=0 Konflikte=0 tau=0 max|W cap Pi|=15 r=10
+exakt_p5_zufall1_keine_hyperebene.txt            p=5 zufall1     (B)=True (G)=True delta=0 Konflikte=0 tau=0 max|W cap Pi|=15 r=10
+exakt_p7_linie_plus2_keine_hyperebene.txt        p=7 linie_plus2 (B)=True (G)=True delta=0 Konflikte=0 tau=0 max|W cap Pi|=28 r=21
+schicht_p7_kegel_plus_d1_s1.txt                  p=7 kegel_plus  (B)=True (G)=True delta=1 Konflikte=13 tau=1 max|W cap Pi|=49 r=1
+schicht_p7_kegel_plus_d2_s1.txt                  p=7 kegel_plus  (B)=True (G)=True delta=2 Konflikte=26 tau=2 max|W cap Pi|=49 r=2
+schicht_p7_kegel_plus_d3_s1.txt                  p=7 kegel_plus  (B)=True (G)=True delta=3 Konflikte=38 tau=3 max|W cap Pi|=49 r=3
+schicht_p7_normkurve_d1_s1.txt                   p=7 normkurve   (B)=True (G)=True delta=1 Konflikte=21 tau=1 max|W cap Pi|=50 r=0
+schicht_p7_normkurve_d2_s1.txt                   p=7 normkurve   (B)=True (G)=True delta=2 Konflikte=42 tau=2 max|W cap Pi|=51 r=0
+schicht_p7_normkurve_d3_s1.txt                   p=7 normkurve   (B)=True (G)=True delta=3 Konflikte=64 tau=3 max|W cap Pi|=52 r=0
+schicht_p7_zufall2_d1_s1.txt                     p=7 zufall2     (B)=True (G)=True delta=1 Konflikte=15 tau=1 max|W cap Pi|=50 r=0
+schicht_p7_zufall2_d2_s1.txt                     p=7 zufall2     (B)=True (G)=True delta=2 Konflikte=36 tau=2 max|W cap Pi|=51 r=0
+schicht_p7_zufall2_d3_s1.txt                     p=7 zufall2     (B)=True (G)=True delta=3 Konflikte=55 tau=3 max|W cap Pi|=52 r=0
