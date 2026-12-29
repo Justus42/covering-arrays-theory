@@ -5099,3 +5099,66 @@ Lieferung: [`GEGENLESE_BAER_BRUECKE_DOT.md`](GEGENLESE_BAER_BRUECKE_DOT.md) und 
   3. Kopplung der Steigungsspreizsätze über verschiedene Basispunkte.
 - **Reproduktion (Claude):** `run.sh` lief in 5 s mit „Referenzvergleich: OK“.
 - **Eintrag:** THEOREMS **Nr. 428** (Büschellemma, Drehung, Satz F, Satz R, Lemma D, Teilsatz BB), B. Vermutung B ist nicht eingeschlossen.
+
+## Nachtrag 330 – Gegenlese Helium zur oberen Kante p = 11: Astra-Moonshot (Nachtrag 326) und Opus Rang 7 (Nachtrag 325) (#837), 28.12.2026
+
+Lieferung: [`GEGENLESE_P11_RANG7_MOONSHOT_HELIUM.md`](GEGENLESE_P11_RANG7_MOONSHOT_HELIUM.md) und [`scripts/fernziel/gegenlese_p11_rang7_helium/`](../../scripts/fernziel/gegenlese_p11_rang7_helium/). Gegenleser aus anderer Modellfamilie (Google; Autoren OpenAI und Claude).
+
+- **(A) Astra: hält vollständig.**
+  - Hergeleitet und unabhängig geprüft:
+    - W und die Isotropie der Permutationen;
+    - Mz = 0 über ℂ mit Fourierprodukten, f(u)f(u+kD) = 0 für alle k ≠ 0, 330 Zeilen;
+    - die Spannenfolgerung samt Galois-Übertragung und der Vergleich mit D, G, S;
+    - das Rangzertifikat mod 251 mit Hebung;
+    - Transpositionsregel und Bipartitheit (φ(z) = −1/z̄ fixpunktfrei).
+  - Die Liste der 16 226 Räume ist vollständig ([4 über 2]₁₁). Anker 3 fällt in allen, nachgerechnet in exakter ℚ-Arithmetik an Stichproben, darunter Opus' 5 offene Geraden.
+  - Die Rang-8-Verbote bestehen in 312 von 319 Typen und in 99 von 99 Räumen, Stichproben über F₁₀₀₀₀₀₃ nachgerechnet.
+- **(B) Opus Rang 7: hält, mit zwei Korrekturen.**
+  - Ohne Korrektur halten die Zerlegung W = Uodd ⊥ E, Lemma U (a) und (b), Lemma Q, Lemma M, die Sätze S1/S2 und die Rechnungen.
+  - Lemma U (b) ist jetzt vollständig gezählt: Jede Faser hat 128–760 Kandidaten.
+  - **Korrektur 1:** Die Formel für die quadratische Form auf Uodd gilt nur für den normierten Vertreter.
+  - **Korrektur 2:** Lemma U (c) ist eine schlüssige Skizze entlang der Programmstruktur, aber kein unabhängiger Beweis (L).
+- **Zusammen: Rang 7 ist nicht vollständig ausgeschlossen.**
+  - Erledigt ist Anker 3 über Uodd(3), in allen 16 226 Räumen.
+  - Offen sind die übrigen Anker und die Rang-7-Räume ohne Uodd.
+- **Teil 2 (vermutet):**
+  1. Die Anker 5, 7 und 9 sowie alle 50 Anker in einem Uodd(c) fallen vermutlich billig mit Mz = 0.
+  2. Prüfen, ob Mz = 0 die Uodd-freien Rang-7-Räume schließt; eventuell gibt es eine Zählschranke an die Spaltenzahl.
+  3. Rang 8: Paarverbote mit (B⁺) bzw. dim⟨A⟩ = 8 kombinieren.
+- **Reproduktion (Claude):** `bash run_all.sh` lief in 114 s; die Ausgabe ist identisch.
+- **Einträge:** THEOREMS **Nr. 429** (Astra: Fourierprodukt-Regel und Anker 3 über Uodd(3) bei Rang 7) und **Nr. 430** (Opus: Uodd-Zerlegung, Lemma Q/M, S1/S2, Lemma U (a), (b)), beide B.
+
+## Nachtrag 331 – Astra: Rang 7 – alle 50 Anker im ungeraden Raum, Breite in Rang 7/8 (#839), 28.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_ASTRA.md`](MDS_OBERE_KANTE_P11_RANG7_ASTRA.md) und [`scripts/fernziel/mds_obere_kante_p11_rang7_astra/`](../../scripts/fernziel/mds_obere_kante_p11_rang7_astra/). Kurzabnahme.
+
+- **Rang 7 bleibt offen.**
+- **(a) ist vollständig (H + R):** In jedem Siebenerraum über einem ungeraden Raum O sind je zwei aktive Richtungen in O orthogonal, da ⟨A∩O⟩ total isotrop ist.
+  - Das erledigt alle 50 Ankerbahnen mit Zentrum, darunter 5, 7 und 9 (50 × 16 226 Inzidenzen).
+- **(b) Räume ohne O:** Anker 3 fällt in 11 159 091 Siebenerräumen aus 63 Familien, berechnet ohne Deckungsvoraussetzung.
+  - Darunter sind alle Räume mit einer zusätzlichen Gleichung auf drei Stellen und alle mit sechsdimensionalem Schnitt mit Opus' Beispielen.
+  - Es ist keine Vollaufzählung.
+- **Neue notwendige Bedingung (H aus L):** Es gibt mindestens 9 (Rang 7) bzw. 10 (Rang 8) aktive Richtungen außerhalb jeder Hyperebene.
+- **Reproduktion (Claude):** `bash run_all.sh` lief in 132 s, Referenzvergleich ohne Abweichung.
+- **Status:** Gegenlese (Claude oder Google) offen; kein Eintrag.
+
+## Nachtrag 332 – Dot: Lemma Z, schwerer Kern im Raummodell (Upload), 28.12.2026
+
+Lieferung: [`LEMMA_Z_SCHWERE_KERNE_DOT.md`](LEMMA_Z_SCHWERE_KERNE_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_schwere_kerne_dot/`](../../scripts/fernziel/lemma_z_schwere_kerne_dot/). Kurzabnahme.
+
+- **Der allgemeine Restfall bleibt offen, ist aber stark verschärft.** Kein Gegenbeispiel-Kandidat.
+- **Satz KH:** Statt der einmaligen p/4-Schwelle gilt ein iterativer (1−ε)p-Kern C_ε(Z). Alle tatsächlich benutzten sicheren Richtungen liegen nach O(√p) Löschungen in ihm.
+  - **Dreierkomponenten:** Sind alle Komponenten des Kerndreier-Hypergraphen kollinear, gilt τ_W = d.
+  - Es genügt dafür, dass keine zwei Dreiergeraden einen Kernpunkt gemeinsam haben.
+- **Satz J (Jacobi-Summen):** Zwei volle Nebenklassen auf verschiedenen Strahlen erzwingen, dass Z kollinear ist. Die ganze Vierstrahlfamilie des p = 17-Beispiels fällt damit für p ≥ 61; von p = 13 bis 53 gibt es nur die Ausnahme p = 17.
+- **p = 17, f = x¹³ + 6x⁵:** τ_W = d für d = 1, 2 und **alle** W.
+  - G zerfällt: 1 508 598 Quadriken vollständig geprüft.
+  - Dazu kommen zwei ganzzahlige Radialzeugnisse.
+- **Weitere Sätze:**
+  - **Satz AK:** Ein Kern auf einer Kurve festen Grades ergibt τ_W = d, außer einem Ebenenbüschel-Rest.
+  - **Satz AΔ:** Mehrträger-Abschälung.
+  - **Drei-Strahl-Satz.**
+  - **Momenten-Dualität:** Nichtlineare Faktoren von G erzwingen planare duale Kurven, bei E = o(t²) bleibt nur linear zerfallendes G.
+- **Offen:** ein nichtkollinearer, dreier-gekoppelter Endkern und, bei linearem G, ein universelles Radialzeugnis.
+- **Reproduktion (Claude):** `run.sh` lief in 2 s; alle fünf Referenzvergleiche OK.
+- **Status:** Gegenlese (Claude oder Google) offen; kein Eintrag.

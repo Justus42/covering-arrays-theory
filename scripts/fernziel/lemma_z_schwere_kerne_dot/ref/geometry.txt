@@ -1,0 +1,17 @@
+p17 K: 17 sekanten 60 m_k [(4, 1), (9, 16)] M0 5
+Z: [(0, 0, 1), (0, 1, 0), (0, 1, 2), (0, 1, 15), (1, 1, 8), (1, 2, 1), (1, 4, 15), (1, 8, 4), (1, 9, 13), (1, 13, 2), (1, 15, 16), (1, 16, 9)] rho [(6, 12)]
+triple components [(4, True), (4, True), (4, True)] core >p/4 [12] core >3p/4 [12, 0]
+three disjoint heavy blocks [(1, 0, 0), (0, 1, 2), (0, 1, 15)] intersections [(0, 1, 8), (0, 1, 9), (1, 0, 0)]
+moment window from actual K 8
+cert A [(-8, 1), (-1, 16), (0, 46), (1, 32), (2, 68), (4, 144)]
+cert B [(-8, 1), (-1, 16), (0, 46), (1, 32), (2, 68), (4, 144)] central -8 0
+d1,d2 negative-ghost certificates: baseline 80 3-fold 120 all second directions 307 minimum 80 required > 76
+counterprobe A alone central: 72 <= 76
+positive W 1 tau exactly 1 (g independent, B lower bound)
+positive W 2 tau exactly 2 (g independent, B lower bound)
+positive W 3 tau exactly 3 (g independent, B lower bound)
+near-collinear control 11 20 [20] [(10, True), (10, True)]
+near-collinear control 13 24 [24] [(12, True), (12, True)]
+near-collinear control 17 32 [32] [(16, True), (16, True)]
+near-collinear control 31 60 [60] [(30, True), (30, True)]
+artificial crossed core 17 [17] [(17, False)] rho min 56

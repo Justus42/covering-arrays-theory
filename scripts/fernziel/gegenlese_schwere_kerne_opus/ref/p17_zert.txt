@@ -1,0 +1,12 @@
+Sekanten 60 Typen [(2, 48), (4, 8), (5, 4)] m_k [(4, 1), (9, 16)]
+die 8 Vierer: Punkte auf >=4 davon [((0, 1, 8), 4), ((0, 1, 9), 4)]
+B-Vierer gemeinsamer Punkt [(0, 1, 9)] in K: [False]
+Zertifikat A: sum=40 c=4 h-Verteilung [(-8, 1), (-1, 16), (0, 46), (1, 32), (2, 68), (4, 144)] h(k0)=-8 h=-8 bei [(1, 0, 0)] min h ausser k0=-1
+Zertifikat B: sum=40 c=4 h-Verteilung [(-8, 1), (-1, 16), (0, 46), (1, 32), (2, 68), (4, 144)] h(k0)=0 h=-8 bei [(0, 1, 9)] min h ausser k0=-8
+d=1 (A,B): [((1, 0), 8)]
+d=2 (A,B): [((1, 0), 4), ((2, 0), 44), ((2, 1), 8)]
+Gegenprobe d=2 A allein: [((1, 0), -4, ((1, 0, 0),))]
+Gegenprobe d=2 B allein: [((1, 0), -4, ((0, 1, 9),))]
+d=2 mit B' statt B: [((1, 0), 4), ((2, 0), 44), ((2, 1), 8)]
+d=3 (A,B,B'): kleinster Ueberschuss je Fall [((1, 0), 0, ((0, 0, 1), (0, 0, 1))), ((2, 0), 40, ((0, 0, 1),)), ((2, 1), 4, ((0, 0, 1),)), ((3, 0), 80, ()), ((3, 1), 44, ())]
+d=3, x nicht in W, m_x=1: Lagen (P1,P2) ohne Widerspruch: 225 von 94249
