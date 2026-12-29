@@ -5627,3 +5627,32 @@ Lieferung: [`STAERKE5_ANDRE12_LISTEN_DOT.md`](STAERKE5_ANDRE12_LISTEN_DOT.md) un
 - **Offen:** der Rest mit nichtebenen Kappen in beiden Familien und die (6,8)-Verteilung. Ein vollständiger Typausschluss braucht einen geometrischen Satz, der die Hall- oder Anker-Unverträglichkeit für jede nichtebene Kappe erzwingt.
 - **Reproduktion (Claude):** Alle 45 Jobs von Satz P7 (`listtest planar`) einzeln mit Dots Programm nachgerechnet: 1411 s mit zwei Prozessen, alle Ausgaben identisch mit `ref/plane*.txt`. Den übrigen Volllauf (Stichproben, Präfixteilbäume) habe ich nicht wiederholt.
 - **Einordnung (Claude):** Satz P7 ist der zweite exakte Teilsatz für André {1,2}. Die gestufte Suche stößt aber an ihre Grenze; der nächste Schritt muss strukturell sein. Kein Eintrag.
+
+## Nachtrag 366 – Opus: Lemma Z, Korang 4, Satz H bei Überschuss 2 (Teilsatz), #876, 30.12.2026
+
+Lieferung: [`LEMMA_Z_KORANG4_DELTA2_OPUS.md`](LEMMA_Z_KORANG4_DELTA2_OPUS.md), Skripte unter `scripts/fernziel/lemma_z_korang4_delta2/`. Kurzabnahme.
+
+- **Ergebnis (C):** δ = 2 ist nicht vollständig gelungen.
+  - **Satz Z₂ (Zerfall, p ≥ 7):** G zerfällt in zwei Linearfaktoren mit rationalen z₁, z₂. Kern ist Lemma Q; bei p = 5 ist es falsch (120 Formen vom Rang 3).
+  - **Satz H₂ (Teil, p ≥ 13):** Liegt z₁ oder z₂ in W, so ist W ∖ {z₁, z₂} eine sichere affine 2-Fläche und τ_W = 2. Satz H bei δ = 2 ist damit gleichwertig dazu, dass es kein reines 2-Phantom gibt.
+  - **Lemma T₂/T_δ:** Unter Zerfall gilt Lemma T für δ ≤ √p, p ≥ 17.
+  - §§5–7 lassen sich auf reine 2-Phantome bis auf eine Defektspalte übertragen; Satz C₂ ist ein bedingter Ausschluss.
+- **Hürden:** A, das Vorzeichen bei einer Spalte mit ℓ_c ≠ 0 (es fehlt ein additiver Rest 2φ_c − 2 − 2τ_c); B, ein doppelter Korrekturpunkt z₁ = z₂ ∉ W. Die naheliegende Gewichtsversion des Zylindersatzes ist falsch (Gegenbeispiele bei p = 3, 5).
+- **Reproduktion (Claude):** Die fünf Skripte von `run_all.sh` laufen in 59 s, Ausgabe identisch mit `reference.txt`. `SHA256SUMS` listete vier CP-SAT-Logs, die wegen `.gitignore` nicht im PR liegen; ich habe diese Zeilen in dieser Abnahme entfernt, die übrigen Prüfsummen stimmen.
+- **Einordnung (Claude):** Saubere Reduktion auf reine 2-Phantome. Kein Eintrag (C).
+
+## Nachtrag 367 – Gegenlese Opus zu Fermat-Bau (357) und Entropie (360), #877, 30.12.2026
+
+Lieferung: [`GEGENLESE_LEMMA_Z_FERMAT_ENTROPIE_OPUS.md`](GEGENLESE_LEMMA_Z_FERMAT_ENTROPIE_OPUS.md), Prüfskripte unter `scripts/fernziel/gegenlese_lemma_z_fermat_entropie_opus/` (eigener Code). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle Aussagen beider Berichte halten, eigene Rechnungen bei q = 5, 8, 9, 17, 32.
+- **Ergänzungen mit Gewicht:**
+  - Der Bau greift für jedes q mit q − 1 Primzahlpotenz, also auch für **Primzahlpotenzen** q = 9 und q = 2^k mit Mersenne-Primzahl 2^k − 1. Punktweise (St\*) über Primzahlpotenzen ist damit nach der Mersenne-Heuristik vermutlich **falsch**, nicht nur unbeweisbar.
+  - Bei p = 5 ist das Matching perfekt (M = 98); allgemein gilt M/(pc) ≤ 1/4 + o(1).
+  - In Satz U hängt die Konstante auch von K ab.
+- **Strategie (Teil 2):**
+  - **(Z_E) reicht für Lemma Z:** Für q ≥ q₀(C) gibt es keine Schicht mit Mindestabstand ≥ 2, Blockierung, c_T ≤ 2CQ/q², M ≥ Q/(2q) und P₂ ≥ qQ/4. Keine bekannte Konstruktion verletzt (Z_E): Fermat liegt nach Satz G außerhalb, Baer und Korang-3-Lifts haben c_T ≥ Q/q, Vereinigungen scheitern an Satz U. Kosten: nur geradeneinfache Arrays; die gemeinsame Realisierung in S geht verloren.
+  - **Fehlende Brücke:** Gemeinsame Symbolmengen schwerer Flächen aus verschiedenen Restkontexten in eine gemeinsame Summenstruktur zwingen (Astra §5); danach greifen G und U.
+  - **Berührte Einträge:** Nr. 417 (Ziel (St\*) überholt, Reduktion gültig); Nr. 418 nur in der Einschätzung (Bestandsaufnahme §0.4, §1.2, GROSS_PHANTOME §7.4), nicht im Registertext. Die Korang-3/4-Sätze (Nr. 419–435) bleiben gültig.
+- **Reproduktion (Claude):** `bash run_all.sh` in 57 s. Einzige Abweichung ist eine Gleitkommastelle im kleinsten Eigenwert (−3,91·10⁻¹⁴ statt −1,89·10⁻¹⁴, beide ≥ −10⁻⁹, Ergebnis „True“ gleich). Inhaltlich identisch; die Referenz sollte die Zahl nicht ausgeben.
+- **Eintrag (Claude):** Nr. 440 (Fermat-Bau mit Folgen) und Nr. 441 (Satz E, G, U; (Z_E) als Zielsatz), beide B; Vermerk an Nr. 417.
