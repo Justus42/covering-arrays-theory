@@ -5474,3 +5474,38 @@ Lieferung: [`LEMMA_Z_SYMBOLTRANSPORT_DOT.md`](LEMMA_Z_SYMBOLTRANSPORT_DOT.md) un
   - Satz S hängt für die Anwendung an Astras Satz V (#861), der selbst noch nicht gegengelesen ist.
   - Dot empfiehlt, erst beide Transferwerkzeuge (Astras §§8–13 und Dots S/B/T) gegenzulesen, bevor weitergerechnet wird. Das ist sinnvoll: Die Gegenlese aus einer anderen Familie (Claude oder Google) sollte beide Berichte gebündelt prüfen.
   - Kein Eintrag.
+
+## Nachtrag 354 – Gegenlese Helium zu Opus' sicheren Geraden der Normkurve (Nachträge 343, 351), #863, 29.12.2026
+
+Lieferung: [`GEGENLESE_NORMKURVE_SICHER_HELIUM.md`](GEGENLESE_NORMKURVE_SICHER_HELIUM.md), Prüfskripte unter `scripts/fernziel/gegenlese_normkurve_sicher_helium/` (eigener Code). Andere Modellfamilie als der Autor (Google gegen Anthropic). Kurzabnahme.
+
+- **Urteil:** Satz A, Satz A′, Lemma D, Lemma Y, Lemma E, Satz H für alle p ≥ 13 und Korollar R₄\* (p ≡ 2 mod 3, Fernebene nicht x₀ = 0) halten. Kein Fehler, der etwas umwirft.
+  - **Präzisierungen:** fehlender Faktor λ ∈ T bzw. Normierung der Ziel-Cayley-Abbildung im nicht zerfallenden C₃-Fall von Satz A/A′; Lemma Y für p verschiedene Punkte, die Folgerung N < (p+3)/2 greift bei N = 4 schon ab p ≥ 7.
+  - **Zuordnung:** Nachtrag 343 beweist die Ebenenschranke (≤ 2), die Punktschranke stammt aus Astra §3 bzw. Lemma D.
+  - **Verschärfung:** Bei p ≡ 2 mod 3 ist das Fehlen der Zahl 3 in der Verteilung für alle p bewiesen, nicht nur gerechnet (T∞ ist zu jeder imaginären Sehne windschief).
+  - „Hürde 2“ bezeichnet in Nachtrag 338 und 351 zwei verschiedene Beweispflichten; künftig getrennt benennen.
+  - Die Lagebeschreibung „alle durch P∞“ in Nachtrag 343 F1 ist falsch (schon in 347/351 berichtigt).
+- **Reproduktion (Claude):** `bash run_all.sh` in 2 s, „OK: Ausgabe stimmt mit reference.txt überein“.
+- **Eintrag (Claude):** Nr. 435 gilt jetzt für **jede Primzahl p ≥ 13** (δ ≤ 1, unter Literaturinput Z).
+
+## Nachtrag 355 – Astra: (Z₂), Rangverlust der Lochbilanz und gemeinsame Offsetwahl, #864, 29.12.2026
+
+Lieferung: [`STAERKE5_Z2_ASTRA.md`](STAERKE5_Z2_ASTRA.md), Kontrollen unter `scripts/fernziel/staerke5_z2_astra/`. Moonshot-Auftrag. Kurzabnahme.
+
+- **Satz 1 (C):** Für m ≥ 13 gewählte gewöhnliche Geraden ist jeder Rangverlust der Lochbilanz L2 geometrisch sichtbar: Dimension 3 genau bei einer Quadrik durch alle Lochpaare, 2 bei einer Quadrik bis auf eine Gerade, 1 bei einer gemeinsamen Lochgeraden oder Darstellung (2), sonst 0. Für 2(m−4) > q+1 erzwingt jeder Rangverlust eine gewöhnliche Gerade durch mindestens m − 2 Löcher. Das gilt ohne Hülle, Planarität, Additivität und für beliebig viele ersetzte Reguli.
+- **Satz 2 (C):** Nach Wahl zweier Offsets lässt sich die gemeinsame lineare Unterstützung ganzer Kandidatenlisten in drei Parametern testen. Jede lineare Inkonsistenz hat ein Zeugnis auf höchstens zehn Geraden.
+- **Rechnung:** In Dots André-{1,2}-Block reichen sechs Richtungen, auch bei freier Offsetwahl; jede echte Teilmenge besteht den Test.
+- **Offen:** (Z₂) und der Ausschluss aller Baer-Blöcke.
+- **Reproduktion (Claude):** `bash run_all.sh` < 1 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** Satz 1 macht (L2) für eine allgemeine Strategie brauchbar: Entweder der lineare Test schneidet, oder es gibt eine sichtbare Lochgerade bzw. -quadrik. Das ist eine Dichotomie, an der man ansetzen kann. Gegenlese gebündelt mit Dots André-Berichten, wenn ein Typ fällt. Kein Eintrag.
+
+## Nachtrag 356 – Gegenlese Opus zu Astra ALLGEMEIN2 und Dot Symboltransport (Nachträge 352, 353), #865, 29.12.2026
+
+Lieferung: [`GEGENLESE_LEMMA_Z_TRANSPORT_OPUS.md`](GEGENLESE_LEMMA_Z_TRANSPORT_OPUS.md), Prüfskripte unter `scripts/fernziel/gegenlese_lemma_z_transport_opus/` (sieben eigene Prüfungen P1–P7). Andere Modellfamilie als die Autoren (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Kein Rechenfehler, der eine Aussage umwirft.
+  - Astra: Satz V, Satz A (beide Bereiche), Satz R und die Schnittfassung halten. Teile mit p^{0,48} stützen sich auf Stevens–de Zeeuw, Thm. 3; der Exponentenabstand ist nur 0,00267, also wirksam erst für astronomisch große p.
+  - Dot: Lemma A, Satz G, Umbenennungslemma, Satz S, Anschluss an V, Satz B, Satz K, Satz R, Satz H und Lemma W halten.
+- **Eine sachliche Korrektur:** **Dots Satz T** hält als Implikation, liefert aber **keinen neuen Bereich von (St\*)**. Seine Klasse ist bis auf Konstanten genau „O(c)-nah an einem affinen MDS-Blatt“; er ist ein Starrheitssatz. Das Korollar über polynomiale Graphträger ist im Fenster für großes p leer, außer alle Träger sind Geraden (P4).
+- **Reproduktion (Claude):** `bash run_all.sh` in 43 s, „OK: Ausgabe gleich referenz.txt“.
+- **Eintrag (Claude):** Nr. 436 (Astra: Satz V, A, R) und Nr. 437 (Dot: Satz G, S, B, mit der Einordnung von Satz T), beide B. Damit entfällt in Satz V die Voraussetzung gemeinsamer Symbolnamen. Offen bleibt die eigentliche Kernfrage: die lokalen affinen Blätter überhaupt zu finden (Dot §11, additive Kopplung).
