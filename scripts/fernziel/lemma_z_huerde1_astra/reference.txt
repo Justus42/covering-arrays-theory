@@ -1,0 +1,8 @@
+p=13 forms=81 min=2106 budget=2054 gap=52
+p=19 forms=174 min=8892 budget=6536 gap=2356
+p=31 forms=468 min=68820 budget=28892 gap=39928
+p=13 lines=31110 safe=157 max_through_point=2
+p=5 cylinder_parameters=15625 zero_on_two_or_more=3125
+p=7 degree_p_kernel_dimensions=[6, 4, 3]
+p=13 degree_p_kernel_dimensions=[6, 4, 3]
+p=19 degree_p_kernel_dimensions=[6, 4, 3]
