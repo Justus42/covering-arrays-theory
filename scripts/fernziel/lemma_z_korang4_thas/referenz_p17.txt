@@ -1,0 +1,2 @@
+A1 p=17 k=16: Boegen durch den Rahmen 1365, auf Kegelschnitt 1365, nicht 0
+  Klassen ausserhalb von Kegelschnitten: 0

@@ -1,0 +1,108 @@
+== A1 ebene Boegen ausserhalb von Kegelschnitten
+A1 p=7 k=6: Boegen durch den Rahmen 70, auf Kegelschnitt 30, nicht 40
+  Klasse: 10 Boegen durch den Rahmen, vollstaendig=True, Vertreter [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 4)]
+  Klasse: 30 Boegen durch den Rahmen, vollstaendig=True, Vertreter [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 6)]
+  Klassen ausserhalb von Kegelschnitten: 2
+A1 p=7 k=7: Boegen durch den Rahmen 20, auf Kegelschnitt 20, nicht 0
+  Klassen ausserhalb von Kegelschnitten: 0
+A1 p=11 k=10: Boegen durch den Rahmen 336, auf Kegelschnitt 252, nicht 84
+  Klasse: 84 Boegen durch den Rahmen, vollstaendig=True, Vertreter [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2), (1, 4, 5), (1, 6, 8), (1, 9, 4), (1, 10, 9)]
+  Klassen ausserhalb von Kegelschnitten: 1
+A1 p=11 k=11: Boegen durch den Rahmen 72, auf Kegelschnitt 72, nicht 0
+  Klassen ausserhalb von Kegelschnitten: 0
+A1 p=13 k=12: Boegen durch den Rahmen 660, auf Kegelschnitt 495, nicht 165
+  Klasse: 165 Boegen durch den Rahmen, vollstaendig=True, Vertreter [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2), (1, 4, 5), (1, 5, 4), (1, 7, 10), (1, 9, 12), (1, 10, 7), (1, 12, 9)]
+  Klassen ausserhalb von Kegelschnitten: 1
+A1 p=13 k=13: Boegen durch den Rahmen 110, auf Kegelschnitt 110, nicht 0
+  Klassen ausserhalb von Kegelschnitten: 0
+== A2 Hebungen zu p-Boegen in PG(3,p)
+A2 p=7: Klassen ebener (p-1)-Boegen ausserhalb von Kegelschnitten: 2
+  Klasse [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 4)]...: Hebungen zu p-Boegen 0, davon auf Normkurve 0
+  Klasse [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 6)]...: Hebungen zu p-Boegen 0, davon auf Normkurve 0
+  Kontrolle Kegelschnittbogen: Hebungen 2, davon auf Normkurve 2
+  p-Boegen in PG(3,p) mit nicht-konischer Projektion (normiert): 0
+A2 p=11: Klassen ebener (p-1)-Boegen ausserhalb von Kegelschnitten: 1
+  Klasse [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2)]...: Hebungen zu p-Boegen 0, davon auf Normkurve 0
+  Kontrolle Kegelschnittbogen: Hebungen 2, davon auf Normkurve 2
+  p-Boegen in PG(3,p) mit nicht-konischer Projektion (normiert): 0
+A2 p=13: Klassen ebener (p-1)-Boegen ausserhalb von Kegelschnitten: 1
+  Klasse [(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2)]...: Hebungen zu p-Boegen 0, davon auf Normkurve 0
+  Kontrolle Kegelschnittbogen: Hebungen 2, davon auf Normkurve 2
+  p-Boegen in PG(3,p) mit nicht-konischer Projektion (normiert): 0
+== A3 projektive Invarianz
+A3 normkurve p=7: invariant
+    flaeche: (B,G,delta)=(True, True, 0), Kanten=0, Flaeche=True, sichere Geraden=71, N=4, sigma=1 -> gleich
+    flaeche+punkt: (B,G,delta)=(True, True, 1), Kanten=21, Flaeche=False, sichere Geraden=71, N=4, sigma=1 -> gleich
+    zufall_p2: (B,G,delta)=(False, None, 0), Kanten=371, Flaeche=False, sichere Geraden=71, N=4, sigma=1 -> gleich
+    zufall_p2+3: (B,G,delta)=(False, None, 3), Kanten=412, Flaeche=False, sichere Geraden=71, N=4, sigma=1 -> gleich
+A3 normkurve p=11: invariant
+    flaeche: (B,G,delta)=(True, True, 0), Kanten=0, Flaeche=True, sichere Geraden=122, N=4, sigma=1 -> gleich
+    flaeche+punkt: (B,G,delta)=(True, True, 1), Kanten=55, Flaeche=False, sichere Geraden=122, N=4, sigma=1 -> gleich
+    zufall_p2: (B,G,delta)=(False, None, 0), Kanten=2734, Flaeche=False, sichere Geraden=122, N=4, sigma=1 -> gleich
+    zufall_p2+3: (B,G,delta)=(False, None, 3), Kanten=2877, Flaeche=False, sichere Geraden=122, N=4, sigma=1 -> gleich
+A3 kegel_plus p=7: invariant
+    flaeche: (B,G,delta)=(False, None, 0), Kanten=0, Flaeche=False, sichere Geraden=24, N=12, sigma=3 -> gleich
+    zufall_p2: (B,G,delta)=(False, None, 0), Kanten=255, Flaeche=False, sichere Geraden=24, N=12, sigma=3 -> gleich
+    zufall_p2+3: (B,G,delta)=(False, None, 3), Kanten=316, Flaeche=False, sichere Geraden=24, N=12, sigma=3 -> gleich
+A3 gesamt: OK
+== A4 Bausteine von Satz H fuer allgemeine Spaltenmengen
+A4 p=13: Budget (4) = 2054
+  familie | Bogen | lambda | nu | kompl. Quadrupel | min (5) | T traegt | sichere Geraden | N | Lemma Y | 2nu-1<p | sigma | p>4sigma+2 | (H0) | (H1)
+  normkurve | ja | 2 | 3 | 0 | 2106 | ja | 157 | 2 | ja | ja | 1 | ja | ja | ja
+  normkurve_proj | ja | 2 | 3 | 0 | 2106 | ja | 157 | 2 | ja | ja | 1 | ja | ja | ja
+  kurve_gestoert | nein | 2 | 4 | 18 | 1768 | nein | 2 | 1 | ja | ja | 2 | ja | nein | nein
+  kegel_plus | nein | 2 | 12 | 495 | 1092 | nein | 48 | 24 | nein | nein | 6 | nein | nein | nein
+  zwei_kegel | nein | 3 | 7 | 99 | - | (1) fehlt | 1 | 1 | ja | nein | 4 | nein | nein | nein
+  moment4 | nein | 2 | 4 | 55 | 1794 | nein | 1 | 1 | ja | ja | 6 | nein | nein | nein
+  zufall1 | nein | 3 | 6 | 70 | - | (1) fehlt | 2 | 1 | ja | ja | 3 | nein | nein | nein
+  zufall2 | nein | 3 | 5 | 59 | - | (1) fehlt | 1 | 1 | ja | ja | 3 | nein | nein | nein
+  linie_plus2 | nein | 11 | 12 | 660 | - | (1) fehlt | 864 | 24 | nein | nein | 1 | ja | nein | nein
+  linie_plus3 | nein | 10 | 11 | 580 | - | (1) fehlt | 288 | 6 | nein | nein | 1 | ja | nein | nein
+A4 p=17: Budget (4) = 4658
+  familie | Bogen | lambda | nu | kompl. Quadrupel | min (5) | T traegt | sichere Geraden | N | Lemma Y | 2nu-1<p | sigma | p>4sigma+2 | (H0) | (H1)
+  normkurve | ja | 2 | 3 | 0 | 6256 | ja | 290 | 4 | ja | ja | 1 | ja | ja | ja
+  normkurve_proj | ja | 2 | 3 | 0 | 6256 | ja | 290 | 4 | ja | ja | 1 | ja | ja | ja
+  kurve_gestoert | nein | 2 | 4 | 32 | 5100 | ja | 30 | 4 | ja | ja | 2 | ja | ja | ja
+  kegel_plus | nein | 2 | 16 | 1820 | 2448 | nein | 64 | 32 | nein | nein | 8 | nein | nein | nein
+  zwei_kegel | nein | 3 | 9 | 303 | - | (1) fehlt | 1 | 1 | ja | nein | 5 | nein | nein | nein
+  moment4 | nein | 2 | 4 | 140 | 4862 | ja | 1 | 1 | ja | ja | 8 | nein | ja | nein
+  zufall1 | nein | 3 | 5 | 133 | - | (1) fehlt | 1 | 1 | ja | ja | 4 | nein | nein | nein
+  zufall2 | nein | 3 | 6 | 127 | - | (1) fehlt | 0 | 0 | ja | ja | 3 | ja | nein | nein
+  linie_plus2 | nein | 15 | 16 | 2275 | - | (1) fehlt | 1536 | 32 | nein | nein | 1 | ja | nein | nein
+  linie_plus3 | nein | 14 | 15 | 2107 | - | (1) fehlt | 384 | 6 | nein | nein | 1 | ja | nein | nein
+A4 p=19: Budget (4) = 6536
+  familie | Bogen | lambda | nu | kompl. Quadrupel | min (5) | T traegt | sichere Geraden | N | Lemma Y | 2nu-1<p | sigma | p>4sigma+2 | (H0) | (H1)
+  normkurve | ja | 2 | 3 | 0 | 8892 | ja | 343 | 2 | ja | ja | 1 | ja | ja | ja
+  normkurve_proj | ja | 2 | 3 | 0 | 8892 | ja | 343 | 2 | ja | ja | 1 | ja | ja | ja
+  kurve_gestoert | nein | 2 | 4 | 41 | 8132 | ja | 34 | 2 | ja | ja | 2 | ja | ja | ja
+  kegel_plus | nein | 2 | 18 | 3060 | 3420 | nein | 72 | 36 | nein | nein | 9 | nein | nein | nein
+  zwei_kegel | nein | 3 | 10 | 515 | - | (1) fehlt | 1 | 1 | ja | nein | 6 | nein | nein | nein
+  moment4 | nein | 2 | 4 | 204 | 7524 | ja | 1 | 1 | ja | ja | 9 | nein | ja | nein
+  zufall1 | nein | 3 | 6 | 216 | - | (1) fehlt | 0 | 0 | ja | ja | 4 | ja | nein | nein
+  zufall2 | nein | 3 | 6 | 222 | - | (1) fehlt | 0 | 0 | ja | ja | 4 | ja | nein | nein
+  linie_plus2 | nein | 17 | 18 | 3740 | - | (1) fehlt | 1944 | 36 | nein | nein | 1 | ja | nein | nein
+  linie_plus3 | nein | 16 | 17 | 3516 | - | (1) fehlt | 432 | 6 | nein | nein | 1 | ja | nein | nein
+A4 p=23: Budget (4) = 11684
+  familie | Bogen | lambda | nu | kompl. Quadrupel | min (5) | T traegt | sichere Geraden | N | Lemma Y | 2nu-1<p | sigma | p>4sigma+2 | (H0) | (H1)
+  normkurve | ja | 2 | 3 | 0 | 19734 | ja | 530 | 4 | ja | ja | 1 | ja | ja | ja
+  normkurve_proj | ja | 2 | 3 | 0 | 19734 | ja | 530 | 4 | ja | ja | 1 | ja | ja | ja
+  kurve_gestoert | nein | 2 | 4 | 58 | 17296 | ja | 42 | 4 | ja | ja | 2 | ja | ja | ja
+  kegel_plus | nein | 2 | 22 | 7315 | 6072 | nein | 88 | 44 | nein | nein | 11 | nein | nein | nein
+  zwei_kegel | nein | 3 | 12 | 1139 | - | (1) fehlt | 0 | 0 | ja | nein | 7 | nein | nein | nein
+  moment4 | nein | 2 | 4 | 385 | 15318 | ja | 1 | 1 | ja | ja | 11 | nein | ja | nein
+  zufall1 | nein | 3 | 7 | 450 | - | (1) fehlt | 0 | 0 | ja | ja | 4 | ja | nein | nein
+  zufall2 | nein | 3 | 6 | 380 | - | (1) fehlt | 0 | 0 | ja | ja | 5 | ja | nein | nein
+  linie_plus2 | nein | 21 | 22 | 8645 | - | (1) fehlt | 2904 | 44 | nein | nein | 1 | ja | nein | nein
+  linie_plus3 | nein | 20 | 21 | 8285 | - | (1) fehlt | 528 | 6 | nein | nein | 1 | ja | nein | nein
+A4 p=29: Budget (4) = 23606
+  familie | Bogen | lambda | nu | kompl. Quadrupel | min (5) | T traegt | sichere Geraden | N | Lemma Y | 2nu-1<p | sigma | p>4sigma+2 | (H0) | (H1)
+  normkurve | ja | 2 | 3 | 0 | 52200 | ja | 842 | 4 | ja | ja | 1 | ja | ja | ja
+  normkurve_proj | ja | 2 | 3 | 0 | 52200 | ja | 842 | 4 | ja | ja | 1 | ja | ja | ja
+  kurve_gestoert | nein | 2 | 4 | 105 | 40368 | ja | 28 | 4 | ja | ja | 2 | ja | ja | ja
+  kegel_plus | nein | 2 | 28 | 20475 | 12180 | nein | 112 | 56 | nein | nein | 14 | nein | nein | nein
+  zwei_kegel | nein | 3 | 15 | 3051 | - | (1) fehlt | 0 | 0 | ja | nein | 10 | nein | nein | nein
+  moment4 | nein | 2 | 4 | 819 | 39382 | ja | 1 | 1 | ja | ja | 14 | nein | ja | nein
+  zufall1 | nein | 3 | 7 | 816 | - | (1) fehlt | 0 | 0 | ja | ja | 5 | ja | nein | nein
+  zufall2 | nein | 3 | 7 | 830 | - | (1) fehlt | 0 | 0 | ja | ja | 4 | ja | nein | nein
+  linie_plus2 | nein | 27 | 28 | 23400 | - | (1) fehlt | 4704 | 56 | nein | nein | 1 | ja | nein | nein
+  linie_plus3 | nein | 26 | 27 | 22776 | - | (1) fehlt | 672 | 6 | ja | nein | 1 | ja | nein | nein
