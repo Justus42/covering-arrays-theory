@@ -1,0 +1,258 @@
+### 1 Strukturpruefungen (struktur.py)
+q=25 Andre{1,2}: S1 Spreizung ok (26 Komponenten)
+q=25 Andre{1,2}: S2 2 Familien, je s+1 = 6 Baer-Teilebenen lambda*B; S3 Richtungsmengen = Reguli
+q=25 Andre{1,2}: S4 Schnittmuster je Kosette: Familie {0,5}, fremde Familie {1}, geerbt {1} (1800/1800/4200 Klassen-Geraden-Paare)
+q=25 Andre{1,2}: S5 Familie N1: kopunktal <=> kollinear in PG(3,5), 312500 Tripel
+q=25 Andre{1,2}: S6 Familie N1: 150 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=25 Andre{1,2}: S5 Familie N2: kopunktal <=> kollinear in PG(3,5), 312500 Tripel
+q=25 Andre{1,2}: S6 Familie N2: 150 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=25: 300 zufaellige disjunkte Regulus-Paare, jedes in einem gemeinsamen Andre-Netz
+q=25: 130 Reguli, 1950 Tripel paarweise disjunkt, davon 650 ohne gemeinsames Andre-Netz; Beispiel G = [(0, 1, 1, 0), (1, 5, 5, 3), (1, 5, 6, 8)]
+q=25 subregulaer (3 Reguli, nicht Andre): S1 Spreizung ok (26 Komponenten)
+q=25 subregulaer (3 Reguli, nicht Andre): S2 3 Familien, je s+1 = 6 Baer-Teilebenen lambda*B; S3 Richtungsmengen = Reguli
+q=25 subregulaer (3 Reguli, nicht Andre): S4 Schnittmuster je Kosette: Familie {0,5}, fremde Familie {1}, geerbt {1} (2700/5400/3600 Klassen-Geraden-Paare)
+q=25 subregulaer (3 Reguli, nicht Andre): S5 Familie G0: kopunktal <=> kollinear in PG(3,5), 312500 Tripel
+q=25 subregulaer (3 Reguli, nicht Andre): S6 Familie G0: 150 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=25 subregulaer (3 Reguli, nicht Andre): S5 Familie G1: kopunktal <=> kollinear in PG(3,5), 312500 Tripel
+q=25 subregulaer (3 Reguli, nicht Andre): S6 Familie G1: 150 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=25 Andre{1,2}: S7 Andre-Dualkriterium (gleicher Typ: kopunktal <=> (m,c_m) kollinear), 40000 Proben
+q=25: S8 (x,y)->(x^s,y) bildet Andre[1, 2] auf Andre[3, 4] ab
+q=49 Andre{1,3}: S1 Spreizung ok (50 Komponenten)
+q=49 Andre{1,3}: S2 2 Familien, je s+1 = 8 Baer-Teilebenen lambda*B; S3 Richtungsmengen = Reguli
+q=49 Andre{1,3}: S4 Schnittmuster je Kosette: Familie {0,7}, fremde Familie {1}, geerbt {1} (6272/6272/26656 Klassen-Geraden-Paare)
+q=49 Andre{1,3}: S5 Familie N1: kopunktal <=> kollinear in PG(3,7), 168000 Tripel
+q=49 Andre{1,3}: S6 Familie N1: 392 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=49 Andre{1,3}: S5 Familie N3: kopunktal <=> kollinear in PG(3,7), 168000 Tripel
+q=49 Andre{1,3}: S6 Familie N3: 392 = s^2(s+1) Geraden <-> verschiedene Ebenen nicht durch J
+q=49 Andre{1,3}: S7 Andre-Dualkriterium (gleicher Typ: kopunktal <=> (m,c_m) kollinear), 6000 Proben
+q=49: S8 (x,y)->(x^s,y) bildet Andre[1, 3] auf Andre[2, 4, 5, 6] ab
+q=49: S8 (x,y)->(x^s,y) bildet Andre[1, 2, 4] auf Andre[3, 5, 6] ab
+q=49: 100 zufaellige disjunkte Regulus-Paare, jedes in einem gemeinsamen Andre-Netz
+
+### 2 Schwellen (schwellen.py)
+== Tabelle 1: kleinstes ungerades s (Primzahlpotenz) mit (BL) bzw. (PB) fuer alle h_I = 0,1,2;
+   ab dort gilt es fuer alle groesseren s (geprueft bis s = 400)
+K | s_BL | s_PB_kappe | s_PB_block | Fenster (FF) bei s = s_PB_block, h_I = 2 | 3 im Fenster?
+1 | 5 | 7 | 9 | leer | nein
+2 | 9 | 13 | 13 | leer | nein
+3 | 11 | 17 | 17 | leer | nein
+4 | 17 | 23 | 23 | leer | nein
+5 | 17 | 27 | 27 | leer | nein
+6 | 23 | 37 | 37 | leer | nein
+7 | 23 | 37 | 37 | leer | nein
+8 | 27 | 43 | 43 | leer | nein
+9 | 29 | 47 | 47 | leer | nein
+10 | 37 | 53 | 53 | leer | nein
+
+== Tabelle 2: Bruchstelle. Fuer K >= 2 liegt k = 3 fuer kein s im Fenster;
+   kleinstes k im Fenster (h_I = 2, schlechtester Fall) und Vergleich mit Hall (K = 1)
+s | K=1: k_min, [3,s-4] im Fenster? | K=2: k_min | K=3: k_min | K=4: k_min
+7 | -, nein | - | - | -
+9 | -, nein | - | - | -
+11 | -, nein | - | - | -
+13 | 4, nein | - | - | -
+17 | 3, ja | - | - | -
+19 | 3, ja | - | - | -
+23 | 3, ja | - | - | -
+29 | 3, ja | 8 | - | -
+31 | 3, ja | 8 | - | -
+37 | 3, ja | 7 | 14 | -
+41 | 3, ja | 7 | 13 | -
+43 | 3, ja | 7 | 12 | -
+47 | 3, ja | 7 | 12 | -
+49 | 3, ja | 7 | 11 | 20
+53 | 3, ja | 6 | 11 | 18
+59 | 3, ja | 6 | 11 | 16
+61 | 3, ja | 6 | 10 | 16
+101 | 3, ja | 6 | 9 | 13
+199 | 3, ja | 6 | 9 | 12
+Pruefung: fuer alle ungeraden s <= 400, 2 <= K <= 30, h_I <= 2: 3 nicht im Fenster, L >= 4s+2 > 3(s-2)
+
+== Tabelle 3: groesstes K mit (PB) bzw. (BL) fuer alle h_I, je s (Andre: K_eff = min(K, s-1-K))
+s | K_max(BL) | K_max(PB_kappe) | K_max(PB_block) | (s-1)/2
+7 | 1 | 1 | 0 | 3
+9 | 2 | 1 | 1 | 4
+11 | 3 | 1 | 1 | 5
+13 | 3 | 2 | 2 | 6
+17 | 5 | 3 | 3 | 8
+19 | 5 | 3 | 3 | 9
+23 | 7 | 4 | 4 | 11
+25 | 7 | 4 | 4 | 12
+27 | 8 | 5 | 5 | 13
+29 | 9 | 5 | 5 | 14
+31 | 9 | 5 | 5 | 15
+37 | 11 | 7 | 7 | 18
+41 | 13 | 7 | 7 | 20
+49 | 15 | 9 | 9 | 24
+61 | 19 | 11 | 11 | 30
+81 | 26 | 15 | 15 | 40
+101 | 33 | 19 | 19 | 50
+121 | 39 | 23 | 23 | 60
+199 | 65 | 39 | 39 | 99
+
+### 3 Bruchstelle: verdrehte Kubik (kubik.py)
+== verdrehte Kubik als Familienkappe
+s=7: 8 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=11: 12 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=13: 14 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=17: 18 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=19: 20 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=23: 24 Kappenpunkte, keine 3 kollinear, keine 4 koplanar, Projektion von J bijektiv
+s=7: in GF(49)^2 realisiert; Geraden reeller Richtung nach Zahl der getroffenen Kosetten (je s Punkte): {0: 112, 1: 168, 2: 56, 3: 56}
+s=11: in GF(121)^2 realisiert; Geraden reeller Richtung nach Zahl der getroffenen Kosetten (je s Punkte): {0: 440, 1: 660, 2: 132, 3: 220}
+
+== Zaehlung: Ebenen mit 3 Kappenpunkten = C(s+1,3); freie Punkte hoechstens t
+s | C(s+1,3) | K=1: t, 3 im Fenster?, Widerspruch? | K=2: t, kleinstes k im Fenster, Widerspruch?
+7 | 56 | t<=10, nein, nein | t<=18, k_min=-, nein
+11 | 220 | t<=14, nein, nein | t<=26, k_min=-, nein
+13 | 364 | t<=16, nein, nein | t<=30, k_min=-, nein
+17 | 816 | t<=20, ja, ja | t<=38, k_min=-, nein
+19 | 1140 | t<=22, ja, ja | t<=42, k_min=-, nein
+23 | 2024 | t<=26, ja, ja | t<=50, k_min=10, nein
+29 | 4060 | t<=32, ja, ja | t<=62, k_min=8, nein
+31 | 4960 | t<=34, ja, ja | t<=66, k_min=7, nein
+37 | 8436 | t<=40, ja, ja | t<=78, k_min=7, nein
+41 | 11480 | t<=44, ja, ja | t<=86, k_min=7, nein
+43 | 13244 | t<=46, ja, ja | t<=90, k_min=7, nein
+47 | 17296 | t<=50, ja, ja | t<=98, k_min=6, nein
+53 | 24804 | t<=56, ja, ja | t<=110, k_min=6, nein
+
+### 4 Gegenprobe Typen (typen.py)
+== (a) p = 7, neun Typen (Nr. 421)
+regulaer | 0 | desarguessch: keine Baer-Familie, Methode leer (Boegen existieren) | - | - | -
+Hall {1} | K=1, K_eff=1 | h_I=0: |K|=43, 2t+2=18, BL ja, PB_kappe ja, PB_block ja, Fenster leer ; h_I=1: |K|=42, 2t+2=20, BL ja, PB_kappe ja, PB_block nein, Fenster leer ; h_I=2: |K|=41, 2t+2=22, BL ja, PB_kappe ja, PB_block nein, Fenster leer
+Dickson-FK {1,2,4} | K=3, K_eff=3 | h_I=0: |K|=27, 2t+2=50, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=26, 2t+2=52, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=25, 2t+2=54, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+ausserg. FK | - | nicht subregulaer behandelt | - | - | -
+Andre {1,2} | K=2, K_eff=2 | h_I=0: |K|=35, 2t+2=34, BL ja, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=34, 2t+2=36, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=33, 2t+2=38, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+Andre {1,3} | K=2, K_eff=2 | h_I=0: |K|=35, 2t+2=34, BL ja, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=34, 2t+2=36, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=33, 2t+2=38, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+Andre {1,2,3} | K=3, K_eff=3 | h_I=0: |K|=27, 2t+2=50, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=26, 2t+2=52, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=25, 2t+2=54, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+Andre {3,4} | K=2, K_eff=2 | h_I=0: |K|=35, 2t+2=34, BL ja, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=34, 2t+2=36, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=33, 2t+2=38, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+Andre {1,3,4} | K=3, K_eff=3 | h_I=0: |K|=27, 2t+2=50, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=26, 2t+2=52, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=25, 2t+2=54, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+
+== (b) q = 25 (s = 5), Fables Ebenen mit Andre-/subregulaerer Bauart
+regulaer S1 | 0 | desarguessch: keine Baer-Familie, Methode leer (Boegen existieren) | - | - | -
+Hall S2 | K=1, K_eff=1 | h_I=0: |K|=21, 2t+2=14, BL ja, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=20, 2t+2=16, BL ja, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=19, 2t+2=18, BL ja, PB_kappe ja, PB_block nein, Fenster leer
+Andre {1,2} | K=2, K_eff=2 | h_I=0: |K|=15, 2t+2=26, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=14, 2t+2=28, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=13, 2t+2=30, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+Andre {1,4} (Fastkoerper) | K=2, K_eff=2 | h_I=0: |K|=15, 2t+2=26, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=14, 2t+2=28, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=13, 2t+2=30, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+subregulaer, 3 Reguli | K=3, K_eff=3 | h_I=0: |K|=9, 2t+2=38, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=1: |K|=8, 2t+2=40, BL nein, PB_kappe nein, PB_block nein, Fenster leer ; h_I=2: |K|=7, 2t+2=42, BL nein, PB_kappe ja, PB_block nein, Fenster leer
+
+== (c) q = 27: Andre-Ebene, Norm 1 ersetzt durch y = m x^3
+Schnittgroessen gewoehnlicher Geraden (Steigung nicht ersetzt) mit den Nebenklassen ersetzter Komponenten: {(1,): 4914}
+Keine Baer-Teilebenen (27 kein Quadrat): Kappe in PG(3,s), Ebenen <-> Geraden und Kurve (C) sind nicht definiert; die Methode ist bei q = 27 nicht anwendbar.
+
+### 5 Boegen der Form, unabhaengige Suche (bauen.py, bogen.c)
+q25_regulaer: 10 Paarbahnen, gerechnet 1
+q25_hall: 23 Paarbahnen, gerechnet 23
+q25_andre12: 19 Paarbahnen, gerechnet 19
+q25_andre14: 14 Paarbahnen, gerechnet 14
+q25_subreg3: 32 Paarbahnen, gerechnet 32
+q27_regulaer: 7 Paarbahnen, gerechnet 1
+q27_andre1: 10 Paarbahnen, gerechnet 10
+q25_regulaer paar 0 1 bahn 1 boegen 48 knoten 25998336
+q25_hall paar 0 1 bahn 1 boegen 0 knoten 25999887
+q25_hall paar 0 2 bahn 12 boegen 0 knoten 26026721
+q25_hall paar 0 3 bahn 12 boegen 0 knoten 26011376
+q25_hall paar 0 6 bahn 12 boegen 0 knoten 25987668
+q25_hall paar 0 8 bahn 12 boegen 0 knoten 25979679
+q25_hall paar 2 3 bahn 36 boegen 0 knoten 26041338
+q25_hall paar 2 5 bahn 3 boegen 0 knoten 26026423
+q25_hall paar 2 6 bahn 72 boegen 0 knoten 26013012
+q25_hall paar 2 13 bahn 6 boegen 0 knoten 26013773
+q25_hall paar 2 14 bahn 6 boegen 0 knoten 26013348
+q25_hall paar 3 4 bahn 3 boegen 0 knoten 26014167
+q25_hall paar 3 6 bahn 24 boegen 0 knoten 25993531
+q25_hall paar 3 7 bahn 6 boegen 0 knoten 26013941
+q25_hall paar 3 8 bahn 24 boegen 0 knoten 26012425
+q25_hall paar 3 9 bahn 24 boegen 0 knoten 26007861
+q25_hall paar 3 10 bahn 6 boegen 0 knoten 26010832
+q25_hall paar 6 8 bahn 12 boegen 0 knoten 25938824
+q25_hall paar 6 11 bahn 6 boegen 0 knoten 25936865
+q25_hall paar 6 12 bahn 12 boegen 0 knoten 25937594
+q25_hall paar 6 16 bahn 6 boegen 0 knoten 25943074
+q25_hall paar 6 17 bahn 12 boegen 0 knoten 25927277
+q25_hall paar 6 21 bahn 6 boegen 0 knoten 25936673
+q25_hall paar 6 23 bahn 12 boegen 0 knoten 25930523
+q25_andre12 paar 0 1 bahn 1 boegen 0 knoten 25973792
+q25_andre12 paar 0 2 bahn 12 boegen 0 knoten 26010513
+q25_andre12 paar 0 3 bahn 12 boegen 0 knoten 25998845
+q25_andre12 paar 0 6 bahn 12 boegen 0 knoten 25993501
+q25_andre12 paar 0 8 bahn 12 boegen 0 knoten 25980110
+q25_andre12 paar 2 3 bahn 72 boegen 0 knoten 26027217
+q25_andre12 paar 2 5 bahn 6 boegen 0 knoten 26033141
+q25_andre12 paar 2 6 bahn 72 boegen 0 knoten 25998269
+q25_andre12 paar 2 8 bahn 12 boegen 0 knoten 26004254
+q25_andre12 paar 2 9 bahn 12 boegen 0 knoten 26005808
+q25_andre12 paar 2 11 bahn 12 boegen 0 knoten 25992895
+q25_andre12 paar 2 13 bahn 12 boegen 0 knoten 25999007
+q25_andre12 paar 2 14 bahn 12 boegen 0 knoten 25995746
+q25_andre12 paar 3 4 bahn 6 boegen 0 knoten 26004420
+q25_andre12 paar 3 6 bahn 12 boegen 0 knoten 25973445
+q25_andre12 paar 3 7 bahn 12 boegen 0 knoten 26017315
+q25_andre12 paar 3 10 bahn 12 boegen 0 knoten 25992957
+q25_andre12 paar 3 12 bahn 12 boegen 0 knoten 26006466
+q25_andre12 paar 3 15 bahn 12 boegen 0 knoten 26004124
+q25_andre14 paar 0 1 bahn 1 boegen 0 knoten 25976976
+q25_andre14 paar 0 2 bahn 24 boegen 0 knoten 26015610
+q25_andre14 paar 0 6 bahn 24 boegen 0 knoten 26026552
+q25_andre14 paar 2 3 bahn 12 boegen 0 knoten 26016555
+q25_andre14 paar 2 5 bahn 6 boegen 0 knoten 25996573
+q25_andre14 paar 2 6 bahn 144 boegen 0 knoten 26001388
+q25_andre14 paar 2 7 bahn 24 boegen 0 knoten 25983190
+q25_andre14 paar 2 13 bahn 12 boegen 0 knoten 25990064
+q25_andre14 paar 2 14 bahn 12 boegen 0 knoten 25977155
+q25_andre14 paar 6 8 bahn 24 boegen 0 knoten 25911688
+q25_andre14 paar 6 11 bahn 12 boegen 0 knoten 25911253
+q25_andre14 paar 6 12 bahn 12 boegen 0 knoten 25914307
+q25_andre14 paar 6 17 bahn 12 boegen 0 knoten 25909684
+q25_andre14 paar 6 21 bahn 6 boegen 0 knoten 25914858
+q25_subreg3 paar 0 1 bahn 2 boegen 0 knoten 25901324
+q25_subreg3 paar 0 2 bahn 4 boegen 0 knoten 25892691
+q25_subreg3 paar 0 3 bahn 4 boegen 0 knoten 25922904
+q25_subreg3 paar 0 4 bahn 4 boegen 0 knoten 25898716
+q25_subreg3 paar 0 5 bahn 2 boegen 0 knoten 25904149
+q25_subreg3 paar 0 6 bahn 2 boegen 0 knoten 25936056
+q25_subreg3 paar 0 7 bahn 4 boegen 0 knoten 25873741
+q25_subreg3 paar 0 8 bahn 24 boegen 0 knoten 25896024
+q25_subreg3 paar 0 14 bahn 24 boegen 0 knoten 25892864
+q25_subreg3 paar 0 20 bahn 24 boegen 0 knoten 25895877
+q25_subreg3 paar 2 3 bahn 2 boegen 0 knoten 25954790
+q25_subreg3 paar 2 4 bahn 2 boegen 0 knoten 25885771
+q25_subreg3 paar 2 7 bahn 2 boegen 0 knoten 25924579
+q25_subreg3 paar 2 8 bahn 24 boegen 0 knoten 25909712
+q25_subreg3 paar 2 14 bahn 24 boegen 0 knoten 25907562
+q25_subreg3 paar 2 20 bahn 24 boegen 0 knoten 25904040
+q25_subreg3 paar 8 9 bahn 3 boegen 0 knoten 25994168
+q25_subreg3 paar 8 10 bahn 6 boegen 0 knoten 25991615
+q25_subreg3 paar 8 11 bahn 6 boegen 0 knoten 25994628
+q25_subreg3 paar 8 14 bahn 12 boegen 0 knoten 26002490
+q25_subreg3 paar 8 16 bahn 12 boegen 0 knoten 25998855
+q25_subreg3 paar 8 17 bahn 12 boegen 0 knoten 25997507
+q25_subreg3 paar 8 20 bahn 12 boegen 0 knoten 25995473
+q25_subreg3 paar 8 22 bahn 24 boegen 0 knoten 25998408
+q25_subreg3 paar 14 15 bahn 3 boegen 0 knoten 26012806
+q25_subreg3 paar 14 16 bahn 6 boegen 0 knoten 26003817
+q25_subreg3 paar 14 17 bahn 6 boegen 0 knoten 26004096
+q25_subreg3 paar 14 20 bahn 12 boegen 0 knoten 26002354
+q25_subreg3 paar 14 22 bahn 24 boegen 0 knoten 26000559
+q25_subreg3 paar 20 21 bahn 3 boegen 0 knoten 26003460
+q25_subreg3 paar 20 22 bahn 6 boegen 0 knoten 25998246
+q25_subreg3 paar 20 23 bahn 6 boegen 0 knoten 25994605
+q27_regulaer paar 0 1 bahn 1 boegen 52 knoten 247642369
+q27_andre1 paar 0 1 bahn 1 boegen 0 knoten 247460768
+q27_andre1 paar 0 2 bahn 13 boegen 0 knoten 247595390
+q27_andre1 paar 0 3 bahn 13 boegen 0 knoten 247630042
+q27_andre1 paar 1 2 bahn 13 boegen 0 knoten 247659743
+q27_andre1 paar 1 3 bahn 13 boegen 0 knoten 247557674
+q27_andre1 paar 2 3 bahn 169 boegen 0 knoten 247576276
+q27_andre1 paar 2 4 bahn 39 boegen 0 knoten 247630160
+q27_andre1 paar 2 10 bahn 39 boegen 0 knoten 247641574
+q27_andre1 paar 3 7 bahn 39 boegen 0 knoten 247442485
+q27_andre1 paar 3 11 bahn 39 boegen 0 knoten 247443291
+Summen je Ebene (Paare gewichtet mit Bahngroesse; Boegen mod Translationen):
+q25_andre12: Paare 325, davon mit Bogen 0, max Boegen je Paar 0
+q25_andre14: Paare 325, davon mit Bogen 0, max Boegen je Paar 0
+q25_hall: Paare 325, davon mit Bogen 0, max Boegen je Paar 0
+q25_regulaer: Paare 1, davon mit Bogen 1, max Boegen je Paar 48
+q25_subreg3: Paare 325, davon mit Bogen 0, max Boegen je Paar 0
+q27_andre1: Paare 378, davon mit Bogen 0, max Boegen je Paar 0
+q27_regulaer: Paare 1, davon mit Bogen 1, max Boegen je Paar 52
