@@ -1,0 +1,1 @@
+LOCAL 3 attempts=1246 tests=1000 linear_empty=1000 root_empty=0 paramAC_empty=0 pass=0 anchor_pairs=2021 anchor_geom=1434 param0=168708666 linear=0 anchor_split=9402659 split=0 pac=0 dfs=0 found=0 empty_linear=1434 empty_split=0 empty_pac=0

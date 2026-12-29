@@ -5569,3 +5569,61 @@ Lieferung: [`LEMMA_Z_ENTROPIE_ASTRA.md`](LEMMA_Z_ENTROPIE_ASTRA.md), Kontrollen 
   - Das ist die Antwort auf den Fermat-Bau. Route A wird nicht aufgegeben, sondern **neu zugeschnitten**: kleineres Fenster (c ≈ Q/q²), dafür als zusätzliche Information sehr viele Abstand-2-Paare und ein großes Matching zugleich.
   - Die Strategiefrage aus dem Gegenleseauftrag zu Nachtrag 357 ist damit teilweise vorbeantwortet. Die Gegenlese sollte Satz E, G und U mitprüfen.
   - Kein Eintrag.
+
+## Nachtrag 361 – Opus: Lemma Z, Korang 4, Satz H für alle nicht entarteten Spaltenmengen (Thas / Ball–Lavrauw), #871, 30.12.2026
+
+Lieferung: [`LEMMA_Z_KORANG4_THAS_OPUS.md`](LEMMA_Z_KORANG4_THAS_OPUS.md), Skripte unter `scripts/fernziel/lemma_z_korang4_thas/`. #871 ist bereits gemergt; Kurzabnahme hier zusammen mit der Gegenlese (Nachtrag 362).
+
+- **Satz N:** Jeder p-Bogen in PG(3,p) ist projektiv die Normkurve. Für p = 7, 11, 13 per vollständiger Rechnung, für p = 17 Rechnung A1 plus Lemma K (Kleben nach Thas/Segre), für p ≥ 19 über Ball–Lavrauw Thm. 3 / Kor. 8 plus Lemma K. Thas' Schranke allein trüge erst ab p ≥ 127.
+- **Satz H_B:** Damit gilt Satz H (Nr. 435) für jede Spaltenmenge, in der je vier Spalten unabhängig sind, bei jeder Primzahl p ≥ 13 (δ ≤ 1, unter Literaturinput Z). Lemma P0 regelt die Invarianz aller beteiligten Größen.
+- **Entartete K:** Teilsatz H_ent für λ(K) = 2 unter vier prüfbaren Bedingungen; Lemma 8 / E₄ reichen dort nicht. Offen bleiben λ ≥ 3, die Ausnahmen bei λ = 2 und δ ≥ 2.
+
+## Nachtrag 362 – Gegenlese Helium zu Opus' Thas-Bericht (Nachtrag 361), #875, 30.12.2026
+
+Lieferung: [`GEGENLESE_KORANG4_THAS_HELIUM.md`](GEGENLESE_KORANG4_THAS_HELIUM.md), Prüfskripte unter `scripts/fernziel/gegenlese_korang4_thas_helium/` (eigener Code). Andere Modellfamilie als der Autor (Google gegen Anthropic). Kurzabnahme.
+
+- **Urteil:** Alle Aussagen halten.
+  - Korrekturen betreffen Zitationen (Thas über Hirschfeld–Thas arXiv:2503.06243v1, Ball–Lavrauw arXiv:1705.10940v4, jeweils im Primärtext bestätigt), eine Präzisierung in Lemma K und einen Index in Satz H_B.
+  - Satz N ist für p = 7, 11, 13 vollständig unabhängig nachgerechnet, ebenso die Hebungen und die Zahlen bei p = 17.
+  - H_ent hält (C unter Z); die Einordnung von Lemma 8 / E₄ hält mit Präzisierung.
+- **Reproduktion (Claude):** `bash run_all.sh` in 18 s, „OK: Ausgabe stimmt mit reference.txt überein“.
+- **Eintrag (Claude):** Nr. 435 erweitert. Satz H gilt jetzt für **jeden p-Bogen in PG(3,p)**, p ≥ 13 prim (B, unter Literaturinput Z).
+
+## Nachtrag 363 – Opus: Lemma Z, Korang 3, der Endkern nach Nr. 431, #873, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ENDKERN_OPUS.md`](LEMMA_Z_ENDKERN_OPUS.md), Skripte unter `scripts/fernziel/lemma_z_endkern/`. Kurzabnahme.
+
+- **Ergebnis (C):** Der Endkern ist nicht allgemein ausgeschlossen, aber deutlich enger gefasst.
+  - **Satz BH:** Liegt jeder Kernpunkt auf höchstens p^{1/8}/2 schweren Kerngeraden, so ist τ_W = d. Das schließt jeden Endkern mit beschränkter Kopplung aus, insbesondere endliche Gitter und Netze aus gekoppelten Dreiern.
+  - **Satz R:** Ein Gegenbeispiel braucht einen **Sternpunkt** auf mehr als p^{1/8}/2 schweren Geraden, fast alle davon Tangenten an verschiedene K-Punkte.
+  - Die kleinste nichtkollineare Komponente ist der Doppeldreier (5 Punkte), der wirklich vorkommt. Im iterativen Kern hat jede nichtkollineare Komponente aber mindestens 2 + 2√((1−ε)p) Punkte.
+  - **Satz N (Rechnung):** Für p ∈ {11, 13, 17, 19} und jede nicht kollineare p-Menge K hat C_ε(Z(K)) nur kollineare Komponenten. Dort gibt es also keine Schicht mit nichtkollinearem Endkern; bei p = 7 schon.
+- **Reproduktion (Claude):** Standardlauf `bash run_all.sh` in 446 s, „Alle Referenzvergleiche OK.“ Den Volllauf (`FULL=1`, etwa 15 min auf 4 Kernen) habe ich nicht wiederholt.
+- **Einordnung (Claude):** Die Restklasse ist auf eine scharf beschriebene Sternkonfiguration geschrumpft. Gegenlese gebündelt, wenn der Sternfall angegangen ist. Kein Eintrag.
+
+## Nachtrag 364 – Astra: Ausschluss im Fenster (E) bei Korang fünf, #874, 30.12.2026
+
+Lieferung: [`LEMMA_Z_FENSTER_E_ASTRA.md`](LEMMA_Z_FENSTER_E_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_fenster_e_astra/`. Moonshot zur neuen Kernfrage (Nachtrag 360). Kurzabnahme.
+
+- **Satz 1 (C):** Für eine geradeneinfache blockierende Schicht T = {x : Λx ∈ W} mit rk Λ = 5 (beliebige Umbenennung je Achse) und 0 ≤ c_T ≤ CQ/q² gilt P₂(T) ≪_C qQ (H₄/q)^{1/4}. Dabei ist H_s die größte Spaltenzahl in einem s-dimensionalen Unterraum. Bei H₄ = o(q) scheitert (E), etwa für die Normkurve vom Grad 4.
+- **Satz 2 (C):** Schon H₃ = o(q) erzwingt bei P₂ ≥ εqQ, dass fast alle Spalten in einer Hyperebene liegen (q − H₄ = o(q)).
+- **Lokale Ungleichung (L) (C):** gilt ohne Lift und liefert einen separaten Ausschluss nach Fasertypen.
+- **Offen:** Die allgemeine Kernfrage; bei Korang 5 die Familien mit vielen Spalten in Dimension 3 oder fast in einer Hyperebene.
+- **Reproduktion (Claude):** `bash run_all.sh` < 1 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** Das ist der erste Ausschluss im neuen Fenster (E). Er zeigt auch, dass die Bedingung „viele Abstand-2-Paare“ aus (E) echte Kraft hat: Sie allein schließt Korang-5-Lifts mit verteilten Spalten aus. Gegenlese zusammen mit Satz E (Opus-Auftrag läuft). Kein Eintrag.
+
+## Nachtrag 365 – Dot: André {1,2}, gemeinsame Parameterlisten und Anker-Hall-Filter (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_ANDRE12_LISTEN_DOT.md`](STAERKE5_ANDRE12_LISTEN_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre12_listen_dot/`](../../scripts/fernziel/staerke5_andre12_listen_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Satz P7 (C):** In André {1,2}, Ordnung 49, h_I = 0, Verteilung (7,7), sind beide sichtbaren Siebener-Baer-Kappen **nichteben**. AS11 verschärft sich dort zu b₁, b₂ ≤ 6 und b₁ + b₂ ≤ 11.
+  - Grundlage: alle fünf gemischten Markierungen, alle 140 zulässigen Einstiegsoffsets der zweiten Familie, keine Rechengrenze.
+  - Kein vollständiger Baer-Block erreicht überhaupt die gewöhnliche Suche.
+- **Neue Werkzeuge:**
+  - **Anker-Hall-Lemma (AH):** Auf jeder gewählten Geraden müssen die übrigen Richtungen ein linksvollständiges Matching haben; Kanten ohne Matchingunterstützung dürfen gelöscht werden (exakt über alternierende Wege).
+  - **Bedingte Anker-Unterstützung (BAH):** greift schon bei b = 11, 12 und verlegt den entscheidenden Filter nach vorn.
+  - Astras Listentest (Nr. 439, Satz 2) ist korrekt implementiert und auf vollständigen Blöcken sehr wirksam (99,93 % in einer vollständigen Teilklasse).
+- **Teilbäume (C):** 18 Neuner- und neun Achterpräfixe vollständig gerechnet: 53 545 776 dreierschnittfreie Baer-Wahlen, keine kommt durch.
+- **Offen:** der Rest mit nichtebenen Kappen in beiden Familien und die (6,8)-Verteilung. Ein vollständiger Typausschluss braucht einen geometrischen Satz, der die Hall- oder Anker-Unverträglichkeit für jede nichtebene Kappe erzwingt.
+- **Reproduktion (Claude):** Alle 45 Jobs von Satz P7 (`listtest planar`) einzeln mit Dots Programm nachgerechnet: 1411 s mit zwei Prozessen, alle Ausgaben identisch mit `ref/plane*.txt`. Den übrigen Volllauf (Stichproben, Präfixteilbäume) habe ich nicht wiederholt.
+- **Einordnung (Claude):** Satz P7 ist der zweite exakte Teilsatz für André {1,2}. Die gestufte Suche stößt aber an ihre Grenze; der nächste Schritt muss strukturell sein. Kein Eintrag.

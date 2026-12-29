@@ -1,0 +1,3 @@
+LOCAL surviving pure id=4 dirs=5,8,2,15,7,0, BAER b=14 n=14 6:0 9:0 21:22 28:39 44:19 47:17 3:13 4:44 14:19 22:4 27:13 29:1 34:47 35:4
+ anchor_pairs=5 anchor_geom=4 param0=470596 linear=1 anchor_split=26242 split=0 pac=0 dfs=0 found=0 empty_linear=4 empty_split=0 empty_pac=0
+LOCAL 4 attempts=1239 tests=1000 linear_empty=992 root_empty=8 paramAC_empty=0 pass=0 anchor_pairs=1943 anchor_geom=1427 param0=167885123 linear=8 anchor_split=9356456 split=0 pac=0 dfs=0 found=0 empty_linear=1427 empty_split=0 empty_pac=0
