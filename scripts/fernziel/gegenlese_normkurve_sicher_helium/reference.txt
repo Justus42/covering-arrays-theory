@@ -1,0 +1,19 @@
+p=11 (mod3=2): lines=16226 safe=122 [T_inf=1, iSec=55, rAx=66, iAx=0, spor=0] max_pt=4 pt_dist={0: 671, 1: 562, 2: 11, 4: 220} plane_dist={0: 451, 1: 11, 2: 660, 11: 11, 12: 1} r(x0=0)=12 x0_conic_dist={0: 55, 1: 12, 2: 66} P_inf=1 primal==dual==classes:OK LemmaD:OK
+p=13 (mod3=1): lines=31110 safe=157 [T_inf=1, iSec=78, rAx=0, iAx=78, spor=0] max_pt=2 pt_dist={0: 1274, 1: 14, 2: 1092} plane_dist={0: 754, 1: 14, 2: 1092} r(x0=0)=1 primal==dual==classes:OK LemmaD:OK
+p=17 (mod3=2): lines=89030 safe=290 [T_inf=1, iSec=136, rAx=153, iAx=0, spor=0] max_pt=4 pt_dist={0: 2465, 1: 1922, 2: 17, 4: 816} plane_dist={0: 1649, 1: 17, 2: 2448, 17: 17, 18: 1} r(x0=0)=18 x0_conic_dist={0: 136, 1: 18, 2: 153} P_inf=1 primal==dual==classes:OK LemmaD:OK
+p=19 (mod3=1): lines=137922 safe=343 [T_inf=1, iSec=171, rAx=0, iAx=171, spor=0] max_pt=2 pt_dist={0: 3800, 1: 20, 2: 3420} plane_dist={0: 2318, 1: 20, 2: 3420} r(x0=0)=1 primal==dual==classes:OK LemmaD:OK
+p=23 (mod3=2): lines=293090 safe=530 [T_inf=1, iSec=253, rAx=276, iAx=0, spor=0] max_pt=4 pt_dist={0: 6095, 1: 4578, 2: 23, 4: 2024} plane_dist={0: 4071, 1: 23, 2: 6072, 23: 23, 24: 1} r(x0=0)=24 x0_conic_dist={0: 253, 1: 24, 2: 276} P_inf=1 primal==dual==classes:OK LemmaD:OK
+== Lemma T balance (direct enumeration vs formula (5) vs budget (4)) ==
+p=11 (mod3=2): min= 1122 budget= 1232 T_holds=False
+p=13 (mod3=1): min= 2106 budget= 2054 T_holds=True
+p=17 (mod3=2): min= 6256 budget= 4658 T_holds=True
+p=19 (mod3=1): min= 8892 budget= 6536 T_holds=True
+p=23 (mod3=2): min=19734 budget=11684 T_holds=True
+p=29 (mod3=2): min=52200 budget=23606 T_holds=True
+p=31 (mod3=1): min=68820 budget=28892 T_holds=True
+Coarse bound (p-1)p(p^2-1)/32 > p^2(p-1)+2p: 292 primes 37<=p<2000 OK
+Satz B (C0)-(C2) exact rational check: 444 cases for 11<=p<200 OK
+== Lemma Y threshold N(N-2) < p - 1 ==
+N=2: N(N-2)=0, first prime with N(N-2)<p-1 is p=3
+N=3: N(N-2)=3, first prime with N(N-2)<p-1 is p=5
+N=4: N(N-2)=8, first prime with N(N-2)<p-1 is p=11
