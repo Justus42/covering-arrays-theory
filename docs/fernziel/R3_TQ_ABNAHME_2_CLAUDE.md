@@ -5295,3 +5295,33 @@ Lieferung: [`GDR_LITERATURWACHE_HALL_TRANSLATIONSPUNKT.pdf`](GDR_LITERATURWACHE_
 - **Bezug zu Codes:** Payne–Thas (TGQ der Ordnung 9) und Monzillo–Penttila–Siciliano 2024 benutzen denselben Mechanismus (keine Ovale durch das Translationszentrum in dualen Translationsebenen), aber nur für Ordnung 9 und 16. Die bekannten Linearitätskriterien für additive MDS-Codes (Ball–Gamboa–Lavrauw 2023, Adriaensen–Ball 2023, Penttila–Van de Voorde 2013) setzen alle eine desarguessche Projektion voraus; ein Ausschluss des Hall-Spreads deckt genau die komplementäre Seite ab.
 - **Restprüfungen vor einer Einreichung** (aus dem Bericht): Volltext von Rinaldi 1996 und Korchmáros 1976 (Moulton-Ebenen); Weaver 2026 (Ordnung 25, Ebenenzuordnung); zbMATH-Suche nach Polverino, Kiss und Kantor. Die maßgebliche Literaturwache vor einer Einreichung bleibt bei ChatGPT.
 - **Eintrag (Claude):** Nr. 432 (B), Dots Hall-Ausschluss in der Fassung von Opus' K3, mit dualer Formulierung (K4).
+
+## Nachtrag 342 – Gegenlese Opus zu Astras Blätter-Berichten (Nachtrag 339, 340), #851, 29.12.2026
+
+Lieferung: [`GEGENLESE_LEMMA_Z_BLAETTER_OPUS.md`](GEGENLESE_LEMMA_Z_BLAETTER_OPUS.md), Prüfskripte [`scripts/fernziel/gegenlese_lemma_z_blaetter_opus/`](../../scripts/fernziel/gegenlese_lemma_z_blaetter_opus/). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil: Alle geprüften Sätze halten.** Satz 1 (zwei Blätter), Satz A (Reparatur) und Satz S (drei Blätter) samt Folgerungen; jeder Beweisschritt von Hand, die kleinen Teilschritte in neun eigenen Prüfungen P1–P9, ohne Astras Skripte.
+- **Eine Korrektur der Reichweite:**
+  - Satz 1 genau: τ ≤ (2 + 256√p + 2H_p)c.
+  - Die Folge (St\*) gilt für jedes feste θ und jedes c, η und K spielen keine Rolle.
+  - Mit den Konstanten des Berichts gilt sie aber erst für p > 2^{117}. Sie ist also rein asymptotisch und betrifft nur Schichten in zwei Blättern.
+- **Teil 2 (vermutet):**
+  - Der Faktor √p in Satz 1 ist ein Verlust der Methode; vermutlich τ = O(c) in der Zwei-Blatt-Klasse.
+  - Die Primbedingung sitzt nur in der Phasentrennung; über F_{p^h} scheitert es genau an Teilkörperstruktur, im Einklang mit den Baer-Phantomen.
+  - Die Vierer-Hürde in Satz S betrifft nur Charaktere mit vier vergleichbaren Syndromen.
+- **Reproduktion (Claude):** `bash run_all.sh` in 26 s, „Ausgabe identisch mit referenz.txt“.
+- **Eintrag (Claude):** Nr. 433 (Satz 1 mit Folge, Reichweite nach der Korrektur) und Nr. 434 (Satz A, Satz S), beide B.
+
+## Nachtrag 343 – Opus: Lemma Z Korang 4, Normkurve bei p ≡ 1 mod 3 (Hürde 1), #852, 29.12.2026
+
+Lieferung: [`LEMMA_Z_KORANG4_NORMKURVE_OPUS.md`](LEMMA_Z_KORANG4_NORMKURVE_OPUS.md), Skripte [`scripts/fernziel/lemma_z_korang4_normkurve/`](../../scripts/fernziel/lemma_z_korang4_normkurve/). Kurzabnahme.
+
+- **Ergebnis (C):** Hürde 1, die Konzentration im Raum F_p⁴, bleibt offen, auch bei δ = 0. Bewiesen ist alles, was nach der Konzentration kommt, schärfer als in Nachtrag 338:
+  - **Satz A:** die sicheren Geraden der Normkurve, genau p² − p + 1 (Tangente in P∞, imaginäre Sehnen und Achsen);
+  - **Satz B** (A3-Stabilität, Fourier-Energie und Lochzählung, für jedes K mit einer Ebenenbedingung);
+  - **Korollar R₄\*:** Konzentration bis auf p − 2 − δ Punkte in irgendeiner Hyperebene ⇒ τ_W = δ, für δ ≤ √p/2, p ≥ 13, **ohne Nr. 419**;
+  - Lemma F (fast volle sichere Fläche).
+- **Hürde 1, genau gefasst:** Sie ist gleichwertig damit, dass W eine sichere 2-Fläche enthält. Bei δ = 0 heißt das: jeder MDS-Code der Länge p, Größe p^{p−2}, Abstand 3, der mit RS_{p−4} verschiebungsinvariant ist, ist affin. Für p = 5, 7 per CP-SAT bestätigt.
+- **Verworfen:** Konzentration über A3-Fourier trägt im Raum nicht (Fourier-Träger auf etwa 5/6 aller Formen).
+- **Reproduktion (Claude):** Standardlauf in 16 s, „OK: Ausgabe gleich referenz.txt“ (F1–F3). CP-SAT-Läufe (`--sat`, etwa 1,3 h) nicht wiederholt.
+- **Einordnung (Claude):** Die offene Stelle ist jetzt eine saubere Aussage über MDS-Codes. Kein Eintrag (C).
