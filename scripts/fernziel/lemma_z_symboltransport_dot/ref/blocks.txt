@@ -1,0 +1,3 @@
+block and union exact approximation errors of 117649 [((0, 1), 0), ((0, 1, 2, 3), 4802), ((0, 1, 4, 5), 0), ((2, 3), 4802), ((2, 3, 4, 5), 4802), ((4, 5), 0)]
+transported block paths 60 maximum name distance numerator 2
+global candidate error 28812 of 117649

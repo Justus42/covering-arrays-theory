@@ -1,0 +1,6 @@
+prolonged order 5 holes 10 assoc failure 72/125 noncyclic row transport (4, [2, 3]) asymptotic distance lower 0
+prolonged order 13 holes 41 assoc failure 878/2197 noncyclic row transport (1, [2, 2, 3, 3, 3]) asymptotic distance lower 0
+prolonged order 29 holes 76 assoc failure 5202/24389 noncyclic row transport (1, [2, 6, 7, 7, 7]) asymptotic distance lower 0
+prolonged order 53 holes 142 assoc failure 18396/148877 noncyclic row transport (1, [2, 12, 13, 13, 13]) asymptotic distance lower 13/8427
+prolonged order 101 holes 274 assoc failure 68976/1030301 noncyclic row transport (1, [2, 24, 25, 25, 25]) asymptotic distance lower 325/30603
+prolonged order 149 holes 406 assoc failure 151812/3307949 noncyclic row transport (1, [2, 36, 37, 37, 37]) asymptotic distance lower 925/66603

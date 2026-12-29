@@ -1,0 +1,14 @@
+ORBIT-RAW [((1, 3), 8), ((1, 4), 8), ((1, 6), 8), ((1, 9), 16), ((1, 12), 16), ((1, 14), 16), ((1, 21), 16), ((1, 22), 16), ((1, 27), 16)] sum 120
+INCIDENCE 4900 pairs with offsets: OK
+NORMALIZATION 48 x 50 physical line images: OK
+NEG_SPLIT independent rank 10 10 nvar 10 neq 10
+BAD UNIQUE ROOTS [(30, 45, 38, [3, 15], [3]), (11, 34, 22, [], []), (8, 16, 29, [3, 24], [3]), (39, 5, 40, [], []), (46, 46, 8, [18, 30], [30])]
+NEG_LINEAR independent rank 12 13 nvar 12 neq 15
+POS direct roots 7 degree 9 equations 561 OK
+POS direct roots 10 degree 6 equations 561 OK
+POS direct roots 12 degree 4 equations 561 OK
+POS direct roots 13 degree 3 equations 561 OK
+POS direct roots 14 degree 2 equations 561 OK
+ROOT-INSERT 11 -> 12 old plus roots 21 21 new 15 15 difference 6
+ROOT-INSERT 12 -> 13 old plus roots 21 21 new 15 15 difference 6
+ROOT-INSERT 13 -> 14 old plus roots 18 19 new 12 13 difference 6

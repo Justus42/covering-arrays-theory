@@ -1,0 +1,14 @@
+all line maps miss one value 5 pair fraction 9/25 L/Q lower 27/125
+exhaustive max capacity 5 3 refined L/Q 9/25 witness ((1, 1, 2), (0, 1))
+actual blocking union 5 Q 125 outside 61 max actual capacity 3 all holes 135
+all line maps miss one value 7 pair fraction 13/49 L/Q lower 130/441
+exhaustive max capacity 7 8 refined L/Q 65/196 witness ((6, 1, 1, 2, 1), (1, 1))
+actual blocking union 7 Q 16807 outside 9031 max actual capacity 8 all holes 44590
+all line maps miss one value 11 pair fraction 21/121 L/Q lower 756/2057
+sampled capacity 11 15 upper 17
+all line maps miss one value 31 pair fraction 61/961 L/Q lower 24766/54777
+sampled capacity 31 55 upper 57
+all line maps miss one value 101 pair fraction 201/10201 L/Q lower 975051/2009597
+all line maps miss one value 1009 pair fraction 2017/1018081 L/Q lower 1021652857/2049397053
+one nonline carrier 7 Q 16807 L=c 14406 all slices exact
+full line rounding 7 Q 16807 D 1 L 2401 outside corrected OA 2401

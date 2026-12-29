@@ -1,0 +1,5 @@
+#define NO_SEARCH_MAIN
+#include "search.cpp"
+#include <random>
+int main(){init2();auto hs=hidden();int id=0;for(auto [H,o]:hs){vector<int> bdir;for(int m:B)if(find(H.begin(),H.end(),m)==H.end())bdir.push_back(m);vector<int>R=bdir;R.insert(R.end(),J.begin(),J.end());mt19937 gen(20261229+id);Stats t{};int tries=0,complete=0,empt=0,ac=0,deep=0;while(complete<10000){++tries;State s;for(int h:H)s.dom[h]=0;bool ok=true;for(int m:bdir){U dm=s.dom[m];if(!dm){ok=false;break;}int c;if(s.n<2)c=0;else if(s.n==2)c=sub(m,bdir[0]);else {int g=gen()%pc(dm);while(g--)dm&=dm-1;c=low(dm);}assert(addline(s,m,c,R));}if(!ok)continue;++complete;assert(rawcheck(s));for(int j:J)if(!s.dom[j]){ok=false;break;}if(!ok){++empt;continue;}State z=s;if(!consistency(z,14,t)){++ac;continue;}++deep;U budget=1000000;ordinary(s,14,t,budget);if(t.cap||t.found)dump(s,14,"SAMPLE_REST");}
+ cout<<"SAMPLE "<<id<<" H="<<H[0]<<","<<H[1]<<" attempts="<<tries<<" completed="<<complete<<" initial_empty="<<empt<<" AC_empty="<<ac<<" AC_pass="<<deep;printstats(t);++id;}return 0;}

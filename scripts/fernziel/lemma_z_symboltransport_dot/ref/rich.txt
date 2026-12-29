@@ -1,0 +1,8 @@
+rich line projection loss 7 line size 5 checks 50 max charged 12
+rich line projection loss 17 line size 10 checks 50 max charged 24
+rich line projection loss 31 line size 17 checks 50 max charged 39
+rich line projection loss 61 line size 32 checks 50 max charged 78
+thick two strips 7 largest line 4 translate cap 5 scalar image sizes 7 6
+thick two strips 17 largest line 9 translate cap 15 scalar image sizes 17 16
+thick two strips 31 largest line 16 translate cap 29 scalar image sizes 31 30
+thick two strips 101 largest line 51 translate cap 99 scalar image sizes 101 100

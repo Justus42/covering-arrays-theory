@@ -1,0 +1,3 @@
+separable nonlinear (('0', '0', '0'), '0', '0')
+only cross block mixed term (('0', '16/25', '0'), '16/25', '16/25')
+five altered inputs (('56/625', '284/3125', '64/625'), '2368/15625', '1/25')

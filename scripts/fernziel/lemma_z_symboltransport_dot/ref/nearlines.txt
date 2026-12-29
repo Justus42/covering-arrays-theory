@@ -1,0 +1,8 @@
+one outlier per line 5 pair holes 7 minimum L/Q per 10^6 280000 minimum pL/Q per 10^3 1400
+actual capacity histogram 5 [(0, 1147), (1, 1194), (2, 546), (3, 113)] exact relaxation L/Q 7/25
+one outlier per line 7 pair holes 11 minimum L/Q per 10^6 224489 minimum pL/Q per 10^3 1571
+actual capacity histogram 7 [(0, 71718), (1, 185168), (2, 229717), (3, 169457), (4, 86942), (5, 40180), (6, 18221), (7, 4875), (8, 445), (9, 12), (10, 1)] exact relaxation L/Q 5323/16807
+one outlier per line 11 pair holes 19 minimum L/Q per 10^6 157024 minimum pL/Q per 10^3 1727
+one outlier per line 31 pair holes 59 minimum L/Q per 10^6 103894 minimum pL/Q per 10^3 3220
+one outlier per line 101 pair holes 199 minimum L/Q per 10^6 97387 minimum pL/Q per 10^3 9836
+one outlier per line 1009 pair holes 2015 minimum L/Q per 10^6 82099 minimum pL/Q per 10^3 82838

@@ -1,0 +1,14 @@
+alignment exhaustive affine comparison 3 40
+alignment exhaustive affine comparison 5 40
+alignment exhaustive affine comparison 7 40
+one transposition 5 3 (50, 125, 2)
+two coordinate transpositions 5 3 (80, 125, 4)
+one transposition 7 4 (686, 2401, 2)
+two coordinate transpositions 7 4 (1176, 2401, 4)
+one transposition 257 2 (514, 66049, 2)
+two coordinate transpositions 257 2 (1024, 66049, 4)
+three families [2058, 1372, 1372] reference (6, 1, 0, 0) global losses 0 of 16807
+exact nonlinear OA4 7 slopes 3 5 heap disagreements 228 of 343 delta 3
+exact nonlinear OA4 11 slopes 2 6 heap disagreements 980 of 1331 delta 5
+exact nonlinear OA4 13 slopes 2 5 heap disagreements 1584 of 2197 delta 6
+exact nonlinear OA4 17 slopes 2 9 heap disagreements 3712 of 4913 delta 8
