@@ -1,0 +1,29 @@
+Kappe 255 10 01 01 05 03 01 Rang aller 8: 4
+  eben nach Weglassen von t = 2 (Rang 3)
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 03 01 60 50 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 10 63 41 51 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 12 05 45 61 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 22 33 66 22 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 10 46 36 05 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 10 25 55 04 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+Kappe 255 10 01 01 05 03 65 Rang aller 8: 4
+  Kappe: keine drei kollinear ok
+s = 7 N = 3 : Punkte mit x != 0 auf den s Kosetten: 294 davon auf F = 0: 294 | Fernform x^(s-1)*(x^(s-1)y - y^s): x-Multiplizitaet 6 (Faktor -y^s nicht durch x teilbar)
+    dd Tangentenpunkte >= 240 Bezout 208 ok
+    dh Tangentenpunkte >= 280 Bezout 234 ok
+    hh,b=s Tangentenpunkte >= 273 Bezout 260 ok
+s = 11 N = 2 : Punkte mit x != 0 auf den s Kosetten: 1210 davon auf F = 0: 1210 | Fernform x^(s-1)*(x^(s-1)y - y^s): x-Multiplizitaet 10 (Faktor -y^s nicht durch x teilbar)
+    dd Tangentenpunkte >= 1080 Bezout 504 ok
+    dh Tangentenpunkte >= 1188 Bezout 546 ok
+    hh,b=s Tangentenpunkte >= 1177 Bezout 588 ok
+s = 13 N = 2 : Punkte mit x != 0 auf den s Kosetten: 2028 davon auf F = 0: 2028 | Fernform x^(s-1)*(x^(s-1)y - y^s): x-Multiplizitaet 12 (Faktor -y^s nicht durch x teilbar)
+    dd Tangentenpunkte >= 1848 Bezout 700 ok
+    dh Tangentenpunkte >= 2002 Bezout 750 ok
+    hh,b=s Tangentenpunkte >= 1989 Bezout 800 ok
