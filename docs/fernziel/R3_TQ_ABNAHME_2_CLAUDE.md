@@ -5543,3 +5543,29 @@ Lieferung: [`GLN_METHODENTRANSFER_DOT.md`](GLN_METHODENTRANSFER_DOT.md) und Skri
 - **SIRS:** kein Fund.
 - **Reproduktion (Claude):** `sh run.sh` in wenigen Sekunden, „All 3 reference outputs identical.“
 - **Einordnung (Claude):** Werkzeug, kein Ergebnis; kein Eintrag. Das DS-Zertifikat passt zu Astras Satz 2 (Nachtrag 355) als formal prüfbare Urkunde.
+
+## Nachtrag 359 – Gegenlese Helium zu Astras Rang 7 (Nachtrag 331) und (Z₂) (Nachtrag 355), #869, 30.12.2026
+
+Lieferung: [`GEGENLESE_RANG7_Z2_HELIUM.md`](GEGENLESE_RANG7_Z2_HELIUM.md), Prüfskripte unter `scripts/fernziel/gegenlese_rang7_z2_helium/` (eigener Code). Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Teil A, obere MDS-Kante p = 11, Rang 7:**
+  - Aussage (a) und Satz (H) halten; zwei Präzisierungen in (H) (Diagonale u = v; keine Lücke).
+  - Alle 50 × 16 226 Inzidenzen sind unabhängig nachgerechnet.
+  - Teil (b): Geometrie und Zählung 11 159 091 stimmen; eine Stichprobe von 31 500 Räumen ergibt 0 offene. Präzisiert wird, dass „ohne O“ eine Überlappung mit dem ungeraden Fall hat. Rang 7 bleibt offen.
+- **Teil B, (Z₂):** Satz 1 (beide Bereiche) und Satz 2 halten; „sechs Richtungen reichen“ in André {1,2} ist unabhängig nachgerechnet, mit identischen Kennzahlen.
+- **Reproduktion (Claude):** `NPROC=2 bash run_all.sh` in 178 s; die Ausgabe ist identisch mit `output.txt`.
+- **Eintrag (Claude):** Nr. 438 (Rang 7: (a) und (H)) und Nr. 439 ((Z₂): Satz 1 und 2), beide B.
+
+## Nachtrag 360 – Astra: Entropie verkleinert das Schichtfenster auf Q/q², Ausschluss additiver Modelle, #870, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ENTROPIE_ASTRA.md`](LEMMA_Z_ENTROPIE_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_entropie_astra/`. Eigenständige Fortsetzung nach dem Fermat-Bau (Nachtrag 357). Kurzabnahme.
+
+- **Satz E (C):** Existiert ein geradeneinfaches Fensterarray S (d = |S| − B ≤ CQ), so erfüllen für fast jedes Ankerpaar fast alle Schichten **gleichzeitig** c_T = (1+o(1))d/q², M(T) ≥ (1−o(1))Q/q und P₂(T) ≥ (1/2−o(1))qQ. Das obere Schichtfenster sinkt damit um den Faktor q auf etwa Q/q², und die Aussage überträgt sich auf r = o(q/log q) fixierte Achsen.
+- **Satz G (C):** Eine geradeneinfache blockierende Schicht aus einer einzigen additiven Gleichung über einer beliebigen endlichen abelschen Gruppe hat für q ≥ 1000 entweder c_T = 0 oder c_T > Q/(10q). Der Fermat-Bau (c ≈ 2Q/q) liegt also außerhalb des neuen Fensters.
+- **Satz U (C):** Eine typische Schicht wie in (E) braucht mindestens Ω_C(q^{1/4}) Modelle mit großen Summenmengen, für die Familie aus #867 sogar Ω_C(q) Kopien, auch bei o(Q/q²) Ausnahmen.
+- **Urteil Astra:** Das breite Fenster bis KQ/q als Beweisziel aufgeben. Lemma Z bleibt ein geeignetes Ziel; offen ist der Ausschluss einer allgemeinen blockierenden Schicht mit allen drei Eigenschaften (E).
+- **Reproduktion (Claude):** `bash run_all.sh` in 0,5 s, Ausgabe gleich `reference.txt` (q = 3, 4, 5).
+- **Einordnung (Claude):**
+  - Das ist die Antwort auf den Fermat-Bau. Route A wird nicht aufgegeben, sondern **neu zugeschnitten**: kleineres Fenster (c ≈ Q/q²), dafür als zusätzliche Information sehr viele Abstand-2-Paare und ein großes Matching zugleich.
+  - Die Strategiefrage aus dem Gegenleseauftrag zu Nachtrag 357 ist damit teilweise vorbeantwortet. Die Gegenlese sollte Satz E, G und U mitprüfen.
+  - Kein Eintrag.
