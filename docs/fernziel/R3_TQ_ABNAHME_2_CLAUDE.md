@@ -5162,3 +5162,58 @@ Lieferung: [`LEMMA_Z_SCHWERE_KERNE_DOT.md`](LEMMA_Z_SCHWERE_KERNE_DOT.md) und de
 - **Offen:** ein nichtkollinearer, dreier-gekoppelter Endkern und, bei linearem G, ein universelles Radialzeugnis.
 - **Reproduktion (Claude):** `run.sh` lief in 2 s; alle fünf Referenzvergleiche OK.
 - **Status:** Gegenlese (Claude oder Google) offen; kein Eintrag.
+
+## Nachtrag 333 – Opus: Vermutung B bei p = 7 als Matchingproblem (#841), 29.12.2026
+
+Lieferung: [`STAERKE5_VERMUTUNG_B_P7_OPUS.md`](STAERKE5_VERMUTUNG_B_P7_OPUS.md) und [`scripts/fernziel/staerke5_vermutung_b_p7/`](../../scripts/fernziel/staerke5_vermutung_b_p7/). Kurzabnahme.
+
+- **Nicht entschieden (Abbruchregel).** Der volle Baum für 11 Paare hat nach Knuth-Schätzung 10¹⁴–10¹⁵ Knoten.
+- **Hergeleitet (H, für p ungerade):**
+  - Die Normierung A ↦ gAh, D ↦ h⁻¹Dh erhält DD **und beide** Spreizbedingungen, ohne Drehung. Damit ist K2 aus Nachtrag 329 gelöst.
+  - Koordinaten (m, f, g): Ein Paar bedeutet f_i = f_j.
+  - Die Dreierform DD ist äquivalent zu Im(Δf·Δḡ) ≠ 0, also zu linearen Formen ≠ 0 in den g.
+- **Rechnungen:**
+  - p = 3: höchstens 2 Paare. p = 5: genau 5 Paare, was der BB-Schwelle entspricht, erreicht mit nur 10 Elementen.
+  - p = 7: Zeugen mit 7 Paaren, alle inklusionsmaximal.
+- **Folgerung:** Die Paarzahl allein ist zu schwach. Ein Beweis von B bräuchte die Kopplung von Paarzahl und Größe.
+- **Reproduktion (Claude):** `sh run_all.sh` lief in 456 s; alle Referenzen sind gleich.
+- Kein Eintrag. Vermutung B ist durch Nachtrag 335 möglicherweise **nicht mehr nötig**.
+
+## Nachtrag 334 – Gegenlese Opus zu Dots schweren Kernen (Nachtrag 332) (#842), 29.12.2026
+
+Lieferung: [`GEGENLESE_SCHWERE_KERNE_OPUS.md`](GEGENLESE_SCHWERE_KERNE_OPUS.md) und [`scripts/fernziel/gegenlese_schwere_kerne_opus/`](../../scripts/fernziel/gegenlese_schwere_kerne_opus/). Gegenleser aus anderer Modellfamilie (Claude; Autor OpenAI).
+
+- **Keine Aussage ist falsch.**
+  - Ohne Einschränkung halten: Satz KH, die Dreierkomponenten, Satz J samt Vierstrahlfamilie, der Zerfall bei p = 17 (eigener Vollscan), die Radialgleichung (R)/(RD) und der Drei-Strahl-Satz.
+  - Satz AΔ hält mit Präzisierung (formaler Logarithmus).
+  - Die Zertifikate A und B halten mit Präzisierung (B hat einen eigenen −8-Punkt).
+  - Satz AK und die Momenten-Dualität halten als Schlusskette; die Gradschranke der dualen Kurve ist nur skizziert.
+- **Eigene Familienrechnung:**
+  - Bei p = 7 haben 588 Graphen einen Kern C_{3/4} mit nichtkollinearer Dreierkomponente.
+  - Bei Binomen und Trinomen mit p = 11 bis 23 kommt keiner vor.
+  - Kein Gegenbeispiel-Kandidat.
+- **Reproduktion (Claude):** `run_all.sh` lief in 34 s; alle 7 Referenzvergleiche OK.
+- **Eintrag:** THEOREMS **Nr. 431** (Dots schwere Kerne: Satz KH, Dreierkomponenten, Satz J, p = 17 für d ≤ 2, Satz AΔ, Drei-Strahl-Satz), B. Satz AK und die Momenten-Dualität sind nur als Schlusskette geprüft und nicht eingeschlossen.
+
+## Nachtrag 335 – Dot: Hall-Ebenen – Ausschluss der Bogenform über Baer-Kosetten und Hüllkurve (Upload), 29.12.2026
+
+Lieferung: [`STAERKE5_HALL_BAER_KOPPLUNG_DOT.md`](STAERKE5_HALL_BAER_KOPPLUNG_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_hall_baer_kopplung_dot/`](../../scripts/fernziel/staerke5_hall_baer_kopplung_dot/). Dots eigene Prüfsummen liegen als `SHA256SUMS.dot` bei. Nachtauftrag Dots, außerhalb der Auftragsreihe. Kurzabnahme.
+
+- **Behauptung (C, ungeprüft):** Die Bogenform eines Hall-Dreierschnitts ist ausgeschlossen
+  - für alle ungeraden Primzahlpotenzen s ≥ 11 (Ordnung s²), alle Typen dd, dh und hh;
+  - bei s = 7 (Ordnung 49) für alle drei Typen;
+  - bei s = 9 nur für dd.
+  - Das geht **ohne Additivität, ohne Quotientenkopplung und ohne Spreizungskatalog**, und es umgeht Vermutung B (Nr. 428).
+- **Weg:**
+  1. **Alle sichtbaren Baer-Kosetten** statt nur zwei: Sie bilden eine Kappe S in PG(3,s). Ebenen durch Kappendreier geben gewöhnliche Geraden mit vielen Tangenten.
+  2. **Hüllkurve (Ball–Lavrauw 39):** Freie Punkte sind doppelte Linienfaktoren. Ihre Zahl ist global ≤ 2+h, mit Ball–Lavrauw 2018 Satz 2 (Bögen mit ≥ q−p+4 Punkten sind konisch).
+  3. **Planarität der Kappe:** strukturell für s ≥ 17, mit einem ganzzahligen Profiltest für s = 11, 13.
+  4. **Ebener Block:** Die Offsets liegen auf einem Kegelschnitt. Daraus entsteht die irreduzible Kurve (C) vom Grad 2s−1 (Eisenstein); Bézout erzwingt F | Φ, aber die Fernform hat x^{s−1} statt x². Widerspruch.
+  5. **s = 7:** Ein Rangtest auf allen 159 408 normierten nichtplanaren Baer-Kappen (Polynomraum Q_D) und eine zweite Stufe mit den verborgenen Steigungen lassen einen einzigen hh-Rest übrig. Dieser hat einen ebenen Siebenerblock und fällt mit Schritt 4.
+- **Neue Literatureingänge:** Ball–Lavrauw, Planar arcs (JCTA 2018) Satz 2; Korchmáros 1974; Blokhuis–Kovács–Nagy–Szőnyi 2019.
+- **Reproduktion (Claude):** `NPROC=2 sh run.sh` lief in 599 s mit „Referenzvergleich: OK“, einschließlich der vollständigen Kappenrechnung.
+- **Einordnung (Claude):**
+  - Wenn das hält, ist der Hall-Strang des Stärke-5-Programms **für alle ungeraden Primzahlen p ≥ 7 erledigt**, und der Katalog-Restlauf entfällt endgültig.
+  - Das ist das bisher stärkste MDS-Ergebnis seit OV₅.
+  - **Eine gründliche Fremdgegenlese (Claude oder Google) ist zwingend**, vor allem für §2.2, §4, §8.2/8.3 und §9.1/9.3.
+  - Kein Eintrag.

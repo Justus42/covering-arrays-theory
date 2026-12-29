@@ -1,0 +1,12 @@
+cap 7 6 planes 17 hist [(3, 16), (4, 1)] triples 20 max hole weighted 3 max both 0
+cap 7 8 planes 38 hist [(3, 34), (4, 3), (5, 1)] triples 56 max hole weighted 4 max both 0
+cap 11 12 planes 127 hist [(3, 104), (4, 19), (5, 4)] triples 220 max hole weighted 9 max both 1
+two-channel rank 7 6 8
+two-channel rank 11 6 8
+two-channel rank 13 6 8
+uniform 17 all h
+uniform 19 all h
+uniform 25 all h
+uniform 27 all h
+uniform 81 all h
+uniform 125 all h
