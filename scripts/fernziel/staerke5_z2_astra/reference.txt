@@ -1,0 +1,14 @@
+PG n=34 nullity 1
+abstract n=13 pair nullity 3
+abstract n=13 one-root nullity 2
+abstract n=13 exception nullity 1
+abstract n=13 generic nullity 0
+Andre domains [4, 2, 6, 6, 6, 5]
+product 8640
+dirs 30 11 8 39 46 triple-free 18 linear 18
+dirs 30 11 8 39 43 triple-free 15 linear 15
+dirs 30 11 8 46 43 triple-free 15 linear 15
+dirs 30 11 39 46 43 triple-free 21 linear 20
+dirs 30 8 39 46 43 triple-free 22 linear 22
+dirs 11 8 39 46 43 triple-free 16 linear 15
+dirs 30 11 8 39 46 43 triple-free 5 linear 0
