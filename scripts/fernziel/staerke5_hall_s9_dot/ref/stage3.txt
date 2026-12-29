@@ -1,0 +1,2 @@
+HH9CHECK 52871 10615 01462 63 68 rank_at_least=524 target=524 D=32
+STAGE3 old=1 d32=1 d33=0 cap=0 plane=0 conic=0 rk30=0 rk31=0 rk32=0 rest=0

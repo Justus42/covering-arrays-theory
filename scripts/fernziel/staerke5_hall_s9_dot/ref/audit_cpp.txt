@@ -1,0 +1,12 @@
+ENUM mask=127 stab=2 r=1 raw=7381 caps=9 reps=6 sum=9
+ENUM mask=127 stab=2 r=2 raw=605242 caps=385317 reps=192966 sum=385317
+SIMD arithmetic 531441 triples exhaustive
+RAW7 production prefix=0,0,1,9,37 extensions=4846
+AUDIT 0 12652 00000 01 r7=469 rdel=469 add=28 r8=497 r8D32=522 conic6=0
+AUDIT 2 12214 00000 01 r7=412 rdel=412 add=70 r8=482 r8D32=502 conic6=1
+AUDIT 7 10661 01000 45 r7=475 rdel=475 add=23 r8=498 r8D32=525 conic6=1
+AUDIT 1000 10542 01210 44 r7=497 rdel=497 add=11 r8=508 r8D32=540 conic6=0
+AUDIT 1011 10272 01210 43 r7=490 rdel=490 add=18 r8=508 r8D32=538 conic6=0
+AUDIT 1187 10001 01310 46 r7=490 rdel=490 add=17 r8=507 r8D32=535 conic6=0
+AUDIT 45000 10837 01822 45 r7=497 rdel=497 add=11 r8=508 r8D32=540 conic6=0
+AUDIT 192971 13780 00001 48 r7=483 rdel=483 add=20 r8=503 r8D32=530 conic6=0

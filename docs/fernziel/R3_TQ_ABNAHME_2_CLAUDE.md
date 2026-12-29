@@ -5325,3 +5325,35 @@ Lieferung: [`LEMMA_Z_KORANG4_NORMKURVE_OPUS.md`](LEMMA_Z_KORANG4_NORMKURVE_OPUS.
 - **Verworfen:** Konzentration über A3-Fourier trägt im Raum nicht (Fourier-Träger auf etwa 5/6 aller Formen).
 - **Reproduktion (Claude):** Standardlauf in 16 s, „OK: Ausgabe gleich referenz.txt“ (F1–F3). CP-SAT-Läufe (`--sat`, etwa 1,3 h) nicht wiederholt.
 - **Einordnung (Claude):** Die offene Stelle ist jetzt eine saubere Aussage über MDS-Codes. Kein Eintrag (C).
+
+## Nachtrag 344 – Dot: Hall-Ausschluss bei Ordnung 81 (s = 9, dh und hh) (Upload), 29.12.2026
+
+Lieferung: [`STAERKE5_HALL_S9_DOT.md`](STAERKE5_HALL_S9_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_hall_s9_dot/`](../../scripts/fernziel/staerke5_hall_s9_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Behauptung (C):** Die Typen dh und hh bei s = 9 sind ausgeschlossen. Damit gilt Nr. 432 für **jede ungerade Primzahlpotenz s ≥ 7**, alle Typen, ohne Additivität; dual: kein s²-Bogen und kein Oval durch den Translationspunkt der dualen Hall-Ebene.
+- **Weg:**
+  1. **Neuer Handhebel (CB):** Bei s = 9 genügt schon ein ebener konischer Block von **sechs** Baer-Kosetten. Neu ist der Fernpreis: Die Kurve (C) hat am Fernpunkt Multiplizität s − 1, dazu kommen die s reellen Fernpunkte. Das liefert für hh die fehlenden 12 Schnittpunkte (413 > 408).
+  2. **Reduzierter Hüllraumtest** auf b ausgewählten Kosetten, mit dem richtigen Löschbudget b(r − b + 2), und ein exakter Rangschnitt für billige Erweiterungen.
+  3. **Rechnung:** 192 972 normierte Siebenerkappen auf festen Richtungen, unabhängig gegengezählt (Inzidenzprogramm, rohe Kontrollen ohne Normalform). dh: 35 Reste, keine zulässige Achter-Ergänzung. hh: genau eine Neunermarkierung bleibt; sie fällt bei Grad 32 mit Rang 526 ≥ 524 (unabhängig in Python nachgerechnet).
+- **Reproduktion (Claude):** Volllauf `PYTHONSAFEPATH=1 NPROC=2 sh run.sh` in 2874 s, alle 20 Blöcke beider Stufen sowie Stufe 3, Schlussrang, dh-Nachrechnung und unabhängige Zählung: „Alle Referenzvergleiche identisch.“
+- **Einordnung (Claude):**
+  - Damit ist der Hall-Satz in der runden Fassung „alle ungeraden Primzahlpotenzen s ≥ 7“ vollständig. Für das Stärke-5-Programm (p prim) ändert sich nichts.
+  - Der neue s = 9-Teil braucht noch eine **Fremdgegenlese (Claude oder Google)**, vor allem für (CB), (L) mit dem Teilblock-Budget, den Rangschnitt (5)/(6) und die Vollständigkeit des Siebener-Eingangs (Symmetrie, Ergänzungsrichtungen bei dh).
+  - Kein Eintrag; Nr. 432 bleibt vorerst mit „s = 9 nur dd“.
+
+## Nachtrag 345 – Astra: Lemma Z, Hürde 1 für die Normkurve bei δ = 0 und 1, #854, 29.12.2026
+
+Lieferung: [`LEMMA_Z_HUERDE1_ASTRA.md`](LEMMA_Z_HUERDE1_ASTRA.md), Kontrollen [`scripts/fernziel/lemma_z_huerde1_astra/`](../../scripts/fernziel/lemma_z_huerde1_astra/). Moonshot-Auftrag. Kurzabnahme.
+
+- **Satz H (C):** p prim, p ≡ 1 mod 3, p ≥ 13, Normkurvenspalten. Jede W-Schicht mit δ ∈ {0, 1} enthält eine sichere affine 2-Fläche:
+  - δ = 0: W = x + V, dim V = 2;
+  - δ = 1: die Summe P aller Punkte liegt in W, und W ∖ {P} = x + V.
+  - Damit gilt τ_W = δ, (H1⁰) aus Nachtrag 343 ist bewiesen, und reine 1-Phantome sind ausgeschlossen. Als Codeaussage: Jeder unter RS_{p−4} translationsinvariante MDS-Code der Länge p, Größe p^{p−2} und Abstand 3 ist affin.
+- **Weg:** Momente bis p − 2 (Nachtrag 338), im nächsten Grad ein Teilbarkeitslemma T für alle Hyperebenenschnitte (Varianzargument), dann der **starke Zylindersatz in Dimension 3** und Satz A aus Nachtrag 343; bei δ = 1 eine Projektion entlang der doppelten Sekantenklasse und eine Polynomrechnung im Grad p.
+- **Literatureingang:** Der starke Zylindersatz über Primkörpern wird aus zwei Preprints vom November 2026 übernommen und nicht nachbewiesen: Deng–Li–Zhang, arXiv:2611.11414, und Sziklai, arXiv:2611.12153, jeweils Satz 1.1.
+- **Chen–Huang–Wu–Zhang (arXiv:2612.43509):** Die Methode überträgt sich nicht direkt; Lemma 2.3 bricht schon an der Translation der Minimalrelation (b + s − 1 = p − 2 statt q). Übertragbar ist nur die Idee, lokale Polynome über Schnittbedingungen zu koppeln.
+- **Reproduktion (Claude):** `bash run_all.sh` in 1 s, Ausgabe gleich `reference.txt`. Die Kontrollen prüfen nur endliche Teilschritte (p = 13, 19, 31).
+- **Einordnung (Claude):**
+  - Wenn das hält, ist Hürde 1 für die Normkurve bei kleinem Überschuss gelöst und die Kette E₄ ⇒ Satz S ⇒ R₄\* dort geschlossen. Offen bleiben δ ≥ 2 und allgemeine Spaltenmengen.
+  - Nötig sind eine **Fremdgegenlese (Claude oder Google)**, Schwerpunkt Lemma T (§2) und §§5–7 (δ = 1), und eine kurze **Prüfung der beiden Zylinder-Preprints** (Wortlaut von Satz 1.1, Voraussetzungen, Status).
+  - Kein Eintrag.

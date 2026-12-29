@@ -1,0 +1,7 @@
+DFS n=3 rank0=0 rank1=1 rank2=0
+DFS n=4 rank0=0 rank1=6 rank2=1
+DFS n=5 rank0=0 rank1=21 rank2=81
+DFS n=6 rank0=0 rank1=36 rank2=5787
+DFS n=7 rank0=0 rank1=9 rank2=385317
+RAW5 rank0=0 rank1=1680 rank2=466560
+RAW7 prefix=0,0,1,9,37 extensions=4846
