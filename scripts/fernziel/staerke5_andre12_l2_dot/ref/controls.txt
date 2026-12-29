@@ -1,0 +1,7 @@
+POS regular b=7 d=9 ordinary=34 code=0
+POS regular b=10 d=6 ordinary=34 code=0
+POS regular b=12 d=4 ordinary=34 code=0
+POS regular b=13 d=3 ordinary=34 code=0
+POS regular b=14 d=2 ordinary=34 code=0
+NEG_SPLIT b=14 n=19 4:6 6:19 9:24 12:3 14:41 21:14 22:11 27:23 28:28 29:43 34:19 35:33 44:46 47:23 30:30 11:41 8:47 39:35 46:39
+NEG_LINEAR b=14 n=20 4:6 6:19 9:24 12:3 14:41 21:14 22:11 27:23 28:28 29:43 34:19 35:33 44:46 47:23 30:30 11:41 8:47 39:35 46:39 43:29

@@ -1,0 +1,12 @@
+RAWPAIR (1, 3) relative 115248 full 8 {'initial': 6, 'AC': 2, 'pass': 0}
+RAWPAIR (1, 4) relative 115248 full 25 {'initial': 15, 'AC': 10, 'pass': 0}
+RAWPAIR (1, 14) relative 115248 full 25 {'initial': 7, 'AC': 18, 'pass': 0}
+RAWPAIR (1, 22) relative 115248 full 16 {'initial': 7, 'AC': 9, 'pass': 0}
+RAWPAIR (1, 27) relative 115248 full 11 {'initial': 4, 'AC': 7, 'pass': 0}
+NEAR_INPUT 1 6 marked blocks 168 hist [(294, 168)]
+NEAR_INPUT 1 7 marked blocks 56 hist [(84, 56)]
+NEAR_INPUT 1 8 marked blocks 8 hist [(42, 8)]
+NEAR_INPUT 2 6 marked blocks 168 hist [(294, 168)]
+NEAR_INPUT 2 7 marked blocks 56 hist [(84, 56)]
+NEAR_INPUT 2 8 marked blocks 8 hist [(42, 8)]
+PAIR-ONLY negative: all 561 direction pairs have a compatible pair, full AC fails; domain min/max 1 9

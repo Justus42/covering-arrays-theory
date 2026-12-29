@@ -5404,3 +5404,73 @@ Lieferung: [`LEMMA_Z_ZWEIBLATT_SCHARF_OPUS.md`](LEMMA_Z_ZWEIBLATT_SCHARF_OPUS.md
 - **Hürde:** die Vereinigung über die Richtungen. Zwei Grenzbeispiele zeigen, dass Faserinformation allein nicht weiterträgt (Simplex) und dass reines Kantenzählen um einen Faktor ≳ p/(4(t+1)) scheitert (Nullstellen-Schwelle, exakt bis p = 10007).
 - **Reproduktion (Claude):** `bash run_all.sh` in 62 s, „Ausgabe identisch mit referenz.txt“.
 - **Einordnung (Claude):** Ein sauber begründeter Negativbefund. Für Lemma Z selbst reicht die asymptotische Schranke aus Nr. 433. Die Konstante ist Kosmetik, solange (St\*) für allgemeine Schichten offen ist. Kein Eintrag (C).
+
+## Nachtrag 349 – Gegenlese Opus zu Dots Hall-Ausschluss bei s = 9 (Nachtrag 344), #859, 29.12.2026
+
+Lieferung: [`GEGENLESE_HALL_S9_OPUS.md`](GEGENLESE_HALL_S9_OPUS.md), Prüfer [`scripts/fernziel/gegenlese_hall_s9_opus/`](../../scripts/fernziel/gegenlese_hall_s9_opus/) (eigene F₈₁-Arithmetik, eigenes Programm). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil: Der Ausschluss von dh und hh bei s = 9 hält.** Es gibt nur Präzisierungen (P1–P4), keine ändert ein Ergebnis.
+  - (CB) ist von Hand geprüft; die Normierung (Q) wurde an 17 konkreten Blöcken ausgeführt.
+  - Das Kappenregister ist unabhängig nachgezählt: roh ohne Normalform, mit eigener Normalform, eigenem Stabilisator und Burnside.
+  - Löschbudget, Schwellen und Rangschnitt sind von Hand geprüft.
+  - **dh** ist vollständig unabhängig nachgerechnet; die Restmenge ist identisch mit Dots Liste.
+  - **hh:** Der Endrang 526 ist unabhängig bestätigt, Stufe 2 für den ganzen Block 50000 identisch, Stufe 1 an 28 Siebenern; die übrigen Blöcke stützen sich auf Dots von Claude reproduziertes Programm (Nachtrag 344).
+- **Reproduktion (Claude):** Schnelllauf `NPROC=1 sh run_all.sh --schnell` in 73 s, „Referenz identisch“. Den Volllauf (dh komplett, Block 50000; bei Opus 30 min mit 4 Threads) habe ich nicht wiederholt.
+- **Eintrag (Claude):** Nr. 432 gilt jetzt in der vollen Fassung: **jede ungerade Primzahlpotenz s ≥ 7, alle Typen, ohne Additivität**; dual kein s²-Bogen und kein Oval durch den Translationspunkt.
+
+## Nachtrag 350 – Dot: André {1,2} in Ordnung 49, gestufte Lochbilanz und Ebenenschnittpreis (Upload), 29.12.2026
+
+Lieferung: [`STAERKE5_ANDRE12_L2_DOT.md`](STAERKE5_ANDRE12_L2_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre12_l2_dot/`](../../scripts/fernziel/staerke5_andre12_l2_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Satz AS11 (C):** In jeder Bogenform von André {1,2} der Ordnung 49 mit h_I = 0 gilt b₁ + b₂ ≤ 11. Dabei ist b_i die größte Zahl koplanarer Kappenpunkte der Familie i.
+  - Der Satz gilt ohne Additivität und erfasst auch nichtebene Kappen.
+  - Grundlage ist eine vollständige Rechnung in den Strukturunterklassen: 274 535 603 normierte vollständige Baer-Paare in 2553 Jobs, alle fallen an der Kandidatenkopplung, bevor die Lochbilanz greift.
+  - Eingänge: das Einzelfamilienregister (alle 74 Masken, unabhängig roh gegengezählt) und die Reduktion der verdeckten Paare auf neun Markierungen.
+- **(L_b):** die Lochbilanz für beliebig viele gewählte Kosetten, mit korrekt mitgeführtem Restgrad 16 − b und einer exakten inkrementellen Wurzeleinfügung.
+  - Grenze: Lineare Konsistenz kann erst ab k ≥ d + 2 gewählten geerbten Geraden etwas verwerfen.
+  - Kontrollen: positiv an einem regulären Bogen, negativ an einer konkreten André-Teilwahl.
+- **Abbruch:** Die allgemeine Suche ist zu breit; schon bei b = 10 gibt es mindestens 2·10¹¹ zulässige Präfixe. Der Rest mit kleinen ebenen Anteilen bleibt offen, gefunden wurde keine Bogenform.
+- **Beobachtung:** Der stärkste Filter ist die Mehrfach-Kandidatenkopplung (Arc Consistency), nicht die Lochbilanz; ein einzelnes unvereinbares Richtungspaar genügt nachweislich nicht immer.
+- **Reproduktion (Claude):** Volllauf `JOBS=2 PYTHONSAFEPATH=1 sh run.sh` in 1396 s, einschließlich aller 2553 Strukturjobs und der beiden begrenzten Piloten: „Full reference comparison: OK“.
+- **Einordnung (Claude):** Ein echter Teilsatz für eine Nicht-Hall-Ebene der Ordnung 49, aber kein Ausschluss eines Typs. Gegenlese erst, wenn ein ganzer Typ fällt. Kein Eintrag.
+
+## Nachtrag 351 – Opus: Satz H für alle Primzahlen p ≥ 13, #860, 29.12.2026
+
+Lieferung: [`LEMMA_Z_HUERDE1_ALLE_P_OPUS.md`](LEMMA_Z_HUERDE1_ALLE_P_OPUS.md), Skripte [`scripts/fernziel/lemma_z_huerde1_alle_p/`](../../scripts/fernziel/lemma_z_huerde1_alle_p/). Kurzabnahme.
+
+- **Ergebnis (C, unter Literaturinput Z):** Satz H (Nr. 435) gilt für jede Primzahl p ≥ 13, δ ∈ {0, 1}. Astras Beweis braucht p ≡ 1 mod 3 nur an einer Stelle (§3 → §4). Bei p ≡ 2 mod 3 tragen dort drei neue Aussagen:
+  - **Satz A′:** genau p² + 1 sichere Geraden, nämlich T∞, die imaginären Sehnen und die reellen Achsen;
+  - **Lemma D:** höchstens 4 sichere Geraden durch einen Punkt;
+  - **Lemma Y:** p Punkte mit höchstens N Richtungen und N(N−2) < p − 1 sind kollinear.
+  - Exakte Aufzählung aller Geraden für p = 11, 13, 17, 19, 23, 29.
+- **Korollar R₄\*** gilt auch bei p ≡ 2 mod 3, p ≥ 17, außer für die Fernebene x₀ = 0. Dort liegen p + 1 sichere Geraden (Tangenten eines Kegelschnitts), und Satz B ist nicht anwendbar (Hürde 2, genau benannt).
+- **Reproduktion (Claude):** `bash run_all.sh` in 3 s, „OK“.
+- **Einordnung (Claude):** Satz A′, Lemma D und Lemma Y sind neu und von Claude. Sie brauchen eine Gegenlese aus anderer Familie, bevor Nr. 435 erweitert wird; gebündelt mit dem nächsten Korang-4-Schritt. Kein Eintrag.
+
+## Nachtrag 352 – Astra: Lemma Z, affine Approximation in zwei Blöcken und wechselnde Prüfmatrizen, #861, 29.12.2026
+
+Lieferung: [`LEMMA_Z_ALLGEMEIN2_ASTRA.md`](LEMMA_Z_ALLGEMEIN2_ASTRA.md), Kontrollen [`scripts/fernziel/lemma_z_allgemein2_astra/`](../../scripts/fernziel/lemma_z_allgemein2_astra/). Moonshot-Auftrag. Kurzabnahme.
+
+- **Ergebnis (C):** (St\*) für allgemeine Schichten bleibt offen. Neu sind notwendige Bedingungen für großes Matching, über die affine Approximation der Ausgabefunktion in zwei Eingabeblöcken:
+  - **Satz A:** Ist der mittlere Abstand zu blockweise affinen Abbildungen klein, gibt es ein gemeinsames affines Blatt P mit |T ∖ P| ≪ uQ, also M ≪ uQ. Für zwei Blöcke linearer Größe ohne externen Inzidenzsatz.
+  - **Satz R:** Ein Gegenbeispiel im Fenster mit M ≥ θpc muss für jede Wahl einen lokalen Abstand d_m ≫ min((m/p)², mc/Q) haben, ebenso die Fehlerwahrscheinlichkeit eines Vier-Werte-Tests.
+  - Schnittfassung (§13) für wechselnde Ausgabepaare; frühere Fassung (§§1–7) mit wechselnden Prüfmatrizen in Satz S.
+- **Hürde:** Eine unbedingte obere Schranke für die Testfehler fehlt.
+- **Reproduktion (Claude):** `bash run_all.sh` in 2 s, Ausgabe gleich `referenz.txt`.
+- **Einordnung (Claude):** Satz R ist eine Art Linearitätstest-Dichotomie: Ein Gegenbeispiel müsste nach allen Seiten deutlich nichtaffin sein. Das wäre der Ansatz für eine Gegenbeispiel-Suche oder einen Stabilitätssatz. Gegenlese gebündelt, wenn Astra weiterkommt. Kein Eintrag.
+
+## Nachtrag 353 – Dot: Lemma Z, gemeinsamer Symboltransport und kollektiver Lochpreis (Upload), 29.12.2026
+
+Lieferung: [`LEMMA_Z_SYMBOLTRANSPORT_DOT.md`](LEMMA_Z_SYMBOLTRANSPORT_DOT.md) und Kontrollen unter [`scripts/fernziel/lemma_z_symboltransport_dot/`](../../scripts/fernziel/lemma_z_symboltransport_dot/) (Dots `SHA256SUMS`, geprüft). Eigenständiger Nachtangriff im Anschluss an Nachtrag 352. Kurzabnahme; gelesen sind §0, §2 und §§11–12, der Rest überflogen.
+
+- **(St\*) allgemein bleibt offen.** Neu (alles C, Handbeweise):
+  - **Satz G / Satz S:** Die gemeinsame Benennung der Symbole ist keine Eingangsannahme mehr. Drei sich kreuzende Familien lokal affin-isotoper Blätter erzwingen eine gemeinsame Benennung zu absoluten Konstanten (L_I^gemeinsam ≤ L_I + 200(2L_I + L_J + L_K)), ohne Faktor p je Achse. Damit entfällt eine Voraussetzung von Astras Satz V (#861).
+  - **Satz B:** dieselbe Aussage mit kleinen, überlappenden Eingabeblöcken.
+  - **Satz T:** τ = O(c) für separable Ausgabemodelle F(x) = b + Σ v_i(x_i), deren Träger dünn oder mehrheitsreich sind (bis auf o(√p) Ausnahmen), p prim, c ≤ KQ/p. Mittel: Satz K (Paarpreis dünner Kurven), Satz R (kollektiver Lochpreis), Satz H (Mehrheitsgeraden), Satz W (Richtungsabschluss). Das ist ein neuer unendlicher Bereich von (St\*) ohne Korang- oder Syndromliste.
+  - **Grenze des Zyklusansatzes:** exakte Vier-Spalten-OAs über Primzahlen mit verschiedenen additiven Benennungen, und fast assoziative lateinische Quadrate weit weg von jeder zyklischen Benennung. Das sind keine Gegenbeispiele bei Länge p.
+- **Offene Stellen (§11):** Die additive Kopplung, also das Finden der lokalen Blätter, und dicke separable Kurven ohne Mehrheitsgerade und ohne kleine Translationsüberlappung.
+- **Reproduktion (Claude):** `sh run.sh` in 8 s, „Alle acht Referenzausgaben identisch.“
+- **Einordnung (Claude):**
+  - Satz S hängt für die Anwendung an Astras Satz V (#861), der selbst noch nicht gegengelesen ist.
+  - Dot empfiehlt, erst beide Transferwerkzeuge (Astras §§8–13 und Dots S/B/T) gegenzulesen, bevor weitergerechnet wird. Das ist sinnvoll: Die Gegenlese aus einer anderen Familie (Claude oder Google) sollte beide Berichte gebündelt prüfen.
+  - Kein Eintrag.

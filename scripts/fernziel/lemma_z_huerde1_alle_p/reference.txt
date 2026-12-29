@@ -1,0 +1,88 @@
+(c) Bilanz (5) gegen Budget (4), alle Formen in H_0 aufgezaehlt
+ p  p%3  beitragende Formen  min(5)  Budget(4)  T folgt
+ 5  2       13        60       110  nein
+ 7  1       24       210       308  nein
+11  2       58      1122      1232  nein
+13  1       81      2106      2054  ja
+17  2      139      6256      4658  ja
+19  1      174      8892      6536  ja
+23  2      256     19734     11684  ja
+29  2      409     52200     23606  ja
+31  1      468     68820     28892  ja
+(d) grobe Schranke fuer 2251 Primzahlen 37 <= p < 20000 (davon 1131 mit p = 2 mod 3): gilt ueberall
+== p = 11  (p mod 3 = 2)
+Geraden insgesamt: 16226
+sichere Geraden: 122
+Klassen: T_inf 1, imag_sehne 55, reelle_achse 66, imag_achse 0, sporadisch 0
+Vorhersage Satz A' (T_inf + imag. Sehnen + reelle Achsen, p^2+1 = 122): gleich
+max. sichere Geraden durch einen Punkt: 4
+Verteilung (Anzahl -> Punkte): 0->671, 1->562, 2->11, 4->220
+(p+3)/2 = 7.0; Maximum darunter: ja
+Punktformel an allen 1464 Punkten: gilt
+Punkte mit 4 Geraden: 220; Vorhersage (p^2-p)(p+1)/6 = C(p+1,3) = 220: gleich
+freie Ebenen, r -> Anzahl: 0->451, 1->11, 2->660, 11->11, 12->1
+freie Ebenen mit r >= 3 = die p+1 Schmiegebenen (r = p bzw. p+1 bei x0 = 0): ja
+Ebene x0 = 0: 12 sichere Geraden, max. durch einen Punkt der Ebene 2, durch P_inf 1
+== p = 13  (p mod 3 = 1)
+Geraden insgesamt: 31110
+sichere Geraden: 157
+Klassen: T_inf 1, imag_sehne 78, reelle_achse 0, imag_achse 78, sporadisch 0
+Vorhersage Satz A (T_inf + imag. Sehnen + imag. Achsen, p^2-p+1 = 157): gleich
+max. sichere Geraden durch einen Punkt: 2
+Verteilung (Anzahl -> Punkte): 0->1274, 1->14, 2->1092
+(p+3)/2 = 8.0; Maximum darunter: ja
+Punktformel an allen 2380 Punkten: gilt
+freie Ebenen, r -> Anzahl: 0->754, 1->14, 2->1092
+freie Ebenen mit r >= 3: 0; Schmiegebenen tragen r in [0, 1]
+Ebene x0 = 0: 1 sichere Geraden, max. durch einen Punkt der Ebene 1, durch P_inf 1
+== p = 17  (p mod 3 = 2)
+Geraden insgesamt: 89030
+sichere Geraden: 290
+Klassen: T_inf 1, imag_sehne 136, reelle_achse 153, imag_achse 0, sporadisch 0
+Vorhersage Satz A' (T_inf + imag. Sehnen + reelle Achsen, p^2+1 = 290): gleich
+max. sichere Geraden durch einen Punkt: 4
+Verteilung (Anzahl -> Punkte): 0->2465, 1->1922, 2->17, 4->816
+(p+3)/2 = 10.0; Maximum darunter: ja
+Punktformel an allen 5220 Punkten: gilt
+Punkte mit 4 Geraden: 816; Vorhersage (p^2-p)(p+1)/6 = C(p+1,3) = 816: gleich
+freie Ebenen, r -> Anzahl: 0->1649, 1->17, 2->2448, 17->17, 18->1
+freie Ebenen mit r >= 3 = die p+1 Schmiegebenen (r = p bzw. p+1 bei x0 = 0): ja
+Ebene x0 = 0: 18 sichere Geraden, max. durch einen Punkt der Ebene 2, durch P_inf 1
+== p = 19  (p mod 3 = 1)
+Geraden insgesamt: 137922
+sichere Geraden: 343
+Klassen: T_inf 1, imag_sehne 171, reelle_achse 0, imag_achse 171, sporadisch 0
+Vorhersage Satz A (T_inf + imag. Sehnen + imag. Achsen, p^2-p+1 = 343): gleich
+max. sichere Geraden durch einen Punkt: 2
+Verteilung (Anzahl -> Punkte): 0->3800, 1->20, 2->3420
+(p+3)/2 = 11.0; Maximum darunter: ja
+Punktformel an allen 7240 Punkten: gilt
+freie Ebenen, r -> Anzahl: 0->2318, 1->20, 2->3420
+freie Ebenen mit r >= 3: 0; Schmiegebenen tragen r in [0, 1]
+Ebene x0 = 0: 1 sichere Geraden, max. durch einen Punkt der Ebene 1, durch P_inf 1
+== p = 23  (p mod 3 = 2)
+Geraden insgesamt: 293090
+sichere Geraden: 530
+Klassen: T_inf 1, imag_sehne 253, reelle_achse 276, imag_achse 0, sporadisch 0
+Vorhersage Satz A' (T_inf + imag. Sehnen + reelle Achsen, p^2+1 = 530): gleich
+max. sichere Geraden durch einen Punkt: 4
+Verteilung (Anzahl -> Punkte): 0->6095, 1->4578, 2->23, 4->2024
+(p+3)/2 = 13.0; Maximum darunter: ja
+Punktformel an allen 12720 Punkten: gilt
+Punkte mit 4 Geraden: 2024; Vorhersage (p^2-p)(p+1)/6 = C(p+1,3) = 2024: gleich
+freie Ebenen, r -> Anzahl: 0->4071, 1->23, 2->6072, 23->23, 24->1
+freie Ebenen mit r >= 3 = die p+1 Schmiegebenen (r = p bzw. p+1 bei x0 = 0): ja
+Ebene x0 = 0: 24 sichere Geraden, max. durch einen Punkt der Ebene 2, durch P_inf 1
+== p = 29  (p mod 3 = 2)
+Geraden insgesamt: 733382
+sichere Geraden: 842
+Klassen: T_inf 1, imag_sehne 406, reelle_achse 435, imag_achse 0, sporadisch 0
+Vorhersage Satz A' (T_inf + imag. Sehnen + reelle Achsen, p^2+1 = 842): gleich
+max. sichere Geraden durch einen Punkt: 4
+Verteilung (Anzahl -> Punkte): 0->12209, 1->8962, 2->29, 4->4060
+(p+3)/2 = 16.0; Maximum darunter: ja
+Punktformel an allen 25260 Punkten: gilt
+Punkte mit 4 Geraden: 4060; Vorhersage (p^2-p)(p+1)/6 = C(p+1,3) = 4060: gleich
+freie Ebenen, r -> Anzahl: 0->8149, 1->29, 2->12180, 29->29, 30->1
+freie Ebenen mit r >= 3 = die p+1 Schmiegebenen (r = p bzw. p+1 bei x0 = 0): ja
+Ebene x0 = 0: 30 sichere Geraden, max. durch einen Punkt der Ebene 2, durch P_inf 1

@@ -1,0 +1,12 @@
+opposite parabolas 7 holes 6 energy 21 translate cap 1
+opposite parabolas 11 holes 10 energy 55 translate cap 1
+opposite parabolas 17 holes 16 energy 136 translate cap 1
+opposite parabolas 31 holes 30 energy 465 translate cap 1
+opposite parabolas 61 holes 60 energy 1830 translate cap 1
+family 7 2 3 threshold 3 (1, 48, 63, 42, 21, 14, '819/16')
+family 11 3 7 threshold 5 (2, 929, 1107, 977, 130, 64, '3535/8')
+family 17 4 8 threshold 8 (3, 2884, 3857, 3585, 272, 68, '1568')
+family 31 3 16 threshold 8 (2, 42249, 54318, 52518, 1800, 244, '43020')
+family 61 4 24 threshold 14 (3, 374526, 499599, 488739, 10860, 728, '12995640/31')
+family 101 5 30 threshold 21 (4, 1627443, 2194011, 2153911, 40100, 1610, '31602750/17')
+two opposite neighbors 17 pair loss 136 lower 136

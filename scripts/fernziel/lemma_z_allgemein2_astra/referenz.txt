@@ -1,0 +1,22 @@
+p=5 lines=806 three_joins=6
+p=5 rank=3 gaps=3..3 max_reps=1 hits=[(0, 44), (1, 30), (2, 20), (5, 1)]
+p=5 rank=4 gaps=16..16 max_reps=4 hits=[(0, 44), (1, 52), (2, 24)]
+p=5 admissible=16 equal=72 core_only=288
+p=7 lines=2850 three_joins=8
+p=7 rank=3 gaps=5..5 max_reps=1 hits=[(0, 132), (1, 70), (2, 84), (7, 1)]
+p=7 rank=4 gaps=36..36 max_reps=6 hits=[(0, 114), (1, 150), (2, 72)]
+p=7 admissible=7 equal=18 core_only=87
+p=3 scalar functions=19683 distances=[(0, 27), (1, 486), (2, 3888), (3, 11880), (4, 3240), (5, 162)]
+p=5 lines=3 families=20 min_bad=2
+p=5 lines=4 families=250 min_bad=3
+p=5 lines=5 families=1770 min_bad=3
+p=7 lines=3 families=42 min_bad=2
+p=7 lines=4 families=1071 min_bad=3
+p=7 lines=5 families=16205 min_bad=3
+p=7 lines=6 families=178360 min_bad=4
+p=7 lines=7 families=1533938 min_bad=4
+p=5 biaffine max_projection_loss=[(0, 1), (20, 32), (36, 4), (40, 12), (44, 464), (50, 112)]
+p=5 i=0 uncovered=36 strict=16
+p=5 i=1 uncovered=36 strict=16
+p=7 i=0 uncovered=78 strict=36
+p=7 i=1 uncovered=78 strict=36
