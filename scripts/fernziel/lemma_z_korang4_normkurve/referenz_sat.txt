@@ -1,0 +1,53 @@
+== S1 A3-Schichten ohne sichere 2-Flaeche
+p=7 delta0=0 u=(0, 0, 0, 1) r=0 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 0, 1, 0) r=2 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 1, 0, 0) r=3 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 1, 0, 1) r=4 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 1, 1, 3) r=3 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 1, 1, 4) r=2 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(0, 1, 1, 6) r=4 |D|=16: INFEASIBLE
+p=7 delta0=0 u=(1, 0, 0, 0) r=1 |D|=21: INFEASIBLE
+p=7 delta0=0 u=(1, 0, 0, 2) r=1 |D|=21: INFEASIBLE
+p=7 delta0=0 u=(1, 0, 0, 3) r=1 |D|=21: INFEASIBLE
+p=7 delta0=0 u=(1, 0, 1, 0) r=2 |D|=21: INFEASIBLE
+p=7 delta0=0 u=(1, 0, 1, 1) r=0 |D|=21: INFEASIBLE
+p=7 delta0=0 u=(1, 1, 0, 3) r=0 |D|=21: INFEASIBLE
+p=7 delta0=1 u=(0, 0, 0, 1) r=0 |D|=16: INFEASIBLE
+p=7 delta0=1 u=(0, 0, 1, 0) r=2 |D|=16: UNKNOWN
+p=7 delta0=1 u=(0, 1, 0, 0) r=3 |D|=16: UNKNOWN
+p=7 delta0=1 u=(0, 1, 0, 1) r=4 |D|=16: UNKNOWN
+p=7 delta0=1 u=(0, 1, 1, 3) r=3 |D|=16: UNKNOWN
+p=7 delta0=1 u=(0, 1, 1, 4) r=2 |D|=16: INFEASIBLE
+p=7 delta0=1 u=(0, 1, 1, 6) r=4 |D|=16: UNKNOWN
+p=7 delta0=1 u=(1, 0, 0, 0) r=1 |D|=21: UNKNOWN
+p=7 delta0=1 u=(1, 0, 0, 2) r=1 |D|=21: UNKNOWN
+p=7 delta0=1 u=(1, 0, 0, 3) r=1 |D|=21: UNKNOWN
+p=7 delta0=1 u=(1, 0, 1, 0) r=2 |D|=21: UNKNOWN
+p=7 delta0=1 u=(1, 0, 1, 1) r=0 |D|=21: INFEASIBLE
+p=7 delta0=1 u=(1, 1, 0, 3) r=0 |D|=21: INFEASIBLE
+p=13 delta0=0 u=(0, 0, 0, 1) r=0 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 0, 1, 0) r=0 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 0, 0) r=1 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 0, 2) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 2) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 3) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 4) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 5) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 8) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(0, 1, 1, 12) r=2 |D|=67: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 0, 0) r=1 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 0, 2) r=0 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 0, 4) r=0 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 1, 5) r=0 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 2, 0) r=2 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 0, 2, 2) r=0 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 1, 0, 2) r=0 |D|=78: INFEASIBLE
+p=13 delta0=0 u=(1, 1, 0, 7) r=0 |D|=78: INFEASIBLE
+== X1 Projektion von einer Spalte
+p=5: OPTIMAL
+  |Y|=25, max |Y cap Ebene| = 15
+p=7: OPTIMAL
+  |Y|=49, max |Y cap Ebene| = 25
+== S2 4D: W-Schicht ohne sichere 2-Flaeche
+p=7 delta=0 modus=flaeche (sichere Geraden 71): UNKNOWN
+p=7 delta=2 modus=flaeche (sichere Geraden 71): UNKNOWN

@@ -1,0 +1,15 @@
+P1 Newton/lcm: d=2 V=30: 113521 Folgen, 0 Fehler, d=3 V=30: 1155081 Folgen, 0 Fehler, d=4 V=24: 1970193 Folgen, 0 Fehler, d=5 V=16: 152119 Folgen, 0 Fehler, d=6 V=12: 12517 Folgen, 0 Fehler -> ok
+P2 Ein-Faktor: 377 zulaessige Gesetze (p=5,7,11); min P/(a(1-a)/2) = 1.2833 (>=1 noetig); max Var/E(Gf)^2 = 2.480 (<=64 noetig) -> ok
+P3 Folgerung F_5^3, Gesetz {1,2}: max Var f/(sqrt(n)E(g-f)) = 0.6062 (<=128 noetig) -> ok
+P4 Produktrechnung: |Var-Zerlegung| <= 2.8e-17; max sum W_i^2/(t/(1-t)) = 0.1108; max sum P_i W_i^2/(t^2/(1-t)) = 0.1391 (beide <=1 noetig) -> ok
+P5 Dreiecksargument: kleinstes gefundenes max_I|..|/(Delta^2 A) = 0.2653 bei (Delta,B',C') = (1.0, 0.6318, 0.6318) (Bericht c0 = 0.005) -> ok
+P6 Lagrange-Schranke 2^(k-1)/(4delta)^(k-1): max Verhaeltnis = 0.4702 (<=1 noetig) -> ok
+P7 Ebene p=11: 522673 Einzelpruefungen der Paarzaehlungen -> ok
+P8 effektive Schwelle Satz 1: Gitterlemma (a) gilt ab m = 5 (p >= 2^4); (St*) mit theta = 5/48 aus Satz-1-Konstanten erst ab m = 118, also p > 2^117
+P9 Schwellenbeispiel (Zwei Blaetter, Fenster c ~ Q/p):
+   p=101: c*p/Q=1.138, tau_cover/c <= 3.331, Kosten 'kleineren Blattteil loeschen'/c = 1.5 (= 0.150 sqrt(p)), beta(1-beta)Q/c = 0.5
+   p=1009: c*p/Q=0.996, tau_cover/c <= 1.696, Kosten 'kleineren Blattteil loeschen'/c = 3.1 (= 0.097 sqrt(p)), beta(1-beta)Q/c = 3.1
+   p=10007: c*p/Q=0.988, tau_cover/c <= 1.880, Kosten 'kleineren Blattteil loeschen'/c = 7.7 (= 0.077 sqrt(p)), beta(1-beta)Q/c = 7.7
+   p=100003: c*p/Q=1.008, tau_cover/c <= 2.046, Kosten 'kleineren Blattteil loeschen'/c = 21.4 (= 0.068 sqrt(p)), beta(1-beta)Q/c = 20.4
+   -> ok
+GESAMT: ok
