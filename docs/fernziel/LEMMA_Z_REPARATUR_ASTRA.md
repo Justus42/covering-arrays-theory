@@ -41,6 +41,13 @@ Koordinatenweise Symbolumbenennungen sind vor der Wahl von H erlaubt.
   `λ_w d` mit `λ_w ≠ 0` ersetzen. Die Reparatur verklebt diese
   Schnitte durch eine Permutation (§6).
 
+**Fortsetzung.** [Struktur in Schnitten](LEMMA_Z_STRUKTUR_ASTRA.md)
+behandelt für das Matching drei beliebige Syndrome und wechselnde
+Listen in Koordinatenschnitten. Die beiden Hürden am Ende von §7
+werden dort für Dreierlisten überwunden. Satz A hier liefert zusätzlich
+die Reparatur zu einem exakten OA unter der Annahme der arithmetischen
+Folge.
+
 Für beliebige T bleibt (St*) offen. Insbesondere gibt es hier keinen
 Satz, der die obige Konzentration der Syndrome erzwingt. §7 gibt eine
 notwendige Bedingung für Gegenbeispiele. Alle mathematischen Aussagen

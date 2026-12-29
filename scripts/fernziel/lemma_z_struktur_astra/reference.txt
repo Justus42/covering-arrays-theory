@@ -1,0 +1,4 @@
+phases p=7 n=5 labels=[(0, 0), (1, 5), (1, 6)] tests=1026 min=4
+phases p=11 n=5 labels=[(0, 0), (0, 1), (0, 3)] tests=3990 min=4
+plane p=5 multisets=118755 sets=53130 no_loss=10
+slices p=5 excess=19 occupied_projection_losses=[19, 19, 19, 19]
