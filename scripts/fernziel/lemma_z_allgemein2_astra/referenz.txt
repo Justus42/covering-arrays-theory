@@ -1,0 +1,8 @@
+p=5 lines=806 three_joins=6
+p=5 rank=3 gaps=3..3 max_reps=1 hits=[(0, 44), (1, 30), (2, 20), (5, 1)]
+p=5 rank=4 gaps=16..16 max_reps=4 hits=[(0, 44), (1, 52), (2, 24)]
+p=5 admissible=16 equal=72 core_only=288
+p=7 lines=2850 three_joins=8
+p=7 rank=3 gaps=5..5 max_reps=1 hits=[(0, 132), (1, 70), (2, 84), (7, 1)]
+p=7 rank=4 gaps=36..36 max_reps=6 hits=[(0, 114), (1, 150), (2, 72)]
+p=7 admissible=7 equal=18 core_only=87
