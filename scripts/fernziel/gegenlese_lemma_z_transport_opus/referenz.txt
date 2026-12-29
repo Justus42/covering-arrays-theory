@@ -1,0 +1,64 @@
+P1 Konzentration: Faelle mit 0<zeta<=1/16: 1202
+P1 max (Sigma alpha)/zeta = 1.044413  (Schranke 4/3 = 1.333333)
+P1 OK
+P2 p=11 Eingaben=2: Faelle eps<=1/100: 0, max SumDelta/eps dort = 0.000 (<=18); max D_all/eps gesamt = 1.467 (<=100)
+P2 p=7 Eingaben=3: Faelle eps<=1/100: 0, max SumDelta/eps dort = 0.000 (<=18); max D_all/eps gesamt = 1.472 (<=100)
+P2 p=13 Eingaben=2: Faelle eps<=1/100: 0, max SumDelta/eps dort = 0.000 (<=18); max D_all/eps gesamt = 1.496 (<=100)
+P2 p=257 Eingaben=2: Faelle eps<=1/100: 20, max SumDelta/eps dort = 1.000 (<=18); max D_all/eps gesamt = 1.004 (<=100)
+P3 N=3 k=1 alpha=0.0370 m=1: E[U(1-U)]=0.0247 >= 0.0119 ja; d_m=0.0370 Schranke ja
+P3 N=3 k=1 alpha=0.0370 m=2: E[U(1-U)]=0.0329 >= 0.0238 ja; d_m=0.0370 Schranke ja
+P3 N=3 k=1 alpha=0.0370 m=3: E[U(1-U)]=0.0357 >= 0.0357 ja; d_m=0.0370 Schranke ja
+P3 N=3 k=2 alpha=0.0741 m=1: E[U(1-U)]=0.0494 >= 0.0229 ja; d_m=0.0741 Schranke ja
+P3 N=3 k=2 alpha=0.0741 m=2: E[U(1-U)]=0.0631 >= 0.0457 ja; d_m=0.0741 Schranke ja
+P3 N=3 k=2 alpha=0.0741 m=3: E[U(1-U)]=0.0686 >= 0.0686 ja; d_m=0.0741 Schranke ja
+P3 N=3 k=3 alpha=0.1111 m=1: E[U(1-U)]=0.0741 >= 0.0329 ja; d_m=0.1111 Schranke ja
+P3 N=3 k=3 alpha=0.1111 m=2: E[U(1-U)]=0.0960 >= 0.0658 ja; d_m=0.1111 Schranke ja
+P3 N=3 k=3 alpha=0.1111 m=3: E[U(1-U)]=0.0988 >= 0.0988 ja; d_m=0.1111 Schranke ja
+P3 N=3 k=4 alpha=0.1481 m=1: E[U(1-U)]=0.0905 >= 0.0421 ja; d_m=0.1358 Schranke ja
+P3 N=3 k=4 alpha=0.1481 m=2: E[U(1-U)]=0.1207 >= 0.0841 ja; d_m=0.1481 Schranke ja
+P3 N=3 k=4 alpha=0.1481 m=3: E[U(1-U)]=0.1262 >= 0.1262 ja; d_m=0.1481 Schranke ja
+P3 N=4 k=1 alpha=0.0123 m=1: E[U(1-U)]=0.0082 >= 0.0030 ja; d_m=0.0123 Schranke ja
+P3 N=4 k=1 alpha=0.0123 m=2: E[U(1-U)]=0.0110 >= 0.0061 ja; d_m=0.0123 Schranke ja
+P3 N=4 k=1 alpha=0.0123 m=3: E[U(1-U)]=0.0119 >= 0.0091 ja; d_m=0.0123 Schranke ja
+P3 N=4 k=1 alpha=0.0123 m=4: E[U(1-U)]=0.0122 >= 0.0122 ja; d_m=0.0123 Schranke ja
+P3 N=4 k=3 alpha=0.0370 m=1: E[U(1-U)]=0.0247 >= 0.0089 ja; d_m=0.0370 Schranke ja
+P3 N=4 k=3 alpha=0.0370 m=2: E[U(1-U)]=0.0316 >= 0.0178 ja; d_m=0.0370 Schranke ja
+P3 N=4 k=3 alpha=0.0370 m=3: E[U(1-U)]=0.0343 >= 0.0267 ja; d_m=0.0370 Schranke ja
+P3 N=4 k=3 alpha=0.0370 m=4: E[U(1-U)]=0.0357 >= 0.0357 ja; d_m=0.0370 Schranke ja
+P3 N=4 k=6 alpha=0.0741 m=1: E[U(1-U)]=0.0453 >= 0.0171 ja; d_m=0.0679 Schranke ja
+P3 N=4 k=6 alpha=0.0741 m=2: E[U(1-U)]=0.0617 >= 0.0343 ja; d_m=0.0741 Schranke ja
+P3 N=4 k=6 alpha=0.0741 m=3: E[U(1-U)]=0.0668 >= 0.0514 ja; d_m=0.0741 Schranke ja
+P3 N=4 k=6 alpha=0.0741 m=4: E[U(1-U)]=0.0686 >= 0.0686 ja; d_m=0.0741 Schranke ja
+P3 OK
+P4 p=31 Grad 2: kappa=1 (<= Grad-1: ja), max kollinear=2 <= 6.5, 19p/20=29.4; Richtungen mit d(Graph+Gerade)<=2p: 1 von 32 (W braucht p - o(sqrt p))
+P4 p=31 Grad 3: kappa=2 (<= Grad-1: ja), max kollinear=3 <= 8.7, 19p/20=29.4; Richtungen mit d(Graph+Gerade)<=2p: 1 von 32 (W braucht p - o(sqrt p))
+P4 p=31 Grad 4: kappa=3 (<= Grad-1: ja), max kollinear=4 <= 10.5, 19p/20=29.4; Richtungen mit d(Graph+Gerade)<=2p: 1 von 32 (W braucht p - o(sqrt p))
+P4 p=31 Grad 6: kappa=5 (<= Grad-1: ja), max kollinear=6 <= 13.2, 19p/20=29.4; Richtungen mit d(Graph+Gerade)<=2p: 1 von 32 (W braucht p - o(sqrt p))
+P4 p=61 Grad 2: kappa=1 (<= Grad-1: ja), max kollinear=2 <= 8.7, 19p/20=58.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 62 (W braucht p - o(sqrt p))
+P4 p=61 Grad 3: kappa=2 (<= Grad-1: ja), max kollinear=3 <= 12.0, 19p/20=58.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 62 (W braucht p - o(sqrt p))
+P4 p=61 Grad 4: kappa=3 (<= Grad-1: ja), max kollinear=4 <= 14.4, 19p/20=58.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 62 (W braucht p - o(sqrt p))
+P4 p=61 Grad 6: kappa=5 (<= Grad-1: ja), max kollinear=6 <= 18.3, 19p/20=58.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 62 (W braucht p - o(sqrt p))
+P4 p=101 Grad 2: kappa=1 (<= Grad-1: ja), max kollinear=2 <= 11.0, 19p/20=96.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 102 (W braucht p - o(sqrt p))
+P4 p=101 Grad 3: kappa=2 (<= Grad-1: ja), max kollinear=3 <= 15.1, 19p/20=96.0; Richtungen mit d(Graph+Gerade)<=2p: 2 von 102 (W braucht p - o(sqrt p))
+P4 p=101 Grad 4: kappa=3 (<= Grad-1: ja), max kollinear=4 <= 18.3, 19p/20=96.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 102 (W braucht p - o(sqrt p))
+P4 p=101 Grad 6: kappa=5 (<= Grad-1: ja), max kollinear=6 <= 23.4, 19p/20=96.0; Richtungen mit d(Graph+Gerade)<=2p: 1 von 102 (W braucht p - o(sqrt p))
+P5 p=11: min d = 2 = 0.18 p (h=4,k=4,sigma=1,rho=1; max kollinear A=7, B=7)
+P5 p=13: min d = 2 = 0.15 p (h=5,k=5,sigma=1,rho=1; max kollinear A=8, B=8)
+P5 p=17: min d = 2 = 0.12 p (h=7,k=7,sigma=1,rho=1; max kollinear A=10, B=10)
+P5 p=19: min d = 2 = 0.11 p (h=8,k=8,sigma=1,rho=1; max kollinear A=11, B=11)
+P6 p=11 K=1: 26400 Treppen-Kandidaten, groesste gefundene Familie mit d_ij<=Kp: 3
+P6 p=11 K=2: 26400 Treppen-Kandidaten, groesste gefundene Familie mit d_ij<=Kp: 4
+P6 p=13 K=1: 52416 Treppen-Kandidaten, groesste gefundene Familie mit d_ij<=Kp: 3
+P6 p=13 K=2: 52416 Treppen-Kandidaten, groesste gefundene Familie mit d_ij<=Kp: 4
+P7a Exponent oben 539/375 = 1.43733, unten 1.44, Abstand 0.00267
+P7a  p^0.00267 > 2 erst ab log10 p > 113
+P7a  p^0.00267 > 10 erst ab log10 p > 375
+P7a  p^0.00267 > 100 erst ab log10 p > 750
+P7b 0.48+0.51=0.99<1, 0.52>0.51, 2*0.48=0.96
+P7b a=1/801: eps<=100*a*h/p < h/(8p) und < 1/10: True
+P7c 0.75s-1>=s/2 (s>=p/3,s>=4): True ; volle Klammer p(s-1)-p^2/20-2D>=ps/2 bei D<=ps/20, p>=13: True
+P7c Faktor 8/(1/6-1/12) = 96
+P7d p=7 (a,b)=(3, 5) h=(0, 3, 6, 1, 5, 4, 2): h Perm True, h-id Perm True, verschiedene Heap-Tripel 228/343
+P7d p=11 (a,b)=(2, 6) h=...: h Perm True, h-id Perm True, verschiedene Heap-Tripel 980/1331
+P7d p=13 (a,b)=(2, 5) h=...: h Perm True, h-id Perm True, verschiedene Heap-Tripel 1584/2197
+P7d p=17 (a,b)=(2, 9) h=...: h Perm True, h-id Perm True, verschiedene Heap-Tripel 3712/4913
