@@ -1,0 +1,237 @@
+== Koerper ==
+FIELD f = X^4 + 0 X^3 + 0 X^2 + 1 X + 2 (primitiv)
+FIELD Einbettung bijektiv und multiplikativ vertraeglich: ja; theta^9 = -theta: ja
+== Bilanzen (CB), (L)/(R), Kurve (C) ==
+== (CB) Sechser-/Siebener-/Achterblock, s = 9 ==
+h=0 b=6 n=72 T_fin=408 I_inf>=17 Summe=425 Bezout=340 ohne Fernpreis > , mit >
+h=0 b=7 n=72 T_fin=483 I_inf>=17 Summe=500 Bezout=340 ohne Fernpreis > , mit >
+h=0 b=8 n=72 T_fin=560 I_inf>=17 Summe=577 Bezout=340 ohne Fernpreis > , mit >
+h=1 b=6 n=71 T_fin=402 I_inf>=17 Summe=419 Bezout=374 ohne Fernpreis > , mit >
+h=1 b=7 n=71 T_fin=476 I_inf>=17 Summe=493 Bezout=374 ohne Fernpreis > , mit >
+h=1 b=8 n=71 T_fin=552 I_inf>=17 Summe=569 Bezout=374 ohne Fernpreis > , mit >
+h=2 b=6 n=70 T_fin=396 I_inf>=17 Summe=413 Bezout=408 ohne Fernpreis <= , mit >
+h=2 b=7 n=70 T_fin=469 I_inf>=17 Summe=486 Bezout=408 ohne Fernpreis > , mit >
+h=2 b=8 n=70 T_fin=544 I_inf>=17 Summe=561 Bezout=408 ohne Fernpreis > , mit >
+== (L)/(R) Schwellen ==
+dh b=7 D=31 k=9 C_D=508 b(r-b+2)=28 a=27 Ausschluss ab Rang 482 |U_b|=525
+dh b=8 D=31 k=9 C_D=508 b(r-b+2)=24 a=31 Ausschluss ab Rang 478 |U_b|=592
+hh b=8 D=31 k=7 C_D=508 b(r-b+2)=32 a=4 Ausschluss ab Rang 505 |U_b|=592
+hh b=8 D=32 k=8 C_D=541 b(r-b+2)=32 a=13 Ausschluss ab Rang 529 |U_b|=592
+hh b=9 D=31 k=7 C_D=508 b(r-b+2)=27 a=9 Ausschluss ab Rang 500 |U_b|=657
+hh b=9 D=32 k=8 C_D=541 b(r-b+2)=27 a=18 Ausschluss ab Rang 524 |U_b|=657
+hh b=7 D=31 k=7 C_D=508 b(r-b+2)=35 a=1 Ausschluss ab Rang 508 |U_b|=525
+== (C) homogenisiert, lokale Ordnung bei [0:1:0] ==
+Grad 17 Terme [((0, 0, 17), (2, 0)), ((0, 9, 8), (0, 2)), ((8, 0, 9), (2, 0)), ((8, 1, 8), (0, 1)), ((8, 9, 0), (0, 2)), ((16, 0, 1), (2, 0)), ((16, 1, 0), (0, 1))]
+Ordnung bei [0:1:0]: 8 niedrigste Form (x-Exp, z-Exp, Koeff a+b*theta): [((0, 8), (0, 2)), ((8, 0), (0, 2))]
+Fernform (z=0): [((8, 9), (0, 2)), ((16, 1), (0, 1))] ; x-Vielfachheit 8
+== Siebenerkappen: Rohzaehlung, Klassen, Stabilisator, Burnside ==
+STAB Element Identitaet: Richtungen 0..9 -> 0,1,2,3,4,5,6,7,8,9
+STAB Element nichttrivial: Richtungen 0..9 -> 2,4,0,5,1,3,6,9,8,7
+GRUPPE verschiedene Richtungspermutationen: 20
+ROH Kappen (Anker 0 bei Richtung 0,1; alle 81^5 Offsets): Rang1 720, Rang2 2219425920
+ROH /80 = 9 Rest 0; /5760 = 385317 Rest 0
+KLASSEN Spaltennormalform: Rang1 9, Rang2 385317, zusammen 385326
+BAHNEN Rang1: Fixklassen 3, Burnside (N+Fix)/2 = 6, gezaehlte Vertreter 6
+BAHNEN Rang2: Fixklassen 615, Burnside (N+Fix)/2 = 192966, gezaehlte Vertreter 192966
+BAHNEN zusammen 192972
+== Letzter Neuner (ID 52871) ==
+FINAL b=7 Kappe ja, Punkte auf genau einer Kosette 525
+FINAL b=7 D=31 Spalten 508 Rang 489
+FINAL b=7 D=32 Spalten 541 Rang 511
+FINAL b=8 Kappe ja, Punkte auf genau einer Kosette 592
+FINAL b=8 D=31 Spalten 508 Rang 498
+FINAL b=8 D=32 Spalten 541 Rang 526
+FINAL b=9 Kappe ja, Punkte auf genau einer Kosette 657
+FINAL b=9 D=31 Spalten 508 Rang 498
+FINAL b=9 D=32 Spalten 541 Rang 526
+FINAL Kegelschnitt-Sechserblock im Neuner: 0
+FINAL kappenvertraegliche Zehner-Offsets in Richtung inf: 45
+== Normierung (Q) an den 17 konischen Bloecken der dh-Reste ==
+NORMQ Dot-ID 2: ebener Siebener auf Kegelschnitt
+  (Q) Tangentenrichtung 8 -> inf, Blockrichtungen nach Normierung: 3 7 6 1 5 2 0; Quadratik f_u=a+bu+cu^2 an 7 Kosetten ja, c!=0; Punkte x!=0 auf (C): 504, Fehler 0
+NORMQ Dot-ID 5: ebener Siebener auf Kegelschnitt
+  (Q) Tangentenrichtung 9 -> inf, Blockrichtungen nach Normierung: 0 1 2 3 4 5 6; Quadratik f_u=a+bu+cu^2 an 7 Kosetten ja, c!=0; Punkte x!=0 auf (C): 504, Fehler 0
+NORMQ Dot-ID 7: konischer Sechser aus Richtungen 0 1 2 4 5 6
+  (Q) Tangentenrichtung 7 -> inf, Blockrichtungen nach Normierung: 1 8 0 2 6 3; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 17: konischer Sechser aus Richtungen 0 1 2 4 5 6
+  (Q) Tangentenrichtung 8 -> inf, Blockrichtungen nach Normierung: 3 7 6 5 2 0; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 29: konischer Sechser aus Richtungen 0 1 2 4 5 6
+  (Q) Tangentenrichtung 3 -> inf, Blockrichtungen nach Normierung: 8 4 1 0 3 7; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 32: konischer Sechser aus Richtungen 0 1 2 4 5 6
+  (Q) Tangentenrichtung 9 -> inf, Blockrichtungen nach Normierung: 0 1 2 4 5 6; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 104736: konischer Sechser aus Richtungen 0 2 3 4 5 6
+  (Q) Tangentenrichtung 7 -> inf, Blockrichtungen nach Normierung: 1 0 7 2 6 3; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 143288: konischer Sechser aus Richtungen 0 1 3 4 5 6
+  (Q) Tangentenrichtung 9 -> inf, Blockrichtungen nach Normierung: 0 1 3 4 5 6; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 168460: konischer Sechser aus Richtungen 0 1 3 4 5 6
+  (Q) Tangentenrichtung 7 -> inf, Blockrichtungen nach Normierung: 1 8 7 2 6 3; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 173249: konischer Sechser aus Richtungen 0 1 3 4 5 6
+  (Q) Tangentenrichtung 8 -> inf, Blockrichtungen nach Normierung: 3 7 1 5 2 0; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 192951: konischer Sechser aus Richtungen 0 1 2 3 4 5
+  (Q) Tangentenrichtung 8 -> inf, Blockrichtungen nach Normierung: 3 7 6 1 5 2; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 192958: konischer Sechser aus Richtungen 0 1 2 3 4 5
+  (Q) Tangentenrichtung 9 -> inf, Blockrichtungen nach Normierung: 0 1 2 3 4 5; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 192960: konischer Sechser aus Richtungen 0 1 2 3 4 5
+  (Q) Tangentenrichtung 6 -> inf, Blockrichtungen nach Normierung: 4 2 8 5 1 7; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 21653: konischer Sechser aus Richtungen 0 2 3 4 5 6
+  (Q) Tangentenrichtung 1 -> inf, Blockrichtungen nach Normierung: 7 3 8 6 0 1; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 23084: konischer Sechser aus Richtungen 0 1 3 4 5 6
+  (Q) Tangentenrichtung 2 -> inf, Blockrichtungen nach Normierung: 5 6 2 7 8 4; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 67049: konischer Sechser aus Richtungen 0 2 3 4 5 6
+  (Q) Tangentenrichtung 9 -> inf, Blockrichtungen nach Normierung: 0 2 3 4 5 6; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ Dot-ID 93773: konischer Sechser aus Richtungen 0 2 3 4 5 6
+  (Q) Tangentenrichtung 8 -> inf, Blockrichtungen nach Normierung: 3 6 1 5 2 0; Quadratik f_u=a+bu+cu^2 an 6 Kosetten ja, c!=0; Punkte x!=0 auf (C): 432, Fehler 0
+NORMQ erfolgreich 17 von 17 konischen Bloecken
+KURVE (C) auf (Q)-Kosetten u in F9, x!=0: 648 Punkte, Fehler 0
+== Dots 35 dh-Reste: Rang D=31 und CB ==
+DH7 0 12652 00000 Rang 469 (Dot 469) <482 CB=0
+DH7 1 17162 00000 Rang 469 (Dot 469) <482 CB=0
+DH7 2 12214 00000 Rang 412 (Dot 412) <482 CB=1
+DH7 3 13224 00000 Rang 463 (Dot 463) <482 CB=0
+DH7 4 11285 00000 Rang 469 (Dot 469) <482 CB=0
+DH7 5 14727 00000 Rang 412 (Dot 412) <482 CB=1
+DH7 7 10661 01000 Rang 475 (Dot 475) <482 CB=1
+DH7 17 10214 01000 Rang 475 (Dot 475) <482 CB=1
+DH7 29 10186 01000 Rang 475 (Dot 475) <482 CB=1
+DH7 32 10727 01000 Rang 475 (Dot 475) <482 CB=1
+DH7 104736 10512 01215 Rang 475 (Dot 475) <482 CB=1
+DH7 143288 10000 01676 Rang 475 (Dot 475) <482 CB=1
+DH7 168460 10000 01887 Rang 475 (Dot 475) <482 CB=1
+DH7 173249 10000 01128 Rang 475 (Dot 475) <482 CB=1
+DH7 192951 12210 00001 Rang 475 (Dot 475) <482 CB=1
+DH7 192953 14510 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192954 11220 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192955 13220 00001 Rang 469 (Dot 469) <482 CB=0
+DH7 192957 12620 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192958 14720 00001 Rang 475 (Dot 475) <482 CB=1
+DH7 192959 11430 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192960 13530 00001 Rang 475 (Dot 475) <482 CB=1
+DH7 192961 11630 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192962 14630 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192963 12150 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192964 14550 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192965 17550 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192966 12650 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192967 13160 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192968 17160 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 192969 11280 00001 Rang 475 (Dot 475) <482 CB=0
+DH7 21653 10646 01621 Rang 475 (Dot 475) <482 CB=1
+DH7 23084 10000 01231 Rang 475 (Dot 475) <482 CB=1
+DH7 67049 10165 01433 Rang 475 (Dot 475) <482 CB=1
+DH7 93773 10438 01554 Rang 475 (Dot 475) <482 CB=1
+DH7 SUMME Liste 35, CB 17, uebrig 18 (ohne Ergaenzung)
+== hh Stufe 1: jede 500. HH8-Zeile, Ergaenzungslisten in Richtung 7 ==
+HH8 Dot-ID 0 12652 00000: eigene Liste 01, = Dot 01,
+HH8 Dot-ID 1262 10014 01310: eigene Liste 63, = Dot 63,
+HH8 Dot-ID 9372 10177 01350: eigene Liste 85, = Dot 85,
+HH8 Dot-ID 15795 10638 01001: eigene Liste 10, = Dot 10,
+HH8 Dot-ID 102694 10252 01105: eigene Liste 15,67, = Dot 15,67,
+HH8 Dot-ID 109614 10665 01825: eigene Liste 13,35, = Dot 13,35,
+HH8 Dot-ID 116953 10544 01555: eigene Liste 54, = Dot 54,
+HH8 Dot-ID 124358 10548 01485: eigene Liste 72, = Dot 72,
+HH8 Dot-ID 130079 10060 01226: eigene Liste 04,06, = Dot 04,06,
+HH8 Dot-ID 139309 10663 01066: eigene Liste 85, = Dot 85,
+HH8 Dot-ID 145824 10122 01007: eigene Liste 70, = Dot 70,
+HH8 Dot-ID 151763 10641 01627: eigene Liste 43, = Dot 43,
+HH8 Dot-ID 158987 10137 01257: eigene Liste 15, = Dot 15,
+HH8 Dot-ID 164632 10165 01377: eigene Liste 73, = Dot 73,
+HH8 Dot-ID 169008 10060 01108: eigene Liste 05, = Dot 05,
+HH8 Dot-ID 176309 10080 01138: eigene Liste 05, = Dot 05,
+HH8 Dot-ID 184034 10653 01068: eigene Liste 61, = Dot 61,
+HH8 Dot-ID 191495 10312 01888: eigene Liste 44, = Dot 44,
+HH8 Dot-ID 23854 10412 01431: eigene Liste 34, = Dot 34,
+HH8 Dot-ID 30256 10113 01651: eigene Liste 35, = Dot 35,
+HH8 Dot-ID 38528 10876 01881: eigene Liste 65,76, = Dot 65,76,
+HH8 Dot-ID 45736 10565 01232: eigene Liste 67,81, = Dot 67,81,
+HH8 Dot-ID 55780 10304 01572: eigene Liste 32,77, = Dot 32,77,
+HH8 Dot-ID 63216 10145 01023: eigene Liste 43, = Dot 43,
+HH8 Dot-ID 72827 10003 01853: eigene Liste 02,03, = Dot 02,03,
+HH8 Dot-ID 80920 10252 01014: eigene Liste 47,64, = Dot 47,64,
+HH8 Dot-ID 87306 10003 01334: eigene Liste 04, = Dot 04,
+HH8 Dot-ID 95411 10050 01364: eigene Liste 04, = Dot 04,
+HH8 STICHPROBE 28 Siebener, Ergaenzungslisten identisch: 28
+== Koplanaritaet (Teil 2) ==
+dh-Reste Rang 412: groesste koplanare Teilmenge (Anzahl Kappenpunkte): [7, 7]
+dh-Reste Rang 463: groesste koplanare Teilmenge (Anzahl Kappenpunkte): [7]
+dh-Reste Rang 469: groesste koplanare Teilmenge (Anzahl Kappenpunkte): [6, 7, 7, 7]
+dh-Reste Rang 475: groesste koplanare Teilmenge (Anzahl Kappenpunkte): [6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6, 6]
+Neuner 52871: groesste koplanare Teilmenge 3
+Neuner 52871 + Richtung inf: 10-Boegen fuer Offsets [(1, 1)]
+== hh Stufe 2, ganzer Block 50000 (Dots Zaehlzeile: old=906 conic=116 rk32dead=654 ext=8120 pass=1) ==
+NEUNER Dot-ID 52871 10615 01462 63 68 Rang D=31 498 (<500), D=32 526 (Schwelle 524)
+STUFE2 Achter 906, CB 116, Rang32>=529 654, Neuner-Kandidaten (Kappen) 8120, Neuner Rang31<500 1, davon Rang32>=524 1
+== dh-Volllauf: alle eigenen Bahnvertreter, Rang D=31, CB, Achter-Ergaenzungen ==
+DHFULL Vertreter 192972; Rangverteilung D=31: 412:2 463:1 469:4 475:28 483:76 489:256 490:14586 495:23 496:969 497:177027
+DHLOW 09-01-01-02-08 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-02-03-01 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-06-07-06 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-08-08-07 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-09-72-54 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-13-57-48 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-18-09-36 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-41-32-76 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-47-10-23 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-54-54-09 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-60-38-55 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-01-63-18-63 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-09-18-18-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/67 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-09-18-72-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-09-18-72-45 Rang 469 Offsetrang 1 CB=0 Ergaenzung 7/8/inf: Kappen 1/1/1 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-09-36-27-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 67/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-09-54-27-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/67/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-18-09-45-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 67/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-18-18-09-01 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-18-18-09-36 Rang 412 Offsetrang 1 CB=1
+DHLOW 09-18-54-18-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 67/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-18-54-45-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-18-54-45-18 Rang 469 Offsetrang 1 CB=0 Ergaenzung 7/8/inf: Kappen 1/1/1 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-27-09-54-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/67/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-27-18-18-01 Rang 469 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-27-18-18-36 Rang 463 Offsetrang 1 CB=0 Ergaenzung 7/8/inf: Kappen 1/1/1 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-27-45-27-01 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-36-45-09-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/67/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-36-45-45-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/67 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-36-54-27-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 67/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-36-63-18-01 Rang 475 Offsetrang 2 CB=1
+DHLOW 09-36-63-18-63 Rang 412 Offsetrang 1 CB=1
+DHLOW 09-63-09-54-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/66/66 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-63-09-54-18 Rang 469 Offsetrang 1 CB=0 Ergaenzung 7/8/inf: Kappen 1/1/1 Rang<478 0/0/0 eben 0/0/0
+DHLOW 09-63-45-45-01 Rang 475 Offsetrang 2 CB=0 Ergaenzung 7/8/inf: Kappen 66/67/66 Rang<478 0/0/0 eben 0/0/0
+DHFULL Rang<482: 35, davon CB 17, uebrig 18; Achter-Ergaenzungen 2794, Rang<478: 0; ebene Achter 0
+== Dots DH7-Liste in eigenen Schluesseln ==
+DOTKEY 09-01-01-02-08 Dot-ID 173249 Dot-Rang 475
+DOTKEY 09-01-02-03-01 Dot-ID 23084 Dot-Rang 475
+DOTKEY 09-01-06-07-06 Dot-ID 143288 Dot-Rang 475
+DOTKEY 09-01-08-08-07 Dot-ID 168460 Dot-Rang 475
+DOTKEY 09-01-09-72-54 Dot-ID 29 Dot-Rang 475
+DOTKEY 09-01-13-57-48 Dot-ID 67049 Dot-Rang 475
+DOTKEY 09-01-18-09-36 Dot-ID 17 Dot-Rang 475
+DOTKEY 09-01-41-32-76 Dot-ID 93773 Dot-Rang 475
+DOTKEY 09-01-47-10-23 Dot-ID 104736 Dot-Rang 475
+DOTKEY 09-01-54-54-09 Dot-ID 7 Dot-Rang 475
+DOTKEY 09-01-60-38-55 Dot-ID 21653 Dot-Rang 475
+DOTKEY 09-01-63-18-63 Dot-ID 32 Dot-Rang 475
+DOTKEY 09-09-18-18-01 Dot-ID 192954 Dot-Rang 475
+DOTKEY 09-09-18-72-01 Dot-ID 192969 Dot-Rang 475
+DOTKEY 09-09-18-72-45 Dot-ID 4 Dot-Rang 469
+DOTKEY 09-09-36-27-01 Dot-ID 192959 Dot-Rang 475
+DOTKEY 09-09-54-27-01 Dot-ID 192961 Dot-Rang 475
+DOTKEY 09-18-09-45-01 Dot-ID 192963 Dot-Rang 475
+DOTKEY 09-18-18-09-01 Dot-ID 192951 Dot-Rang 475
+DOTKEY 09-18-18-09-36 Dot-ID 2 Dot-Rang 412
+DOTKEY 09-18-54-18-01 Dot-ID 192957 Dot-Rang 475
+DOTKEY 09-18-54-45-01 Dot-ID 192966 Dot-Rang 475
+DOTKEY 09-18-54-45-18 Dot-ID 0 Dot-Rang 469
+DOTKEY 09-27-09-54-01 Dot-ID 192967 Dot-Rang 475
+DOTKEY 09-27-18-18-01 Dot-ID 192955 Dot-Rang 469
+DOTKEY 09-27-18-18-36 Dot-ID 3 Dot-Rang 463
+DOTKEY 09-27-45-27-01 Dot-ID 192960 Dot-Rang 475
+DOTKEY 09-36-45-09-01 Dot-ID 192953 Dot-Rang 475
+DOTKEY 09-36-45-45-01 Dot-ID 192964 Dot-Rang 475
+DOTKEY 09-36-54-27-01 Dot-ID 192962 Dot-Rang 475
+DOTKEY 09-36-63-18-01 Dot-ID 192958 Dot-Rang 475
+DOTKEY 09-36-63-18-63 Dot-ID 5 Dot-Rang 412
+DOTKEY 09-63-09-54-01 Dot-ID 192968 Dot-Rang 475
+DOTKEY 09-63-09-54-18 Dot-ID 1 Dot-Rang 469
+DOTKEY 09-63-45-45-01 Dot-ID 192965 Dot-Rang 475
+VERGLEICH Menge der dh-Reste (Rang<482) eigene = Dots DH7-Liste: ja (35 Kappen)
