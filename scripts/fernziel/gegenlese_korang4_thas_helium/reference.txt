@@ -1,0 +1,63 @@
+== Literatur-Schwellenwerte (exakt geprueft)
+  HT Thm.4.4(i) p>=: 127
+  HT Thm.3.6(ii) p>=: 107
+  Voloch 1990 p>=: 89
+  BL Thm.3 (k=p) p>=: 13, (k=p-1) p>=: 23
+  BL Thm.3 Beweis-Bedingung (1) + Bezout (23<=p<200): True
+  Konische Zahlen (p-2)*C(p-3,k-4): {(7, 6): 30, (7, 7): 20, (11, 10): 252, (11, 11): 72, (13, 12): 495, (13, 13): 110, (17, 16): 1365}
+== Lemma P0: Invarianz unter GL(4,p), Spaltenskalaren, Permutation, Translation
+  P0 normkurve p=7: OK (4 Testmengen, ker Lambda' = D*P(ker Lambda), SigmaW' = g(SigmaW)+delta*y, sichere=71, N=4, sigma=1)
+  P0 kegel_plus p=7: OK (4 Testmengen, ker Lambda' = D*P(ker Lambda), SigmaW' = g(SigmaW)+delta*y, sichere=24, N=12, sigma=3)
+  P0 normkurve p=11: OK (4 Testmengen, ker Lambda' = D*P(ker Lambda), SigmaW' = g(SigmaW)+delta*y, sichere=122, N=4, sigma=1)
+== A4: Bausteine von Teilsatz H_ent (unabhaengige Nachrechnung)
+A4 p=13: budget=2054
+  normkurve: lam=2, nu=3, cop=0, minT=2106, T=True, ns=157, N=2, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  normkurve_proj: lam=2, nu=3, cop=0, minT=2106, T=True, ns=157, N=2, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  moment4: lam=2, nu=4, cop=55, minT=1794, T=False, ns=1, N=1, Y=True, Wahl=True, sig=6, sigOK=False, H0=False, H1=False
+  kegel_plus: lam=2, nu=12, cop=495, minT=1092, T=False, ns=48, N=24, Y=False, Wahl=False, sig=6, sigOK=False, H0=False, H1=False
+  linie_plus2: lam=11, nu=12, cop=660, minT=-, T=False, ns=864, N=24, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+  linie_plus3: lam=10, nu=11, cop=580, minT=-, T=False, ns=288, N=6, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+A4 p=17: budget=4658
+  normkurve: lam=2, nu=3, cop=0, minT=6256, T=True, ns=290, N=4, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  normkurve_proj: lam=2, nu=3, cop=0, minT=6256, T=True, ns=290, N=4, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  moment4: lam=2, nu=4, cop=140, minT=4862, T=True, ns=1, N=1, Y=True, Wahl=True, sig=8, sigOK=False, H0=True, H1=False
+  kegel_plus: lam=2, nu=16, cop=1820, minT=2448, T=False, ns=64, N=32, Y=False, Wahl=False, sig=8, sigOK=False, H0=False, H1=False
+  linie_plus2: lam=15, nu=16, cop=2275, minT=-, T=False, ns=1536, N=32, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+  linie_plus3: lam=14, nu=15, cop=2107, minT=-, T=False, ns=384, N=6, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+A4 p=19: budget=6536
+  normkurve: lam=2, nu=3, cop=0, minT=8892, T=True, ns=343, N=2, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  normkurve_proj: lam=2, nu=3, cop=0, minT=8892, T=True, ns=343, N=2, Y=True, Wahl=True, sig=1, sigOK=True, H0=True, H1=True
+  moment4: lam=2, nu=4, cop=204, minT=7524, T=True, ns=1, N=1, Y=True, Wahl=True, sig=9, sigOK=False, H0=True, H1=False
+  kegel_plus: lam=2, nu=18, cop=3060, minT=3420, T=False, ns=72, N=36, Y=False, Wahl=False, sig=9, sigOK=False, H0=False, H1=False
+  linie_plus2: lam=17, nu=18, cop=3740, minT=-, T=False, ns=1944, N=36, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+  linie_plus3: lam=16, nu=17, cop=3516, minT=-, T=False, ns=432, N=6, Y=False, Wahl=False, sig=1, sigOK=True, H0=False, H1=False
+== PG(2,p) Aufzaehlung und Hebung nach PG(3,p) (eigenstaendiger Code)
+PG(2,7) k=6: gesamt=70, konisch=30, nicht_konisch=40, klassen=2
+  nicht_konisch Klasse: count=10, vollstaendig=True, vertreter=[(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 4)]
+    Hebungen zu 7-Boegen in PG(3,7): 0, projektiv gleich K0: 0
+  nicht_konisch Klasse: count=30, vollstaendig=True, vertreter=[(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 6)]
+    Hebungen zu 7-Boegen in PG(3,7): 0, projektiv gleich K0: 0
+  Kontrolle konischer (6)-Bogen: Hebungen=2, projektiv gleich K0=2
+PG(2,7) k=7: gesamt=20, konisch=20, nicht_konisch=0
+PG(2,11) k=10: gesamt=336, konisch=252, nicht_konisch=84, klassen=1
+  nicht_konisch Klasse: count=84, vollstaendig=True, vertreter=[(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2), (1, 4, 5), (1, 6, 8), (1, 9, 4), (1, 10, 9)]
+    Hebungen zu 11-Boegen in PG(3,11): 0, projektiv gleich K0: 0
+  Kontrolle konischer (10)-Bogen: Hebungen=2, projektiv gleich K0=2
+PG(2,11) k=11: gesamt=72, konisch=72, nicht_konisch=0
+PG(2,13) k=12: gesamt=660, konisch=495, nicht_konisch=165, klassen=1
+  nicht_konisch Klasse: count=165, vollstaendig=True, vertreter=[(0, 0, 1), (0, 1, 0), (1, 0, 0), (1, 1, 1), (1, 2, 3), (1, 3, 2), (1, 4, 5), (1, 5, 4), (1, 7, 10), (1, 9, 12), (1, 10, 7), (1, 12, 9)]
+    Hebungen zu 13-Boegen in PG(3,13): 0, projektiv gleich K0: 0
+  Kontrolle konischer (12)-Bogen: Hebungen=2, projektiv gleich K0=2
+PG(2,13) k=13: gesamt=110, konisch=110, nicht_konisch=0
+== Direkte Aufzaehlung aller p-Boegen in PG(3,p) durch den 5-Punkt-Rahmen
+PG(3,5): p-Boegen durch den 5-Punkt-Rahmen=1 (Rahmen = Normkurve)
+PG(3,7): p-Boegen durch den 5-Punkt-Rahmen=60, projektiv gleich K0=60
+== C-Gegenprobe PG(2,p) (inkl. p=17, k=16 und p=19, k=18)
+C-PG2 p=7 k=6: gesamt=70, konisch=30, nicht_konisch=40
+C-PG2 p=11 k=10: gesamt=336, konisch=252, nicht_konisch=84
+C-PG2 p=11 k=9: gesamt=4032, konisch=504, nicht_konisch=3528
+C-PG2 p=13 k=12: gesamt=660, konisch=495, nicht_konisch=165
+C-PG2 p=17 k=16: gesamt=1365, konisch=1365, nicht_konisch=0
+C-PG2 p=17 k=17: gesamt=210, konisch=210, nicht_konisch=0
+C-PG2 p=19 k=18: gesamt=2040, konisch=2040, nicht_konisch=0
+C-PG2 p=19 k=19: gesamt=272, konisch=272, nicht_konisch=0
