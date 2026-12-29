@@ -80,7 +80,23 @@ def check_grid():
     print(f"grid p={p} N={n} J={j} D={d} separation=OK")
 
 
+def check_phases(p):
+    # All finite columns. The first two character coordinates are zero
+    # modulo the row space. Count distinct slopes exactly in F_p.
+    steps = [v[2:] for v in shifts(p, range(p))]
+    counts = [0] * (p + 1)
+    for a in product(range(p), repeat=p-2):
+        if any(a):
+            values = {sum(x*y for x, y in zip(a, v)) % p for v in steps}
+            counts[len(values)] += 1
+    assert sum(counts[:3]) == 0
+    print(f"p={p} distinct_phases:characters",
+          " ".join(f"{i}:{n}" for i, n in enumerate(counts) if n))
+
+
 for columns in (range(5), range(4)):
     check_sheets(columns)
 check_product()
 check_grid()
+for prime in (5, 7):
+    check_phases(prime)

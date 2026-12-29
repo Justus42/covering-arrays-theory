@@ -25,6 +25,15 @@ im Primfall in den Bereich von [Route A](LEMMA_Z_BESTANDSAUFNAHME_OPUS.md)
 (Nr. 417). Unterhalb des Fensters gibt Satz G bei kleinem c die bessere
 Konstante 1. Für allgemeine Schichten bleibt (St*) offen.
 
+**Strategie für den Allgemeinfall (§5).** Beim Fixieren von bis zu
+√p zufälligen Koordinaten bleiben fast alle Matchingkanten erhalten.
+Es reicht, im Mittel die Hälfte der ursprünglichen Kanten in Schnitten
+zu finden, die sich mit dem Budget aus §5.2 reparieren oder durch
+zwei Blätter mit wenigen Ausnahmen erklären lassen. Ob diese Schnitte
+genug Kanten tragen, ist offen. Für drei Blätter mit Syndromen
+0, d, 2d gelingt die Trennung der Fourierkoeffizienten innerhalb der
+Fasern. Zwischen den Fasern muss der Faktor O(p) noch auf o(p) sinken.
+
 **Idee.** Auf einer Reserve von nur polylogarithmisch vielen Koordinaten
 erzwingen kleine Phasen aller Sekantensteigungen eine affine Funktion.
 Dadurch sind die Fehlmengen innerhalb der Fasern fast konstant. Auf den
@@ -292,3 +301,387 @@ Skript alle 512 Indikatoren. Bei p=2³¹−1 prüft es nur die numerischen
 Trennschranken des Gitterarguments, zusätzlich die Verdopplungsformel
 für Newtonkoeffizienten in Graden 2 bis 19. Diese Kontrollen ersetzen
 keine Gegenlese und ergeben keine effektive Schwelle für (St*).
+
+## 5. Strategie für allgemeine Schichten
+
+**Empfehlung.** Ich würde zuerst untersuchen, wie ein großes Matching
+unter dem Fixieren von Koordinaten aussieht. Die Blattwahl darf dann
+vom Schnitt abhängen. Man muss weder T global linearisieren noch jeden
+Schnitt klassifizieren. Entscheidend ist, ob die Schnitte mit vielen
+verbleibenden Matchingkanten eine einfache Beschreibung haben.
+§5.1 beziffert, wie genau zwei Blätter dafür passen müssen. §5.2 gibt
+eine notwendige Bedingung für jedes Gegenbeispiel, §5.3 einen konkreten
+Test für den noch fehlenden Schritt. §§5.4–5.5 behandeln drei
+Syndrome in arithmetischer Folge 0, d, 2d.
+Alles Bewiesene hier hat Belegart C,
+die Forschungsziele sind offen.
+
+### 5.1 Wie teuer ist ein drittes Blatt?
+
+**Satz 2 (Handbeweis C).** Sei S eine beliebige blockierende Menge in
+`F_p^n`, `p−√p ≤ n ≤ p`, mit Überschuss `b=|S|−p^{n−2}`.
+Wähle zwei verschiedene Nebenklassen eines linearen
+`[n,n−2,3]`-Codes und bezeichne mit e die Zahl der Punkte außerhalb
+ihrer Vereinigung. Für große p gilt gleichmäßig
+
+```
+τ(S) ≤ A_p b + B_p e,
+A_p = 2 + 512√p + 2H_p,       B_p = 1 + 256p + 2H_p,
+H_p = O(log^10 p).
+```
+
+Auch bei dieser Verkürzung enthalten die endlichen Spalten nach
+Normierung wie in §1 eine verschobene Kopie der dort konstruierten
+Reserve. Höchstens `(p−n+1)r < p` Translationen treffen einen fehlenden
+Index. H_p wird mit derselben Reserve wie in §3 gebildet.
+
+*Beweis.* Übersetze das erste Blatt auf C. Schneide wie in §3 nach ∞,
+falls vorhanden. Im Schnitt w seien L die Größe eines Blattteils,
+b_w der Überschuss des gesamten Schnitts über L und e_w die Zahl der
+Punkte außerhalb beider Blattteile. Die endlichen Paare garantieren
+`b_w ≥ 0`, die Summen sind b und e. Verwende wieder f für die Dichte
+der Fehlmenge im ersten Blatt und g für die Dichte im zweiten. Schreibe
+h für die Zahl der übrigen Punkte je Faser geteilt durch `p^{r−2}`.
+Dabei kann h größer als 1 sein. Setze
+
+```
+D = g+h−f ≥ 0,       E D = b_w/L,       E h = e_w/L.
+```
+
+Die erste Ungleichung folgt durch Zählen der Flächen eines internen
+Paares in derselben Faser. Für jedes interne y fehlen höchstens h
+(in Fasereinheiten) der verschobenen Fehlpunkte in der zweiten Menge.
+Zwei solche verschobenen Mengen haben daher Vereinigung von Maß
+höchstens `g+2h`, also symmetrische Differenz höchstens `2(D+h)`.
+Parseval wie in §3 ergibt
+
+```
+E I(f) ≤ H_p (b_w+e_w)/L.
+```
+
+Für ein gemischtes Paar i,j aus §3 setze `z=1/(i−j)` und
+`q_i(x,z)=(f(x−z e_i)−g(x))_+`, wobei e_i der Einheitsvektor ist.
+Für jedes feste Paar gilt `E_x q_i(x,z) ≤ e_w/L`. Tatsächlich verlangt
+jeder nicht im zweiten Blatt gedeckte Fehlpunkt einen Punkt außerhalb
+beider Blätter in seiner Fläche. Für dieses Paar sind alle diese Flächen
+disjunkt, auch über die Fasern hinweg.
+
+**Hilfsrechnung (C).** Für beliebige nichtnegative Fehler q_i im Produkt
+aus §2 setze
+
+```
+V_i(x)² = E_z (f(x−z e_i)−f(x)−q_i(x,z))_+².
+```
+
+Dann gilt
+
+```
+I(E f) ≤ E sqrt(I(f)² + 256² Σ_i V_i²) + 128 Σ_i E q_i.
+```
+
+In einem Faktor gilt punktweise nach Mittelung über z
+`(Gf)² ≤ 2V² + 2 E_z q`, weil der abgezogene Anteil höchstens
+`min(q,1)` ist. Also ist die Varianz nach §2 höchstens
+`128 E V² + 128 E q`. Nun gilt
+`sqrt(I²+256²v²) ≥ I+128v²` für `0 ≤ v ≤ 1`, `0 ≤ I ≤ 1/4`.
+Bei der Induktion über die Faktoren mittelt man mit f auch die q_i
+der verbleibenden Faktoren. Die positive Differenz nach Abzug von q_i
+ist gemeinsam konvex in beiden Funktionswerten und q_i. Daher greift
+die Normabschätzung aus §2 unverändert. Der additive Fehler des letzten
+Faktors tritt nur in der ersten Normkomponente auf und lässt sich durch
+die Dreiecksungleichung einmal nach außen ziehen. Das beweist die Formel.
+
+Mit obiger Wahl der q_i ist `V_i ≤ (g−f)_+ ≤ D`. Es folgt direkt
+
+```
+L I(E f) ≤ H_p (b_w+e_w) + 256√p b_w + 128p e_w.
+```
+
+Lösche alle e_w Ausnahmen und den kleineren besetzten Blattteil.
+Der zweite Teil hat Größe `L E f + b_w−e_w`. Daher genügen insgesamt
+`e_w+b_w+2L I(E f)` Löschungen im Schnitt. Nach Entfernung der
+Ausnahmen wechseln Konflikte zwischen Schnitten nur um e_∞.
+Fixiere ein Paar aus ∞ und einer endlichen Spalte. Alle verbleibenden
+Schnittwechsel liegen in dessen Flächen, mit höchstens einer Kante je
+Fläche, da jedes Blatt dort genau einen Punkt hat. Jede solche Fläche
+verbraucht mindestens eine Einheit des ursprünglichen Überschusses b.
+Das gibt den Satz. ∎
+
+**Konsequenz (C).** Schon `e=o(b)` genügt für `τ=o(pb)`.
+Für das eigentliche Ziel mit festem θ reicht sogar
+`e ≤ δb` mit `256δ < θ` für große p. Die Schranke misst Ausnahmen
+relativ zum Überschuss. Ein Fehler von `o(|S|)` kann im Fenster um
+mehrere Potenzen von p zu groß sein.
+
+### 5.2 Was muss ein Gegenbeispiel in den Schnitten hinterlassen?
+
+**Schnittkriterium (Handbeweis C).** Fixiere ein Matching der Größe M
+in T. Wähle gleichverteilt k Koordinaten, `0 ≤ k ≤ √p`, und zerlege T
+nach ihren Werten in Schnitte S mit `n=p−k` freien Achsen. Jeder Schnitt
+blockiert und `Σ_S b_S=c` für jede Wahl der Achsen. Eine Kante bleibt
+mit Wahrscheinlichkeit mindestens
+
+```
+ρ = (p−k)(p−k−1)/(p(p−1))
+```
+
+erhalten, denn sie unterscheidet sich in höchstens zwei Koordinaten.
+Setze `m_S` gleich der Zahl erhaltener Matchingkanten im Schnitt.
+Damit ist `E Σ_S m_S ≥ ρ M`.
+
+Wähle in jedem Schnitt unabhängig die günstigste der folgenden
+Abschätzungen. Auch die Koordinaten und Symbole dürfen je Schnitt
+umbenannt werden.
+
+| Nachweis im Schnitt | Obergrenze für m_S |
+|---|---|
+| Exaktes OA D der Länge n und Stärke n−2, Index 1 | Anzahl der Punkte von S außerhalb D |
+| Zwei parallele Blätter mit e_S Ausnahmen | A_p b_S + B_p e_S |
+| Kein Strukturwissen | min(⌊#S/2⌋, binom(n,2) b_S) |
+
+Die erste Zeile folgt aus Mindestabstand 3. Für die letzte ordne jeder
+Kante ein freies Koordinatenpaar zu, das ihre Differenz trägt. Je Paar
+trägt eine Fläche mit u Punkten höchstens `⌊u/2⌋ ≤ u−1` Kanten.
+
+Für eine konkrete Zielkonstante θ aus Route A setze `λ=θ/4`.
+Nenne einen Schnitt erklärt, wenn eine der drei Schranken höchstens
+`λ p b_S` ist. Dazu genügt etwa `e_S ≤ θ b_S/2048` für großes p.
+Auch alle Schnitte mit `b_S ≥ p^{n−2}/(2λp−1)` sind erklärt.
+Für `M ≥ θpc` folgt notwendig
+
+```
+E Σ_{S unerklärt} m_S ≥ ρ M − λpc ≥ (ρ−1/4) M.
+```
+
+Also bleiben bei jeder solchen Schnitttiefe asymptotisch mindestens
+drei Viertel des Matchings im Erwartungswert unerklärt. Umgekehrt
+würde es für (St*) genügen, für jedes größte Matching bei irgendeinem
+solchen k im Mittel mindestens die Hälfte der ursprünglichen Kanten
+in erklärten Schnitten wiederzufinden, denn dann wäre
+`M/2 ≤ λpc`. Dieses hinreichende Ziel kann man auf Matchings mit
+`M ≥ θpc` beschränken. Die Rechnung setzt keine untere Fensterschranke
+für einzelne Schnitte voraus.
+
+**Warum diese Gewichtung?** Eine Aussage über den Anteil der Schnitte
+allein kann das Ziel verfehlen. Schon `binom(n,2)b_S` erlaubt bei
+`n ∼ p`, dass Schnitte mit nur `O(c/p)` Gesamtüberschuss die gesamte
+kritische Größenordnung `pc` tragen. Für einen Test ziehe man daher
+zuerst eine gleichverteilte Matchingkante und dann k Achsen außerhalb
+ihres Differenzträgers. So sieht man genau ihren Schnitt bedingt auf
+Erhaltung. Die unbedingte Erhaltungswahrscheinlichkeit liegt zwischen
+ρ und 1 und muss beim Zurückrechnen mitgeführt werden.
+
+### 5.3 Nächster Angriff und Entscheidung über die Route
+
+**Erste Priorität (offen) — Reparatur in den Schnitten.** Für eine
+erhaltene Kante untersuche im Schnitt ein Ankerpaar J. Über jedem
+Wort u auf den übrigen n−2 Achsen steht eine nichtleere Liste L(u)
+von Wertepaaren auf J. Zusammen haben diese Listen genau b_S Einträge
+über die Mindestgröße hinaus. Wähle je einen Vertreter F(u).
+
+**Reparaturkriterium (C).** Gelingt es, F durch Änderungen an r Stellen
+zu einer Abbildung G mit einem exakten OA als Graph zu machen, so gilt
+`m_S ≤ b_S+r`. Denn alle unveränderten Vertreter sind konfliktfrei.
+Für die erste Zeile in §5.2 reicht also `r ≤ (λp−1)b_S`. Das ist ein
+wesentlich größeres Fehlerbudget als bei den Ausnahmen in Satz 2.
+
+Ein konkreter Ansatz zur Reparatur nutzt zwei Arten von Bedingungen an G.
+
+1. Auf jeder Achsenlinie in u sind beide Komponenten von G Permutationen.
+2. Auf jeder Koordinatenebene in u nimmt G alle p² Wertepaare an.
+
+Zusammen sind sie äquivalent zur OA-Bedingung, indem man die beiden
+weggelassenen Achsen nach der Zahl ihrer Elemente in J sortiert.
+Für F fehlen **je Achsenwahl über alle zugehörigen Linien bzw. Ebenen
+zusammen höchstens b_S Werte**. Denn die gestrichenen b_S Listenpunkte
+ergänzen jede dieser Projektionen zur Surjektion. Auch diese Aussage
+ist eine Zählung (C). Die bloße Summe der Fehler kostet quadratisch
+viele Achsenwahlen.
+
+**Arbeitsfrage (offen).** Lassen sich die Reparaturen verschiedener
+Ebenen auf gemeinsamen Linien so wählen, dass ihre Änderungen dieselben
+Stellen treffen? Als erstes würde ich auf dreidimensionalen Schnitten
+des Definitionsbereichs die jeweils minimalen Reparaturmengen für
+zwei sich schneidende Ebenen vergleichen. Zu messen ist die kleinste
+Größe der Vereinigung bei *übereinstimmenden neuen Werten* auf der
+Schnittlinie, auch wenn eine der beiden Reparaturen dafür größer
+werden muss. Dann auf vier Achsen testen, ob die paarweisen Wahlen
+gleichzeitig möglich sind. Lokale Verträglichkeit allein liefert noch
+keine globale Reparatur.
+
+**Zweite Priorität (offen) — zwei Blätter bei gescheiterter Reparatur.**
+Nach Wahl der Symbolnamen hat ein Paar paralleler Blätter über J die
+Form `G_0(u)=Wu+a`, `G_1(u)=Wu+a+d` mit festem `d ≠ 0`.
+Die Prüfmatrix `[−W | Id₂]` muss paarweise unabhängige Spalten haben.
+Ein direkt prüfbares Ziel ist daher
+
+```
+Σ_u # ( L(u) ∖ {G_0(u),G_1(u)} ) ≤ θ b_S / 2048.
+```
+
+Die Summe ist exakt e_S (C). Alle Listenpunkte müssen eingehen.
+Nur die gewählten Vertreter zu testen könnte b_S Ausnahmen übersehen.
+Die zweite Zeile von §5.2 erlaubt also eine Alternative zur simultanen
+Reparatur, falls die konkurrierenden Werte durch eine gemeinsame
+Translation beschrieben werden können.
+
+**Wann die Strategie wechseln?** Ein Schnitt mit großem Reparaturbedarf
+und vielen Ausnahmen widerlegt für sich genommen nichts. Bleiben aber
+bei allen getesteten Schnitttiefen gerade die *Matchingkanten* überwiegend
+in solchen Schnitten, würde ich als nächstes die kleinste Erweiterung
+von §5.1 untersuchen, drei Blätter mit Syndromen 0, d, 2d.
+Auf jeder inneren Faser haben dann die Fourierkoeffizienten der drei
+Indikatoren bei einem nichttrivialen Charakter χ nach Identifikation
+der Blätter durch 0, y₀, 2y₀ die Form
+
+```
+a₀ + z_y a₁ + z_y² a₂ = Fehler_y,    z_y = χ(y−y₀),
+```
+
+wobei y die internen Paarverschiebungen für d durchläuft. Man nimmt
+`a_j = E_x 1_S(x+j y₀) conjugate(χ(x))` in Kernkoordinaten x
+mit festem Faserursprung. Transformation der Summe
+`Σ_j 1_S(x+j y)` liefert die Formel. Der konstante Anteil 1
+verschwindet, der Fehler ist der Fourierkoeffizient des nichtnegativen
+Flächenüberschusses (C).
+
+### 5.4 Drei Phasen auf der Reserve
+
+**Lemma (Handbeweis C).** Für die Reserve aus §1 und jeden
+nichttrivialen Kerncharakter gibt es drei z_y mit paarweisen
+Abständen mindestens `4ε`, wobei `ε=1/(100N²)`.
+
+*Beweis.* Schreibe die Steigungen `a·y` als Punkte des Kreises
+`R/Z` durch Division der Restvertreter durch p. Der gemeinsame Abzug
+von `a·y₀` spielt für die Abstände keine Rolle. Fehlen drei Punkte
+mit paarweisem Kreisabstand mindestens ε, so überdecken zwei Kreisbögen
+vom Radius ε mit Zentren s,t aus den Steigungen alle Punkte
+(maximale getrennte Teilmenge). Ein einziges Zentrum oder Abstand
+`dist(s,t) ≤ 5ε` widerspricht schon §1.
+
+Betrachte auf einer Stufe eines Gitters die Steigungen auf
+aufeinanderfolgenden Einzelschritten. Zwei benachbarte solche
+Steigungen u,v erfüllen `u+v=2w` auf dem Kreis, wobei w die Steigung
+über beide Schritte ist. Lägen u,v in verschiedenen Bögen, gäbe die
+Zuordnung von w zu einem der Bögen `dist(s,t) ≤ 4ε`.
+Also liegen alle Einzelschritte dieser Stufe im selben Bogen.
+
+Liegt eine Steigung über l Schritte im anderen Bogen, dann folgt
+durch Summieren der Einzelschritte
+`dist(ls,lt) ≤ 2lε`. Folglich liegen **alle** mit l multiplizierten
+Steigungen der Reserve innerhalb `3lε ≤ 1/(10N)` von ls.
+Dies widerspricht §1 für den Vektor la, weil `1 ≤ l ≤ N < p` und
+der Charakter somit nichttrivial bleibt.
+
+Also benutzt jede Stufe nur einen Bogen. Benachbarte Stufen haben
+eine gemeinsame Sekante (Schritt 1 bzw. 2 vom Startpunkt aus).
+Damit liegt jedes ganze Gitter in einem Bogen. Der lokale Gitterbeweis
+aus §1 erzwingt auf jedem Gitter eine affine Funktion, auch wenn
+verschiedene Gitter zunächst verschiedene Zentren benutzen.
+Die Überlappung an jeweils zwei festgelegten Punkten verklebt sie zu
+einer einzigen affinen Funktion auf R. Widerspruch. Der Übergang
+vom Kreisabstand zur Sehnenlänge liefert den Faktor 4. ∎
+
+**Folgerung (C).** Sei S in den drei genannten Blättern enthalten.
+Fixiere wieder alle äußeren Koordinaten und gegebenenfalls ∞.
+Seien f_j die drei inneren Dichten und `D=Σ_j f_j−1`.
+Dann gilt in jeder solchen Faser
+
+```
+Σ_j f_j(1−f_j) ≤ O(N^12 r²) D.
+```
+
+Denn die Vandermonde-Matrix der drei ausgewählten Phasen hat
+Determinantenbetrag mindestens `(4ε)³` und ihre Kofaktoren haben
+Betrag höchstens 2. Nach Inversion ist die Summe der drei
+Koeffizientenquadrate höchstens `O(ε^{−6})` mal der Summe der
+Fehlerquadrate über alle internen Paare. Dies erlaubt eine andere
+Auswahl je Charakter. Der Flächenüberschuss liegt punktweise in
+`{0,1,2}` und hat Mittel D, also zweites Moment höchstens 2D.
+Parseval über die nichttrivialen Charaktere gibt die Behauptung.
+
+### 5.5 Was die Linienrechnung bereits liefert
+
+**Linienabschätzung (Handbeweis C).** Für eine äußere Koordinate i
+und einen gemischten Schritt z aus §3 gilt entlang jeder i-Linie
+
+```
+f₀(t) + f₁(t+z) + f₂(t+2z) = 1 + E_z(t),     0 ≤ E_z(t) ≤ 2.
+```
+
+Hier bezeichnet E_z den Überschuss, keine Erwartung. Das folgt wie
+in §3 durch die drei möglichen Blattpunkte einer Fläche, gemittelt
+über die innere Faser. Der Mittelwert von E_z auf der Linie ist gleich
+dem Linienmittel von D, unabhängig von z.
+
+Man kann U in §1 so wählen, dass für jeden äußeren Index und jede
+Nichtnullfrequenz der **Betrag** des mittleren Charakters höchstens
+1/4 ist. Dazu ziehe man etwa 2000m statt 40m Punkte. Bei Abweichung
+jeder der beiden Komponenten vom Erwartungswert um höchstens 1/8
+ist dies für große p erfüllt. Die Fehlerwahrscheinlichkeit je
+Index und Frequenz ist nach Hoeffding höchstens
+`4 exp(−2000m/128)`, also genügt wieder die Vereinigungsabschätzung.
+Die Größe von R bleibt von derselben Ordnung.
+
+Fouriertransformation in t bei Frequenz k ≠ 0 gibt als linke Seite
+der transformierten Gleichung die Summe der drei Fourierkoeffizienten
+mit Faktoren `1, χ_k(z), χ_{2k}(z)`. Mittelt man das Betragsquadrat
+über j aus U mit `z=1/(i−j)`, so hat die Gram-Matrix Diagonale 1 und
+Nebeneinträge vom Betrag höchstens 1/4. Ihr kleinster Eigenwert ist
+also mindestens 1/2. Mit Parseval und `E_z² ≤ 2 E_z` folgt
+
+```
+Σ_{a=0}² Var_t(f_a) ≤ 4 Mittel_t D.
+```
+
+Bei D=0 auf der Linie sind somit alle drei Dichten konstant, nach
+§5.4 also zwei null und eine eins. Das schließt jeden Farbwechsel
+in einer exakten Linie aus.
+
+**Verlust und konkretes Ziel (offen).** Bei positivem Überschuss
+liefert die Varianzabschätzung für Produktmaße (Efron–Stein) zunächst
+nur
+
+```
+Σ_a Var_x(f_a) ≤ Σ_i Σ_a Mittel_{x ohne i} Var_{x_i}(f_a)
+               ≤ 4p Mittel_x D.
+```
+
+Für die Drei-Blatt-Klasse würde rechts `o(p) Mittel_x D` genügen.
+Denn zusammen mit §5.4 ergäbe das
+`Σ_a I(Mittel_x f_a) ≤ o(p) Mittel_x D`. Die beiden kleineren
+mittleren Dichten kosten zusammen höchstens das Dreifache dieser
+Summe plus `4 Mittel_x D`. Für `Mittel_x D ≤ 1/3` sind sie jeweils
+höchstens 2/3, sonst ist ihre Summe höchstens `1+Mittel_x D`
+und damit höchstens `4 Mittel_x D`.
+Nach Löschen dieser beiden Blattteile pro Schnitt kosten Wechsel
+über ∞ höchstens den Überschuss wie in §5.1, da sie in Flächen
+eines festen Paares mit ∞ liegen. In jeder solchen Fläche mit u
+ursprünglichen Punkten genügen höchstens u−1 weitere Löschungen.
+
+Ich würde daher die Deckungsungleichungen entlang der
+gemischten Schritte **vor** dem Summieren über i auswerten. Ein
+hinreichendes Zwischenziel wäre für jede Farbe a eine Familie von
+Schrittgesetzen mit der Lücke aus §2, so dass
+`(f_a(x−z e_i)−f_a(x))_+ ≤ H(x)+q_i(x,z)` gilt, mit
+`Mittel H = o(√p) Mittel D` und
+`Σ_i Mittel q_i = o(p) Mittel D`, H und q_i nichtnegativ.
+Die Hilfsrechnung in §5.1 würde dann mit `V_i ≤ H` direkt genügen.
+Entscheidend ist ein gemeinsames H für alle Achsen. Die obige
+Linienrechnung allein liefert es nicht. Eine bloße Mittelung der
+Blattdichten ohne die Indikatoren in den Fasern scheitert bereits an
+[Satz F zur gebrochenen Kompression](LEMMA_Z_ST_OPUS.md).
+
+**Kontrolle (Rechnung C).** Das Skript zählt zusätzlich für alle
+endlichen Spalten bei p=5 und 7 die verschiedenen Phasen jedes
+nichttrivialen Kerncharakters. Das Minimum ist 4 bzw. 5. Dies prüft
+weder die asymptotische Trennung auf der dünnen Reserve noch das
+offene Zwischenziel.
+
+**Stand.** Der direkte Weg zu (St*) wäre ein Reparatur- oder
+Struktursatz mit der Kantengewichtung aus §5.2. Die Drei-Blatt-Frage
+isoliert eine mögliche Ursache seines Scheiterns. Sie ist für sich
+allein keine Reduktion der allgemeinen Frage. Für einen numerischen
+Gegenversuch muss ein tatsächliches Matching vorgelegt werden.
+Große Abstände zu den getesteten Blättern liefern keine Untergrenze
+für M.
