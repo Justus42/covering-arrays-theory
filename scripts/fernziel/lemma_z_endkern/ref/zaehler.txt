@@ -1,0 +1,13 @@
+p=7 mode=TT setups=75 nodes=982 solutions=79
+p=7 mode=TI setups=5 nodes=188 solutions=25
+p=11 mode=TT setups=405 nodes=80874 solutions=409
+p=11 mode=TI setups=9 nodes=5356 solutions=81
+p=13 mode=TT setups=726 nodes=848224 solutions=778
+p=13 mode=TI setups=11 nodes=40633 solutions=125
+p=17 mode=TT setups=1800 nodes=125317004 solutions=1820
+p=17 mode=TI setups=15 nodes=3711867 solutions=225
+p=19 mode=TT setups=612 nodes=416574522 solutions=661
+p=19 mode=TT setups=612 nodes=415969501 solutions=665
+p=19 mode=TT setups=612 nodes=416825925 solutions=683
+p=19 mode=TT setups=765 nodes=519257154 solutions=800
+p=19 mode=TI setups=17 nodes=43508426 solutions=305

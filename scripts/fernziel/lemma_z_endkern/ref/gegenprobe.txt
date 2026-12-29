@@ -1,0 +1,9 @@
+Suchweg 2, p=7 TT: 5 Loesungen, identisch mit doppeldreier.c: True
+Suchweg 2, p=7 TI: 5 Loesungen, identisch mit doppeldreier.c: True
+Suchweg 2, p=11 TT: 5 Loesungen, identisch mit doppeldreier.c: True
+Suchweg 2, p=11 TI: 9 Loesungen, identisch mit doppeldreier.c: True
+Suchweg 2, p=13 TT: 53 Loesungen, identisch mit doppeldreier.c: True
+Suchweg 2, p=13 TI: 15 Loesungen, identisch mit doppeldreier.c: True
+Vollaufzaehlung p=7: 16806 nichtlineare f mit f(0)=f(1)=0, davon 588 mit nichtkollinearer Dreierkomponente in Z; Invariantenklassen 1, identisch mit Suche: True
+    (4, 7, (3, 3, 3), 4, ((0, 0), (0, 0), (0, 0), (6, 1)), ((2, 6), (3, 3), (4, 1)))
+GEGENPROBE OK

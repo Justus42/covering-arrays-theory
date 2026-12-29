@@ -1,0 +1,4 @@
+p=11: 237 K (M0 <= p-2, |Z| >= 2), max |Z ∩ Gerade| = 5 <= (p-1)/2 = 5: ja; Gegenprobe p-1 kollinear plus eine: M0 = 10, max |Z ∩ Gerade| = 10
+p=13: 290 K (M0 <= p-2, |Z| >= 2), max |Z ∩ Gerade| = 6 <= (p-1)/2 = 6: ja; Gegenprobe p-1 kollinear plus eine: M0 = 12, max |Z ∩ Gerade| = 12
+p=17: 493 K (M0 <= p-2, |Z| >= 2), max |Z ∩ Gerade| = 8 <= (p-1)/2 = 8: ja; Gegenprobe p-1 kollinear plus eine: M0 = 16, max |Z ∩ Gerade| = 16
+p=19: 438 K (M0 <= p-2, |Z| >= 2), max |Z ∩ Gerade| = 9 <= (p-1)/2 = 9: ja; Gegenprobe p-1 kollinear plus eine: M0 = 18, max |Z ∩ Gerade| = 18
