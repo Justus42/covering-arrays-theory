@@ -1,0 +1,12 @@
+  Wurzel f0 = 1+theta: Knoten 49874430, bestes 5
+exact p=5 Ziel 5: erreicht, Knoten 49874430
+ZEUGE 5:6:7 20:6:11 7:18:13 23:18:11 9:9:16 21:9:1 10:24:10 15:24:2 14:12:16 16:12:15
+  |M|=10 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..4),(0,1); Spalten s = 0..4, inf:
+     0  2  2  2  2  5   max 5
+     5  2  2  2  2  0   max 5
+     2  0  2  1  2  1   max 2
+     1  2  2  1  0  2   max 2
+     2  2  1  2  0  1   max 2
+     1  0  1  2  2  2   max 2
+  min ueber u von max ueber s: 2

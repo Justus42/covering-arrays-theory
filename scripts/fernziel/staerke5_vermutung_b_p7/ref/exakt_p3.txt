@@ -1,0 +1,11 @@
+  Wurzel f0 = 1+theta: Knoten 35, bestes 2
+  Wurzel f0 = 2+theta: Knoten 25, bestes 2
+exact p=3: Maximum der Paare an (u=(1,0),P_inf) = 2, Knoten 60
+ZEUGE 3:4:5 7:4:3 4:8:5 6:8:2
+  |M|=4 direkt geprueft (6x6-Rang aller Dreier, beide Spreizbedingungen): ja
+  Sekantenpaare je (u, P_s), Zeilen u = (1,0..2),(0,1); Spalten s = 0..2, inf:
+     1  1  0  2   max 2
+     0  0  1  1   max 1
+     1  1  2  0   max 2
+     0  0  1  1   max 1
+  min ueber u von max ueber s: 1

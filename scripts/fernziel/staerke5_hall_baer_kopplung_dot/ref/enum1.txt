@@ -1,0 +1,1 @@
+enum h=1 mask=127 stab=2 raw=140050 caps=64905 reps=32580 orbit_sum=64905

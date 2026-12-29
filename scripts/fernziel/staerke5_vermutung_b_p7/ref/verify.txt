@@ -1,0 +1,24 @@
+verify p=3 q=9 N=2, 6 Steigungen
+(1) D^2 = mu I, Spur 0, Phi_m(x) = theta Phi_m(x D_m) fuer alle m, x: Fehler 0
+(2) A <-> (f,g) bijektiv, A invertierbar <=> f,g F_p-unabhaengig, B-Zeilen = Phi^-1(f/theta), Phi^-1(g/theta): Fehler 0, invertierbar 288 (= 6 * |GL2|)
+(3) DD schnell (Im(Df conj Dg) != 0) gegen 6x6-Rang: 208214/208214 gleich, davon DD 123730
+(4) Domaenen dom[x][f] gegen direkte Pruefung (Zufallsauswahlen): 37360 Kandidaten, Abweichungen 0
+(5) Sekante durch P_s: Schluesselformel gegen Kollinearitaet in PG(2,q): 266064 Faelle, Abweichungen 0
+(6a) Borel {[[a,b],[0,1]]} (6 Elemente) bildet theta auf jede Steigung genau einmal ab: ja
+(6b) A -> gAh, D -> h^-1 D h erhaelt DD und beide Spreizbedingungen; g unten-, h oben-dreieckig erhaelt Paare an (u=(1,0),P_inf): 300/300
+verify p=5 q=25 N=2, 20 Steigungen
+(1) D^2 = mu I, Spur 0, Phi_m(x) = theta Phi_m(x D_m) fuer alle m, x: Fehler 0
+(2) A <-> (f,g) bijektiv, A invertierbar <=> f,g F_p-unabhaengig, B-Zeilen = Phi^-1(f/theta), Phi^-1(g/theta): Fehler 0, invertierbar 9600 (= 20 * |GL2|)
+(3) DD schnell (Im(Df conj Dg) != 0) gegen 6x6-Rang: 327977/327977 gleich, davon DD 251925
+(4) Domaenen dom[x][f] gegen direkte Pruefung (Zufallsauswahlen): 192520 Kandidaten, Abweichungen 0
+(5) Sekante durch P_s: Schluesselformel gegen Kollinearitaet in PG(2,q): 685368 Faelle, Abweichungen 0
+(6a) Borel {[[a,b],[0,1]]} (20 Elemente) bildet theta auf jede Steigung genau einmal ab: ja
+(6b) A -> gAh, D -> h^-1 D h erhaelt DD und beide Spreizbedingungen; g unten-, h oben-dreieckig erhaelt Paare an (u=(1,0),P_inf): 300/300
+verify p=7 q=49 N=3, 42 Steigungen
+(1) D^2 = mu I, Spur 0, Phi_m(x) = theta Phi_m(x D_m) fuer alle m, x: Fehler 0
+(2) A <-> (f,g) bijektiv, A invertierbar <=> f,g F_p-unabhaengig, B-Zeilen = Phi^-1(f/theta), Phi^-1(g/theta): Fehler 0, invertierbar 84672 (= 42 * |GL2|)
+(3) DD schnell (Im(Df conj Dg) != 0) gegen 6x6-Rang: 360114/360114 gleich, davon DD 302170
+(4) Domaenen dom[x][f] gegen direkte Pruefung (Zufallsauswahlen): 444480 Kandidaten, Abweichungen 0
+(5) Sekante durch P_s: Schluesselformel gegen Kollinearitaet in PG(2,q): 1250240 Faelle, Abweichungen 0
+(6a) Borel {[[a,b],[0,1]]} (42 Elemente) bildet theta auf jede Steigung genau einmal ab: ja
+(6b) A -> gAh, D -> h^-1 D h erhaelt DD und beide Spreizbedingungen; g unten-, h oben-dreieckig erhaelt Paare an (u=(1,0),P_inf): 300/300

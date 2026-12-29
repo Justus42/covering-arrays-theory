@@ -1,0 +1,12 @@
+rank results TOTAL h=0 D=21 cols=237 target=229 begin=0 end=3338 reps=3338 tested=3338 rest=0
+rank results TOTAL h=1 D=23 cols=284 target=278 begin=0 end=32580 reps=32580 tested=32580 rest=8
+rank results TOTAL h=2 D=25 cols=335 target=331 begin=0 end=123490 reps=123490 tested=123490 rest=419
+END h1.txt tested 8 surv 0 hist [(1, 336)] max [((5, 1), 63)]
+END part.aa tested 105 surv 1 hist [(-3, 28880), (-2, 9044), (-1, 4882), (0, 1767), (1, 882), (27, 861), (98, 12232), (99, 31857)] max [((5, 0), 8), ((5, 1), 6), ((5, 27), 2037), ((5, 99), 9)]
+planar seven-block rest 21044 omissions [2]
+END part.ab tested 105 surv 0 hist [(-3, 29640), (-2, 6478), (-1, 4815), (0, 190), (2, 4), (98, 14838), (99, 34440)] max [((5, 0), 14), ((5, 2), 69), ((5, 99), 9)]
+END part.ac tested 105 surv 0 hist [(-3, 31920), (-2, 8400), (-1, 4269), (0, 183), (1, 861), (98, 18942), (99, 25830)] max [((5, 0), 8), ((5, 1), 8), ((5, 99), 9)]
+END part.ad tested 104 surv 0 hist [(-3, 36480), (-2, 8059), (-1, 3493), (0, 61), (98, 14760), (99, 26691)] max [((5, 0), 2), ((5, 99), 9)]
+all hidden label choices {1: 8, 2: 419} {1: 336, 2: 360759}
+all residual seven-blocks excluded by Section 8
+Referenzvergleich: OK. Wandzeit 317 s

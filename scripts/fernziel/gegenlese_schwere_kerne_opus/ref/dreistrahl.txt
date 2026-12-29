@@ -1,0 +1,3 @@
+p=11: Kernpaare 634, min Sekantenpunkte auf Lambda 7 (Schranke 7); Tangenten-Lambda 359 mit 1060 unbestimmten Richtungen, p0 jeweils Ergaenzung; Gegenprobe p-1 kollinear plus eine: min 2
+p=13: Kernpaare 966, min Sekantenpunkte auf Lambda 8 (Schranke 8); Tangenten-Lambda 429 mit 1847 unbestimmten Richtungen, p0 jeweils Ergaenzung; Gegenprobe p-1 kollinear plus eine: min 2
+p=17: Kernpaare 1893, min Sekantenpunkte auf Lambda 10 (Schranke 10); Tangenten-Lambda 973 mit 5294 unbestimmten Richtungen, p0 jeweils Ergaenzung; Gegenprobe p-1 kollinear plus eine: min 2

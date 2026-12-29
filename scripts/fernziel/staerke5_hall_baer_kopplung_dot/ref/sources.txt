@@ -1,0 +1,6 @@
+Repo (nur gelesen): https://github.com/Justus42/covering-arrays-theory/tree/972c9fb005da9d5a4e8d4b553c99b7ed88d87219
+Eingänge: docs/fernziel/STAERKE5_HALL_OPUS.md, STAERKE5_HALL_HH_OPUS.md, STAERKE5_NACHBAR_STRUKTUR_DOT.md, STAERKE5_BAER_BRUECKE_OPUS.md, GEGENLESE_BAER_BRUECKE_DOT.md, STAERKE5_ADDITIV_FABLE.md; THEOREMS Nr. 401,403,410–413,416,421,427,428.
+Ball–Lavrauw, Arcs in finite projective spaces, Theorem 39: https://arxiv.org/pdf/1908.10772
+Ball–Lavrauw, Planar arcs, JCTA 160 (2018), 261–287, Theorem 2: https://web.mat.upc.edu/simeon.michael.ball/planararcs.pdf
+Segre, Ovals in a finite projective plane, Canad. J. Math. 7 (1955), 414–416: https://doi.org/10.4153/CJM-1955-045-x
+All programmes original for this report, no copied catalog or solver.

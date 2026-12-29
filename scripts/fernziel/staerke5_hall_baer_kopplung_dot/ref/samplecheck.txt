@@ -1,0 +1,5 @@
+independent SIMD sample checks 0 6
+independent SIMD sample checks 1 6
+independent SIMD sample checks 2 6
+planar control 0 ['2656', '0000'] 29 -8 12
+planar control 1 ['26562', '00000'] 52 -31 14

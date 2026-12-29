@@ -1,0 +1,4 @@
+enum h=0 mask=63 stab=2 raw=2850 caps=1855 reps=949 orbit_sum=1855
+enum h=0 mask=95 stab=2 raw=2850 caps=1855 reps=949 orbit_sum=1855
+enum h=0 mask=111 stab=2 raw=2850 caps=1855 reps=943 orbit_sum=1855
+enum h=0 mask=126 stab=4 raw=2850 caps=1855 reps=497 orbit_sum=1855

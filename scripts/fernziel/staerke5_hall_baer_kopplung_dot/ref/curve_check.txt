@@ -1,0 +1,4 @@
+curve equality outside x=0 7 294 top x multiplicity 6
+curve equality outside x=0 11 1210 top x multiplicity 10
+curve equality outside x=0 13 2028 top x multiplicity 12
+small block counterprobe 7 hh six: 228 <= 260

@@ -1,0 +1,2 @@
+(A) sichere Paare geprueft: 3140 davon mit Gleichheit #c = rho_D(z): 48
+(B) Kreuzpaare verschiedener Komponenten geprueft (alle Konflikte): 5448

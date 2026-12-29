@@ -1,0 +1,6 @@
+# p = 7: DD-Auswahlen (beide Spreizbedingungen) mit vielen Sekantenpaaren durch P_inf in K(u), u = (1,0).
+# Format je Element m:f:g (Codes in F_49, x = a + 7b <-> a + b theta, theta^2 = 3); A_m hat die Zeilen Phi_m^-1(f), Phi_m^-1(g).
+# Herkunft: (1) Suche mit Involution (sym 7 2, Seed 107 der Vorfassung), (2) sym 7 6 vollstaendig, (3) ziel 7 6.
+ZEUGE 7:24:20 42:24:36 8:8:30 48:8:26 14:38:31 35:38:25 19:18:5 37:18:2 21:45:44 28:45:12 24:16:37 32:16:19 25:12:1 31:12:6
+ZEUGE 7:8:9 21:16:38 14:32:29 42:8:47 28:16:18 35:32:27 10:24:47 23:48:18 20:40:27 46:24:9 33:48:38 36:40:29
+ZEUGE 11:47:2 19:47:39 34:13:18 15:13:5 8:22:29 37:22:28 35:26:20 41:26:3 13:25:39 24:25:35 39:38:8 40:38:25

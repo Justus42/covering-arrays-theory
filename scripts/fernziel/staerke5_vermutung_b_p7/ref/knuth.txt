@@ -1,0 +1,9 @@
+knuth p=7 Ziel 11 Paare, 100000 Proben (Seed 11)
+  Schaetzung Knoten: Mittel 2.335e+15, Median 8.763e+13, 90%-Quantil 5.423e+14, Maximum 2.965e+19
+  erreichte Paarzahl auf dem Zufallspfad: 1:26731 2:20629 3:22996 4:29643 5:1
+knuth p=7 Ziel 6 Paare, 100000 Proben (Seed 6)
+  Schaetzung Knoten: Mittel 4.708e+15, Median 8.745e+13, 90%-Quantil 7.330e+14, Maximum 1.228e+20
+  erreichte Paarzahl auf dem Zufallspfad: 1:26683 2:20617 3:23108 4:29483 5:109
+knuth p=5 Ziel 5 Paare, 100000 Proben (Seed 5)
+  Schaetzung Knoten: Mittel 1.911e+09, Median 2.209e+07, 90%-Quantil 9.922e+07, Maximum 1.667e+14
+  erreichte Paarzahl auf dem Zufallspfad: 1:37322 2:44633 3:18044 4:1
