@@ -2,6 +2,41 @@
 
 ## Ergebnis und Belegarten
 
+**Nachtrag zur affinen Approximation (Sätze A und R, Handbeweise C,
+Gegenlese offen).** Wähle zwei Ausgabekoordinaten. Über jedem Wort
+der übrigen $N=p-2$ Eingaben wähle aus T beliebig ein Ausgabepaar f.
+Das ist wegen der Blockierung möglich. Zerlege die Eingaben in zwei
+nichtleere Blöcke X,Y und setze $h=\min(|X|,|Y|)$.
+Sei $d_X$ der mittlere relative Abstand von f zur besten affinen
+Abbildung auf X bei festem Y und umgekehrt für $d_Y$.
+Die lokalen Abbildungen dürfen völlig unabhängig gewählt werden,
+auch mit entarteten Spalten. Alle Tests benutzen dieselbe Benennung
+der Symbole. Setze $u=c/Q+d_X+d_Y$.
+
+* **A (§§8–11).** Für eine absolute Konstante $a>0$ erzwingt
+  $u\le a\max(h/p,p^{-0.48})$ ein gemeinsames affines Blatt P
+  auf allen p Achsen mit paarweise unabhängigen Prüfspalten und
+  $|T\setminus P|\ll uQ$. Insbesondere ist $M\ll uQ$.
+  Bei zwei Blöcken linearer Größe genügt eine kleine Konstante.
+  In diesem Bereich kommt der Beweis ohne externen Inzidenzsatz aus.
+* **R (§12).** Sei $d_m$ der mittlere lokale Abstand bei einer
+  gleichverteilten m-Menge freier Eingaben, $3\le m\le N$.
+  Ein Gegenbeispiel im Fenster mit $M\ge\theta pc$ muss für
+  **jede** Wahl von Ausgaben, Symbolnamen und f erfüllen
+  $d_m\gg_\theta\min((m/p)^2,mc/Q)$.
+  Dieselbe Untergrenze gilt für die Fehlerwahrscheinlichkeit eines
+  Tests mit vier Funktionswerten. Bei $c\le KQ/p^3$ beträgt
+  die untere Schranke $\gg_{\theta,K} mc/Q$ für alle diese m.
+
+* **Schnittfassung (§13, C).** Bei zwei Blöcken mit jeweils
+  mindestens p/4 Eingaben je Schnitt gilt in V
+  $L\ll c+B\sum_w(d_{X,w}+d_{Y,w})$ für geeignete Blätter.
+  Auch die Ausgabepaare dürfen mit w wechseln.
+
+Das sind notwendige Bedingungen für großes Matching. Eine unbedingte
+obere Schranke für die Testfehler fehlt. (St*) bleibt allgemein offen.
+Die frühere Fassung bis §7 behandelte folgende andere Voraussetzung.
+
 **Teilergebnis (Handbeweis C, Gegenlese offen).** In Satz S aus
 [Struktur](LEMMA_Z_STRUKTUR_ASTRA.md) kann bei wenigen fixierten
 Koordinaten **jeder Schnitt seine eigene Prüfmatrix** bekommen.
@@ -356,7 +391,7 @@ alle zulässigen Richtungspaare und alle diese Spalten. Die Beispiele
 prüfen lokale Identitäten, weder Blockierung einer Gesamtschicht
 noch den asymptotischen Inzidenzsatz.
 
-## 7. Genaue Hürde (offen)
+## 7. Ausgangspunkt für den Nachtrag
 
 Für eine einzelne fixierte Achse würde im Fenster bereits
 $L=o(\min(pc,p^{0.51}Q/p))$ für eine geeignete Wahl bei großem
@@ -370,3 +405,359 @@ die Alternative aus Parallelklasse und Büschel. Bei mehreren
 fixierten Achsen kommt der Verlust durch Zeilen mit
 $L_Z>p^{0.51}B$ hinzu. Der Faktor $p^{0.49}$ in (V) stammt allein
 aus deren vollständiger Löschung.
+
+## 8. Von zwei Familien lokaler Modelle zu einem Polynom (C)
+
+Die folgenden Beweise gelten für hinreichend große Primzahlen.
+Abstände von Funktionen sind Anteile verschiedener Wertepaare.
+Sei G der Graph von f, also $|G|=Q$, $|T\setminus G|=c$.
+Ändert man f an einem Anteil e der Eingaben und erhält einen Graphen
+H, so gilt $|T\setminus H|\le c+eQ$. **Jede** Projektion von H
+durch Weglassen zweier Achsen hat daher höchstens $c+eQ$ Lücken.
+Wir werden auch benutzen, dass *dieselben* Zusatzpunkte alle
+Projektionen ergänzen müssen.
+
+### Affinitätstest
+
+Für eine Funktion g zwischen Vektorräumen über dem Primkörper
+sei $\rho$ die Fehlerwahrscheinlichkeit für
+
+$$
+g(z+s+t)-g(z+s)-g(z+t)+g(z)=0
+$$
+
+bei unabhängigen gleichverteilten z,s,t. Der Abstand zu einer
+affinen Funktion ist höchstens $12\rho$. Umgekehrt ist $\rho$
+höchstens viermal der Abstand.
+
+Zum Beweis fixiere einen Basispunkt z mit bedingter Fehlerquote
+höchstens $\rho$. Für $b(s)=g(z+s)-g(z)$ scheitert die Additivität
+bei höchstens diesem Anteil aller Paare. Falls $\rho\ge1/12$ ist
+nichts zu zeigen. Für festes x und unabhängige u,v stimmen
+$b(x+u)-b(u)$ und $b(x+v)-b(v)$ mit Wahrscheinlichkeit mindestens
+$1-2\rho$ überein. Benutze die Additionsgleichungen für
+$(x+u,v)$ und $(x+v,u)$. Der häufigste Wert L(x) hat deshalb
+Masse mindestens $1-2\rho$. Durch Teleskopieren der Differenzen
+von u nach $u+x$ und weiter nach $u+x+y$ folgt
+$L(x+y)=L(x)+L(y)$, denn mit Wahrscheinlichkeit mindestens
+$1-6\rho$ stimmen alle drei Differenzen mit ihren häufigsten
+Werten überein. Somit ist L linear über dem Primkörper. Aus der
+mittleren Fehlerquote folgt
+$\Pr_x[b(x)\ne L(x)]\le\rho/(1-2\rho)$.
+Rücktranslation beweist die Behauptung. Die Gegenrichtung ist
+die Vereinigungsschranke.
+
+### Zusammenfügen
+
+Seien $A_y(x)$ und $B_x(y)$ optimale lokale Modelle. Dann ist
+$\Pr[A_y(x)\ne B_x(y)]\le d_X+d_Y$. Wende den Test in y auf
+$y\mapsto A_y$ mit Zielraum der *affinen Abbildungen* in x an.
+Eine von null verschiedene affine Abbildung ist auf mindestens
+$1-1/p$ der x ungleich null. Nach Auswertung bei zufälligem x
+kann der Test nur scheitern, wenn mindestens einer der vier Werte
+vom entsprechenden Wert von $B_x$ abweicht. Daher ist die
+Fehlerquote im Funktionenraum höchstens $4(d_X+d_Y)/(1-1/p)$.
+Wir erhalten ein in beiden Blöcken separat affines Modell
+
+$$
+F(x,y)=b+\sum_i a_i z_i+\sum_{i\in X,j\in Y} b_{ij}x_i y_j,
+\qquad z=(x,y),
+$$
+
+mit Vektorkoeffizienten in der Ausgabeebene und
+$\Pr[F\ne f]\le 100(d_X+d_Y)$. Setze H gleich seinem Graphen,
+$E=T\setminus H$, $\epsilon=|E|/Q\le100u$.
+
+## 9. Welche gemischten Terme sind möglich? (C)
+
+Schreibe $D_i$ für den Vektorkoeffizienten von $z_i$ bei festem
+anderen Block. Eine Eingabe heiße richtungsfest, wenn alle Werte
+von $D_i$ in einer festen Vektorgeraden liegen. Kein $D_i$ ist
+identisch null und keine seiner beiden Komponenten ist identisch
+null. Sonst fehlen bei Weglassen von i und einer Ausgabe mindestens
+$(1-1/p)Q$ Stellen. Wir setzen hier und bis §11 $\epsilon<1/10$
+voraus. Die Richtung einer richtungsfesten Eingabe unterscheidet
+sich somit von beiden Ausgabeachsen.
+
+Für $b_{ij}\ne0$ muss mindestens einer der beiden Indizes
+richtungsfest mit Richtung $[b_{ij}]$ sein. Halte alle anderen
+Eingaben fest. Auf dem Paar steht bis auf Translation
+
+$$
+v s+w t+b_{ij}st.
+$$
+
+Wenn v,w beide nicht parallel zu $b_{ij}$ sind, hat eine skalare
+Projektion quer zu $b_{ij}$ die Form $\alpha s+\beta t$ mit
+beiden Koeffizienten ungleich null. Auf jeder ihrer Niveaulinien
+ist die zweite Komponente echt quadratisch, also werden höchstens
+$(p+1)/2$ Werte getroffen. Falls keiner der beiden Indizes die
+behauptete Eigenschaft hat, passiert dies mit Wahrscheinlichkeit
+mindestens $1-2/p$, da die beiden Determinanten nicht identisch
+verschwindende affine Funktionen sind. Das widerspricht der
+Lückenschranke für das Paar i,j. Beide zugleich können die
+Eigenschaft ebenfalls nicht haben, sonst liegt die ganze Bildmenge
+jeweils in einer Geraden.
+
+## 10. Das Richtungsargument (C)
+
+**Geradenlemma.** Seien $l\le p$ affine Funktionen einer Variablen
+über $\mathbb F_p$ gegeben, darunter zwei verschiedene Konstanten.
+Sind ihre Werte bis auf b Argumente paarweise verschieden und
+$2b<l$, so sind alle Funktionen konstant.
+
+Nimm b als tatsächliche Zahl schlechter Argumente. Bei $b=0$
+folgt die Aussage durch Schnitt mit einer Konstanten. Sonst bilde
+
+$$
+R(Z,t)=\prod_{i=1}^l(Z-f_i(t)).
+$$
+
+Dividiere $Z^p-Z$ in $\mathbb F_p[t][Z]$ durch R und multipliziere R
+mit dem Quotienten. Das Produkt P ist normiert vom Grad p in Z
+und hat Gesamtgrad höchstens p, da die Division durch das normierte
+R den Gesamtgrad der Zwischenreste nicht erhöht. Für jedes gute t
+ist $P(Z,t)=Z^p-Z$. Die Koeffizienten von $Z^k$ in der Differenz
+haben Grad höchstens $p-k$ in t und verschwinden daher identisch
+für $k>b$. Bei schlechtem t folgt $P(Z,t)=Z^p+g(Z)$ mit
+$\deg g\le b$. Die Anzahl r der verschiedenen Werte ist höchstens b,
+da sie Nullstellen von $Z+g(Z)$ sind. Dieses Polynom ist nicht null,
+weil eine doppelte Nullstelle von P vorliegt. Die Ableitung von P
+ist nicht identisch null, sonst hätten alle Funktionen denselben
+Wert (unmöglich wegen der Konstanten). Sie hat Grad höchstens b−1
+und mindestens l−r Nullstellen mit Vielfachheiten. Widerspruch. ∎
+
+**Anwendung.** Fixiere einen richtungsfesten Index i und nenne den
+gegenüberliegenden Block W. Bei zufälliger Belegung des Blocks von i
+sind mit Wahrscheinlichkeit mindestens $1-2\epsilon$ alle
+$D_j$, $j\in W$, und beide Ausgabeachsen paarweise unabhängige
+Spalten. Tatsächlich ist H bei dieser Belegung ein affiner Graph
+über W. Bei Abhängigkeit zweier Spalten verfehlt er in der
+entsprechenden Projektion mindestens den Anteil $1-1/p$.
+Die nötigen Punkte von E liegen sämtlich bei derselben Belegung.
+Dies erlaubt die Wahl des fehlerhaften Paars **nach** der Belegung.
+
+Sei a die feste Richtung von i, dargestellt durch einen Vektor.
+Beim Variieren von $z_i=t$ ändert sich jede Spalte von W um ein
+Vielfaches von a. In einer projektiven Karte mit $[a]$ als
+Fernpunkt sind daher alle Richtungen affine Funktionen von t,
+falls keine Spalte parallel zu a ist. Letzteres muss man prüfen.
+Eine Spalte mit $b_{ij}\ne0$ kann bei speziellen Restbelegungen
+parallel zu a sein. Wähle einen solchen Index j mit
+$b_{ij}\ne0$ zum Widerspruch. Nach §9 ist seine Determinante
+mit a als Funktion der Restbelegung nicht identisch null.
+Mit Wahrscheinlichkeit mindestens $1-1/p$ ist sie ungleich null.
+Wähle eine solche Restbelegung mit höchstens $4\epsilon p$
+schlechten t (Mittelung). Entferne aus der Liste diejenigen
+Spalten, die für alle t parallel zu a sind. Es gibt höchstens eine,
+weil es ein gutes t gibt. Die beiden Ausgabeachsen bleiben als
+verschiedene Konstanten, ebenso die nichtkonstante Funktion zu j.
+Explizit wird $v+t\lambda a$ in der Basis $(a,a')$ durch
+$(v_1+t\lambda)/v_2$ dargestellt. Das Geradenlemma liefert
+
+$$
+8\epsilon p\ge |W|+1. \tag{2}
+$$
+
+Damit ist für $\epsilon<h/(8p)$ jeder gemischte Term ausgeschlossen.
+Ist F affin, erzwingt die Lückenschranke die Unabhängigkeit jedes
+Spaltenpaars. Der Graph selbst ist das gesuchte Blatt. Dies beweist
+bereits den Teil von A mit der Schwelle $a h/p$.
+
+## 11. Auch ein Block mit nur einer Eingabe (C)
+
+Sei $|X|\le |Y|$ und $\epsilon\le p^{-0.48}$. Nach (2) kann
+kein richtungsfester Index aus X an einem gemischten Term beteiligt
+sein. Somit sind alle beteiligten Indizes aus Y richtungsfest.
+Auch die übrigen Y-Spalten sind konstant. Ihre Richtungen sind
+paarweise verschieden, da bei mindestens einer Belegung von X
+alle Y-Spalten und beide Ausgaben paarweise unabhängig sind.
+
+Angenommen, j in X ist an einem gemischten Term beteiligt. Seine
+Spalte $D_j(y)$ ist nicht richtungsfest. Fixiere alle X-Eingaben
+außer j so, dass der Anteil von E, gemessen an der Graphgröße
+dieses Schnitts, höchstens $\epsilon$ ist. Schreibe $t=x_j$,
+$z=(y,\text{Ausgaben})$, $B'=p^{|Y|}$. In dieser Zeile gilt
+$|E_{\rm Zeile}|\le\epsilon pB'$ und die Graphblätter haben
+Gleichungen
+
+$$
+A(z)+tF_1(z)=0,\qquad F_1(z)=D_j(y).
+$$
+
+Hier ist A der Modellwert bei null minus Ausgabepaar.
+Durch Translation von t wähle das Blatt bei null mit paarweise
+unabhängigen Prüfspalten. Das geht durch die Belegungszählung
+aus §10 innerhalb der Zeile. Die vier affinen Formen sind unabhängig,
+da A die Ausgaben enthält und $D_j$ nicht richtungsfest ist.
+
+**Konstante Spalten.** Für alle bis auf $o(p)$ Indizes i in Y
+ist $(F_1)_i\ne0$. Zum Beweis betrachte einen Index mit
+$(F_1)_i=0$ und $a=A_i$. Für mindestens den Anteil
+$(1-1/p)/p$ der Belegungen von $Y\setminus\{i\}$ ist
+$D_j$ ein von null verschiedenes Vielfaches von a, mit höchstens
+einer Ausnahme unter den Richtungen. Denn das Bild von $D_j$
+ist entweder die ganze Ebene oder eine affine Gerade abseits
+von null. Im zweiten Fall entfällt nur deren Parallelrichtung.
+Auf diesen Belegungen trifft H beim Weglassen von i,j höchstens
+p der $p^2$ Ausgabepaare. Pro Index braucht man daher mindestens
+$(1-1/p)^2 B'$ Ergänzungen. Ein Punkt aus E zahlt nur für
+eine solche Richtung, weil $D_j$ am Punkt selbst bereits ein
+nichtverschwindendes Vielfaches von a sein muss. Somit gibt es
+höchstens $1+O(\epsilon p)$ konstante Spalten in Y.
+
+**Variable Spalten.** Für $\gg p$ Indizes gilt also
+$(F_1)_i=\lambda_i A_i$ mit $\lambda_i\ne0$. In §4 war das
+singuläre Blatt ganz abwesend. Hier ist es vorhanden, hat aber
+in der Projektion zu kleines Bild. Betrachte die verschärften
+Stellen (1) mit $F_1$ anstelle von F und i anstelle des dortigen j.
+Die beiden skalaren Formen quer zu $A_i$ haben unabhängige lineare
+Teile, weil A die Ausgaben enthält und $D_j$ modulo $A_i$ nicht
+konstant ist. Für Letzteres streiche gegebenenfalls die eine
+Parallelrichtung des affinen Geradenbilds.
+
+Die Bedingungen sind invariant unter Änderung von $y_i$.
+Kein t erreicht eine solche Stelle. Reduktion modulo $A_i$
+erzwingt $t=-1/\lambda_i$, und dann widerspricht die volle
+Gleichung der Forderung $F_1-\lambda_i A\ne0$.
+Nach §4 sind es je i mindestens $(1-2/p)B'$ Stellen.
+Die dortige Zählung der Projektivitäten gilt unverändert für
+die vier unabhängigen affinen Formen auf $|Y|+2$ Variablen.
+Punkte mit mindestens $p^{0.48}$ Treffern decken pro i nur
+$O(p^{-0.04}B')$. Alle anderen zusammen kosten höchstens
+$\epsilon p^{1.48}B'$ Treffer. Für $\epsilon=o(p^{-0.48})$
+oder bereits für $\epsilon\le a' p^{-0.48}$ mit genügend
+kleinem absolutem $a'>0$ ist das unmöglich. Dies beweist A
+zusammen mit §10 und $\epsilon\le100u$. ∎
+
+## 12. Zufällige kleine Koordinatenmengen (Satz R, C)
+
+Hier liefert ein anderer Zugriff auf §8 eine quantitative
+Bedingung in allen Dimensionen. Sei $\rho_m$ die Fehlerquote des
+Affinitätstests mit gleichverteiltem z und unabhängigen s,t auf
+derselben zufälligen m-Menge der N Eingaben, sonst null.
+Es gilt $d_m\le12\rho_m\le48d_m$ nach §8.
+
+**Erste Schranke.** Teile die Eingaben nach zufälliger Permutation
+in $k=\lceil N/\lfloor m/2\rfloor\rceil$ Stücke der Größe
+höchstens $\lfloor m/2\rfloor$. Zerlege zwei gleichverteilte
+Vollschritte in die entsprechenden Teilschritte. Die gemischte
+Differenz ist durch zweimaliges Teleskopieren eine Summe von
+$k^2$ gemischten Differenzen, je an einem um die vorangegangenen
+Teilschritte verschobenen Punkt. Bedingt auf sämtliche Schritte
+ist dieser Punkt gleichverteilt. Ergänze die Vereinigung der
+beiden jeweiligen Stücke zufällig auf m Indizes. Sie ist nach
+Ergänzung gleichverteilt. Eine dort optimale affine Funktion
+annulliert die betreffende Differenz, auch wenn beide Schritte
+im selben Stück liegen. Jeder der vier Punkte kostet im Mittel
+höchstens $d_m$ Fehlerwahrscheinlichkeit. Also
+
+$$
+d_N\le12\rho_N\le48k^2d_m.
+$$
+
+**Verbesserung nach der ersten Approximation.** Sei $\alpha=d_N$
+und g ein optimales globales Modell. Für eine zufällige m-Fläche
+der Eingaben sei U der relative Fehler von g darauf. Dann
+
+$$
+\mathbb E[U(1-U)]\ge(m/N)\alpha(1-\alpha).
+$$
+
+In der orthogonalen Produktzerlegung des Fehlerindikators wird
+bei Mittelung in den m Achsen jeder nichtkonstante Anteil mit
+Wahrscheinlichkeit mindestens m/N vernichtet (eine seiner aktiven
+Achsen genügt). Die erwartete verlorene Varianz ist die linke
+Seite. Dies folgt auch durch Entwicklung in den Produktcharakteren.
+
+Ist das optimale lokale Modell die Einschränkung von g, so kostet
+es U. Andernfalls kostet es mindestens $1-U-1/p$, und durch
+Optimalität ist dann $U\ge(1-1/p)/2$. Somit gilt
+
+$$
+d_m\ge (m/N)\alpha(1-\alpha)-2\alpha/(p-1).
+$$
+
+Für $m\ge3$ und $\alpha\le1/8$ folgt $d_m\gg(m/N)\alpha$.
+In diesem Fall ist g im Fenster ein zulässiges Blattmodell, weil
+$\alpha+c/Q<1-1/p$ sonst der Lückenschranke widerspräche.
+Also $M\le c+\alpha Q$. Für $M\ge\theta pc$ folgt die
+behauptete Grenze. Bei $\alpha>1/8$ genügt die erste Schranke. ∎
+
+**Reichweite.** Für $m$ von der Größenordnung p ist die Bedingung
+von R schon durch die erste Schranke gegeben. Für kleine m spart
+die zweite Schranke nach Eintritt in $\alpha\le1/8$ einen Faktor
+der Größenordnung p/m. Satz A verwendet nur zwei vorgegebene
+komplementäre Blöcke und braucht keine Zufallsauswahl. Ein
+gemischter Term $x_i y_j$ allein ist bei beiden lokalen Tests
+unsichtbar. Hier ist die Blockierung in §§9–11 wesentlich.
+
+**Verbleibende Hürde.** Es fehlt selbst bei großem Matching ein
+Verfahren, die Symbolnamen und Ausgabekoordinaten so zu wählen,
+dass die beiden lokalen Abstände in A klein genug werden oder
+der Vierpunktfehler aus R unter seine notwendige Schwelle fällt.
+Die Blockierung liefert für sich zunächst nur fast bijektive
+Projektionen. Ein solcher Schluss auf additive Identitäten wurde
+hier nicht gezeigt. Die Ergebnisse verlangen keine Vorgabe von
+Syndromlisten.
+
+## 13. Anwendung auf die einzelnen Schnitte von V (C)
+
+Für jeden Schnitt w aus V darf man die zwei Ausgabekoordinaten,
+die Wahl des Graphen und die Aufteilung der restlichen Eingaben
+unabhängig treffen. Die Symbolnamen bleiben gemeinsam. Fordere
+für beide Blöcke mindestens p/4 Eingaben. Schreibe
+$D=B\sum_w(d_{X,w}+d_{Y,w})$.
+Dann gibt es eine Wahl der Blätter in V mit
+
+$$
+L\ll c+D.
+$$
+
+Denn §§8–10 gelten wörtlich für die $p-r$ freien Koordinaten
+mit B statt Q und $c_w$ statt c. Die Zahl der Geraden ist noch
+höchstens p. Überschreitet $c_w/B+d_{X,w}+d_{Y,w}$ die konstante
+Schwelle, genügt ein beliebiges zulässiges Blatt, weil dann
+$B+c_w\ll c_w+B(d_{X,w}+d_{Y,w})$. Summation gibt die Behauptung.
+Dieselbe Aussage gilt mit den beiden lokalen Vierpunktfehlern
+anstelle der Abstände nach §8.
+
+Insbesondere verlangt bei $r=1$ ein Gegenbeispiel im Fenster
+
+$$
+D\gg_{\theta,K}\min(pc,p^{0.51}B).
+$$
+
+Hier kann der Summand c absorbiert werden, weil $c\le KB$ gilt.
+Für $r=o(\sqrt p)$ folgt allgemeiner
+$D\gg_\theta p^{0.51}c/r$ aus V. Damit ist die in §7 benötigte
+Approximation auf lokale additive Tests zurückgeführt, auch wenn
+kein gemeinsames Ausgabepaar in den Schnitten vorgegeben wird.
+
+## 14. Kontrollen zum Nachtrag (Rechnung C)
+
+[approximation.py](../../scripts/fernziel/lemma_z_allgemein2_astra/approximation.py)
+läuft mit dem Befehl aus §6. Die dortigen Laufzeiten betreffen nur
+den ursprünglichen Teil. Mit Nachtrag dauerte der Vergleich mit
+der Referenz rund 5,3 s auf derselben Maschine.
+
+* §8. Alle 19 683 skalaren Funktionen auf der Ebene über dem
+  Dreierkörper erfüllen beide Testungleichungen. Abstand und
+  Fehlerquote werden durch vollständige Zählung bestimmt.
+* §10. Nach Normierung der zwei Konstanten auf 0,1 werden für
+  p=5,7 alle Mengen von 3 bis p verschiedenen affinen Funktionen
+  mit diesen Konstanten und mindestens einer Steigung ungleich
+  null geprüft. Bei p=7 und sieben Funktionen sind es 1 533 938
+  Familien, mit mindestens vier schlechten Argumenten.
+* §§8–10. Für p=5 werden bei festen linearen Spalten (1,1),
+  (1,2), (1,3) alle 625 Paare von Vektorkoeffizienten zu tx und
+  ty durchlaufen. Alle sind auf beiden Blöcken separat affin.
+  Unter den 624 mit gemischtem Term beträgt der kleinste maximale
+  Projektionsverlust 20 von 125.
+* §11. Bei $A=(x+y-u,x+2y-v)$ und $F_1=(x+2y,x+4y)$ werden
+  für alle t einschließlich der singulären Parameter die Bilder
+  direkt aufgezählt. Je Eingabe liegen bei p=5 bzw. 7 alle
+  16 bzw. 36 verschärften Stellen außerhalb der Bilder.
+
+Die Kontrollen prüfen weder die asymptotischen Konstanten noch
+die Existenz geeigneter Symbolnamen für allgemeine Schichten.
