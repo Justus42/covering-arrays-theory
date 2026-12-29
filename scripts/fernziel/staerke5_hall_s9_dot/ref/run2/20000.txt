@@ -1,0 +1,1 @@
+STAGE2 old=1624 conic=374 rk32dead=968 ext=16827 plan=0 fast=16827 slow=0 newconic=0 pass=0

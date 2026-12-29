@@ -1,0 +1,2 @@
+HH9 52871 10615 01462 63 68
+STAGE2 old=906 conic=116 rk32dead=654 ext=8120 plan=0 fast=8119 slow=1 newconic=0 pass=1
