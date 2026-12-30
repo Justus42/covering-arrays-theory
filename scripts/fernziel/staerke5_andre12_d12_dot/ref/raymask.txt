@@ -1,0 +1,4 @@
+RAYMASK 0 r,s 7 7 all_rays 1666 first_clear 1029 min_clear_translations 796 max 841 sum 841761 uniform_lower 294
+FIBRES 0 both_clear 31238 min_clear 7 collinear_one_or_both 0 tilings 0 noncol 31238 noncol_min 7
+RAYMASK 2 r,s 6 8 all_rays 1666 first_clear 1186 min_clear_translations 825 max 874 sum 1004701 uniform_lower 301
+FIBRES 2 both_clear 29997 min_clear 7 collinear_one_or_both 0 tilings 0 noncol 29997 noncol_min 7

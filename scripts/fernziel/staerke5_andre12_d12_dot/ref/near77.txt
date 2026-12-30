@@ -1,0 +1,6 @@
+DP77 (1, 0) (0, 1) reachable 256 target21,21 True Bmax 21
+DP77 (1, 0) (2, 0) reachable 225 target21,21 True Bmax 21
+DP77 (1, 0) (3, 0) reachable 225 target21,21 True Bmax 21
+DP77 (1, 0) (4, 0) reachable 225 target21,21 True Bmax 21
+DP77 (1, 0) (5, 0) reachable 225 target21,21 True Bmax 21
+DP77 (1, 0) (6, 0) reachable 219 target21,21 False Bmax 18

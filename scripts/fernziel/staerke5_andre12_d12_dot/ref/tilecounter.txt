@@ -1,0 +1,1 @@
+TILE_COUNTER trial 30 valid_parallel_shift 9 planes 4 5 A [(6, 1), (9, 38), (12, 34), (21, 14), (28, 7), (44, 44), (47, 0)] B [(4, 42), (14, 3), (22, 0), (27, 12), (29, 22), (34, 38), (35, 1)] ray y=0 blocked for all 49 fibre shifts

@@ -1,0 +1,61 @@
+=== check_formeln.py ===
+=== 1. Explizite Formeln N_0 und Psi (unabhaengig berechnet) ===
+p= 7: |F|= 24 (3 Sonder +  21 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+p=11: |F|= 58 (3 Sonder +  55 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+p=13: |F|= 81 (3 Sonder +  78 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+p=17: |F|=139 (3 Sonder + 136 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+p=19: |F|=174 (3 Sonder + 171 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+p=23: |F|=256 (3 Sonder + 253 gen.); N_0 und Psi exakt OK; Sonder-Psi OK
+=== 2. Ausnahmemenge Z: Sonderformen, generischer Teil, Geradenschnitt ===
+p= 7: max|Z_spec|=1 (<=1), max|Z_gen| (v!=010)=1, |Z_gen(0,1,0)|= 6, max|Z|= 7 (<=p=7), max|Z cap L|=3 (<=3)
+p=11: max|Z_spec|=1 (<=1), max|Z_gen| (v!=010)=1, |Z_gen(0,1,0)|=10, max|Z|=11 (<=p=11), max|Z cap L|=3 (<=3)
+p=13: max|Z_spec|=1 (<=1), max|Z_gen| (v!=010)=2, |Z_gen(0,1,0)|= 0, max|Z|= 2 (<=p=13), max|Z cap L|=2 (<=3)
+p=17: max|Z_spec|=1 (<=1), max|Z_gen| (v!=010)=2, |Z_gen(0,1,0)|= 0, max|Z|= 2 (<=p=17), max|Z cap L|=2 (<=3)
+p=19: max|Z_spec|=1 (<=1), max|Z_gen| (v!=010)=2, |Z_gen(0,1,0)|=18, max|Z|=19 (<=p=19), max|Z cap L|=3 (<=3)
+=== 3. Punktweise Ausnahmenschranken (§2.2, bis kappa=16) ===
+kappa=4..16 gerade: |a|<=k/2 OK; |a+b|<=k-2 (X1) und <=k (X0) OK (auch fuer x=x');
+  Hinweis zu §2.2: Zwischenterm k/2+1 <= k-2 bei k=4 verletzt (3 > 2): True; Endschranke gilt wegen Eintraegen in {-1,0,1}.
+=== 4. Radon-Identitaet (2.1) und Vektor-Summe / Phi (Vorzeichencheck) ===
+p=5: Radon-Identitaet (25 Punkte), t=0-Vektorsumme M1-V(u) und Phi-Kongruenz (alle Zylinder) OK
+p=7: Radon-Identitaet (25 Punkte), t=0-Vektorsumme M1-V(u) und Phi-Kongruenz (alle Zylinder) OK
+=== 5. Satz B2 Hilfsaussagen (§4.2) ===
+p= 5: AG(2,p)-Geradencode Rang=15, Kern=10 (deg<=p-2 OK); sum x^a y^b=0 (a+b<=2p-4) OK; sigma_2=0 Tripel=72 (12/Gerade), davon paarw. versch.=0 (0/Gerade), nichtkollinear=0
+p= 7: AG(2,p)-Geradencode Rang=28, Kern=21 (deg<=p-2 OK); sum x^a y^b=0 (a+b<=2p-4) OK; sigma_2=0 Tripel=240 (30/Gerade), davon paarw. versch.=96 (12/Gerade), nichtkollinear=0
+p=11: AG(2,p)-Geradencode Rang=66, Kern=55 (deg<=p-2 OK); sum x^a y^b=0 (a+b<=2p-4) OK; sigma_2=0 Tripel=1080 (90/Gerade), davon paarw. versch.=720 (60/Gerade), nichtkollinear=0
+Zahlung: 3*C(p,2) > p^2 + 2 genau fuer p >= 5 (p=3: 9 <= 11, p=5: 30 > 27).
+=== 6. Handschranken-Tabelle (PR #883 vs. verschaerft |Z|<=p, |G'|<=(9p-11)/2) ===
+   p |   f | C/t0(PR) C/t0(sh) | C/t1 | C/t2 | D'/t0 | D'/t1
+  11 |  58 |      -67      -60 |   -2 |   34 |   -19 |    -2
+  13 |  81 |      -65      -58 |   11 |   53 |    -8 |    11
+  17 | 139 |      -49      -42 |   49 |  103 |    26 |    49
+  19 | 174 |      -35      -28 |   74 |  134 |    49 |    74
+  23 | 256 |        5       12 |  136 |  208 |   107 |   136
+  29 | 409 |       95      102 |  259 |  349 |   224 |   259
+  31 | 468 |      133      140 |  308 |  404 |   271 |   308
+=== 7. Gebaute nicht-reine delta=2-Schichten (p=13, 17) ===
+p=13 T_inf      : (B),(G), Lemma T OK (13/13 Spalten); Defektspalten=0; tau_c=2; Kosten={0: 2366, 156: 13}; Radon OK
+p=13 imag. Sehne: (B),(G), Lemma T OK (13/13 Spalten); Defektspalten=0; tau_c=2; Kosten={0: 2366, 156: 13}; Radon OK
+p=17 T_inf      : (B),(G), Lemma T OK (17/17 Spalten); Defektspalten=0; tau_c=2; Kosten={0: 5202, 272: 17}; Radon OK
+p=17 imag. Sehne: (B),(G), Lemma T OK (17/17 Spalten); Defektspalten=0; tau_c=2; Kosten={0: 5202, 272: 17}; Radon OK
+=== check_huerten_all.c ===
+=== Erschoepfende Pruefung aller (ell, eta) ohne Bahnannahme ===
+p=13 (alle 183 ell x 2196 eta!=0, 19 Bahnen, Invarianz=OK):
+   f= 81 max_phi= 8 (<=8) max_Z= 2 (<=13) max_G=26 (<=53) max_G_g1=24 max(G+ZL)=27
+   min Rest: C/t0(3.3)= -3 (fail=7) C/t0(gekoppelt)= -2 (fail=7) C/t1= 39 C/t2= 67 D'/t0= 20 D'/t1= 39
+   Versagende ell (Rest (3.3) <= 0) bei p=13:
+     Bahn rep=(1,0,2) Groesse= 6: phi=8 Z=1 G=24 max(G+ZL)=24 Rest(3.3)=-3 Rest(gek)=-2
+     Bahn rep=(0,1,0) Groesse= 1: phi=8 Z=1 G=24 max(G+ZL)=24 Rest(3.3)=-3 Rest(gek)=-2
+p=17 (alle 307 ell x 4912 eta!=0, 23 Bahnen, Invarianz=OK):
+   f=139 max_phi=10 (<=10) max_Z= 2 (<=17) max_G=35 (<=71) max_G_g1=35 max(G+ZL)=35
+   min Rest: C/t0(3.3)= 30 (fail=0) C/t0(gekoppelt)= 31 (fail=0) C/t1= 85 C/t2=121 D'/t0= 62 D'/t1= 85
+p=19 (alle 381 ell x 6858 eta!=0, 25 Bahnen, Invarianz=OK):
+   f=174 max_phi=11 (<=11) max_Z=19 (<=19) max_G=39 (<=80) max_G_g1=39 max(G+ZL)=39
+   min Rest: C/t0(3.3)= 15 (fail=0) C/t0(gekoppelt)= 19 (fail=0) C/t1= 78 C/t2=136 D'/t0= 53 D'/t1= 78
+p=23 (alle 553 ell x 12166 eta!=0, 29 Bahnen, Invarianz=OK):
+   f=256 max_phi=13 (<=13) max_Z=23 (<=23) max_G=47 (<=98) max_G_g1=45 max(G+ZL)=47
+   min Rest: C/t0(3.3)= 64 (fail=0) C/t0(gekoppelt)= 68 (fail=0) C/t1=140 C/t2=210 D'/t0=111 D'/t1=140
+=== Lemma T_2 Grenzfalle (p=13, 17, 19) ===
+p=13: min (5)=2106 | Budgets s=2,4,6: 2054, 2080, 2106
+p=13 Gleichstand (i) volle Varianz P(E*): min=26104 gegen Budget p^2(p^2+3)=29068
+p=17: min (5)=6256 | Budgets s=2,4,6: 4658, 4692, 4726
+p=19: min (5)=8892 | Budgets s=2,4,6: 6536, 6574, 6612
