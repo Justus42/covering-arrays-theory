@@ -1,0 +1,64 @@
+Suchlog Lemma Z, Korang 5, Phantome (Opus), 30.12.2026
+Hardware: 4 Kerne (Cloud-Container), Python 3.13, ortools 9.15.6755, python-sat 1.9.dev28 (CaDiCaL 1.9.5).
+Zeiten sind Wandzeiten des Loesers; Seeds fest (CP-SAT random_seed=1, CaDiCaL deterministisch).
+
+Schaetzung vorab: etwa 2 CPU-Stunden.  Tatsaechlich etwa 3 CPU-Stunden; davon etwa 0,6 h in Laeufen,
+deren Ausgabe verloren ging (siehe Punkt 8).
+
+1. delta = 1, rein, q = 5, CP-SAT ohne Zusatz (phantom_d1.py 5 keine - 300 4)
+   p=5 sym=keine a=None bahnen=3125 status=UNKNOWN zeit=300.0s
+
+2. delta = 1, rein, q = 5, CP-SAT mit Symmetrie, je 60 s, 4 Threads (phantom_d1.py 5 <sym> - 60 4)
+   p=5 sym=trans+mul2 a=None bahnen=201 status=INFEASIBLE zeit=0.0s
+   p=5 sym=trans+mul4+skal4 a=None bahnen=195 status=INFEASIBLE zeit=0.0s
+   p=5 sym=trans+mul4 a=None bahnen=377 status=INFEASIBLE zeit=0.0s
+   p=5 sym=trans+skal4 a=None bahnen=315 status=INFEASIBLE zeit=0.0s
+   p=5 sym=trans a=None bahnen=629 status=INFEASIBLE zeit=0.1s
+   p=5 sym=mul2+skal2 a=None bahnen=210 status=INFEASIBLE zeit=0.0s
+   p=5 sym=mul2 a=None bahnen=825 status=INFEASIBLE zeit=0.0s
+   p=5 sym=mul4+skal4 a=None bahnen=819 status=INFEASIBLE zeit=0.0s
+   p=5 sym=skal4 a=None bahnen=1563 status=INFEASIBLE zeit=0.3s
+   Kontrolle ohne Reinheit (suche(..., rein=False)), je 60 s:
+   keine OPTIMAL 0.5 s |W|=126; trans OPTIMAL 0.1 s |W|=126; mul2 INFEASIBLE; skal4 INFEASIBLE
+
+3. delta = 1, rein, q = 5, CaDiCaL je Nabenzahl a (sat_d1.py 5 a), Naben auf den Spalten 0..a-1 (S_5)
+   p=5 a=5 status=UNSAT zeit=91.1s
+   p=5 a=4 status=UNSAT zeit=63.5s
+   p=5 a=3 status=UNSAT zeit=1.4s
+   p=5 a=2 status=UNSAT zeit=0.2s
+   p=5 a=1 status=UNSAT zeit=0.4s
+   p=5 a=0 status=UNSAT zeit=0.3s
+   (zweiter Lauf ueber k3_sat_q5.py: dieselben sechs UNSAT, siehe referenz_sat.txt)
+
+4. delta = 1, rein, Korang 3 (Kegelschnitt) und Korang 4 (Normkurve), vollstaendige Aufzaehlung (sat_d1.alle)
+   r=3 p=5: 0 reine Phantome (vollstaendig); r=3 p=7: 0; r=3 p=11: 0; r=3 p=13: 0; r=4 p=5: 0
+   r=4 p=7: abgebrochen (eigener Abbruch nach etwa 9 min CPU, ohne Ergebnis)
+
+5. delta = 1, rein, q = 7, Normkurve, CaDiCaL (timeout von aussen)
+   a=6 (nabenlose Spalte t = 6, AGL(1,7) scharf 2-fach transitiv): UNKNOWN, abgebrochen nach 21 min
+   a=7: UNKNOWN, abgebrochen nach 21 min
+   Konsistenz mit Satz 2 (Naben fest auf Spalten 0..a-1, keine o.B.d.A.-Aussage):
+   p=7 a=0 status=UNSAT zeit=67.9s
+   p=7 a=5 status=UNKNOWN (timeout 300 s)   [Satz 2 schliesst a = 5 aus; Schubfachschluss, fuer CDCL schwer]
+
+6. delta = 2, Korrekturmenge P = {0, u}, rein, q = 5 (sat_korr.py 5 w [naben]), u = Summe von w Spalten
+   w=5: UNKNOWN (erster Lauf >= 900 s, Ausgabe verloren; zweiter Lauf nach 13 min abgebrochen)
+   w=4: UNKNOWN (timeout 240 s)
+   w=3: UNKNOWN (timeout 240 s)
+   w=2: UNKNOWN (timeout 240 s)
+   w=1: UNSAT zeit=4.6s
+   w=0 (Doppelpunkt): UNSAT zeit=1.0s
+   mit Satz 3 als Zusatzbedingung (nur getrennte Faelle w = 4, 5):
+   w=5 naben: UNKNOWN (timeout 600 s)
+   w=4 naben: UNKNOWN (timeout 600 s)
+
+7. Fernschichten mit Symmetrie, CEGAR (fern.py p sym delta tau0 zeit)
+   p=5 sym=trans delta=5 tau0=6 status=ZEIT runden=2 max_tau_gesehen=5 zeit=60s   (4 Threads)
+   p=5 sym=trans+mul2 delta=2 tau0=13 status=ZEIT runden=0 max_tau_gesehen=None zeit=60s   (3 Threads)
+   p=5 sym=trans+mul2 delta=5 tau0=13 status=ZEIT runden=0 max_tau_gesehen=None zeit=60s
+   p=5 sym=trans+mul2 delta=10 tau0=13 status=ZEIT runden=0 max_tau_gesehen=None zeit=60s
+
+8. Verlorene Ausgaben.  Die ersten Fassungen von sat_d1.py / sat_korr.py setzten die Zeitgrenze ueber
+   einen Timer-Thread (solver.interrupt()).  Der Timer feuerte waehrend CaDiCaL nicht; die Laeufe q = 7, a = 6
+   (Grenze 1200 s) und q = 5, delta = 2, w = 5 (Grenze 900 s) liefen bis zum aeusseren timeout und endeten ohne
+   Ausgabe.  Seitdem Zeitgrenze nur noch von aussen (timeout), Ergebnis dann UNKNOWN.
