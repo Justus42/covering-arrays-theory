@@ -1,0 +1,39 @@
+27 endpoint-count cases verified
+p 5 q 25
+normalized three-family relaxation: bad vertex counts [(0, 66), (1, 66), (2, 66)] cross coincidences [18, 18, 18]
+forced directional endpoint incidence 1656 bound 156 max cell 132 generic lower/cell 7
+genuine two-family failed candidates: endpoints/shared-edge-incidences/largest-alternating-component/max-divergence/axis/roots (126, 6, 6, 19, 1, 0, 0)
+genuine failed pair with ZERO common defect edges (126, 0, 10, 21, 1, 0, 1)
+third-family control: common transport, mixed MR2 fails for duplicate
+full-map choices 0 0 kernel dims [(0, 242), (2, 11)] shared directions {'hidden y': 6, 'visible other': 60} off-axis witness (1, 3, [(2, 6)]) E of new shortening False
+full-map choices 0 1 kernel dims [(0, 253)] shared directions {} off-axis witness None E of new shortening True
+full-map choices 1 0 kernel dims [(0, 242), (2, 11)] shared directions {'visible other': 66} off-axis witness (1, 2, [(3, 6)]) E of new shortening False
+full-map choices 1 1 kernel dims [(0, 242), (2, 11)] shared directions {'hidden x': 6, 'visible other': 60} off-axis witness (2, 3, [(1, 6)]) E of new shortening False
+forced full-map directional overlaps 198 lower 105 off-axis 186 off-axis lower 57 duplicate count 18
+all-anchor off-axis identity: 4464 = 4464 axis directions 288 k,w cells min/max 31 31 uniform lower 1368
+noncommuting gauge: all root pairs normalized
+normalized three-family relaxation: bad vertex counts [(0, 66), (1, 66), (2, 66)] cross coincidences [18, 18, 18]
+forced directional endpoint incidence 1656 bound 156 max cell 132 generic lower/cell 7
+genuine two-family failed candidates: endpoints/shared-edge-incidences/largest-alternating-component/max-divergence/axis/roots (126, 6, 6, 19, 1, 0, 1)
+genuine failed pair with ZERO common defect edges (126, 0, 10, 21, 1, 0, 0)
+third-family control: common transport, mixed MR2 fails for duplicate
+genuine 3-family RS length q+1 (TH + MR3, THREE holes): zero-edge-overlap best (120, 22, 1, 1, 2, (1, 1, 2, 1), (4, 0, 0, 4))
+p 7 q 49
+normalized three-family relaxation: bad vertex counts [(0, 138), (1, 138), (2, 138)] cross coincidences [24, 24, 24]
+forced directional endpoint incidence 4704 bound 772 max cell 368 generic lower/cell 33
+genuine two-family failed candidates: endpoints/shared-edge-incidences/largest-alternating-component/max-divergence/axis/roots (360, 8, 6, 43, 1, 0, 0)
+genuine failed pair with ZERO common defect edges (360, 0, 14, 45, 1, 0, 1)
+third-family control: common transport, mixed MR2 fails for duplicate
+full-map choices 0 0 kernel dims [(0, 1058), (2, 23)] shared directions {'hidden y': 8, 'visible other': 176} off-axis witness (1, 5, [(2, 8)]) E of new shortening False
+full-map choices 0 1 kernel dims [(0, 1081)] shared directions {} off-axis witness None E of new shortening True
+full-map choices 1 0 kernel dims [(0, 1058), (2, 23)] shared directions {'visible other': 184} off-axis witness (1, 4, [(3, 8)]) E of new shortening False
+full-map choices 1 1 kernel dims [(0, 1058), (2, 23)] shared directions {'hidden x': 8, 'visible other': 176} off-axis witness (3, 5, [(4, 8)]) E of new shortening False
+forced full-map directional overlaps 552 lower 315 off-axis 536 off-axis lower 251 duplicate count 24
+all-anchor off-axis identity: 25728 = 25728 axis directions 768 k,w cells min/max 67 67 uniform lower 12048
+noncommuting gauge: all root pairs normalized
+normalized three-family relaxation: bad vertex counts [(0, 138), (1, 138), (2, 138)] cross coincidences [24, 24, 24]
+forced directional endpoint incidence 4704 bound 772 max cell 368 generic lower/cell 33
+genuine two-family failed candidates: endpoints/shared-edge-incidences/largest-alternating-component/max-divergence/axis/roots (360, 8, 6, 43, 1, 0, 1)
+genuine failed pair with ZERO common defect edges (360, 0, 14, 45, 1, 0, 0)
+third-family control: common transport, mixed MR2 fails for duplicate
+genuine 3-family RS length q+1 (TH + MR3, THREE holes): zero-edge-overlap best (352, 46, 1, 1, 2, (4, 4, 5, 4), (5, 0, 0, 5))

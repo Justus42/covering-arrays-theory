@@ -5871,3 +5871,39 @@ Lieferung: [`LEMMA_Z_ANKERKOPPLUNG_OPUS.md`](LEMMA_Z_ANKERKOPPLUNG_OPUS.md), Kon
 - **Tests (R/M):** Alle Identitäten und Ungleichungen exakt an sieben Gesamtarrays bei q = 4, 5 (darunter das echte CA(4250; 5, 7, 5)), Fermat-Schichten und allen 7 158 Dreierwürfeln bei q = 3. Gemessen κ_4 > 3 bei q = 3, 4 (58/15, 83/24); die lokale Suche ist schwach.
 - **Reproduktion (Claude):** `run_all.sh` in 49 s, „OK: Ausgabe gleich reference.txt“.
 - **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Strategisch wertvoll: Lemma Z ist auf eine Familie endlichdimensionaler Extremalprobleme κ_r zurückgeführt, und der erste offene Fall (K₄) ist klein genug für gezielte Angriffe. Zu beachten: κ_4 > 3 bei q = 3, 4; ob κ_4(q) → 3 oder größer bleibt, ist die erste Frage.
+
+## Nachtrag 385 – Dot: Stärke 5, erzwungene Defektüberlappung (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_DEFEKTUEBERLAPPUNG_DOT.md`](STAERKE5_DEFEKTUEBERLAPPUNG_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_defektueberlappung_dot/`](../../scripts/fernziel/staerke5_defektueberlappung_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Weg (a) aus Nachtrag 380 liefert einen typunabhängigen Überlappungssatz, aber (E) folgt weder für eine noch für alle drei Fastebenen (negativ, C).
+- **Normierung (C):** Die Lochpaare aller drei Familien lassen sich am Referenzanker gleichzeitig auf {0, I} legen, ohne Transporte oder gemischte Ränge zu verlieren (T0).
+- **Satz A (C):** Über die 24 Kandidatenpaare sind mindestens 4(q−2)(p−2) − 24p gemeinsame Endpunkt-Richtungs-Inzidenzen erzwungen (p = 7: 772).
+- **Satz B (C):** Im vierdimensionalen Raum sind mindestens p(q−4) echte gemeinsame Defektkerne erzwungen, davon ≥ p(q−4) − 8(p+1) abseits der beiden alten Lochachsen. Hilfsmittel ist eine neue, aus der Normalform abgeleitete Fastebene N′ mit vier Kandidatenspalten.
+- **Satz C (C):** Exakte Bilanz (C3) über alle Referenzanker durch zwei gekoppelte echte Kantenfärbungen.
+- **Hürde:** Die erzwungene Überlappung liegt überwiegend außerhalb der ursprünglichen Lochachsen, genau dort, wo Satz M (Nachtrag 380) nicht greift. Gegenproben bei p = 5, 7 zeigen große Endpunktüberlappung ohne eine einzige gemeinsame Defektkante.
+- **Reproduktion (Claude):** `sh run.sh` in 9 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Zweiter negativer Versuch in Folge auf (E); die Zählungen werden präziser, der Schluss auf M1–M3 bleibt aus. Dot schlägt als Nächstes eine Schranke für belegte Lochrechtecke in drei gekoppelten Färbungen mit (MR) k = 3 vor.
+
+## Nachtrag 386 – Gegenlese Helium zu Opus' Ankerkopplung (Nachtrag 384), #898, 30.12.2026
+
+Lieferung: [`GEGENLESE_ANKERKOPPLUNG_HELIUM.md`](GEGENLESE_ANKERKOPPLUNG_HELIUM.md), eigenes Prüfpaket unter `scripts/fernziel/gegenlese_ankerkopplung_helium/`. Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **Urteil:** 18 Punkte; 13 halten, 4 halten mit Korrektur, einer hält nicht.
+  - Korrekturen (U3, U4, U6, U11): Präzisierung der Ankerkollision bei festem zweitem Ankersymbol, Notation in (K1), θq ≥ 2 erst ab q ≥ 3 in Satz W3. Keine Aussage ändert sich.
+  - **U16 hält nicht:** Die Nebenbemerkung, der Verlust in Satz H entstehe erst an Punkten mit h ≥ 4, ist falsch. Schon h = 3 trägt Verlust bei (beim echten CA(4250; 5, 7, 5) sogar den größten). Die Sätze sind davon nicht berührt.
+- Bestätigt: Satz A (exakte Ankersummen, Korollar A5), Satz K (gleicher Überschuss in allen Orientierungen), Satz H (beide Ungleichungen), Korollar H3 (Lemma Z ⇐ lim_r limsup_q κ_r/r² = 0, Limesreihenfolge passt), Satz W3, §5.3.
+- **Messungen (U18):** Opus' Werte sind gültige untere Schranken, aber nicht scharf. Helium findet unabhängig κ_4(3) ≥ 25/6, κ_4(4) ≥ 73/20.
+- **Reproduktion (Claude):** `run_all.sh` in 14 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** Satz A, K, H und W3 sind **B**, eingetragen als **Nr. 449**.
+
+## Nachtrag 387 – Astra: Würfelkonstante κ_4, #899, 30.12.2026
+
+Lieferung: [`LEMMA_Z_KAPPA4_ASTRA.md`](LEMMA_Z_KAPPA4_ASTRA.md), Rechnungen unter `scripts/fernziel/lemma_z_kappa4_astra/` (C++ und Python, ohne `SHA256SUMS`); dazu eine Zeile `TQ-KAPPA4` in `docs/ANSAETZE.md`. Kurzabnahme.
+
+- **Satz 4 (C):** κ_4(q) ≥ 4 + 1/(q(q−1)) für alle q ≥ 2, Gleichheit für q ≥ 200. Konstruktion: (a,a,b,b) und (a,b,b,a) für a ≠ b in [q]∖{0}, dazu (0,a,a,a) in allen vier Positionen und (0,0,0,0), zusammen q² + (q−1)² Wörter. Die Obergrenze kommt aus Dreierschnitten und einer Paarzählung im Viererwürfel (§§2–4).
+- **Folge:** Die Stufe r = 4 der Würfelhierarchie gibt asymptotisch nur d ≥ 3Q; sie kann weder Satz O noch den Faktor 4 aus Nr. 315 verbessern. Die Vermutung κ_r = r − 1 ist widerlegt; Antwort (c) des Auftrags.
+- **Wachstum (C):** 2r − ⌈2√r⌉ ≤ K_r ≤ (1/3 − 1/30 000 000)·r(r−1) für r ≥ 5, K_r = limsup_q κ_r(q). Die strikte Verbesserung kommt aus Stufe fünf. **Ob K_r = o(r²) gilt, bleibt offen**; die untere Schranke wächst nur linear, die Hierarchie ist also nicht widerlegt.
+- **Rechnung (R):** Vollständige Enumeration bei q = 3 ergibt κ_4(3) = 25/6, in Übereinstimmung mit Heliums unabhängigem Zeugen (Nachtrag 386, U18).
+- **Reproduktion (Claude):** `run_all.sh` in 9 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Damit ist klar: Lemma Z über die Hierarchie braucht große r und eine echt subquadratische Schranke; keine feste Stufe hilft.
