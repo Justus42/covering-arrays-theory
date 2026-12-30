@@ -1,0 +1,64 @@
+ALL_OTHER 1 dirs=1,6,9,21 c=37
+ALL_OTHER 1 dirs=1,6,12,21 c=20
+ALL_OTHER 1 dirs=1,6,28,44 c=42
+ALL_OTHER 1 dirs=1,6,28,47 c=2
+ALL_OTHER 1 dirs=1,9,12,47 c=16
+ALL_OTHER 1 dirs=1,12,21,28 c=14
+ALL_OTHER 1 dirs=1,12,44,47 c=30
+ALL_OTHER 1 dirs=1,21,28,47 c=39
+ALL_OTHER 1 dirs=6,9,12,44 c=33
+ALL_OTHER 1 dirs=6,9,21,28 c=14
+ALL_OTHER 1 dirs=6,9,44,47 c=37
+ALL_OTHER 1 dirs=6,21,28,44 c=38
+ALL_OTHER 1 dirs=9,12,21,44 c=20
+ALL_OTHER 1 dirs=9,12,21,47 c=24
+ALL_OTHER 1 dirs=9,28,44,47 c=34
+ALL_OTHER 1 dirs=12,28,44,47 c=5
+FAMILY 1 0,0:1532 0,1:1152 0,2:240 0,3:16 1,0:280
+BOUND 1 r=6 b=3 N4=15 Eordinary>=11 loss>=8 badmasks<=4
+BOUND 1 r=6 b=4 N4=10 Eordinary>=6 loss>=4 badmasks<=4
+BOUND 1 r=6 b=5 N4=5 Eordinary>=1 loss>=1 badmasks<=4
+BOUND 1 r=6 b=6 N4=0 Eordinary>=0 loss>=0 badmasks<=4
+BOUND 1 r=7 b=3 N4=35 Eordinary>=27 loss>=18 badmasks<=8
+BOUND 1 r=7 b=4 N4=27 Eordinary>=19 loss>=13 badmasks<=8
+BOUND 1 r=7 b=5 N4=18 Eordinary>=10 loss>=7 badmasks<=8
+BOUND 1 r=7 b=6 N4=9 Eordinary>=1 loss>=1 badmasks<=8
+BOUND 1 r=7 b=7 N4=0 Eordinary>=0 loss>=0 badmasks<=8
+BOUND 1 r=8 b=3 N4=70 Eordinary>=54 loss>=27 badmasks<=16
+BOUND 1 r=8 b=4 N4=56 Eordinary>=40 loss>=20 badmasks<=16
+BOUND 1 r=8 b=5 N4=42 Eordinary>=26 loss>=13 badmasks<=16
+BOUND 1 r=8 b=6 N4=28 Eordinary>=12 loss>=6 badmasks<=16
+BOUND 1 r=8 b=7 N4=14 Eordinary>=0 loss>=0 badmasks<=16
+BOUND 1 r=8 b=8 N4=0 Eordinary>=0 loss>=0 badmasks<=16
+ALL_OTHER 2 dirs=3,4,14,22 c=12
+ALL_OTHER 2 dirs=3,4,14,27 c=44
+ALL_OTHER 2 dirs=3,4,29,35 c=40
+ALL_OTHER 2 dirs=3,4,34,35 c=30
+ALL_OTHER 2 dirs=3,14,22,35 c=37
+ALL_OTHER 2 dirs=3,14,29,35 c=37
+ALL_OTHER 2 dirs=3,22,27,29 c=25
+ALL_OTHER 2 dirs=3,22,29,34 c=23
+ALL_OTHER 2 dirs=4,14,27,35 c=40
+ALL_OTHER 2 dirs=4,14,34,35 c=40
+ALL_OTHER 2 dirs=4,22,27,34 c=13
+ALL_OTHER 2 dirs=4,27,29,34 c=24
+ALL_OTHER 2 dirs=14,22,27,29 c=23
+ALL_OTHER 2 dirs=14,22,27,34 c=43
+ALL_OTHER 2 dirs=22,29,34,35 c=14
+ALL_OTHER 2 dirs=27,29,34,35 c=1
+FAMILY 2 0,0:1532 0,1:1152 0,2:240 0,3:16 1,0:280
+BOUND 2 r=6 b=3 N4=15 Eordinary>=11 loss>=8 badmasks<=4
+BOUND 2 r=6 b=4 N4=10 Eordinary>=6 loss>=4 badmasks<=4
+BOUND 2 r=6 b=5 N4=5 Eordinary>=1 loss>=1 badmasks<=4
+BOUND 2 r=6 b=6 N4=0 Eordinary>=0 loss>=0 badmasks<=4
+BOUND 2 r=7 b=3 N4=35 Eordinary>=27 loss>=18 badmasks<=8
+BOUND 2 r=7 b=4 N4=27 Eordinary>=19 loss>=13 badmasks<=8
+BOUND 2 r=7 b=5 N4=18 Eordinary>=10 loss>=7 badmasks<=8
+BOUND 2 r=7 b=6 N4=9 Eordinary>=1 loss>=1 badmasks<=8
+BOUND 2 r=7 b=7 N4=0 Eordinary>=0 loss>=0 badmasks<=8
+BOUND 2 r=8 b=3 N4=70 Eordinary>=54 loss>=27 badmasks<=16
+BOUND 2 r=8 b=4 N4=56 Eordinary>=40 loss>=20 badmasks<=16
+BOUND 2 r=8 b=5 N4=42 Eordinary>=26 loss>=13 badmasks<=16
+BOUND 2 r=8 b=6 N4=28 Eordinary>=12 loss>=6 badmasks<=16
+BOUND 2 r=8 b=7 N4=14 Eordinary>=0 loss>=0 badmasks<=16
+BOUND 2 r=8 b=8 N4=0 Eordinary>=0 loss>=0 badmasks<=16
