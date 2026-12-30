@@ -23,3 +23,26 @@ twisted split
 PG(2,2) n=6 subsets=7 min=3 bound=3
 PG(2,3) n=8 subsets=1287 min=4 bound=4
 PG(2,3) n=11 subsets=78 min=10 bound=7
+projection q=3 N=33 D=120 isolated=45 weighted=11/27
+  labels=1/3,2/3,1 upper=1/2,1,1
+  exact=1/2,1,1
+  companion=1/2 cutoff=2 light_oriented=0 bad=0
+  words=240 extra_triangles=0 max_repeat=0
+  density=4/9 latin=17/30
+  unequal low_k=9/40 low_other=41/120 short=1/6 partner=1/20 single=0
+projection q=4 N=344 D=2464 isolated=80 weighted=132983/394240
+  labels=3193/12320,9437/18480,91/120,1 upper=157/308,2117/2310,1,1
+  companion=67/105 cutoff=2 light_oriented=0 bad=3504
+  words=1408 extra_triangles=0 max_repeat=0
+  density=56431/147840 latin=79/176
+  unequal low_k=34597/253440 low_other=21367/110880 short=57571/591360 partner=30367/443520 single=8957/221760
+projection q=5 N=4250 D=45125 isolated=1250 weighted=738481/2707500
+  labels=11257/54150,14851/36100,16543/27075,87361/108300,1 upper=167/361,9121/10830,21463/21660,1,1
+  companion=3151/4332 cutoff=3 light_oriented=24750 bad=24500
+  words=9000 extra_triangles=0 max_repeat=0
+  density=906403/2707500 latin=20567/54150
+  unequal low_k=342307/5415000 low_other=33433/190000 short=11617/270750 partner=19673/144400 single=461/216600
+Latin q=3 extra_triangles=36 max_repeat=2
+Latin q=5 extra_triangles=200 max_repeat=2
+Latin q=7 extra_triangles=588 max_repeat=2
+Latin kernel r=3,4 distances=1,2,3 OK

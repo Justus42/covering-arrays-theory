@@ -7,6 +7,14 @@ $S\subseteq[q]^{q+2}$ ist weder $d/Q\to\infty$ allgemein bewiesen
 noch eine Folge mit $d=O(Q)$ gefunden. Es gibt keinen neuen Schluss
 für R3 bei $t=q$.
 
+**[H] Fortsetzung zu Priorität 1.** Der [ausgeführte Angriff auf Satz A](LEMMA_Z_PROJEKTION_ASTRA.md)
+trennt die Wahl je Wort von der gemeinsamen Wahl. Bei $d/Q\to4$
+tragen $t$ disjunkte Klassen je Projektion optimal
+$(1+o(1))\min(2t/q,1)$ der Kugelzählung. Selbst bei beliebig vielen
+Achsengruppen der Größe mindestens zwei und $o(q)$ Symbolteilen
+bleibt das Gewicht aus Satz A dann $o(D)$. Für jedes feste $C$ gibt
+es einen Ausschluss über lokale Verschiebungen in §6 der Fortsetzung.
+
 **[H] Teilsatz.** Schreibe $q=rs$ mit einer Primzahlpotenz $r$ und
 einer ganzen Zahl $s\ge1$. Erlaube in jeder Spalte eine eigene Umbenennung
 der Symbole als $(u_i,v_i)\in\mathbb F_r\times[s]$. Es gelte
@@ -338,13 +346,11 @@ $r^{1-b}$. Dies ist eine lokale Warnung, kein zulässiges Gesamtarray.
 
 **Prioritäten.**
 
-1. Zunächst die übrigen Spalten zur Kontrolle der Fortsetzungen
-   einer solchen Zeile benutzen. Der erste Test wäre, in den
-   Projektionen $A_j$ die Größe der größten Teilmenge mit höchstens
-   einem Wort pro Geradenstück durch ein vorgegebenes Trefferwort
-   zu untersuchen. Für viele Farben braucht man darüber hinaus
-   disjunkte solche Teilmengen. Der Übergang vom Einzelwort zur
-   gemeinsamen Zerlegung ist offen.
+1. Der [erste Test](LEMMA_Z_PROJEKTION_ASTRA.md) ist durchgeführt.
+   Die Einzelauswahl erreicht fast volle Größe. Die gemeinsame Wahl
+   trägt bei einer Klasse je Projektion nur $\Theta_C(1/q)$ der Masse.
+   Offen bleibt die Kopplung am selben Wort, wenn die dritte Achse
+   innerhalb einer schweren Fläche wechselt.
 2. Für den Gegenversuch die erste Prüfsumme in Dimension vier zulassen.
    Im Quotienten nach $a_j$ gibt es jetzt bis zu $r^2+r+1$ Richtungen.
    Bei $r\asymp s$ können die Gruppen in (3) klein bleiben. Auch
