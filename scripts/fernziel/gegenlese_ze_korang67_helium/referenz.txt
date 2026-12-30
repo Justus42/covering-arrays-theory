@@ -1,0 +1,57 @@
+k1_full_enum q=5 r=4 |T|=205 delta=16 P2_direct=1040 formula_ok=True
+k1_full_enum q=5 r=5 |T|=141 delta=16 P2_direct=208 formula_ok=True
+k1_syndrome q=7 r=6 mode=star delta=36 max_e=6 2P2_norm=1872 N=49 ok=True
+k1_syndrome q=7 r=6 mode=two_planes delta=12 max_e=6 2P2_norm=564 N=49 ok=True
+k1_syndrome q=7 r=6 mode=random delta=12 max_e=1 2P2_norm=504 N=49 ok=True
+k1_syndrome q=7 r=7 mode=star delta=36 max_e=6 2P2_norm=1872 N=343 ok=True
+k1_syndrome q=7 r=7 mode=two_planes delta=12 max_e=6 2P2_norm=564 N=343 ok=True
+k1_syndrome q=7 r=7 mode=random delta=12 max_e=1 2P2_norm=504 N=343 ok=True
+k1_syndrome q=11 r=6 mode=star delta=100 max_e=10 2P2_norm=12800 N=121 ok=True
+k1_syndrome q=11 r=6 mode=two_planes delta=20 max_e=10 2P2_norm=2380 N=121 ok=True
+k1_syndrome q=11 r=6 mode=random delta=20 max_e=1 2P2_norm=2200 N=121 ok=True
+k1_syndrome q=11 r=7 mode=star delta=100 max_e=10 2P2_norm=12800 N=1331 ok=True
+k1_syndrome q=11 r=7 mode=two_planes delta=20 max_e=10 2P2_norm=2380 N=1331 ok=True
+k1_syndrome q=11 r=7 mode=random delta=20 max_e=1 2P2_norm=2200 N=1331 ok=True
+k1_pgl2_proj field=F5 r=7 pairs_checked=10 ok=True
+k1_pgl2_proj field=F7 r=7 pairs_checked=21 ok=True
+k1_pgl2_proj field=F11 r=7 pairs_checked=10 ok=True
+k1_pgl2_proj field=GF8 r=7 pairs_checked=10 ok=True
+k2_dim4_unique q=5 off_axis_count=160 ok=True
+k2_sec3_good_plane q=5 ok=True
+k2_dim4_unique q=7 off_axis_count=756 ok=True
+k2_sec3_good_plane q=7 ok=True
+k2_dim4_unique q=11 off_axis_count=5500 ok=True
+k2_sec3_good_plane q=11 ok=True
+k2_pruning q=5 init_R=48 pt_cost=47 line_cost=1 final_R=0 bounds_ok=True
+k2_pruning_core q=5 init_R=272 final_R=270 core_pts=27 core_lines=27 ok=True
+k2_pruning q=7 init_R=48 pt_cost=48 line_cost=0 final_R=0 bounds_ok=True
+k2_pruning_core q=7 init_R=380 final_R=378 core_pts=27 core_lines=27 ok=True
+k2_sec345 q=7 r=6 planes=2565 good_checks=0 common=90 overlap_sum=180 quads=380 ok=True
+k2_sec5_split q=7 r=6 m=6 w_M2=6 w_M3=6 K=17 ok=True
+k2_sec345 q=7 r=7 planes=2565 good_checks=0 common=90 overlap_sum=180 quads=380 ok=True
+k2_sec5_split q=7 r=7 m=6 w_M2=6 w_M3=6 K=17 ok=True
+k2_sec345 q=11 r=6 planes=39735 good_checks=0 common=450 overlap_sum=900 quads=1420 ok=True
+k2_sec5_split q=11 r=6 m=10 w_M2=10 w_M3=10 K=29 ok=True
+k2_sec345 q=11 r=7 planes=39735 good_checks=0 common=450 overlap_sum=900 quads=1420 ok=True
+k2_sec5_split q=11 r=7 m=10 w_M2=10 w_M3=10 K=29 ok=True
+k3_secants field=F5 q=5 off_axes=160 normal_rank=5 max_in_hp=6
+k3_secants field=F7 q=7 off_axes=756 normal_rank=5 max_in_hp=9
+k3_secants field=F11 q=11 off_axes=5500 normal_rank=5 max_in_hp=None
+k3_secants field=F3 q=3 off_axes=12 normal_rank=3 max_in_hp=None
+k3_secants field=GF9 q=9 off_axes=2304 normal_rank=5 max_in_hp=None
+k3_secants field=GF4 q=4 off_axes=54 normal_rank=3 max_in_hp=6
+k3_char2_vanish field=GF4 df_dx1_dx3_zero=True
+k3_secants field=GF8 q=8 off_axes=1372 normal_rank=3 max_in_hp=None
+k3_char2_vanish field=GF8 df_dx1_dx3_zero=True
+k3_secants field=GF16 q=16 off_axes=27000 normal_rank=3 max_in_hp=None
+k3_char2_vanish field=GF16 df_dx1_dx3_zero=True
+k3_hensel_backward q=5 trials=5 max_sols=3 counts=[1, 2, 3, 2, 2] bound=1024 ok=True
+k3_toy_deformation p=7 nondeg_roots=[(2, 0), (5, 0)] bound_3sq=9 ok=True
+k4_scaling_table:
+  r=6 n=4 exp_DN=2 exp_E_1eq=-4 codim=1 t_min=4 exp_E_codim=-4 exp_sec5_pair=1
+  r=7 n=5 exp_DN=3 exp_E_1eq=0 codim=1 t_min=5 exp_E_codim=0 exp_sec5_pair=2
+  r=8 n=6 exp_DN=4 exp_E_1eq=6 codim=2 t_min=3 exp_E_codim=3 exp_sec5_pair=3
+  r=9 n=7 exp_DN=5 exp_E_1eq=14 codim=3 t_min=3 exp_E_codim=6 exp_sec5_pair=4
+k4_rank8_hankel3x4 q=7 rank_always_2=True all_4_minors_zero=True
+k4_rank8_hankel3x4 q=11 rank_always_2=True all_4_minors_zero=True
+k4_constants_ok=True sample_lemmaR_bound=3435973836800000
