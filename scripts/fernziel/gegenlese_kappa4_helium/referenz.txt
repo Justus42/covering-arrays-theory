@@ -1,0 +1,65 @@
+EXACT_Q3 slices=7158 orbits=23 tested=36566379 valid=2029452
+EXACT_Q3 max3=14/6 (e=2 D=14)
+EXACT_Q3 size_hist: 3:36 4:1080 5:2862 6:2304 7:756 8:108 9:12
+EXACT_Q3 kappa4_3=50/12 (e=4 D=50 opt_hits=9 gt4_hits=9 eq4_hits=80)
+EXACT_Q3 ge4_ed: (2,24):18 (3,36):14 (4,48):44 (4,50):9 (5,60):3 (6,72):1
+EXACT_Q3 opt_witness 6 13 20 34 37 41 42 49 54 58 62 66 78
+=== SECTION 1 & 2: CONSTRUCTION & IDENTITY (1) ===
+SEC1_2 q=2 N=5 e=1 D=9 H4=1 ratio=9/2 FULL_OK
+SEC1_2 q=3 N=13 e=4 D=50 H4=2 ratio=25/6 FULL_OK
+SEC1_2 q=4 N=25 e=9 D=147 H4=3 ratio=49/12 FULL_OK
+SEC1_2 q=5 N=41 e=16 D=324 H4=4 ratio=81/20 FULL_OK
+SEC1_2 q=6 N=61 e=25 D=605 H4=5 ratio=121/30 FULL_OK
+SEC1_2 q=7 N=85 e=36 D=1014 H4=6 ratio=169/42 FULL_OK
+SEC1_2 q=8 N=113 e=49 D=1575 H4=7 ratio=225/56 FULL_OK
+SEC1_2 q=9 N=145 e=64 D=2312 H4=8 ratio=289/72 FULL_OK
+SEC1_2 q=10 N=181 e=81 D=3249 H4=9 ratio=361/90 FULL_OK
+SEC1_2 q=12 N=265 e=121 D=5819 H4=11 ratio=529/132 SLICE_OK
+SEC1_2 q=16 N=481 e=225 D=14415 H4=15 ratio=961/240 SLICE_OK
+SEC1_2 q=25 N=1201 e=576 D=57624 H4=24 ratio=2401/600 SLICE_OK
+=== EXACT ENUMERATION: q=2, r=4 ===
+EXACT_Q2 valid=42 kappa4_2=9/2 (e=1 D=9)
+=== COUNTEREXAMPLE TO P <= q(q-1) + 3kM (§3 Z.154, §5 Z.287) ===
+CE_3KM q=3 k=3 M=1 P=20 claimed=15 diff=+5 fixed=24
+CE_3KM q=4 k=4 M=1 P=30 claimed=24 diff=+6 fixed=36
+CE_3KM q=5 k=5 M=1 P=42 claimed=35 diff=+7 fixed=50
+CE_3KM q=10 k=10 M=1 P=132 claimed=120 diff=+12 fixed=150
+CE_3KM q=50 k=50 M=1 P=2652 claimed=2600 diff=+52 fixed=2750
+CE_3KM q=200 k=200 M=1 P=40602 claimed=40400 diff=+202 fixed=41000
+=== SECTION 3 & 4 THRESHOLDS (ORIGIN OF q >= 200) ===
+THRESH 48q/(q-1)<49: q>=50
+THRESH 3(q+49)^2/(q(q-1))<5: q>=171
+THRESH fixed_M>=q/4: q>=17
+THRESH q-M<16: q>=51
+THRESH q-M<7: q>=78
+THRESH 2q-12>q+4: q>=17
+THRESH eq3_s2..15<0: q>=32
+THRESH q-4>12: q>=17
+THRESH big_slice_k>=4q: q>=57
+THRESH overall_all_inequalities_hold: q>=171
+EXTRA_EX u=v=0: k=200 P-2qk=6 T=201
+EXTRA_EX u=v=1: k=198 P-2qk=0 T=198
+CASE_S0_D0_UV1 P==2qk OK (q=4,5,10)
+=== SECTION 5: DIMENSION 5 & K_r CONVERSION ===
+SEC5_EQ5 OK (h=0..5)
+SEC5_KR_ERROR from_K5=19999999/60000000 (1/3 - 1/60000000) vs claimed=3333333/10000000 (1/3 - 1/30000000)
+SEC5_KR_FIX_WITH_1998 K5=3333333/500000 -> coeff=3333333/10000000
+SEC5_PROP OK g_coeff=0.830968 G_coeff=0.703883 word_bound=19871/3500 (5.677429)
+=== SECTION 6: RECTANGULAR GRID CONSTRUCTION ===
+SEC6_GRID_BOUNDS OK (r=4..200)
+SEC6 GF(3) r=4 grid=2x2 e=6 D=72 ratio=4
+SEC6 GF(4) r=4 grid=2x2 e=12 D=192 ratio=4
+SEC6 GF(4) r=5 grid=2x3 e=48 D=1008 ratio=21/4
+SEC6 GF(4) r=6 grid=2x3 e=192 D=5376 ratio=7
+SEC6 GF(4) r=7 grid=2x4 e=768 D=25344 ratio=33/4
+SEC6 GF(4) r=8 grid=3x3 e=3072 D=125952 ratio=41/4
+SEC6 GF(5) r=5 grid=2x3 e=100 D=2600 ratio=26/5
+SEC6 GF(5) r=6 grid=2x3 e=500 D=17500 ratio=7
+SEC6 GF(7) r=4 grid=2x2 e=42 D=1176 ratio=4
+SEC6 GF(8) r=4 grid=2x2 e=56 D=1792 ratio=4
+SEC6 GF(9) r=4 grid=2x2 e=72 D=2592 ratio=4
+=== INDEPENDENT CHECK OF ASTRA REFERENCE WITNESSES (q=3,4,5) ===
+ASTRA_WIT q=3 N=13 e=4 D=50 ratio=25/6
+ASTRA_WIT q=4 N=28 e=12 D=192 ratio=4
+ASTRA_WIT q=5 N=44 e=19 D=369 ratio=369/95
+ALL_CHECKS_OK
