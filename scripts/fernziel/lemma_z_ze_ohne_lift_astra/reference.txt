@@ -1,0 +1,11 @@
+q=3 |S|=57 Delta(S)=410 mean retained=468/1025
+q=4 |S|=691 Delta(S)=9462 mean retained=95/166
+r=5 q=11 per kernel size: Delta=2200 P2=3692
+q=5 |T|=125 Delta=0 holes=500 line_excess=0 independent=500
+q=5 |T|=165 Delta=800 holes=460 line_excess=0 independent=460
+q=5 |T|=128 Delta=51 holes=488 line_excess=15 independent=473
+q=7 m=4 Q=16807 c=1932 P2=68964 M=1932 hist=[(0, 332493), (1, 7476), (2, 6972), (3, 4872), (4, 1134)]
+q=7 m=4 c=1932 P2=68964 M<=c suffices to exclude (iv): False
+q=7 lift bounds [(2, '1024/16807'), (3, '256/2401'), (4, '64/343'), (5, '16/49'), (6, '4/7'), (7, '1')]
+q=13 m=8 c=39028895568 P2=9321852753876 M<=c suffices to exclude (iv): True
+q=17 m=11 c=27983280784388448 P2=15747789388696434008 M<=c suffices to exclude (iv): True
