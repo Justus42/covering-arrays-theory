@@ -1,0 +1,61 @@
+=== formeln.py
+p=7: (a) N und Psi geschlossen an 21 generischen Formen ok; (b) generischer Teil von Z <= 1 ausser v~(0,1,0): [6]; max |Z cap Gerade| = 3
+p=11: (a) N und Psi geschlossen an 55 generischen Formen ok; (b) generischer Teil von Z <= 1 ausser v~(0,1,0): [10]; max |Z cap Gerade| = 3
+p=13: (a) N und Psi geschlossen an 78 generischen Formen ok; (b) generischer Teil von Z <= 2 ausser v~(0,1,0): keiner; max |Z cap Gerade| = 2
+p=17: (a) N und Psi geschlossen an 136 generischen Formen ok; (b) generischer Teil von Z <= 2 ausser v~(0,1,0): keiner; max |Z cap Gerade| = 2
+p=19: (a) N und Psi geschlossen an 171 generischen Formen ok; (b) generischer Teil von Z <= 2 ausser v~(0,1,0): [18]; max |Z cap Gerade| = 3
+p=23: (a) N und Psi geschlossen an 253 generischen Formen ok; (b) generischer Teil von Z <= 2 ausser v~(0,1,0): [22]; max |Z cap Gerade| = 3
+p=5: (c) Radon-Identitaet an 20 Punkten einer Zufallsgewichtung ok
+p=7: (c) Radon-Identitaet an 20 Punkten einer Zufallsgewichtung ok
+p=5: (d) Rang der Geradeninzidenz 15 = p(p+1)/2, Kern = Monome vom Grad <= p-2 (10)
+p=7: (d) Rang der Geradeninzidenz 28 = p(p+1)/2, Kern = Monome vom Grad <= p-2 (21)
+p=11: (d) Rang der Geradeninzidenz 66 = p(p+1)/2, Kern = Monome vom Grad <= p-2 (55)
+p=5: (e) 72 geordnete Tripel mit sigma_2 = 0, alle kollinear
+p=7: (e) 240 geordnete Tripel mit sigma_2 = 0, alle kollinear
+p=11: (e) 1080 geordnete Tripel mit sigma_2 = 0, alle kollinear
+=== kleine_p.py
+Handschranken (phi <= (p+3)/2, Z <= p+2, G <= (9p-7)/2): Rest je Fall
+    p |   f | C/tau0 | C/tau1 | C/tau2 | D'/tau0 | D'/tau1
+   11 |  58 |    -67 |     -2 |     34 |    -19 |     -2
+   13 |  81 |    -65 |     11 |     53 |     -8 |     11
+   17 | 139 |    -49 |     49 |    103 |     26 |     49
+   19 | 174 |    -35 |     74 |    134 |     49 |     74
+   23 | 256 |      5 |    136 |    208 |    107 |    136
+   29 | 409 |     95 |    259 |    349 |    224 |    259
+   31 | 468 |    133 |    308 |    404 |    271 |    308
+   37 | 669 |    271 |    479 |    593 |    436 |    479
+   41 | 823 |    383 |    613 |    739 |    566 |    613
+   43 | 906 |    445 |    686 |    818 |    637 |    686
+   47 | 1084 |    581 |    844 |    988 |    791 |    844
+   53 | 1381 |    815 |   1111 |   1273 |   1052 |   1111
+   59 | 1714 |   1085 |   1414 |   1594 |   1349 |   1414
+   61 | 1833 |   1183 |   1523 |   1709 |   1456 |   1523
+   97 | 4659 |   3631 |   4169 |   4463 |   4066 |   4169
+p=13: f=81, Bahnen von ell: 19 (Bahninvarianz voll geprueft)
+   max phi = 8 (Schranke (p+3)/2 = 8), max Z = 2 (Schranke p+2 = 15), max G = 26 (Schranke (9p-7)/2 = 55)
+   kleinster Rest: C/tau0 -3, C/tau1 39, C/tau2 67, D'/tau0 20, D'/tau1 39
+   Widerspruch fuer jedes ell in allen Faellen: False
+     ell=(0, 1, 0) (Bahn 1): phi=8 Z=1 G=24 Reste=(-3, 39, 67, 20, 39)
+     ell=(1, 0, 2) (Bahn 6): phi=8 Z=1 G=24 Reste=(-3, 39, 67, 20, 39)
+     ell=(1, 1, 7) (Bahn 12): phi=7 Z=1 G=22 Reste=(3, 43, 69, 24, 43)
+p=17: f=139, Bahnen von ell: 23
+   max phi = 10 (Schranke (p+3)/2 = 10), max Z = 2 (Schranke p+2 = 19), max G = 35 (Schranke (9p-7)/2 = 73)
+   kleinster Rest: C/tau0 30, C/tau1 85, C/tau2 121, D'/tau0 62, D'/tau1 85
+   Widerspruch fuer jedes ell in allen Faellen: True
+p=19: f=174, Bahnen von ell: 25
+   max phi = 11 (Schranke (p+3)/2 = 11), max Z = 19 (Schranke p+2 = 21), max G = 39 (Schranke (9p-7)/2 = 82)
+   kleinster Rest: C/tau0 15, C/tau1 78, C/tau2 136, D'/tau0 53, D'/tau1 78
+   Widerspruch fuer jedes ell in allen Faellen: True
+p=23: f=256, Bahnen von ell: 29
+   max phi = 13 (Schranke (p+3)/2 = 13), max Z = 23 (Schranke p+2 = 25), max G = 47 (Schranke (9p-7)/2 = 100)
+   kleinster Rest: C/tau0 64, C/tau1 140, C/tau2 210, D'/tau0 111, D'/tau1 140
+   Widerspruch fuer jedes ell in allen Faellen: True
+p=29: f=409, Bahnen von ell: 35
+   max phi = 16 (Schranke (p+3)/2 = 16), max Z = 2 (Schranke p+2 = 31), max G = 61 (Schranke (9p-7)/2 = 127)
+   kleinster Rest: C/tau0 229, C/tau1 319, C/tau2 379, D'/tau0 284, D'/tau1 319
+   Widerspruch fuer jedes ell in allen Faellen: True
+=== kandidaten.py
+p=13 T_inf      : Lemma T ok in allen 13 Spalten; Defektspalten (Phi != 0 auf H_c): 0; tau_c in [2]; Kosten (Summe ueber Spalten) {0: 2366, 156: 13}; Radon-Identitaet ok
+p=13 imag. Sehne: Lemma T ok in allen 13 Spalten; Defektspalten (Phi != 0 auf H_c): 0; tau_c in [2]; Kosten (Summe ueber Spalten) {0: 2366, 156: 13}; Radon-Identitaet ok
+p=17 T_inf      : Lemma T ok in allen 17 Spalten; Defektspalten (Phi != 0 auf H_c): 0; tau_c in [2]; Kosten (Summe ueber Spalten) {0: 5202, 272: 17}; Radon-Identitaet ok
+p=17 imag. Sehne: Lemma T ok in allen 17 Spalten; Defektspalten (Phi != 0 auf H_c): 0; tau_c in [2]; Kosten (Summe ueber Spalten) {0: 5202, 272: 17}; Radon-Identitaet ok

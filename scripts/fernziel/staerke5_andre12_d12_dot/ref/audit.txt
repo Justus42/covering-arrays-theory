@@ -1,0 +1,11 @@
+CLASS INDEPENDENT 0 partial_valid 6 full 45 status [(0, 7), (1, 12), (2, 9), (3, 17)] children [(1, 5), (2, 10)]
+CLASS INDEPENDENT 2 partial_valid 11 full 73 status [(0, 9), (1, 12), (2, 15), (3, 37)] children [(1, 12), (2, 6)]
+MIX_CERT (6, 0) 7 4 without mixed: matching
+MIX_CERT (12, 13) 34 31 without mixed: matching
+MIX_CERT (9, 0) 30 27 without mixed: matching
+MIX_CERT (44, 6) 34 31 without mixed: matching
+MIX_CERT (12, 0) 34 31 without mixed: matching
+MIX_CERT (29, 42) 31 28 without mixed: matching
+MIX_CERT (12, 13) 35 32 without mixed: matching
+OLD INDEPENDENT sources [((11, 6), 8), ((11, 7), 16), ((12, 6), 2), ((12, 7), 3)] status [((11, 6, 2), 6), ((11, 6, 3), 2), ((11, 7, 1), 18), ((11, 7, 2), 11), ((11, 7, 3), 8), ((12, 6, 2), 2), ((12, 7, 1), 1), ((12, 7, 2), 1), ((12, 7, 3), 2)]
+COUNTERPROBE same internal shape same E12 and mixed unique hits, different AH 1 0

@@ -1,0 +1,7 @@
+p=3 secants_off_axes=12 normal_rank=3
+p=5 secants_off_axes=160 normal_rank=5
+p=7 secants_off_axes=756 normal_rank=5
+p=11 secants_off_axes=5500 normal_rank=5
+p=13 secants_off_axes=11232 normal_rank=5
+p=7 r=6 delta=36 triples=36015 quadruples=10290 common=90
+p=7 r=7 delta=36 triples=252105 quadruples=72030 common=90

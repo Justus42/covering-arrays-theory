@@ -1,0 +1,64 @@
+matching ok
+== k1: Korang 4, (2) und m_ij <= delta ==
+p=5 normkurve delta=1 zufall m_max=1 P2/lift=10 P2/(qQ)=0.0800 direkt=ok
+p=5 normkurve delta=1 konz   m_max=1 P2/lift=10 P2/(qQ)=0.0800 direkt=ok
+p=5 normkurve delta=2 zufall m_max=2 P2/lift=21 P2/(qQ)=0.1680 direkt=ok
+p=5 normkurve delta=2 konz   m_max=1 P2/lift=20 P2/(qQ)=0.1600 direkt=ok
+p=5 normkurve delta=4 zufall m_max=2 P2/lift=41 P2/(qQ)=0.3280 direkt=ok
+p=5 normkurve delta=4 konz   m_max=1 P2/lift=40 P2/(qQ)=0.3200 direkt=ok
+p=5 entartet  delta=1 zufall m_max=1 P2/lift=10 P2/(qQ)=0.0800 direkt=ok
+p=5 entartet  delta=1 konz   m_max=1 P2/lift=10 P2/(qQ)=0.0800 direkt=ok
+p=5 entartet  delta=2 zufall m_max=1 P2/lift=20 P2/(qQ)=0.1600 direkt=ok
+p=5 entartet  delta=2 konz   m_max=2 P2/lift=23 P2/(qQ)=0.1840 direkt=ok
+p=5 entartet  delta=4 zufall m_max=2 P2/lift=42 P2/(qQ)=0.3360 direkt=ok
+p=5 entartet  delta=4 konz   m_max=4 P2/lift=58 P2/(qQ)=0.4640 direkt=ok
+p=7 normkurve delta=1 zufall m_max=1 P2/lift=21 P2/(qQ)=0.0612
+p=7 normkurve delta=1 konz   m_max=1 P2/lift=21 P2/(qQ)=0.0612
+p=7 normkurve delta=2 zufall m_max=1 P2/lift=42 P2/(qQ)=0.1224
+p=7 normkurve delta=2 konz   m_max=1 P2/lift=42 P2/(qQ)=0.1224
+p=7 normkurve delta=4 zufall m_max=3 P2/lift=87 P2/(qQ)=0.2536
+p=7 normkurve delta=4 konz   m_max=1 P2/lift=84 P2/(qQ)=0.2449
+p=7 entartet  delta=1 zufall m_max=1 P2/lift=21 P2/(qQ)=0.0612
+p=7 entartet  delta=1 konz   m_max=1 P2/lift=21 P2/(qQ)=0.0612
+p=7 entartet  delta=2 zufall m_max=1 P2/lift=42 P2/(qQ)=0.1224
+p=7 entartet  delta=2 konz   m_max=2 P2/lift=52 P2/(qQ)=0.1516
+p=7 entartet  delta=4 zufall m_max=2 P2/lift=85 P2/(qQ)=0.2478
+p=7 entartet  delta=4 konz   m_max=4 P2/lift=144 P2/(qQ)=0.4198
+p=11 normkurve delta=1 zufall m_max=1 P2/lift=55 P2/(qQ)=0.0413
+p=11 normkurve delta=1 konz   m_max=1 P2/lift=55 P2/(qQ)=0.0413
+p=11 normkurve delta=2 zufall m_max=1 P2/lift=110 P2/(qQ)=0.0826
+p=11 normkurve delta=2 konz   m_max=1 P2/lift=110 P2/(qQ)=0.0826
+p=11 normkurve delta=4 zufall m_max=2 P2/lift=223 P2/(qQ)=0.1675
+p=11 normkurve delta=4 konz   m_max=1 P2/lift=220 P2/(qQ)=0.1653
+p=11 entartet  delta=1 zufall m_max=1 P2/lift=55 P2/(qQ)=0.0413
+p=11 entartet  delta=1 konz   m_max=1 P2/lift=55 P2/(qQ)=0.0413
+p=11 entartet  delta=2 zufall m_max=2 P2/lift=111 P2/(qQ)=0.0834
+p=11 entartet  delta=2 konz   m_max=2 P2/lift=146 P2/(qQ)=0.1097
+p=11 entartet  delta=4 zufall m_max=2 P2/lift=222 P2/(qQ)=0.1668
+p=11 entartet  delta=4 konz   m_max=4 P2/lift=436 P2/(qQ)=0.3276
+Schwelle: P2 < D(D+1)Q/4 < qQ/4 fuer q >= D(D+1); C=4 (D=8): q >= 72
+Korang 3, p=7, delta=0: P2=0
+== k2: lokale Schritte §§2-4 ==
+p=5 stern: gemeinsame Symbole (Astra §7) = 48 = (p-1)^2(p-2)
+p=7 stern: gemeinsame Symbole (Astra §7) = 180 = (p-1)^2(p-2)
+p=11 stern: gemeinsame Symbole (Astra §7) = 900 = (p-1)^2(p-2)
+p=5 normkurve+E_zufall(2q)   delta=10 m_max=2 L2=120 L3=1188 L4=607 L5=40
+p=5 stern                    delta=16 m_max=4 L2=120 L3=1704 L4=1150 L5=40
+p=5 rand6                    delta=8 m_max=4 L2=120 L3=888 L4=561 L5=40
+p=5 rand6+E_zufall(2q)       delta=10 m_max=2 L2=120 L3=1182 L4=611 L5=40
+p=7 normkurve+E_zufall(2q)   delta=14 m_max=2 L2=630 L3=5850 L4=2959 L5=126
+p=7 stern                    delta=36 m_max=6 L2=630 L3=13920 L4=8925 L5=126
+p=7 rand6                    delta=12 m_max=6 L2=324 L3=3904 L4=3182 L5=126
+p=7 rand6+E_zufall(2q)       delta=14 m_max=2 L2=324 L3=5198 L4=2605 L5=126
+== k3: Grenzbeispiel §6 ==
+p=5 delta=8 H2=2 P2/lift=98 formel== untere=20 c_T*q^2/Q=1.600 P2/(qQ)=0.1568 (v):nein (iv)-Ziel M>=Q/(2q) vs M<=c_T: c_T/(Q/(2q))=0.640
+  p=5: |T|=133 Kanten=98 M(exakt)=8 c_T=8 Q/(2q)=12.5
+p=7 delta=12 H2=4 P2/lift=452 formel== untere=252 c_T*q^2/Q=1.714 P2/(qQ)=0.1883 (v):nein (iv)-Ziel M>=Q/(2q) vs M<=c_T: c_T/(Q/(2q))=0.490
+  p=7: |T|=17395 Kanten=22148 M_gierig=588 <= M <= c_T=588 Q/(2q)=1200.5
+p=11 delta=20 H2=8 P2/lift=3692 formel== untere=3080 c_T*q^2/Q=1.818 P2/(qQ)=0.2522 (v):ja (iv)-Ziel M>=Q/(2q) vs M<=c_T: c_T/(Q/(2q))=0.331
+p=13 delta=24 H2=10 P2/lift=7922 formel== untere=7020 c_T*q^2/Q=1.846 P2/(qQ)=0.2774 (v):ja (iv)-Ziel M>=Q/(2q) vs M<=c_T: c_T/(Q/(2q))=0.284
+== k4: Korang 6, viele Spalten in Dimension 3 ==
+p=7 |Y|=1 delta=42 H2=2 c_T*q^2/Q=0.857 P2/(qQ)=0.0900 c_T/(Q/(2q))=0.245
+p=7 |Y|=2 delta=84 H2=2 c_T*q^2/Q=1.714 P2/(qQ)=0.1883 c_T/(Q/(2q))=0.490
+p=11 |Y|=1 delta=110 H2=2 c_T*q^2/Q=0.909 P2/(qQ)=0.1236 c_T/(Q/(2q))=0.165
+p=11 |Y|=2 delta=220 H2=2 c_T*q^2/Q=1.818 P2/(qQ)=0.2522 c_T/(Q/(2q))=0.331
