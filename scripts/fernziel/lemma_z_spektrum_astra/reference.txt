@@ -1,0 +1,25 @@
+repo q=3 N=33 P=120 L=120 T=20/9 R=20/27
+  cubes=60 missed=0 pairing=20/3 norm=140/3 residual=100/81
+  boxes projective=0 D=120 weighted=685/8 bound=240
+repo q=4 N=344 P=3008 L=2440 T=1587/16 R=551/256
+  cubes=552 missed=480 pairing=27/4 norm=1137/16 residual=4019/1024
+  boxes projective=0 D=2464 weighted=23492/15 bound=5808
+  quotient loss=1227
+  boxes projective=1 D=2464 weighted=9489/5 bound=7392
+  majority exact=0 nu=0 pairs=0 excess=165
+repo q=5 N=4250 P=59250 L=45125 T=1544 R=662/125
+  cubes=3750 missed=6000 pairing=93/25 norm=1308/25 residual=5011/625
+  boxes projective=0 D=45125 weighted=41165939/2160 bound=110250
+split: W=9 projected coset tests=3456
+split q=4 N=576 P=12800 L=6848 T=484 R=3
+  cubes=0 missed=0 pairing=0 norm=0 residual=423/16
+  quotient loss=0
+  boxes projective=1 D=6848 weighted=6848 bound=26880
+  majority exact=1 nu=9/8 pairs=96 excess=600
+twisted split
+  quotient loss=800
+  boxes projective=1 D=6848 weighted=31616/5 bound=26880
+  majority exact=0 nu=0 pairs=0 excess=600
+PG(2,2) n=6 subsets=7 min=3 bound=3
+PG(2,3) n=8 subsets=1287 min=4 bound=4
+PG(2,3) n=11 subsets=78 min=10 bound=7
