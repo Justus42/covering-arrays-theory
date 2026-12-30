@@ -1,0 +1,16 @@
+matching ok
+p=5 T4: blockiert=True einfach=True delta4=0 Summe_e=[0] M=0
+p=5 W4 Achsenstern: blockiert=True einfach=True delta4=4 Summe_e=[4] M=5
+p=5 W5 = W4 x F_p: blockiert=True einfach=True delta5=20 (= p*delta4: True) M(W5)=25 p*M(W4)=25
+p=5 T direkt: |Lambda4^-1(W4)|=145 |Lambda5^-1(W5)|=145 gleich auf allen 3125 Woertern: True
+p=7 T4: blockiert=True einfach=True delta4=0 Summe_e=[0] M=0
+p=7 W4 Achsenstern: blockiert=True einfach=True delta4=6 Summe_e=[6] M=7
+p=7 W5 = W4 x F_p: blockiert=True einfach=True delta5=42 (= p*delta4: True) M(W5)=49 p*M(W4)=49
+p=5 Normkurve F_p^5: H2=2: True, H3=3: True
+p=5 Transversale (lineare Ebene): blockiert=True einfach=True delta=0
+p=5 |T cap (z + U_ijk)| = p fuer alle Tripel und Klassen: True
+p=5 Achsenstern Korang 5: blockiert=True einfach=True delta=4 Kanten=40 M_W=5 Naben decken alle Kanten: True
+p=7 Normkurve F_p^5: H2=2: True, H3=3: True
+p=7 Transversale (lineare Ebene): blockiert=True einfach=True delta=0
+p=7 |T cap (z + U_ijk)| = p fuer alle Tripel und Klassen: True
+p=7 Achsenstern Korang 5: blockiert=True einfach=True delta=6 Kanten=126 M_W=7 Naben decken alle Kanten: True
