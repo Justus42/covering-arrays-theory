@@ -5907,3 +5907,37 @@ Lieferung: [`LEMMA_Z_KAPPA4_ASTRA.md`](LEMMA_Z_KAPPA4_ASTRA.md), Rechnungen unte
 - **Rechnung (R):** Vollständige Enumeration bei q = 3 ergibt κ_4(3) = 25/6, in Übereinstimmung mit Heliums unabhängigem Zeugen (Nachtrag 386, U18).
 - **Reproduktion (Claude):** `run_all.sh` in 9 s, Ausgabe gleich `reference.txt`.
 - **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Damit ist klar: Lemma Z über die Hierarchie braucht große r und eine echt subquadratische Schranke; keine feste Stufe hilft.
+
+## Nachtrag 388 – Dot: Stärke 5, reguläre Träger ohne gemeinsame Markierung (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_REGULAERE_TRAEGER_DOT.md`](STAERKE5_REGULAERE_TRAEGER_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_regulaere_traeger_dot/`](../../scripts/fernziel/staerke5_regulaere_traeger_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Die Gleichheit regulärer Träger muss nicht mehr vorausgesetzt werden; sie folgt aus einer lokalen Dichtebedingung. Diese Dichtebedingung selbst folgt nicht aus G/CT/MR/W (teilweise positiv, C).
+- **Satz P (C):** Liegen alle Q_ij eines Klicks mit b > 2p Sternen in einem dreidimensionalen Matrixraum, so ist der Block gemeinsam körperlinear (symplektische Normalform, total singulärer 4-Raum, Pfaffian-Argument).
+- **Satz R* (C):** Ein äußerer, nicht K-linearer Stern trifft **jede** reguläre Spreizung in höchstens 2p Blockkomponenten, auch bei gebrochen-linear markierten Trägern (bei enthaltenem W₀ sogar p + 2). Ersetzt die markierungsabhängige Normalisatorschranke aus Satz N.
+- **Satz I (C):** N lokal dichte reguläre Träger mit höchstens d Ausnahmen in einem gemeinsamen Chart ergeben einen körperlinearen Block der Größe ≥ N − p + 2 − 7d; unter (I3) sind auch die alten Achsen K-linear.
+- **Satz A* (C):** Mit adaptiver Ankerwahl: Entstehen alle Sternspreizungen durch höchstens r Regulus-Ersetzungen aus regulären Spreizungen, so ist die Fastebene regulär für r = 1 ab p ≥ 17, für r = 2 ab p ≥ 29, ohne jede Markierungsannahme. Damit fallen solche Familien vollständiger additiver Stärke-5-Codes, bedingt auf den übernommenen Literatureingang Steinke (reguläre Ableitung ⇒ ergänzbar) und S5/RA.
+- **Grenze:** Ordnung 49 fällt nicht; für p = 7, r = 2 sind die Konstanten zu grob. Fastkörper mit halbierten Normklassen (d ≈ (q−1)/2) sind nicht erfasst. Ein großer Kernnormalisator allein reicht nicht (Gegenprobe §5.4).
+- **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Erstmals ein markierungsfreier Familienausschluss für schwach subreguläre Spreizungen bei großen p. Satz R* ist der übertragbare Baustein.
+
+## Nachtrag 389 – Gegenlese Helium zu Astras κ_4 (Nachtrag 387), #901, 30.12.2026
+
+Lieferung: [`GEGENLESE_KAPPA4_HELIUM.md`](GEGENLESE_KAPPA4_HELIUM.md), eigenes Prüfpaket unter `scripts/fernziel/gegenlese_kappa4_helium/` (Python und eigenes C++-Backtracking). Andere Modellfamilie als die Autorin (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Elf Punkte; acht halten, drei halten mit Korrektur. Satz 4 (κ_4(q) = 4 + 1/(q(q−1)) für q ≥ 200) und die untere Schranke K_r ≥ 2r − ⌈2√r⌉ halten.
+- **Korrekturen:**
+  - K4, K7: Der Zwischenschritt P ≤ q(q−1) + 3kM ist falsch (explizites Gegenbeispiel, bei q = 200 Differenz +202). Richtig ist P ≤ q(q−1) + 3k(M+1); damit folgen dieselben Schlüsse.
+  - K9: Rechenfehler um den Faktor 2. Aus K_5 ≤ (20 − 10⁻⁶)/3 folgt nur K_r ≤ (1/3 − 1/60 000 000)·r(r−1). Alternativ liefert die Schwelle 1,998 statt 1,999 die ursprüngliche Konstante.
+- **Zusätzlich:** Vollständige eigene Enumeration bestätigt κ_4(3) = 25/6 und ergibt κ_4(2) = 9/2, beides gleich 4 + 1/(q(q−1)).
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** Astras Satz 4 und die Wachstumsschranken (mit Konstante 1/60 000 000) sind **B**, eingetragen als **Nr. 450**.
+
+## Nachtrag 390 – Astra: quadratisches Wachstum der Würfelkonstanten, #902, 30.12.2026
+
+Lieferung: [`LEMMA_Z_KAPPA_R_ASTRA.md`](LEMMA_Z_KAPPA_R_ASTRA.md), Kontrollrechnung unter `scripts/fernziel/lemma_z_kappa_r_astra/` (ohne `SHA256SUMS`); dazu Zeile `TQ-KAPPA4` in `docs/ANSAETZE.md` auf „verworfen“ gesetzt. Kurzabnahme.
+
+- **Satz (b) (C):** Für jedes feste r ≥ 4 gilt liminf_q κ_r(q) ≥ r(r−1)/4. Konstruktion: In seltenen Dreierschnitten trägt jede der drei Orientierungen eine Fläche mit q/2 Wörtern, mit komplementären Symbolhälften je Achse; die übrigen Flächen werden ergänzt. Fast der ganze Beitrag zu D kommt von Punkten mit genau zwei Treffern.
+- **Folge (C):** Die Bedingung (K) aus Nr. 449, Korollar H3, ist **falsch**. Der Grenzwert lim K_r/(r(r−1)) existiert und liegt zwischen 1/4 und 1/3 (mit Nachtrag 389 höchstens 1/3 − 1/60 000 000). Die Würfelhierarchie liefert bei festem r höchstens den Faktor 4 vor Q. **Lemma Z bleibt offen.**
+- **Reproduktion (Claude):** `check.py` in 5 s, Ausgabe gleich `reference.txt` (Konstruktion bei kleinem Parameter: ε = 1 206, D = 76 855, h-Verteilung bis h = 5).
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Wenn die Gegenlese hält, ist die Hierarchie-Route nach Nr. 448/449 geschlossen. Für Lemma Z bleibt das lokale Ziel aus Nr. 448 (D(T) gegen (i)–(iii)), aber ohne Zerlegung in feste Würfel. Die Implikation in Nr. 449 bleibt richtig; nur ihre Voraussetzung ist dann unerfüllbar.

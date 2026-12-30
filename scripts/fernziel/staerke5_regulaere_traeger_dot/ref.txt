@@ -1,0 +1,31 @@
+p 5 q 25
+genuine q-Fastebene: visible 23 all DD 1771 common carrier rank 2
+genuine RS q+1, G/CT/MR/W (three holes): 1386 2520 [(1, 300), (2, 300), (3, 100)]
+genuine partial Fastebene, Baer old anchors: visible 10 DD 120 edge span 3 star spans [3] singular-space dim/evaluation ranks 4 [4, 4, 4, 4, 4, 4] K-reanchored indices 7
+singular-pencil control: all evaluation ranks [3, 3, 3, 3, 3, 3] same c differences in fixed 2-space, arc limit 10
+genuine partial arc + non-K star: components 10 literal triples 165 outer regular charts max hit 3 2 limits 6 10 40 chart changes each
+Andre constructed norm switches [1] carrier visible sizes 18 6 axis marking (majority contains both, span, count) [(True, 2, 18), (True, 2, 16), (False, 3, 17), (False, 4, 18)] K* conjugation order 24
+Andre constructed norm switches [1, 2] carrier visible sizes 12 12 axis marking (majority contains both, span, count) [(True, 2, 12), (True, 2, 10), (False, 3, 11), (False, 3, 12)] K* conjugation order 24
+Andre constructed norm switches [1, 2] carrier visible sizes 12 12 axis marking (majority contains both, span, count) [(True, 2, 12), (True, 2, 10), (False, 3, 11), (False, 3, 12)] K* conjugation order 24
+p 7 q 49
+genuine q-Fastebene: visible 47 all DD 16215 common carrier rank 2
+genuine RS q+1, G/CT/MR/W (three holes): 6210 11880 [(1, 300), (2, 300), (3, 100)]
+genuine partial Fastebene, Baer old anchors: visible 21 DD 1330 edge span 3 star spans [3] singular-space dim/evaluation ranks 4 [4, 4, 4, 4, 4, 4, 4, 4] K-reanchored indices 18
+singular-pencil control: all evaluation ranks [3, 3, 3, 3, 3, 3, 3, 3] same c differences in fixed 2-space, arc limit 14
+genuine partial arc + non-K star: components 21 literal triples 1540 outer regular charts max hit 2 3 limits 8 14 40 chart changes each
+Andre constructed norm switches [1] carrier visible sizes 40 8 axis marking (majority contains both, span, count) [(True, 2, 40), (True, 2, 38), (False, 3, 39), (False, 3, 40)] K* conjugation order 48
+Andre constructed norm switches [1, 2] carrier visible sizes 32 16 axis marking (majority contains both, span, count) [(True, 2, 32), (True, 2, 30), (False, 3, 31), (False, 3, 32)] K* conjugation order 48
+Andre constructed norm switches [1, 2, 3] carrier visible sizes 24 24 axis marking (majority contains both, span, count) [(True, 2, 24), (True, 2, 22), (False, 3, 23), (False, 3, 24)] K* conjugation order 48
+threshold 5 [(1, False, (23, -22, False, False)), (1, True, (13, -32, False, False)), (2, False, (23, -64, False, False)), (2, True, (6, -81, False, False))]
+threshold 7 [(1, False, (47, -14, False, False)), (1, True, (33, -28, False, False)), (2, False, (47, -70, False, False)), (2, True, (21, -96, False, False))]
+threshold 11 [(1, False, (119, 26, True, False)), (1, True, (97, 4, False, False)), (2, False, (119, -58, False, False)), (2, True, (76, -101, False, False))]
+threshold 13 [(1, False, (167, 58, True, True)), (1, True, (141, 32, True, False)), (2, False, (167, -40, False, False)), (2, True, (116, -91, False, False))]
+threshold 17 [(1, False, (287, 146, True, True)), (1, True, (253, 112, True, True)), (2, False, (287, 20, False, False)), (2, True, (220, -47, False, False))]
+threshold 19 [(1, False, (359, 202, True, True)), (1, True, (321, 164, True, True)), (2, False, (359, 62, True, False)), (2, True, (284, -13, False, False))]
+threshold 23 [(1, False, (527, 338, True, True)), (1, True, (481, 292, True, True)), (2, False, (527, 170, True, True)), (2, True, (436, 79, True, False))]
+threshold 29 [(1, False, (839, 602, True, True)), (1, True, (781, 544, True, True)), (2, False, (839, 392, True, True)), (2, True, (724, 277, True, True))]
+threshold 31 [(1, False, (959, 706, True, True)), (1, True, (897, 644, True, True)), (2, False, (959, 482, True, True)), (2, True, (836, 359, True, True))]
+sufficient first tested prime 1 False 13
+sufficient first tested prime 1 True 17
+sufficient first tested prime 2 False 23
+sufficient first tested prime 2 True 29
