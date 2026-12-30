@@ -1,0 +1,9 @@
+p=5 model=boundary delta=8 H2=2 full=2 P2/lift=98
+p=5 model=star delta=16 H2=2 full=4 P2/lift=208
+  ordered_tests=12 common_symbols=48
+p=7 model=boundary delta=12 H2=4 full=12 P2/lift=452
+p=7 model=star delta=36 H2=2 full=6 P2/lift=936
+  ordered_tests=30 common_symbols=180
+p=11 model=boundary delta=20 H2=8 full=56 P2/lift=3692
+p=11 model=star delta=100 H2=2 full=10 P2/lift=6400
+  ordered_tests=90 common_symbols=900
