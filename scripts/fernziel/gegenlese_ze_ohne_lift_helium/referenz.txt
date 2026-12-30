@@ -1,0 +1,40 @@
+sec1 q=3 mode=reverse |S|=57 d=30 D(S)=410 layers=90 match_chk=18 worst_gap_1a=42 max_loss_ratio=74/75
+  star q=3 mode=reverse root=min max_atom=4 def_ok=True surv=3/10 loss_lt_4_n=True l1_bound_ok=True root_killed=1640
+  star q=3 mode=reverse root=max max_atom=4 def_ok=True surv=3/10 loss_lt_4_n=True l1_bound_ok=True root_killed=1640
+sec1 q=3 mode=shuffle |S|=47 d=20 D(S)=308 layers=90 match_chk=18 worst_gap_1a=24 max_loss_ratio=49/50
+  star q=3 mode=shuffle root=min max_atom=4 def_ok=True surv=3/10 loss_lt_4_n=True l1_bound_ok=True root_killed=1232
+  star q=3 mode=shuffle root=max max_atom=4 def_ok=True surv=3/10 loss_lt_4_n=True l1_bound_ok=True root_killed=1232
+sec1 q=4 mode=reverse |S|=691 d=435 D(S)=9462 layers=240 match_chk=32 worst_gap_1a=680 max_loss_ratio=1006/1015
+  star q=4 mode=reverse root=min max_atom=5 def_ok=True surv=2/5 loss_lt_4_n=True l1_bound_ok=True root_killed=47310
+  star q=4 mode=reverse root=max max_atom=5 def_ok=True surv=2/5 loss_lt_4_n=True l1_bound_ok=True root_killed=47310
+sec1 q=4 mode=shuffle |S|=527 d=271 D(S)=6427 layers=240 match_chk=32 worst_gap_1a=399 max_loss_ratio=1825/1897
+  star q=4 mode=shuffle root=min max_atom=5 def_ok=True surv=2/5 loss_lt_4_n=True l1_bound_ok=True root_killed=32135
+  star q=4 mode=shuffle root=max max_atom=5 def_ok=True surv=2/5 loss_lt_4_n=True l1_bound_ok=True root_killed=32135
+OK: k1_schichten_und_kugeln
+sec2 q5_core: q=5 |T|=125 c=0 D=0 L=0 P2=0 sum_n=0<=0 grid4=4 s_chk=0
+sec2 q5_box_m3: q=5 |T|=165 c=40 D=800 L=1500 P2=590 sum_n=1260<=1600 grid4=4 s_chk=0
+sec2 q5_box_m4: q=5 |T|=285 c=160 D=3200 L=5040 P2=2920 sum_n=4480<=6400 grid4=4 s_chk=0
+sec2 q5_star: q=5 |T|=128 c=3 D=51 L=120 P2=30 sum_n=120<=120 grid4=4 s_chk=0
+sec2 q5_korang5_boundary: q=5 |T|=133 c=8 D=160 L=316 P2=98 sum_n=296<=320 grid4=4 s_chk=148
+sec3 q=7 korang5_boundary: max_s=4, coset equality OK
+sec3 korang6-var q=7: delta=12 heavy_W=19<= 36 exc_pairs=15
+sec3 thresholds: aq>=4 from q>=5, a^2q/4>=2 from q>=10, q/(4(b+1))>=2 from q>=18
+OK: k2_schwere_flaechen_und_rang5
+sec4 holes q5_core: q=5 |T|=125 D=0 |H|=500 excess=0<=0 edges=0 cw=500.00>=500.00
+sec4 holes q5_box_m3: q=5 |T|=165 D=800 |H|=460 excess=0<=4000 edges=0 cw=460.00>=460.00
+sec4 holes q5_star: q=5 |T|=128 D=51 |H|=488 excess=15<=255 edges=18 cw=478.62>=454.47
+sec4 holes q5_star2: q=5 |T|=131 D=102 |H|=476 excess=30<=510 edges=36 cw=457.25>=413.46
+sec4 rounding beta=3/4 K=2: max_drift_range=(-1.736, -0.895)
+sec4 rounding beta=1/4 K=5: max_drift_range=(-3.736, -2.895)
+sec4 rounding naive_demo q=200: q-m0=75 vs 3logq=15.89 (naive exceeds)
+sec4 satz5 q=5 m=3: |R|=40 F_ij=27 P2(R)=190>=96.30 P2(T')=590 D(T')=800<=840
+sec4/7 q=7 m=4 full: |T|=18739 c=1932 P2=68964 M=1932 (iv)_holds=True
+OK: k3_ueberlagerung_und_loecher
+sec5 eq6 q=5 m=3: r3_ind=11/50<=9/25 (P2=550) | r4_ind=1/5<=3/5 (P2=100) | r3_par=27/125 (P2=12500, m=4: 64/125)
+sec5 q=7 lift_bounds: [(2, '1024/16807'), (3, '256/2401'), (4, '64/343'), (5, '16/49'), (6, '4/7'), (7, '1')]
+sec5/7 fam q=7 m=4: c=1932 (lb=0) c*q^2/Q=5.6327 P2=68964 4P2/(qQ)=2.3447 iii_C4=True v=True iv_excl=False
+sec5/7 fam q=13 m=8: c=39028895568 (lb=17179869184) c*q^2/Q=3.6804 P2=9321852753876 4P2/(qQ)=1.6004 iii_C4=True v=True iv_excl=True
+sec5/7 fam q=17 m=11: c=27983280784388448 (lb=16708992677662604) c*q^2/Q=2.8253 P2=15747789388696434008 4P2/(qQ)=1.2945 iii_C4=True v=True iv_excl=True
+sec5/7 fam q=19 m=12: c=15929736177705363072 (lb=8874444426961747968) c*q^2/Q=1.0493 P2=12121303707010711625022 4P2/(qQ)=0.4656 iii_C4=True v=False iv_excl=True
+sec5/7 fam q=19 m=13: c=72893535116292336132 (lb=51902495516288027598) c*q^2/Q=4.8016 P2=61643778612329114334360 4P2/(qQ)=2.3680 iii_C4=True v=True iv_excl=True
+OK: k4_lift_unsichtbarkeit_und_tabelle
