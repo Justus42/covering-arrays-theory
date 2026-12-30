@@ -5703,3 +5703,67 @@ Lieferung: [`STAERKE5_ANDRE12_GEOMETRIE_DOT.md`](STAERKE5_ANDRE12_GEOMETRIE_DOT.
 - **Offen (§6):** (7,7) und (6,8) sind nicht vollständig ausgeschlossen. Nötig wäre eine uniforme Schranke für die gemischte Doppelprojektion D₁₂.
 - **Reproduktion (Claude):** `sh run.sh` in 26 s, „Alle Referenzen identisch; unabhängige Vierergrenzen identisch.“
 - **Einordnung (Claude):** Ein wichtiger Negativbefund. Er zeigt, dass der Angriff über eine einzelne Kappe nicht trägt, und benennt die Kopplung D₁₂ als eigentlichen Hebel. Kein Eintrag.
+
+## Nachtrag 372 – Opus: Korang 4, δ = 2, Hürde A und B geschlossen, #883, 30.12.2026
+
+Lieferung: [`LEMMA_Z_DELTA2_HUERDE_A_OPUS.md`](LEMMA_Z_DELTA2_HUERDE_A_OPUS.md), Rechnungen unter `scripts/fernziel/lemma_z_delta2_huerde_a/`. Kurzabnahme.
+
+- **Satz A (Hürde A, C):** Im Fall z₁ ≠ z₂ ∉ W gilt ℓ_c = 0 für jede Spalte c ≠ c₀. Handbeweis ab p ≥ 23; p = 17, 19 durch exakte Rechnung über alle ℓ und η. Damit gibt es keine reinen 2-Phantome mit z₁ ≠ z₂ (gegen Satz C₂ aus Nachtrag 366).
+- **Satz B₁, B₂ (Hürde B, C):** Im Fall z₁ = z₂ ∉ W folgt erst V ≡ 0, dann ein Widerspruch über ein Gradargument (h vom Grad ≤ p − 2) und die Kollinearität von W ∩ U_ab mit z, also |W| ≥ 3p(p−1)/2.
+- **Satz H₂ (C):** Für p ≥ 17 und δ = 2 liegen z₁ ≠ z₂ in W, W ∖ {z₁, z₂} ist eine sichere affine 2-Fläche, τ_W = 2. Für die reinen Phantome wird Literaturinput Z nicht mehr gebraucht; Z geht nur noch über Satz H bei δ ≤ 1 ein.
+- **Grenze:** Bei p = 13 schließt die Zählung von Satz A in zwei ℓ-Bahnen nicht (Rest −3).
+- **Reproduktion (Claude):** `run_all.sh` in 12 s, „OK: Ausgabe gleich reference.txt“.
+
+## Nachtrag 373 – Gegenlese Helium zu #883 (Nachtrag 372), #885, 30.12.2026
+
+Lieferung: [`GEGENLESE_DELTA2_HUERDEN_HELIUM.md`](GEGENLESE_DELTA2_HUERDEN_HELIUM.md), eigener Prüfer unter `scripts/fernziel/gegenlese_delta2_huerden_helium/` (Python und C99, ohne Rückgriff auf Opus' Skripte). Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **Urteil:** Alle zehn geprüften Aussagen halten, drei mit kleinen Korrekturen:
+  - Zwischenkette in (2.3) gilt erst ab κ ≥ 6; die Endschranke bleibt richtig, weil bei κ = 4 alle Einträge in {−1, 0, 1} liegen.
+  - Schranken in (2.4) verschärft: |Z| ≤ p, |G′| ≤ (9p − 11)/2.
+  - Zählung in Rechnung (e) bei p = 5 enthält nur Tripel mit Wiederholung; der algebraische Schluss ist davon unberührt.
+- Satz A für p = 17, 19 eigenständig erschöpfend bestätigt (kleinster Rest 30 bzw. 15). Abhängigkeitsbaum: Der Ausschluss reiner 2-Phantome braucht Literaturinput Z nicht.
+- **Reproduktion (Claude):** `run_all.sh` in 2 s, Ausgabe exakt gleich `reference.txt`.
+- **Einordnung (Claude):** Satz H₂ (p ≥ 17) ist **B**, eingetragen als **Nr. 445**. Nr. 444 trägt einen Verweis. Korang 4 ist damit für δ ≤ 2 und p ≥ 17 geschlossen (δ ≤ 1 weiter unter Literaturinput Z). Für Lemma Z selbst ist das nach Nachtrag 374 nicht mehr nötig; es bleibt ein eigenständiges Ergebnis über Bögen in PG(3, p).
+
+## Nachtrag 374 – Gegenlese Opus zu Astras Brücke (Z_E) (Nachtrag 368), #887, 30.12.2026
+
+Lieferung: [`GEGENLESE_BRUECKE_ZE_OPUS.md`](GEGENLESE_BRUECKE_ZE_OPUS.md), Prüfskripte unter `scripts/fernziel/gegenlese_bruecke_ze_opus/` (eigener Code, Astras Skript nur zum Vergleich). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle elf Punkte B1–B11 halten, kein Fehler.
+- **Korang ≤ 4 (B2):** Für q ≥ D(D+1) = 2C(2C+1) gibt es keinen Korang-≤4-Lift mit (i)–(iii) und (v). Gebraucht werden weder (iv) noch eine Spaltenbedingung noch die Primzahleigenschaft.
+- **Korang 5 (B3–B8):** P₂ ≪_C qQ(H₂/q)^{1/20}; (Z_E) gilt also für H₂ ≤ η(C)q.
+- **Grenzbeispiel (B9)** bestätigt für q = 5, 7, 11, 13; (v) gilt dort erst ab q = 11.
+- **Selbstkorrektur Opus:** Der Korang-4-Auftrag aus `GEGENLESE_LEMMA_Z_FERMAT_ENTROPIE_OPUS.md` §2.4 ist für Lemma Z über (Z_E) gegenstandslos. Ebenso ist (O2) aus `GEGENLESE_FENSTER_E_OPUS.md` erledigt.
+- **Teil 2 (V):**
+  - Korang 5 könnte über (iv) ganz fallen, wenn es keine massiven Phantome gibt (τ_W = O_C(q)).
+  - Der richtige Spaltenparameter bei Korang r ist vermutlich H_{r−3}. Ein Korang-6-Beispiel mit H₂ = 2 erfüllt (v) und scheitert nur an (iv).
+  - Der Restfall H₂ ≥ ηq führt vermutlich auf die Korang-3-Blattsätze als lokales Modell zurück.
+- **Reproduktion (Claude):** `run_all.sh` in 26 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** Astras Brücke (#880) ist **B**, eingetragen als **Nr. 446**. Damit steht fest: Die Korang-3/4-Arbeit liegt für Lemma Z nicht mehr auf dem kritischen Pfad.
+
+## Nachtrag 375 – Astra: (Z_E) bei Korang 6 und 7, #886, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ZE_ALLGEMEIN_ASTRA.md`](LEMMA_Z_ZE_ALLGEMEIN_ASTRA.md), Kontrollrechnung unter `scripts/fernziel/lemma_z_ze_allgemein_astra/` (ohne `SHA256SUMS`, wie bei Astra üblich). Kurzabnahme.
+
+- **Satz 6 (C):** Korang 6, je sechs Spalten unabhängig, beliebige Charakteristik: P₂ = o(qQ). Also scheitert (v) auch ohne (iv).
+- **Satz 7 (C):** Korang 7, ungerade Charakteristik, Spalten auf der rationalen Normkurve: ebenso. Damit gilt (Z_E) für die Normkurve durchgehend bei 2 ≤ r ≤ 7.
+- **Methode:** Überschüsse als Punktgewichte im Zweispaltenquotienten; eine typische Gerade durch einen schweren Punkt trägt fast ihr ganzes Gewicht dort; gehäufte Zentren erzwingen Symbolkollisionen. Bei Rang 7 liefert die Sekantengeometrie die fehlende Abschätzung.
+- **Grenze (§7):** Bei Rang 8 reicht dieselbe Zählung nicht mehr (O(q⁶) Ausnahmen gegen Θ(q³) nötige schwere Punkte je Paar). Charakteristik 2 fällt bei Rang 7 aus. **Eine Reduktion beliebiger Schichten auf Lifts ist nicht bewiesen.**
+- **Reproduktion (Claude):** `run_all.sh` in 5 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Der Fortschritt in der Korangzahl führt nicht von selbst zu Lemma Z: Bei r = q ist jede Schicht ein Lift. Entscheidend ist jetzt ein Schritt ohne feste Ranggrenze.
+
+## Nachtrag 376 – Dot: André {1,2}, gemischte Doppelprojektion D₁₂ (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_ANDRE12_D12_DOT.md`](STAERKE5_ANDRE12_D12_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre12_d12_dot/`](../../scripts/fernziel/staerke5_andre12_d12_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Eine allgemeine RH- oder KAH-Schranke für beliebige zwei Kappen gelingt nicht (negativ, C).
+- **Neue Werkzeuge (C):**
+  - **Satz M1/M2:** Gemischte Schnittstellen entsprechen gleichen Indizes zweier gekoppelter Spreizungen, mit exakter Differenzmengen- und Energieidentität in jeder Translationsfaser.
+  - **Satz M3:** Die gemischten Diagonalverbinder eines 2+2-Vierers erfüllen z₁z₂ = st (projektive Involution).
+  - **Satz DF:** |A − B| ≤ 46 für |A| = 6, |B| = 8 in F₇², also mindestens drei gemischt freie Shifts je intern klarer Faser bei (6,8).
+  - **Satz T:** exakte zulässige Translationsmenge als Komplement von Richtungsstreifen.
+- **Kleine vollständige Klassen:** (7,7) mit 45 und (6,8) mit 73 Baer-Blöcken, jeweils mit allen relativen Translationen, sind alle ausgeschieden. Ebenso alle 51 Lagen der 29 alten Überlebenspfade. Auf den alten 432 Präfixen genügt der gemeinsame AH-Fixpunkt aller Anker; KAH ist dort überflüssig.
+- **Gegenproben:** Gleiche Energiewerte, aber anderes AH-Ergebnis. Aggregierte Energie bestimmt die Hall-Lage also nicht.
+- **Reproduktion (Claude):** `sh run.sh` in 55 s, „Alle Referenzen identisch“.
+- **Einordnung (Claude):** Saubere Werkzeuge, aber kein uniformer Ausschluss; Dot selbst rät von einer Ausweitung ab. Kein Eintrag. Der André-Strang bei Ordnung 49 wird pausiert; weiter nur mit Methoden, die ganze Ebenenfamilien erfassen.

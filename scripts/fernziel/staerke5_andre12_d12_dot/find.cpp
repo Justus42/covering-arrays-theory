@@ -1,0 +1,5 @@
+#include "listtest.cpp"
+#include <fstream>
+#include <sstream>
+vector<pair<int,int>> lines(string l){vector<pair<int,int>> ret;stringstream ss(l);string a;while(ss>>a){auto p=a.find(':');if(p!=string::npos)ret.push_back({stoi(a.substr(0,p)),stoi(a.substr(p+1))});}return ret;}
+int main(){init2();auto hs=hidden();ifstream f("roots.txt");string l;while(getline(f,l)){int id=stoi(l);auto H=hs[id].first,R=all_for(H),bd=bdir_for(H);auto a=lines(l);State s;for(int h:H)s.dom[h]=0;for(auto [m,c]:a)assert(addline(s,m,c,R));long long nodes=0;bool cap=false;function<bool(State)> rec=[&](State z){if(++nodes>500000){cap=true;return true;}if(z.n==14){cout<<"COMPLETE "<<id;for(int i=0;i<z.n;i++)cout<<" "<<z.m[i]<<":"<<z.c[i];cout<<" nodes="<<nodes<<endl;return true;}int j=-1;for(int k:bd)if(find(z.m,z.m+z.n,k)==z.m+z.n){if(!z.dom[k])return false;if(j<0||pc(z.dom[k])<pc(z.dom[j]))j=k;}assert(j>=0);for(U d=z.dom[j];d;d&=d-1){State w=z;assert(addline(w,j,low(d),R));if(rec(w))return true;}return false;};bool ok=rec(s);if(!ok||cap)cout<<"NO "<<id<<" cap="<<cap<<" nodes="<<nodes<<endl;}}

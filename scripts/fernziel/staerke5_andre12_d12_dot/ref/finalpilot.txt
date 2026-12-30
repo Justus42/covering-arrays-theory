@@ -1,0 +1,165 @@
+ENERGY 0 r=7 s=7 mixed_quartet_pairings=2793 per_dir_sum=136857 d12_per_dir_sum=43218 valid=2 bound=253 valid_Emin=2025 valid_Emax=2047 valid_Esum=4072
+CLASS_VALID 0 vary=0 internal=2 shift=0 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:3 14:3 22:4 29:5 27:2 35:4 34:2
+CLASS 0 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=2 moment_upper_sum=253 distribution 2:1 k0=2,0,0,2,0,0,0,0 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+CLASS_VALID 0 vary=1 internal=0 shift=1747 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:21 14:30 22:18 29:20 27:44 35:34 34:43
+TRANSLATE 0 internal=0 shift=1747 E12=656 Emix=2057 Eall=2215 essential=495 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=2 shift=0 E12=627 Emix=2025 Eall=2185 essential=507 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=2 shift=1043 E12=653 Emix=2047 Eall=2207 essential=495 minDom=2 AH=0 AH1=0
+TRANSLATE 0 internal=5 shift=12 E12=665 Emix=2072 Eall=2234 essential=489 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=6 shift=0 E12=634 Emix=2039 Eall=2190 essential=495 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=6 shift=602 E12=640 Emix=2060 Eall=2211 essential=501 minDom=1 AH=0 AH1=0
+MIX_RH anchor=6:0 points 851 947 1153 1949 2155 2203 2347 dirs 7 16 17 38 R 6 9 12 21 28 44 47 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:21 14:30 22:18 29:20 27:44 35:34 34:42 5:3
+TRANSLATE 0 internal=6 shift=1747 E12=648 Emix=2075 Eall=2226 essential=500 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=7 shift=602 E12=651 Emix=2081 Eall=2234 essential=511 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=12 shift=12 E12=660 Emix=2097 Eall=2249 essential=489 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=12 shift=602 E12=635 Emix=2043 Eall=2195 essential=519 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=12 shift=1747 E12=650 Emix=2060 Eall=2212 essential=498 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=14 shift=0 E12=631 Emix=2044 Eall=2202 essential=503 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=15 shift=602 E12=633 Emix=2045 Eall=2202 essential=516 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=16 shift=12 E12=662 Emix=2078 Eall=2233 essential=491 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=16 shift=1747 E12=662 Emix=2079 Eall=2234 essential=491 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=18 shift=12 E12=670 Emix=2101 Eall=2258 essential=491 minDom=3 AH=1 AH1=0
+TRANSLATE 0 internal=20 shift=12 E12=665 Emix=2083 Eall=2238 essential=490 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=21 shift=602 E12=657 Emix=2068 Eall=2224 essential=502 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=22 shift=0 E12=619 Emix=2016 Eall=2173 essential=504 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=24 shift=1043 E12=641 Emix=2049 Eall=2203 essential=505 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=24 shift=1747 E12=655 Emix=2086 Eall=2240 essential=489 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=30 shift=0 E12=618 Emix=2022 Eall=2179 essential=508 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=30 shift=12 E12=653 Emix=2063 Eall=2220 essential=509 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=30 shift=1043 E12=653 Emix=2050 Eall=2207 essential=493 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=32 shift=602 E12=643 Emix=2060 Eall=2219 essential=512 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=34 shift=0 E12=629 Emix=2028 Eall=2184 essential=504 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=34 shift=1043 E12=650 Emix=2048 Eall=2204 essential=506 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=35 shift=1043 E12=652 Emix=2042 Eall=2196 essential=510 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=36 shift=0 E12=631 Emix=2045 Eall=2199 essential=493 minDom=2 AH=0 AH1=0
+TRANSLATE 0 internal=36 shift=1747 E12=651 Emix=2059 Eall=2213 essential=503 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=37 shift=1963 E12=649 Emix=2049 Eall=2208 essential=520 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=38 shift=1747 E12=651 Emix=2068 Eall=2228 essential=491 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=40 shift=1963 E12=658 Emix=2049 Eall=2209 essential=518 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=43 shift=0 E12=621 Emix=2024 Eall=2179 essential=507 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=43 shift=12 E12=660 Emix=2072 Eall=2227 essential=502 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=43 shift=1043 E12=641 Emix=2036 Eall=2191 essential=504 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=44 shift=1043 E12=651 Emix=2052 Eall=2205 essential=505 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=44 shift=1747 E12=652 Emix=2070 Eall=2223 essential=500 minDom=2 AH=0 AH1=0
+TRANSLATE 0 internal=45 shift=12 E12=665 Emix=2079 Eall=2237 essential=487 minDom=2 AH=1 AH1=0
+TRANSLATE 0 internal=46 shift=602 E12=636 Emix=2053 Eall=2210 essential=514 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=46 shift=1963 E12=646 Emix=2042 Eall=2199 essential=511 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=47 shift=1963 E12=655 Emix=2076 Eall=2232 essential=512 minDom=0 AH=0 AH1=0
+TRANSLATE 0 internal=48 shift=12 E12=658 Emix=2085 Eall=2235 essential=500 minDom=1 AH=0 AH1=0
+TRANSLATE 0 internal=48 shift=602 E12=642 Emix=2058 Eall=2208 essential=498 minDom=2 AH=0 AH1=0
+TRANSLATE 0 internal=48 shift=1963 E12=646 Emix=2059 Eall=2209 essential=511 minDom=1 AH=0 AH1=0
+CLASS 0 varying=1 internal_good=34 internal_bad=15 shifts=81634 valid=45 moment_upper_sum=8541 distribution 0:6 1:16 2:7 3:5 k0=45,12,9,17,7,9,0,7 k1=15,5,10,0,0,10,1,8 k2=0,0,0,0,0,0,0,0
+SHORT_CLASS 0 partial_grid=840 partial_valid=6 moment_upper=320 final_pairs=45
+ENERGY 1 r=7 s=7 mixed_quartet_pairings=2793 per_dir_sum=136857 d12_per_dir_sum=43218 valid=2 bound=246 valid_Emin=2058 valid_Emax=2071 valid_Esum=4129
+CLASS_VALID 1 vary=0 internal=6 shift=0 6:0 9:0 12:13 21:20 28:48 44:41 47:17 3:14 27:2 29:2 14:3 22:6 34:1 35:6
+MIX_RH anchor=12:13 points 13 67 175 236 290 367 421 482 536 541 656 721 782 841 1010 1033 1087 1141 1202 1256 1371 1387 1502 1556 1622 1676 1748 1922 2102 2107 2222 2276 2337 2391 dirs 0 2 7 8 10 11 13 15 16 17 18 20 23 24 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49 R 6 9 12 21 28 44 47 3 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 6:0 9:0 12:13 21:20 28:48 44:41 47:17 3:24 27:14 29:44 14:17 22:2 34:10 35:46
+CLASS 1 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=2 moment_upper_sum=246 distribution 2:1 k0=2,0,1,1,0,1,0,1 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 2 r=6 s=8 mixed_quartet_pairings=2748 per_dir_sum=134652 d12_per_dir_sum=41160 valid=4 bound=252 valid_Emin=2017 valid_Emax=2044 valid_Esum=8105
+CLASS_VALID 2 vary=0 internal=9 shift=0 9:0 12:0 21:19 28:14 44:6 47:28 3:26 4:8 29:1 34:1 35:2 27:2 14:6 22:9
+MIX_RH anchor=9:0 points 116 174 382 440 558 609 667 766 875 884 1208 1266 1317 1326 1416 1425 1483 1534 1592 1650 1701 1749 1800 1858 1867 1976 2133 2242 2309 2360 dirs 0 2 5 7 8 10 11 15 16 18 19 23 24 25 26 31 32 33 36 37 39 40 41 43 45 46 49 R 9 12 21 28 44 47 3 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 9:0 12:0 21:19 28:14 44:6 47:28 3:38 4:24 29:33 34:32 35:9 27:5 14:27 22:13
+CLASS 2 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=4 moment_upper_sum=252 distribution 4:1 k0=4,0,1,3,0,1,0,1 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+CLASS_VALID 2 vary=1 internal=3 shift=399 9:0 12:0 21:19 28:14 44:6 47:28 3:2 4:46 29:40 34:21 35:24 27:33 14:47 22:46
+TRANSLATE 2 internal=3 shift=399 E12=630 Emix=2014 Eall=2199 essential=496 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=3 shift=602 E12=610 Emix=2017 Eall=2202 essential=482 minDom=1 AH=0 AH1=0
+MIX_RH anchor=44:6 points 6 136 217 380 424 505 549 593 679 712 793 967 1037 1174 1211 1255 1299 1343 1418 1499 1543 1587 1624 1668 1743 1787 1831 1875 1912 2119 2249 2293 2337 2374 dirs 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 32 33 36 37 38 39 40 43 45 46 48 49 R 9 12 21 28 44 47 3 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 9:0 12:0 21:19 28:14 44:6 47:28 3:2 4:46 29:40 34:21 35:24 27:33 14:47 22:48
+TRANSLATE 2 internal=5 shift=399 E12=624 Emix=2026 Eall=2202 essential=491 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=5 shift=898 E12=625 Emix=2020 Eall=2196 essential=480 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=5 shift=1319 E12=610 Emix=2030 Eall=2206 essential=494 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=5 shift=1361 E12=636 Emix=2043 Eall=2219 essential=489 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=6 shift=399 E12=626 Emix=2006 Eall=2193 essential=497 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=6 shift=898 E12=621 Emix=2015 Eall=2202 essential=484 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=8 shift=602 E12=623 Emix=2017 Eall=2205 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=9 shift=0 E12=616 Emix=2017 Eall=2197 essential=473 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=9 shift=161 E12=627 Emix=2044 Eall=2224 essential=487 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=9 shift=602 E12=631 Emix=2025 Eall=2205 essential=472 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=9 shift=898 E12=622 Emix=2019 Eall=2199 essential=476 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=10 shift=0 E12=614 Emix=2023 Eall=2209 essential=475 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=10 shift=602 E12=628 Emix=2035 Eall=2221 essential=489 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=10 shift=1361 E12=645 Emix=2045 Eall=2231 essential=486 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=10 shift=1825 E12=622 Emix=2039 Eall=2225 essential=493 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=11 shift=898 E12=626 Emix=2016 Eall=2187 essential=475 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=11 shift=1943 E12=625 Emix=2039 Eall=2210 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=12 shift=161 E12=619 Emix=2020 Eall=2197 essential=484 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=12 shift=399 E12=622 Emix=2018 Eall=2195 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=12 shift=1587 E12=611 Emix=2027 Eall=2204 essential=486 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=14 shift=0 E12=605 Emix=2031 Eall=2214 essential=477 minDom=2 AH=0 AH1=0
+TRANSLATE 2 internal=14 shift=602 E12=627 Emix=2018 Eall=2201 essential=478 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=14 shift=1196 E12=631 Emix=2027 Eall=2210 essential=500 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=17 shift=161 E12=633 Emix=2028 Eall=2212 essential=485 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=17 shift=602 E12=625 Emix=2026 Eall=2210 essential=475 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=17 shift=898 E12=630 Emix=2015 Eall=2199 essential=464 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=17 shift=1361 E12=629 Emix=2020 Eall=2204 essential=489 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=18 shift=0 E12=602 Emix=2018 Eall=2204 essential=482 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=18 shift=1196 E12=628 Emix=2028 Eall=2214 essential=491 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=18 shift=1587 E12=616 Emix=2009 Eall=2195 essential=500 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=21 shift=161 E12=624 Emix=2036 Eall=2217 essential=484 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=23 shift=161 E12=625 Emix=2025 Eall=2207 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=23 shift=898 E12=632 Emix=2034 Eall=2216 essential=467 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=23 shift=1196 E12=622 Emix=2030 Eall=2212 essential=491 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=25 shift=1587 E12=608 Emix=2027 Eall=2208 essential=486 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=25 shift=1825 E12=621 Emix=2038 Eall=2219 essential=496 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=27 shift=0 E12=614 Emix=2016 Eall=2204 essential=477 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=27 shift=161 E12=634 Emix=2020 Eall=2208 essential=485 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=27 shift=898 E12=625 Emix=2019 Eall=2207 essential=494 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=27 shift=1319 E12=612 Emix=2016 Eall=2204 essential=489 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=28 shift=1319 E12=614 Emix=2026 Eall=2211 essential=484 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=29 shift=399 E12=630 Emix=2028 Eall=2209 essential=482 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=29 shift=1825 E12=624 Emix=2013 Eall=2194 essential=495 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=29 shift=1943 E12=622 Emix=2039 Eall=2220 essential=482 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=0 E12=608 Emix=2011 Eall=2195 essential=483 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=161 E12=619 Emix=2028 Eall=2212 essential=486 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=399 E12=627 Emix=2021 Eall=2205 essential=492 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=602 E12=621 Emix=2002 Eall=2186 essential=492 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=1319 E12=612 Emix=2023 Eall=2207 essential=492 minDom=2 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=1361 E12=624 Emix=2021 Eall=2205 essential=501 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=1825 E12=627 Emix=2029 Eall=2213 essential=497 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=31 shift=1943 E12=625 Emix=2019 Eall=2203 essential=486 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=32 shift=399 E12=616 Emix=2007 Eall=2188 essential=482 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=32 shift=1196 E12=636 Emix=2029 Eall=2210 essential=492 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=34 shift=0 E12=604 Emix=2011 Eall=2192 essential=487 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=34 shift=1319 E12=606 Emix=2015 Eall=2196 essential=495 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=34 shift=1825 E12=617 Emix=2026 Eall=2207 essential=490 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=38 shift=0 E12=608 Emix=2021 Eall=2205 essential=489 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=38 shift=1196 E12=631 Emix=2040 Eall=2224 essential=495 minDom=2 AH=0 AH1=0
+TRANSLATE 2 internal=38 shift=1587 E12=609 Emix=2027 Eall=2211 essential=491 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=42 shift=602 E12=632 Emix=2030 Eall=2214 essential=481 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=43 shift=0 E12=611 Emix=2030 Eall=2211 essential=477 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=43 shift=161 E12=616 Emix=2034 Eall=2215 essential=492 minDom=0 AH=0 AH1=0
+TRANSLATE 2 internal=43 shift=602 E12=638 Emix=2034 Eall=2215 essential=478 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=43 shift=1825 E12=622 Emix=2034 Eall=2215 essential=495 minDom=2 AH=0 AH1=0
+TRANSLATE 2 internal=44 shift=898 E12=619 Emix=2031 Eall=2207 essential=472 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=46 shift=898 E12=618 Emix=2019 Eall=2207 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=46 shift=1587 E12=616 Emix=2031 Eall=2219 essential=492 minDom=2 AH=1 AH1=0
+TRANSLATE 2 internal=46 shift=1825 E12=623 Emix=2035 Eall=2223 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=47 shift=0 E12=608 Emix=2011 Eall=2188 essential=483 minDom=1 AH=0 AH1=0
+TRANSLATE 2 internal=48 shift=1196 E12=621 Emix=2019 Eall=2206 essential=494 minDom=1 AH=0 AH1=0
+CLASS 2 varying=1 internal_good=30 internal_bad=19 shifts=72030 valid=73 moment_upper_sum=7618 distribution 0:3 1:7 2:5 3:8 4:6 8:1 k0=73,12,15,37,9,15,3,11 k1=18,12,6,0,0,6,2,1 k2=0,0,0,0,0,0,0,0
+SHORT_CLASS 2 partial_grid=841 partial_valid=11 moment_upper=325 final_pairs=73
+ENERGY 3 r=6 s=8 mixed_quartet_pairings=2748 per_dir_sum=134652 d12_per_dir_sum=41160 valid=4 bound=253 valid_Emin=2005 valid_Emax=2042 valid_Esum=8110
+CLASS_VALID 3 vary=0 internal=1 shift=0 6:0 12:0 21:22 28:3 44:43 47:41 3:36 4:7 29:2 35:1 34:5 22:5 14:2 27:1
+MIX_RH anchor=12:0 points 61 169 230 284 338 361 415 469 584 650 715 830 889 950 1004 1076 1135 1196 1358 1381 1435 1550 1604 1670 1742 1850 1916 2024 2096 2150 2162 2216 2270 2324 dirs 0 5 7 8 10 11 13 15 16 17 18 19 20 23 24 26 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49 R 6 12 21 28 44 47 3 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 6:0 12:0 21:22 28:3 44:43 47:41 3:36 4:7 29:2 35:1 34:5 22:5 14:2 27:1
+CLASS 3 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=4 moment_upper_sum=253 distribution 4:1 k0=4,2,1,1,0,1,0,1 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 4 r=6 s=8 mixed_quartet_pairings=2748 per_dir_sum=134652 d12_per_dir_sum=41160 valid=1 bound=251 valid_Emin=1988 valid_Emax=1988 valid_Esum=1988
+CLASS_VALID 4 vary=0 internal=17 shift=0 6:0 9:0 21:22 28:25 44:34 47:41 3:37 4:3 22:3 35:2 34:5 14:2 29:5 27:17
+CLASS 4 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=1 moment_upper_sum=251 distribution 1:1 k0=1,0,0,1,0,0,0,0 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 5 r=7 s=7 mixed_quartet_pairings=2793 per_dir_sum=136857 d12_per_dir_sum=43218 valid=1 bound=248 valid_Emin=2069 valid_Emax=2069 valid_Esum=2069
+CLASS_VALID 5 vary=0 internal=6 shift=0 6:0 9:0 12:13 21:32 28:45 44:43 47:16 3:33 29:1 4:1 27:8 35:2 22:3 34:6
+CLASS 5 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=1 moment_upper_sum=248 distribution 1:1 k0=1,0,0,1,0,0,0,0 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 6 r=6 s=8 mixed_quartet_pairings=2748 per_dir_sum=134652 d12_per_dir_sum=41160 valid=4 bound=255 valid_Emin=2015 valid_Emax=2040 valid_Esum=8103
+CLASS_VALID 6 vary=0 internal=1 shift=0 6:0 9:0 12:13 28:21 44:4 47:23 3:18 4:18 29:1 14:2 34:2 22:14 27:4 35:1
+MIX_RH anchor=29:42 points 42 71 100 285 380 409 487 545 718 747 847 925 1078 1156 1185 1292 1370 1494 1523 1601 1630 1832 1910 1932 1961 2063 2141 2163 2241 2270 2377 dirs 0 5 8 10 11 13 15 16 17 19 20 23 24 25 31 32 33 36 37 39 40 41 42 43 45 46 48 49 R 6 9 12 28 44 47 3 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 6:0 9:0 12:13 28:21 44:4 47:23 3:45 4:8 29:42 14:12 34:19 22:21 27:29 35:15
+CLASS 6 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=4 moment_upper_sum=255 distribution 4:1 k0=4,0,2,2,0,2,0,2 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 7 r=7 s=7 mixed_quartet_pairings=2793 per_dir_sum=136857 d12_per_dir_sum=43218 valid=2 bound=254 valid_Emin=2049 valid_Emax=2062 valid_Esum=4111
+CLASS_VALID 7 vary=0 internal=5 shift=0 6:0 9:0 12:13 21:5 28:37 44:17 47:40 3:34 34:3 29:3 4:1 14:7 35:1 27:5
+MIX_RH anchor=12:13 points 13 67 121 175 290 367 421 482 536 541 595 656 721 782 841 956 1010 1033 1087 1141 1202 1371 1387 1448 1502 1556 1610 1856 1868 1922 2030 2102 2107 2337 2391 dirs 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 49 R 6 9 12 21 28 44 47 3 4 14 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+MIX_RH_STATE 6:0 9:0 12:13 21:5 28:37 44:17 47:40 3:42 34:36 29:41 4:15 14:11 35:33 27:45
+CLASS 7 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=2 moment_upper_sum=254 distribution 2:1 k0=2,0,1,1,0,1,0,1 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
+ENERGY 8 r=7 s=7 mixed_quartet_pairings=2793 per_dir_sum=136857 d12_per_dir_sum=43218 valid=3 bound=237 valid_Emin=2041 valid_Emax=2075 valid_Esum=6163
+CLASS_VALID 8 vary=0 internal=4 shift=0 6:0 9:0 12:13 21:15 28:47 44:43 47:3 3:1 34:2 29:1 4:2 35:3 14:10 22:4
+CLASS 8 varying=0 internal_good=1 internal_bad=0 shifts=2401 valid=3 moment_upper_sum=237 distribution 3:1 k0=3,1,0,2,0,0,0,0 k1=0,0,0,0,0,0,0,0 k2=0,0,0,0,0,0,0,0
