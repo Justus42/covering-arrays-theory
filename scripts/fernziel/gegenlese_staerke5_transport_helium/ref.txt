@@ -1,0 +1,16 @@
+p=5 Satz T/G: conic n=23 TH=9240 recon=OK; RS m=23 CT_U=693 CT_V=693; singular-sigma-MDS=126/126 OK
+p=5 Satz F/N: forbidden=6 bad_triples=60 KF_clique=6+1_outsider (KF_upper=2(p-2)=6, total_upper=2p-3=7)
+p=5 Satz L/M: (LL) OK; M1 OK; M2 max_comp_same=3 max_deg_same=2; M3-gap: max_common_nbr_any_dir=6 max_comp_any_dir=18 trials_with_deg>2=3/15; witness=(trial=8, i=2, L0=((0, 2), (4, 3)), L1=((2, 0), (3, 1)), any_dir=5, same_dir=2)
+p=5 Satz P: nb=10 sym=OK dimS=4 ev_ranks=4 f(t)=t^2+0t+3 f(T)=0 K-lines=OK; sing_pencil_ranks=3
+p=5 Satz R*: |G|=20 tr=0 det=-N OK; 50 random chart fiber counts=[5]; 6x6 triples=165; max_hits(with_W0=2<=6, no_W0=2<=10)
+p=7 Satz T/G: conic n=47 TH=91080 recon=OK; RS m=47 CT_U=3105 CT_V=3105; singular-sigma-MDS=126/126 OK
+p=7 Satz F/N: forbidden=8 bad_triples=280 KF_clique=10+1_outsider (KF_upper=2(p-2)=10, total_upper=2p-3=11)
+p=7 Satz L/M: (LL) OK; M1 OK; M2 max_comp_same=3 max_deg_same=2; M3-gap: max_common_nbr_any_dir=8 max_comp_any_dir=26 trials_with_deg>2=2/15; witness=(trial=2, i=30, L0=((2, 2), (6, 4)), L1=((2, 6), (2, 3)), any_dir=8, same_dir=0)
+p=7 Satz P: nb=21 sym=OK dimS=4 ev_ranks=4 f(t)=t^2+0t+4 f(T)=0 K-lines=OK; sing_pencil_ranks=3
+p=7 Satz R*: |G|=42 tr=0 det=-N OK; 50 random chart fiber counts=[7]; 6x6 triples=1540; max_hits(with_W0=2<=8, no_W0=4<=14)
+Thresholds (exact ceil A*1 / fixed N=q-2):
+  r=1 adaptive=False: I3>=11, R*1>=13, R*2>=13
+  r=1 adaptive=True: I3>=13, R*1>=17, R*2>=17
+  r=2 adaptive=False: I3>=19, R*1>=23, R*2>=23
+  r=2 adaptive=True: I3>=23, R*1>=29, R*2>=29
+independent checks complete
