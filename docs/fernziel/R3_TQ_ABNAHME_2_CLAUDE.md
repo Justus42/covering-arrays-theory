@@ -5857,3 +5857,17 @@ Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_REST_OPUS.md`](MDS_OBERE_KANTE_P11_RANG7_
 - **Hürde (§5):** Für kleine k ist fast jedes Paar zulässig; die Deckungsbedingung schneidet erst auf der letzten Stufe. Nötig wäre ein Kriterium, das schon an Teilräumen der Dimension ≤ 3 in W/L schneidet.
 - **Reproduktion (Claude), teilweise:** Abschnitte 1–4 von `run_all.sh` (Burnside, unabhängiges `gegen.py`, Positivkontrollen einschließlich aller 16 226 Räume über O(3)) zeilengenau gleich `ausgabe.txt`; aus Abschnitt 5 eine Zufallsstichprobe von 20 der 1 367 Anker, alle 20 Zeilen identisch. Zusammen 24 min auf 2 Kernen. Der volle Lauf (2,0 CPU-h) und die Knuth-Schätzung (Abschnitt 6) wurden nicht wiederholt.
 - **Einordnung (Claude):** C, kein Eintrag; Fremdgegenlese ausstehend. Die rangunabhängigen 728 Bahnen sind der übertragbare Teil. Eine Vollrechnung der Restbahnen lohnt nicht; weiter nur mit einem neuen Schnittkriterium.
+
+## Nachtrag 384 – Opus: Lemma Z, Ankerkopplung und Würfelhierarchie, #895, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ANKERKOPPLUNG_OPUS.md`](LEMMA_Z_ANKERKOPPLUNG_OPUS.md), Kontrollen unter `scripts/fernziel/lemma_z_ankerkopplung/`. Kurzabnahme.
+
+- **Ergebnis:** Kein vollständiger Schluss; die Abbruchregel greift.
+- **Satz A (C):** Über alle Ankerpaare und -symbole summiert, sind N und D exakte Zählungen am Gesamtarray; Konfliktgrade unterscheiden sich nur um Ankerkollisionen (≤ 2). Ankerfreies Ziel: N^S(a, b) = o(B) für feste a, b ergibt Lemma Z. Eine reine Ankersummierung liefert nichts über S hinaus.
+- **Satz K (C):** In jedem Teilwürfel ist der Flächenüberschuss in allen Orientierungen gleich; in Ankersprache koppelt das Flächenüberschüsse mit den Ankervielfachheiten der Restwörter.
+- **Satz H, Würfelhierarchie (C):** (q−1)B + d(q²+q−1) ≤ D(S) ≤ κ_r(q)·q·d·n(n−1)/(r(r−1)) mit einer rein r-dimensionalen Extremalgröße κ_r(q). **Lemma Z folgt aus (K): κ_r = o(r²)**, genauer lim_r limsup_q κ_r(q)/r² = 0. Kein Rang, kein Lift, kein q + 2.
+- **Satz W3 (C):** κ_3(q) ≤ 2 + 15q^{−1/5}, fast scharf. Ergibt d ≥ (3 − o(1))Q, schwächer als Satz O (d ≥ 3,01Q). Aussage: Die Stufe r = 3 ist ausgeschöpft.
+- **Hürde (O):** (K₄), die erste echt vierdimensionale Kopplung. Schon limsup_q κ_4(q) < 3,9857 schlüge Satz O; κ_4 → 3 gäbe d ≥ (4 − o(1))Q.
+- **Tests (R/M):** Alle Identitäten und Ungleichungen exakt an sieben Gesamtarrays bei q = 4, 5 (darunter das echte CA(4250; 5, 7, 5)), Fermat-Schichten und allen 7 158 Dreierwürfeln bei q = 3. Gemessen κ_4 > 3 bei q = 3, 4 (58/15, 83/24); die lokale Suche ist schwach.
+- **Reproduktion (Claude):** `run_all.sh` in 49 s, „OK: Ausgabe gleich reference.txt“.
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Strategisch wertvoll: Lemma Z ist auf eine Familie endlichdimensionaler Extremalprobleme κ_r zurückgeführt, und der erste offene Fall (K₄) ist klein genug für gezielte Angriffe. Zu beachten: κ_4 > 3 bei q = 3, 4; ob κ_4(q) → 3 oder größer bleibt, ist die erste Frage.
