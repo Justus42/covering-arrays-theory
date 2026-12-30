@@ -1,0 +1,29 @@
+p 5 N 2 GL2 480
+conjugacy/line counts [(1, 1), (30, 6), (24, 6), (20, 6)]
+normalizer spill: forbidden norm points 6 same-norm bad triples 60 DD partial clique plus outsider 6 +1; upper 6
+canonical switched-norm spread constructions 16
+hidden-pair reconstruction on switched spreads 48
+affinely matched identical-spread pairs, rejected by literal DD [(0, 7), (1, 7), (2, 7), (3, 7)]
+affine norm-parameter transports {'sheet_witness': 216}
+two-star arbitrary matching sample {'reconstructed anchor spread fails': 108}
+inverse conic: points 23 DD triples 1771 covectors 6
+line audit per covector: complete 19 max aligned 4 p-1 reciprocal total 30
+exact two-star reconstruction, loss graph (13, [(8, 7), (16, 16)])
+locally valid symmetric charts; parity passes, Hall fails 34 components [(2, 1), (2, 1), (20, 21)] holonomy first failure (2, 3)
+hidden pair candidates (nonzero a,b,cap,DD,transport) [(False, False, False, False, False), (False, True, False, False, False), (True, False, False, False, False), (True, True, True, True, True)]
+mutant cap-only accepts a DD-singular triple
+p 7 N 3 GL2 2016
+conjugacy/line counts [(1, 1), (56, 8), (48, 8), (42, 8)]
+normalizer spill: forbidden norm points 8 same-norm bad triples 280 DD partial clique plus outsider 10 +1; upper 10
+canonical switched-norm spread constructions 64
+hidden-pair reconstruction on switched spreads 192
+affinely matched identical-spread pairs, rejected by literal DD [(0, 7), (1, 7), (2, 7), (3, 7)]
+affine norm-parameter transports {'sheet_witness': 216}
+two-star arbitrary matching sample {'reconstructed anchor spread fails': 108}
+aligned two-star sample {'anchor spread fails': 36} min common field clique candidates 20
+inverse conic: points 47 DD triples 16215 covectors 8
+line audit per covector: complete 41 max aligned 6 p-1 reciprocal total 56
+exact two-star reconstruction, loss graph (25, [(16, 15), (32, 32)])
+locally valid symmetric charts; parity passes, Hall fails 77 components [(2, 1), (2, 1), (44, 45)] holonomy first failure (2, 3)
+hidden pair candidates (nonzero a,b,cap,DD,transport) [(False, False, False, False, False), (False, True, False, False, False), (True, False, False, False, False), (True, True, True, True, True)]
+mutant cap-only accepts a DD-singular triple

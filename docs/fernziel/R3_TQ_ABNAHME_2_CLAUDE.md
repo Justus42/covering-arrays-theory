@@ -5767,3 +5767,45 @@ Lieferung: [`STAERKE5_ANDRE12_D12_DOT.md`](STAERKE5_ANDRE12_D12_DOT.md) und der 
 - **Gegenproben:** Gleiche Energiewerte, aber anderes AH-Ergebnis. Aggregierte Energie bestimmt die Hall-Lage also nicht.
 - **Reproduktion (Claude):** `sh run.sh` in 55 s, „Alle Referenzen identisch“.
 - **Einordnung (Claude):** Saubere Werkzeuge, aber kein uniformer Ausschluss; Dot selbst rät von einer Ausweitung ab. Kein Eintrag. Der André-Strang bei Ordnung 49 wird pausiert; weiter nur mit Methoden, die ganze Ebenenfamilien erfassen.
+
+## Nachtrag 377 – Gegenlese Helium zu Astras (Z_E) bei Korang 6 und 7 (Nachtrag 375), #889, 30.12.2026
+
+Lieferung: [`GEGENLESE_ZE_KORANG67_HELIUM.md`](GEGENLESE_ZE_KORANG67_HELIUM.md), eigene Prüfskripte unter `scripts/fernziel/gegenlese_ze_korang67_helium/`. Andere Modellfamilie als die Autorin (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Satz 6 und Satz 7 halten mit allen Einzelschritten (U1–U15). Zwei Schreibdetails sind korrigiert (U10, U11), ohne Folgen für die Aussagen. Die Konstanten hängen nur von C, a und der Widerspruchskonstante c₀ ab.
+- **Charakteristik:** Charakteristik ≠ 2 wird genau an einer Stelle gebraucht (§6, lineare Unabhängigkeit der Koeffizienten von (X−k)²(X−l)²). In Charakteristik 2 verschwinden ∂f/∂x₁ und ∂f/∂x₃ identisch.
+- **Rang 8:** Die Zählung gibt O(q⁶) Ausnahmen gegen Θ(q³) schwere Punkte je Paar; die Methode trägt dort nicht.
+- **Teil 2 (V):**
+  - Kodimension 2 bei Rang 8 drückt die Ausnahmen auf O(q³), genau an die Grenze.
+  - Charakteristik 2 ließe sich vielleicht direkt über das Kernpolynom g retten.
+  - Über feste Ranggrenzen hinaus braucht es die Kopplung mit dem Matching.
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** Astras Satz 6 und 7 sind **B**, eingetragen als **Nr. 447**.
+
+## Nachtrag 378 – Astra: Lemma Z ohne Lift, überzählige Kugeltreffer, #890, 30.12.2026
+
+Lieferung: [`LEMMA_Z_ZE_OHNE_LIFT_ASTRA.md`](LEMMA_Z_ZE_OHNE_LIFT_ASTRA.md), Kontrollrechnung unter `scripts/fernziel/lemma_z_ze_ohne_lift_astra/` (ohne `SHA256SUMS`). Kurzabnahme.
+
+- **Teilsatz ohne Lift-Annahme (C):** In einem hypothetischen geradeneinfachen Fensterarray haben bei jedem Ankerpaar fast alle Schichten D(T) = Σ_y (|B₁(y) ∩ T| − 1)₊ ≥ (1 − o(1))qQ. Gewonnen wird das aus dem Gesamtarray (Entropie wie in Satz E). Wegen D ≤ 2P₂ und D ≤ 2q(q−1)M ist das eine stärkere Eigenschaft der Schicht als (iv) oder (v).
+- **Neues Ziel (C):** Für Lemma Z genügt daher der Ausschluss von (i)–(iii) zusammen mit D(T) ≥ qQ/2, für alle großen q und jedes feste C. Gleichwertig ist eine lokale Aussage ohne Rangparameter: L(T) = o(qQ), d. h. unter (i)–(iii) gibt es nur o(Q) Tripel (x, i, j) mit schwerer Fläche F_ij(x) und n_i(x) ≤ b (§2, §6).
+- **Korang ≤ 5 (C):** Für alle Lifts vom Korang ≤ 5 gilt unter (i)–(iii) D(T) ≪_C q^{20/21}Q, ohne Spaltenbedingung. Für das neue Ziel ist damit der Restfall reicher Ebenen aus Nr. 446 erledigt. Auch eine Annäherung bis auf o(Q/q) Wörter durch solche Lifts ist ausgeschlossen.
+- **Grenze des alten Ziels (C):** Auf einer isolierten Schicht mit (i)–(iii) lässt sich (v) nachträglich erzwingen, ohne ein Matching zu zerstören, falls D(T) ≤ (1 − η)Q; C wächst dabei nur um eine Konstante. Die neuen Paare lassen sich so legen, dass keine Mischung von Lifts mit Korang ≤ (1 − ε)q sie sieht. Explizite Beispiele mit (i)–(iii), (v) und minimalem Korang q; bei q = 7 gilt im Test sogar (iv). Das ist kein Gegenbeispiel zu (Z_E) unter allen fünf Annahmen.
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Strategisch der wichtigste Befund des Tages:
+  - Die Bedingung (v) unterscheidet auf einer isolierten Schicht nicht mehr.
+  - Das richtige lokale Ziel ist D(T) bzw. L(T), und es ist leichter als (Z_E).
+  - Opus' laufender Auftrag zu Korang 5 über (iv) ist für das neue Ziel teilweise überholt.
+
+## Nachtrag 379 – Dot: Stärke 5, gemeinsamer Transport der Dreierschnitte (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_QUOTIENTEN_TRANSPORT_DOT.md`](STAERKE5_QUOTIENTEN_TRANSPORT_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_quotienten_transport_dot/`](../../scripts/fernziel/staerke5_quotienten_transport_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **(E) ist bereits definiert (Ü):** Nr. 358 (STAERKE5_FABLE §1, Satz S5) und Nr. 359. Gemeint ist die Ergänzung der durch zweimaliges Verkürzen entstehenden Laguerre-Fastebene um eine Spalte, additiv ein dünner 2h-Raum. Der Auftrag hatte das fälschlich als nicht definiert bezeichnet.
+- **Satz T (C):** Zwei kohärent markierte Sterne Q_0j, Q_1j bestimmen alle weiteren Dreierschnitte. Die Holonomiebedingung T_jk T_ij = T_ik ist notwendig und hinreichend für die lokale additive Fastebene (nicht für einen Stärke-5-Code).
+- **Satz F, Mehrheitskorollar (C):** K-Kanten sind unter gemeinsamer Nachbarschaft abgeschlossen. Haben alle Sterne die Mehrheit ihrer Graphen im selben Körper K, so sind alle Dreierschnitte regulär.
+- **Satz N (C):** Außerhalb eines maximalen K-Klicks S hat jeder weitere Stern mindestens |S| − 2p + 3 Verbindungen außerhalb des Normalisators. Bei p = 7 ist die Schranke lokal scharf.
+- **Korollar A49 (C):** Ausgeschlossen sind Pakete kanonisch markierter André-Sterne mit gemeinsamem regulärem Träger, geerbter Basiskante und je ≤ 2 Wechseln, bei beliebiger Labelzuordnung. Der Ausschluss hängt von der Markierung ab.
+- **Weitere Werkzeuge (C):** Kapprojektion (höchstens p + 1 Übereinstimmungen mit jeder affinen Abbildung), Lochpaar-Rekonstruktion aus Momenten, Lochgraph mit exaktem Ergänzungskriterium für (E).
+- **Offen (§7):** Ein Familienausschluss ohne Markierungsannahme ist nicht erreicht. Es fehlt die Erzwingung zweier kohärent markierter Träger.
+- **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Erstmals ein typunabhängiger Kopplungstest (Satz T) statt Einzelklassifikation. Die Restlücke ist klar benannt.
