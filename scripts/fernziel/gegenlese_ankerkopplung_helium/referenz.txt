@@ -1,0 +1,54 @@
+== Abschnitt 1-3: Satz A, A5, Satz K, (K1), Satz H ==
+-- q=3 n=5 Paritaetshuelle
+   |S|=81 d=54 d/Q=18.000 D=648 low0=648 eq0=True L=810 NS=0
+   (A1)-(A3) OK: sum_N=4860 in [3*0, 3*1620], sum_D=3240, A5 OK, (A4) 2430 Faelle OK
+   (K1) & 3-Wuerfel-Ankerform OK (90 4-Wuerfel)
+   Satz K OK: r=3:90, r=4:15
+   Satz H: r=2: 1620.0 (max=1.0000) | r=3: 1080.0 (max=2.0000) | r=4: 810.0 (max=3.0000) | r=5: 648.0 (max=4.0000)
+   Verlust sum_K D_K - (n-2)D bei r=3 nach h: h=5:1296
+-- q=3 n=5 Huelle zuf. reduziert
+   |S|=51 d=24 d/Q=8.000 D=348 low0=318 eq0=False L=509 NS=79
+   (A1)-(A3) OK: sum_N=2466 in [3*79, 3*822], sum_D=1497, A5 OK, (A4) 1530 Faelle OK
+   (K1) & 3-Wuerfel-Ankerform OK (90 4-Wuerfel)
+   Satz K OK: r=3:90, r=4:15
+   Satz H: r=2: 618.0 (max=1.0000) | r=3: 499.0 (max=2.3333) | r=4: 412.3 (max=3.6667) | r=5: 348.0 (max=4.8333)
+   Verlust sum_K D_K - (n-2)D bei r=3 nach h: h=2:0 h=3:138 h=4:235 h=5:80
+-- q=4 n=6 Huelle zuf. reduziert
+   |S|=528 d=272 d/Q=17.000 D=6440 low0=5936 eq0=False L=9492 NS=57
+   (A1)-(A3) OK: sum_N=14341 in [6*57, 6*4214], sum_D=50643, A5 OK, (A4) 31680 Faelle OK
+   (K1) & 3-Wuerfel-Ankerform OK (1440 4-Wuerfel)
+   Satz K OK: r=3:1280, r=4:240
+   Satz H: r=2: 11564.0 (max=1.0000) | r=3: 9828.2 (max=2.2500) | r=4: 8440.5 (max=3.2500)
+   Verlust sum_K D_K - (n-2)D bei r=3 nach h: h=2:0 h=3:3513 h=4:6824 h=5:2996 h=6:220
+-- q=5 n=7 CA(4250;5,7,5)
+   |S|=4250 d=1125 d/Q=9.000 D=45125 low0=45125 eq0=True L=78875 NS=3875
+   (A1)-(A3) OK: sum_N=80750 in [10*3875, 10*15375], sum_D=500875, A5 OK
+   (K1) & 3-Wuerfel-Ankerform OK (26250 4-Wuerfel)
+   Satz K OK: r=3:21875, r=4:4375
+   Satz H: r=2: 59250.0 (max=0.8000) | r=3: 55950.0 (max=2.0000) | r=4: 52900.0 (max=3.1333)
+   Verlust sum_K D_K - (n-2)D bei r=3 nach h: h=2:0 h=3:31000 h=4:20625 h=5:2500
+Korollar H2(b): kappa_2(q) = 1 fuer q=2,3,4,5 OK
+Korollar H2(c): Latein-Hyperwuerfel D/(q*eps) = r-1 OK (q=2..5)
+Korollar H1 r=3 mit kappa_3>=2+1/q: Schranke strikt < 3 fuer alle q=1..500 OK
+Satz-O-Vergleich: 12/3.0108 = 3.985652; 12/3.010787639079 = 3.985668
+§5.3 (q=3, eps=2): alle (f,g)-Paare ergeben 12-Ueberschuss auf zwei x3-Schichten (0 Gegenbeispiele) OK
+== Fermat-Schichten (Nr. 440) ==
+Fermat q=4: |T|=29 c_T=13 q*c_T/Q=3.250 D=145 D/(qQ)=2.266 L/(qQ)=4.828
+Fermat q=5: |T|=196 c_T=71 q*c_T/Q=2.840 D=1310 D/(qQ)=2.096 L/(qQ)=4.650
+Fermat q=6: |T|=1867 c_T=571 q*c_T/Q=2.644 D=16053 D/(qQ)=2.064 L/(qQ)=4.572
+== Abschnitt 4: Satz W3 und Schaerfebeispiele ==
+W3 vollstaendig q=2: 14 Mengen, alle (a)-(d) OK, max D/(q*eps) = 5/2 = 2.5000 bei (eps,D)=(1, 5)
+W3 vollstaendig q=3: 7158 Mengen, alle (a)-(d) OK, max D/(q*eps) = 7/3 = 2.3333 bei (eps,D)=(2, 14)
+Lateinisches Quadrat (q=2,3,4,5,7,9): exakt 2 OK; Zeile+Spalte voll (q=3,5,7,9 ungerade): exakt 2+1/q OK
+Gerades q=2,4,6,8 (Derangement): exakt 2+1/q OK
+theta*q = q^(4/5) >= 2: falsch bei q=2 (1.741), wahr ab q=3 (2.408); q=2 folgt aus (b) (5/2 <= 2+15*2^(-1/5))
+== Abschnitt 5: kappa_4(q) > 3 (eigene Zeugen und strukturierte Familie) ==
+Zeuge q=3 r=4: |W|=13 eps=4 D=50 D/(q*eps)=25/6 = 4.166667 (2 Verfahren OK)
+Zeuge q=4 r=4: |W|=26 eps=10 D=146 D/(q*eps)=73/20 = 3.650000 (2 Verfahren OK)
+Zeuge q=5 r=4: |W|=45 eps=20 D=321 D/(q*eps)=321/100 = 3.210000 (2 Verfahren OK)
+Familie LH-3zero q=2: |W|=7 eps=3 D=20 D/(q*eps)=10/3 = 3.333333 (> 3)
+Familie LH-3zero q=3: |W|=19 eps=10 D=100 D/(q*eps)=10/3 = 3.333333 (> 3)
+Familie LH-3zero q=4: |W|=37 eps=21 D=276 D/(q*eps)=23/7 = 3.285714 (> 3)
+Familie LH-3zero q=5: |W|=61 eps=36 D=584 D/(q*eps)=146/45 = 3.244444 (> 3)
+Familie LH-3zero q=6: |W|=91 eps=55 D=1060 D/(q*eps)=106/33 = 3.212121 (> 3)
+ALLE UNABHAENGIGEN PRUEFUNGEN BESTANDEN.
