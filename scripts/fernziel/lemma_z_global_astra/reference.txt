@@ -1,0 +1,36 @@
+cycle hit patterns 4 octahedron tips [(5, 5, 5, 5), (6, 6, 6, 6), (7, 7, 7, 7), (8, 8, 8, 8)]
+best_fam2_d3n0_B43_344: q=4 N=344 d/Q=11/2 D=2464 RHS=2440 holes=24 RHS/D=305/308
+  h[0..n] = [24, 2064, 1624, 328, 40, 16, 0]
+  faces[1..q] = [2704, 952, 184, 0]
+  quotient lines by degree [(0, 1712), (1, 1888), (2, 1136), (3, 832), (4, 448), (5, 128)] regular pairs by degree [(2, 336), (3, 400), (4, 672), (5, 248)]
+filled: q=4 N=368 d/Q=7 D=2896 RHS=2896 holes=0 RHS/D=1
+  h[0..n] = [0, 1896, 1656, 424, 88, 32, 0]
+  faces[1..q] = [2368, 1264, 208, 0]
+  delete=1 sets=344 pass-union=264 improvements=0
+  delete=2 sets=58996 pass-union=35172 improvements=0
+best_fam1_fall2_B22_352: q=4 N=352 d/Q=6 D=2608 RHS=2592 holes=16 RHS/D=162/163
+  h[0..n] = [16, 1968, 1696, 352, 48, 16, 0]
+  faces[1..q] = [2560, 1120, 160, 0]
+  quotient lines by degree [(0, 1344), (1, 1792), (2, 1456), (3, 896), (4, 432), (5, 224)] regular pairs by degree [(2, 272), (3, 432), (4, 544), (5, 432)]
+filled: q=4 N=368 d/Q=7 D=2896 RHS=2896 holes=0 RHS/D=1
+  h[0..n] = [0, 1920, 1568, 512, 80, 16, 0]
+  faces[1..q] = [2352, 1296, 192, 0]
+  delete=1 sets=352 pass-union=224 improvements=0
+  delete=2 sets=61776 pass-union=26032 improvements=0
+R_q5_m34: q=5 N=4250 d/Q=9 D=45125 RHS=45125 holes=0 RHS/D=1
+  h[0..n] = [0, 44875, 23500, 7750, 1875, 125, 0, 0]
+  faces[1..q] = [47750, 12375, 5250, 250, 0]
+  quotient lines by degree [(0, 270), (1, 273), (2, 135), (3, 27), (4, 69), (5, 76), (6, 25)] regular pairs by degree [(2, 15), (3, 8), (4, 3), (5, 48), (6, 16)]
+  delete=1 sets=34 pass-union=24 improvements=0
+  delete=2 sets=561 pass-union=307 improvements=0
+  delete=3 sets=5984 pass-union=2843 improvements=0
+R_q7_m68: q=7 N=1142876 d/Q=19 D=22571801 RHS=22504573 holes=67228 RHS/D=1339/1343
+  h[0..n] = [67228, 23983589, 10991778, 4369820, 924385, 16807, 0, 0, 0, 0]
+  faces[1..q] = [21311276, 5411854, 2705927, 201684, 16807, 0, 0]
+  quotient lines by degree [(0, 895), (1, 873), (2, 460), (3, 135), (4, 37), (5, 12), (6, 264), (7, 334), (8, 77)] regular pairs by degree [(2, 2), (3, 3), (7, 90), (8, 37)]
+filled: q=7 N=1210104 d/Q=23 D=26202113 RHS=26202113 holes=0 RHS/D=1
+  h[0..n] = [0, 23260888, 10991778, 4201750, 1142876, 453789, 252105, 50421, 0, 0]
+  faces[1..q] = [20269242, 5899257, 2823576, 252105, 403368, 0, 0]
+  delete=1 sets=68 pass-union=55 improvements=0
+  delete=2 sets=2278 pass-union=1569 improvements=0
+  delete=3 sets=50116 pass-union=30724 improvements=0
