@@ -5656,3 +5656,50 @@ Lieferung: [`GEGENLESE_LEMMA_Z_FERMAT_ENTROPIE_OPUS.md`](GEGENLESE_LEMMA_Z_FERMA
   - **Berührte Einträge:** Nr. 417 (Ziel (St\*) überholt, Reduktion gültig); Nr. 418 nur in der Einschätzung (Bestandsaufnahme §0.4, §1.2, GROSS_PHANTOME §7.4), nicht im Registertext. Die Korang-3/4-Sätze (Nr. 419–435) bleiben gültig.
 - **Reproduktion (Claude):** `bash run_all.sh` in 57 s. Einzige Abweichung ist eine Gleitkommastelle im kleinsten Eigenwert (−3,91·10⁻¹⁴ statt −1,89·10⁻¹⁴, beide ≥ −10⁻⁹, Ergebnis „True“ gleich). Inhaltlich identisch; die Referenz sollte die Zahl nicht ausgeben.
 - **Eintrag (Claude):** Nr. 440 (Fermat-Bau mit Folgen) und Nr. 441 (Satz E, G, U; (Z_E) als Zielsatz), beide B; Vermerk an Nr. 417.
+
+## Nachtrag 368 – Astra: (Z_E) bei Korang fünf unter H₂ = o(q), #880, 30.12.2026
+
+Lieferung: [`LEMMA_Z_BRUECKE_ZE_ASTRA.md`](LEMMA_Z_BRUECKE_ZE_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_bruecke_ze_astra/`. Moonshot zur Brücke (Option b). Kurzabnahme.
+
+- **Ergebnis (C):** (Z_E) gilt für Korang-5-Lifts T = {x : Λx ∈ W} unter der Zusatzannahme H₂ = o(q), also wenn höchstens o(q) Spalten in einer gemeinsamen Ebene liegen. Genauer: Mindestabstand ≥ 2, Blockierung und c_T ≤ 2CQ/q² erzwingen P₂(T) ≪_C qQ(H₂/q)^{1/20}. Es reicht schon H₂ ≤ η(C)q; an H₃ und H₄ gibt es keine Bedingung.
+- **Weg:** Neu ist die Wahl einer gemeinsamen affinen Geraden für viele unabhängig gewählte schwere Flächen, über zwei weitere Spalten und im windschiefen Fall eine Außenrichtung. Die Symbolüberschneidung stammt aus Nachtrag 364.
+- **Korang ≤ 4:** (Z_E) gilt dort ohne Spaltenbedingung, weil der Überschuss je Ebenenklasse durch δ ≤ 2C beschränkt ist.
+- **Grenze (§6):** Ohne die H₂-Bedingung kann (v) zusammen mit (i)–(iii) gelten. Offen bleiben allgemeine Schichten und Korang 5 mit vielen Spalten in Dimension 2.
+- **Reproduktion (Claude):** `bash run_all.sh` in 2 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** Die Brücke ist für alle Lifts bis Korang 4 und für Korang 5 mit gestreuten Spalten geschlagen. Der Engpass verschiebt sich zu großem Korang bzw. zu Schichten ohne Lift-Struktur. Gegenlese gebündelt mit dem nächsten Schritt. Kein Eintrag.
+
+## Nachtrag 369 – Gegenlese Helium zu Opus' Endkern (363) und δ = 2 (366), #881, 30.12.2026
+
+Lieferung: [`GEGENLESE_ENDKERN_DELTA2_HELIUM.md`](GEGENLESE_ENDKERN_DELTA2_HELIUM.md), Prüfskripte unter `scripts/fernziel/gegenlese_endkern_delta2_helium/` (eigener Code, auch C99). Andere Modellfamilie als der Autor (Google gegen Anthropic). Kurzabnahme.
+
+- **Teil A, Endkern:** Lemma A, Lemma 1K, der Doppeldreier samt Beispielen, Satz BH (mit Büschellemma und Lemma G) und Satz R halten. Lemma S hält mit Präzisierung (θ ≥ 0 stillschweigend vorausgesetzt), sogar strikt. Satz N ist für p = 7, 11, 13 vollständig und für p = 17, 19 an Stichproben nachgerechnet.
+- **Teil B, δ = 2:** Lemma Q, Satz Z₂, Satz H₂ (Teil) und Satz C₂ halten. Lemma T₂/T_δ hält mit einer Korrektur der Formulierung (Gleichstand bei p = 13 genau bei s = 6 bestätigt). Die §5-Bausteine halten mit kleinen Präzisierungen.
+- **Reproduktion (Claude):** `bash run_all.sh` in 77 s, „OK: Ausgabe stimmt exakt mit reference.txt überein.“
+- **Eintrag (Claude):** Nr. 443 (Endkern: Satz BH, R, Lemma S, Satz N) und Nr. 444 (δ = 2: Satz Z₂, H₂ Teil, T₂/T_δ, C₂), beide B.
+
+## Nachtrag 370 – Gegenlese Opus zu Astras Fenster (E) bei Korang fünf (Nachtrag 364), #882, 30.12.2026
+
+Lieferung: [`GEGENLESE_FENSTER_E_OPUS.md`](GEGENLESE_FENSTER_E_OPUS.md), Prüfskripte unter `scripts/fernziel/gegenlese_fenster_e_opus/`. Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Satz 1 und Satz 2 halten, ebenso alle Zwischenschritte (2), (3), (L), (4)–(6), mit kleinen Präzisierungen. Satz 1 geht sogar etwas schärfer.
+  - **Korrektur:** Der „separate Ausschluss nach Fasertypen“ ohne Lift ist nur ein bedingtes Kriterium (s̄, t̄, r̄ = o(q) ⇒ kein (E)); ohne Lift ist keine der drei Größen kontrolliert.
+  - Die Hürde (§5) und der W-Bau für q = 5, 7 halten.
+- **Reproduktion (Claude):** `bash run_all.sh` in 33 s, „OK: Ausgabe gleich referenz.txt“.
+- **Eintrag (Claude):** Nr. 442 (Satz 1, Satz 2), B.
+
+## Nachtrag 371 – Dot: André {1,2}, Geometrie statt Kappenaufzählung (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_ANDRE12_GEOMETRIE_DOT.md`](STAERKE5_ANDRE12_GEOMETRIE_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre12_geometrie_dot/`](../../scripts/fernziel/staerke5_andre12_geometrie_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Negativbefund (C):** Der Schluss „nichtebene erste Kappe ⇒ frühe Anker-Hall-Leere“ ist falsch.
+  - **Satz A:** Bei (n−1)² ≤ q trägt das rohe Matching auf jeder Geraden von selbst.
+  - **Satz D:** Die Kollisionsenergie außerhalb einer Baer-Familie ist genau dreimal die Zahl nichtkoplanarer Vierer.
+  - Nichtebenheit vergrößert also die frühen Offsetlisten. Alle neun ersten Kappen der Teilbäume tragen einen vollen Pfad von vier Ankern.
+- **Neue Werkzeuge (C):**
+  - **Satz L:** ein Ebenenschnittpreis.
+  - Die Umkehrform (RH) des Hall-Tests mit kleinen Zeugnissen: drei erzwungene Löcher, oder vier Punkte mit höchstens einer Richtung.
+  - **Satz KAH:** Die fehlenden Baer-Kosetten brauchen auf allen gewöhnlichen Ankern einen gemeinsamen physischen Schlüssel. KAH streicht alle 29 Ankerpfade, die BAH auf 432 ausgewählten Präfixen noch überleben.
+- **Ursache der späten Widersprüche:** die gemeinsame Projektion der drei Doppelstellenmengen D₁₁, D₂₂, D₁₂ auf die Anker; 88,8 % entstehen auf der 15er-Stufe.
+- **Offen (§6):** (7,7) und (6,8) sind nicht vollständig ausgeschlossen. Nötig wäre eine uniforme Schranke für die gemischte Doppelprojektion D₁₂.
+- **Reproduktion (Claude):** `sh run.sh` in 26 s, „Alle Referenzen identisch; unabhängige Vierergrenzen identisch.“
+- **Einordnung (Claude):** Ein wichtiger Negativbefund. Er zeigt, dass der Angriff über eine einzelne Kappe nicht trägt, und benennt die Kopplung D₁₂ als eigentlichen Hebel. Kein Eintrag.

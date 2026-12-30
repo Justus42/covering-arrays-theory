@@ -1,0 +1,76 @@
+Fermat p=5: q=5 |T|=196 c_T=71 P2=793 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=2.0000 max m=2 tbar=2.6667 rbar=5.0000 sbar=3.6667 rechte Seite (L)=13.2194
+  Pruefungen bestanden: a 300, (2) 600, (3) 120, K>=Summe max 120, Cauchy 60, (L') 60
+Fermat p=8: q=8 |T|=342393 c_T=80249 P2=2396787 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=2.0000 max m=2 tbar=2.8333 rbar=8.0000 sbar=3.8333 rechte Seite (L)=17.4263
+  Pruefungen bestanden: a 2688, (2) 13440, (3) 1680, K>=Summe max 1680, Cauchy 336, (L') 336
+Normkurve q=5, W=U∪E_Astra: q=5 |T|=129 c_T=4 P2=46 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=1.3000 max m=4 tbar=0.6000 rbar=1.5000 sbar=1.6000 rechte Seite (L)=6.6277
+  Pruefungen bestanden: a 300, (2) 600, (3) 120, K>=Summe max 120, Cauchy 60, (L') 60
+Normkurve q=7, W=U∪E_Astra: q=7 |T|=17101 c_T=294 P2=6909 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=1.2381 max m=6 tbar=0.4762 rbar=1.3333 sbar=1.4762 rechte Seite (L)=6.5617
+  Pruefungen bestanden: a 1470, (2) 5880, (3) 840, K>=Summe max 840, Cauchy 210, (L') 210
+Normkurve q=7, W=U∪E zufaellig, |E|=14: q=7 |T|=17493 c_T=686 P2=14700 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=1.2857 max m=2 tbar=1.0381 rbar=1.8286 sbar=2.0381 rechte Seite (L)=8.0161
+  Pruefungen bestanden: a 1470, (2) 5880, (3) 840, K>=Summe max 840, Cauchy 210, (L') 210
+H_4=q-1, q=7, W=U∪E_Astra: q=7 |T|=17101 c_T=294 P2=6174 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=1.0000 max m=1 tbar=0.0000 rbar=0.4286 sbar=1.0000 rechte Seite (L)=4.8161
+  Pruefungen bestanden: a 1470, (2) 5880, (3) 840, K>=Summe max 840, Cauchy 210, (L') 210
+H_3=q-2, q=7, W=U∪E zufaellig, |E|=14: q=7 |T|=17493 c_T=686 P2=14406 (2P2 <= C(q,2)c_T(1+mbar): True)
+  mbar=1.0000 max m=1 tbar=0.6286 rbar=2.4524 sbar=1.6286 rechte Seite (L)=7.9441
+  Pruefungen bestanden: a 1470, (2) 5880, (3) 840, K>=Summe max 840, Cauchy 210, (L') 210
+Normkurve, E_Astra: q=5 delta=4 H=1,2,3,4 P2=46 P2/Q=0.3680
+  mbar=1.3000 sbar=1.6000 tbar=0.6000 rbar=1.5000 (L) rechts=6.6277
+  (sbar+tbar)/(1+sqrt(qH3))=0.4515 rbar/H4=0.3750 max Inzidenz (6)=4 <= 5
+  Abgleich Brute-Force: P2, m, r gleich; s, t Quotient >= direkt (gleich: s True, t True)
+Normkurve, E_Astra: q=7 delta=6 H=1,2,3,4 P2=6909 P2/Q=0.4111
+  mbar=1.2381 sbar=1.4762 tbar=0.4762 rbar=1.3333 (L) rechts=6.5617
+  (sbar+tbar)/(1+sqrt(qH3))=0.3497 rbar/H4=0.3333 max Inzidenz (6)=8 <= 9
+  Abgleich Brute-Force: P2, m, r gleich; s, t Quotient >= direkt (gleich: s True, t True)
+H_4=q-1, E zufaellig |E|=2q: q=7 delta=14 H=1,2,3,6 P2=14504 P2/Q=0.8630
+  mbar=1.0952 sbar=1.7810 tbar=0.7810 rbar=1.6476 (L) rechts=7.4002
+  (sbar+tbar)/(1+sqrt(qH3))=0.4589 rbar/H4=0.2746 max Inzidenz (6)=14 <= 19
+  Abgleich Brute-Force: P2, m, r gleich; s, t Quotient >= direkt (gleich: s True, t True)
+H_3=q-2, E zufaellig |E|=2q: q=7 delta=14 H=1,2,5,6 P2=14700 P2/Q=0.8746
+  mbar=1.2857 sbar=1.9524 tbar=0.9524 rbar=2.5667 (L) rechts=8.6099
+  (sbar+tbar)/(1+sqrt(qH3))=0.4200 rbar/H4=0.4278 max Inzidenz (6)=14 <= 27
+  Abgleich Brute-Force: P2, m, r gleich; s, t Quotient >= direkt (gleich: s True, t True)
+Normkurve, E_Astra: q=11 delta=10 H=1,2,3,4 P2=1054078795 P2/Q=0.4470
+  mbar=1.1636 sbar=1.3273 tbar=0.3273 rbar=1.2000 (L) rechts=6.9793
+  (sbar+tbar)/(1+sqrt(qH3))=0.2453 rbar/H4=0.3000 max Inzidenz (6)=16 <= 17
+Normkurve, E zufaellig |E|=2q: q=11 delta=22 H=1,2,3,4 P2=2168390664 P2/Q=0.9196
+  mbar=1.2545 sbar=1.9859 tbar=0.9859 rbar=1.9247 (L) rechts=8.9909
+  (sbar+tbar)/(1+sqrt(qH3))=0.4406 rbar/H4=0.4812 max Inzidenz (6)=16 <= 17
+Normkurve, E_Astra: q=13 delta=12 H=1,2,3,4 P2=817362182442 P2/Q=0.4561
+  mbar=1.1410 sbar=1.2821 tbar=0.2821 rbar=1.1359 (L) rechts=7.2116
+  (sbar+tbar)/(1+sqrt(qH3))=0.2159 rbar/H4=0.2840 max Inzidenz (6)=20 <= 21
+Normkurve, E zufaellig |E|=2q: q=13 delta=26 H=1,2,3,4 P2=1660827747956 P2/Q=0.9267
+  mbar=1.0897 sbar=1.8904 tbar=0.8904 rbar=1.9054 (L) rechts=9.2360
+  (sbar+tbar)/(1+sqrt(qH3))=0.3838 rbar/H4=0.4763 max Inzidenz (6)=20 <= 21
+H_4=q-1, E zufaellig |E|=2q: q=11 delta=22 H=1,2,3,10 P2=2163075981 P2/Q=0.9174
+  mbar=1.1636 sbar=1.9798 tbar=0.9798 rbar=2.0869 (L) rechts=9.1414
+  (sbar+tbar)/(1+sqrt(qH3))=0.4388 rbar/H4=0.2087 max Inzidenz (6)=58 <= 71
+H_3=q-2, E zufaellig |E|=2q: q=11 delta=22 H=1,2,9,10 P2=2155989737 P2/Q=0.9144
+  mbar=1.1273 sbar=1.9778 tbar=0.9778 rbar=5.1465 (L) rechts=12.1972
+  (sbar+tbar)/(1+sqrt(qH3))=0.2699 rbar/H4=0.5146 max Inzidenz (6)=58 <= 119
+q=5: Sekantenpunkte ausserhalb der Kurve 40 = C(q,2)(q-1), jeder auf genau einer Sekante
+q=7: Sekantenpunkte ausserhalb der Kurve 126 = C(q,2)(q-1), jeder auf genau einer Sekante
+q=11: Sekantenpunkte ausserhalb der Kurve 550 = C(q,2)(q-1), jeder auf genau einer Sekante
+q=7 E_Astra: delta=6 Sum e(e-1)=30 <= 30; P2/Q=0.4111 <= 0.4198 (delta/(2q)=0.4286)
+q=7 zufaellig |E|=1q: delta=7 Sum e(e-1)=6 <= 42; P2/Q=0.4373 <= 0.5000 (delta/(2q)=0.5000)
+q=7 zufaellig |E|=2q: delta=14 Sum e(e-1)=4 <= 182; P2/Q=0.8630 <= 1.1429 (delta/(2q)=1.0000)
+q=7 zufaellig |E|=4q: delta=28 Sum e(e-1)=32 <= 756; P2/Q=1.7609 <= 2.8571 (delta/(2q)=2.0000)
+q=7 Sekantengeraden x2: delta=12 Sum e(e-1)=62 <= 132; P2/Q=0.8251 <= 0.9446 (delta/(2q)=0.8571)
+q=7 Sekantengeraden x4: delta=24 Sum e(e-1)=140 <= 552; P2/Q=1.6735 <= 2.3090 (delta/(2q)=1.7143)
+q=11 E_Astra: delta=10 Sum e(e-1)=90 <= 90; P2/Q=0.4470 <= 0.4508 (delta/(2q)=0.4545)
+q=11 zufaellig |E|=1q: delta=11 Sum e(e-1)=2 <= 110; P2/Q=0.4553 <= 0.5000 (delta/(2q)=0.5000)
+q=11 zufaellig |E|=2q: delta=22 Sum e(e-1)=16 <= 462; P2/Q=0.9151 <= 1.0909 (delta/(2q)=1.0000)
+q=11 zufaellig |E|=4q: delta=44 Sum e(e-1)=56 <= 1892; P2/Q=1.8392 <= 2.5455 (delta/(2q)=2.0000)
+q=11 Sekantengeraden x2: delta=20 Sum e(e-1)=184 <= 380; P2/Q=0.8956 <= 0.9767 (delta/(2q)=0.9091)
+q=11 Sekantengeraden x4: delta=40 Sum e(e-1)=390 <= 1560; P2/Q=1.7994 <= 2.2539 (delta/(2q)=1.8182)
+q=13 E_Astra: delta=12 Sum e(e-1)=132 <= 132; P2/Q=0.4561 <= 0.4588 (delta/(2q)=0.4615)
+q=13 zufaellig |E|=1q: delta=13 Sum e(e-1)=2 <= 156; P2/Q=0.4620 <= 0.5000 (delta/(2q)=0.5000)
+q=13 zufaellig |E|=2q: delta=26 Sum e(e-1)=16 <= 650; P2/Q=0.9267 <= 1.0769 (delta/(2q)=1.0000)
+q=13 zufaellig |E|=4q: delta=52 Sum e(e-1)=78 <= 2652; P2/Q=1.8639 <= 2.4615 (delta/(2q)=2.0000)
+q=13 Sekantengeraden x2: delta=24 Sum e(e-1)=270 <= 552; P2/Q=0.9135 <= 0.9832 (delta/(2q)=0.9231)
+q=13 Sekantengeraden x4: delta=48 Sum e(e-1)=586 <= 2256; P2/Q=1.8375 <= 2.2285 (delta/(2q)=1.8462)

@@ -1,0 +1,6 @@
+POSITIVE b=11 two_candidates=32
+ KEYS paths=1 local=0 intersection=0 geom=0 remain=1 keys=4 common=1 live=1
+ FACTORS paths=1 localempty=0 records=5 offsetfail=0 pricefail=0 remain=1 maxrec=2 jointfail=0 jointremain=1 jointcap=0 nodes=5 tested=1
+POSITIVE b=12 two_candidates=30
+ KEYS paths=1 local=0 intersection=0 geom=0 remain=1 keys=3 common=1 live=1
+ FACTORS paths=1 localempty=0 records=4 offsetfail=0 pricefail=0 remain=1 maxrec=2 jointfail=0 jointremain=1 jointcap=0 nodes=4 tested=1
