@@ -1,0 +1,30 @@
+p 5 q 25 nonsquare 2
+two-family plus duplicate: family 0 x/y common 0 1 linearized ('inconsistent', 4, 5) ('consistent', 4, 4)
+two-family plus duplicate: family 1 x/y common 1 0 linearized ('consistent', 4, 4) ('inconsistent', 4, 5)
+two-family plus duplicate: family 2 x/y common 0 1 linearized ('inconsistent', 4, 5) ('consistent', 4, 4)
+common holonomy comparisons 1518 two genuine-family pivot identities 924 duplicate mixed failure on all 1000 sampled quadruples
+candidate failure exact/partial/min-partial-degree [(11, 0, 0), (11, 0, 0), (0, 0, 0), (11, 0, 0), (0, 0, 0), (11, 0, 0), (11, 0, 0), (11, 0, 0)] max shared exact edges 1
+nonfield shift probes: min partial vertices 24 min degree 4
+sampled common-defect graph max edges/component/degree 4 3 2
+RS q+1 three-family control: common transport 1386 pivot identities 2520 mixed literal ranks [(1, 1500), (2, 1500), (3, 500)]
+RS q shorter fake two-hole slates: [(0, 1, 0, [(2, 17), (1, 12), (1, 20), (1, 21)]), (1, 1, 1, [(2, 7), (1, 5), (1, 9), (1, 12)]), (2, 0, 1, [(1, 11), (1, 7), (2, 17), (1, 12)])]
+  all mixed minors on witnesses: 11 vertices [(1, 495), (2, 990), (3, 462)]
+  scope: fictitious pairs from four holes, not true deficiency 2
+pair/H-only negative control: cyclic partial transversal 2 holes [21, 22] [12, 23] [19, 23] G failures 56 / 1540 first (0, 1, 13)
+full-size matching-only relaxation: [11, 11, 11, 11, 11, 11] no shared projected defects, local TH failures [(2, 4), (2, 3), (2, 3)]
+genuine previous Lochgraph: [(8, 7), (16, 16)] two globally injective hole selections; extended TH [True, False]
+p 7 q 49 nonsquare 3
+two-family plus duplicate: family 0 x/y common 0 1 linearized ('inconsistent', 4, 5) ('consistent', 4, 4)
+two-family plus duplicate: family 1 x/y common 1 0 linearized ('consistent', 4, 4) ('inconsistent', 4, 5)
+two-family plus duplicate: family 2 x/y common 0 1 linearized ('inconsistent', 4, 5) ('consistent', 4, 4)
+common holonomy comparisons 6486 two genuine-family pivot identities 4140 duplicate mixed failure on all 1000 sampled quadruples
+candidate failure exact/partial/min-partial-degree [(23, 0, 0), (23, 0, 0), (0, 0, 0), (23, 0, 0), (0, 0, 0), (23, 0, 0), (23, 0, 0), (23, 0, 0)] max shared exact edges 1
+nonfield shift probes: min partial vertices 48 min degree 6
+sampled common-defect graph max edges/component/degree 7 3 2
+RS q+1 three-family control: common transport 6210 pivot identities 11880 mixed literal ranks [(1, 1500), (2, 1500), (3, 500)]
+RS q shorter fake two-hole slates: [(0, 1, 0, [(2, 18), (1, 25), (1, 24), (1, 21)]), (1, 1, 1, [(1, 44), (1, 30), (1, 33), (1, 13)]), (2, 0, 1, [(1, 17), (1, 11), (2, 18), (1, 25)])]
+  all mixed minors on witnesses: 13 vertices [(1, 858), (2, 2145), (3, 1287)]
+  scope: fictitious pairs from four holes, not true deficiency 2
+pair/H-only negative control: cyclic partial transversal 72 holes [28, 46] [16, 23] [9, 32] G failures 247 / 15180 first (0, 3, 25)
+full-size matching-only relaxation: [23, 23, 23, 23, 23, 23] no shared projected defects, local TH failures [(2, 4), (2, 3), (2, 3)]
+genuine previous Lochgraph: [(16, 15), (32, 32)] two globally injective hole selections; extended TH [True, False]

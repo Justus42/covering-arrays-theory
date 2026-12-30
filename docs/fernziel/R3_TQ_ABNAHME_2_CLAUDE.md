@@ -5809,3 +5809,51 @@ Lieferung: [`STAERKE5_QUOTIENTEN_TRANSPORT_DOT.md`](STAERKE5_QUOTIENTEN_TRANSPOR
 - **Offen (§7):** Ein Familienausschluss ohne Markierungsannahme ist nicht erreicht. Es fehlt die Erzwingung zweier kohärent markierter Träger.
 - **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
 - **Einordnung (Claude):** C, kein Eintrag. Erstmals ein typunabhängiger Kopplungstest (Satz T) statt Einzelklassifikation. Die Restlücke ist klar benannt.
+
+## Nachtrag 380 – Dot: Stärke 5, Ergänzbarkeit (E) über gemeinsame Transporte (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_ERGAENZBARKEIT_TRANSPORT_DOT.md`](STAERKE5_ERGAENZBARKEIT_TRANSPORT_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_ergaenzbarkeit_transport_dot/`](../../scripts/fernziel/staerke5_ergaenzbarkeit_transport_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Die Erzwingung von (E) für mindestens eine Fastebene gelingt nicht (negativ, C). Dot weist richtig darauf hin, dass Satz S5 (Nr. 358) die Ergänzbarkeit **aller drei** Fastebenen eines Dreierschnitts verlangt und dass eine Erzwingung zunächst nur additive Codes beträfe.
+- **Satz G (C):** In einer gemeinsamen Normalform y = xσ_j + Σ_r t_r C^r_j haben alle drei Fastebenen denselben Differenzentransport (CT). Gemeinsame Transporte plus die gemischten Blockränge (MR) für k = 1, 2, 3 charakterisieren die additive Stärke-5-Realisierung exakt.
+- **Satz W (C):** Beim Ankerwechsel gilt eine zusätzliche kleine Gleichung zwischen vier gekoppelten Quotienten.
+- **Satz L (C):** (E) einer Fastebene ist gleichwertig zu einer über alle Sterne konstanten Lochmatrix an einer Achse. Bei h = 2 entscheidet ein lineares System in vier Unbekannten (Rang 0 oder 4) und ein quadratischer Resttest.
+- **Satz P, Satz M (C):** Ein gescheiterter Kandidat scheitert an einer exakten Defektpaarung oder an einem Block von ≥ p partiellen Defektsternen. Zwei Familien haben je Kovektorrichtung höchstens eine gemeinsame Defektkante, Komponenten des gemeinsamen Defektgraphen haben ≤ 3 Knoten, zwei minimale partielle Blöcke teilen ≤ 3 Sterne.
+- **Gegenproben (N):** Sechs Relaxierungen (lokale Holonomie, CT ohne gemischte Ränge, Paarregister mit Determinantenschatten, Lochgraph-Matchings, lokale Fake-Löcher, injektive Lochwahl) erzwingen (E) nachweislich nicht.
+- **Offen (§6):** Erzwingung einer Defektüberlappung aus (MR)/(W), damit Satz M greift; oder eine gemischte Quadrikidentität für die sechs Systeme (LL).
+- **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Die exakte Normalform (Satz G) ist ein gutes Fundament; der Durchbruch zu (E) fehlt.
+
+## Nachtrag 381 – Gegenlese Helium zu Astras Lemma Z ohne Lift (Nachtrag 378), #893, 30.12.2026
+
+Lieferung: [`GEGENLESE_ZE_OHNE_LIFT_HELIUM.md`](GEGENLESE_ZE_OHNE_LIFT_HELIUM.md), eigene Prüfskripte unter `scripts/fernziel/gegenlese_ze_ohne_lift_helium/`. Andere Modellfamilie als die Autorin (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle vier Schwerpunkte halten (U1–U14: zehnmal „hält“, viermal „hält mit Korrektur“). Die Korrekturen betreffen eine implizite Vorbedingung m_z ≥ 1 in §1, einen Bereichshinweis zu C in §2, einen Schreibhinweis in §3 und eine Rundungsvorschrift in §4; keine ändert eine Aussage.
+- Bestätigt sind insbesondere die direkte Streifenschranke (1) bei jedem festen Ankerpaar, D ≤ 2P₂, D ≤ 2q(q−1)M, die Reduktion von Lemma Z auf den Ausschluss von (i)–(iii) mit D(T) ≥ qQ/2, D(T) ≪_C q^{20/21}Q für alle Lifts vom Korang ≤ 5, die Stabilität gegen Approximation und die Erzwingung von (v) auf isolierten Schichten.
+- **Teil 2 (V):** D(T) trennt Korang 6 sauberer als P₂; die direkte Rechnung in §1 könnte das Entropieargument von Satz E ganz ersetzen; die §5-Familie markiert die Schwelle für (iv) bei festem C.
+- **Reproduktion (Claude):** `run_all.sh` in 7 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** Astras Satz ist **B**, eingetragen als **Nr. 448**. Das Zielproblem für Lemma Z ist damit amtlich: kein lokaler Ausschluss von (Z_E) mehr, sondern (i)–(iii) gegen D(T) ≥ qQ/2.
+
+## Nachtrag 382 – Opus: Korang 5, Phantome über (iv), #894, 30.12.2026
+
+Lieferung: [`LEMMA_Z_KORANG5_PHANTOME_OPUS.md`](LEMMA_Z_KORANG5_PHANTOME_OPUS.md), Skripte unter `scripts/fernziel/lemma_z_korang5_phantome/`. Kurzabnahme.
+
+- **Ergebnis:** Die Vermutung (K5), τ_W = O_C(q) in jedem Korang-5-Lift mit (i)–(iii), ist weder bewiesen noch widerlegt.
+- **Satz 1 (C):** (K5) enthält das offene Korang-4-Problem (K4′); ein Abschluss von Korang 5 muss (v) mitbenutzen.
+- **Satz 2, Nabensatz (C):** Bei δ = 1 und H₂ = 2 ist eine Schicht nah oder ein reines Phantom mit ≥ q − 1 Naben; τ_W ≤ q − 1.
+- **Satz 3 (C):** Getrennte Korrekturmenge gibt τ_W ≤ (q − 1)δ.
+- **Phantom-Test (S):** Bei q = 5, δ = 1 kein reines Phantom (UNSAT); bei q = 7 und bei δ = 2 offen.
+- **Reproduktion (Claude):** `run_all.sh` (Standardteil ohne SAT) in 3 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** C, kein Eintrag. Für das neue Ziel aus Nr. 448 überholt; Korang ≤ 5 ist dort ohne Spaltenbedingung erledigt.
+
+## Nachtrag 383 – Opus: obere MDS-Kante p = 11, Rang 7 ohne Zentrum, #892, 30.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_RANG7_REST_OPUS.md`](MDS_OBERE_KANTE_P11_RANG7_REST_OPUS.md), Programme und Referenzausgabe unter `scripts/fernziel/mds_p11_rang7_rest/`. Kurzabnahme.
+
+- **Ergebnis:** Rang 7 ist nicht vollständig geschlossen; die Abbruchregel greift.
+- **Restklasse (C):** 47 871 463 882 844 Räume über alle 1 664 nichtorthogonalen Ankerbahnen (Burnside, Fixpunktformel gegen direkte Zählung geprüft).
+- **Geschlossen (C):** 1 367 von 1 664 Ankerbahnen (82,2 % der Räume) durch Vollaufzählung mit Lemma Z (Zeilen), Lemma R (Rahmen) und zertifiziertem Rangtest. 728 Bahnen fallen schon rangunabhängig (Ankerzeile ohne zulässige Fremdspalte), also auch für Rang 8 und 9.
+- **Offen:** 297 Ankerbahnen mit k ≤ 346 (8,5 · 10¹² Räume); geschätzt 4,2 · 10¹⁰ Suchknoten, 1 400–1 750 CPU-Stunden.
+- **Hürde (§5):** Für kleine k ist fast jedes Paar zulässig; die Deckungsbedingung schneidet erst auf der letzten Stufe. Nötig wäre ein Kriterium, das schon an Teilräumen der Dimension ≤ 3 in W/L schneidet.
+- **Reproduktion (Claude), teilweise:** Abschnitte 1–4 von `run_all.sh` (Burnside, unabhängiges `gegen.py`, Positivkontrollen einschließlich aller 16 226 Räume über O(3)) zeilengenau gleich `ausgabe.txt`; aus Abschnitt 5 eine Zufallsstichprobe von 20 der 1 367 Anker, alle 20 Zeilen identisch. Zusammen 24 min auf 2 Kernen. Der volle Lauf (2,0 CPU-h) und die Knuth-Schätzung (Abschnitt 6) wurden nicht wiederholt.
+- **Einordnung (Claude):** C, kein Eintrag; Fremdgegenlese ausstehend. Die rangunabhängigen 728 Bahnen sind der übertragbare Teil. Eine Vollrechnung der Restbahnen lohnt nicht; weiter nur mit einem neuen Schnittkriterium.
