@@ -1,0 +1,9 @@
+bits r=4 d=5 triples=4 completions=24
+bits r=5 d=14 triples=10 completions=90
+bits r=6 d=32 triples=20 completions=240
+bits r=8 d=107 triples=56 completions=1008
+bits r=12 d=497 triples=220 completions=1320
+nibble outcomes=2048 subsets=64 expected_accepted=33131/135000
+full r=4 p=5 q=40 points=2560000 plant=960 Z_hist=[564237, 932114, 670090, 287923, 84127, 18046, 3084, 343, 30, 6]
+signed_mass=800 cut_mass=10720503/16000 trimmed_mass=10720503/16000
+greedy kept=926 packed=737 repaired=1143 epsilon=1206 crosses=16962 D=76855 h_hist=[2196313, 296590, 57892, 8652, 553]
