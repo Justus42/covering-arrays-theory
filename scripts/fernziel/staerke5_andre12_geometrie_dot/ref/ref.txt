@@ -1,0 +1,88 @@
+FIRST 0 r=7 maxplane=4 AH=1 BAH4=1 7:3 18:2 26:3 20:2
+CERT_HOLES anchor=24:9 points 538 1597 1621 R 6 9 12 21 28 44 47 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+CERT_STATE b=15 n=15 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:3 14:11 22:4 29:47 24:9 25:9 26:11 31:36
+CERT_LARGE anchor=25:9 points 83 242 260 334 400 474 492 566 633 651 706 773 865 883 957 1072 1097 1164 1274 1348 1488 1672 1720 1861 1879 1946 2111 2178 2252 2270 2362 dirs 27 34 35 0 2 5 7 10 11 13 16 17 18 19 20 23 30 31 36 37 38 39 40 41 45 46 48 49 R 6 9 12 21 28 44 47 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+CERT_STATE b=15 n=15 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:3 14:11 22:4 29:47 24:9 25:9 26:13 42:17
+CERT_EMPTY dir 10 R 6 9 12 21 28 44 47 4 14 22 27 29 34 35 0 2 5 7 8 10 11 13 15 16 17 18 19 20 23 24 25 26 30 31 32 33 36 37 38 39 40 41 42 43 45 46 48 49
+CERT_STATE b=15 n=15 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:3 14:11 22:4 29:47 24:9 25:9 26:28 36:11
+SURVIVING_PREFIX b=11 n=11 6:0 9:0 12:13 21:33 28:43 44:44 47:29 4:3 14:40 22:20 34:36
+PREFIX 0 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=21 smallone=0 offsets=192 em=0 pass=192 fail=0 witness small mindeg 2:2 3:20 4:67 5:78 6:25
+TRACE b=11 attempts=7698 passed=3 empty_raw=2262 empty_prop=114 match_raw=1257 match_prop=478 witness 3:482 4:233 5:126 6:73 7:53 8:41 9:33 10:29 11:22 12:20 13:20 14:24 15:31 16:14 17:21 18:25 19:27 20:28 21:30 22:21 23:27 24:31 25:23 26:30 27:34 28:42 29:32 30:35 31:30 32:24 33:26 34:19 35:29 small 0:759 3:709 4:179 5:88 depth 14:476 15:3635
+ FACTORS paths=3 localempty=2 records=8081 offsetfail=0 pricefail=1 remain=0 maxrec=4739 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=3 local=2 intersection=0 geom=1 remain=0 keys=40 common=7 live=0
+PREFIX 0 b=12 states=24 empty=0 AH=0 one=0 two=0 three=24 four=0 smallone=0 offsets=112 em=0 pass=112 fail=0 witness small mindeg 0:1 1:12 2:59 3:38 4:2
+TRACE b=12 attempts=857 passed=0 empty_raw=290 empty_prop=8 match_raw=137 match_prop=23 witness 3:35 4:28 5:12 6:7 7:5 8:1 9:6 10:6 11:2 14:3 15:3 16:1 17:4 18:2 19:3 20:2 21:2 22:1 23:3 24:5 25:2 26:4 27:4 28:5 29:4 30:3 32:1 33:2 34:3 35:1 small 0:69 3:64 4:18 5:9 depth 14:35 15:423
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 1 r=7 maxplane=4 AH=1 BAH4=1 20:1 25:1 23:2 41:3
+PREFIX 1 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=20 smallone=0 offsets=187 em=0 pass=187 fail=0 witness small mindeg 2:1 3:24 4:75 5:73 6:14
+TRACE b=11 attempts=7550 passed=6 empty_raw=2237 empty_prop=136 match_raw=1196 match_prop=476 witness 3:475 4:216 5:115 6:75 7:66 8:48 9:26 10:31 11:26 12:20 13:21 14:25 15:18 16:17 17:25 18:17 19:26 20:18 21:27 22:25 23:26 24:31 25:21 26:20 27:21 28:35 29:23 30:31 31:26 32:32 33:31 34:36 35:22 small 0:708 3:680 4:186 5:98 depth 13:1 14:509 15:3535
+ FACTORS paths=6 localempty=2 records=63481 offsetfail=2 pricefail=0 remain=2 maxrec=24290 jointfail=2 jointremain=0 jointcap=0 nodes=5292 tested=2
+ KEYS paths=6 local=2 intersection=2 geom=2 remain=0 keys=503 common=64 live=0
+PREFIX 1 b=12 states=24 empty=0 AH=0 one=0 two=0 three=23 four=0 smallone=0 offsets=127 em=1 pass=126 fail=0 witness small mindeg 0:1 1:18 2:64 3:39 4:4
+TRACE b=12 attempts=954 passed=2 empty_raw=311 empty_prop=3 match_raw=165 match_prop=34 witness 3:69 4:32 5:17 6:5 7:9 8:1 9:1 10:5 11:3 12:4 13:3 15:1 16:1 17:4 18:4 19:2 20:4 21:2 22:2 23:3 24:2 25:1 26:4 27:2 28:4 29:4 30:1 31:5 32:1 34:3 small 0:65 3:101 4:23 5:10 depth 13:1 14:44 15:468
+ FACTORS paths=2 localempty=0 records=2469 offsetfail=0 pricefail=2 remain=0 maxrec=1241 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=2 local=0 intersection=0 geom=2 remain=0 keys=100 common=30 live=0
+FIRST 2 r=6 maxplane=4 AH=1 BAH4=1 5:2 37:1 23:1 11:3
+PREFIX 2 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=23 smallone=0 offsets=189 em=0 pass=189 fail=0 witness small mindeg 2:4 3:13 4:71 5:79 6:22
+TRACE b=11 attempts=7895 passed=1 empty_raw=2349 empty_prop=113 match_raw=1294 match_prop=488 witness 3:482 4:236 5:145 6:97 7:70 8:52 9:43 10:29 11:24 12:21 13:24 14:13 15:18 16:12 17:15 18:23 19:18 20:21 21:17 22:17 23:27 24:27 25:36 26:34 27:24 28:45 29:37 30:22 31:34 32:30 33:27 34:34 35:28 small 0:758 3:731 4:187 5:106 depth 13:1 14:510 15:3733
+ FACTORS paths=1 localempty=0 records=10625 offsetfail=0 pricefail=1 remain=0 maxrec=6775 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=1 local=0 intersection=0 geom=1 remain=0 keys=85 common=5 live=0
+PREFIX 2 b=12 states=24 empty=0 AH=0 one=0 two=0 three=24 four=0 smallone=0 offsets=113 em=0 pass=113 fail=0 witness small mindeg 0:1 1:10 2:52 3:47 4:3
+TRACE b=12 attempts=897 passed=0 empty_raw=286 empty_prop=3 match_raw=152 match_prop=41 witness 3:56 4:32 5:10 6:5 7:11 8:7 9:6 10:5 11:2 12:1 13:3 14:2 17:4 18:2 19:5 20:2 21:2 22:5 23:1 24:3 25:6 26:3 27:4 28:2 29:6 30:1 31:3 34:3 35:1 small 0:78 3:72 4:32 5:11 depth 14:30 15:452
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 3 r=6 maxplane=4 AH=1 BAH4=1 0:2 8:2 18:1 37:1
+PREFIX 3 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=20 smallone=0 offsets=187 em=0 pass=187 fail=0 witness small mindeg 2:2 3:21 4:62 5:79 6:23
+TRACE b=11 attempts=7634 passed=4 empty_raw=2258 empty_prop=117 match_raw=1285 match_prop=440 witness 3:490 4:232 5:137 6:75 7:56 8:42 9:29 10:35 11:23 12:26 13:14 14:20 15:21 16:10 17:19 18:17 19:19 20:24 21:28 22:29 23:22 24:34 25:28 26:20 27:20 28:40 29:35 30:27 31:36 32:28 33:30 34:38 35:21 small 0:711 3:697 4:201 5:116 depth 14:467 15:3633
+ FACTORS paths=4 localempty=1 records=23795 offsetfail=0 pricefail=3 remain=0 maxrec=8709 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=4 local=1 intersection=0 geom=3 remain=0 keys=264 common=41 live=0
+PREFIX 3 b=12 states=24 empty=0 AH=0 one=0 two=0 three=23 four=0 smallone=0 offsets=111 em=0 pass=111 fail=0 witness small mindeg 0:2 1:8 2:41 3:57 4:3
+TRACE b=12 attempts=858 passed=1 empty_raw=260 empty_prop=13 match_raw=143 match_prop=33 witness 3:61 4:26 5:11 6:10 7:6 8:4 9:2 10:3 11:3 12:2 13:2 14:4 15:1 16:2 18:1 20:3 21:5 22:5 23:4 24:3 25:1 26:4 27:1 28:2 29:2 30:2 31:1 34:4 35:1 small 0:64 3:82 4:17 5:13 depth 14:26 15:423
+ FACTORS paths=1 localempty=0 records=86 offsetfail=0 pricefail=1 remain=0 maxrec=54 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=1 local=0 intersection=0 geom=1 remain=0 keys=6 common=2 live=0
+FIRST 4 r=6 maxplane=3 AH=1 BAH4=1 5:2 13:1 15:1 7:2
+PREFIX 4 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=23 smallone=0 offsets=198 em=0 pass=198 fail=0 witness small mindeg 2:4 3:17 4:64 5:92 6:21
+TRACE b=11 attempts=8164 passed=1 empty_raw=2390 empty_prop=123 match_raw=1351 match_prop=494 witness 3:536 4:260 5:147 6:96 7:61 8:45 9:41 10:31 11:18 12:23 13:18 14:21 15:21 16:20 17:22 18:14 19:25 20:22 21:19 22:30 23:20 24:30 25:37 26:22 27:29 28:35 29:24 30:28 31:32 32:32 33:39 34:22 35:25 small 0:760 3:765 4:194 5:126 depth 13:1 14:488 15:3869
+ FACTORS paths=1 localempty=1 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=1 local=1 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+PREFIX 4 b=12 states=24 empty=0 AH=0 one=0 two=0 three=23 four=0 smallone=0 offsets=118 em=0 pass=118 fail=0 witness small mindeg 0:1 1:11 2:56 3:48 4:2
+TRACE b=12 attempts=871 passed=1 empty_raw=277 empty_prop=7 match_raw=133 match_prop=40 witness 3:35 4:22 5:14 6:4 7:10 8:2 9:3 10:1 11:4 12:4 13:5 14:4 15:4 16:1 18:3 19:1 20:4 21:9 22:1 23:5 25:4 26:4 27:7 28:1 29:5 30:2 31:3 32:1 33:3 34:6 35:1 small 0:86 3:62 4:14 5:11 depth 14:40 15:417
+ FACTORS paths=1 localempty=1 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=1 local=1 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 5 r=7 maxplane=4 AH=1 BAH4=1 40:1 30:3 49:1 7:16
+PREFIX 5 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=21 smallone=0 offsets=190 em=0 pass=190 fail=0 witness small mindeg 2:5 3:13 4:63 5:84 6:25
+TRACE b=11 attempts=8109 passed=3 empty_raw=2406 empty_prop=115 match_raw=1362 match_prop=482 witness 3:514 4:251 5:159 6:85 7:69 8:63 9:39 10:28 11:29 12:24 13:24 14:23 15:24 16:19 17:19 18:19 19:22 20:24 21:19 22:21 23:19 24:21 25:26 26:38 27:30 28:40 29:31 30:31 31:30 32:26 33:35 34:20 35:22 small 0:751 3:754 4:209 5:130 depth 13:1 14:459 15:3905
+ FACTORS paths=3 localempty=1 records=11569 offsetfail=0 pricefail=2 remain=0 maxrec=3437 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=3 local=1 intersection=0 geom=2 remain=0 keys=134 common=22 live=0
+PREFIX 5 b=12 states=24 empty=0 AH=0 one=0 two=0 three=24 four=0 smallone=0 offsets=118 em=0 pass=118 fail=0 witness small mindeg 0:4 1:16 2:40 3:57 4:1
+TRACE b=12 attempts=906 passed=0 empty_raw=287 empty_prop=8 match_raw=150 match_prop=44 witness 3:38 4:37 5:21 6:8 7:9 8:7 9:5 10:2 11:1 12:6 13:2 14:5 15:3 16:2 17:2 18:1 19:2 21:1 22:1 23:2 24:2 25:5 26:2 27:1 28:3 29:3 30:4 31:6 32:3 33:4 34:4 35:2 small 0:81 3:68 4:29 5:16 depth 14:40 15:449
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 6 r=6 maxplane=4 AH=1 BAH4=1 0:2 30:1 15:1 26:7
+PREFIX 6 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=22 smallone=0 offsets=184 em=0 pass=184 fail=0 witness small mindeg 2:4 3:16 4:68 5:79 6:16 7:1
+TRACE b=11 attempts=7226 passed=2 empty_raw=2156 empty_prop=106 match_raw=1123 match_prop=469 witness 3:435 4:202 5:121 6:69 7:50 8:45 9:37 10:30 11:27 12:22 13:17 14:18 15:17 16:17 17:20 18:15 19:21 20:14 21:26 22:25 23:24 24:29 25:24 26:22 27:32 28:25 29:35 30:26 31:36 32:33 33:32 34:23 35:23 small 0:696 3:632 4:168 5:96 depth 13:1 14:495 15:3358
+ FACTORS paths=2 localempty=2 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=2 local=2 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+PREFIX 6 b=12 states=24 empty=0 AH=0 one=0 two=0 three=24 four=0 smallone=0 offsets=120 em=1 pass=119 fail=0 witness small mindeg 1:14 2:53 3:48 4:4
+TRACE b=12 attempts=916 passed=0 empty_raw=287 empty_prop=9 match_raw=153 match_prop=45 witness 3:64 4:28 5:13 6:11 7:11 8:8 9:5 10:2 11:1 12:1 13:1 15:1 16:2 17:3 18:1 19:4 20:1 21:4 22:3 23:4 24:2 25:6 26:2 27:1 28:1 29:1 30:5 31:3 32:3 33:1 34:3 35:2 small 0:71 3:92 4:22 5:13 depth 13:1 14:40 15:453
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 7 r=7 maxplane=4 AH=1 BAH4=1 11:1 19:1 20:3 15:3
+PREFIX 7 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=24 smallone=0 offsets=193 em=0 pass=193 fail=0 witness small mindeg 2:4 3:17 4:63 5:84 6:24 7:1
+TRACE b=11 attempts=7891 passed=0 empty_raw=2308 empty_prop=109 match_raw=1334 match_prop=483 witness 3:494 4:219 5:141 6:87 7:67 8:45 9:46 10:28 11:38 12:19 13:20 14:17 15:13 16:21 17:22 18:22 19:17 20:21 21:28 22:28 23:20 24:28 25:27 26:39 27:39 28:30 29:34 30:29 31:34 32:28 33:35 34:54 35:27 small 0:803 3:710 4:185 5:119 depth 13:1 14:511 15:3722
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+PREFIX 7 b=12 states=24 empty=0 AH=0 one=0 two=0 three=24 four=0 smallone=0 offsets=113 em=0 pass=113 fail=0 witness small mindeg 0:2 1:11 2:57 3:40 4:3
+TRACE b=12 attempts=767 passed=0 empty_raw=248 empty_prop=9 match_raw=116 match_prop=23 witness 3:45 4:20 5:11 6:8 7:9 8:2 9:1 10:3 11:3 12:1 13:3 14:1 16:1 17:1 20:1 21:3 22:1 23:1 24:3 25:1 26:2 27:5 28:1 29:1 30:1 31:2 32:1 33:1 34:5 35:1 small 0:47 3:69 4:18 5:5 depth 14:38 15:358
+ FACTORS paths=0 localempty=0 records=0 offsetfail=0 pricefail=0 remain=0 maxrec=0 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=0 local=0 intersection=0 geom=0 remain=0 keys=0 common=0 live=0
+FIRST 8 r=7 maxplane=4 AH=1 BAH4=1 13:1 5:4 17:2 11:2
+PREFIX 8 b=11 states=24 empty=0 AH=0 one=0 two=0 three=0 four=20 smallone=0 offsets=199 em=0 pass=199 fail=0 witness small mindeg 1:1 2:4 3:19 4:64 5:92 6:19
+TRACE b=11 attempts=8499 passed=4 empty_raw=2496 empty_prop=121 match_raw=1402 match_prop=553 witness 3:565 4:317 5:145 6:87 7:83 8:57 9:34 10:28 11:20 12:15 13:29 14:17 15:15 16:20 17:25 18:26 19:14 20:24 21:17 22:26 23:26 24:33 25:21 26:26 27:33 28:29 29:38 30:28 31:37 32:30 33:31 34:38 35:21 small 0:770 3:822 4:252 5:111 depth 13:1 14:465 15:4106
+ FACTORS paths=4 localempty=2 records=7562 offsetfail=1 pricefail=1 remain=0 maxrec=3778 jointfail=0 jointremain=0 jointcap=0 nodes=0 tested=0
+ KEYS paths=4 local=2 intersection=1 geom=1 remain=0 keys=308 common=10 live=0
+PREFIX 8 b=12 states=24 empty=0 AH=0 one=0 two=0 three=23 four=0 smallone=0 offsets=125 em=0 pass=125 fail=0 witness small mindeg 0:1 1:18 2:57 3:45 4:4
+TRACE b=12 attempts=935 passed=1 empty_raw=300 empty_prop=11 match_raw=156 match_prop=34 witness 3:55 4:33 5:10 6:16 7:7 8:5 9:2 10:6 11:2 12:1 13:4 14:3 15:4 16:4 17:4 18:2 20:2 21:3 22:3 23:2 24:3 26:2 27:2 30:5 31:2 32:3 33:2 34:2 35:1 small 0:74 3:79 4:29 5:8 depth 14:40 15:461
+ FACTORS paths=1 localempty=0 records=1073 offsetfail=0 pricefail=0 remain=1 maxrec=942 jointfail=1 jointremain=0 jointcap=0 nodes=4 tested=1
+ KEYS paths=1 local=0 intersection=0 geom=1 remain=0 keys=21 common=5 live=0
