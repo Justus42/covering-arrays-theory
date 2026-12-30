@@ -5982,3 +5982,34 @@ Lieferung: [`GEGENLESE_KAPPA_R_OPUS.md`](GEGENLESE_KAPPA_R_OPUS.md), eigenes Pr�
 - **Bestätigt:** liminf_q κ_r(q) ≥ r(r−1)/4 für jedes feste r ≥ 4; (K) aus Nr. 449 ist falsch; über H1 ist der Faktor vor Q bei festem r für jedes große q höchstens 4 + o(1).
 - **Reproduktion (Claude):** `run_all.sh` in 148 s, „OK: Ausgabe gleich reference.txt“.
 - **Einordnung (Claude):** Astras Satz (b) ist **B**, eingetragen als **Nr. 451**. Die Würfelhierarchie ist als Route zu Lemma Z damit geschlossen.
+
+## Nachtrag 394 – Dot: Stärke 5, Achsenbüschel und Restfälle b = 17–19 (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_REGULAERE_ACHSEN_DOT.md`](STAERKE5_REGULAERE_ACHSEN_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_regulaere_achsen_dot/`](../../scripts/fernziel/staerke5_regulaere_achsen_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Weg (b) gelingt: Alle drei Restfälle b = 17, 18, 19 aus Nachtrag 391 fallen (C).
+- **Satz KQ (C):** Für einen Außenpunkt u, der an einem K-passenden Anker a gut ist, schneidet H_u = K L_u die Eigenachsen zweier weiterer K-linearer Sterne i, j je in zwei Punkten, und dieselbe Baer-Konjugation von H_u vertauscht beide Paare.
+- **Satz AB (C):** Durch einen festen Anker gibt es höchstens 2p − 2 Geraden, auf denen zwei solche Achsenpaare gemeinsam vertauscht werden, sofern ij an keinem Ende Eigenachse ist (Doppelverhältnis in F_p, quadratische Gleichung je Wert). Lokal scharf; ohne die Nichtachsen-Annahme falsch (Gegenprobe).
+- **Anwendung:** Bei p = 7 braucht der passende Anker mindestens 16, 15 bzw. 14 äußere Spannebenen, AB erlaubt höchstens 12. Zwei geeignete saubere alternative Sterne existieren, weil höchstens 2m von C(m, 2) Paaren verboten sind.
+- **Korollar 49′ (C):** Bei Ordnung 49 und höchstens zwei Regulus-Ersetzungen je Stern genügt **ein kompatibles dominantes Paar** für vollständige Starrheit. Offen bleibt die Existenz eines solchen Paars.
+- **Eingänge:** S2/S3/R⁺ und D1–D3 aus Nachtrag 391 sind noch nicht fremd gegengelesen; Dot führt sie getrennt als übernommen.
+- **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Zusammen mit Nachtrag 391 gegenzulesen.
+
+## Nachtrag 395 – Opus: obere MDS-Kante p = 11, Schnittkriterien, #907, 30.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_SCHNITT_OPUS.md`](MDS_OBERE_KANTE_P11_SCHNITT_OPUS.md), Programme und Referenzausgabe unter `scripts/fernziel/mds_p11_schnitt/` (benutzt `../mds_p11_rang7_rest`). Kurzabnahme.
+
+- **Ergebnis:** Kein Kriterium schneidet an Teilräumen der Dimension ≤ 3; keine der 297 offenen Rang-7-Bahnen ist geschlossen. Die Abbruchregel greift.
+- **Monotonie-Hürde (C):** Alle bisherigen Bedingungen sind für das Überleben von U nach oben abgeschlossen. Ein Teilraum kann also nur fallen, wenn jeder Siebenerraum darüber scheitert. Das erklärt, warum fast alle Suchknoten Dimension 4 haben.
+- **Lemma Z⁺, R⁺ (C):** Mz = 0 für jedes Nicht-Permutationsziel, Zeilen aller Paare bekannter aktiver Punkte. Der Suchbaum schrumpft bei großem k um das 12- bis 26-Fache, aber die Rechenzeit je Bahn sinkt nicht.
+- **κ-Lemma (C):** wirkt nur auf Bahnen mit leerem Pool.
+- **Satz F (C):** 941 Bahnen sind in keinem Rang minimale Ankerbahn, davon 213 neu (k von 656 bis 1 219), mit unabhängiger Python-Nachprüfung aller 941 Zeugnisketten.
+- **W-Rangtest mit Q-Zertifikat:** 174 Bahnen.
+- **Zusammen in jedem Rang ausgeschlossen:** 947 von 1 664 Ankerbahnen. Für Rang 8 und 9 bleiben 717 offen, darunter alle 297 aus Rang 7.
+- **Einschätzung Opus:** Ein allgemeines Rangargument ist nicht in Sicht. Ohne eine Bedingung, die beim Vergrößern von U schwerer wird, bleibt es bei Aufzählung je Rang. Die günstigsten 40 der 297 Bahnen ließen sich in etwa 1,3 CPU-h schließen.
+- **Reproduktion (Claude), teilweise:**
+  - Abschnitte 1–2 von `run_all.sh` (κ-Lemma über alle 1 664 Bahnen, W-Fixpunkt mit 941 toten Bahnen und Kettenliste) zeilengenau gleich `ausgabe.txt`, rund 20 min mit `JOBS=2`.
+  - Abschnitt 3 (Python-Nachprüfung der Ketten) wurde hier vom Kernel aus Speichermangel abgebrochen (Maschine mit 7 GB).
+  - Der Rest (W-Rangtest, Knuth-Schätzungen) wurde nicht wiederholt.
+- **Einordnung (Claude):** C, kein Eintrag; Fremdgegenlese ausstehend. Die obere Kante p = 11 steht damit an einer methodischen Grenze: Weiter nur mit einer nach unten wirkenden Bedingung, nicht mit mehr Rechenzeit.
