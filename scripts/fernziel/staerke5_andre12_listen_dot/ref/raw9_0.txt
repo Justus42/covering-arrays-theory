@@ -1,0 +1,2 @@
+RAW 0:0 firstmax=4 geometry=306951 nonempty=247419 as11=0 rest=247419 nodes 9:1 10:21 11:384 12:4615 13:49225 14:306951
+RAW 0:1 firstmax=4 geometry=199970 nonempty=160771 as11=0 rest=160771 nodes 9:1 10:20 11:280 12:3854 13:33871 14:199970

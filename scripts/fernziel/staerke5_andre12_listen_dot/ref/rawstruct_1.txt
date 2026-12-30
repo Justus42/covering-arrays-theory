@@ -1,0 +1,1 @@
+RAW 1:0 firstmax=7 geometry=142600 nonempty=103734 as11=7091 rest=96643 nodes 9:1 10:22 11:311 12:3093 13:24930 14:142600

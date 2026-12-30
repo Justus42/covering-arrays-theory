@@ -1,0 +1,90 @@
+matching ok
+== G1 Fermat-Bau ==
+p=5 n=4: Spalten injektiv, Flaechen 1..3 Punkte (blockierend: True, <=3: True)
+  |T|=196 Formel=196 gleich=True
+  x_inf=*: 39 <= 3Q/p: True; ohne geeignete Achse: 21 <= (p-2)^(p-2): True
+  Involutionspaare=68 (Bereich gerade: True); (1) erfuellt: True
+  pc/Q=2.840000  M_inv/(pc)=0.191549  (1)/(2pc)=0.132394
+  Involution an 1414 Stichprobenwoertern: in T, Abstand 2, involutiv
+  voll: 196 Woerter, Abstand>=2, alle 10 Projektionen surjektiv, P2=793
+  p=5: Kanten=793, Involutionsmatching=68, Maximum-Matching=98, |T|/2=98
+p=8 n=7: Spalten injektiv, Flaechen 1..3 Punkte (blockierend: True, <=3: True)
+  |T|=342393 Formel=342393 gleich=True
+  x_inf=*: 42799 <= 3Q/p: True; ohne geeignete Achse: 39990 <= (p-2)^(p-2): True
+  Involutionspaare=129802 (Bereich gerade: True); (1) erfuellt: True
+  pc/Q=2.449005  M_inv/(pc)=0.202186  (1)/(2pc)=0.153765
+  Involution an 1551 Stichprobenwoertern: in T, Abstand 2, involutiv
+  voll: 342393 Woerter, Abstand>=2, alle 28 Projektionen surjektiv, P2=2396787
+p=9 n=8: Spalten injektiv, Flaechen 1..3 Punkte (blockierend: True, <=3: True)
+  |T|=6053446 Formel=6053446 gleich=True
+  x_inf=*: 672605 <= 3Q/p: True; ohne geeignete Achse: 720601 <= (p-2)^(p-2): True
+  Involutionspaare=2330120 (Bereich gerade: True); (1) erfuellt: True
+  pc/Q=2.390626  M_inv/(pc)=0.203783  (1)/(2pc)=0.158977
+  Involution an 1558 Stichprobenwoertern: in T, Abstand 2, involutiv
+p=17 n=16: Spalten injektiv, Flaechen 1..3 Punkte (blockierend: True, <=3: True)
+  |T|=3231407272993502986 Formel=3231407272993502986 gleich=True
+  x_inf=*: 190082780764323705 <= 3Q/p: True; ohne geeignete Achse: 410525522232055665 <= (p-2)^(p-2): True
+  Involutionspaare=1315399484998561808 (Bereich gerade: True); (1) erfuellt: True
+  pc/Q=2.191406  M_inv/(pc)=0.209701  (1)/(2pc)=0.182406
+  Involution an 1648 Stichprobenwoertern: in T, Abstand 2, involutiv
+p=32 n=31: Spalten injektiv, Flaechen 1..3 Punkte (blockierend: True, <=3: True)
+  |T|=1520813358304789717173449357665226867487963105 Formel=1520813358304789717173449357665226867487963105 gleich=True
+  x_inf=*: 47525417447024678661670292427038339608998847 <= 3Q/p: True; ohne geeignete Achse: 199249482672240967741935483870967741935483870 <= (p-2)^(p-2): True
+  Involutionspaare=637019229092762035384921790683610392971740194 (Bereich gerade: True); (1) erfuellt: True
+  pc/Q=2.097814  M_inv/(pc)=0.212758  (1)/(2pc)=0.197240
+  Involution an 1675 Stichprobenwoertern: in T, Abstand 2, involutiv
+== G2 Rechtecktest ==
+p=5, gewoehnlicher Graph, Kanal a, Summe ueber Restwert (von 3125): min=1260 max=1260
+p=5, Ausgaben (3,inf), Eingaben (0,1), Codierung F4=Bits mod x^2+x+1: Werte [1260]
+p=17: R_p=0.261491  Schranke gew. Graph=0.413788
+p=17: max. Abweichstellen mit genau einem Ausgabestern je gew. Zeile = 2 (<=2), Doppelsternstellen = 1 (<=1)
+p=17: min Fehler gew. Graph = 0.678871 >= 0.413788: True
+p=17: min Fehler abweichende Graphen = 0.700183 >= R_p: True
+p=17: rho_rect <= 4 rho_2 und rho_2 >= R_p/4 an 4 Faellen: True; min rho_2/rho_rect = 1.1364
+== G3 Satz E ==
+H(5,3): Matrixidentitaet True, min Eigenwert M0 = -1.89e-14 (>= -1e-9: True)
+Eigenwertluecke (-2,q-2) leer und Konstanteneigenwert q^3(q+1), q=3..60: True
+q=3: |S|=57 d=30 P2=402 Matching(gierig)=28
+  (1a) 4P2 >= |S|(q(q+1)|S|/B-(q^2-q+2)): True; P2 >= (q-1)B/2: True; (1b): True; 2P2 <= q C(q+2,2) d: True
+  Pr(Y_e=lam) = c_(e,lam)/d exakt fuer alle e in der Projektion: True
+  Subadditivitaet (feste Paarung): Y True (D=0.4492), Matchingenden True (D=2.1609), Kantenanfaenge True (D=1.6030)
+  erhaltene Abstand-2-Kanten = P2(Schicht) fuer alle (e,lam): True
+  mittlerer Matchingverlust 7/10 = 1 - C(q,2)/C(q+2,2) = 7/10: True
+q=4: |S|=691 d=435 P2=11400 Matching(gierig)=345
+  (1a) 4P2 >= |S|(q(q+1)|S|/B-(q^2-q+2)): True; P2 >= (q-1)B/2: True; (1b): True; 2P2 <= q C(q+2,2) d: True
+  Pr(Y_e=lam) = c_(e,lam)/d exakt fuer alle e in der Projektion: True
+  Subadditivitaet (feste Paarung): Y True (D=0.4678), Matchingenden True (D=2.4742), Kantenanfaenge True (D=1.8819)
+  erhaltene Abstand-2-Kanten = P2(Schicht) fuer alle (e,lam): True
+  mittlerer Matchingverlust 3/5 = 1 - C(q,2)/C(q+2,2) = 3/5: True
+== G4 Satz G, Satz U ==
+Konstanten Satz G (q>=1000, D<=q/10): True; Summe/q^4 <= 0.01110; 1.5*0.84 = 1.26 > 1.25
+Fermat p=5: alle Zweiersummen = G, Kollisionsidentitaet: True; D = q^2-|G| = 9 = 2q-1; c >= DQ/q^2: True
+Fermat p=17: alle Zweiersummen = G, Kollisionsidentitaet: True; D = q^2-|G| = 33 = 2q-1; c >= DQ/q^2: True
+Satz U, Fermat p=5 (5 Achsen): C(u,2)<=D und (2): True; max t_ij = 3; mittleres D = 9.0
+Satz U, Fermat p=17 (8 Achsen): C(u,2)<=D und (2): True; max t_ij = 3; mittleres D = 33.0
+Satz U an 40 Zufalls- und Strukturmodellen (q = 6, 7, 9, 11): C(u,2)<=D und (2): True
+p=17: c_T / (8 Q/p^2) ~ 4.7 (neues Fenster: <= 1)
+p=257: c_T / (8 Q/p^2) ~ 64.6 (neues Fenster: <= 1)
+p=65537: c_T / (8 Q/p^2) ~ 16384.6 (neues Fenster: <= 1)
+== G5 Reichweite ==
+p | pc/Q | M/(pc) >= | R_p
+17 | 2.191406 | 0.152995 | 0.261491
+257 | 2.011734 | 0.211740 | 0.489716
+65537 | 2.000045 | 0.216148 | 0.499961
+Grenzwert (1-e^-2)/4 = 0.216166
+C=3: theta < 1/(2C) = 0.1667; Beispiel theta < 5/(16C) = 0.1042; Fermat-Schicht verletzt (St*) bei p=65537: True
+C=4: theta < 1/(2C) = 0.1250; Beispiel theta < 5/(16C) = 0.0781; Fermat-Schicht verletzt (St*) bei p=65537: True
+C=8: theta < 1/(2C) = 0.0625; Beispiel theta < 5/(16C) = 0.0391; Fermat-Schicht verletzt (St*) bei p=65537: True
+Primzahlpotenz-Alphabete (Hauptterme): p | pc/Q | M/(pc) >=
+9 (n=8) | 2.390625 | 0.103422
+2^3 (n Mersenne) | 2.448980 | 0.091267
+2^5 (n Mersenne) | 2.097815 | 0.181616
+2^7 (n Mersenne) | 2.023684 | 0.207316
+2^13 (n Mersenne) | 2.000366 | 0.216027
+2^17 (n Mersenne) | 2.000023 | 0.216157
+2^19 (n Mersenne) | 2.000006 | 0.216164
+2^31 (n Mersenne) | 2.000000 | 0.216166
+2^61 (n Mersenne) | 2.000000 | 0.216166
+2^89 (n Mersenne) | 2.000000 | 0.216166
+2^107 (n Mersenne) | 2.000000 | 0.216166
+2^127 (n Mersenne) | 2.000000 | 0.216166

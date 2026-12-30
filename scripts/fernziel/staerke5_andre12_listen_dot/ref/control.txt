@@ -1,0 +1,9 @@
+ASTRA six domains 4 2 6 6 6 5 planes 4,4
+ASTRA six pure anchor_pairs=7 anchor_geom=6 param0=705894 linear=0 anchor_split=39355 split=0 pac=0 dfs=0 found=0 empty_linear=6 empty_split=0 empty_pac=0
+ASTRA six full geometry=5 linear=0
+LIST_FOUND b=14 n=48 4:5 6:3 9:31 12:10 14:30 21:17 22:28 27:36 28:38 29:21 34:15 35:23 44:24 47:45 0:6 2:1 5:2 7:32 8:35 10:44 11:11 13:47 15:42 16:33 17:19 18:27 19:22 20:16 23:18 24:41 25:43 26:48 30:39 31:20 32:8 33:13 36:7 37:26 38:40 39:34 40:29 41:37 42:25 43:14 45:9 46:46 48:12 49:0
+REGULAR anchor_pairs=1 anchor_geom=1 param0=117649 linear=49 anchor_split=6550 split=1 pac=1 dfs=33 found=1 empty_linear=0 empty_split=0 empty_pac=0
+MATCH 500 raw checks OK
+REGULAR_EARLY b=11 look_attempts=208 look_pass=1 deleted=382
+REGULAR_EARLY b=12 look_attempts=49 look_pass=1 deleted=217
+REGULAR_EARLY b=13 look_attempts=12 look_pass=1 deleted=113
