@@ -1,0 +1,87 @@
+SEC1 p=5 eta=2 nonconcentric_disjoint_from_(0,1)_(0,2)=0 first=[]
+SEC1 p=7 eta=3 nonconcentric_disjoint_from_(0,1)_(0,2)=16 first=[(3, 6)]
+SEC1 p=7 example points c1=[1, 6, 9, 12, 21, 28, 44, 47] c2=[3, 4, 14, 22, 27, 29, 34, 35] c3=[7, 13, 15, 19, 36, 40, 42, 48]
+SEC1 p=7 literal spread verified: 50 components, 2400 nonzero vectors, 26 in R0, op1/op2 in R1, op3 disjoint from R0 and R1 => no 2-carrier cover
+SEC2 p=5 norm_sets_up_to_2_covered=11 reps=4
+SEC2 p=5 U=[] third_bound=6
+SEC2 p=5 U=[1] diag_max=8 s3plus_bound=8
+SEC2 p=5 U=[1, 2] diag_max=6 s3plus_bound=8
+SEC2 p=5 U=[1, 4] diag_max=10 s3plus_bound=10
+SEC2 p=7 norm_sets_up_to_3_covered=42 reps=9
+SEC2 p=7 U=[] third_bound=8
+SEC2 p=7 U=[1] diag_max=10 s3plus_bound=10
+SEC2 p=7 U=[1, 3] diag_max=8 s3plus_bound=10
+SEC2 p=7 U=[1, 2] diag_max=12 s3plus_bound=12
+SEC2 p=7 U=[1, 6] diag_max=8 s3plus_bound=10
+SEC2 p=7 U=[1, 2, 3] diag_max=10 s3plus_bound=10
+SEC2 p=7 U=[1, 2, 4] diag_max=14 s3plus_bound=14
+SEC2 p=7 U=[1, 2, 5] diag_max=10 s3plus_bound=10
+SEC2 p=7 U=[1, 2, 6] diag_max=10 s3plus_bound=10
+SEC3 p7_target11_witness literal_spaces=14 literal_DD_triples=364
+SEC3 p7_target11_witness fields G_idx=8 F_idx=7 coset_size=384
+SEC3 p5_target8_a literal_spaces=11 literal_DD_triples=165
+SEC3 p5_target8_b literal_spaces=11 literal_DD_triples=165
+SEC3 regular_control p=5 spaces=25 literal_DD_triples=2300
+SEC3 regular_control p=7 spaces=49 literal_DD_triples=18424
+SEC4 B20 OK: D2 kills 20..23, W0 kills 24 (<=21), R+ kills 25..48 (<=24)
+SEC4 Bklein OK: b=16..19 (general), b=14..19 (no Dickson)
+SEC4 pure_halving OK: b>=16 general, b>=12 no Dickson, b=15 => t<=3 => >=12 Dickson
+SEC5 MIX s=32 B=16 t_range=[8,17] min_excess_over_14t=1
+SEC5 MIX s=33 B=0 t_range=[9,17] min_excess_over_14t=17
+SEC5 MIX s=34 B=-17 (<0, forced low-low edge)
+SEC5 MIX31 s=31 exhaustive check OK: 0 surviving configs (E(16,15)=30, E(17,16)=24, 54>47)
+SEC5 Hall/regular star and shared-axis OK
+SEC5 Paley p=5 common_neighbour_hist=[(5, 300)]
+SEC5 Paley p=7 common_neighbour_hist=[(11, 1176)]
+helium_checks OK
+S3+ p 5 U max 6
+S3+ p 5 U 1 max 8
+S3+ p 5 U 1 2 max 8
+S3+ p 5 U 1 4 max 10
+S3+ p 7 U max 8
+S3+ p 7 U 1 max 10
+S3+ p 7 U 1 3 max 10
+S3+ p 7 U 1 2 max 12
+S3+ p 7 U 1 6 max 10
+S3+ p 7 U 1 2 3 max 10
+S3+ p 7 U 1 2 4 max 14
+S3+ p 7 U 1 2 5 max 10
+S3+ p 7 U 1 2 6 max 10
+P5_T9 type charts 1 new_classes 0 total_classes 0
+P5_T9 type 1 charts 112 new_classes 33 total_classes 33
+P5_T9 type 1 2 charts 80 new_classes 164 total_classes 197
+P5_T9 type 1 4 charts 54 new_classes 55 total_classes 252
+P5_T9 DD p 5 target 9 classes 252 survivors 0 nodes 8301
+P5_T8 type charts 1 new_classes 0 total_classes 0
+P5_T8 type 1 charts 112 new_classes 53 total_classes 53
+P5_T8 type 1 2 charts 80 new_classes 334 total_classes 387
+P5_T8 type 1 4 charts 54 new_classes 166 total_classes 553
+P5_T8 SURVIVOR 16 H 2 cap 8 slopes 8 (32,367,58) (126,574,574) (343,241,394) (378,206,287) (252,287,206) (158,161,127) (123,196,111) (91,584,97)
+P5_T8 SURVIVOR 76 H 2 cap 11 slopes 11 (32,367,58) (126,574,574) (343,241,394) (378,206,287) (252,287,206) (158,161,127) (123,196,111) (91,584,97)
+P5_T8 SURVIVOR 380 H 2 cap 11 slopes 11 (32,35,132) (563,504,622) (311,539,593) (496,126,469) (469,332,406) (370,196,399) (217,378,311) (158,448,187)
+P5_T8 DD p 5 target 8 classes 553 survivors 3 nodes 38641
+P7_WIT11_EMBEDDED_IN_123 OK axes 1 10 fields 15 15 mid 65 coset_slopes 16
+P7_NORM1_T12 type 1 2 3 charts 203 new_classes 2379 total_classes 2379
+P7_NORM1_T12 type 1 2 4 charts 104 new_classes 821 total_classes 3200
+P7_NORM1_T12 type 1 2 5 charts 350 new_classes 4687 total_classes 7887
+P7_NORM1_T12 type 1 2 6 charts 350 new_classes 0 total_classes 7887
+P7_NORM1_T12 type charts 1 new_classes 0 total_classes 7887
+P7_NORM1_T12 type 1 charts 313 new_classes 192 total_classes 8079
+P7_NORM1_T12 type 1 3 charts 350 new_classes 4251 total_classes 12330
+P7_NORM1_T12 type 1 2 charts 350 new_classes 3894 total_classes 16224
+P7_NORM1_T12 type 1 6 charts 202 new_classes 2178 total_classes 18402
+P7_RAW_T12 type 1 2 3 charts 245 new_classes 2379 total_classes 2379
+P7_RAW_T12 type 1 2 4 charts 146 new_classes 821 total_classes 3200
+P7_RAW_T12 type 1 2 5 charts 392 new_classes 4687 total_classes 7887
+P7_RAW_T12 type 1 2 6 charts 392 new_classes 0 total_classes 7887
+P7_RAW_T12 type charts 1 new_classes 0 total_classes 7887
+P7_RAW_T12 type 1 charts 323 new_classes 192 total_classes 8079
+P7_RAW_T12 type 1 3 charts 392 new_classes 4251 total_classes 12330
+P7_RAW_T12 type 1 2 charts 392 new_classes 3894 total_classes 16224
+P7_RAW_T12 type 1 6 charts 244 new_classes 2178 total_classes 18402
+P7_3CL_T12 type 1 2 3 charts 203 new_classes 2379 total_classes 2379
+P7_3CL_T12 type 1 2 4 charts 104 new_classes 821 total_classes 3200
+P7_3CL_T12 type 1 2 5 charts 350 new_classes 4687 total_classes 7887
+P7_3CL_T12 type 1 2 6 charts 350 new_classes 0 total_classes 7887
+P7_3CL_T12 DD p 7 target 12 classes 7887 survivors 0 nodes 58673315
+all helium checks OK
