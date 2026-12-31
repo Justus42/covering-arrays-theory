@@ -1,0 +1,8 @@
+b15 matching 12 high max 1 low alt min 11
+b15 matching 13 high max 1 low alt min 12
+b15 matching 14 high max 0 low alt min 14
+b15 matching 15 high max 0 low alt min 15
+block 16 minimum matched low alternates 14
+block 17 minimum matched low alternates 13
+block 18 minimum matched low alternates 14
+block 19 minimum matched low alternates 14

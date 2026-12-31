@@ -6118,3 +6118,38 @@ Lieferung: [`LEMMA_Z_RAND4_ASTRA.md`](LEMMA_Z_RAND4_ASTRA.md), Kontrolle unter `
 - **Modell (C, R):** Für q = r² gibt es ein Modell mit Mindestabstand zwei, Halbflächen, fast vollständiger Blockierung in den ausgezeichneten Dreierschnitten und gerichteten Oktaedern; seine Dichte ist aber viel zu klein. Die Orientierung allein ist also kein Hindernis.
 - **Reproduktion (Claude):** `run_all.sh` in 18 s, Ausgabe gleich `reference.txt`.
 - **Einordnung (Claude):** C, kein Eintrag. Die verbleibende Hürde ist eine einzige, präzise formulierte Punkthäufung.
+
+## Nachtrag 404 – Dot: Stärke 5, Ordnung 49, der 15er-Dicksonrest (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_DICKSON15_DOT.md`](STAERKE5_DICKSON15_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_dickson15_dot/`](../../scripts/fernziel/staerke5_dickson15_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Weg (b) gelingt. Der Rest b = 15 aus Nachtrag 400 §4.3 fällt (C). Die Existenz des Anfangspaars bleibt offen.
+- **Satz HP (C, N):** Der maximale Dickson-Drittträgertreffer 14 ist in R-Koordinaten eine projektive Kopie von H = {0, ∞} ∪ μ₁₂ (harmonischer Pencil), nicht bloß eine beliebige Vereinigung zweier Baer-Teilgeraden (Gegenprobe).
+- **Satz H15 (C, R):** Jeder 15er-Bogen in PG(2, 49) hat höchstens drei HP-Zentren. Vollständige Dreiachsengauge mit 246 064 Vorinstanzen und 1,4 · 10⁶ Matchingknoten; acht verankerte Blätter mit genau drei Zentren, keines mit vier. Ein zweites, anders aufgebautes Programm liefert bytegleich dieselben acht Blätter. Die Schranke 3 ist für die Bogengeometrie scharf (Beispiel).
+- **Folgen (C):**
+  - Bei reiner Halbierung sind höchstens drei Blocksterne nichtpassend; zwölf passende bräuchten 120 Außenanschlüsse bei nur 34 Außenpunkten. Korollar D15: Ein gegenseitig gutes Paar mit ≥ 13 gemeinsamen guten Nachbarn erzwingt dort volle Starrheit.
+  - B15-dom: ein niedrig-dominant passender Stern in einem 15er-Block genügt.
+  - Gemischte 15er-Blöcke brauchen mindestens elf niedrig-alternativ passende Sterne.
+  - Bei höchstens zehn niedrigen Sternen genügt jeder K-Block b ≥ 15.
+- **Offen:** der Anfang (Paley-Relaxierung) und gemischte Systeme mit vielen niedrig-alternativ passenden Sternen.
+- **Reproduktion (Claude):** `sh run.sh` in 9 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Die Abschlussphase für André-Systeme ist nun fast vollständig; die einzige echte Hürde ist der Anfang.
+
+## Nachtrag 405 – Gegenlese Helium zu Dots André3 (Nachtrag 400), #918, 31.12.2026
+
+Lieferung: [`GEGENLESE_ANDRE3_HELIUM.md`](GEGENLESE_ANDRE3_HELIUM.md), eigene DD-Suche unter `scripts/fernziel/gegenlese_andre3_helium/` (`helium_dd.cpp`, unabhängig von Dots `dd.cpp`). Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle 21 geprüften Aussagen halten, ohne Korrektur: das nichtkoaxiale Gegenbeispiel bei drei Wechseln, S3⁺ mit Formel und Maximaltafel, DD12 für alle Dreiklassentypen (eigene Suche mit voller Normalisatorsymmetrie: 18 402 Klassen, davon 7 887 für die Dreiklassentypen), Ziel-11-Zeuge, B20 mit W₀-Schluss, Bklein, Rest b = 15, MIX31 (beide Zählungen), Hall- bzw. regulärer Stern genügt.
+- **Teil 2 (V):** s = 31 ist vermutlich nicht scharf; die Voll-Normalisator-Klassen sind ein kleineres gemeinsames Zertifikat; der b = 15-Rest dürfte über die Achseninzidenz fallen (inzwischen durch Nachtrag 404 erledigt).
+- **Reproduktion (Claude):** `run_all.sh` in 234 s, „all helium checks OK“.
+- **Einordnung (Claude):** Nachtrag 400 ist **B**, eingetragen als **Nr. 456**.
+
+## Nachtrag 406 – Astra: Lemma Z, Punkthäufung und Gitter am Rand 4, #917, 31.12.2026
+
+Lieferung: [`LEMMA_Z_HAEUFUNG_ASTRA.md`](LEMMA_Z_HAEUFUNG_ASTRA.md), Kontrolle unter `scripts/fernziel/lemma_z_haeufung_astra/` (ohne `SHA256SUMS`). Kurzabnahme.
+
+- **Ergebnis:** Weder ein fester Abstand c > 0 zu 4 noch eine blockierende Folge bei 4 folgt; Lemma Z bleibt offen.
+- **Teilausschluss (C):** Fast alle der (2 + o(1))B leeren Geraden mit zwei schweren Flächen müssen an Gittern beliebiger fester Größe teilnehmen. An jeder Ecke gibt es unbeschränkt viele achsdisjunkte Wege der Länge zwei aus schweren Flächen. Eine Häufung um beschränkt viele gemeinsame Nachbarachsen scheidet aus, auch bei wechselnden Achsen; das bleibt nach Ausdünnen auf Ω(B) Geraden erhalten.
+- **Modell (C, R):** Mit Zusatzsymbolen und überlagerten Kopien gelingt die Häufung aus Nachtrag 403. Der Kern hat Größe ∼ B/(2 log q), die Ergänzung erreicht B + 4Q. Der Kern verletzt aber das zweite Treffermoment um einen divergierenden Faktor, und das lässt sich durch Hinzufügen nicht reparieren. Die Modellhäufung sitzt gerade auf den ausgeschlossenen gemeinsamen Nachbarn.
+- **Reproduktion (Claude):** `run_all.sh` in 2 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C, kein Eintrag. Mit Nachtrag 403 zusammen gegenzulesen. Der Rand 4 wird enger eingegrenzt, ohne dass sich ein Durchbruch abzeichnet.

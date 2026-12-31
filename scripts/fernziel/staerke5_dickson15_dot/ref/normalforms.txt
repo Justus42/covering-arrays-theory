@@ -1,0 +1,4 @@
+literal Dickson/third-carrier intersections [(2, 64), (14, 64)] all 14-hit sets harmonic
+nonharmonic two-subline union rejected [0, 1, 2, 3, 4, 5, 6, 8, 16, 24, 32, 40, 48, 49]
+harmonic sets by explicit field arithmetic 4900
+all normalized leaves 8 literal DD triples 3640 extreme counts [(3, 8)] axes avoid the other extreme centres
