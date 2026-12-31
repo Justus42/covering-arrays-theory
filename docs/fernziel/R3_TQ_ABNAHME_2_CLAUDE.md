@@ -6013,3 +6013,56 @@ Lieferung: [`MDS_OBERE_KANTE_P11_SCHNITT_OPUS.md`](MDS_OBERE_KANTE_P11_SCHNITT_O
   - Abschnitt 3 (Python-Nachprüfung der Ketten) wurde hier vom Kernel aus Speichermangel abgebrochen (Maschine mit 7 GB).
   - Der Rest (W-Rangtest, Knuth-Schätzungen) wurde nicht wiederholt.
 - **Einordnung (Claude):** C, kein Eintrag; Fremdgegenlese ausstehend. Die obere Kante p = 11 steht damit an einer methodischen Grenze: Weiter nur mit einer nach unten wirkenden Bedingung, nicht mit mehr Rechenzeit.
+
+## Nachtrag 396 – Dot: Stärke 5, Ordnung 49, kompatibles Paar erzwungen (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_KOMPATIBLES_PAAR_DOT.md`](STAERKE5_KOMPATIBLES_PAAR_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_kompatibles_paar_dot/`](../../scripts/fernziel/staerke5_kompatibles_paar_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis (C):** Bei Ordnung 49 und höchstens zwei Regulus-Ersetzungen je Stern ist **jede gegenseitig dominante gute Kante kompatibel** (Satz KP49). Mit Korollar 49′ (Nachtrag 394) folgt vollständige lokale Starrheit: Unter dieser Familienannahme ist jede Sternspreizung regulär.
+- **Satz MP (C):** Bei einem inkompatiblen Ankerpaar liegen die Steigungen aller übrigen gemeinsamen guten Nachbarn in der Karte eines gemeinsamen Nachbarn in einer nichtdegenerierten Doppelnebenklasse F*MG*, der affinen Punktmenge einer Segre-Quadrik mit (p−1)(p+1)² Elementen statt p² − 1.
+- **Lemma L (C):** Vollständige Reduktion der dritten Sternspreizung auf Normklassenmengen U (bei p = 7: ∅, {1}, {1,3}, {1,2}, {1,6}), geordnete Markierungen, alle Körperpaare und Doppelnebenklassen.
+- **Satz DD14 (C, R):** In den 6 756 Bahnen nach Kapazität und Symmetrie gibt es keine 14 zusätzlichen gemeinsamen Nachbarn mit allen DD-Dreiern; 9,4 · 10⁶ Knoten, 0 Überlebende. Verschärfung DD13 (13 178 Bahnen, 0 Überlebende). Gemeinsame Nachbarn eines Paars sind mindestens 15, also Widerspruch bei Inkompatibilität.
+- **Kontrollen:** Gleiche Bahnmengen ohne Markierungsreduktion (`audit.cpp`, Mengenvergleich). Unabhängiger Python-Suchtest mit literalem 6×6-Rang. p = 5: Ziel 9 fällt, Ziel 8 hat drei echte Überlebende. Die Zahlengrenze ist also wesentlich.
+- **Eingänge:** Satz S (Nachtrag 391) und Korollar 49′ (Nachtrag 394), beide inzwischen gegengelesen (Nachtrag 397).
+- **Reproduktion (Claude):** `sh run.sh` in 125 s, alle Referenzen gleich, „all checks OK“.
+- **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Hält die Gegenlese, ist Ordnung 49 unter der Annahme „höchstens zwei Regulus-Ersetzungen je Stern“ vollständig erledigt. Das ist kein unbedingter Ausschluss der Ordnung 49: Sternspreizungen mit mehr Ersetzungen und Fastkörper-Typen bleiben außen vor.
+
+## Nachtrag 397 – Gegenlese Helium zu Dots Ordnung-49-Strang (Nachträge 391, 394), #910, 31.12.2026
+
+Lieferung: [`GEGENLESE_ORDNUNG49_HELIUM.md`](GEGENLESE_ORDNUNG49_HELIUM.md), unabhängiger Prüfer unter `scripts/fernziel/gegenlese_ordnung49_helium/`. Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle 15 geprüften Aussagen halten, ohne Korrektur.
+  - Aus Nachtrag 391: Kompatibilität und Faserprodukt, D1, D2, R⁺, D3 mit Schwellentafel, Satz S, Korollar 49.
+  - Aus Nachtrag 394: KQ, AB, die Restzählung b = 17–19 und Korollar 49′.
+- **Teil 2 (V):**
+  - Die Hürde ist die Erzwingung eines kompatiblen Paars; inzwischen von Dot angegriffen (Nachtrag 396).
+  - AB lässt sich vermutlich auf mehr Ersetzungen übertragen.
+  - Ob D1 die Grenze 2p − 4 erreicht, ist offen.
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, „independent checks reproduced byte-identically“.
+- **Einordnung (Claude):** Nachträge 391 und 394 sind **B**, eingetragen als **Nr. 453**.
+
+## Nachtrag 398 – Astra: Lemma Z global, Konzentration oder Oktaeder bei Faktor 4, #909, 31.12.2026
+
+Lieferung: [`LEMMA_Z_GLOBAL_ASTRA.md`](LEMMA_Z_GLOBAL_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_global_astra/` (ohne `SHA256SUMS`, mit `arrays.sha256`). Kurzabnahme.
+
+- **Ergebnis:** Lemma Z bleibt offen. Es gibt weder ein globales Gegenbeispiel noch einen Beweis für beliebiges festes C.
+- **Satz G (C):** Längs Folgen mit |S| = B + (4 + o(1))Q ist fast jede Achse an einem typischen Punkt Quelle in genau einem regulären Dreierschnitt. Dann gilt eine Dichotomie: Entweder konzentriert sich ein Anteil der regulären Flächenpaare auf o(B) Geraden, oder es folgt eine sehr starre Struktur:
+  - Viererkreise an fast jedem Punkt mit zwei Kugeltreffern;
+  - (1 + o(1))qB solche Punkte;
+  - Zerfall des Hypergraphen regulärer Achsentripel in disjunkte Oktaeder mit gerichteten Viererkreisen.
+  Das Dreiecks-Entfernungslemma verhindert, dass wenige volle Dreierschnitte die Kopplung umgehen.
+- **Grenze:** Der L_4-Zeuge aus Nr. 314 passt nicht (sein Typ trägt 3/4 statt 1/2 des Dreierschnittgesetzes). Bei allgemeinem C bleibt nur eine Überdeckungsbedingung.
+- **Kleine Beispiele (R):** Bei q = 4, 5, 7 sind die kleinsten gefundenen d/Q = 11/2, 9, 19; keine Optimalitätsbehauptung.
+- **Reproduktion (Claude):** `run_all.sh` in 19 s, „OK: reference.txt“.
+- **Einordnung (Claude):** C, kein Eintrag. Der Rand 4 ist jetzt ein konkretes Realisierungsproblem (Oktaeder-Struktur), kein vages Hindernis mehr.
+
+## Nachtrag 399 – Astra: Lemma Z, gewichtete Projektionen und Produktkonstruktionen, #911, 31.12.2026
+
+Lieferung: [`LEMMA_Z_SPEKTRUM_ASTRA.md`](LEMMA_Z_SPEKTRUM_ASTRA.md) und [`LEMMA_Z_PROJEKTION_ASTRA.md`](LEMMA_Z_PROJEKTION_ASTRA.md), Kontrollen unter `scripts/fernziel/lemma_z_spektrum_astra/` (ohne `SHA256SUMS`). Kurzabnahme.
+
+- **Ergebnis:** Lemma Z bleibt offen.
+- **Teilsatz (C):** Für Produktkonstruktionen (P) über F_r × [s], q = rs, mit einer Rang-3-Prüfung in der ersten Komponente und beliebigen Mengen W_v je vollständigem Wort v gilt d/Q = Ω(q^{1/3}), bei r = s = √q sogar Ω(√q). Diese ganze Klasse erfüllt Lemma Z also.
+- **Satz A (C):** Allgemein, ohne (P) und auch bei primem q: Er begrenzt, wie viel der Kugelzählung auf dicht besetzten Klassen in Teilwürfeln liegen kann. Ein Fensterarray muss sich von jeder Menge (P) in mindestens (1 − o(1))B/q Wörtern unterscheiden.
+- **Fortsetzung (C):** Gemeinsame Klassen kosten in den Projektionen einen Faktor der Größenordnung q. Am Rand d/Q → 4 erfassen t Klassen je Projektion scharf (1 + o(1))·min(2t/q, 1) der Kugelzählung. Satz C: Auch die beste dritte Achse je Achsenpaar erfasst nur o(D). Daraus folgt ein Ausschluss lokaler Verschiebungen.
+- **Reproduktion (Claude):** `run_all.sh` in 8 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C, kein Eintrag. Schließt eine natürliche Familie möglicher Gegenbeispiele aus; zusammen mit Nachtrag 398 bei der nächsten Gegenlese bündeln.
