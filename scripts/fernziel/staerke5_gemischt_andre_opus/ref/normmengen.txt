@@ -1,0 +1,4 @@
+subspaces 2850 K-lines 50 T-invariant non-K 48 non-K with circle K-points 48 per norm [8, 8, 8, 8, 8, 8]
+Andre spreads checked (|U|=2,3): 35 all partition 2400 vectors
+lifted non-K-linear L_u checked: 400 projected K-points = circle of the D-norm
+normmengen OK
