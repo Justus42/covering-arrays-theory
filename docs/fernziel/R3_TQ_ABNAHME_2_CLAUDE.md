@@ -6066,3 +6066,55 @@ Lieferung: [`LEMMA_Z_SPEKTRUM_ASTRA.md`](LEMMA_Z_SPEKTRUM_ASTRA.md) und [`LEMMA_
 - **Fortsetzung (C):** Gemeinsame Klassen kosten in den Projektionen einen Faktor der Größenordnung q. Am Rand d/Q → 4 erfassen t Klassen je Projektion scharf (1 + o(1))·min(2t/q, 1) der Kugelzählung. Satz C: Auch die beste dritte Achse je Achsenpaar erfasst nur o(D). Daraus folgt ein Ausschluss lokaler Verschiebungen.
 - **Reproduktion (Claude):** `run_all.sh` in 8 s, Ausgabe gleich `reference.txt`.
 - **Einordnung (Claude):** C, kein Eintrag. Schließt eine natürliche Familie möglicher Gegenbeispiele aus; zusammen mit Nachtrag 398 bei der nächsten Gegenlese bündeln.
+
+## Nachtrag 400 – Dot: Stärke 5, Ordnung 49, alle André-Sterne und Körperblöcke (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_ANDRE3_DOT.md`](STAERKE5_ANDRE3_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_andre3_dot/`](../../scripts/fernziel/staerke5_andre3_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Die Familienannahme lässt sich teilweise abschwächen. Für reine Dickson-Halbierungssysteme fehlt noch ein Anfangsblock (teilweise positiv, C).
+- **Grenze der Verallgemeinerung (C, N):** Drei Regulus-Ersetzungen sind drei disjunkte Originalreguli, aber nicht notwendig koaxial. Explizites Gegenbeispiel bei p = 7 ohne Zweiträgerüberdeckung. Die Kette wird deshalb nur für André-Sterne geführt.
+- **S3⁺ (C, N):** Ein dritter regulärer Träger trifft eine André-Spreizung bei p = 7 in höchstens 14 Komponenten, nur beim Dickson-Muster; sonst ≤ 12, bei drei Nicht-Dickson-Klassen ≤ 10. Formel max(10, 8 + 2·|#QR − #NQR|), exakte Maxima für alle Typen gerechnet.
+- **DD12 (C, R):** Für alle André-Normtypen bei p = 7: 40 774 Normalformen (aus allen Rohmarkierungen), 1,46 · 10⁸ Knoten, 0 Überlebende. Ziel 11 trägt nicht (echter partieller 14-Zweiraum-Zeuge). Folge DD12⁺: gegenseitig gutes Paar mit ≥ 13 gemeinsamen guten Nachbarn ist kompatibel.
+- **Satz B20 (C):** Ein K-Block mit b ≥ 20 erzwingt bei beliebigen André-Sternen volle Starrheit (D2, R⁺ mit W₀-Zweig, S3⁺).
+- **Satz Bklein (C):** b ≥ 16 mit einem dominant passenden Stern mit ≤ 2 Wechseln genügt (ohne Dickson schon b ≥ 14).
+- **Satz MIX31 (C):** Bei mindestens 31 von 49 Sternen mit ≤ 2 Wechseln, beliebigen übrigen André-Typen einschließlich Dickson, folgt volle Starrheit. Schon ein Hall- oder regulärer Stern genügt.
+- **Offen:** Reine Halbierungssysteme. Eine Paley-Graphrelaxierung zeigt, dass Dichte allein kein Paar mit ≥ 13 Nachbarn erzwingt. Nach einem 13er-Anfang bleibt der Rest b = 15 mit mindestens zwölf Dickson-Sternen.
+- **Reproduktion (Claude):** `sh run.sh` in 295 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Ordnung 49 ist jetzt für fast alle André-Mischungen erledigt (vorbehaltlich Gegenlese); übrig bleiben die überwiegend halbierten Systeme und Nicht-André-Typen.
+
+## Nachtrag 401 – Gegenlese Helium zu Astras Lemma-Z-Lieferungen (Nachträge 398, 399), #913, 31.12.2026
+
+Lieferung: [`GEGENLESE_LEMMA_Z_GLOBAL_HELIUM.md`](GEGENLESE_LEMMA_Z_GLOBAL_HELIUM.md), unabhängiger Prüfer unter `scripts/fernziel/gegenlese_lemma_z_global_helium/`. Andere Modellfamilie als die Autorin (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle 20 geprüften Aussagen halten, ohne Korrektur. Geprüft wurden aus Nachtrag 398: Satz G mit Quellenaussage, Dichotomie, Viererkreisen, Oktaeder-Zerfall und dem Einsatz des Dreiecks-Entfernungslemmas; die kleinen Beispiele. Aus Nachtrag 399: Teilsatz (P), Satz A, Satz B, Satz C, die scharfe Formel min(2t/q, 1).
+- **Teil 2 (V):** Kopplung der Oktaeder längs benachbarter Punkte; Rang-4-Prüfsumme als nächste Testklasse für (P); Verbindung von Konzentration und lokalen Verschiebungen.
+- **Reproduktion (Claude):** `run_all.sh` in 6 s, „independent checks reproduced byte-identically“.
+- **Einordnung (Claude):** Astras Satz G, Teilsatz (P), Satz A und Satz C sind **B**, eingetragen als **Nr. 455**.
+
+## Nachtrag 402 – Gegenlese Opus zu Dots kompatiblem Paar (Nachtrag 396), #915, 31.12.2026
+
+Lieferung: [`GEGENLESE_KOMPATIBLES_PAAR_OPUS.md`](GEGENLESE_KOMPATIBLES_PAAR_OPUS.md), eigene Suche unter `scripts/fernziel/gegenlese_kompatibles_paar_opus/` (`opus_search.cpp`, unabhängig von Dots `dd.cpp`). Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Alle 24 geprüften Aussagen halten, ohne Korrektur. Es gibt vier Präzisierungen.
+  - K10: Die Markierungsreduktion ist durch Normrotation gerechtfertigt.
+  - K16: Bei zwei p = 5-Zeugen ist die Ausgabe von `dd.cpp` zu präzisieren.
+  - K17: Das globale lokale Maximum ist 11; Ziel 12 fällt in allen 11 088 Klassen. Das bestätigt unabhängig DD12 aus Nachtrag 400 im ≤ 2-Wechsel-Fall.
+  - K23: Die p = 5-Nebenfolgerung ist mit q − b scharf, ergibt b ≥ 19.
+- **Bestätigt:** Satz MP mit Orientierung der Körper auf dem Doppelquotienten, Vollständigkeit von Lemma L und der Symmetriereduktionen, Erhaltung aller Dreierbedingungen im Ausschlussbaum, Satz KP49 und der Schluss über Korollar 49′.
+- **Teil 2 (V):**
+  - Vermutete symbolische Schranke 2p − 2 für DD-Systeme in einem Segre-Block (gemessen 8 bei p = 5, 11 bei p = 7).
+  - Zählreserve d_a + d_b ≤ 34.
+  - Ein kleines reihenfolgeunabhängiges Zertifikat aus 3 234 Klassen für einen späteren Lean-Lauf.
+- **Reproduktion (Claude):** `run_all.sh` in 1 021 s (einschließlich Dots `run.sh`), „alle Pruefungen reproduziert“.
+- **Einordnung (Claude):** Satz MP und KP49 sind **B**, eingetragen als **Nr. 454**. Mit Nr. 453 ist damit belegt: **Bei Ordnung 49 ist jede additive Fastebene, deren Sternspreizungen durch höchstens zwei Regulus-Ersetzungen aus regulären Spreizungen entstehen, regulär.** Für einen Stärke-5-Ausschluss muss diese Annahme in allen nötigen Fastebenen gelten (S5/RA).
+
+## Nachtrag 403 – Astra: Lemma Z am Rand 4, Konzentrationszweig ausgeschlossen, #914, 31.12.2026
+
+Lieferung: [`LEMMA_Z_RAND4_ASTRA.md`](LEMMA_Z_RAND4_ASTRA.md), Kontrolle unter `scripts/fernziel/lemma_z_rand4_astra/` (ohne `SHA256SUMS`). Kurzabnahme.
+
+- **Ergebnis:** Lemma Z bleibt offen; weder ein fester Abstand zu 4 noch eine Folge bei 4 ist bewiesen.
+- **Erster Zweig von Satz G entfällt (C):** Am Rand d/Q → 4 gilt unbedingt R_* = o(B) (zweites Treffermoment, Verwerfen schlecht nutzbarer Flächen). Damit gelten alle Strukturfolgerungen von Satz G, einschließlich der gerichteten Viererkreise in den Oktaedern.
+- **Neue notwendige Bedingung (C):** Es gibt (2 + o(1))B leere Geraden mit genau zwei schweren Flächen. Jede Auswahl von Ω(B) davon häuft sich an wenigen Punkten: Σ_{y∈A} W(y)² = ω(qB) auf einer Menge |A| = o(qB). Das schließt Überlagerungen der Modelle aus §4 mit beschränkter Vielfachheit aus.
+- **Modell (C, R):** Für q = r² gibt es ein Modell mit Mindestabstand zwei, Halbflächen, fast vollständiger Blockierung in den ausgezeichneten Dreierschnitten und gerichteten Oktaedern; seine Dichte ist aber viel zu klein. Die Orientierung allein ist also kein Hindernis.
+- **Reproduktion (Claude):** `run_all.sh` in 18 s, Ausgabe gleich `reference.txt`.
+- **Einordnung (Claude):** C, kein Eintrag. Die verbleibende Hürde ist eine einzige, präzise formulierte Punkthäufung.
