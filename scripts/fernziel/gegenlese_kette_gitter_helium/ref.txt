@@ -1,0 +1,34 @@
+ARITH Mantel: max_edges=650 min_non_ext=625 K_25_26_triangle_free=OK
+ARITH Abstand+ p=7: threshold=20 pure_deltas=[0, 8, 16] D34_max=34
+ARITH b=32: min_needed=32 available=17 excluded=OK
+ARITH b=33: outer=16 h_i_max=2 sum_h_min=50
+ARITH b=34: outer=15 h_i_max=1 sum_h_min=19
+ARITH b=35: outer=14 h_i_max=0 sum_h_min=0
+ARITH §2.2: s<=15 forces 12 same halved type; s<=12 excluded; s=13 forces b=17 (outer_sat=32/32)
+ARITH Andre norm orbits: low=3(30 subsets) high=3(20 subsets) dickson={1,2,4}=OK
+SPREAD regular: reg_ge_30=1 (inter=50,delta=0,regular)
+SPREAD hall_1sw: reg_ge_30=1 (inter=42,delta=8,disjoint_switches(1))
+SPREAD andre_12: reg_ge_30=1 (inter=34,delta=16,disjoint_switches(2))
+SPREAD andre_13: reg_ge_30=1 (inter=34,delta=16,disjoint_switches(2))
+SPREAD andre_34: reg_ge_30=1 (inter=34,delta=16,disjoint_switches(2))
+SPREAD andre_123: reg_ge_30=0
+SPREAD dickson_124: reg_ge_30=0
+SPREAD andre_125: reg_ge_30=0
+SPREAD bruen20: reg_ge_30=1 (inter=30,delta=20,bruen_chain(5x4))
+SPREAD zassenhaus49: reg_ge_30=0
+SPREAD non_andre_3disj: reg_ge_30=0
+V4 q=6 r=3 |W|=60 eps=24 hist=[468,444,360,0,24] tail=384 cross=144 cyc3={6: 12} comp4={8: 3}
+V4 q=8 r=4 |W|=104 eps=40 hist=[2040,1160,864,0,32] tail=512 cross=288 cyc3={6: 16} comp4={8: 4}
+V4 q=10 r=5 |W|=160 eps=60 hist=[5880,2400,1680,0,40] tail=640 cross=480 cyc3={6: 20} comp4={8: 5}
+V4 q=12 r=6 |W|=228 eps=84 hist=[13500,4308,2880,0,48] tail=768 cross=720 cyc3={6: 24} comp4={8: 6}
+RAINBOW q=2 endpoints=5 backward_ok=True
+RAINBOW q=3 endpoints=16 backward_ok=True
+RAINBOW q=4 endpoints=65 backward_ok=True
+RAINBOW q=5 endpoints=326 backward_ok=True
+RAINBOW q=6 endpoints=1957 backward_ok=True
+RAINBOW counterprobe: 0->2 and 0->1->2 collide at (0,0,-1)
+INEQ h^2<=12*cross (h=3..499): OK; V6+ scaling G^2*r^4<q at 2^{30,60,90,120}: OK
+GADGET q=8 b=1 words=13 k_U=5 heavy=(4,5,5) rest=(2,1,1) line_simple=OK ball_empty=OK
+GADGET q=16 b=2 words=26 k_U=10 heavy=(8,9,9) rest=(3,2,2) line_simple=OK ball_empty=OK
+GADGET q=32 b=4 words=52 k_U=20 heavy=(16,17,17) rest=(5,4,4) line_simple=OK ball_empty=OK
+GADGET q=64 b=8 words=104 k_U=40 heavy=(32,33,33) rest=(9,8,8) line_simple=OK ball_empty=OK

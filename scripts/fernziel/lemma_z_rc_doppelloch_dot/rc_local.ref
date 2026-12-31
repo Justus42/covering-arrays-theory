@@ -1,0 +1,7 @@
+RC actual line-simple q 3 n 5 seed 170 rows 33 unique triple cubes 24 W 144 holes 23 diag 940 cross 406
+  realized high 33 diagonal 39 cross 0 D with base row and bad virtual point 0 light helpers 0 allhole 0
+RC actual line-simple q 4 n 5 seed 29 rows 110 unique triple cubes 14 W 126 holes 37 diag 8324 cross 6019
+  realized high 41 diagonal 47 cross 0 D with base row and bad virtual point 3 light helpers 0 allhole 3
+RC actual line-simple q 5 n 5 seed 71 rows 250 unique triple cubes 1 W 12 holes 4 diag 23904 cross 20262
+  realized high 5 diagonal 5 cross 0 D with base row and bad virtual point 0 light helpers 0 allhole 0
+positive D light-helper control (1, 8, 8) (1, 1, 0) light face size 2

@@ -1,0 +1,1 @@
+typ125 pairs 3370254 pairs_with_Q 3301378 triples_K 425414825 F1 53805880 PH 22713872 H 7398563 W 1012 searched 1012 nodes 3694885 pass 0 cap 0

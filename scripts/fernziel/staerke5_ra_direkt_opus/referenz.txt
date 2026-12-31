@@ -1,0 +1,81 @@
+== p=5, q=25 ==
+F: x-Test = det(L-U)!=0: True | y-Test = det(L-V)!=0: True | alpha-Form: True | beta-Form: True | Faelle 3969
+A: RS-Rahmen, sichtbar 23 | MR (Tupel, Verletzungen), vollstaendig: {1: (5313, 0), 2: (26565, 0), 3: (33649, 0)}
+A: Loecher am Stern o im RS-Rahmen (Defizienz 3): {'0': (3, 3), '1': (3, 3), 'inf': (3, 3)}
+B: Level-1-gueltige Wahlen C* fuer die Spalte sigma=1 (von 625 ): {'0': 1, '1': 0, 'inf': 1}
+B: Familie 0: C*=(1, 0, 0, 1) F_q-linear=True; x: 2 Loecher, 1 Erfolg; y: 2 Loecher, 0 Erfolg
+B: Familie inf: C*=(2, 0, 0, 2) F_q-linear=True; x: 2 Loecher, 0 Erfolg; y: 2 Loecher, 1 Erfolg
+S: RS-Rahmen, je Anker o die drei Loecher (x-Erfolg, y-Erfolg); Haeufigkeit ueber alle Anker:
+    0 ['--', '--', 'x-'] 23
+    1 ['--', '-y', 'x-'] 23
+    inf ['--', '--', '-y'] 23
+S: Anker mit Modell |J0|=q-2 (nur j*=1 aussen): 0 von 23 | Anker mit Modell |J0|=q-3 (j1 und j* aussen): 23 von 23
+G: Modell o = (0, 1) | aussen j1 = (0, 2) und j* = 1 | |J| = 24 | |J0| = 22
+G: Familie 0: Stern o vollstaendig=True, Loecher x=[(0, 3, 1, 0), (3, 0, 0, 3)], y=[(0, 1, 2, 0), (1, 3, 1, 1)], (LY)=True
+    x-Kandidat (0, 3, 1, 0) scheitert an Kante ((0, 3), (2, 0)) in J0
+    x-Kandidat (3, 0, 0, 3) scheitert an Kante ((1, 1), (3, 2)) in J0
+    y-Kandidat (0, 1, 2, 0) scheitert an Kante ((1, 2), (2, 0)) in J0
+    y-Kandidat (1, 3, 1, 1) scheitert an Kante ((0, 3), (2, 1)) in J0
+G: Familie 1: Stern o vollstaendig=True, Loecher x=[(0, 1, 2, 0), (2, 3, 1, 2)], y=[(0, 1, 2, 0), (1, 4, 3, 1)], (LY)=True
+    x-Kandidat (0, 1, 2, 0) scheitert an Kante ((0, 3), (2, 1)) in J0
+    x-Kandidat (2, 3, 1, 2) scheitert an Kante ((0, 3), (4, 1)) in J0
+    y-Kandidat (0, 1, 2, 0) scheitert an Kante ((0, 3), (3, 2)) in J0
+    y-Kandidat (1, 4, 3, 1) scheitert an Kante ((0, 3), (2, 2)) in J0
+G: Familie inf: Stern o vollstaendig=True, Loecher x=[(1, 2, 4, 1), (2, 1, 2, 2)], y=[(1, 0, 0, 1), (4, 1, 2, 4)], (LY)=True
+    x-Kandidat (1, 2, 4, 1) scheitert an Kante ((0, 3), (0, 4)) in J0
+    x-Kandidat (2, 1, 2, 2) scheitert an Kante ((0, 3), (1, 3)) in J0
+    y-Kandidat (1, 0, 0, 1) scheitert an Kante ((1, 1), (3, 2)) in J0
+    y-Kandidat (4, 1, 2, 4) scheitert an Kante ((0, 3), (2, 0)) in J0
+G: alle 12 Kandidaten scheitern; Zeugenmenge mit o: 11 Indizes
+G: MR auf Zeugenmenge (Tupel, Verletzungen), vollstaendig: {1: (495, 0), 2: (990, 0), 3: (462, 0)}
+G: MR auf ganz J0, vollstaendig: {1: (4620, 0), 2: (21945, 0), 3: (26334, 0)}
+P: k=1-Tripel mit Aussenspalte: 484 je Familie | verletzt: {'0': 19, '1': 21, 'inf': 21}
+P: dieselbe Zaehlung bei vertauschter Zuordnung der Restwerte: {'0': 11, '1': 18, 'inf': 10}
+P: k=2, R=('0', '1'): Tupel mit Aussenspalte 3311, geprueft 3311, verletzt 129
+P: k=2, R=('0', 'inf'): Tupel mit Aussenspalte 3311, geprueft 3311, verletzt 129
+P: k=2, R=('1', 'inf'): Tupel mit Aussenspalte 3311, geprueft 3311, verletzt 135
+P: k=3, R=('0', '1', 'inf'): Tupel mit Aussenspalte 16170, geprueft 16170, verletzt 636
+P: S_T regulaer (sigma ∪ {0} = F_q): True
+--- Ende ---
+== p=7, q=49 ==
+R: Tripel 20825 | Goodman: monochromatische Dreiecke >= 4888
+R: Mantel: ergaenzbare Fastebenen <= 650 | nicht ergaenzbare >= 625
+R: K5 ohne einfarbiges Dreieck: True | jede 2-Faerbung von K6 hat eines: True
+F: x-Test = det(L-U)!=0: True | y-Test = det(L-V)!=0: True | alpha-Form: True | beta-Form: True | Faelle 3843
+A: RS-Rahmen, sichtbar 47 | MR (Tupel, Verletzungen), jedes 97. Tupel: {1: (504, 0), 2: (5517, 0), 3: (15814, 0)}
+A: Loecher am Stern o im RS-Rahmen (Defizienz 3): {'0': (3, 3), '1': (3, 3), 'inf': (3, 3)}
+B: Level-1-gueltige Wahlen C* fuer die Spalte sigma=1 (von 2401 ): {'0': 1, '1': 0, 'inf': 1}
+B: Familie 0: C*=(1, 0, 0, 1) F_q-linear=True; x: 2 Loecher, 1 Erfolg; y: 2 Loecher, 0 Erfolg
+B: Familie inf: C*=(4, 0, 0, 4) F_q-linear=True; x: 2 Loecher, 0 Erfolg; y: 2 Loecher, 1 Erfolg
+S: RS-Rahmen, je Anker o die drei Loecher (x-Erfolg, y-Erfolg); Haeufigkeit ueber alle Anker:
+    0 ['--', '--', 'x-'] 47
+    1 ['--', '-y', 'x-'] 47
+    inf ['--', '--', '-y'] 47
+S: Anker mit Modell |J0|=q-2 (nur j*=1 aussen): 0 von 47 | Anker mit Modell |J0|=q-3 (j1 und j* aussen): 47 von 47
+G: Modell o = (0, 1) | aussen j1 = (0, 2) und j* = 1 | |J| = 48 | |J0| = 46
+G: Familie 0: Stern o vollstaendig=True, Loecher x=[(0, 5, 1, 0), (5, 0, 0, 5)], y=[(0, 3, 2, 0), (1, 5, 1, 1)], (LY)=True
+    x-Kandidat (0, 5, 1, 0) scheitert an Kante ((0, 3), (5, 0)) in J0
+    x-Kandidat (5, 0, 0, 5) scheitert an Kante ((0, 3), (0, 5)) in J0
+    y-Kandidat (0, 3, 2, 0) scheitert an Kante ((0, 5), (0, 6)) in J0
+    y-Kandidat (1, 5, 1, 1) scheitert an Kante ((0, 3), (3, 4)) in J0
+G: Familie 1: Stern o vollstaendig=True, Loecher x=[(0, 4, 5, 0), (6, 3, 2, 6)], y=[(1, 3, 2, 1), (5, 2, 6, 5)], (LY)=True
+    x-Kandidat (0, 4, 5, 0) scheitert an Kante ((0, 3), (4, 5)) in J0
+    x-Kandidat (6, 3, 2, 6) scheitert an Kante ((0, 3), (1, 2)) in J0
+    y-Kandidat (1, 3, 2, 1) scheitert an Kante ((0, 3), (1, 3)) in J0
+    y-Kandidat (5, 2, 6, 5) scheitert an Kante ((0, 3), (4, 0)) in J0
+G: Familie inf: Stern o vollstaendig=True, Loecher x=[(1, 2, 6, 1), (2, 1, 3, 2)], y=[(2, 0, 0, 2), (6, 1, 3, 6)], (LY)=True
+    x-Kandidat (1, 2, 6, 1) scheitert an Kante ((0, 3), (0, 6)) in J0
+    x-Kandidat (2, 1, 3, 2) scheitert an Kante ((0, 3), (1, 5)) in J0
+    y-Kandidat (2, 0, 0, 2) scheitert an Kante ((0, 3), (0, 5)) in J0
+    y-Kandidat (6, 1, 3, 6) scheitert an Kante ((0, 3), (5, 0)) in J0
+G: alle 12 Kandidaten scheitern; Zeugenmenge mit o: 11 Indizes
+G: MR auf Zeugenmenge (Tupel, Verletzungen), vollstaendig: {1: (495, 0), 2: (990, 0), 3: (462, 0)}
+G: MR auf J0, jedes 97. Tupel: {1: (471, 0), 2: (5049, 0), 3: (14132, 0)}
+P: k=1-Tripel mit Aussenspalte: 2116 je Familie | verletzt: {'0': 42, '1': 43, 'inf': 44}
+P: dieselbe Zaehlung bei vertauschter Zuordnung der Restwerte: {'0': 23, '1': 43, 'inf': 23}
+P: k=2, R=('0', '1'): Tupel mit Aussenspalte 31395, geprueft 4485, verletzt 77
+P: k=2, R=('0', 'inf'): Tupel mit Aussenspalte 31395, geprueft 4485, verletzt 95
+P: k=2, R=('1', 'inf'): Tupel mit Aussenspalte 31395, geprueft 4485, verletzt 92
+P: k=3, R=('0', '1', 'inf'): Tupel mit Aussenspalte 341550, geprueft 48793, verletzt 1033
+P: S_T regulaer (sigma ∪ {0} = F_q): True
+--- Ende ---

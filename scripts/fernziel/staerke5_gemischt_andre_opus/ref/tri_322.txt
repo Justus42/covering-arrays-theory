@@ -1,0 +1,228 @@
+nu_i 3 nu_j 2 nu_k 2 forms_i 20 forms_j 10
+combo 0 0 Ui 14 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 0 1 Ui 14 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 0 2 Ui 14 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 0 3 Ui 14 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 0 4 Ui 14 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 0 5 Ui 14 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 0 6 Ui 14 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 0 7 Ui 14 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 0 8 Ui 14 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 0 9 Ui 14 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 1 0 Ui 22 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 1 1 Ui 22 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 1 2 Ui 22 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 1 3 Ui 22 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 1 4 Ui 22 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 1 5 Ui 22 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 1 6 Ui 22 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 1 7 Ui 22 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 1 8 Ui 22 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 1 9 Ui 22 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 2 0 Ui 26 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 2 1 Ui 26 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 2 2 Ui 26 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 2 3 Ui 26 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 2 4 Ui 26 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 2 5 Ui 26 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 2 6 Ui 26 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 2 7 Ui 26 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 2 8 Ui 26 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 2 9 Ui 26 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 3 0 Ui 38 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 3 1 Ui 38 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 3 2 Ui 38 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 3 3 Ui 38 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 3 4 Ui 38 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 3 5 Ui 38 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 3 6 Ui 38 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 3 7 Ui 38 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 3 8 Ui 38 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 3 9 Ui 38 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 4 0 Ui 42 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 4 1 Ui 42 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 4 2 Ui 42 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 4 3 Ui 42 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 4 4 Ui 42 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 4 5 Ui 42 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 4 6 Ui 42 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 4 7 Ui 42 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 4 8 Ui 42 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 4 9 Ui 42 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 5 0 Ui 50 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 5 1 Ui 50 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 5 2 Ui 50 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 5 3 Ui 50 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 5 4 Ui 50 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 5 5 Ui 50 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 5 6 Ui 50 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 5 7 Ui 50 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 5 8 Ui 50 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 5 9 Ui 50 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 6 0 Ui 70 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 6 1 Ui 70 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 6 2 Ui 70 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 6 3 Ui 70 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 6 4 Ui 70 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 6 5 Ui 70 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 6 6 Ui 70 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 6 7 Ui 70 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 6 8 Ui 70 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 6 9 Ui 70 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 7 0 Ui 74 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 7 1 Ui 74 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 7 2 Ui 74 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 7 3 Ui 74 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 7 4 Ui 74 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 7 5 Ui 74 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 7 6 Ui 74 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 7 7 Ui 74 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 7 8 Ui 74 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 7 9 Ui 74 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 8 0 Ui 82 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 8 1 Ui 82 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 8 2 Ui 82 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 8 3 Ui 82 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 8 4 Ui 82 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 8 5 Ui 82 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 8 6 Ui 82 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 8 7 Ui 82 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 8 8 Ui 82 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 8 9 Ui 82 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 9 0 Ui 98 Uj 6 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 9 1 Ui 98 Uj 10 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 9 2 Ui 98 Uj 18 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 9 3 Ui 98 Uj 34 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 9 4 Ui 98 Uj 66 axes_i (0,49) axes_j (0,49) entries 96 lines 48 k 425 max 4
+combo 9 5 Ui 98 Uj 6 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 9 6 Ui 98 Uj 10 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 9 7 Ui 98 Uj 18 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 9 8 Ui 98 Uj 34 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 7
+combo 9 9 Ui 98 Uj 66 axes_i (0,49) axes_j (6,0) entries 96 lines 96 k 425 max 8
+combo 10 0 Ui 14 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 10 1 Ui 14 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 10 2 Ui 14 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 10 3 Ui 14 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 10 4 Ui 14 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 10 5 Ui 14 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 10 6 Ui 14 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 10 7 Ui 14 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 10 8 Ui 14 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 10 9 Ui 14 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 11 0 Ui 22 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 11 1 Ui 22 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 11 2 Ui 22 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 11 3 Ui 22 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 11 4 Ui 22 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 11 5 Ui 22 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 20
+combo 11 6 Ui 22 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 18
+combo 11 7 Ui 22 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 20
+combo 11 8 Ui 22 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 18
+combo 11 9 Ui 22 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 12 0 Ui 26 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 12 1 Ui 26 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 12 2 Ui 26 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 12 3 Ui 26 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 12 4 Ui 26 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 12 5 Ui 26 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 20
+combo 12 6 Ui 26 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 12 7 Ui 26 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 20
+combo 12 8 Ui 26 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 12 9 Ui 26 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 20
+combo 13 0 Ui 38 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 13 1 Ui 38 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 13 2 Ui 38 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 13 3 Ui 38 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 13 4 Ui 38 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 13 5 Ui 38 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 20
+combo 13 6 Ui 38 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 13 7 Ui 38 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 20
+combo 13 8 Ui 38 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 13 9 Ui 38 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 20
+combo 14 0 Ui 42 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 14 1 Ui 42 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 14 2 Ui 42 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 14 3 Ui 42 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 14 4 Ui 42 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 14 5 Ui 42 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 14 6 Ui 42 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 19
+combo 14 7 Ui 42 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 14 8 Ui 42 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 19
+combo 14 9 Ui 42 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 20
+combo 15 0 Ui 50 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 15 1 Ui 50 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 15 2 Ui 50 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 15 3 Ui 50 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 15 4 Ui 50 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 15 5 Ui 50 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 15 6 Ui 50 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 15 7 Ui 50 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 15 8 Ui 50 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 15 9 Ui 50 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 16 0 Ui 70 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 16 1 Ui 70 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 16 2 Ui 70 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 16 3 Ui 70 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 16 4 Ui 70 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 16 5 Ui 70 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 16 6 Ui 70 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 16 7 Ui 70 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 16 8 Ui 70 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 16 9 Ui 70 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 19
+combo 17 0 Ui 74 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 17 1 Ui 74 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 17 2 Ui 74 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 17 3 Ui 74 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 17 4 Ui 74 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 17 5 Ui 74 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 17 6 Ui 74 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 17 7 Ui 74 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 17 8 Ui 74 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 17 9 Ui 74 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 20
+combo 18 0 Ui 82 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 18 1 Ui 82 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 18 2 Ui 82 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 18 3 Ui 82 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 18 4 Ui 82 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 18 5 Ui 82 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 18 6 Ui 82 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 18 7 Ui 82 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 22
+combo 18 8 Ui 82 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 19
+combo 18 9 Ui 82 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 19
+combo 19 0 Ui 98 Uj 6 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 19 1 Ui 98 Uj 10 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 19 2 Ui 98 Uj 18 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 19 3 Ui 98 Uj 34 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 19 4 Ui 98 Uj 66 axes_i (6,0) axes_j (0,49) entries 96 lines 96 k 425 max 6
+combo 19 5 Ui 98 Uj 6 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 19 6 Ui 98 Uj 10 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 19 7 Ui 98 Uj 18 axes_i (6,0) axes_j (6,0) entries 96 lines 94 k 425 max 22
+combo 19 8 Ui 98 Uj 34 axes_i (6,0) axes_j (6,0) entries 96 lines 93 k 425 max 19
+combo 19 9 Ui 98 Uj 66 axes_i (6,0) axes_j (6,0) entries 96 lines 92 k 425 max 20
+total k 85000
+hist 0 50
+hist 3 114
+hist 4 21932
+hist 5 5620
+hist 6 40598
+hist 7 7370
+hist 8 6866
+hist 14 30
+hist 15 220
+hist 16 637
+hist 17 648
+hist 18 600
+hist 19 236
+hist 20 47
+hist 22 32
+MAX 22
+cat AAA max 6
+cat AAS max 6
+cat AAD max 6
+cat ASS max 8
+cat ASD max 6
+cat ADD max 6
+cat SSS max 22
+cat SSD max 8
+cat SDD max 6
+cat DDD max 6

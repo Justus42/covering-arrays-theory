@@ -1,0 +1,7 @@
+full permutation port control q 4 capacity [4, 4]
+full permutation port control q 5 capacity [5, 5]
+full-size sampled s 3 exact filler tests 270 distinct ports 20 repetitions 10 min 2
+full-size sampled s 4 exact filler tests 1280 distinct ports 38 repetitions 42 min 3
+full-size sampled s 5 exact filler tests 3750 distinct ports 48 repetitions 102 min 4
+full-size sampled s 8 exact filler tests 30720 distinct ports 80 repetitions 400 min 8
+full-size sampled s 12 exact filler tests 172800 distinct ports 120 repetitions 1080 min 12

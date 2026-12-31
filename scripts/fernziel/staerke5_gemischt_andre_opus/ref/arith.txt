@@ -1,0 +1,19 @@
+1. minimal low-alternative passing stars
+  b=15: min low-alternative = 11
+  b=16: min low-alternative = 14
+  b=17: min low-alternative = 13
+  b=18: min low-alternative = 14
+  b=19: min low-alternative = 14
+2. outer counting for a non-SSS triangle of low-alternative centres
+  b=15: n=34 g<=4 avoiding>=22 lines>=11 vs N3=8: contradiction
+  b=16: n=33 g<=3 avoiding>=24 lines>=12 vs N3=8: contradiction
+  b=17: n=32 g<=2 avoiding>=26 lines>=13 vs N3=8: contradiction
+  b=18: n=31 g<=1 avoiding>=28 lines>=14 vs N3=8: contradiction
+  b=19: n=30 g<=0 avoiding>=30 lines>=15 vs N3=8: contradiction
+3. SSS avoidance: at a centre all others on one circle needs m-1 <= 8
+  m=9: non-SSS triangle forced = False
+  m=10: non-SSS triangle forced = True
+4. saturated s=13, b=17: 13 low-alt (g=0 by saturation), 4 high (8 outer K-good each = 32)
+  outer points avoiding any low triangle: 32; lines needed >= 16; non-SSS bound 8; SSS bound 28
+5. conic control: 15 of 15 conic points are Sigma-centres (pure pencil condition)
+arith OK

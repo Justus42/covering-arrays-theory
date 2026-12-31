@@ -1,0 +1,23 @@
+isolated 2 2 H 32 external [(2, 128), (4, 32)] residual 3/8
+  optimal signed shadow bound 1/3 Gram row sum 12
+isolated 3 2 H 8748 external [(2, 157464), (6, 17496)] residual 65/243
+  optimal signed shadow bound 1/5 Gram row sum 30
+isolated 4 1 H 1536 external [(2, 36864), (4, 4608)] residual 17/128
+  optimal signed shadow bound 1/10 Gram row sum 40
+global 2 2 n 6 mass/context 32 marginal keys 512 unique cubes 384 nonunique 128
+  all symbol ports distinct/total 1392 2304 max reuse 4
+  typical intact-third-block faces checked 0
+exact contextual submass 1/4
+mutant equal-total marginal rejected
+global 2 3 n 8 mass/context 256 marginal keys 12032 unique cubes 9728 nonunique 2304
+  all symbol ports distinct/total 24416 58368 max reuse 6
+  typical intact-third-block faces checked 6144
+global 3 2 n 8 mass/context 8748 marginal keys 344088 unique cubes 209952 nonunique 134136
+  all symbol ports distinct/total 815616 1259712 max reuse 6
+  typical intact-third-block faces checked 0
+asymptotic table s 2 residual bound 1/s 1/2 exact residual (decimal) 0.375000000 intact-port capacity 2 intact colors 0
+asymptotic table s 3 residual bound 1/s 1/3 exact residual (decimal) 0.304069502 intact-port capacity 3 intact colors 3
+asymptotic table s 4 residual bound 1/s 1/4 exact residual (decimal) 0.237930059 intact-port capacity 4 intact colors 8
+asymptotic table s 8 residual bound 1/s 1/8 exact residual (decimal) 0.124624142 intact-port capacity 8 intact colors 48
+asymptotic table s 16 residual bound 1/s 1/16 exact residual (decimal) 0.062499262 intact-port capacity 16 intact colors 224
+asymptotic table s 32 residual bound 1/s 1/32 exact residual (decimal) 0.031250000 intact-port capacity 32 intact colors 960

@@ -1,0 +1,12 @@
+CT all reference transports 5 all_half 759
+reference MR 5 all_half [759, 5313, 8855] global MR1 fails [388, 370, 1052] of 2024 per color
+first avoiding reference MR2 failure ((1, 2, 3, 4), (0, 2), 3)
+first avoiding reference MR3 failure ((1, 2, 3, 4, 5), (0, 1, 2), 5)
+regular MR1 all; MR2 passes 5 [((0, 1), 10626), ((1, 2), 10626)] fails [((0, 2), 10626)]
+regular MR3 always fails 42504 five subsets
+CT all reference transports 7 all_half 3243
+reference MR 7 all_half [3243, 48645, 178365] global MR1 fails [2254, 2120, 9513] of 17296 per color
+first avoiding reference MR2 failure ((1, 2, 3, 4), (0, 2), 2)
+first avoiding reference MR3 failure ((1, 2, 3, 4, 5), (0, 1, 2), 4)
+regular MR1 all; MR2 passes 7 [((0, 1), 194580), ((1, 2), 194580)] fails [((0, 2), 194580)]
+regular MR3 always fails 1712304 five subsets

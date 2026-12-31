@@ -1,0 +1,4 @@
+q 16 special r 4 rows 304 epsilon 48 heavy 24 all regular cubes 16 D crosses 3 q*D/eps 1.00000 opposite-corner outcomes [('distance3', 3)]
+q 64 special r 8 rows 4544 epsilon 448 heavy 48 all regular cubes 32 D crosses 31 q*D/eps 4.42857 opposite-corner outcomes [('distance3', 31)]
+q 256 special r 16 rows 69376 epsilon 3840 heavy 96 all regular cubes 64 D crosses 183 q*D/eps 12.20000 opposite-corner outcomes [('distance3', 183)]
+q 1024 special r 32 rows 1080320 epsilon 31744 heavy 192 all regular cubes 128 D crosses 871 q*D/eps 28.09677 opposite-corner outcomes [('distance3', 871)]

@@ -1,0 +1,6 @@
+all triples 5 26 [('actual star', 300), ('moment obstruction', 2300)]
+half-lift weight moment feasible 5 zero counts [(0, 674600), (1, 728624), (2, 406900), (3, 83200), (4, 59800)] dual weight5 263120
+fake holes 7 [2, 4] degree3 (3, 0, 0, 0)
+all triples 7 50 [('actual star', 1176), ('global fake', 18424)]
+false full-size moment line: MR3 not true; repeated residuals 46 zeros
+half-lift weight moment feasible 7 zero counts [(0, 14442456), (1, 14584800), (2, 8768550), (3, 1176000), (4, 1381800)] dual weight5 12712560

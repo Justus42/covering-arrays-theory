@@ -1,0 +1,2 @@
+CAP 120 4822 17022
+dickson_dot pairs 99085 pairs_with_Q 94418 triples_K 3098426 F1 307920 PH 167207 H 92039 W 335 searched 335 nodes 259342 pass 0 cap 1

@@ -1,0 +1,16 @@
+twisted p=5 length 13 eta 5 MR all direct5 1287
+ short pair 2,3 n 11 DD 165 frames 330 max K-block 7
+ short pair 1,3 n 11 DD 165 frames 330 max K-block 6
+ short pair 1,2 n 11 DD 165 frames 330 max K-block 6
+Hermite p=5 length 16 MR all direct5 4368
+ Hermite short pair 5,6 n 14 DD 364 frames 1001 max K-block 5
+ Hermite short pair 5,7 n 14 DD 364 frames 1001 max K-block 5
+ Hermite short pair 6,7 n 14 DD 364 frames 1001 max K-block 5
+twisted p=7 length 25 eta 8 MR all direct5 53130
+ short pair 2,3 n 23 DD 1771 frames 8855 max K-block 10
+ short pair 1,3 n 23 DD 1771 frames 8855 max K-block 10
+ short pair 1,2 n 23 DD 1771 frames 8855 max K-block 10
+Hermite p=7 length 29 MR all direct5 118755
+ Hermite short pair 7,8 n 27 DD 2925 frames 17550 max K-block 6
+ Hermite short pair 7,9 n 27 DD 2925 frames 17550 max K-block 6
+ Hermite short pair 8,9 n 27 DD 2925 frames 17550 max K-block 6
