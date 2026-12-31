@@ -1,0 +1,1 @@
+low_u12SS pairs 856 pairs_with_Q 811 triples_K 304587 F1 24726 W0 4715 W 521 H 51 searched 51 nodes 1667 pass 0 cap 0

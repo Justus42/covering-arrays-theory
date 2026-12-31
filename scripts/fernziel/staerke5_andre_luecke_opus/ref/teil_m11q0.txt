@@ -1,0 +1,1 @@
+m11q0 pairs 33703 pairs_with_Q 31289 triples_K 2039673 F1 261659 W0 489 W 56 H 8 searched 8 nodes 218 pass 0 cap 0

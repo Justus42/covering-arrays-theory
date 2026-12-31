@@ -1,0 +1,12 @@
+pairs ab0.txt reps 516 lists 20475 stab 8:459 16:57 directed 1697067 swap-fixed 3441 unordered 850254 check ok
+pairs ab1.txt reps 1011 lists 40950 stab 8:939 16:72 directed 6733647 swap-fixed 6861 unordered 3370254 check ok
+pairs ab2.txt reps 187 lists 6825 stab 8:138 16:49 directed 197008 swap-fixed 1162 unordered 99085 check ok
+mpairs ab0.txt ab1.txt repsA 516 listsB 40950 directed 3379707 swap-fixed 0 kept 3379707
+mpairs ab2.txt ab0.txt repsA 187 listsB 20475 directed 575994 swap-fixed 0 kept 575994
+mpairs ab2.txt ab1.txt repsA 187 listsB 40950 directed 1144974 swap-fixed 0 kept 1144974
+mpairs ab_u12S.txt ab_u12S.txt repsA 168 listsB 6426 directed 170028 swap-fixed 1086 kept 85557
+mpairs ab_u12S.txt ab_u12D.txt repsA 168 listsB 47124 directed 1235520 swap-fixed 0 kept 1235520
+mpairs ab_u13S.txt ab_u13S.txt repsA 159 listsB 6426 directed 165951 swap-fixed 1077 kept 83514
+mpairs ab_u13S.txt ab_u13D.txt repsA 159 listsB 47124 directed 1214244 swap-fixed 0 kept 1214244
+mpairs ab_u34S.txt ab_u34S.txt repsA 90 listsB 3213 directed 44307 swap-fixed 549 kept 22428
+mpairs ab_u34S.txt ab_u34D.txt repsA 90 listsB 23562 directed 310554 swap-fixed 0 kept 310554

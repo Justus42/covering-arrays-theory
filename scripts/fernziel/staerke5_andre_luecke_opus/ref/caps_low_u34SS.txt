@@ -1,0 +1,2 @@
+CAP 18 99 2226 flagmask A 8 flagmask B 8 entschieden 50>48
+caps 1 geometrisch entschieden 1 offen 0

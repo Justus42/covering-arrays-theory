@@ -1,0 +1,1 @@
+low_u34SD pairs 310554 pairs_with_Q 305973 triples_K 55699798 F1 3595094 W0 123576 W 928 H 272 searched 272 nodes 1133 pass 0 cap 0
