@@ -1,0 +1,9 @@
+small direct line-simple q 4 n 5 B 64 T 16 removed 16 union 64
+q 16 active 13 group sizes [3, 3, 3, 4] m 4 local pair sizes [(2, 35), (4, 28), (8, 15)] copies 2 cross ratio lower 0.0000000 capped ratio lower 0.0000000 T/B 1/1024
+q 64 active 61 group sizes [7, 7, 7, 8, 8, 8, 8, 8] m 8 local pair sizes [(4, 1247), (8, 380), (32, 203)] copies 2 cross ratio lower 0.0744781 capped ratio lower 0.0993042 T/B 1/32768
+q 256 active 253 group sizes [15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16] m 16 local pair sizes [(8, 26625), (16, 3378), (128, 1875)] copies 4 cross ratio lower 0.4506562 capped ratio lower 0.5150356 T/B 1/524288
+q 1024 active 1021 group sizes [31, 31, 31, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32, 32] m 32 local pair sizes [(16, 476424), (32, 28507), (512, 15779)] copies 5 cross ratio lower 0.8640911 capped ratio lower 0.9216971 T/B 5/67108864
+symbolic s 64 capped ratio lower 1.7277927 normalized moments upper scale 1/16
+symbolic s 256 capped ratio lower 3.8604819 normalized moments upper scale 1/32
+symbolic s 1024 capped ratio lower 7.9298251 normalized moments upper scale 1/64
+symbolic s 4096 capped ratio lower 15.9648609 normalized moments upper scale 1/128

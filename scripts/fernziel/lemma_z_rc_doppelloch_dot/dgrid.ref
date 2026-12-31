@@ -1,0 +1,6 @@
+q 31 t 2 rows 1283 eps 322 protected 150 baseline kept 838 repair 295 double holes 2 q*D/eps 0.19255
+q 61 t 4 rows 5036 eps 1315 protected 588 baseline kept 3244 repair 1204 double holes 12 q*D/eps 0.55665
+q 101 t 6 rows 13566 eps 3365 protected 1464 baseline kept 9017 repair 3085 double holes 30 q*D/eps 0.90045
+q 211 t 10 rows 56717 eps 12196 protected 5130 baseline kept 40387 repair 11200 double holes 90 q*D/eps 1.55707
+q 401 t 14 rows 194290 eps 33489 protected 13748 baseline kept 149747 repair 30795 double holes 182 q*D/eps 2.17928
+q 809 t 24 rows 772150 eps 117669 protected 47688 baseline kept 616190 repair 108272 double holes 552 q*D/eps 3.79512

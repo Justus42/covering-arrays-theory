@@ -6322,3 +6322,52 @@ Lieferung: [`STAERKE5_MR_KOERPERBLOCK_DOT.md`](STAERKE5_MR_KOERPERBLOCK_DOT.md) 
 - **Resthürde (V):** In jeder vollständigen 48er-Normalform hat eine Fastebene ein J mit Σ δ_J ≤ 46, oder X enthält für jede echte Paarbasis keine projektive Gerade.
 - **Reproduktion (Claude):** `sh run.sh` in 12 s, fünf Referenzen und die JSON-Modellreferenz identisch.
 - **Einordnung (Claude):** C, kein Eintrag. Zusammen mit Nachtrag 415 (V∅) ist die Lage klar: Die verbleibende Lücke ist die eigentliche Existenzfrage in kleinster Form, kein technischer Zwischenschritt mehr.
+
+## Nachtrag 419 – Dot: Lemma Z, Agreement-Pilot (Upload), 31.12.2026
+
+Lieferung: [`LEMMA_Z_AGREEMENT_DOT.md`](LEMMA_Z_AGREEMENT_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_agreement_dot/`](../../scripts/fernziel/lemma_z_agreement_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Satz U, U′ (C, H):** Wächterungleichung. Auf beliebigen, datenabhängig gewählten o(q) Wächterachsen sind die Symbolprojektionen der schweren Flächen in Totalvariation gleichverteilt. Bei einem festen Achsenanteil α gilt eine Dichteschranke mit Faktor 1/(1 − α).
+- **Korollar P (C, H):** Ein schwerer Kern, der durch subexponentiell viele umbenannte Permutationskarten beschrieben wird, fällt; auch bei o(q) defekten Symbolstellen.
+- **Satz T (C, H):** Eine vollständige Permutationskomponente lässt sich exakt verkleben. Der Fehlerpreis ist aber höchstens 3q, also nicht dimensionsfrei.
+- **Gegenproben (C, H/N):**
+  - TW: echte Flächen über allen q + 2 Achsen mit injektiven Ports und höchstens einem fehlenden Anschluss je Fläche; die Reparatur des fehlenden Symbols kostet trotzdem asymptotisch die Hälfte der Werte.
+  - R: Überlagerung bei natürlicher Dichte 8B/q² mit gleichverteilten Wächtern; die Reparatur zu einem vollständigen Portsystem kostet einen konstanten Anteil. U allein reicht also nicht.
+  - C: Die Zufallsüberlagerung verfehlt den Viererkreis-Test mit Anteil 1 − e⁻¹.
+- **Nächster Angriff (V):** globaler Preis einer fast exakten C₄-/Oktaeder-Packung.
+- **Reproduktion (Claude):** `sh run.sh` in 6 s, beide Referenzen identisch.
+- **Einordnung (Claude):** C, kein Eintrag.
+
+## Nachtrag 420 – Dot: Lemma Z, Kontextualität, Schatten, Blockparität (Upload), 31.12.2026
+
+Lieferung: [`LEMMA_Z_KONTEXT_SCHATTEN_DOT.md`](LEMMA_Z_KONTEXT_SCHATTEN_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_kontext_schatten_dot/`](../../scripts/fernziel/lemma_z_kontext_schatten_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Satz SH (C, H/Ü):** Paarweiser Spektralschatten. Jede positive Teilwahl regulärer Projektionsgeraden erzwingt Σ‖W_ab‖² = ω(qB), getragen von Nichtzentren mit unbeschränkt vielen Richtungen. GR: Der optimale signierte Test ist ein Gram-Zertifikat.
+- **RC (C, H/Ü):** Die Häufung entsteht entweder durch Doppellöcher in regulären Würfeln oder durch einen gewichteten Abstand-zwei-Konflikt hochgradiger besetzter Geraden.
+- **Gegenmodelle BP und KM (C, H/N, kein blockierendes S):**
+  - Blockpermutation × innere Parität.
+  - Exakt kompatible Überschussmarginalen über alle q + 2 Achsen.
+  - Fast reguläres Dreierwürfelregister, kleiner Spektralverlust, fast nur Zweiertreffer.
+  - Folge: Spektral- und Marginaltests allein reichen nicht.
+- **Satz LP (C, H):** Ist eine grobe Symbolrekonstruktion kurz (r + b = o(q)), sind interne injektive Porttransporte unmöglich. KM verliert 1 − O(1/s) seiner Ports.
+- **Satz CF (C, H/Ü):** Der Überschuss ist fast maximal kontextuell; positive gemeinsame Teilmassen sind o(1). Rand 4 schließt das nicht aus.
+- **PK (C/V):** Eine Permutationskarte hat Spektralverlust 1/2 + o(1). Die Vermutung K ≥ 0 ist widerlegt (q = 5, 7). Offen ist die schwächere Kreuzkorrelationsschranke PK-V.
+- **Reproduktion (Claude):** `sh run.sh` in 9 s, vier Referenzen identisch.
+- **Einordnung (Claude):** C, kein Eintrag.
+
+## Nachtrag 421 – Dot: Lemma Z, RC-Moonshot, Doppelloch-Gitter (Upload), 31.12.2026
+
+Lieferung: [`LEMMA_Z_RC_DOPPELLOCH_DOT.md`](LEMMA_Z_RC_DOPPELLOCH_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_rc_doppelloch_dot/`](../../scripts/fernziel/lemma_z_rc_doppelloch_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **RCH (C, H/Ü):** Nach jeder positiven Teilwahl divergiert C_D + C_J(K). Gemeint sind Doppelloch-Kreuzpaare oder Paare verschiedener Zeilen mit wirklich realisierten hochgradigen Ports. Der gleichzeilige Term ist o(qB).
+- **RCH-M und RCH-L (C):**
+  - Die Last sitzt auf mesoskopen leichten Flächen; beide Liniengrade und beide regulären Scheibenzahlen wachsen.
+  - Die volle und die realisierte Hochgradladung stimmen im L1 bis auf o(qB) überein.
+- **D-V, D-K (C, H/N):** Jeder D-Port liefert einen schlechten schweren Nachbarpunkt an einer echten Zeile. Die gegenüberliegende Ecke ist entweder ein Kugelloch oder hat eine Quelle in Abstand zwei bzw. drei.
+- **Gegenproben (C, H/N):**
+  - GK: vollständig blockierende geradeneinfache Viererwürfel. Alle schweren Erweiterungen sind regulär, die Ports injektiv, der Grad ist ≤ 2. Trotzdem gibt es r² − O(r) Doppelloch-Kreuze bei ε = r(q − r). Eine lokale Schranke O(ε/q) ist damit selbst unter voller Regularität falsch.
+  - GP: dasselbe für ungerade Primzahlen q.
+  - EW: Die gekappte E-Schranke folgt nicht aus den drei numerischen Momenten (nicht blockierend).
+  - RW: realisierte Hochgradkreuzungen als positive Probe.
+- **Reproduktion (Claude):** `sh run.sh` in 31 s, fünf Referenzen identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Zusammen mit 419 und 420 ist das Bild eindeutig: Jede lokale Abkürzung am Rand 4 hat ein echtes oder modellhaftes Gegenbeispiel. Offen bleibt ein globaler Satz (Packung, RCH auf vielen Achsen, Portabgleich nach Nachtrag 416). Gegenlese gebündelt mit Nachtrag 416.

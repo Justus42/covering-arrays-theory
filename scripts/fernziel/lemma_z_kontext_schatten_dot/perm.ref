@@ -1,0 +1,12 @@
+complete q 2 pairs 2 min 1
+complete q 3 pairs 36 min 1/3
+complete q 4 pairs 13824 min 3/4
+cyclic q 5 cross -29/125 normalized by random intersection -29/576
+  direct pair check passed
+cyclic q 7 cross -111845/16807 normalized by random intersection -22369/103680
+cyclic q 9 cross 1193233/59049 normalized by random intersection 1193233/20070400
+sparse changes q 6 tests 36 min 32/9 negative? False
+sparse changes q 8 tests 36 min 20367/1024 negative? False
+sparse changes q 10 tests 36 min 4286304/15625 negative? False
+sparse changes q 12 tests 16 min 1247435/144 negative? False
+sparse changes q 16 tests 16 min 779806628334847575/17179869184 negative? False
