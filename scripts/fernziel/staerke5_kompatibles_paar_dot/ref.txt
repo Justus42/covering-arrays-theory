@@ -1,0 +1,123 @@
+MARK p7simple
+p 7 fields 21 GL 2016
+type raw_marks 392 distinct_exact_charts 1 cases 2205 max 48 capmax 12
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 392 distinct_exact_charts 313 cases 690165 max 48 capmax 16
+new_orbits 105 total_orbits 105 seen_keys 35544
+type 1 3 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 18
+new_orbits 2778 total_orbits 2883 seen_keys 1092504
+type 1 2 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 2385 total_orbits 5268 seen_keys 1989528
+type 1 6 raw_marks 392 distinct_exact_charts 202 cases 445410 max 48 capmax 20
+new_orbits 1488 total_orbits 6756 seen_keys 2553624
+rows_sha256 6099d28053a45cb8e831994edd2386178034ae291593a29fa1c5e905041379d3
+DD p 7 target 14 cases 6756 survivors 0 nodes 9447282 maxnodes 591426
+capacities 14:4089 15:1684 16:697 17:197 18:81 19:2 20:6
+MARK p7flow
+p 7 fields 21 GL 2016
+type raw_marks 392 distinct_exact_charts 1 cases 2205 max 48 capmax 10
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 392 distinct_exact_charts 313 cases 690165 max 48 capmax 16
+new_orbits 68 total_orbits 68 seen_keys 21912
+type 1 3 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 18
+new_orbits 2740 total_orbits 2808 seen_keys 1064280
+type 1 2 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 2161 total_orbits 4969 seen_keys 1881624
+type 1 6 raw_marks 392 distinct_exact_charts 202 cases 445410 max 48 capmax 20
+new_orbits 1468 total_orbits 6437 seen_keys 2438040
+rows_sha256 70ba264e99ea9614157b1d9165d7349044dc7ea078e5645cf2610854f80add1e
+DD p 7 target 14 cases 6437 survivors 0 nodes 9423572 maxnodes 591426
+capacities 14:3924 15:1601 16:651 17:189 18:64 19:2 20:6
+MARK p7raw
+p 7 fields 21 GL 2016
+type raw_marks 2450 distinct_exact_charts 1 cases 2205 max 48 capmax 10
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 2450 distinct_exact_charts 323 cases 712215 max 48 capmax 16
+new_orbits 68 total_orbits 68 seen_keys 21912
+type 1 3 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 18
+new_orbits 2740 total_orbits 2808 seen_keys 1064280
+type 1 2 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 20
+new_orbits 2161 total_orbits 4969 seen_keys 1881624
+type 1 6 raw_marks 2450 distinct_exact_charts 244 cases 538020 max 48 capmax 20
+new_orbits 1468 total_orbits 6437 seen_keys 2438040
+rows_sha256 4532611b99ff12a87deb1265346d1a068dd3cde12d85e7a3b4ae721fee86393d
+raw-mark control p 7 independently canonicalised orbit sets equal 6437
+independent orbit subset audit p 7 6437 in 6756
+MARK p7strong
+p 7 fields 21 GL 2016
+type raw_marks 392 distinct_exact_charts 1 cases 2205 max 48 capmax 10
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 392 distinct_exact_charts 313 cases 690165 max 48 capmax 16
+new_orbits 189 total_orbits 189 seen_keys 68376
+type 1 3 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 18
+new_orbits 5721 total_orbits 5910 seen_keys 2255448
+type 1 2 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 4552 total_orbits 10462 seen_keys 3985368
+type 1 6 raw_marks 392 distinct_exact_charts 202 cases 445410 max 48 capmax 20
+new_orbits 2716 total_orbits 13178 seen_keys 5021016
+rows_sha256 8192e5ec7cec4c9e16fa730786ce1c70c277c3d1e39139e50815543c835714de
+DD p 7 target 13 cases 13178 survivors 0 nodes 17197281 maxnodes 958609
+capacities 13:6741 14:3924 15:1601 16:651 17:189 18:64 19:2 20:6
+MARK p5positive
+p 5 fields 10 GL 480
+type raw_marks 150 distinct_exact_charts 1 cases 300 max 24 capmax 6
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 150 distinct_exact_charts 112 cases 33600 max 24 capmax 12
+new_orbits 86 total_orbits 86 seen_keys 11112
+type 1 2 raw_marks 150 distinct_exact_charts 80 cases 24000 max 24 capmax 14
+new_orbits 794 total_orbits 880 seen_keys 123276
+type 1 4 raw_marks 150 distinct_exact_charts 54 cases 16200 max 24 capmax 12
+new_orbits 369 total_orbits 1249 seen_keys 174201
+rows_sha256 df000096675538cdb5c274fc1d239798a6c3710984326e023e512a5baedc9f0a
+survivor 26 H 2 cap 8 slopes 8 (241,406,38) (126,532,532) (252,248,439) (504,439,341) (115,215,301) (584,61,171) (332,593,117) (448,374,84)
+survivor 130 H 2 cap 11 slopes 11 (241,406,38) (252,248,439) (126,532,532) (504,439,341) (115,215,301) (584,61,171) (332,593,117) (448,374,84)
+survivor 847 H 2 cap 11 slopes 11 (206,378,196) (493,126,584) (196,495,544) (619,593,485) (584,560,433) (574,504,367) (539,621,330) (413,215,236)
+DD p 5 target 8 cases 1249 survivors 3 nodes 59213 maxnodes 2263
+capacities 8:735 9:179 10:264 11:23 12:42 13:4 14:2
+MARK p5strong
+p 5 fields 10 GL 480
+type raw_marks 150 distinct_exact_charts 1 cases 300 max 24 capmax 6
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 150 distinct_exact_charts 112 cases 33600 max 24 capmax 12
+new_orbits 53 total_orbits 53 seen_keys 6852
+type 1 2 raw_marks 150 distinct_exact_charts 80 cases 24000 max 24 capmax 14
+new_orbits 354 total_orbits 407 seen_keys 56892
+type 1 4 raw_marks 150 distinct_exact_charts 54 cases 16200 max 24 capmax 12
+new_orbits 107 total_orbits 514 seen_keys 71328
+rows_sha256 ef61921c52043a2474b7e7d70dd0e9036dc9802efe6b4612ef93d17bef730f26
+DD p 5 target 9 cases 514 survivors 0 nodes 13868 maxnodes 561
+capacities 9:179 10:264 11:23 12:42 13:4 14:2
+independent trace-zero field audit 5 10
+all switched norm sets covered 11
+literal spread pair checks and exact chart/coset comparison 5 1300
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive count 3
+full compatible regular control 5 stars 25 literal DD triples 2300
+independent trace-zero field audit 7 21
+all switched norm sets covered 22
+literal spread pair checks and exact chart/coset comparison 7 6125
+literal positive count 0
+full compatible regular control 7 stars 49 literal DD triples 18424
+p 7 type
+two-centre test slopes 12 candidates summed 336 max 10 nodes 252 literal bad triples of max witness 14
+genuine DD submodel size 10 records [(414, 1255, 498), (1972, 2118, 2302), (1860, 2398, 2218), (1263, 1199, 2028), (1607, 1545, 1804), (2386, 972, 1649), (828, 1828, 996)]
+all DD triples exact max 8 nodes 183 literal spaces 11 witness [(414, 1255, 498), (1972, 2118, 2302), (1860, 2398, 2218), (1607, 1545, 1804), (1263, 1199, 2028), (2386, 972, 1649), (2134, 1996, 1305), (828, 1828, 996)]
+p 7 type 1
+two-centre test slopes 16 candidates summed 704 max 14 nodes 13215 literal bad triples of max witness 48
+genuine DD submodel size 9 records [(435, 435, 344), (301, 1803, 2329), (2064, 611, 2189), (1979, 821, 2064), (2323, 1040, 1919), (2021, 174, 1905)]
+all DD triples exact max 8 nodes 23251 literal spaces 11 witness [(435, 435, 344), (301, 1803, 2329), (2064, 611, 2189), (1979, 821, 2064), (2323, 1040, 1919), (1853, 669, 1034), (1165, 2240, 1564), (217, 2298, 471)]
+p 7 type 1 3
+two-centre test slopes 18 candidates summed 886 max 17 nodes 9956 literal bad triples of max witness 101
+genuine DD submodel size 10 records [(546, 1258, 463), (331, 1596, 2329), (2388, 913, 2249), (1437, 1542, 2046), (2125, 514, 1905), (473, 230, 1684), (890, 1833, 754)]
+all DD triples exact max 9 nodes 23601 literal spaces 12 witness [(546, 1258, 463), (331, 1596, 2329), (2388, 913, 2249), (1437, 1542, 2046), (2125, 514, 1905), (1498, 2117, 1460), (1295, 61, 1236), (614, 1089, 1034), (344, 690, 690)]
+p 7 type 1 2
+two-centre test slopes 20 candidates summed 1104 max 18 nodes 23451 literal bad triples of max witness 116
+genuine DD submodel size 10 records [(451, 528, 84), (1820, 1970, 2244), (1317, 894, 2201), (636, 1793, 2118), (2064, 830, 1970), (321, 717, 1560), (1798, 2272, 1391)]
+all DD triples exact max 10 nodes 39227 literal spaces 13 witness [(451, 528, 84), (1820, 1970, 2244), (1317, 894, 2201), (636, 1793, 2118), (2064, 830, 1970), (766, 286, 1659), (1798, 2272, 1391), (214, 1196, 617), (1239, 1917, 430), (795, 2023, 291)]
+p 7 type 1 6
+two-centre test slopes 20 candidates summed 1104 max 17 nodes 56693 literal bad triples of max witness 96
+genuine DD submodel size 10 records [(410, 1337, 279), (1720, 924, 2331), (1779, 462, 2218), (1904, 575, 2148), (2324, 2278, 2027), (1702, 2112, 1655), (66, 1929, 302)]
+all DD triples exact max 9 nodes 57095 literal spaces 12 witness [(410, 1337, 279), (2064, 462, 2331), (2265, 1456, 2218), (1904, 575, 2148), (333, 1167, 2199), (1157, 2331, 1495), (1299, 1982, 1110), (955, 173, 566), (66, 1929, 302)]
+all checks OK
