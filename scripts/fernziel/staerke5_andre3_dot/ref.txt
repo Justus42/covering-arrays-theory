@@ -1,0 +1,145 @@
+MARK all12
+p 7 fields 21 GL 2016
+type 1 2 3 raw_marks 392 distinct_exact_charts 203 cases 447615 max 48 capmax 20
+new_orbits 5222 total_orbits 5222 seen_keys 1970424
+type 1 2 4 raw_marks 392 distinct_exact_charts 104 cases 229320 max 48 capmax 20
+new_orbits 1738 total_orbits 6960 seen_keys 2612752
+type 1 2 5 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 10570 total_orbits 17530 seen_keys 6655600
+type 1 2 6 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 0 total_orbits 17530 seen_keys 6655600
+type raw_marks 392 distinct_exact_charts 1 cases 2205 max 48 capmax 10
+new_orbits 0 total_orbits 17530 seen_keys 6655600
+type 1 raw_marks 392 distinct_exact_charts 313 cases 690165 max 48 capmax 16
+new_orbits 365 total_orbits 17895 seen_keys 6791896
+type 1 3 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 18
+new_orbits 9506 total_orbits 27401 seen_keys 10431352
+type 1 2 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 8551 total_orbits 35952 seen_keys 13693336
+type 1 6 raw_marks 392 distinct_exact_charts 202 cases 445410 max 48 capmax 20
+new_orbits 4820 total_orbits 40772 seen_keys 15521608
+rows_sha256 c7554018ab189eab00f70b57d6a61e12f96e3e032f0e804467d6663f2849c7db
+DD p 7 target 12 cases 40772 survivors 0 nodes 145618098 maxnodes 4994897
+capacities 12:18244 13:10723 14:6790 15:2966 16:1396 17:362 18:229 19:30 20:32
+MARK raw12
+p 7 fields 21 GL 2016
+type 1 2 3 raw_marks 2450 distinct_exact_charts 245 cases 540225 max 48 capmax 20
+new_orbits 5222 total_orbits 5222 seen_keys 1970424
+type 1 2 4 raw_marks 2450 distinct_exact_charts 146 cases 321930 max 48 capmax 20
+new_orbits 1738 total_orbits 6960 seen_keys 2612752
+type 1 2 5 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 20
+new_orbits 10570 total_orbits 17530 seen_keys 6655600
+type 1 2 6 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 20
+new_orbits 0 total_orbits 17530 seen_keys 6655600
+type raw_marks 2450 distinct_exact_charts 1 cases 2205 max 48 capmax 10
+new_orbits 0 total_orbits 17530 seen_keys 6655600
+type 1 raw_marks 2450 distinct_exact_charts 323 cases 712215 max 48 capmax 16
+new_orbits 365 total_orbits 17895 seen_keys 6791896
+type 1 3 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 18
+new_orbits 9508 total_orbits 27403 seen_keys 10432120
+type 1 2 raw_marks 2450 distinct_exact_charts 392 cases 864360 max 48 capmax 20
+new_orbits 8551 total_orbits 35954 seen_keys 13694104
+type 1 6 raw_marks 2450 distinct_exact_charts 244 cases 538020 max 48 capmax 20
+new_orbits 4820 total_orbits 40774 seen_keys 15522376
+rows_sha256 167350aa6b25c9f800659106e698eb6b8bb64eee279df7cb48bb206de2a96eec
+independent orbit subset audit p 7 40772 in 40774
+unmatched raw forms 2
+DD p 7 target 12 cases 2 survivors 0 nodes 266 maxnodes 238
+capacities 12:1 13:1
+independent trace-zero field audit 7 21
+all switched norm sets covered 42
+literal spread pair checks and exact chart/coset comparison 7 11025
+literal positive count 0
+full compatible regular control 7 stars 49 literal DD triples 18424
+MARK triple13
+p 7 fields 21 GL 2016
+type 1 2 3 raw_marks 392 distinct_exact_charts 203 cases 447615 max 48 capmax 20
+new_orbits 2965 total_orbits 2965 seen_keys 1121256
+type 1 2 4 raw_marks 392 distinct_exact_charts 104 cases 229320 max 48 capmax 20
+new_orbits 877 total_orbits 3842 seen_keys 1449232
+type 1 2 5 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 6145 total_orbits 9987 seen_keys 3801424
+type 1 2 6 raw_marks 392 distinct_exact_charts 350 cases 771750 max 48 capmax 20
+new_orbits 0 total_orbits 9987 seen_keys 3801424
+rows_sha256 a10cc552d81c01188c330d1d70acbe0344c1594f583f99e562b34c6f5f873282
+survivor 856 H 3 cap 16 slopes 16 (344,190,190) (2042,129,2217) (322,2186,1996) (940,2247,1878) (2386,958,1643) (505,2388,1456) (1446,890,1418) (688,2125,1234) (758,344,1010) (161,1019,783) (1628,534,705)
+DD p 7 target 11 cases 1000 survivors 1 nodes 5591199 maxnodes 1236883
+capacities 13:420 14:318 15:137 16:87 17:14 18:14 19:9 20:1
+independent trace-zero field audit 7 21
+all switched norm sets covered 42
+literal spread pair checks and exact chart/coset comparison 7 4900
+literal positive incompatible partial normalform 7 spaces 14 DD triples 364
+literal positive count 1
+full compatible regular control 7 stars 49 literal DD triples 18424
+MARK small9
+p 5 fields 10 GL 480
+type raw_marks 150 distinct_exact_charts 1 cases 300 max 24 capmax 6
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 150 distinct_exact_charts 112 cases 33600 max 24 capmax 12
+new_orbits 53 total_orbits 53 seen_keys 6852
+type 1 2 raw_marks 150 distinct_exact_charts 80 cases 24000 max 24 capmax 14
+new_orbits 354 total_orbits 407 seen_keys 56892
+type 1 4 raw_marks 150 distinct_exact_charts 54 cases 16200 max 24 capmax 12
+new_orbits 107 total_orbits 514 seen_keys 71328
+rows_sha256 ef61921c52043a2474b7e7d70dd0e9036dc9802efe6b4612ef93d17bef730f26
+DD p 5 target 9 cases 514 survivors 0 nodes 13868 maxnodes 561
+capacities 9:179 10:264 11:23 12:42 13:4 14:2
+MARK small8
+p 5 fields 10 GL 480
+type raw_marks 150 distinct_exact_charts 1 cases 300 max 24 capmax 6
+new_orbits 0 total_orbits 0 seen_keys 0
+type 1 raw_marks 150 distinct_exact_charts 112 cases 33600 max 24 capmax 12
+new_orbits 86 total_orbits 86 seen_keys 11112
+type 1 2 raw_marks 150 distinct_exact_charts 80 cases 24000 max 24 capmax 14
+new_orbits 794 total_orbits 880 seen_keys 123276
+type 1 4 raw_marks 150 distinct_exact_charts 54 cases 16200 max 24 capmax 12
+new_orbits 369 total_orbits 1249 seen_keys 174201
+rows_sha256 df000096675538cdb5c274fc1d239798a6c3710984326e023e512a5baedc9f0a
+survivor 26 H 2 cap 8 slopes 8 (241,406,38) (126,532,532) (252,248,439) (504,439,341) (115,215,301) (584,61,171) (332,593,117) (448,374,84)
+survivor 130 H 2 cap 11 slopes 11 (241,406,38) (252,248,439) (126,532,532) (504,439,341) (115,215,301) (584,61,171) (332,593,117) (448,374,84)
+survivor 847 H 2 cap 11 slopes 11 (206,378,196) (493,126,584) (196,495,544) (619,593,485) (584,560,433) (574,504,367) (539,621,330) (413,215,236)
+DD p 5 target 8 cases 1249 survivors 3 nodes 59213 maxnodes 2263
+capacities 8:735 9:179 10:264 11:23 12:42 13:4 14:2
+independent trace-zero field audit 5 10
+all switched norm sets covered 11
+literal spread pair checks and exact chart/coset comparison 5 1300
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive incompatible partial normalform 5 spaces 11 DD triples 165
+literal positive count 3
+full compatible regular control 5 stars 25 literal DD triples 2300
+third p 5 U max 6 cases 64675 witness 0 1 0 1
+third p 5 U 1 max 8 cases 64782 witness 0 1 0 5
+third p 5 U 1 2 max 8 cases 64818 witness 1 2 0 15
+third p 5 U 1 4 max 10 cases 64818 witness 0 1 0 5
+third p 7 U max 8 cases 1079225 witness 0 1 0 8
+third p 7 U 1 max 10 cases 1079544 witness 0 1 3 12
+third p 7 U 1 3 max 10 cases 1079736 witness 1 2 1 14
+third p 7 U 1 2 max 12 cases 1079736 witness 0 1 3 12
+third p 7 U 1 6 max 10 cases 1079736 witness 1 2 1 14
+third p 7 U 1 2 3 max 10 cases 1079800 witness 0 1 3 12
+third p 7 U 1 2 4 max 14 cases 1079800 witness 0 1 3 12
+third p 7 U 1 2 5 max 10 cases 1079800 witness 0 1 3 12
+third p 7 U 1 2 6 max 10 cases 1079800 witness 0 1 3 12
+nonconcentric disjoint third 5 0 []
+simultaneous Baer 5 [1] 8 bound 8
+simultaneous Baer 5 [1, 2] 6 bound 8
+simultaneous Baer 5 [1, 4] 10 bound 10
+Paley aligned common-neighbour counts 5 [(5, 300)]
+nonconcentric disjoint third 7 16 [(3, 6)]
+circle points [1, 6, 9, 12, 21, 28, 44, 47] [3, 4, 14, 22, 27, 29, 34, 35] [7, 13, 15, 19, 36, 40, 42, 48]
+literal spread 50 components, 2400 nonzero vectors
+simultaneous Baer 7 [1] 10 bound 10
+simultaneous Baer 7 [1, 3] 8 bound 10
+simultaneous Baer 7 [1, 2] 12 bound 12
+simultaneous Baer 7 [1, 6] 8 bound 10
+simultaneous Baer 7 [1, 2, 3] 10 bound 10
+simultaneous Baer 7 [1, 2, 4] 14 bound 14
+simultaneous Baer 7 [1, 2, 5] 10 bound 10
+simultaneous Baer 7 [1, 2, 6] 10 bound 10
+Paley aligned common-neighbour counts 7 [(11, 1176)]
+large-block residual [24] W0-bound 21
+mixed family s 32 budget 16 min excess above 14t 1
+mixed family s 33 budget 0 min excess above 14t 17
+no Dickson s31 excess above 12w 14
+all checks OK

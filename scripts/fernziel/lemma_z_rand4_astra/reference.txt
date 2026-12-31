@@ -1,0 +1,8 @@
+q=4 N=344 kept=88 W1=256 W2=416 line_error=35685/32 min_P=-435/512
+q=4 N=352 kept=160 W1=128 W2=160 line_error=2533/2 min_P=-87/128
+q=5 N=4250 kept=14 W1=10 W2=10 line_error=71183/625 min_P=-336/625
+q=7 N=1142876 kept=31 W1=189 W2=219 line_error=1073183/2401 min_P=-1164/2401
+fixed pairs q=4 missing plane (0,*,*,0,2,1)
+model q=4 r=2 active=720 candidates=32 greedy=32 parity_tests=2880
+model q=6 r=3 active=60480 candidates=4992 greedy=3216 parity_tests=362880
+model q=8 oriented octahedra=18900
