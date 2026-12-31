@@ -1,0 +1,29 @@
+Odd test 4 28 regular 0 cycles 0 odd 0 lhs/rhs 0 0
+Odd test 6 60 regular 24 cycles 12 odd 0 lhs/rhs 0 0
+Odd test 8 104 regular 32 cycles 16 odd 0 lhs/rhs 0 0
+Odd test 16 400 regular 64 cycles 32 odd 0 lhs/rhs 0 0
+Odd test 4 17 regular 4 cycles 4 odd 4 lhs/rhs 12 36
+Odd test 4 18 regular 8 cycles 4 odd 0 lhs/rhs 0 0
+Odd test 6 40 regular 8 cycles 4 odd 0 lhs/rhs 0 0
+Odd test 6 44 regular 16 cycles 8 odd 0 lhs/rhs 0 0
+Rainbow 2 5
+Rainbow 3 16
+Rainbow 4 65
+Rainbow 5 326
+Rainbow 6 1957
+Rainbow 7 13700
+Port counterprobe: direct 0->2 and 0->1->2 meet if ports coincide
+4 28 12 36 108 96 0 16 256 disjoint-empty 48
+6 60 24 468 444 360 0 24 384 disjoint-empty 144
+8 104 40 2040 1160 864 0 32 512 disjoint-empty 288
+16 400 144 48048 10704 6720 0 64 1024 disjoint-empty 1344
+32 1568 544 904800 91808 51840 0 128 2048 disjoint-empty 5760
+checked 8 1 0 dim 6 {"crosspairs": 2687, "deleted": 29, "eps": 168, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 26, "missing_before_repair": 305, "repair": 171, "tail": 2733}
+checked 16 1 0 dim 6 {"crosspairs": 5591, "deleted": 39, "eps": 364, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 50, "missing_before_repair": 443, "repair": 353, "tail": 1580}
+checked 32 1 0 dim 6 {"crosspairs": 12018, "deleted": 70, "eps": 791, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 98, "missing_before_repair": 823, "repair": 763, "tail": 1764}
+checked 64 1 0 dim 6 {"crosspairs": 23947, "deleted": 134, "eps": 1586, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 194, "missing_before_repair": 1585, "repair": 1526, "tail": 3015}
+checked 128 1 0 dim 6 {"crosspairs": 48078, "deleted": 262, "eps": 3201, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 386, "missing_before_repair": 3124, "repair": 3077, "tail": 5445}
+checked 32 2 0 dim 10 {"crosspairs": 244111, "deleted": 169, "eps": 5393, "gridcharge": [2, 2, 0, 8, 0, 0], "imported": 200, "missing_before_repair": 6724, "repair": 5362, "tail": 15314}
+checked 64 2 0 dim 10 {"crosspairs": 491662, "deleted": 294, "eps": 10891, "gridcharge": [2, 2, 0, 8, 0, 0], "imported": 392, "missing_before_repair": 12048, "repair": 10793, "tail": 17286}
+checked 64 1 2 dim 12 {"crosspairs": 1091938, "deleted": 302, "eps": 16500, "gridcharge": [1, 1, 0, 4, 0, 0], "imported": 388, "missing_before_repair": 18589, "repair": 16414, "tail": 27444}
+checked 32 2 1 dim 22 {"deleted": 463, "eps": 44734, "gridcharge": [2, 2, 0, 8, 0, 0], "imported": 396, "missing_before_repair": 100447, "repair": 44801}
