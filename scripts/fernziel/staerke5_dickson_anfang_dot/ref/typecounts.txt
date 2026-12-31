@@ -1,0 +1,4 @@
+type 0 arbitrary 0 base 975 orbit 516 all 20475 stab 8:459 16:57
+type 0 arbitrary 1 base 3675 orbit 720 all 77175 stab 1:135 2:66 4:3 8:459 16:57
+type 1 arbitrary 0 base 1950 orbit 1011 all 40950 stab 8:939 16:72
+type 1 arbitrary 1 base 7350 orbit 1407 all 154350 stab 1:279 2:117 8:939 16:72

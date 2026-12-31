@@ -1,0 +1,1 @@
+pair orbits paley-charts.txt 142 5313 stab 8:111 16:31 directed 117619 unordered 59260
