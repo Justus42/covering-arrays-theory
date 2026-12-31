@@ -1,0 +1,71 @@
+## 1 kappa-Lemma in W (alle 1 664 Bahnen, Schwelle k)
+Bereich 1..1836: Anker 1664, durch kappa faellt 69
+## 2 W-Fixpunkt der Paarverbote bei eigener Schwelle k (alle 1 664 Bahnen)
+spalten 49907773 mit_maske 49907773
+fixpunkt: tot 941, davon Kettenlaenge 1 (leerer Pool) 728, laenger 213 (Schritte 28535, max 424)
+neu tote Bahnen (k:Kettenlaenge):
+656:3 754:4 755:4 790:12 794:4 801:2 809:2 811:24 812:4 817:2 819:81 821:262 823:119 824:360 825:307 826:248 827:339 
+828:2 829:113 830:364 831:270 832:424 833:264 834:292 835:306 836:326 839:267 840:361 841:350 842:87 843:335 845:110 
+846:168 847:238 848:228 849:216 850:243 851:279 852:84 853:298 854:389 858:56 859:6 860:56 861:111 862:193 863:24 
+864:17 865:294 866:2 867:2 868:143 870:272 871:231 872:273 875:320 876:358 877:7 879:5 880:164 883:211 884:166 885:5 
+887:211 889:235 890:316 891:118 894:2 895:277 896:3 897:2 898:317 899:7 900:329 901:30 902:6 904:13 905:260 906:14 
+907:283 908:2 910:32 911:34 912:9 914:21 915:2 916:55 918:2 919:14 920:48 921:13 923:32 925:76 926:67 927:39 929:29 
+930:58 934:91 935:55 936:15 940:98 943:120 946:113 947:218 949:155 950:6 951:213 952:216 953:228 955:136 956:148 958:2 
+959:180 960:132 961:68 965:195 966:253 968:264 969:196 972:196 973:177 975:259 976:114 977:261 978:120 979:198 982:170 
+983:15 984:208 985:233 986:162 987:188 988:138 990:206 991:85 992:71 993:16 994:87 995:174 996:197 997:199 999:110 
+1001:211 1004:68 1005:231 1006:182 1009:150 1010:137 1011:54 1012:156 1013:248 1017:205 1018:53 1019:238 1020:209 
+1021:129 1023:112 1024:5 1026:198 1028:132 1029:128 1031:173 1034:65 1035:269 1036:160 1037:94 1038:217 1040:145 
+1041:41 1042:170 1043:3 1044:172 1045:155 1046:167 1049:105 1050:174 1054:138 1056:131 1059:62 1061:66 1062:120 
+1063:168 1064:80 1065:108 1066:64 1068:190 1070:70 1074:113 1075:116 1077:88 1084:167 1087:95 1088:169 1090:122 1093:25 
+1094:84 1095:133 1096:51 1097:49 1099:26 1101:125 1109:114 1111:133 1114:16 1123:70 1126:45 1131:14 1133:36 1134:76 
+1141:3 1143:106 1162:25 1219:32 
+Kettendatei sha256: 83de7ef51f30c294
+kappa-Ausschluesse ausserhalb leerer Pools: 0
+unter den 297 offenen Bahnen tot: 0
+## 3 Unabhaengige Nachpruefung aller Zeugnisketten (pruef_fix.py, Python, gegen.py)
+Ketten 941 Schritte 29263 bestaetigt 29263
+## 4 W-Rangtest mit Q-Zertifikat (936 Bahnen ohne leeren Pool)
+936
+wrang: faellt (zertifikat) 174, nur modulo p ausserhalb (ohnezert) 29, bleibt 733
+wrang tot:
+460 561 581 656 702 709 801 809 814 829 832 835 840 842 849 852 859 860 862 864 865 866 867 872 875 883 884 887 889 890 
+891 894 895 896 897 898 899 900 902 904 906 907 910 911 912 914 915 916 918 919 920 921 923 925 926 927 929 930 934 935 
+936 940 943 946 947 949 950 951 952 953 955 956 958 959 960 961 965 966 968 969 972 973 975 976 977 978 979 982 983 984 
+985 986 987 988 990 991 992 993 994 995 996 997 999 1001 1004 1005 1006 1009 1010 1011 1012 1013 1017 1018 1019 1020 
+1021 1023 1024 1026 1028 1029 1031 1034 1035 1036 1037 1038 1040 1041 1042 1043 1044 1045 1046 1049 1050 1054 1056 1059 
+1061 1062 1063 1064 1065 1066 1068 1070 1074 1075 1077 1084 1087 1088 1090 1093 1094 1095 1096 1097 1099 1101 1109 1111 
+1114 1123 1126 1131 1133 1134 1141 1143 1162 1219
+nur modulo p:
+628 664 679 703 733 736 754 759 764 789 792 794 804 811 812 815 818 819 828 833 836 843 845 846 861 870 876 885 905
+Fixpunkt und Rangtest gemeinsam 168, Vereinigung 219, darunter offene Bahnen 0
+in jedem Rang ausgeschlossen: 947 von 1664
+## 5 Positivkontrollen r7plus (Anker 3, die ersten 10 Raeume ueber O(3), FR 2)
+EXTRA=0 kontrolle anker 3 FR 2 zentrum 3: raeume 10 direkt_deckend 10 gefunden 10 (davon nicht deckend 0) faellt 10 bleibt 0
+EXTRA=4 kontrolle anker 3 FR 2 zentrum 3: raeume 10 direkt_deckend 10 gefunden 10 (davon nicht deckend 0) faellt 10 bleibt 0
+EXTRA=12 kontrolle anker 3 FR 2 zentrum 3: raeume 10 direkt_deckend 10 gefunden 10 (davon nicht deckend 0) faellt 10 bleibt 0
+## 6 Knuth-Schaetzung: Lemma R+ (EXTRA) und volle Zulaessigkeit (THR=1), FR 2, 30 Proben
+EXTRA=0 schaetz 4 FR 2 proben 30 tiefe: 1 208 3.86e+04 6.45e+06 1.04e+09 knoten 1.04e+09 rahmen 3.88e+04 raeume 0
+EXTRA=4 schaetz 4 FR 2 proben 30 tiefe: 1 208 3.86e+04 6.44e+06 1.04e+09 knoten 1.04e+09 rahmen 3.88e+04 raeume 0
+EXTRA=12 schaetz 4 FR 2 proben 30 tiefe: 1 208 3.86e+04 6.39e+06 1.02e+09 knoten 1.03e+09 rahmen 3.88e+04 raeume 0
+EXTRA=13 schaetz 4 FR 2 proben 30 tiefe: 1 208 3.19e+04 4.66e+06 6.7e+08 knoten 6.75e+08 rahmen 3.21e+04 raeume 0
+EXTRA=0 schaetz 100 FR 2 proben 30 tiefe: 1 104 9.68e+03 9.09e+05 9.06e+07 knoten 9.15e+07 rahmen 9.78e+03 raeume 0
+EXTRA=4 schaetz 100 FR 2 proben 30 tiefe: 1 104 9.68e+03 8e+05 7.13e+07 knoten 7.21e+07 rahmen 9.78e+03 raeume 0
+EXTRA=12 schaetz 100 FR 2 proben 30 tiefe: 1 104 9.1e+03 6.98e+05 5.49e+07 knoten 5.56e+07 rahmen 9.2e+03 raeume 0
+EXTRA=13 schaetz 100 FR 2 proben 30 tiefe: 1 104 7.69e+03 5.01e+05 3.53e+07 knoten 3.58e+07 rahmen 7.8e+03 raeume 0
+EXTRA=0 schaetz 300 FR 2 proben 30 tiefe: 1 43 1.54e+03 4.84e+04 1.81e+06 knoten 1.86e+06 rahmen 1.58e+03 raeume 0
+EXTRA=4 schaetz 300 FR 2 proben 30 tiefe: 1 43 1.54e+03 2.52e+04 5.24e+05 knoten 5.51e+05 rahmen 1.58e+03 raeume 0
+EXTRA=12 schaetz 300 FR 2 proben 30 tiefe: 1 43 1.4e+03 2.12e+04 3.65e+05 knoten 3.87e+05 rahmen 1.44e+03 raeume 0
+EXTRA=13 schaetz 300 FR 2 proben 30 tiefe: 1 43 1.11e+03 1.09e+04 1.45e+05 knoten 1.57e+05 rahmen 1.15e+03 raeume 0
+EXTRA=0 schaetz 340 FR 2 proben 30 tiefe: 1 57 1.39e+03 3.39e+04 9.78e+05 knoten 1.01e+06 rahmen 1.45e+03 raeume 0
+EXTRA=4 schaetz 340 FR 2 proben 30 tiefe: 1 57 1.39e+03 1.51e+04 2.11e+05 knoten 2.27e+05 rahmen 1.45e+03 raeume 0
+EXTRA=12 schaetz 340 FR 2 proben 30 tiefe: 1 57 1.37e+03 1.32e+04 1.57e+05 knoten 1.72e+05 rahmen 1.43e+03 raeume 0
+EXTRA=13 schaetz 340 FR 2 proben 30 tiefe: 1 57 737 4.32e+03 3.42e+04 knoten 3.94e+04 rahmen 794 raeume 0
+THR=1 schaetz 700 FR 2 proben 30 tiefe: 1 143 2.7e+04 4.65e+06 7.73e+08 knoten 7.78e+08 rahmen 2.71e+04 raeume 0
+THR=1 schaetz 1810 FR 2 proben 30 tiefe: 1 199 3.56e+04 6.31e+06 1.04e+09 knoten 1.05e+09 rahmen 3.58e+04 raeume 0
+## 7 Vollaufzaehlung zum Vergleich (Knoten, nicht Zeit; Zeiten im Bericht)
+EXTRA=0 anker 300 b 01235748A69 zentrum -1 minpool 43 knoten 1635818 rahmen 1546 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0
+EXTRA=4 anker 300 b 01235748A69 zentrum -1 minpool 43 knoten 483589 rahmen 1546 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0
+EXTRA=8 anker 300 b 01235748A69 zentrum -1 minpool 43 knoten 430639 rahmen 1412 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0
+EXTRA=12 anker 300 b 01235748A69 zentrum -1 minpool 43 knoten 348047 rahmen 1412 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0
+EXTRA=0 anker 340 b 0123579A468 zentrum -1 minpool 57 knoten 1717831 rahmen 57 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0
+EXTRA=13 anker 340 b 0123579A468 zentrum -1 minpool 57 knoten 523378 rahmen 57 raeume 0 faellt 0 bleibt 0 unbehandelt 0 ohnezert 0

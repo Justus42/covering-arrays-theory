@@ -5941,3 +5941,75 @@ Lieferung: [`LEMMA_Z_KAPPA_R_ASTRA.md`](LEMMA_Z_KAPPA_R_ASTRA.md), Kontrollrechn
 - **Folge (C):** Die Bedingung (K) aus Nr. 449, Korollar H3, ist **falsch**. Der Grenzwert lim K_r/(r(r−1)) existiert und liegt zwischen 1/4 und 1/3 (mit Nachtrag 389 höchstens 1/3 − 1/60 000 000). Die Würfelhierarchie liefert bei festem r höchstens den Faktor 4 vor Q. **Lemma Z bleibt offen.**
 - **Reproduktion (Claude):** `check.py` in 5 s, Ausgabe gleich `reference.txt` (Konstruktion bei kleinem Parameter: ε = 1 206, D = 76 855, h-Verteilung bis h = 5).
 - **Einordnung (Claude):** C bis zur Fremdgegenlese, kein Eintrag. Wenn die Gegenlese hält, ist die Hierarchie-Route nach Nr. 448/449 geschlossen. Für Lemma Z bleibt das lokale Ziel aus Nr. 448 (D(T) gegen (i)–(iii)), aber ohne Zerlegung in feste Würfel. Die Implikation in Nr. 449 bleibt richtig; nur ihre Voraussetzung ist dann unerfüllbar.
+
+## Nachtrag 391 – Dot: Stärke 5, Dichtestarrheit über Dreiecke (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_REGULAERE_DICHTE_DOT.md`](STAERKE5_REGULAERE_DICHTE_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_regulaere_dichte_dot/`](../../scripts/fernziel/staerke5_regulaere_dichte_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Weg (b) des Auftrags gelingt deutlich: Die Schwellen für vollständige Starrheit sinken stark. Die unbedingte Dichtebedingung bleibt offen (teilweise positiv, C).
+- **Satz D1 (C):** Drei gegenseitig gute Sterne mit mehr als 2p − 4 gemeinsamen guten Nachbarn haben denselben Körper in einer gemeinsamen Dreiachsengauge. Der Körper wird direkt aus den Quotienten erzeugt (V ≅ Faserprodukt zweier Quotienten); keine gemeinsame Matrixebene nötig.
+- **Satz D2 (C):** t passende Sterne erzwingen einen K-Block mit b ≥ q − ⌊Σd_i/(t−1)⌋ (Verluste nur einmal gezählt).
+- **Satz R⁺ (C):** Verschärfung von R*: ein regulärer Außenträger trifft den K-Block in ≤ 2p − 2 Komponenten (Normgleichung mit zwei Einzelfasern).
+- **Satz D3 (C):** Mit Mantel-Schranke für Dreiecke: vollständige Starrheit bei ≤ 1 Regulus-Ersetzung ab p ≥ 7, bei ≤ 2 ab p ≥ 11, markierungsfrei (vorher 17 bzw. 29).
+- **Satz S (C):** Höchstens zwei Regulus-Ersetzungen einer regulären Spreizung sind in geeigneter Markierung stets eine zweiklassige André-Ersetzung (Stabilisator eines Gegenregulus ist K-linear, (S2)); jeder andere reguläre Träger trifft in ≤ p + 5 oder ist der alternative Träger mit 2p + 4.
+- **Korollar 49 (C):** Bei p = 7 und ≤ 2 Ersetzungen genügt ein kompatibles dominantes Dreieck oder ein kompatibles Paar mit ≥ 18 gemeinsamen guten Nachbarn für vollständige Starrheit. Rest b ∈ {17, 18, 19} genau beschrieben.
+- **Hürde:** Bei p = 7, d = 16 erzwingt die Dichte kein Dreieck; eine abstrakte Graphrelaxierung zeigt, warum reine Zählung nicht reicht.
+- **Reproduktion (Claude):** `sh run.sh` in 6 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Ordnung 49 ist für Familien mit ≤ 2 Ersetzungen auf ein lokales Dreiecks-/Paarkriterium zurückgeführt. Satz S ist geometrisch eigenständig; Dot beansprucht für die Regulusgeometrie keine Neuheit.
+
+## Nachtrag 392 – Gegenlese Helium zu Dots Stärke-5-Transportstrang (Nachträge 379, 380, 388), #904, 30.12.2026
+
+Lieferung: [`GEGENLESE_STAERKE5_TRANSPORT_HELIUM.md`](GEGENLESE_STAERKE5_TRANSPORT_HELIUM.md), unabhängiger Prüfer unter `scripts/fernziel/gegenlese_staerke5_transport_helium/`. Andere Modellfamilie als der Autor (Google gegen OpenAI). Gebündelte Gegenlese. Kurzabnahme.
+
+- **Urteil:** Zwölf Aussagen; elf halten, eine hält nicht.
+  - **Halten:** Satz T (Holonomie (TH) notwendig und hinreichend), Satz F mit Mehrheitskorollar, Satz N, Satz G (Normalform, (CT), (MR) exakt), Satz L (linearer E-Test, Rang 0 oder 4), Satz M1, M2, Satz P, Satz R*, Satz I, Satz A* mit Schwellentafel.
+  - **(M3) hält nicht:** Der Beweis wendet (M2) auf gemeinsame Nachbarn an, (M2) beschränkt aber nur richtungsgleiche gemeinsame Defektkanten. Die Schranke t ≤ a + b − 2p + 3 ist damit unbewiesen. Aus Satz M tragen nur (M1) und (M2).
+- **Folgen:** Nachtrag 385 nutzt (M3) nur in der Hürdenbeschreibung, kein Satz dort hängt daran. Nachtrag 391 (R⁺, D1–D3, S) baut nicht auf (M3) auf.
+- **Teil 2 (V):** (M3) bräuchte eine Richtungskorrektur; Satz I hat Spielraum (inzwischen durch Nachtrag 391 genutzt); der unbedingte Übergang zu lokal dichten Teilspreizungen bleibt die Hürde.
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, „independent checks reproduced byte-identically“.
+- **Einordnung (Claude):** Die Kernsätze des Strangs sind **B**, eingetragen als **Nr. 452**; (M3) ausdrücklich ausgenommen.
+
+## Nachtrag 393 – Gegenlese Opus zu Astras quadratischem Wachstum (Nachtrag 390), #905, 30.12.2026
+
+Lieferung: [`GEGENLESE_KAPPA_R_OPUS.md`](GEGENLESE_KAPPA_R_OPUS.md), eigenes Prüfpaket unter `scripts/fernziel/gegenlese_kappa_r_opus/` (nach dem Text geschrieben, Astras Skript nur zum Vergleich). Andere Modellfamilie als die Autorin (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** 21 Punkte; alle halten, einer mit Korrektur (Nr. 19: obere Konstante 1/3 − 1/60 000 000 nach Nachtrag 389), zwei mit Präzisierung.
+  - Die Vorgabe P ist schon innerhalb eines Schnitts nicht geradeneinfach (bis zu drei Kollisionen je ausgezeichnetem Schnitt); §3.3 erfasst das korrekt.
+  - Die Wahl der Hälften braucht die Versätze; ohne sie gäbe es ungerade Kreise.
+  - Das Rundungslemma ist ein bekannter Satz (Kahn 1996, fraktionale Frankl–Rödl–Pippenger-Form).
+  - Neu ist die Schranke erst ab r = 6 (r = 4: 3 < 4, r = 5: gleich der alten).
+  - Bei kleinem q sieht man das Wachstum nicht (D/(qε) bei r = 4, p ≤ 7 um 1).
+- **Bestätigt:** liminf_q κ_r(q) ≥ r(r−1)/4 für jedes feste r ≥ 4; (K) aus Nr. 449 ist falsch; über H1 ist der Faktor vor Q bei festem r für jedes große q höchstens 4 + o(1).
+- **Reproduktion (Claude):** `run_all.sh` in 148 s, „OK: Ausgabe gleich reference.txt“.
+- **Einordnung (Claude):** Astras Satz (b) ist **B**, eingetragen als **Nr. 451**. Die Würfelhierarchie ist als Route zu Lemma Z damit geschlossen.
+
+## Nachtrag 394 – Dot: Stärke 5, Achsenbüschel und Restfälle b = 17–19 (Upload), 30.12.2026
+
+Lieferung: [`STAERKE5_REGULAERE_ACHSEN_DOT.md`](STAERKE5_REGULAERE_ACHSEN_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_regulaere_achsen_dot/`](../../scripts/fernziel/staerke5_regulaere_achsen_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Weg (b) gelingt: Alle drei Restfälle b = 17, 18, 19 aus Nachtrag 391 fallen (C).
+- **Satz KQ (C):** Für einen Außenpunkt u, der an einem K-passenden Anker a gut ist, schneidet H_u = K L_u die Eigenachsen zweier weiterer K-linearer Sterne i, j je in zwei Punkten, und dieselbe Baer-Konjugation von H_u vertauscht beide Paare.
+- **Satz AB (C):** Durch einen festen Anker gibt es höchstens 2p − 2 Geraden, auf denen zwei solche Achsenpaare gemeinsam vertauscht werden, sofern ij an keinem Ende Eigenachse ist (Doppelverhältnis in F_p, quadratische Gleichung je Wert). Lokal scharf; ohne die Nichtachsen-Annahme falsch (Gegenprobe).
+- **Anwendung:** Bei p = 7 braucht der passende Anker mindestens 16, 15 bzw. 14 äußere Spannebenen, AB erlaubt höchstens 12. Zwei geeignete saubere alternative Sterne existieren, weil höchstens 2m von C(m, 2) Paaren verboten sind.
+- **Korollar 49′ (C):** Bei Ordnung 49 und höchstens zwei Regulus-Ersetzungen je Stern genügt **ein kompatibles dominantes Paar** für vollständige Starrheit. Offen bleibt die Existenz eines solchen Paars.
+- **Eingänge:** S2/S3/R⁺ und D1–D3 aus Nachtrag 391 sind noch nicht fremd gegengelesen; Dot führt sie getrennt als übernommen.
+- **Reproduktion (Claude):** `sh run.sh` in 2 s, „all checks OK“.
+- **Einordnung (Claude):** C, kein Eintrag. Zusammen mit Nachtrag 391 gegenzulesen.
+
+## Nachtrag 395 – Opus: obere MDS-Kante p = 11, Schnittkriterien, #907, 30.12.2026
+
+Lieferung: [`MDS_OBERE_KANTE_P11_SCHNITT_OPUS.md`](MDS_OBERE_KANTE_P11_SCHNITT_OPUS.md), Programme und Referenzausgabe unter `scripts/fernziel/mds_p11_schnitt/` (benutzt `../mds_p11_rang7_rest`). Kurzabnahme.
+
+- **Ergebnis:** Kein Kriterium schneidet an Teilräumen der Dimension ≤ 3; keine der 297 offenen Rang-7-Bahnen ist geschlossen. Die Abbruchregel greift.
+- **Monotonie-Hürde (C):** Alle bisherigen Bedingungen sind für das Überleben von U nach oben abgeschlossen. Ein Teilraum kann also nur fallen, wenn jeder Siebenerraum darüber scheitert. Das erklärt, warum fast alle Suchknoten Dimension 4 haben.
+- **Lemma Z⁺, R⁺ (C):** Mz = 0 für jedes Nicht-Permutationsziel, Zeilen aller Paare bekannter aktiver Punkte. Der Suchbaum schrumpft bei großem k um das 12- bis 26-Fache, aber die Rechenzeit je Bahn sinkt nicht.
+- **κ-Lemma (C):** wirkt nur auf Bahnen mit leerem Pool.
+- **Satz F (C):** 941 Bahnen sind in keinem Rang minimale Ankerbahn, davon 213 neu (k von 656 bis 1 219), mit unabhängiger Python-Nachprüfung aller 941 Zeugnisketten.
+- **W-Rangtest mit Q-Zertifikat:** 174 Bahnen.
+- **Zusammen in jedem Rang ausgeschlossen:** 947 von 1 664 Ankerbahnen. Für Rang 8 und 9 bleiben 717 offen, darunter alle 297 aus Rang 7.
+- **Einschätzung Opus:** Ein allgemeines Rangargument ist nicht in Sicht. Ohne eine Bedingung, die beim Vergrößern von U schwerer wird, bleibt es bei Aufzählung je Rang. Die günstigsten 40 der 297 Bahnen ließen sich in etwa 1,3 CPU-h schließen.
+- **Reproduktion (Claude), teilweise:**
+  - Abschnitte 1–2 von `run_all.sh` (κ-Lemma über alle 1 664 Bahnen, W-Fixpunkt mit 941 toten Bahnen und Kettenliste) zeilengenau gleich `ausgabe.txt`, rund 20 min mit `JOBS=2`.
+  - Abschnitt 3 (Python-Nachprüfung der Ketten) wurde hier vom Kernel aus Speichermangel abgebrochen (Maschine mit 7 GB).
+  - Der Rest (W-Rangtest, Knuth-Schätzungen) wurde nicht wiederholt.
+- **Einordnung (Claude):** C, kein Eintrag; Fremdgegenlese ausstehend. Die obere Kante p = 11 steht damit an einer methodischen Grenze: Weiter nur mit einer nach unten wirkenden Bedingung, nicht mit mehr Rechenzeit.
