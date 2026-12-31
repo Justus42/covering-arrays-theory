@@ -1,0 +1,38 @@
+p=5 moment_max=18 line_max=15 line_rest=28
+p=7 moment_max=27 line_max=27 line_rest=1
+p=11 moment_max=56 line_max=54 line_rest=7870
+p=13 moment_max=73 line_max=72 line_rest=333
+p=17 moment_max=112 line_max=111 line_rest=318
+p=19 moment_max=134 line_max=134 line_rest=12066
+p=23 moment_max=181 line_max=181 line_rest=23564
+p=29 moment_max=262 line_max=262 line_rest=52421
+p=31 moment_max=291 line_max=290 line_rest=364630
+p=5 line-moment excludes b=16..24
+p=7 integer moment excludes b=28..48
+boundary 5 16 m 9 moments 635 2880 13800 c 4 f 27 29 D 20
+  f 27 singles 0 E 40 L_min 5 cost_min 180
+  f 28 singles 2 E 20 L_min 5 cost_min 180
+  f 29 singles 4 E 0 L_min 5 cost_min 180
+boundary 7 26 m 23 moments 2425 15600 105300 c 6 f 92 103 D 31
+  f 92 singles 0 E 486 L_min 12 cost_min 612
+  f 93 singles 2 E 444 L_min 12 cost_min 612
+  f 94 singles 4 E 402 L_min 12 cost_min 612
+  f 95 singles 6 E 360 L_min 12 cost_min 612
+  f 96 singles 8 E 318 L_min 11 cost_min 572
+  f 97 singles 10 E 276 L_min 11 cost_min 572
+  f 98 singles 12 E 234 L_min 11 cost_min 572
+  f 99 singles 14 E 192 L_min 11 cost_min 572
+  f 100 singles 16 E 150 L_min 11 cost_min 572
+  f 101 singles 18 E 108 L_min 11 cost_min 572
+  f 102 singles 20 E 66 L_min 11 cost_min 572
+  f 103 singles 22 E 24 L_min 11 cost_min 572
+boundary 7 27 m 22 moments 2424 16848 122148 c 7 f 88 92 D 15
+  f 88 singles 0 E 244 L_min 11 cost_min 198
+  f 89 singles 2 E 188 L_min 11 cost_min 198
+  f 90 singles 4 E 132 L_min 11 cost_min 198
+  f 91 singles 6 E 76 L_min 11 cost_min 198
+  f 92 singles 8 E 20 L_min 11 cost_min 198
+b=27 sole line-moment state (88, 0, 11, 0, 244, 220)
+paired b=27 4 7 repeats_min 7 5 required 135 pair_capacity 110
+p=7 final max nonfull b=25; p=5 final upper b=15 (not attained claim)
+joint frame bound: 10 * 21 = 210; global invariant components <= 27

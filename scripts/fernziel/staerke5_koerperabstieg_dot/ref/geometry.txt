@@ -1,0 +1,26 @@
+moment 5 15 N,S,T 636 2520 10710 f 11 E 530 rich 0
+moment 5 16 N,S,T 635 2880 13800 f 10 E 380 rich 0
+moment 5 18 N,S,T 633 3672 22032 f 8 E 546 rich 0
+Baer sublines 5 130 pair intersections [(0, 1950), (1, 1560), (2, 4875)]
+perspective centers 5 0 1 1 1 6
+perspective centers 5 5 6 1 2 6
+perspective centers 5 2 7 2 3 6
+moment 5 10 N,S,T 641 1080 2340 f 46 E 510 rich 6
+actual partial pseudo-arc 5 block 10 foreign 2 triples 220 endomorphism_dims 2 1 free overlap 6
+tangent support double counterprobe 5 pair ranks 4,4; triple rank 4<6
+full regular control 5 size 25 endomorphism_dim 2
+five-chart actual rank probe 5 five-tuples 21 good quotient triples 4 of 10
+moment 7 25 N,S,T 2426 14400 90300 f 27 E 3858 rich 0
+moment 7 26 N,S,T 2425 15600 105300 f 24 E 3342 rich 0
+moment 7 27 N,S,T 2424 16848 122148 f 23 E 3884 rich 0
+moment 7 28 N,S,T 2423 18144 140994 f 22 E 3290 rich 0
+Baer sublines 7 350 pair intersections [(0, 18375), (1, 8400), (2, 34300)]
+perspective centers 7 0 1 1 1 8
+perspective centers 7 7 8 1 2 8
+perspective centers 7 2 9 2 3 8
+moment 7 21 N,S,T 2430 10080 45990 f 43 E 3010 rich 1
+actual partial pseudo-arc 7 block 21 foreign 2 triples 1771 endomorphism_dims 2 1 free overlap 8
+tangent support double counterprobe 7 pair ranks 4,4; triple rank 4<6
+full regular control 7 size 49 endomorphism_dim 2
+five-chart actual rank probe 7 five-tuples 21 good quotient triples 4 of 10
+all direct geometric checks passed

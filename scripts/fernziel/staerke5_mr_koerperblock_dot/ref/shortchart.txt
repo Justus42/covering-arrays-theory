@@ -1,0 +1,4 @@
+actual short CT/MR Twist 5 T [1, 2, 3] visible 10 hidden [(0, 2, 3, 4), (0, 3, 4, 4)] CT 108 MR [360, 630, 252]
+actual short CT/MR Hermite 5 T [5, 6, 7] visible 13 hidden [(0, 1, 3, 2), (1, 2, 0, 1)] CT 198 MR [858, 2145, 1287]
+actual short CT/MR Twist 7 T [1, 2, 3] visible 22 hidden [(0, 4, 1, 1), (0, 6, 2, 4)] CT 630 MR [4620, 21945, 26334]
+actual short CT/MR Hermite 7 T [7, 8, 9] visible 26 hidden [(2, 0, 4, 5), (3, 5, 0, 1)] CT 900 MR [7800, 44850, 65780]

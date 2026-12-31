@@ -1,0 +1,11 @@
+centralizers 5 nonscalar 620 irreducible field algebras 10
+centralizers 7 nonscalar 2394 irreducible field algebras 21
+partitions 52
+  (5,) pair 10 triple 10 multiplicity 1
+  (4, 1) pair 6 triple 4 multiplicity 5
+  (3, 2) pair 4 triple 1 multiplicity 10
+  (3, 1, 1) pair 3 triple 1 multiplicity 10
+  (2, 2, 1) pair 2 triple 0 multiplicity 15
+  (2, 1, 1, 1) pair 1 triple 0 multiplicity 10
+  (1, 1, 1, 1, 1) pair 0 triple 0 multiplicity 1
+bound: total pair visible <=320, one <=32

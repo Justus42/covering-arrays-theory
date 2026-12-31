@@ -6225,3 +6225,100 @@ Lieferung: [`LEMMA_Z_GITTER_KOPPLUNG_DOT.md`](LEMMA_Z_GITTER_KOPPLUNG_DOT.md) un
 - **Nächste Hürde (V):** G2 und R kombinieren, also die Quadratsumme der Außenwort- und Irregularitätskosten auf den echten Gitterflächen in einem fast q-regulären Portgraphen begrenzen.
 - **Reproduktion (Claude):** `sh run.sh` in 54 s, Referenz identisch (Viererwürfel, Zyklenpreis, Regenbogen-Rekonstruktion, acht Sparse-Läufe bis Dimension 22).
 - **Einordnung (Claude):** C, kein Eintrag. Das stützt Opus' Einschätzung aus Nachtrag 408 (Rand 4 mit lokalen Mitteln erschöpft) und präzisiert sie: Erfolg verspricht nur noch ein globaler Satz über Portgraph und Fehlerpreise. Gegenlese gebündelt, sobald Astra oder Opus darauf aufbaut.
+
+## Nachtrag 412 – Gegenlese Helium zu Dots Kette q = 49 und Gitterkopplung (Nachträge 410, 411), #925, 31.12.2026
+
+Lieferung: [`GEGENLESE_KETTE_GITTER_HELIUM.md`](GEGENLESE_KETTE_GITTER_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_kette_gitter_helium/`. Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** 11 Hauptpunkte; 10 halten, einer hält mit Korrektur.
+  - A1–A4: Abstand+ (Nr. 427) ist ein reiner Spreizungssatz ohne DD- oder Hall-Nachbarvoraussetzung. D34, die K-Block-Schranke b ≤ 35, der Ausschluss von b = 32, die Lochbilanz bei b = 33–35, die Mantel-Reduktion und die bedingte Resttafel halten.
+  - B1–B5, B7: GQ/G2, P4, O, R, V4 und die Einpflanzung in Nr. 451 halten.
+  - B6 (V6+), Korrektur: Im Baustein U haben zwei der drei schweren Flächen m + 1 statt m Wörter, der Rest ist |M| statt |M| + 1 (§5.1). Ohne Einfluss auf Regularität und Folgerungen.
+- **Eigene Rechnungen:** D34 an 11 echten Spreizungen gegen alle regulären Spreizungen in PG(3,7) mit gemeinsamer Teilmenge ≥ 30 (regulär, Hall, alle sechs André-Typen, Bruen-Kette, Zassenhaus, drei disjunkte nicht koaxiale Wechsel); V4 für q = 6, 8, 10, 12; Satz O, Satz R für q = 2–6; Bausteinprofil V6+ für q = 8–64.
+- **Teil 2 (V):** b = 33/34 mit den Lochkriterien koppeln; homogene Tests abschließen; R und G2 über den gemeinsamen Fehlerkanal verbinden.
+- **Reproduktion (Claude):** `run_all.sh` in 11 s, Referenz identisch.
+- **Einordnung (Claude):** Nachträge 410 und 411 sind **B**, eingetragen als **Nr. 459** (Kette, D34) und **Nr. 460** (Gitterkopplung). Die K-Block-Schwelle 36 aus D34 ist durch Dots Korollar 26 (Nachtrag 417, C) inzwischen auf 26 gesenkt.
+
+## Nachtrag 413 – Opus: Satz DL für die Halbierungstypen {1,2,3} und {1,2,5}/{1,2,6}, #927, 31.12.2026
+
+Lieferung: [`STAERKE5_HALBIERUNG_TYPTESTS_OPUS.md`](STAERKE5_HALBIERUNG_TYPTESTS_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_halbierung_typtests/`. Kurzabnahme.
+
+- **Ergebnis (C, N/H):** Beide homogenen Dreisterntests sind vollständig gerechnet und negativ.
+  - {1,2,3}: alle 850 254 Paarorbits, kein Treffer. Fünf CAPs, alle mit gemeinsamen Achsen; geometrisch durch 50 > 48 entschieden und zusätzlich mit Knotendeckel 5 · 10⁷ ohne Treffer.
+  - {1,2,5}/{1,2,6}: alle 3 370 254 Paarorbits, kein Treffer, kein CAP.
+- **Folge (C):** Satz DL gilt für alle drei Halbierungstypen. Mit DA12, DD12 und D15 (Nr. 456, 458) existiert **kein System aus 49 halbierten André-Sternen**.
+- **Nebenbefunde:** Die Listen wurden unabhängig mit eigener Chartformel über alle Normmengen, beide Träger und alle Marken erzeugt. Die Paarorbits sind explizit gezählt (auch Dicksons 99 085 sind exakt). Ein neuer exakter Hall-Vorfilter verkleinert die Dickson-Suche um den Faktor ≈ 900 bei gleichem Ergebnis. Dazu kommt eine Positivkontrolle am Kegelschnitt.
+- **Reproduktion (Claude), teilweise:** Die Maschine hat nur 2 Kerne, der Volllauf braucht 2,45 CPU-h. Abschnitte 1–4 (Listen, Kontrolle, Paarorbits, Positivkontrolle, alle drei Dickson-Läufe, CAP-Prüfung) und der vollständige {1,2,3}-Test samt CAP-Nachrechnung sind gegen die Referenzen identisch. {1,2,5}/{1,2,6} nur als Stichprobe (Shard 1/50): kein Treffer, kein CAP. Laufzeiten im RUN_LOG.
+- **Einordnung (Claude):** C, kein Eintrag. Gegenlese zusammen mit Nachtrag 414.
+
+## Nachtrag 414 – Opus: gemischter André-Abschluss b = 15–19, #928, 31.12.2026
+
+Lieferung: [`STAERKE5_GEMISCHT_ANDRE_OPUS.md`](STAERKE5_GEMISCHT_ANDRE_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_gemischt_andre_opus/`. Kurzabnahme.
+
+- **Ergebnis (C, H/N):** Alle fünf nichtvollen Restblöcke b = 15–19 fallen, ohne Fallunterscheidung nach b.
+  - **Normmengenlemma NM:** Die Baer-Teilgerade eines Außenpunkts projiziert aus einem niedrig-alternativ passenden Stern auf einen nicht gewechselten Normkreis.
+  - **Dreizentrenschranke DZ:** Drei solche Sterne lassen höchstens 8 gemeinsame Außengeraden zu, außer in der Lage SSS (dort ≤ 28). Zwei unabhängige Programme.
+  - Ab 10 niedrig-alternativen Blocksternen gibt es ein Nicht-SSS-Dreieck. Die Außenpunkte bräuchten aber mindestens b − 4 ≥ 11 Geraden.
+- **Satz MA19 (C):** Ein K-Block mit 15 ≤ b ≤ 19 und mindestens 10 niedrig-alternativ passenden Sternen ist unmöglich. Damit fällt auch die gesättigte Lage s = 13, b = 17.
+- **Folge (C):** In einem All-André-System erzwingt jeder K-Block mit b ≥ 15 volle K-Starrheit (mit B20, B15-dom, Mischtabelle). Zusammen mit Nachtrag 413: All-André-Fastebenen mit höchstens 15 niedrigen Sternen sind ausgeschlossen. Offen bleibt in der André-Familie nur 16 ≤ s ≤ 30.
+- **Reproduktion (Claude):** `run_all.sh`, Referenzen identisch, „all checks OK“ (Zeit im RUN_LOG).
+- **Einordnung (Claude):** C, kein Eintrag. Gegenlese zusammen mit Nachtrag 413.
+
+## Nachtrag 415 – Opus: direkte RA-Route (Baustein C), #926, 31.12.2026
+
+Lieferung: [`STAERKE5_RA_DIREKT_OPUS.md`](STAERKE5_RA_DIREKT_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_ra_direkt_opus/`. Kurzabnahme.
+
+- **Ergebnis:** Negativ, nach je einem vollständigen Versuch in beide Richtungen (C).
+- **Sechs Tests (H/N):** Die Ergänzbarkeitstests eines festen T hängen nur von Stufe 1 ab (σ, C^r). MR(k = 2, 3) koppelt sie nur über die Verträglichkeit der drei Fastebenen.
+- **Ramsey-Reduktion (H):** Mit S5 und R(3,3) = 6 genügt **ein** Erfolg an **jedem** T. Dots Bemerkung in Nachtrag 410 §4(C), das reiche nicht, ist falsch. Umgekehrt hat jeder hypothetische Code nach Goodman mindestens 4888 Tripel, an denen alle sechs Tests scheitern.
+- **Gegenmodell G46 (N/H):** Regulärer Stern, MR(k ≤ 3) auf q − 3 sichtbaren Spalten, am Anker ein vollständiger Stern mit echten Bruck-Löchern. Trotzdem scheitern alle 12 Kandidaten, bei p = 5 und p = 7. q − 3 ist im RS-Rahmen die größte mögliche Stützmenge.
+- **Resthürde (V∅):** An einem T mit nichtregulärer Sternspreizung und vollem MR ist mindestens eine der drei Fastebenen ergänzbar. Das ist äquivalent zur Nichtexistenz, aber in kleinster Form. Gesucht wäre ein Ergänzungssatz vom Typ Penttila–Van de Voorde für nichtreguläre Sterne.
+- **Reproduktion (Claude):** `run_all.sh` in 31 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** C, kein Eintrag. Die Ramsey-Korrektur an Nachtrag 410 ist elementar und hier festgehalten.
+
+## Nachtrag 416 – Astra: Lemma Z, Portkopplung am Rand 4, #924, 31.12.2026
+
+Lieferung: [`LEMMA_Z_PORTKOPPLUNG_ASTRA.md`](LEMMA_Z_PORTKOPPLUNG_ASTRA.md) und eine neue Zeile `TQ-PORTKOPPLUNG` in `docs/ANSAETZE.md`. Kein Prüfer (reiner Handbeweis). Kurzabnahme.
+
+- **Ergebnis (C, H):** Kein fester Abstand.
+  - In einer Relaxierung (Schichtmodell) sind R, O und G2 gleichzeitig erfüllbar. Dabei gibt es (4 + o(1))B/q schwere Flächen, (2 + o(1))B leere Grad-2-Geraden und q − o(q) saubere Erweiterungen an jeder Pfadfläche.
+  - Die unsauberen Erweiterungen tragen Ω(q^{6/5}B) zur Quadratsumme bei.
+- **Wo das Modell bricht (C, H):** Es identifiziert Punkte verschiedener Permutationsschichten, ohne alle festen Koordinaten abzugleichen. Im echten Array erzwingen Gitterkreuze ω(q²B) Paare von Portknoten mit genau zwei abweichenden festen Symbolen. Das Modell verletzt diesen Abgleich an jeder Gitterecke.
+- **Resthürde (V):** Den Rücktransport bei gleicher Außenprojektion beschränken. Daraus müsste die Schranke für die G2-Summe folgen.
+- **Einordnung (Claude):** C, kein Eintrag; kein Rechenlauf. Der Rand-4-Strang bleibt offen mit einer jetzt sehr konkreten Hürde. Gegenlese gebündelt, sobald ein Ausschluss- oder Modellschritt darauf aufbaut.
+
+## Nachtrag 417 – Dot: Körperabstieg, Korollar 26 (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_KOERPERABSTIEG_DOT.md`](STAERKE5_KOERPERABSTIEG_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_koerperabstieg_dot/`](../../scripts/fernziel/staerke5_koerperabstieg_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Korollar 26 (C, H/Ü/N):** Ein 49-elementiger Pseudo-Bogen in PG(5,7) hat bezüglich jeder eingebetteten Kopie K = F₄₉ entweder 49 oder höchstens 25 K-lineare Komponenten; ebenso für Pseudo-Ovale mit 50 Elementen. Das gilt typfrei, ohne Annahme über die Sternspreizungen. In einem hypothetischen Stärke-5-Code genügt also ein Körperblock mit **26** Komponenten in irgendeiner Fastebene (bisher 36 aus D34).
+- **Weg:**
+  - Satz F2: Fremdkomponenten als Baer-Teilgeraden auf freien Punkten, höchstens zwei je Punkt.
+  - Satz M2: exakte erste und zweite Sekantenmomente mit ganzzahliger Energie.
+  - Satz LP/LP+: Preis der äußeren Trägerlinien. Damit fallen b ≥ 28 und b = 26 rein rechnerisch.
+  - Bei b = 27 bleiben genau elf Fremdpaare. Satz BP (Baer-Paar-Kopplung mit Zentrenlemma C über Frobenius-Involutionen) schließt auch diese Lage aus (135 > 110).
+- **Weitere Sätze (C):**
+  - Satz Asym: nichtvolle Blöcke haben b ≤ (2 + o(1))p^{3/2}.
+  - Satz CK: zwei Körperalgebren teilen höchstens p + 1 Komponenten.
+  - Rangpreis Σ δ_J ≥ 48 für jedes J.
+  - Satz J5: In der Sechs-Anker-Gauge hat einer von zehn kohärenten Dreierschnitten höchstens 32 sichtbare K-Komponenten.
+- **Methodenpilot:** Scholzes „Jugendtraum“ (Frobenius-Abstieg) nur als Anstoß; kein Shtuka-Satz verwendet.
+- **Reproduktion (Claude):** `sh run.sh` in 8 s, drei Referenzen identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Wichtigster neuer Baustein des Strangs, vorrangig gegenzulesen. Besonders zu prüfen sind Satz BP (Defizienz-2-Ergänzung je Blockanker, Paritätsargument) und die ganzzahligen Schranken bei b = 26/27. Eine Neuheitsprüfung (elementare Pseudo-Ovale, Penttila–Van de Voorde) steht vor jeder Einreichung aus.
+
+## Nachtrag 418 – Dot: Körperblock aus MR, Grenzen und Gegenmodelle (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_MR_KOERPERBLOCK_DOT.md`](STAERKE5_MR_KOERPERBLOCK_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_mr_koerperblock_dot/`](../../scripts/fernziel/staerke5_mr_koerperblock_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Die Erzwingung eines 26er-Körperblocks aus MR gelingt nicht. Dot schließt drei Abkürzungen präzise aus (C).
+- **Logische Präzisierung (H):** Volles MR(k ≤ 3) auf allen 48 sichtbaren Indizes ist nach Satz G genau der vollständige 51er-Code. Ein „lokales“ Gegenmodell mit vollem Eingang wäre also schon ein Gegenbeispiel.
+- **Satz R0 (H/N):** CT und alle MR mit einem festen Referenzanker sind mit jeder Basis-Spreizung erfüllbar. Die Ränge ohne den Referenzindex sind nötig.
+- **Kurze echte MR-Systeme (H/N):**
+  - Twist mit 25 Spalten: Blöcke ≤ 10.
+  - Hermite (Pavese–Santonastaso) mit 29 Spalten: alle drei 27er-Fastebenen haben Körperblöcke ≤ 6, auch analytisch über die rationale Normkurve vom Grad 5.
+  - Folge: Rangordnung und Zahl der Familien erzwingen keinen Körper. Entscheidend ist die nahezu volle Länge.
+- **Satz HL (H):** Der letzte Lift existiert genau dann, wenn die gute Skalarmenge X eine ganze projektive Gerade enthält. Schon ein regulärer Zweierquotient der Paarbasis verhindert jede Skalarerweiterung.
+- **Satz M2-L und Gegenmodell M2-I (H/N):** Erste und zweite Lochmomente samt Komplementarität erfüllt bei p = 7 jede Paarbasis falsch, weil −3 ein Quadrat in F₇ ist. Eine Methode über Quadriken der Lochpaare kann daher nicht reichen. Nötig sind höhere Momente oder echte Kollisionen.
+- **Resthürde (V):** In jeder vollständigen 48er-Normalform hat eine Fastebene ein J mit Σ δ_J ≤ 46, oder X enthält für jede echte Paarbasis keine projektive Gerade.
+- **Reproduktion (Claude):** `sh run.sh` in 12 s, fünf Referenzen und die JSON-Modellreferenz identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Zusammen mit Nachtrag 415 (V∅) ist die Lage klar: Die verbleibende Lücke ist die eigentliche Existenzfrage in kleinster Form, kein technischer Zwischenschritt mehr.

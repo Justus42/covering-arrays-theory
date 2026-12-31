@@ -1,0 +1,2 @@
+extra c4+u*c0+v*c0^p 5 candidate 625 distinct constraints 285 survivors 0 []
+extra c4+u*c0+v*c0^p 7 candidate 2401 distinct constraints 1176 survivors 0 []
