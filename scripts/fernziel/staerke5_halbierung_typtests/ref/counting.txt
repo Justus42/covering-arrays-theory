@@ -1,0 +1,5 @@
+DA12 je Typ: gute Eckenpaare je Stern >= 25 gesamt >= 300 Dreiecke 220 Paarbeitraege >= 80 > Paare 66
+kleinste Sternzahl mit erzwungenem Paar (Eckenzaehlung): 12
+Typklassen: {(1, 2, 3): 6, (1, 2, 4): 2, (1, 2, 5): 12}
+49 Sterne, 3 Typen: ein Typ >= 17; Dickson <= 11 => ein anderer Typ >= 19; alle Typen <= 11 => <= 33 < 49
+Schubfach brute force: ok
