@@ -1,0 +1,10 @@
+Zentrenlemma C p=5: 12 eigene Kreispaare, Zentrenzahlen [6] (p+1=6), auf vorhergesagter Gerade 72, daneben 0
+Zentrenlemma C p=7: 8 eigene Kreispaare, Zentrenzahlen [8] (p+1=8), auf vorhergesagter Gerade 64, daneben 0
+Negativkontrolle p=5: Zentren nach P2' 6, auf Gerade mit richtigem tau 6, mit falschem tau 0
+Negativkontrolle p=7: Zentren nach P2' 8, auf Gerade mit richtigem tau 8, mit falschem tau 0
+Baer-Teilgeraden PG(1,25): 130 (p(p^2+1)=130), Paarschnitte {0: 1950, 1: 1560, 2: 4875}, Maximum 2
+Baer-Teilgeraden PG(1,49): 350 (p(p^2+1)=350), Paarschnitte {0: 18375, 1: 8400, 2: 34300}, Maximum 2
+Momente p=5 b=8: Sum mu=672 (S=672), Sum mu^2=1092 (T=1092), f=158 <= N-S^2/T=229.46
+Momente p=5 b=12: Sum mu=1584 (S=1584), Sum mu^2=4554 (T=4554), f=7 <= N-S^2/T=88.04
+Momente p=7 b=10: Sum mu=2160 (S=2160), Sum mu^2=3420 (T=3420), f=850 <= N-S^2/T=1076.79
+Momente p=7 b=16: Sum mu=5760 (S=5760), Sum mu^2=16680 (T=16680), f=103 <= N-S^2/T=445.94

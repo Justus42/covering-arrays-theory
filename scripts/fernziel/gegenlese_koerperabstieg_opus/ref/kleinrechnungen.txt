@@ -1,0 +1,10 @@
+R0 p=5 (regulaere Grundspreizung): MR1/2/3 mit Anker 0: k=1: 759 Tests, 0 Fehler, k=2: 5313 Tests, 0 Fehler, k=3: 8855 Tests, 0 Fehler; CT 759 Tests, 0 Fehler; MR1 ohne Anker 0 (Tripel aus 23): Fehler je Farbe {'a': 37, 'b': 39, 'c': 34}
+M2-I p=5: -3 Quadrat: False; Loesungen (c1,c2) von 1+c1+c2 = 1+c1^2+c2^2 = 0: []
+M2-I p=7: -3 Quadrat: True; Loesungen (c1,c2) von 1+c1+c2 = 1+c1^2+c2^2 = 0: [(2, 4), (4, 2)]
+  p=7, (2,4): Summe 0, Quadrate 0, Kuben 3, Lochdifferenz 2-4 = 5 != 0
+  s = -A x vs h+h' = 6 A x: 6 = 6; B = -(Ax)(Ax)^t vs hh^t+h'h'^t = 20 (Ax)(Ax)^t: 6 = 6
+  Quotiententripel: binom(50,3)=19600, mit j*: 1176, ohne j*: 18424
+HL p=7: N5=2118760, dim R = 100-8 = 92, dim R_S = 10-8 = 2
+  Chebyshev Skalar: (p^2-1)/N5 = 6/264845 (Dot: 48/2118760)
+  2D-Lift: P(lokal invertierbar) = 288/343, Quote <= 36/14566475 = 288/(55 N5): True
+  MR-Testzahlen n=48: 51888, 583740, 1712304
