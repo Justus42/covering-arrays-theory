@@ -1,0 +1,43 @@
+=== PART A: Nachtrag 398 §7 small arrays ===
+q4_344: q=4 N=344 d/Q=11/2 D=2464 D0=2440 holes=24 D0/D=305/308 h=[24, 2064, 1624, 328, 40, 16, 0]
+  lines_deg=[(0, 1712), (1, 1888), (2, 1136), (3, 832), (4, 448), (5, 128)]
+  reg_pairs=[(2, 336), (3, 400), (4, 672), (5, 248)]
+q4_344+holes: q=4 N=368 d/Q=7 D=2896 D0=2896 holes=0 D0/D=1 h=[0, 1896, 1656, 424, 88, 32, 0]
+  lines_deg=[(0, 1352), (1, 1760), (2, 896), (3, 848), (4, 760), (5, 528)]
+  reg_pairs=[(2, 160), (3, 232), (4, 472), (5, 384)]
+q4_352: q=4 N=352 d/Q=6 D=2608 D0=2592 holes=16 D0/D=162/163 h=[16, 1968, 1696, 352, 48, 16, 0]
+  lines_deg=[(0, 1344), (1, 1792), (2, 1456), (3, 896), (4, 432), (5, 224)]
+  reg_pairs=[(2, 272), (3, 432), (4, 544), (5, 432)]
+q4_352+holes: q=4 N=368 d/Q=7 D=2896 D0=2896 holes=0 D0/D=1 h=[0, 1920, 1568, 512, 80, 16, 0]
+  lines_deg=[(0, 992), (1, 1744), (2, 1440), (3, 976), (4, 608), (5, 384)]
+  reg_pairs=[(2, 128), (3, 176), (4, 432), (5, 320)]
+q4_340: N=340 min_hamming_dist=1 (fails line-simplicity iff <2)
+q5_lift_matches_results_phase7: OK (4250 rows identical)
+q5_m34: q=5 N=4250 d/Q=9 D=45125 D0=45125 holes=0 D0/D=1 h=[0, 44875, 23500, 7750, 1875, 125, 0, 0]
+  q_lines_deg=[(0, 270), (1, 273), (2, 135), (3, 27), (4, 69), (5, 76), (6, 25)]
+  q_reg_pairs=[(2, 15), (3, 8), (4, 3), (5, 48), (6, 16)]
+q7_m68: q=7 N=1142876 d/Q=19 D=22571801 D0=22504573 holes=67228 D0/D=1339/1343 h=[67228, 23983589, 10991778, 4369820, 924385, 16807, 0, 0, 0, 0]
+  q_lines_deg=[(0, 895), (1, 873), (2, 460), (3, 135), (4, 37), (5, 12), (6, 264), (7, 334), (8, 77)]
+  q_reg_pairs=[(2, 2), (3, 3), (7, 90), (8, 37)]
+q7_m68+holes: q=7 N=1210104 d/Q=23 D=26202113 D0=26202113 holes=0 D0/D=1 h=[0, 23260888, 10991778, 4201750, 1142876, 453789, 252105, 50421, 0, 0]
+  q_lines_deg=[(0, 815), (1, 863), (2, 453), (3, 121), (4, 28), (5, 25), (6, 193), (7, 427), (8, 162)]
+  q_reg_pairs=[(7, 48), (8, 78)]
+=== PART B: Nachtrag 398 §5-§6 ===
+sec5_cycles_m3..16: valid=[(4, 4, 2), (8, 4, 4), (12, 4, 6), (16, 4, 8)]
+sec5_octahedron_tips_8^4: consistent_octahedra=3 consistent_other=0
+sec5_directed_4cycles_K222: valid_orientations=8 (all have directed 4-cycles between every two pairs)
+sec6_nr314_type_P_share: [(101, 5.5222, 0.753), (1001, 4.5095, 0.7504), (10001, 4.1594, 0.75)]
+sec6_hamming_bound_q2p_first_fail: p=2 (22 > 16)
+=== PART C: Nachtrag 399 (Satz A, (P), Satz B, Satz C, §3-§6) ===
+spec q3_33: D=120 SatzA_unif=68<=180 SatzA_uneq=88<=240 M1/D=[1/3,1/2] H*/D=1/2 A=4/9 Wadd/D=17/30 TV18=0.0000<=3.8154 W17=94<=885
+spec q4_344: D=2464 SatzA_unif=1106<=4488 SatzA_uneq=735487/540<=5808 M1/D=[3193/12320,157/308] H*/D=67/105 A=56431/147840 Wadd/D=79/176 TV18=0.5000<=4.0816 W17=59368/45<=341704/15
+spec q5_4250: D=45125 SatzA_unif=102835/6<=86625 SatzA_uneq=70124327/3840<=110250 M1/D=[11257/54150,167/361] H*/D=3151/4332 A=906403/2707500 Wadd/D=20567/54150 TV18=0.3778<=4.4535 W17=227675/12<=1356500/3
+satzB_s1_stability_q3: mu=11/3 nu=0 c/q=2/3 big_t=0<=1 bound=53/9
+teilsatz_P_q4_varying_Wv: N=384 D=3392 lhs_proj=3392 (==D) c=8>=4/7 nu_P=3/4 dist_P=0 satzB_P=-9/16<=15/4
+teilsatz_P_swapped: lhs_proj=9248/3 loss_6a=768 nu=0 dist=384
+satzB_repo_344: mu=43/64 nu=0 dist=344 lhs=0<=165/32
+secant_pg2: [(2, 6, 7, 3, 3), (3, 8, 1287, 4, 4), (3, 11, 78, 10, 7)]
+exponent_balance: min_ratio=0.6300 at r=2,s=2,q=4
+additive_kernel_p_l: OK (r=3,4; l=1..3 plus r=3,l=4)
+satz_P_vizing_ratio_check: OK (q=8,10)
+ALL INDEPENDENT CHECKS PASSED
