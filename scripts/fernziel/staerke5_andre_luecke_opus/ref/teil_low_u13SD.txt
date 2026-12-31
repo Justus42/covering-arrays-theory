@@ -1,0 +1,1 @@
+low_u13SD pairs 12143 pairs_with_Q 12042 triples_K 4234125 F1 247760 W0 5372 W 32 H 8 searched 8 nodes 107 pass 0 cap 0

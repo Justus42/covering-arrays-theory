@@ -1,0 +1,1 @@
+m01q1 pairs 33798 pairs_with_Q 33161 triples_K 4136027 F1 523374 W0 834 W 64 H 0 searched 0 nodes 0 pass 0 cap 0

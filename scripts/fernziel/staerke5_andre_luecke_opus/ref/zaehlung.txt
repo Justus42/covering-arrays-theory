@@ -1,0 +1,8 @@
+|U| = 2: Typklassen {(1, 2): 6, (1, 3): 6, (1, 6): 3}
+|U| = 3: Typklassen {(1, 2, 3): 6, (1, 2, 4): 2, (1, 2, 5): 12}
+niedrig: Träger 34 und 18 Komponenten, gemeinsam 2 Achsen, Überdeckung 50
+halbiert: Träger 26 und 26 Komponenten, gemeinsam 2 Achsen, Überdeckung 50
+DA12 typfrei: je Stern >= 25 gute Eckenpaare, 300 - 220 = 80 > 66 Paare; kleinste Sternzahl 12
+Resttafel: Route A (h >= 12) deckt s = 0..37, Route B (MIX31) s = 31..49; Lücke: keine
+nur homogene DL-Tests: erst ab h >= 34 (s <= 15) erzwungen; 16 <= s <= 30 braucht gemischte Tripel
+Typtripel bis Ankertausch: 18 davon homogen 3 neu 15

@@ -1,0 +1,2 @@
+CAP 120 2652 8945
+STATS pairs 99085 pairs_with_Q 94418 triples_K 3098426 F1 307920 W0 10761 W 1163 H 335 searched 335 nodes 260304 pass 0 cap 1
