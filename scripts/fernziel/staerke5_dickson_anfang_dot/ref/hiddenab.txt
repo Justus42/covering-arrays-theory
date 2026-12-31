@@ -1,0 +1,3 @@
+base 253
+normalizer 96
+base orbits 142 all 5313

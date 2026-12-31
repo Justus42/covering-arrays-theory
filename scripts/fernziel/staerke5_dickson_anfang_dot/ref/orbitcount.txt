@@ -1,0 +1,2 @@
+type 0 pair orbits directed 1697067 unordered 850254 symmetric 3441
+type 1 pair orbits directed 6733647 unordered 3370254 symmetric 6861

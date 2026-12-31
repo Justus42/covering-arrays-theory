@@ -1,0 +1,2 @@
+CAP 120 4822 17022 A flags (3, 3) B flags (3, 3) Q flags (3, 3) sum >= 50 sum <= 48
+all cap cases excluded by shared axes 1

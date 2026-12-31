@@ -6153,3 +6153,30 @@ Lieferung: [`LEMMA_Z_HAEUFUNG_ASTRA.md`](LEMMA_Z_HAEUFUNG_ASTRA.md), Kontrolle u
 - **Modell (C, R):** Mit Zusatzsymbolen und überlagerten Kopien gelingt die Häufung aus Nachtrag 403. Der Kern hat Größe ∼ B/(2 log q), die Ergänzung erreicht B + 4Q. Der Kern verletzt aber das zweite Treffermoment um einen divergierenden Faktor, und das lässt sich durch Hinzufügen nicht reparieren. Die Modellhäufung sitzt gerade auf den ausgeschlossenen gemeinsamen Nachbarn.
 - **Reproduktion (Claude):** `run_all.sh` in 2 s, Ausgabe gleich `reference.txt`.
 - **Einordnung (Claude):** C, kein Eintrag. Mit Nachtrag 403 zusammen gegenzulesen. Der Rand 4 wird enger eingegrenzt, ohne dass sich ein Durchbruch abzeichnet.
+
+## Nachtrag 407 – Dot: Stärke 5, Ordnung 49, der Dickson-Anfang (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_DICKSON_ANFANG_DOT.md`](STAERKE5_DICKSON_ANFANG_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_dickson_anfang_dot/`](../../scripts/fernziel/staerke5_dickson_anfang_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Der Anfang ist für jede Verteilung mit mindestens zwölf Dickson-Sternen erzwungen (C). Die allgemeine André-Halbierung ist noch nicht entschieden; sie reduziert sich auf zwei homogene Dreisterntests.
+- **Satz DL (C, R):** Drei Dickson-Sterne, vollständige 48er-Steigungslisten mit je zwei beliebigen Auslassungen (Lochlage frei, dritter Stern beliebig markiert), ein gegenseitig gutes Paar mit zwei weiteren gemeinsamen guten Nachbarn: Dann gibt es eine Trägerwahl mit mindestens 13 gemeinsamen guten Nachbarn. Rechnung: 99 085 Paarvertreter, 3,1 · 10⁶ mögliche Q-Listen nach Abdeckung, 615 049 Suchzustände, kein Treffer; der einzige CAP fällt geometrisch (gemeinsame Achsen, Zählung 50 > 48).
+- **Satz DA12 (C):** Zwölf Dickson-Sterne erzwingen per Eckenzählung ein Paar mit zwei gemeinsamen guten Nachbarn aus der Menge, also mit DL ein Paar mit ≥ 13 gemeinsamen guten Nachbarn; DD12 (Nr. 456) macht es kompatibel.
+- **Folgen (C):** Reine halbierte André-Systeme mit ≥ 12 Dickson-Sternen fallen (mit D15, Nachtrag 404). Die Paley-Relaxierung ist nicht als Dickson-Steigungssystem realisierbar (eigener Lauf mit 46er-Listen, kein Treffer, kein CAP).
+- **Rest:** Für die reine Halbierung fehlen die homogenen Dreisterntests für die Typen {1,2,3} und {1,2,5}/{1,2,6}. Die Suchräume sind exakt beziffert (850 254 bzw. 3 370 254 ungeordnete Paarorbits) und deutlich größer als bei Dickson; nicht gestartet.
+- **Reproduktion (Claude):** `sh run.sh` in 257 s, „Alle Referenzen identisch“.
+- **Einordnung (Claude):** C, kein Eintrag; zusammen mit Nachtrag 404 gegenzulesen.
+
+## Nachtrag 408 – Gegenlese Opus zu Astras Rand 4 (Nachträge 403, 406), #920, 31.12.2026
+
+Lieferung: [`GEGENLESE_RAND4_OPUS.md`](GEGENLESE_RAND4_OPUS.md), eigene Prüfskripte unter `scripts/fernziel/gegenlese_rand4_opus/`. Andere Modellfamilie als die Autorin (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** 22 Aussagen; 20 halten, zwei halten mit Korrektur.
+  - Die Ergänzung auf B + 4Q (406 §6) erzeugt auf den Ausnahmeorientierungen Σ_y C(h,2) ≥ (2 − o(1))qB, also das Doppelte des Rand-4-Werts, auf nicht schweren Flächen. Die Lesart im Kopf ist entsprechend zu korrigieren.
+  - Die Kontrolltabelle lässt drei Referenzzeilen weg (redaktionell).
+- **Bestätigt:** R_* = o(B) unbedingt am Rand 4 (Konzentrationszweig von Satz G entfällt), die Häufungsbedingung, die Gitterbedingung mit achsdisjunkten Wegen und die Diagnose beider Modelle.
+- **Teil 2, Einschätzung Opus:**
+  - Mit den verwendeten Mitteln (Momente zweiter Ordnung, Ruzsa–Szemerédi an einer Geraden) ist der Rand 4 im Wesentlichen erschöpft; eine Route zu d ≥ (4 + c)Q zeichnet sich nicht ab.
+  - Der vermutlich einzige verbliebene Hebel liegt auf Stufe r ≥ 3 (Kopplung der Häufung an die Dreierschnitte durch die Gitterecken).
+  - Die Gegenrichtung (Modell) ist ebenso offen.
+- **Reproduktion (Claude):** `run_all.sh` in 70 s, „OK: referenz.txt“, Astras beide Prüfer ebenfalls „OK“.
+- **Einordnung (Claude):** Nachträge 403 und 406 sind **B**, eingetragen als **Nr. 457**. Der Lemma-Z-Strang über den Rand 4 wird pausiert.

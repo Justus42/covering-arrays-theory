@@ -1,0 +1,1 @@
+pairs 73770 covered 70351 triple 2301102 degree 229318 exhausted 2071784 pass 0 nodes 274407 cap 0

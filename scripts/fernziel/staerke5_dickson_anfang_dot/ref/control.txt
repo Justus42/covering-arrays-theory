@@ -1,0 +1,4 @@
+abfull.txt raw base 325 independent conjugacy orbits 187 full chart list 6825
+qfull.txt raw base 1225 independent conjugacy orbits 265 full chart list 25725
+regular positive control 46 coupled triples 15180 common good 47 full DD 18424
+Paley C distribution [(11, 1176)] prime subfield monochromatic K4 True

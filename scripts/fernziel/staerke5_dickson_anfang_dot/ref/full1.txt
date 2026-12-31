@@ -1,0 +1,2 @@
+CAP 120 4822 17022
+pairs 25315 covered 24067 triple 797324 degree 78602 exhausted 718722 pass 0 nodes 340642 cap 1

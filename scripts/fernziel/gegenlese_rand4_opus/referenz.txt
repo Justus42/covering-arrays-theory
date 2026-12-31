@@ -1,0 +1,44 @@
+zufaellig-q3-seed0: q=3 |S|=40 d/Q=13/3 blockierend=False A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=100405/243 ||p||^2=6272/243 #(h=2)=59 min p=-188/243
+zufaellig-q3-seed1: q=3 |S|=40 d/Q=13/3 blockierend=False A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=110881/243 ||p||^2=6488/243 #(h=2)=59 min p=-224/243
+zufaellig-q3-seed2: q=3 |S|=40 d/Q=13/3 blockierend=False A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=98065/243 ||p||^2=5696/243 #(h=2)=78 min p=-206/243
+zufaellig-q4-seed0: q=4 |S|=300 d/Q=11/4 blockierend=False A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=139053/32 ||p||^2=18387/32 #(h=2)=1049 min p=-1335/1024
+344: q=4 |S|=344 d/Q=11/2 blockierend=True A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=204267/64 ||p||^2=24597/64 #(h=2)=1624 min p=-435/512 (= Astra)
+352: q=4 |S|=352 d/Q=6 blockierend=True A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=13891/4 ||p||^2=1341/4 #(h=2)=1696 min p=-87/128 (= Astra)
+4250: q=5 |S|=4250 d/Q=9 blockierend=True A_r-Identitaet ok, Eigenwerte ok, D ok | ||g-p||^2=333051/5 ||p||^2=33824/5 #(h=2)=23500 min p=-336/625 (= Astra)
+344 c=2 kappa=1: schwer=1136 behalten=472 verworfen=664 regulaere Schnitte=552 R*=1320 Verlust=1040<=2q*664 Schranke=928+760 (1) an 6144 Geraden exakt
+  406: c=2 leere Grad-2-Geraden=736 Paare=976 gemeinsame Achse=928 Gitter=0 disjunkt=0
+  Vergleich mit Astra 406: gleich
+344 c=3 kappa=2: schwer=184 behalten=88 verworfen=96 regulaere Schnitte=32 R*=64 Verlust=64<=2q*96 Schranke=56+24 (1) an 6144 Geraden exakt
+  406: c=3 leere Grad-2-Geraden=64 Paare=80 gemeinsame Achse=80 Gitter=0 disjunkt=0
+  Vergleich mit Astra 406: gleich
+352 c=2 kappa=1: schwer=1280 behalten=448 verworfen=832 regulaere Schnitte=560 R*=1408 Verlust=1328<=2q*832 Schranke=1136+624 (1) an 6144 Geraden exakt
+  406: c=2 leere Grad-2-Geraden=800 Paare=1072 gemeinsame Achse=1008 Gitter=16 disjunkt=0
+  Vergleich mit Astra 406: gleich
+352 c=3 kappa=2: schwer=160 behalten=160 verworfen=0 regulaere Schnitte=48 R*=96 Verlust=0<=2q*0 Schranke=0+256 (1) an 6144 Geraden exakt
+  406: c=3 leere Grad-2-Geraden=32 Paare=16 gemeinsame Achse=16 Gitter=0 disjunkt=0
+  Vergleich mit Astra 406: gleich
+4250 c=2 kappa=1: schwer=17875 behalten=4375 verworfen=13500 regulaere Schnitte=3750 R*=9375 Verlust=7875<=2q*13500 Schranke=6500+9125 (1) an 109375 Geraden exakt
+  406: c=2 leere Grad-2-Geraden=12625 (= 101 x 125) Paare=16875 (= 135 x 125) gemeinsame Achse=16000 (= 128 x 125) Gitter=1125 (= 9 x 125) disjunkt=0 (= 0 x 125)
+  Vergleich mit Astra 406: gleich
+4250 c=3 kappa=2: schwer=5500 behalten=1750 verworfen=3750 regulaere Schnitte=1500 R*=3000 Verlust=2250<=2q*3750 Schranke=2250+875 (1) an 109375 Geraden exakt
+  406: c=3 leere Grad-2-Geraden=250 (= 2 x 125) Paare=0 (= 0 x 125) gemeinsame Achse=0 (= 0 x 125) Gitter=0 (= 0 x 125) disjunkt=0 (= 0 x 125)
+  Vergleich mit Astra 406: gleich
+Modell 403 q=4 r=2: M=1440 gewaehlt=720 Kandidatenwoerter=20 Matching=20 Grade=[(0, 640), (1, 80)] | M1-M5 voll; M6 an 480 Schnitten, 2880 Tests, 320 einfach blockiert
+Modell 403 q=6 r=2: M=120960 gewaehlt=60480 Kandidatenwoerter=2028 Matching=2028 Grade=[(0, 52368), (1, 8112)] | M1-M5 voll; M6 an 13440 Schnitten, 161280 Tests, 21476 einfach blockiert
+Modell 403 q=6 r=3: M=120960 gewaehlt=60480 Kandidatenwoerter=3639 Matching=2913 Grade=[(0, 46809), (1, 12786), (2, 885)] | M1-M5 voll; M6 an 13440 Schnitten, 120960 Tests, 23274 einfach blockiert
+Modell 403 q=8 r=2: M2, M3 an 3000 Zufallsknoten
+Modell 403 q=8 r=4: M2, M3 an 3000 Zufallsknoten
+Modell 403 q=9 r=3: M2, M3 an 3000 Zufallsknoten
+Modell 403 q=8 r=2: M7 gerichtete Viererkreise an 3000 Punkten (vier verschiedene Gruppen), je 8 Tripel
+Modell 403 q=12 r=3: M7 gerichtete Viererkreise an 1000 Punkten (vier verschiedene Gruppen), je 8 Tripel
+Modell 406 m=4 t=2 r=2: Schichten=112 Matchings=[10, 10] (geteilt) Woerter=1120 Abstand>=2, ausgezeichnete Flaechen=4200, sonst <= 2t; |A_0|=107520 = M t/(t+1), je 3 Knoten, Endgeraden leer; leere Knoten je Punkt [(0, 142), (1, 1270), (2, 5994), (3, 100114)]; (5): 926272*M >= u^2 t(t+1), u=156800
+Grundmenge 406 q=3: |S|=B=27, Abstand>=2, ungedeckt 36/270 Flaechen (= 2B(1-1/q)), sum_y C(h,2) = 108 = 2(q-1)B (Rand 4 verlangt ~ qB)
+Grundmenge 406 q=5: |S|=B=3125, Abstand>=2, ungedeckt 5000/65625 Flaechen (= 2B(1-1/q)), sum_y C(h,2) = 25000 = 2(q-1)B (Rand 4 verlangt ~ qB)
+Asymptotik 406, §5 (s Zweierpotenz, q=s^5, t=s^3, r=s^3(s+1), f=ln q):
+  s=8: (ln M - ln B)/q = -0.983381, t/D = 0.8891, t^2/(q f) = 0.769, Chernoff-Bilanz ln = 25.1
+  s=16: (ln M - ln B)/q = -0.996052, t/D = 0.4706, t^2/(q f) = 1.154, Chernoff-Bilanz ln = 16.5
+  s=32: (ln M - ln B)/q = -0.999022, t/D = 0.2424, t^2/(q f) = 1.847, Chernoff-Bilanz ln = -49.6
+  s=64: (ln M - ln B)/q = -0.999756, t/D = 0.1231, t^2/(q f) = 3.078, Chernoff-Bilanz ln = -346.3
+  s=256: (ln M - ln B)/q = -0.999985, t/D = 0.0311, t^2/(q f) = 9.233, Chernoff-Bilanz ln = -6469.2
+  s=1024: (ln M - ln B)/q = -0.999999, t/D = 0.0078, t^2/(q f) = 29.546, Chernoff-Bilanz ln = -104752.2
+  q!/q^q <= 2^-floor(q/2) fuer 1 <= q <= 200: ok

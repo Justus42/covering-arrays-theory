@@ -1,0 +1,1 @@
+pair orbits abfull.txt 187 6825 stab 8:138 16:49 directed 197008 unordered 99085
