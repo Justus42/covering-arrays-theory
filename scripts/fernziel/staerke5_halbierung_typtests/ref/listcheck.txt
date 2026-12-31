@@ -1,0 +1,9 @@
+classes of 3-subsets under rotation+complement: {123}:6 {124}:2 {125}:12
+type 0 AB normsets 6 raw charts 187200 distinct 975 orbits hit 516/516 all 20475 carrier-field unique 187200
+type 0 Q normsets 6 raw charts 705600 distinct 3675 orbits hit 720/720 all 77175
+classes of 3-subsets under rotation+complement: {123}:6 {124}:2 {125}:12
+type 1 AB normsets 12 raw charts 374400 distinct 1950 orbits hit 1011/1011 all 40950 carrier-field unique 374400
+type 1 Q normsets 12 raw charts 1411200 distinct 7350 orbits hit 1407/1407 all 154350
+classes of 3-subsets under rotation+complement: {123}:6 {124}:2 {125}:12
+type 2 AB normsets 2 raw charts 62400 distinct 325 orbits hit 187/187 all 6825 carrier-field unique 62400
+type 2 Q normsets 2 raw charts 235200 distinct 1225 orbits hit 265/265 all 25725

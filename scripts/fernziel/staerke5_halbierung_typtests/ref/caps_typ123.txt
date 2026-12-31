@@ -1,0 +1,6 @@
+CAP 82 3694 12483 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 82 3703 49983 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 84 3703 12483 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 84 14443 49983 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 415 10684 36851 flagmask A 8 flagmask B 8 entschieden 50>48
+caps 5 geometrisch entschieden 5 offen 0
