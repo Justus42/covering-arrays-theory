@@ -6371,3 +6371,55 @@ Lieferung: [`LEMMA_Z_RC_DOPPELLOCH_DOT.md`](LEMMA_Z_RC_DOPPELLOCH_DOT.md) und de
   - RW: realisierte Hochgradkreuzungen als positive Probe.
 - **Reproduktion (Claude):** `sh run.sh` in 31 s, fünf Referenzen identisch.
 - **Einordnung (Claude):** C, kein Eintrag. Zusammen mit 419 und 420 ist das Bild eindeutig: Jede lokale Abkürzung am Rand 4 hat ein echtes oder modellhaftes Gegenbeispiel. Offen bleibt ein globaler Satz (Packung, RCH auf vielen Achsen, Portabgleich nach Nachtrag 416). Gegenlese gebündelt mit Nachtrag 416.
+
+## Nachtrag 422 – Gegenlese Opus zu Dots Körperabstieg und MR-Körperblock (Nachträge 417, 418), #932, 31.12.2026
+
+Lieferung: [`GEGENLESE_KOERPERABSTIEG_OPUS.md`](GEGENLESE_KOERPERABSTIEG_OPUS.md), eigene Prüfer unter `scripts/fernziel/gegenlese_koerperabstieg_opus/`. Andere Modellfamilie als der Autor (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Beide Lieferungen halten.
+  - F2, Momente M2, Energie (ME)/(MI), LP/LP+, die Tafel für p = 5, 7, b = 26 (E ≥ 572 > 486) und b = 27 (einziger Zustand f = 88, s = 0, L = 11) sind per Hand nachvollzogen und mit eigenem Code nachgerechnet.
+  - Zentrenlemma C, Satz BP und Korollar 26 halten; in BP hat Opus einen stillen Schritt ergänzt.
+  - Ebenso CK, KP, J5, R0, Hermite, HL und M2-I.
+  - Eine Korrektur, nur eine Schärfung: In der analytischen Hermite-Schranke (418 §4.3) sind im Fall ψ ≠ ψ^p höchstens 3 statt 4 Übereinstimmungspunkte möglich; das Maximum 6 ändert sich nicht.
+- **Eigene Rechnungen:** ganzzahlige Schranken für p = 5, 7 über alle b; Zentrenlemma C an 20 eigenen Paaren; Hermite-Blockmaximum (p = 7) mit eigener Implementierung. Dots Prüfer bytegleich.
+- **Reproduktion (Claude):** `run_all.sh` in 45 s, „alle Pruefungen OK“.
+- **Einordnung (Claude):** 417 und 418 sind **B**, eingetragen als **Nr. 461** (Korollar 26) und **Nr. 462** (Grenzen der MR-Erzwingung).
+
+## Nachtrag 423 – Gegenlese Helium zu Opus' Typtests, gemischtem André-Abschluss und RA-Route (Nachträge 413–415), #933, 31.12.2026
+
+Lieferung: [`GEGENLESE_ANDRE_RA_HELIUM.md`](GEGENLESE_ANDRE_RA_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_andre_ra_helium/`. Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **Urteil:** Alle 18 Aussagen halten (A1–A6, B1–B6, C1–C6), keine mathematische Korrektur. Zwei Präzisierungen:
+  - B2: Kreisform-Paare haben 122–124 verschiedene Geraden bei stets 128 Einträgen.
+  - C5: Ein Kommentar im Prüfer nennt G45 statt G46.
+- **Eigene Rechnungen:**
+  - eigene Listen und Paarorbits für {1,2,5}/{1,2,6} und eine 1/50-Stichprobe der DL-Suche (kein Treffer, `filterbug = 0`);
+  - NM an allen 2850 F₇-Zweiräumen; eigene DZ-Rechnung für eine Typmischung;
+  - Ramsey/Goodman und G46 bei p = 5.
+  - Opus' Prüfer für {1,2,3} und Abschnitte 1–4 bytegleich; der {1,2,5}-Volllauf ist nur per Stichprobe gestützt.
+- **Reproduktion (Claude):** `run_all.sh` in 147 s, „ALL HELIUM CHECKS IDENTICAL“.
+- **Einordnung (Claude):** 413 und 414 sind **B**, eingetragen als **Nr. 463**; 415 ist **B**, eingetragen als **Nr. 464**.
+
+## Nachtrag 424 – Opus: André-Lücke 16 ≤ s ≤ 30 geschlossen (Satz DLM, Satz AA), #934, 31.12.2026
+
+Lieferung: [`STAERKE5_ANDRE_LUECKE_OPUS.md`](STAERKE5_ANDRE_LUECKE_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_andre_luecke_opus/`. Kurzabnahme.
+
+- **Reduktion L1/L2 (H):** DA12 ist typfrei, denn die beiden Träger jedes André-Sterns überdecken alle 50 Komponenten. Für s ≤ 37 genügen zwölf halbierte Sterne, gebraucht wird also nur DL für gemischte halbierte Typtripel.
+- **Satz DLM (N/H):** DL gilt für alle 15 noch fehlenden gemischten halbierten Typtripel. Geprüft wurden 23 941 211 Paar-Typ-Instanzen: 0 Treffer, kein CAP. Neue notwendige Vorfilter W0 und K1/K2; die Dickson-Regression ist identisch.
+- **Satz AA (C, H/Ü):** **Keine additive Fastebene des hypothetischen Codes der Ordnung 49 hat lauter André-Sterne.**
+  - Für s ≤ 37: DA12, DLM, DD12⁺, D2 und MA19 (Nr. 463).
+  - Für s ≥ 31: MIX31 (Nr. 456).
+  - Die Eingänge 413/414 sind seit Nachtrag 423 B; offen für die Gegenlese ist nur DLM selbst.
+- **Nebenbefund (N):** Die homogenen DL-Tests für niedrige Sterne mit kleinem Ankerträger sind negativ (32 CAPs, alle durch 50 > 48 entschieden). Für den Schluss werden sie nicht gebraucht.
+- **Reproduktion (Claude), teilweise:** `run_all.sh --teil`, den Teilmodus sieht Opus selbst vor. Alles außer den großen DL-Läufen ist vollständig gerechnet, diese je Kombination als Stichprobe (Shard 0 von 100). Alle Referenzen identisch, 273 s. Der Volllauf (4,2 CPU-h) wurde auf der 2-Kern-Maschine nicht wiederholt.
+- **Einordnung (Claude):** C, kein Eintrag. Mit Satz AA ist die André-Familie für Ordnung 49 abgeschlossen, sobald DLM gegengelesen ist. Ein Code müsste dann in jeder Fastebene mindestens einen Nicht-André-Stern haben (vgl. Nr. 459 §3.2: mindestens 425 Nicht-André-Dreierschnitte).
+
+## Nachtrag 425 – Astra: Lemma Z, Rücktransport mit vollem Koordinatenabgleich, #931, 31.12.2026
+
+Lieferung: [`LEMMA_Z_ABGLEICH_ASTRA.md`](LEMMA_Z_ABGLEICH_ASTRA.md). Kein Prüfer (Handbeweis, keine Rechnung). Kurzabnahme.
+
+- **Ergebnis (C, H):** Gegenmodell für die drei Tests, jetzt mit vollem Koordinatenabgleich. In einem einzigen [q]^{q+2} gelten G2, O und R gleichzeitig: ~4B/q schwere Flächen, ~2B leere Grad-2-Geraden, q − o(q) saubere Erweiterungen je Pfadfläche, Preis Ω(q^{11/10}B) aus I. Die rückwärts kompatiblen Portpaare aus Nachtrag 416 haben sogar Anzahl Ω(q^{21/10}B).
+- **Wo das Modell bricht (H):** Die Wortbelegungen sind nur schichtweise. Eine gemeinsame Wortmenge ist ausgeschlossen, weil sich auch die besetzten Geraden häufen (Σ_{h≥3} h² = Ω(s^{11}B) gegen das Kugelgesetz aus Nr. 455).
+- **Prüfsteine:** GK/GP, TW/R und KM (Nachträge 419–421) liefern laut Astra für die obere Zählung (1) keine Gegenbeispiele.
+- **Resthürde (V):** Die Schranke Σ U² = O(qB) für die verbleibenden Paare einer positiven Auswahl. Anders gesagt: Lässt sich im echten Array die Häufung der leeren Pfade von der Häufung der besetzten trennen?
+- **Einordnung (Claude):** C, kein Eintrag. Der Lemma-Z-Strang hat jetzt fünf ungeprüfte C-Lieferungen (416, 419–421, 425). Fällig ist eine gebündelte Fremdgegenlese.
