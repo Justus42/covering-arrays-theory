@@ -1,0 +1,19 @@
+Code 51 49 5 47
+Fastebenen 1275 Dreierschnitte 20825 Inzidenzen 62475
+Mantel 650 mindestens nicht ergaenzbar 625
+Mantel Gegenprobe 26 25
+STS 425 Paarabdeckung 1275
+STS Gegenprobe fehlende Paare 3
+Normmengenorbits 1 1 3 3
+b15 12 max hoch 1 min niedrig-alt 11
+b15 13 max hoch 1 min niedrig-alt 12
+b15 14 max hoch 0 min niedrig-alt 14
+b15 15 max hoch 0 min niedrig-alt 15
+b16-19 min niedrig-alt 14 13 14 14
+Homogene Anfangsschwelle s<=15; hoch-hoch und s<=12 kein Rest; s=13 b=17
+s=13 Aussensaettigung 32
+Abstand+ (<20): 0 8 16 nach Ausschluss 0,8: Schnitt 34
+b32 Bedarf 32 verfuegbar 17
+b 33 aussen 16 h_i max 2 sum h min 50
+b 34 aussen 15 h_i max 1 sum h min 19
+b 35 aussen 14 h_i max 0 sum h min 0

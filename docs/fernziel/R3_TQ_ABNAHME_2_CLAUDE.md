@@ -6180,3 +6180,48 @@ Lieferung: [`GEGENLESE_RAND4_OPUS.md`](GEGENLESE_RAND4_OPUS.md), eigene Prüfskr
   - Die Gegenrichtung (Modell) ist ebenso offen.
 - **Reproduktion (Claude):** `run_all.sh` in 70 s, „OK: referenz.txt“, Astras beide Prüfer ebenfalls „OK“.
 - **Einordnung (Claude):** Nachträge 403 und 406 sind **B**, eingetragen als **Nr. 457**. Der Lemma-Z-Strang über den Rand 4 wird pausiert.
+
+## Nachtrag 409 – Gegenlese Helium zu Dots Dickson-Lieferungen (Nachträge 404, 407), #922, 31.12.2026
+
+Lieferung: [`GEGENLESE_DICKSON_HELIUM.md`](GEGENLESE_DICKSON_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_dickson_helium/`. Andere Modellfamilie als der Autor (Google gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** 18 Aussagen, alle halten; keine Korrektur, vier Präzisierungen ohne Einfluss auf die Sätze.
+  - D7: Die Nicht-Regularität der übrigen passenden Sterne in B15-dom wird explizit begründet.
+  - D13: Unter den 99 085 Paarvertretern gibt es vier Paare mit Flags (3,3)/(3,3), nicht nur einen CAP; alle fallen durch 50 > 48.
+  - D16: „Ein Nicht-Dickson-Typ ≥ 19“ folgt direkt aus n_D ≤ 11 und 49 − 11 = 38, nicht aus „ein Typ ≥ 17“.
+  - D17: `assert(total == all)` in `orbitcount.cpp` sichert die Gleichheit der Stabilisatoren ab.
+- **Eigene Rechnungen:** unabhängige H15-Suche mit anderer Suchrichtung (acht Blätter, bytegleich mit Dots beiden Programmen), eigene Dickson-Chart-Erzeugung ohne 4×4-Gauss (325/6 825 und 1 225/25 725, 99 085 Paarvertreter, auch per Burnside) und eine deterministische DL-Stichprobe (19 Vertreter, 10 894 Paare, kein Treffer, kein CAP).
+- **Teil 2 (V):** CAP-Vorfilter vor der DL-Suche; Symmetriereduktion für die offenen Homotypen; lokale Schnittschranke für den gemischten b = 15-Rest über die 18er-Alternativträger.
+- **Reproduktion (Claude):** `run_all.sh` in 51 s, „HELIUM DICKSON REVIEW: ALL CHECKS OK“.
+- **Einordnung (Claude):** Nachträge 404 und 407 sind **B**, eingetragen als **Nr. 458**.
+
+## Nachtrag 410 – Dot: Stärke 5, Ordnung 49, die Kette zum additiven Ausschluss (Upload), 31.12.2026
+
+Lieferung: [`STAERKE5_ADDITIV49_KETTE_DOT.md`](STAERKE5_ADDITIV49_KETTE_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_additiv49_kette_dot/`](../../scripts/fernziel/staerke5_additiv49_kette_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Kette (H/Ü):** Ein hypothetischer F₇-linearer (51, 49⁵, 47)₄₉-Code hat 1275 Fastebenen und 20 825 Dreierschnitte; jede Spreizung ist in genau drei Fastebenen verankert. Für den Widerspruch genügt ein Tripel mit drei ergänzbaren Fastebenen (S5/RA), global also ≥ 651 ergänzbare Fastebenen (Mantel; scharf als Graphrelaxierung, K₂₅,₂₆). Noch kürzer: Ein einziger regulärer oder Hall-Stern widerspricht dem Code (Nr. 360/403, 432).
+- **Familien (Ü):** Von den 1347 Translationsebenen der Ordnung 49 sind nur 8 André (einschließlich regulär und Hall) und höchstens 20 subregulär. Einzeln erledigt sind 2 Typen (regulär, Hall). Die André-Ketten (Nr. 453–456, 404/407) schließen ganze Sternsysteme aus, nicht einzelne Typen.
+- **Bedingte Resttafel (H):** Fallen Opus' beiden homogenen DL-Tests negativ aus, dann sind All-André-Fastebenen mit höchstens 12 niedrigen Sternen ausgeschlossen. Bei s = 13 bleibt eine gesättigte Restlage (b = 17), bei 14–30 bleiben echte Lücken.
+- **Satz D34 (C, H):** Typfrei hat jeder Dreierschnitt des Codes höchstens 34 Komponenten mit irgendeiner regulären Spreizung gemeinsam (aus Nr. 427 Abstand+, angewandt ohne Hall-Nachbarn). Folgen: Ein K-Block hat b ≤ 35, b = 32 fällt durch Außenzählung, b = 33–35 erzwingen enge Lochbilanzen. Ein Körperblock b ≥ 36 in irgendeiner Fastebene widerlegt den Code ohne Typannahme.
+- **Paarüberdeckung (H):** Ein vollständiger André-Ausschluss allein erzwingt nur ≥ 425 Nicht-André-Dreierschnitte; das ist kombinatorisch erreichbar (Steiner-Tripelsystem). Ohne eine echte Kopplungsaussage (MR, k = 2, 3) entsteht daraus kein Widerspruch.
+- **Empfehlung Dot:** (A) homogene Halbierung plus gemischter André-Abschluss fertigstellen; parallel (B) ein typfreies Körperblock-Argument mit Zielschwelle b ≥ 36 unter voller Code-Kopplung; (C) die direkte RA-Route als Alternative.
+- **Reproduktion (Claude):** `sh run.sh` in unter 1 s, Referenz identisch (reine Arithmetik und Graph-Gegenproben).
+- **Einordnung (Claude):** C, kein Eintrag. D34 und die b-Schranken sind kurze Herleitungen; bei der Gegenlese ist vor allem zu prüfen, ob Abstand+ (Nr. 427) wirklich ohne Hall-Nachbarvoraussetzung gilt.
+
+## Nachtrag 411 – Dot: Lemma Z, Gitterkopplung und Paritätskosten (Upload), 31.12.2026
+
+Lieferung: [`LEMMA_Z_GITTER_KOPPLUNG_DOT.md`](LEMMA_Z_GITTER_KOPPLUNG_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_gitter_kopplung_dot/`](../../scripts/fernziel/lemma_z_gitter_kopplung_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Ergebnis:** Kein fester Abstand zum Rand 4; dafür eine genauere Lokalisierung der fehlenden Bedingung und eine scharfe negative Aussage (C).
+- **Satz GQ (C, H):** Gitterkreuzungen auf nicht schweren Flächen gehen auf Außenwörter (A) oder unsaubere Erweiterungen (I) zurück. Für jede Teilfamilie positiver Dichte gilt Σ(A + I/2)² = ω(qB), obwohl beide ersten Momente o(qB) sind. Eine Schranke O(qB) für irgendeine positive Teilfamilie gäbe bereits 4 + c.
+- **Satz P4 (C, H):** Saubere achsdisjunkte Kreuze sitzen im Paarmaß nur in Viererschnitten mit unbeschränkt vielen regulären Schnitten in beiden Richtungen.
+- **Satz O (C, H, N):** Jeder ungerade Kopplungszyklus regulärer Dreierschnitte kostet linearen Deckungsdefekt; beschränkte ungerade Zyklen gibt es im Rand-4-Profil nicht. Kleine geschlossene Viererkomponenten sind bipartite Doppelüberzüge.
+- **Satz R (C, H, N):** Portgraph der schweren Flächen mit injektiven Symbolports. Regenbogenwege sind durch ihren Endpunkt eindeutig bestimmt, fast alle Knoten liegen in Komponenten mit mindestens ⌊(1/2 − o(1))q⌋! Knoten.
+- **Gegenproben (C, H, N):**
+  - V4: vollständig blockierte Viererwürfel, alle Dreierschnitte regulär, linear viele disjunkte leere Kreuze, kleines hohes Treffermoment.
+  - V6+: echte geradeneinfache blockierende Würfel mit b × b-Gittern und t zusätzlichen achsdisjunkten Pfaden je Ecke, b, t bis etwa q^{1/30}.
+  - Die Einpflanzung gelingt auch in die fast extremalen Hintergründe aus Nr. 451, ohne deren führende Bilanz zu ändern.
+  - Folge: Ein isolierter Würfel mit Gitter ist nicht unzulässig. Ein Ausschluss muss die globale Dichte und die simultane Portkopplung benutzen.
+- **Nächste Hürde (V):** G2 und R kombinieren, also die Quadratsumme der Außenwort- und Irregularitätskosten auf den echten Gitterflächen in einem fast q-regulären Portgraphen begrenzen.
+- **Reproduktion (Claude):** `sh run.sh` in 54 s, Referenz identisch (Viererwürfel, Zyklenpreis, Regenbogen-Rekonstruktion, acht Sparse-Läufe bis Dimension 22).
+- **Einordnung (Claude):** C, kein Eintrag. Das stützt Opus' Einschätzung aus Nachtrag 408 (Rand 4 mit lokalen Mitteln erschöpft) und präzisiert sie: Erfolg verspricht nur noch ein globaler Satz über Portgraph und Fehlerpreise. Gegenlese gebündelt, sobald Astra oder Opus darauf aufbaut.
