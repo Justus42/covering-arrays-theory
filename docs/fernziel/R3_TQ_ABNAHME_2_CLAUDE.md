@@ -6632,3 +6632,53 @@ Lieferung: [`METHODENPILOT_CA_DOT.md`](METHODENPILOT_CA_DOT.md) und der Prüfer 
   - Vorschlag: ein Transport zwischen virtuellen Punkten und echten Zeilen. Der ist aber gleichwertig zur Resthürde aus Nachtrag 432.
 - **Reproduktion (Claude):** `sh run.sh` in 4 s; CA-MDS-, CA-Lemma-Z- und N2M-Referenz identisch.
 - **Einordnung (Claude):** C, kein Eintrag. MAX2 ist der erste typfreie, nicht aufzählende Schritt zur Ergänzbarkeit bei p = 7. Er ist vorrangig gegenzulesen, bevor jemand darauf aufbaut. Der Zusammenhang mit (P4) ist noch herzustellen, denn Ergänzbarkeit ist nicht dasselbe wie eine desarguessche Projektion; Penttila–Van de Voorde bzw. Casse–Thas–Wild wären die Brücke.
+
+## Nachtrag 439 – Dot: maßgebliche Literaturwache zu P5 (Upload), 01.01.2027
+
+Lieferung: [`LITERATURWACHE_P5_DOT.md`](LITERATURWACHE_P5_DOT.md). Lesestand `main @ 7036f15` (nach #950). Kurzabnahme.
+
+- **Sanchez im Original geprüft (Ü):** Dot hat das Original-PDF über alphaXiv und den Begleitcode v1.0.0 (github.com/Brsanch/stabilizer-distance-atlas) geöffnet.
+  - Lemma 4.3: Jede liftbare partielle Spreizung mit mindestens 22 Geraden in PG(3, 5) liegt in einer regulären Spreizung. Der Lifttest ist dieselbe Dreier-Komplementaritätsbedingung wie bei uns.
+  - Beleg bei Sanchez: endliche Klassifikation (21 Spreizungstypen, Löschmengen der 20 nichtregulären, maximal unvollständige 22er-Spreizungen). Die Abbruchlogik im C++-Code verlangt einen vollständigen Ausschluss.
+  - Grenze: Dot hat den fremden Rechenlauf nicht selbst ausgeführt. Das Lemma bleibt ein rechnerisch gestützter, unbegutachteter Preprint-Satz.
+- **Folgerungen (H aus Ü):** Lemma 4.3 enthält P5 für jedes Element. Mit Ball–Gamboa–Lavrauw Thm. 13, Segre, Ball–De Beule Thm. 5.2, Casse–Thas–Wild und Penttila–Van de Voorde Cor. 20 folgen alle Folgen von Nr. 470:
+  - RS-Äquivalenz der additiven [26, 4, 23]₂₅-Codes;
+  - Pseudo-Ovale in PG(5, 5) sind Pseudo-Kegelschnitte, 25-Pseudo-Bögen liegen in Pseudo-Kegelschnitten;
+  - kein additiver (27, 25^u, 28 − u)-Code für 4 ≤ u ≤ 7;
+  - TGQ der Ordnung (25, 25) klassisch, Elations-Laguerre-Ebenen der Ordnung 25 miquelsch.
+- **Hirschfeld–Thas 2025, Open problem 3:** Die Frage „Is every pseudo-oval regular?“ ist allgemein gestellt, nicht eigens für Ordnung 25. Sie belegt den historischen offenen Status, nicht den Stand nach dem 22.12.2026.
+- **Weitere Literatur:** kein zweiter Erstnachweis. Chen–Huang–Wu–Zhang (arXiv:2612.43509v2) ersetzt die additive Linearisierung nicht. Für q = 49 gilt Lemma 4.3 ausdrücklich nicht.
+- **Einordnung (Claude):** Die Prioritätsfrage ist entschieden. P5 und alle Folgen sind eine **unabhängige, spezialisierte Bestätigung**, kein Erstnachweis.
+  - Nr. 470 bleibt B; der Literaturvermerk ist entsprechend ersetzt.
+  - Keine eigene Einreichung mit Anspruch auf Erstklassifikation der Ordnung 25.
+  - Sinnvoll wäre die Ordnung 25 höchstens als verifizierter Testfall in einer späteren Arbeit über Ordnung 49. Sanchez ist dort zu zitieren (Dots Zitiervorschlag §5).
+
+## Nachtrag 440 – Helium: Gegenlese Streuung (432) und (K4) (434), PR #952, 01.01.2027
+
+Lieferung: [`GEGENLESE_STREUUNG_K4_HELIUM.md`](GEGENLESE_STREUUNG_K4_HELIUM.md) und der Prüfer unter [`scripts/fernziel/gegenlese_streuung_k4_helium/`](../../scripts/fernziel/gegenlese_streuung_k4_helium/). Fremdgegenlese (Google) von Claude/Opus (432) und OpenAI/Astra (434).
+
+- **Opus, Nachtrag 432:** AS, FW, BD, BL und die GK-Nachrechnung halten. Mit Korrektur halten:
+  - MP: geordnete statt ungeordneter Paare, feste Zeugenwahl;
+  - ÄQ: Eckenabschätzung N − N_ee ≤ 2(n − 3)|M| ergänzen, Verweis auf (DS) aus Nr. 469 statt Nachtrag 430;
+  - LP: a_L nur für Flächen in 𝓗, sonst s_L;
+  - GF: F ∉ 𝓗;
+  - (K4): Stufenbedingung κΣZ_{M′} = O(qB) ausdrücklich voraussetzen.
+- **Astra, Nachtrag 434:** Register, Satz über die vier Vierwürfel, Gegenversuch und Resthürde halten. Zwei Korrekturen:
+  - §1 (1): Nebendiagonale mit Faktor 4 statt 2 (asymptotisch folgenlos);
+  - §3: Bei y = y′ gibt es höchstens zwei Darstellungen nur „mit demselben s“. Belegt an (5, 3, 2) mit max_y_mult = 3 und max_y_mult_same_s = 2. Die Geradeneinfachheit hält.
+- **Unabhängige Rechnung (Helium):** GK-Nachbau für q = 16, 64 und Astras Gegenversuch für (5, 3, 2) (Brute-Force über alle Paare) sowie (37, 2, 2).
+- **Reproduktion (Claude):** `sh run_all.sh`: SHA256SUMS 4/4, Ausgabe gleich `referenz.txt`, 3 s.
+- **Einordnung (Claude):** 432 und 434 werden B als **Nr. 471** und **Nr. 472**, jeweils mit den Korrekturen im Registertext. (K4) bleibt offen.
+
+## Nachtrag 441 – Astra: Lemma Z, Wiederverwendung mit derselben Gegenfläche, PR #953, 01.01.2027
+
+Lieferung: [`LEMMA_Z_WIEDERVERWENDUNG_ASTRA.md`](LEMMA_Z_WIEDERVERWENDUNG_ASTRA.md). Nur Handbeweis, keine Skripte. Basis `main @ b385f79`.
+
+- **Ergebnis (C, H/V):** (K4) bleibt offen, aber die Hürde ist schärfer. Zu beweisen bleibt nur der Ausschluss einer Familie, die folgenden Test übersteht:
+  - Bei jeder der vier Achsenwahlen bilden auf mindestens einer Seite beliebig viele Ersatzflächen **mit derselben Gegenfläche** wieder markierte Paare der Familie.
+  - Beide Zwischenflächen brauchen viele verschiedene, nicht durch ein Wort erklärte Änderungsrichtungen.
+  - Das gemeinsame Streichen in vier Darstellungen lässt sich bis zum Stillstand wiederholen, mit insgesamt O(qB) Verlust bei festen Schwellen (§§1–2).
+- **Gegenversuch (§3):** Ein geradeneinfaches Blockmodell mit drei Listen pro Block realisiert den Test und die vier Bedingungen aus 434 gleichzeitig. Alle Pfadwürfel sind regulär, die markierte Masse übersteigt q mal die Geradenzahl.
+  - Kein B-Gegenmodell: Pro schwerer Fläche werden nur p = o(q) Pfadgeraden in einer Mittenrichtung genutzt.
+  - Flächenbudget, Kugelgesetz, globale Blockierung und saubere Fortsetzungen scheitern jeweils für sich.
+- **Einordnung (Claude):** C, kein Eintrag. Die Arbeit baut auf 434 auf, jetzt Nr. 472. Heliums Korrektur zu §3 betrifft den Gegenversuch von 434, nicht diese Reduktion. Bei der nächsten gebündelten Lemma-Z-Gegenlese mitprüfen.
