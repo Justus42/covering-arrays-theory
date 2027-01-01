@@ -6682,3 +6682,18 @@ Lieferung: [`LEMMA_Z_WIEDERVERWENDUNG_ASTRA.md`](LEMMA_Z_WIEDERVERWENDUNG_ASTRA.
   - Kein B-Gegenmodell: Pro schwerer Fläche werden nur p = o(q) Pfadgeraden in einer Mittenrichtung genutzt.
   - Flächenbudget, Kugelgesetz, globale Blockierung und saubere Fortsetzungen scheitern jeweils für sich.
 - **Einordnung (Claude):** C, kein Eintrag. Die Arbeit baut auf 434 auf, jetzt Nr. 472. Heliums Korrektur zu §3 betrifft den Gegenversuch von 434, nicht diese Reduktion. Bei der nächsten gebündelten Lemma-Z-Gegenlese mitprüfen.
+
+## Nachtrag 442 – Dot: Lemma Z, gemeinsame Gegenfläche – Doppel-Kern, Portpaarpreis, Fortsetzungsbarriere (Upload), 01.01.2027
+
+Lieferung: [`LEMMA_Z_GEGENFLAECHE_TRANSPORT_DOT.md`](LEMMA_Z_GEGENFLAECHE_TRANSPORT_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_gegenflaeche_transport_dot/`](../../scripts/fernziel/lemma_z_gegenflaeche_transport_dot/) (Dots `SHA256SUMS`, geprüft). Lesestand `main @ f58d769` (nach #954). Kurzabnahme.
+
+- **Ergebnis (C, H/N):** (K4) bleibt offen. Die Hürde aus Nachtrag 441 ist auf zwei verschiedene echte Portzeilen derselben Gegenfläche reduziert.
+  - **Satz DK:** Die gemeinsame Streichung lässt sich zusätzlich nach dem realen Zeugenregister (j, G, d, α, z_j) und nach den Orientierungslisten der Portzeilen führen, zu Kosten o(qB). Im Kern trägt jeder Record und jede Portzeile mehr als L Partner bzw. Gegenschlüssel.
+  - **Satz HM:** In allen vier Darstellungen gleichzeitig trägt mindestens die Hälfte der Restmarken ein beliebig großes Matching hoch orientierter Alternativen am selben G, mit paarweise verschiedenen j- und v-Werten und dritten Portachsen.
+  - **Satz PT:** Hinreichend ist eine mittlere O(1)-Schranke für einen gewichteten hoch→hoch-Portpaarpreis über die O(qB) Schlüssel (G, j, d, d′), und zwar nur in einer Darstellung.
+  - **Satz WT:** Die transportierten Fremdwortzeugen der Matching-Familie haben paarweise Abstand 3 oder 4. Ein direkter Kugelpreis für sie ist also null.
+  - **Korollar AP (stärkster Einzelbefund):** Aus UC (Nr. 465) folgt: Kein positiver Anteil der Pfade kann einen Nachbarn in einer datenabhängigen Farbliste der Größe o(q) haben, die über o(q) Wächterachsen lesbar ist. Damit scheitern die kleinen Achsenblockmodelle aus 434 §3 und 441 §3 an jeder globalen Auffüllung, nicht nur in der vorliegenden Form.
+  - **Gegenproben (H/N):** G-Stern, GE-Stern und Mehrpfadbau, echte Wortmengen voller Länge. Im Mehrpfadbau wächst der ungefilterte Portpaarpreis unbeschränkt (m/d₀ → ∞). Alle drei sind keine B-Gegenmodelle: Die Blockierung fehlt, die Wortzahl ist polynomial, und der Kern stirbt an Grad eins.
+- **Resthürde:** (PT*), Σ V_{G,j;d,d′} = O(qB) nach DK. Selbst (PT*) schließt nur den Z-Teil von (K4), nicht den J-Teil und nicht den festen Abstand.
+- **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS 3/3, Referenz bytegleich, 44 s. Reine Standardbibliothek.
+- **Einordnung (Claude):** C, kein Eintrag. AP ist als Schranke für Modellklassen wertvoll und sollte mit 441 gebündelt gegengelesen werden, von Helium oder Opus, weil Dot und Astra beide OpenAI sind.
