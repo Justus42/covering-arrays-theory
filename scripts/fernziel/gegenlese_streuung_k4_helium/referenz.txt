@@ -1,0 +1,32 @@
+=== GK q=16 (r=4, m=6, |S|=304) ===
+  heavy_faces=24 max_line_deg=2 reg_cubes=16
+  eta_q=0.125000 sum_f_U=24 max_f_U=3 fw1_bound=10.000000 fw1_ok=True
+  sum_delta=105 fw2_incl=48/48 fw2_eq=48/48 fw2_sum_bound=16/16
+  corners=27 genuine=51 fw3_ok=51/51
+  witnesses=51 wit_3loch=51 nonloch_partner_ok=0
+  pts_Z>=2=12 Z_pairs=45 share_axis=45/45 Cy_ok=12/12
+  Astra_GK_max_HX_upper=2
+=== GK q=64 (r=8, m=28, |S|=4544) ===
+  heavy_faces=48 max_line_deg=2 reg_cubes=32
+  eta_q=0.062500 sum_f_U=168 max_f_U=7 fw1_bound=20.000000 fw1_ok=True
+  sum_delta=585 fw2_incl=96/96 fw2_eq=96/96 fw2_sum_bound=32/32
+  corners=75 genuine=447 fw3_ok=447/447
+  witnesses=447 wit_3loch=447 nonloch_partner_ok=0
+  pts_Z>=2=40 Z_pairs=165 share_axis=165/165 Cy_ok=40/40
+  Astra_GK_max_HX_upper=2
+=== Astra S3 [compact] p=5 m=3 g=2 q=45 n=47 h0=20 N=36 |S|=2304 ===
+  line_simple_hash=True brute_pairs=True min_dist=2 min_ord_cross=3 min_ord_r4=3
+  max_y_mult=3 max_y_mult_same_s=2
+  heavy_faces=108 (=3N=108) rest_axes=24
+  path_cubes: reg_ok=36/36 block_ok=36/36 delta_P_ok=36/36 wit_3loch=144/144
+  inj_pts=24 h0_pts=24 marked_pairs=144 d4_wit_pairs=144
+  four_cubes_checked=576 max_r_or_s=1
+  ball_R=66 sum_C(h,2)=41106 ratio_over_qN=25.3741
+=== Astra S3 [exact-params] p=37 m=2 g=2 q=333 n=335 h0=148 N=72 |S|=34560 ===
+  line_simple_hash=True brute_pairs=False min_dist=None min_ord_cross=None min_ord_r4=None
+  max_y_mult=2 max_y_mult_same_s=2
+  heavy_faces=216 (=3N=216) rest_axes=185
+  path_cubes: reg_ok=72/72 block_ok=72/72 delta_P_ok=72/72 wit_3loch=2592/2592
+  inj_pts=1260 h0_pts=1260 marked_pairs=2520 d4_wit_pairs=2520
+  four_cubes_checked=10080 max_r_or_s=1
+  ball_R=26 sum_C(h,2)=4699322 ratio_over_qN=196.0011
