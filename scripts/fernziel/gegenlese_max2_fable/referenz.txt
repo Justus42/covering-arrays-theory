@@ -1,0 +1,11 @@
+== identitaeten.py 3 5 7 ==
+p=3 q=9: N=656 t-Verteilung={1: 360, 3: 288, 9: 8} M=ok DU=ok W=ok F2=ok MAX2-Schwellen: 6.3 3>17:False 6.4b 18>40:False
+p=5 q=25: N=15024 t-Verteilung={1: 7800, 3: 7200, 25: 24} M=ok DU=ok W=ok F2=ok MAX2-Schwellen: 6.3 45>49:False 6.4b 100>120:False
+p=7 q=49: N=115296 t-Verteilung={1: 58800, 3: 56448, 49: 48} M=ok DU=ok W=ok F2=ok MAX2-Schwellen: 6.3 175>97:True 6.4b 294>240:True
+== klein_rang.py catalogue49.txt ==
+Spreizungen: 1347
+Rang aller 50 Geraden: {4: 1, 6: 1346}
+Rang der 48 Geraden ueber alle (S, Paar): {4: 1225, 5: 1, 6: 1648849}
+Typen mit Rang <= 5 (voll oder an einem Paar):
+  Typ 967 | Rang voll 6 | Paare nach Rang {5: 1} | Beispiele [('0123', '3650', 5)]
+  Typ 973 | Rang voll 4 | Paare nach Rang {4: 1225} | Beispiele [('0', 'inf', 4), ('0', '0150', 4), ('0', '0230', 4)]
