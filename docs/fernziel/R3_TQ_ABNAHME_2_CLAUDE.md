@@ -6611,3 +6611,24 @@ Lieferung: [`LITERATURWACHE_P5_GDR.pdf`](LITERATURWACHE_P5_GDR.pdf) (19 S., Stan
   - explizite Klassifikation (2);
   - als Folge (mit Casse–Thas–Wild): Klassifikation aller Pseudo-Ovale in PG(5, 5) und der verallgemeinerten Translationsvierecke der Ordnung 25 (laut GDR bei Hirschfeld–Thas 2025 als offen geführt – vor einer Einreichung im Original prüfen).
 - **Einordnung (Claude):** Die Neuheit von (1) und (3) ist durch Sanchez' Preprint eingeschränkt. Vor jeder Einreichung: maßgebliche Literaturwache (ChatGPT) mit Prüfung von Sanchez' Lemma 4.3 im Original und der Hirschfeld–Thas-Aussage; in jeder Darstellung Sanchez transparent zitieren.
+
+## Nachtrag 438 – Dot: Methodenpilot N2M → MDS und Lemma Z (Upload), 01.01.2027
+
+Lieferung: [`METHODENPILOT_CA_DOT.md`](METHODENPILOT_CA_DOT.md) und der Prüfer unter [`scripts/fernziel/methodenpilot_ca_dot/`](../../scripts/fernziel/methodenpilot_ca_dot/) (Dots `SHA256SUMS`, geprüft; der Unterordner `N2M/` gehört zum Projekt matmul-rank-n2m und ist nur mitgeführt, damit die Prüfsummen stimmen). Kurzabnahme.
+
+- **MDS, Satz MAX2 (C, H/N):** Sei q = p², p ≥ 7. Ein Bruck-ergänzbarer q-Pseudo-Bogen ist entweder zu einem Pseudo-Oval ergänzbar (dann hat er genau p + 1 maximale Tangentenpunkte auf der Ergänzungsgeraden) oder hat höchstens zwei maximale Tangentenpunkte. Ein Punkt heißt maximal, wenn er in q Tangentenräumen liegt.
+  - Weg: exakte Inzidenzmomente der beiden Bruck-Lochlinien, Σ(t − 1)(t − 3) = (q − 1)²(q − 3), mit ungeradem t.
+  - Maximalpunkte bilden eine Kappe. Vier, dann drei unabhängige Maximalpunkte werden über eine binäre Paritätsidentität in affinen Fasern ausgeschlossen.
+  - Bei genau zwei Maximalpunkten gilt p ≤ a ≤ q − p − 1 für die Zahl a der Anker mit gleicher Tangentenwahl; dazu kommen kantendisjunkte Sekanten-Matchings.
+- **Grenze:** MAX2 beweist nicht, dass überhaupt ein Maximalpunkt existiert. Eine formale Verteilung ohne Maximalpunkt erfüllt alle Momentgleichungen, ist aber keine realisierte Geometrie. Offene Hürde: mindestens drei Maximalpunkte erzwingen oder die Fälle 0, 1 und 2 ausschließen. Für p = 5 greift das Paritätsargument nicht; dort bleibt Satz P5 (Nr. 470) maßgeblich.
+- **Weitere Befunde (C):**
+  - Determinantencharakter einer Spreizung und Pseudo-Segre mit zwei Löchern; Vorläufer bei Thas 2011, Lemma 8.1.
+  - Die Signatur-Frühfilter greifen an echten P5-Präfixen nicht.
+  - Eine intrinsische Hilbertfunktion mit Interpolationsuntergrenze; kurze echte MR-Modelle erreichen schon den vollen Quadrikenrang.
+  - Rohe Schurquadratränge sind unter Symbolwechsel nicht invariant und damit als Invariante ungeeignet.
+- **Lemma Z (C, H/N):**
+  - Exakte Spur- und Rangformeln der Kollisionsprojektoren; gemeinsamer Rang gleich N − #Komponenten; Zyklusrang (CYC) ≥ (1 + o(1))B am Rand 4.
+  - Scharfes Hindernis: In GK sind mindestens r² − 11r D-Kreuze für die gesamte Projektoralgebra unsichtbar (isolierte Zeugen). Der reine Defektprojektor-Ansatz reicht also nicht.
+  - Vorschlag: ein Transport zwischen virtuellen Punkten und echten Zeilen. Der ist aber gleichwertig zur Resthürde aus Nachtrag 432.
+- **Reproduktion (Claude):** `sh run.sh` in 4 s; CA-MDS-, CA-Lemma-Z- und N2M-Referenz identisch.
+- **Einordnung (Claude):** C, kein Eintrag. MAX2 ist der erste typfreie, nicht aufzählende Schritt zur Ergänzbarkeit bei p = 7. Er ist vorrangig gegenzulesen, bevor jemand darauf aufbaut. Der Zusammenhang mit (P4) ist noch herzustellen, denn Ergänzbarkeit ist nicht dasselbe wie eine desarguessche Projektion; Penttila–Van de Voorde bzw. Casse–Thas–Wild wären die Brücke.

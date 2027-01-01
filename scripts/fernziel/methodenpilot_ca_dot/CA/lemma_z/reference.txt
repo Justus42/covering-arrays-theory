@@ -1,0 +1,7 @@
+star ranks [1, 1, 1] pair traces ['1/4', '1/4', '1/4'] triple 1/8 cycles 0
+triangle ranks [1, 1, 1] pair traces ['1/4', '1/4', '1/4'] triple -1/8 cycles 1
+GK q 16 N 304 eps 48 union_rank 208 kernel_relations 80 max_disjoint_intersection 20 max_pairtrace 12616/441 triple012 8/27 triangle_cycles 0 isolated 95 special_isolated 3 D 3 D_isolated 3
+GK q 64 N 4544 eps 448 union_rank 1652 kernel_relations 1036 max_disjoint_intersection 324 max_pairtrace 7308576/21025 triple012 64/125 triangle_cycles 0 isolated 2891 special_isolated 27 D 31 D_isolated 27
+GK q 256 N 69376 eps 3840 union_rank 12796 kernel_relations 10244 max_disjoint_intersection 3332 max_pairtrace 4016593024/1185921 triple012 512/729 triangle_cycles 0 isolated 56579 special_isolated 171 D 183 D_isolated 171
+global parity q 2 N 8 eps 4 union_rank 7 kernel_relations 17 disjoint_intersection 2 triangle_trace 0 triangle_cycles 8
+global parity q 3 N 81 eps 54 union_rank 80 kernel_relations 460 disjoint_intersection 36 triangle_trace 18 triangle_cycles 162

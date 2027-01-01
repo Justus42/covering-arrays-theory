@@ -1,0 +1,6 @@
+p 2 mutant 0 individual;right;global;pair-image;pair-rows ([5], 5, 7, [9], [6])
+p 2 mutant 1 individual;right;global;pair-image;pair-rows ([5], 6, 12, [9], [6])
+p 3 mutant 0 individual;right;global;pair-image;pair-rows ([5], 5, 7, [9], [6])
+p 3 mutant 1 individual;right;global;pair-image;pair-rows ([5], 6, 12, [9], [6])
+p 5 mutant 0 individual;right;global;pair-image;pair-rows ([5], 5, 7, [9], [6])
+p 5 mutant 1 individual;right;global;pair-image;pair-rows ([5], 6, 12, [9], [6])
