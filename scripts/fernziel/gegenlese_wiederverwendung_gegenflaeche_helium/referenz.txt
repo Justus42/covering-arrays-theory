@@ -1,0 +1,8 @@
+astra441_s1_ce1 K=4 e=3 u=20 D=50 C=329 R=7.60 unexp_nb=20 claimed_gt=25.0 H=47
+astra441_s1_ce2 K=50 e=100 u=0 D=10000 C=1010000 R=99.01 unexp_dirs=0 claimed_gt=36.86 H=9900
+helium_check q=16 extend_e=0 words=432 star=256 g_ext=16 marks=8 wt_dists=[4] ports_deg2=48/48 heavy=79 high=216 hmax=3 h1_projs=OK nonblock=OK
+helium_check q=32 extend_e=0 words=1760 star=1024 g_ext=32 marks=16 wt_dists=[4] ports_deg2=96/96 heavy=159 high=432 hmax=3 h1_projs=OK nonblock=OK
+helium_check q=16 extend_e=1 words=2160 star=256 g_ext=16 marks=8 wt_dists=[4] ports_deg2=256/256 heavy=503 high=3640 hmax=6 h1_projs=OK nonblock=OK
+helium_multi q=32 words=1944 m=5 d0=4 marks=20 raw_weight=5/4 heavy=125 high=432 hmax=3 nonblock=OK
+astra441_s3_full p=2 m=2 n=12 q=10 h0=4 special=1024 F_star=6144 words=25600 cube_sz=14 mF=[5, 5, 5] line_simple=OK
+astra441_s3_local p=16 m=4 n=192 q=190 h0=87 r=4 repl_all=64 repl_good=56 min_good=16 one_diff=6 D_out=192 D_in=882 min_RX_lb=47.02 common_G=12 min_common=12 cube_special=16 witness=OK
