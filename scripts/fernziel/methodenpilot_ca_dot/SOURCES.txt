@@ -1,0 +1,6 @@
+CA repo Justus42/covering-arrays-theory, main 10515b76c3948959b060ac9986c3bde9503dd1cc.
+CA/mds/check.js: independent determinant, Pseudo-Segre, Hilbert and moment calculations; references STAERKE5_P4_P5_OPUS.md, STAERKE5_MR_KOERPERBLOCK_DOT.md, Thas 2011 Generalized Ovals.
+CA/lemma_z/check.py: independent GK construction from docs/fernziel/LEMMA_Z_RC_DOPPELLOCH_DOT.md §3; own projector, cycle-rank and trace checks.
+N2M repo Justus42/matmul-rank-n2m, main 1623d26c74609a3b78d7b7a4a56be92978b74945.
+N2M/check.py: independent matrices for original and mutant null-pencil controls; exact arithmetic in F2,F3,F5; reference to erkundung/moonshots/chatgpt-333-unter-15-schnittkern-fahne.md §4.
+The two Markdown reports give all mathematical assumptions; numerical checks do not replace the proof or constitute Lean verification.

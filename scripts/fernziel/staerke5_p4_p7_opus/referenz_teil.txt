@@ -1,0 +1,70 @@
+== Gruppen (12 Typen) ==
+973 |G| = 1881600, Paarbahnen 1, Geradenbahnen 50 desarguessch
+972 |G| = 5376, Paarbahnen 11, Geradenbahnen 42 8
+965 |G| = 1536, Paarbahnen 13, Geradenbahnen 48 2
+967 |G| = 2304, Paarbahnen 9, Geradenbahnen 48 2
+971 |G| = 256, Paarbahnen 48, Geradenbahnen 16 8 16 8 2
+969 |G| = 256, Paarbahnen 44, Geradenbahnen 16 2 16 16
+950 |G| = 512, Paarbahnen 25, Geradenbahnen 16 32 2
+970 |G| = 512, Paarbahnen 27, Geradenbahnen 32 16 2
+954 |G| = 256, Paarbahnen 38, Geradenbahnen 16 16 16 2
+1 |G| = 20, Paarbahnen 68, Geradenbahnen 20 20 5 5
+2a |G| = 100, Paarbahnen 19, Geradenbahnen 50
+851 |G| = 1, Paarbahnen 1225, Geradenbahnen 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1
+Paarbahnen gesamt: 1528
+Gruppenvergleich mit metadata.jsonl: 12 Spreizungen, Abweichungen 0
+== D34-Naehe (12 Typen) ==
+Teilkoerper von M_2(F_7): 21
+973 max|S cap R| = 50
+972 max|S cap R| = 42
+965 max|S cap R| = 26
+967 max|S cap R| = 18
+971 max|S cap R| = 34
+969 max|S cap R| = 34
+950 max|S cap R| = 26
+970 max|S cap R| = 34
+954 max|S cap R| = 26
+1 max|S cap R| = 10
+2a max|S cap R| = 8
+851 max|S cap R| = 16
+Verteilung max|S cap R|: 8:1 10:1 16:1 18:1 26:3 34:3 42:1 50:1
+== Kontrolle p = 7: Pseudo-Kegelschnitt ==
+Kontrolle Kegelschnitt: 18424 Tripel, 0 nicht direkt
+Kontrolle Kegelschnitt: Projektion an E3 desarguessch, 45 Graphen
+Kontrolle Kegelschnitt: erzwungener Pfad erreicht Tiefe 45 von 45 (bekannter Lift wird nicht verworfen)
+Negativkontrolle: 20 gestoerte B-Werte, verworfen 20
+== Kontrolle p = 5: erste drei Paarklassen exakt, alle 21 Knuth ==
+roh: Knoten 778246, groesster Teillift 4/21 (308 Mal), Lifts 0
+roh: Knoten 776545, groesster Teillift 4/21 (317 Mal), Lifts 0
+roh: Knoten 775732, groesster Teillift 4/21 (252 Mal), Lifts 0
+roh: Knoten gesamt 2330523
+roh: Knuth-Schaetzung 7.786e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.749e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.753e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.823e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.784e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.777e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.802e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.769e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.761e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.754e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.768e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.75e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 4.34e+06 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.784e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.754e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.767e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.786e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.798e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.755e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.773e+05 Knoten (2000 Proben)
+roh: Knuth-Schaetzung 7.841e+05 Knoten (2000 Proben)
+== Knuth-Schaetzer p = 7 (4 Paarklassen, je 200 Proben) ==
+973 Paar (0,1) Achsen (2,3,4), 200 Proben, Seed 1: geschaetzte Knoten je Tiefe: 0:1 1:1.41e+03 2:1.11e+06 3:3.93e+08 4:4.75e+10 5:1.41e+12 6:4.07e+10
+  Schaetzung Baumgroesse: 1.5e+12 Knoten; Endtiefe der Proben: 5:196 6:4
+972 Paar (0,1) Achsen (2,3,4), 200 Proben, Seed 1: geschaetzte Knoten je Tiefe: 0:1 1:1.41e+03 2:1.11e+06 3:3.92e+08 4:4.72e+10 5:1.39e+12 6:1.5e+10
+  Schaetzung Baumgroesse: 1.46e+12 Knoten; Endtiefe der Proben: 5:198 6:2
+1 Paar (0,1) Achsen (2,3,4), 200 Proben, Seed 1: geschaetzte Knoten je Tiefe: 0:1 1:1.41e+03 2:1.11e+06 3:3.92e+08 4:4.75e+10 5:1.43e+12
+  Schaetzung Baumgroesse: 1.48e+12 Knoten; Endtiefe der Proben: 5:200
+851 Paar (48,49) Achsen (0,1,2), 200 Proben, Seed 1: geschaetzte Knoten je Tiefe: 0:1 1:1.41e+03 2:1.11e+06 3:3.92e+08 4:4.75e+10 5:1.41e+12 6:6.96e+09
+  Schaetzung Baumgroesse: 1.47e+12 Knoten; Endtiefe der Proben: 5:199 6:1
