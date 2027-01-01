@@ -6457,3 +6457,45 @@ Lieferung: [`LEMMA_Z_POLARISATION_DOT.md`](LEMMA_Z_POLARISATION_DOT.md) und der 
 - **Folge:** Unabhängige Polarisation scheidet als Beweismechanismus aus, korrelierte gezielte Kopien nicht. Kein weiterer BinaryPolar-Pilot ohne neuen Kopplungssatz. Lemma Z bleibt offen.
 - **Reproduktion (Claude):** `sh run.sh` in 1 s, Referenz identisch.
 - **Einordnung (Claude):** C, kein Eintrag. Negativbefund, der eine Methode abschließt.
+
+## Nachtrag 428 – Gegenlese Helium zu Opus' André-Lücke (Nachtrag 424), #940, 01.01.2027
+
+Lieferung: [`GEGENLESE_ANDRE_LUECKE_HELIUM.md`](GEGENLESE_ANDRE_LUECKE_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_andre_luecke_helium/`. Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **Urteil:** Alle sieben Aussagen (L1–L7) halten, keine mathematische Korrektur. Drei redaktionelle Präzisierungen:
+  - L2: j₀ ist dort ohnehin halbiert.
+  - L5: 413/414 sind seit #935 B (Nr. 463).
+  - L6: grobe Umfangsschätzung in `suchraum.py`, Abweichung ≤ 1,2 %.
+- **Volllauf:** Helium hat Opus' Prüfer **vollständig** gerechnet, wegen des 10-min-Limits in Paketen mit denselben Binärdateien. Alle 15 DLM-Kombinationen samt CAPs (30/30) und die sechs niedrigen homogenen Tests (12/12) sind identisch. Damit ist die Lücke aus Nachtrag 424 geschlossen: Der Orchestrator hatte nur den Teilmodus gerechnet.
+- **Eigene Rechnungen:** eigene Listen für die DLM-Typen, eigene CAP-Prüfung für Dickson und alle niedrigen Tests, vier eigene Stichproben gemischter Kombinationen.
+- **Reproduktion (Claude):** `run_all.sh` in 316 s, „ALL HELIUM CHECKS IDENTICAL“.
+- **Einordnung (Claude):** Nachtrag 424 ist **B**, eingetragen als **Nr. 467** (Satz AA).
+
+## Nachtrag 429 – Opus: Stärke 5, Körperblock-Kern über den letzten Lift, #939, 01.01.2027
+
+Lieferung: [`STAERKE5_KOERPERBLOCK_KERN_OPUS.md`](STAERKE5_KOERPERBLOCK_KERN_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_koerperblock_kern_opus/`. Auftrag ursprünglich für Dot, umgeleitet an Opus. Kurzabnahme.
+
+- **Ergebnis:** Kein Körperblock ≥ 26 erzwungen. Nach der Abbruchregel: Die Hürde fällt im Kern mit (V∅) zusammen (C).
+- **Satz V (H, N bei p = 3):** Die gute Skalarmenge X aus Satz HL ist die Menge der tiefen Löcher der Paarbasis. Ein guter Skalar ist ein fraktionaler MDS-Code [50, 9/2, 46] über der Paarbasis, eine Gerade in X ist genau die 51. Komponente. Längenschranken (Ball–Lavrauw–Popatia) schließen keinen guten Skalar aus.
+- **Satz HL-Δ (H/Ü):** Die verlangte Verallgemeinerung von HL: X = ∅, sobald eine der 50 Fastebenen D/u einen K-Block ≥ 26 hat oder ein Zweierquotient ≥ 35 Komponenten mit einer regulären Spreizung teilt. Für die Paarbasis des Codes sind das aber genau die Lagen, die Korollar 26 und D34 schon ausschließen; für den Code ist es also nichts Neues.
+- **Reduktion (P4, H):** Hat jeder additive [q+1, 4]-MDS-Code über F_{p²} einen regulären Zweierquotienten, gibt es keinen additiven (q+2, q⁵, q−2)-Code. Bei p = 3 sind alle 126 Normalformen der [10, 4, 7]₉-Codes aufgezählt, alle Zweierquotienten regulär: (P4) gilt bei p = 3 (N).
+- **Satz MB (H, N):** Momentenblindheit. Σ_J C(b_J, k) ist für k ≤ 4 vom Pseudo-Bogen unabhängig; bei k = 5 erlaubt die Kappung b ≤ 25 mehr als die lineare Fastebene hat. Kein Summenargument über ≤ 5-Punkt-Daten erzwingt b ≥ 26. Damit ist Weg (a) (J5 in Summenform) ausgeschlossen.
+- **Resthürde (V):** (H_K) in drei gleichwertigen Fassungen: K-Block ≥ 26 ⇔ regulärer Stern ⇔ regulärer Zweierquotient einer Paarbasis. Gesucht ist ein Linearitätssatz für Pseudo-Bögen, deren induzierte Spreizungen alle Abstand ≥ 16 von jeder regulären haben. Vorhandene Werkzeuge treffen diese Zone nicht.
+- **Reproduktion (Claude):** `run_all.sh` in 214 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** C, kein Eintrag. Die typfreien Wege über Körperblöcke, Lift und Momente sind jetzt alle bis zur selben Hürde geführt. Neu und interessant ist (P4) als reine Stärke-4-Aussage, bei p = 3 gezeigt. Gegenlese vorzugsweise durch Dot oder Helium.
+
+## Nachtrag 430 – Opus: Lemma Z, Doppellochzweig, Wächter und Defektalphabete, #938, 01.01.2027
+
+Lieferung: [`LEMMA_Z_DOPPELLOCH_WAECHTER_OPUS.md`](LEMMA_Z_DOPPELLOCH_WAECHTER_OPUS.md), Prüfer unter `scripts/fernziel/lemma_z_doppelloch_waechter_opus/`. Kurzabnahme.
+
+- **Ergebnis:** Kein fester Abstand. Ein Teil des Doppellochzweigs ist geschlossen (C).
+  - **PB, ZG (H, N):** Punktbild von Z, T, W. Jedes echte Doppelloch hat ein Fremdwort im Abstand 2; die Zuordnung ist injektiv, und das Defektsymbol ist eine Koordinate dieses Worts.
+  - **ST (H):** Tragen die Z-Häufungen nur o(B) Geraden, bleibt nach Streichung nur der J-Preis.
+  - **TA, TA-Z, TA-Φ (H aus (U)):** Dünnalphabet-Satz. Liegen die Defektsymbole in festen Alphabeten der Größe ρ mit ρΣZ = O(qB), insbesondere bei ρ = O(√q), trägt der Z-Zweig nach Streichung O(qB). Der GK-Mechanismus (Sonderalphabet der Größe √q) ist damit über viele Achsen ausgeschlossen. An GK für q = 16, 64 nachgerechnet.
+- **Resthürde (DS, V):**
+  - (R1) Das Regime √q ≪ ρ: Dort liegen die Schichtmodelle, gebraucht wird eine Kopplung Z-Häufung ⇒ T.
+  - (R2) Streuung: Defektsymbole sind keine Wächterereignisse, weil Δ_k von q − 1 Koordinaten abhängt.
+  - Vorschlag: ein Kugelgesetz im Abstand 4, eingeschränkt auf Fremdwörter regulärer Würfel.
+- **Bedingter Satz (H):** (DS) zusammen mit Σ J² = O(qB) auf Acc(M) gibt d ≥ (4 + c)Q.
+- **Reproduktion (Claude):** `run_all.sh` in 3 s, Referenz identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Erster echter Teilabschluss im Doppellochzweig. Gegenlese gebündelt mit dem nächsten Lemma-Z-Schritt.
