@@ -1,0 +1,41 @@
+== check_sharedclass_indep.py ==
+p=3: active_g0=2 init_pairs=2 regular=3 nonregular=0 flock_form=0
+  span_hist=[(2, 3)]
+  reg_common=[((((4, 6),), 4), 3)] reg_klein=[(4, 3)]
+  nonreg_common=[] nonreg_klein=[]
+p=5: active_g0=24 init_pairs=144 regular=10 nonregular=20 flock_form=20
+  span_hist=[(2, 10), (4, 20)]
+  reg_common=[((((6, 15),), 6), 10)] reg_klein=[(4, 10)]
+  nonreg_common=[((((1, 15),), 1), 20)] nonreg_klein=[(6, 20)]
+  sample_nonreg pi=(0, 1, 2, 4, 3) s=2 c=(0, 3, 0, 1, 1)
+p=7: active_g0=636 init_pairs=76320 regular=21 nonregular=294 flock_form=294
+  span_hist=[(2, 21), (4, 294)]
+  reg_common=[((((8, 28),), 8), 21)] reg_klein=[(4, 21)]
+  nonreg_common=[((((1, 28),), 1), 294)] nonreg_klein=[(6, 294)]
+  sample_nonreg pi=(0, 1, 2, 3, 4, 6, 5) s=1 c=(0, 1, 5, 2, 3, 5, 5)
+== check_katalog_zk_sigma.py ==
+catalogue49.txt sha256: 6e9988ff5098eb8e47790d572e5f1650d33cea91b1accc6f86e3c3fd39215168
+Spreizungen: 1347
+Klein-Rang (50 Geraden): [(4, 1), (6, 1346)]
+Klein-Rang (48 Geraden, alle 1650075 Paare): [(4, 1225), (5, 1), (6, 1648849)]
+Direkt per Eliminierung gepruefte Paare: 376759
+Matrixspann bei (0,inf) alle 1347: [(2, 1), (4, 1346)]
+max common_classes bei (0,inf) alle 1347: [(0, 1346), (8, 1)]
+Typen mit Klein-Rang <= 5:
+  ('967', 6, [(5, 1)], [('0123', '3650', 5)])
+  ('973', 4, [(4, 1225)], [('0', 'inf', 4), ('0', '0150', 4), ('0', '0230', 4)])
+Typ 967 Matrixspann ueber alle 1225 Paare: [(4, 1225)]
+Typ 967 ('0123','3650'): dets= [1] nullspace_dim= 1 nullvec= (6, 0, 0, 0, 0, 1) is_SL2_subgroup= True common_classes= [(0, 28)]
+Typ 973 Matrixspann ueber alle 1225 Paare: [(2, 1225)]
+== check_theoreme_stichproben.py ==
+Rangsperre_S_identity: ok (p=3,5 alle C, alle Basis-M)
+RK_reverse_RS p=3: cocycle=ok Mstar=(2, 0, 0, 2) all_edges=ok
+RK_reverse_RS p=5: cocycle=ok Mstar=(4, 0, 0, 4) all_edges=ok
+RK_reverse_RS p=7: cocycle=ok Mstar=(6, 0, 0, 6) all_edges=ok
+R3 Typ 1: rank([s|-t])=4 unique_reconstruction=ok
+R3 Typ 967: rank([s|-t])=4 unique_reconstruction=ok
+SQ Typ 1: recovered=1176/1176 ok
+SQ Typ 967: recovered=1176/1176 ok
+DU p=3 q=9: |Omega\0|=72 mean_eq_all_729=ok
+DU p=5 q=25: |Omega\0|=600 mean_eq_all_15625=ok
+G2 classical p=3 (144 intersections H_i^a cap H_j^b): (kap,e,g)_hist= [((3, 3, 0), 108), ((9, 0, 0), 36)]
