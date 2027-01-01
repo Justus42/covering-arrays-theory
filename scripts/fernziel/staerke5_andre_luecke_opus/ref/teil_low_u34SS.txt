@@ -1,0 +1,1 @@
+low_u34SS pairs 225 pairs_with_Q 207 triples_K 38794 F1 3161 W0 264 W 161 H 47 searched 47 nodes 827 pass 0 cap 0

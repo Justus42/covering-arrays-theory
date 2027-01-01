@@ -1,0 +1,1 @@
+m20q2 pairs 575994 pairs_with_Q 545977 triples_K 14972186 F1 1311711 W0 12369 W 204 H 0 searched 0 nodes 0 pass 0 cap 0

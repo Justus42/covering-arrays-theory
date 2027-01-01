@@ -1,0 +1,2 @@
+CAP 18 99 2226
+low_u34SS pairs 22428 pairs_with_Q 20890 triples_K 3716147 F1 368985 W0 57686 W 13991 H 1960 searched 1960 nodes 222784 pass 0 cap 1

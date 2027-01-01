@@ -1,0 +1,1 @@
+m22q1 pairs 99085 pairs_with_Q 95048 triples_K 12402302 F1 1390830 W0 12834 W 405 H 9 searched 9 nodes 68 pass 0 cap 0

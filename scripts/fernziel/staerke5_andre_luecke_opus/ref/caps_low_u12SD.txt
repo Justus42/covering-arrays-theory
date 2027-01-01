@@ -1,0 +1,13 @@
+CAP 31 33500 25594 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 33500 102350 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 33504 25594 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 33504 102350 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 33693 25594 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 33693 102350 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 17334 53406 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 17334 53414 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 18911 53406 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 18911 53414 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 32709 53406 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 32709 53414 flagmask A 8 flagmask B 8 entschieden 50>48
+caps 12 geometrisch entschieden 12 offen 0

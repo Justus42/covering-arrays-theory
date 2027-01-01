@@ -1,0 +1,66 @@
+A/B-Listenfamilien (gute Markierung im gewählten Träger):
+  H123   Listen   20475
+  H125   Listen   40950
+  H124   Listen    6825
+  u12D   Listen   47124
+  u12S   Listen    6426
+  u13D   Listen   47124
+  u13S   Listen    6426
+  u34D   Listen   23562
+  u34S   Listen    3213
+Q-Listenfamilien (beliebige Marken):
+  H123   Listen   77175
+  H125   Listen  154350
+  H124   Listen   25725
+  u12    Listen  154350
+  u13    Listen  154350
+  u34    Listen   77175
+gerichtete Paarbahnen (A-Familie x B-Familie):
+  H123   H123     1697067
+  H123   H125     3379707
+  H123   H124      575994
+  H123   u12D     3906144
+  H123   u12S      536778
+  H123   u13D     3881412
+  H123   u13S      530595
+  H123   u34D     1940706
+  H123   u34S      272511
+  H125   H125     6733647
+  H125   H124     1144974
+  H125   u12D     7779024
+  H125   u12S     1068138
+  H125   u13D     7734852
+  H125   u13S     1057095
+  H125   u34D     3867426
+  H125   u34S      541431
+  H124   H124      197008
+  H124   u12D     1325808
+  H124   u12S      182796
+  H124   u13D     1313784
+  H124   u13S      179790
+  H124   u34D      656892
+  H124   u34S       93402
+  u12D   u12D     8990784
+  u12D   u12S     1235520
+  u12D   u13D     8933760
+  u12D   u13S     1221264
+  u12D   u34D     4466880
+  u12D   u34S      627264
+  u12S   u12S      170028
+  u12S   u13D     1226232
+  u12S   u13S      167706
+  u12S   u34D      613116
+  u12S   u34S       86562
+  u13D   u13D     8885808
+  u13D   u13S     1214244
+  u13D   u34D     4442904
+  u13D   u34S      621108
+  u13S   u13S      165951
+  u13S   u34D      607122
+  u13S   u34S       85023
+  u34D   u34D     2221452
+  u34D   u34S      310554
+  u34S   u34S       44307
+Umfang halbiert (alle 18 Klassen): 2421889128750
+Umfang niedrig dominant x halbiert, alle sechs Q-Familien: 20841139620000
+Umfang aller Ankerpaare mit niedrigem Stern außer (D, D), alle sechs Q-Familien: 28988499868125

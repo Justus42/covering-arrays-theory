@@ -1,0 +1,32 @@
+== A (#413) ==
+A1 typklassen: {(1, 2, 3): 6, (1, 2, 4): 2, (1, 2, 5): 12} carrier-swap ids OK
+A2 DA12: min_good_pairs=25, 300-220=80>66, smallest_n=12 OK
+A3 pigeonhole (max>=17, d<=11=>max(rest)>=19, 3*11=33<49, CAP 50>48) OK
+== B (#414) ==
+B1 NM: subspaces=2850, K=50, T-non-K=48, circle=48, per_norm=[(1, 8), (2, 8), (3, 8), (4, 8), (5, 8), (6, 8)] OK
+B2 8 lines/circle-pair: AA=(128,48), AB=(128,128), BB=(128,124) OK
+B3 MA19 table [(15, 34, 4, 22, 11), (16, 33, 3, 24, 12), (17, 32, 2, 26, 13), (18, 31, 1, 28, 14), (19, 30, 0, 30, 15)], mins=[11, 14, 13, 14, 14], sat s=13/b=17 (16>8) OK
+B4 conic control: 15/15 conic points are Sigma-centres OK
+== C (#415) ==
+C1 Ramsey/Goodman: R(3,3)=6, tri=20825, non_mono<=15937, mono>=4888, Mantel non-E>=625 OK
+C2 (T6) (200 random trials) & Paar-Lemma x/y (200 random 8x8 checks) OK
+C3 G46 p=5 o=(0,1) j1=(0,2): |W0|=11, MR={1: 495, 2: 990, 3: 462}, k1_viol={'0': 19, '1': 21, 'inf': 21} OK
+C4 G46 p=5 o=(2,3) j1=(0, 1): |W0|=12, MR={1: 660, 2: 1485, 3: 792}, k1_viol={'0': 18, '1': 21, 'inf': 20} OK
+C5 RS 48th-col rigidity (p=5, all 625): {'0': 1, '1': 0, 'inf': 1} OK
+ALL HELIUM PYTHON CHECKS OK
+HELIUM DZ (2,2,3): forms=(10,10) total_k=28900 MAX=22
+cat AAA max 6
+cat AAS max 6
+cat AAD max 6
+cat ASS max 8
+cat ASD max 6
+cat ADD max 6
+cat SSS max 22
+cat SSD max 8
+cat SDD max 6
+cat DDD max 6
+LISTS {1,2,5}/{1,2,6}: AB 1011/40950 (amb=0), Q 1407/154350 (inv-closed=1) OK
+ORBITS {1,2,5}/{1,2,6}: directed=6733647 swap-fixed=6861 unordered=3370254 OK
+DL sample_1_in_50_filter: pairs=67406 pairs_Q=66043 K=8456480 F1=1078612 H=147737 W=18 searched=18 nodes=230 pass=0 cap=0 filterbug=0
+DL sample_1_in_1000_nofilter: pairs=3371 pairs_Q=3293 K=420007 F1=54603 H=7241 W=0 searched=54603 nodes=55005 pass=0 cap=0 filterbug=0
+HELIUM DL125 OK

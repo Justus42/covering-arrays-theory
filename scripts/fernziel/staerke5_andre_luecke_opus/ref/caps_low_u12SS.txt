@@ -1,0 +1,10 @@
+CAP 31 1145 101462 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 1145 101466 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 1145 101730 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 4486 101462 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 4486 101466 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 31 4486 101730 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 2446 50993 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 2446 54377 flagmask A 8 flagmask B 8 entschieden 50>48
+CAP 136 2446 99301 flagmask A 8 flagmask B 8 entschieden 50>48
+caps 9 geometrisch entschieden 9 offen 0

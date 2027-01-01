@@ -1,0 +1,5 @@
+conic rows 46 full rows 2163 DD* 15180/15180 good rows 11
+H(full) 1 H(conic) 1 W(conic,L=g*) 1 smallest L with W(conic) 11
+search conic+300 L=47 result PASS good 11 nodes 46
+search conic+300 L=11 result PASS good 11 nodes 46
+search conic+300 L=10 result none good 0 nodes 44265
