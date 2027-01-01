@@ -6535,3 +6535,30 @@ Lieferung: [`LEMMA_Z_STREUUNG_OPUS.md`](LEMMA_Z_STREUUNG_OPUS.md), Prüfer unter
 - **Resthürde (K4, V):** Markierte Würfelpaare auf {U > CT} tragen O(qB), im Regime |Δ_L| → ∞. Gegenüber der trivialen Schranke fehlt genau der Faktor der mittleren Defektgröße.
 - **Reproduktion (Claude):** `run_all.sh` in 2 s, Referenz identisch.
 - **Einordnung (Claude):** C, kein Eintrag. Die Arbeit bezieht sich auf den Z-Teil von (DS); bei der Gegenlese ist zu prüfen, dass sie mit der korrigierten Fassung (Nachtrag 431) verträglich ist. Der Lemma-Z-Strang braucht für (K4) eine neue Idee, nicht mehr Umformung.
+
+## Nachtrag 433 – Opus: (P4) bei p = 5 vollständig, kein additiver (27, 25⁵, 23)-Code, #945, 01.01.2027
+
+Lieferung: [`STAERKE5_P4_P5_OPUS.md`](STAERKE5_P4_P5_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_p4_p5_opus/`. Kurzabnahme.
+
+- **Satz P5 (C, N + H):** Jeder 25-Pseudo-Bogen in PG(5, 5) hat an jedem Element eine Projektion mit desarguesscher Bruck-Ergänzung.
+  - Weg: vollständige Klassifikation der Spreizungen von PG(3, 5) (21 Typen unter PGL(4, 5), Massenformel 451 480 erfüllt, Übereinstimmung mit Czerwinski–Oakden).
+  - Lift-Suche über alle 236 Paarklassen der 20 nichtdesarguesschen Typen: 0 Lifts.
+  - Die Vollständigkeit der Normalform ist per Hand begründet (§4).
+- **Folgen (C, H):**
+  - (P4) gilt bei p = 5 in stärkster Form: In jedem additiven [26, 4, 23]₂₅-Code sind alle 325 Zweierquotienten regulär.
+  - Mit der Reduktion aus Nr. 468 folgt: **Es gibt keinen additiven (27, 25⁵, 23)-Code.**
+  - Mit Ball–Gamboa–Lavrauw Satz 13 bzw. Penttila–Van de Voorde Kor. 20: Jeder additive [26, 4, 23]₂₅-Code ist äquivalent zum doppelt erweiterten RS-Code; jeder 25-Pseudo-Bogen in PG(5, 5) liegt in einem Pseudo-Kegelschnitt; es gibt keinen additiven [27, 4, 24]₂₅-Code.
+- **Literatur (Ü):** Ball–Gamboa–Lavrauw schreiben ausdrücklich, dass sie die längsten Geradenbögen in PG(5, 5) nicht klassifizieren konnten. Nichtklassische additive MDS-Codes über F₂₅ sind nur in Dimension 3 (Länge 14) und bis Länge 12 bekannt. Die Lücke, die P5 schließt, ist in der Literatur als offen benannt.
+- **Kontrollen (N):** p = 3 (zwei Spreizungstypen, Hall ohne Lift, Übereinstimmung mit Nachtrag 429 und Penttila–Van de Voorde §6). Lift-Formeln gegen den 6×6-Rang mit 39 054 Zufallsproben ohne Abweichung.
+- **Grenzen:** Eine einzige Implementierung; eine unabhängige Zweitimplementierung der Lift-Suche steht aus. p = 7 wurde nicht gerechnet (1347 Spreizungstypen, größerer Lift).
+- **Reproduktion (Claude):** `run_all.sh` **vollständig** in 439 s, „OK: Ausgabe gleich referenz.txt“.
+- **Einordnung (Claude):** C, kein Eintrag. **Erstes abgeschlossenes Nichtexistenzergebnis des Stärke-5-Strangs bei einer konkreten Ordnung**, potenziell einreichungsfähig. Vorher nötig: eine Fremdgegenlese mit unabhängiger Zweitimplementierung und eine Literaturwache zur Neuheit.
+
+## Nachtrag 434 – Astra: Lemma Z, (K4) – vier parallele Zählungen, #946, 01.01.2027
+
+Lieferung: [`LEMMA_Z_K4_ASTRA.md`](LEMMA_Z_K4_ASTRA.md). Kein Prüfer (Handbeweis, keine numerische Evidenz). Kurzabnahme.
+
+- **Notwendige Bedingung (C, H):** Fast jedes Paar einer divergierenden markierten Masse braucht gleichzeitig in vier Vierwürfeln viele parallele Ersatzflächen. Für jede Ersatzfläche müssen beide vertauschten Zwischenflächen hohe Last tragen. Der Test kommt ohne Defektlisten und ohne Zeugenwahl aus.
+- **Gegenversuch (C, H):** Astra konstruiert eine gemeinsame geradeneinfache Wortmenge der Länge q + 2 mit regulären Pfadwürfeln, wachsenden Defekten, echten Abstand-4-Paaren und kleinem hohem Kugelmoment; jede positive Teilwahl hat zu viele markierte Paare. Das Modell hat aber keine einzige parallele Ersatzfläche und bricht an einem Faktor q zwischen Pfadgeraden und schweren Flächen; Blockierung und saubere Fortsetzungen fehlen. Kein Gegenbeispiel unter den B-Eingängen.
+- **Resthürde (V):** Ein Preis für die Wiederverwendung zweier hoch belasteter Zwischenflächen (einschließlich der Mehrfachheiten in unsauberen Fasern), der die markierten Kreuzungen mit den vier gleichzeitigen Ersatzbedingungen durch O(qB) beschränkt. (DS) nur in der korrigierten Fassung (Nachtrag 431).
+- **Einordnung (Claude):** C, kein Eintrag; kein Rechenlauf. Gegenlese gebündelt mit Nachtrag 432.
