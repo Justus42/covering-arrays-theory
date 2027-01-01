@@ -1,0 +1,41 @@
+CHECK1_TYPEN_UEBERDECKUNG OK {(1, 2): 6, (1, 3): 6, (1, 6): 3} {(1, 2, 3): 6, (1, 2, 4): 2, (1, 2, 5): 12}
+CHECK2_DA12_TYPFREI OK min_random_best 4 bal_best 5
+CHECK3_KOMBOS_BEREICHE OK needed 15 overlap 31..37
+CHECK4_BITSLICING_0XCA OK
+CHECK5_REF_SUMS_CAPS OK dlm_pairs 23941211 low_caps 32
+CHECK6_SUCHRAUM_FLOOR OK diag 6 max_floor_diff_pct 1.226
+LIST 0 AB 516/20475 amb=0 fmax=24/8 Q 720/77175 inv=1
+LIST 1 AB 1011/40950 amb=0 fmax=24/8 Q 1407/154350 inv=1
+LIST 2 AB 187/6825 amb=0 fmax=24/12 Q 265/25725 inv=1
+LIST 12D AB 1188/47124 amb=0 fmax=32/10 Q 1722/154350 inv=1
+LIST 12S AB 168/6426 amb=0 fmax=16/10 Q 1722/154350 inv=1
+LIST 13D AB 1152/47124 amb=0 fmax=32/8 Q 1659/154350 inv=1
+LIST 13S AB 159/6426 amb=0 fmax=16/8 Q 1659/154350 inv=1
+LIST 34D AB 576/23562 amb=0 fmax=32/8 Q 840/77175 inv=1
+LIST 34S AB 90/3213 amb=0 fmax=16/8 Q 840/77175 inv=1
+PAIRS 0x0 dir=1697067 sym=3441 kept=850254
+PAIRS 1x1 dir=6733647 sym=6861 kept=3370254
+PAIRS 2x2 dir=197008 sym=1162 kept=99085
+PAIRS 0x1 dir=3379707 sym=0 kept=3379707
+PAIRS 2x0 dir=575994 sym=0 kept=575994
+PAIRS 2x1 dir=1144974 sym=0 kept=1144974
+PAIRS 12Sx12S dir=170028 sym=1086 kept=85557
+PAIRS 12Sx12D dir=1235520 sym=0 kept=1235520
+PAIRS 13Sx13S dir=165951 sym=1077 kept=83514
+PAIRS 13Sx13D dir=1214244 sym=0 kept=1214244
+PAIRS 34Sx34S dir=44307 sym=549 kept=22428
+PAIRS 34Sx34D dir=310554 sym=0 kept=310554
+FLAG8 12 S=42 D=84
+FLAG8 13 S=42 D=84
+FLAG8 34 S=21 D=42
+CAPS 2x2 1 ok=1 bad=0
+CAPS 12Sx12S 9 ok=9 bad=0
+CAPS 12Sx12D 12 ok=12 bad=0
+CAPS 13Sx13S 4 ok=4 bad=0
+CAPS 13Sx13D 6 ok=6 bad=0
+CAPS 34Sx34S 1 ok=1 bad=0
+CAPS 34Sx34D 0 ok=0 bad=0
+SAMPLE 0x1q2 step=50 off=0 pairs=67595 pq=56410 K=1460374 F1=168770 W0=424 W=25 H=1 searched=1 nodes=36617 pass=0 cap=0 | NF step=1000 pairs=3380 F1=8543 nodes=8554 pass=0 cap=0 filterbug=0
+SAMPLE 0x0q1 step=50 off=0 pairs=17006 pq=16368 K=1974996 F1=262610 W0=760 W=33 H=16 searched=16 nodes=390 pass=0 cap=0 | NF step=1000 pairs=851 F1=13358 nodes=13613 pass=0 cap=0 filterbug=0
+SAMPLE 2x0q0 step=50 off=0 pairs=11520 pq=11206 K=752554 F1=85161 W0=350 W=4 H=0 searched=0 nodes=0 pass=0 cap=0 | NF step=1000 pairs=576 F1=4360 nodes=4392 pass=0 cap=0 filterbug=0
+SAMPLE 0x1q1 step=500 off=0 pairs=6760 pq=6635 K=826658 F1=107609 W0=212 W=24 H=0 searched=0 nodes=0 pass=0 cap=0
