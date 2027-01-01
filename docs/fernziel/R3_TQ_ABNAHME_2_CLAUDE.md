@@ -6821,7 +6821,7 @@ Lieferung: [`MDS_P11_KREISTEILUNGSPHASEN_DOT.md`](MDS_P11_KREISTEILUNGSPHASEN_DO
   - Satz MIN: Bei nichtaffinem Komplement gibt es eine nichtleere Schicht minimaler p-adischer Bewertung. Dort sind alle Scheibenfaltungen homogen null über F_p. Daraus folgt ein Diagonaltest für einzelne Richtungen, ohne Ankerwahl.
 - **Rechnungen (N):**
   - Rang 8: 225 der 297 Astra-Dreieckskanten fallen einzeln (191 direkt, 34 durch PH). Zwei Fälle überstehen alle zehn einzelnen Produktmatrizen, belegt durch 20 ganzzahlige Kernzeugen, und fallen erst durch PH.
-  - Rang 7: Zum Gegenstand siehe die Bemerkung unter „Einordnung“. Der Diagonaltest schließt 13 vollständige Räume aus, die zwei Opus-Deckungsräume und ein Büschel von 12 Räumen, zusammen 39 076 Inzidenzen.
+  - Rang 7: Der MIN-Diagonaltest schließt 13 vollständige Räume aus, die zwei Opus-Deckungsräume und ein Büschel von 12 Räumen, zusammen 39 076 Inzidenzen.
   - Negativkontrolle: Sechs schwierige Rang-8-Typen überstehen PH und MIN.
 - **Offen:** Rang 7, 8 und 9 allgemein, V1 und p = 11 insgesamt. Alles bleibt Halbkreuzbedingung in der gruppenaffinen Hülle.
 - **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS ok, alle Referenzausgaben identisch, 2 min 40 s.
