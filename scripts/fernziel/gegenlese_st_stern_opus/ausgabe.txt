@@ -1,0 +1,135 @@
+### 1. Ebenes Modell: Bahnen der Richtungsmengen, Realisierbarkeit
+p=11: |PGL(2,p)|=1320
+  K=Graph(x^((p+1)/2)): |D_K|=7
+  K=Graph(x^3): |D_K|=10
+  K=Graph(x^2): |D_K|=11
+  200 zufaellige K=Graph(f): |D_K| min 11, max 11
+  |D|=7: 2 PGL-Bahnen, davon als D_K realisierbar: 1
+  |D|=8: 2 PGL-Bahnen, davon als D_K realisierbar: 1
+p=13: |PGL(2,p)|=2184
+  K=Graph(x^((p+1)/2)): |D_K|=8
+  K=Graph(x^3): |D_K|=13
+  K=Graph(x^2): |D_K|=13
+  200 zufaellige K=Graph(f): |D_K| min 12, max 13
+  |D|=8: 5 PGL-Bahnen, davon als D_K realisierbar: 1
+  |D|=9: 3 PGL-Bahnen, davon als D_K realisierbar: 0
+p=17: |PGL(2,p)|=4896
+  K=Graph(x^((p+1)/2)): |D_K|=10
+  K=Graph(x^3): |D_K|=16
+  K=Graph(x^2): |D_K|=17
+  200 zufaellige K=Graph(f): |D_K| min 17, max 17
+  |D|=10: 17 PGL-Bahnen, davon als D_K realisierbar: 1
+  |D|=11: 10 PGL-Bahnen, davon als D_K realisierbar: 0
+### 2. Ebenes Modell: reine Schichten (tau_W > d)
+p=5 d=2 |D|=4 D=[0, 2, 3, 5] realisierbar, Klasse x^((p+1)/2): reine Schichten=20 (Existenztest, Knoten 1176)
+    W=[(0, 0), (0, 1), (1, 0), (2, 3), (3, 2), (3, 3), (4, 4)]  tau_W=4
+    W=[(0, 0), (0, 1), (1, 1), (2, 3), (3, 3), (3, 4), (4, 2)]  tau_W=4
+p=5 d=2: reine Schichten zu realisierbaren D_K: JA
+p=7 d=2 |D|=5 D=[0, 3, 5, 6, 7] realisierbar, Klasse x^((p+1)/2): reine Schichten=12 (Existenztest, Knoten 11720)
+    W=[(0, 0), (0, 1), (0, 3), (1, 2), (2, 4), (3, 6), (4, 5), (5, 6), (6, 6)]  tau_W=5
+    W=[(0, 0), (0, 1), (0, 3), (1, 4), (2, 5), (3, 6), (4, 2), (5, 6), (6, 6)]  tau_W=5
+p=7 d=2: reine Schichten zu realisierbaren D_K: JA
+p=11 d=2 |D|=7 D=[0, 1, 2, 5, 8, 9, 11] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 1554909)
+p=11 d=2 |D|=7 D=[0, 2, 6, 7, 8, 10, 11] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 348352)
+p=11 d=2: reine Schichten zu realisierbaren D_K: keine
+p=13 d=2 |D|=8 D=[0, 1, 4, 5, 6, 11, 12, 13] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 7241803)
+p=13 d=2 |D|=8 D=[0, 1, 4, 5, 8, 11, 12, 13] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 6914065)
+p=13 d=2 |D|=8 D=[0, 1, 3, 4, 5, 11, 12, 13] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 6880047)
+p=13 d=2 |D|=8 D=[0, 2, 5, 6, 7, 8, 11, 13] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 1386589)
+p=13 d=2 |D|=8 D=[0, 1, 2, 4, 5, 8, 12, 13] nicht realisierbar: reine Schichten=0 (exakte Zahl, Knoten 7422651)
+p=13 d=2: reine Schichten zu realisierbaren D_K: keine
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 8, 10]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 8, 11]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 8, 12]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 9, 10]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 9, 12]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 9, 13]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 9, 14]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 9, 15]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 10, 11]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 10, 12]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 7, 10, 14]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 3, 5, 6, 7, 10, 11, 12, 14, 17] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 16096645)
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 8, 9, 12]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 8, 9, 14]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 8, 11, 15]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2 |D|=10 D=[0, 1, 2, 3, 4, 5, 6, 9, 12, 13]: nicht als D_K realisierbar, uebersprungen
+p=17 d=2: reine Schichten zu realisierbaren D_K: keine
+p=11 d=3 |D|=7 D=[0, 1, 2, 3, 4, 5, 6]: nicht als D_K realisierbar, uebersprungen
+p=11 d=3 |D|=7 D=[0, 2, 6, 7, 8, 10, 11] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 94378490)
+p=11 d=3 |D|=8 D=[0, 1, 2, 3, 4, 5, 6, 7]: nicht als D_K realisierbar, uebersprungen
+p=11 d=3 |D|=8 D=[0, 1, 2, 5, 8, 9, 10, 11] realisierbar: reine Schichten=0 (exakte Zahl, Knoten 164732219)
+p=11 d=3: reine Schichten zu realisierbaren D_K: keine
+p=13 d=3 |D|=8 D=[0, 1, 2, 3, 4, 5, 6, 7]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=8 D=[0, 1, 2, 3, 4, 5, 6, 8]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=8 D=[0, 1, 2, 3, 4, 5, 6, 9]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=8 D=[0, 2, 5, 6, 7, 8, 11, 13] realisierbar, Klasse x^((p+1)/2): reine Schichten=0 (Existenztest, Knoten 592917304)
+p=13 d=3 |D|=8 D=[0, 1, 2, 3, 4, 5, 8, 10]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=9 D=[0, 1, 2, 3, 4, 5, 6, 7, 8]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=9 D=[0, 1, 2, 3, 4, 5, 6, 7, 10]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3 |D|=9 D=[0, 1, 2, 3, 4, 5, 6, 8, 10]: nicht als D_K realisierbar, uebersprungen
+p=13 d=3: reine Schichten zu realisierbaren D_K: keine
+### 2b. Nicht realisierbare Richtungsmenge, p=11, d=3, Teilsuche y1=1
+  W: (0,0) (0,1) (1,3) (2,5) (3,2) (4,0) (4,7) (5,10) (6,9) (7,0) (7,4) (8,3) (9,6) (10,8)
+  W: (0,0) (0,1) (1,4) (2,6) (3,9) (4,1) (4,8) (5,3) (6,2) (7,1) (7,5) (8,10) (9,7) (10,9)
+  W: (0,0) (0,1) (1,6) (2,10) (3,7) (4,8) (5,5) (6,4) (7,3) (8,3) (9,1) (9,2) (10,1) (10,9)
+  Loesungen=6 Knoten=45207886
+### 3. Raummodell
+== (a) Sekantenbedingung: m_k = Zahl der Sekanten durch die Spalte k ==
+   b(D) = ceil(p/3+2D+3) fuer D<=2, ceil(p/3+10(D+1)^2 sqrt p) sonst;
+   Bedingung: mindestens b Spalten mit m_k >= b.
+ p=11: b(1)=9 b(2)=11 b(3)=535
+   Kegelschnitt (1,t,t^2): m_k min/max=10/10, |Z(K)|=1, reiche Spalten (2m_k>=p+4, d=2)=11, Bedingung D=1/2/3: True/False/False
+   (1,t,t^3): m_k min/max=5/6, |Z(K)|=2, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   (1,t,t^((p+1)/2)): m_k min/max=2/6, |Z(K)|=5, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   200 zufaellige spannende K: m_k min 4, max 10, mittl. Minimum 5.6; Bedingung D=1: 0, D=2: 0; zwei reiche Spalten (d=2): 180; Z(K) nicht leer: 27
+ p=13: b(1)=10 b(2)=12 b(3)=582
+   Kegelschnitt (1,t,t^2): m_k min/max=12/12, |Z(K)|=1, reiche Spalten (2m_k>=p+4, d=2)=13, Bedingung D=1/2/3: True/True/False
+   (1,t,t^3): m_k min/max=6/7, |Z(K)|=1, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   (1,t,t^((p+1)/2)): m_k min/max=2/7, |Z(K)|=6, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   200 zufaellige spannende K: m_k min 4, max 12, mittl. Minimum 6.7; Bedingung D=1: 0, D=2: 0; zwei reiche Spalten (d=2): 198; Z(K) nicht leer: 9
+ p=17: b(1)=11 b(2)=13 b(3)=666
+   Kegelschnitt (1,t,t^2): m_k min/max=16/16, |Z(K)|=1, reiche Spalten (2m_k>=p+4, d=2)=17, Bedingung D=1/2/3: True/True/False
+   (1,t,t^3): m_k min/max=8/9, |Z(K)|=2, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   (1,t,t^((p+1)/2)): m_k min/max=2/9, |Z(K)|=8, reiche Spalten (2m_k>=p+4, d=2)=0, Bedingung D=1/2/3: False/False/False
+   200 zufaellige spannende K: m_k min 7, max 15, mittl. Minimum 8.7; Bedingung D=1: 125, D=2: 0; zwei reiche Spalten (d=2): 200; Z(K) nicht leer: 0
+ Groessere p, nur m_k (zufaellige K, je 3 Stichproben):
+   p=53: m_k/p min=0.547 mittel=0.640; Spalten mit m_k>=b(2)=25: 53
+   p=53: m_k/p min=0.547 mittel=0.639; Spalten mit m_k>=b(2)=25: 53
+   p=53: m_k/p min=0.547 mittel=0.628; Spalten mit m_k>=b(2)=25: 53
+   p=101: m_k/p min=0.574 mittel=0.638; Spalten mit m_k>=b(2)=41: 101
+   p=101: m_k/p min=0.525 mittel=0.632; Spalten mit m_k>=b(2)=41: 101
+   p=101: m_k/p min=0.564 mittel=0.637; Spalten mit m_k>=b(2)=41: 101
+   D=1: b(D) <= 0.632p erst ab p ~ 18; (1,t,t^3) (m_k >= (p-1)/2) erfuellt die Bedingung ab p ~ 33
+   D=2: b(D) <= 0.632p erst ab p ~ 24; (1,t,t^3) (m_k >= (p-1)/2) erfuellt die Bedingung ab p ~ 45
+   D=3: b(D) <= 0.632p erst ab p ~ 286762; (1,t,t^3) (m_k >= (p-1)/2) erfuellt die Bedingung ab p ~ 921607
+   D=4: b(D) <= 0.632p erst ab p ~ 700096; (1,t,t^3) (m_k >= (p-1)/2) erfuellt die Bedingung ab p ~ 2250007
+== (b) Klebeschritt §4: G = T^2 - (u2^2 - 4 u1 u3), Spalten (1,t,t^2) ==
+ p=11: Zerfall auf allen 11 Bueschen und allen 55 Sekantennormalen, G absolut irreduzibel; Kandidatenformen je Startpaar 4; Bueschel ausserhalb ac mit passender Kandidatenwurzel: 0/99
+ p=13: Zerfall auf allen 13 Bueschen und allen 78 Sekantennormalen, G absolut irreduzibel; Kandidatenformen je Startpaar 4; Bueschel ausserhalb ac mit passender Kandidatenwurzel: 0/143
+ p=17: Zerfall auf allen 17 Bueschen und allen 136 Sekantennormalen, G absolut irreduzibel; Kandidatenformen je Startpaar 4; Bueschel ausserhalb ac mit passender Kandidatenwurzel: 0/255
+== (c) Kegelschnitt: reine W-Schichten nach Satz 6 und Paarbudget ==
+   W = (g ohne M) u E, g Gerade der Richtung N=(0,0,1), |M| = j in 1..d, |E| = d+j.
+   Notwendig: C(p,2) <= (d+j) * (max. Deckung je Punkt und Wert).
+   p=11 d=2: Z(K)=[(0, 0, 1)], max. Deckung=10, durch Zaehlung offen: j=keines; Suche: -
+   p=11 d=3: Z(K)=[(0, 0, 1)], max. Deckung=10, durch Zaehlung offen: j=[3]; Suche: {3: 0}
+   p=13 d=2: Z(K)=[(0, 0, 1)], max. Deckung=12, durch Zaehlung offen: j=keines; Suche: -
+   p=13 d=3: Z(K)=[(0, 0, 1)], max. Deckung=12, durch Zaehlung offen: j=keines; Suche: -
+   p=17 d=2: Z(K)=[(0, 0, 1)], max. Deckung=16, durch Zaehlung offen: j=keines; Suche: -
+   p=17 d=3: Z(K)=[(0, 0, 1)], max. Deckung=16, durch Zaehlung offen: j=keines; Suche: -
+   Positivkontrolle (ausserhalb Satz 6): p=5, d=3, j=1: 6544 Loesungen
+== (d) K = (1,t,t^3) ==
+   p=11: m_k(t=0)=5, m_k(t!=0) in [6], |Z(K)|=2, Sekanten=25
+   p=13: m_k(t=0)=6, m_k(t!=0) in [7], |Z(K)|=1, Sekanten=34
+   p=17: m_k(t=0)=8, m_k(t!=0) in [9], |Z(K)|=2, Sekanten=56
+   p=19: m_k(t=0)=9, m_k(t!=0) in [10], |Z(K)|=1, Sekanten=69
+### 4. Formelkontrollen
+p=11: (2) fuer d/dx, d/dy, A_k, Hankel fuer 4s+2<p, Polkoeffizient OK; Hankel invertierbar bis s=2
+p=13: (2) fuer d/dx, d/dy, A_k, Hankel fuer 4s+2<p, Polkoeffizient OK; Hankel invertierbar bis s=2
+p=17: (2) fuer d/dx, d/dy, A_k, Hankel fuer 4s+2<p, Polkoeffizient OK; Hankel invertierbar bis s=3
+p=29: (2) fuer d/dx, d/dy, A_k, Hankel fuer 4s+2<p, Polkoeffizient OK; Hankel invertierbar bis s=6
+p=43: (2) fuer d/dx, d/dy, A_k, Hankel fuer 4s+2<p, Polkoeffizient OK; Hankel invertierbar bis s=10
+p=7: Normkurve: Achsenvektoren in p-1 Ebenen U_ij, sonst hoechstens 1; kleinste Lochzahl in Stichproben 11 >= C(p,2)-2(p-1) = 9
+p=11: Normkurve: Achsenvektoren in p-1 Ebenen U_ij, sonst hoechstens 1; kleinste Lochzahl in Stichproben 37 >= C(p,2)-2(p-1) = 35
+p=13: Normkurve: Achsenvektoren in p-1 Ebenen U_ij, sonst hoechstens 1; kleinste Lochzahl in Stichproben 56 >= C(p,2)-2(p-1) = 54

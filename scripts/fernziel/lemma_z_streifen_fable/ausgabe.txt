@@ -1,0 +1,40 @@
+scripts/fernziel/kriterium_b_naben/modelle/CA_33_3_5_3_s1.txt  q=3 N=33 d=6 (q-1)Q=6
+  Streifen: c_a in [2, 2]; groesster Kern: h in [3, 3] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 1800 (davon frei: 60); min qd-(G+S2) = 16; max S2 = 1; min Schlupf Streifenschritt = 22; min Schlupf Satz 2 = 23/3; Mechanik: 180
+scripts/fernziel/kriterium_b_naben/modelle/CA_34_3_5_3_s1.txt  q=3 N=34 d=7 (q-1)Q=6
+  Streifen: c_a in [2, 3]; groesster Kern: h in [3, 3] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 1892 (davon frei: 60); min qd-(G+S2) = 18; max S2 = 3; min Schlupf Streifenschritt = 22; min Schlupf Satz 2 = 26/3; Mechanik: 180
+scripts/fernziel/kriterium_b_naben/modelle/CA_36_3_5_3_s1.txt  q=3 N=36 d=9 (q-1)Q=6
+  Streifen: c_a in [0, 5]; groesster Kern: h in [0, 5] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 1904 (davon frei: 60); min qd-(G+S2) = 9; max S2 = 6; min Schlupf Streifenschritt = 0; min Schlupf Satz 2 = 3; Mechanik: 164
+scripts/fernziel/kriterium_b_naben/modelle/CA_40_3_5_3_s1.txt  q=3 N=40 d=13 (q-1)Q=6
+  Streifen: c_a in [3, 6]; groesster Kern: h in [3, 4] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 2444 (davon frei: 60); min qd-(G+S2) = 29; max S2 = 3; min Schlupf Streifenschritt = 34; min Schlupf Satz 2 = 17; Mechanik: 180
+scripts/fernziel/streifen_reparatur_dot/CA35.txt  q=3 N=35 d=8 (q-1)Q=6
+  Streifen: c_a in [2, 4]; groesster Kern: h in [3, 4] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 1856 (davon frei: 60); min qd-(G+S2) = 18; max S2 = 3; min Schlupf Streifenschritt = 22; min Schlupf Satz 2 = 29/3; Mechanik: 180
+scripts/fernziel/streifen_reparatur_dot/CA45-plus.txt  q=3 N=45 d=18 (q-1)Q=6
+  Streifen: c_a in [4, 7]; groesster Kern: h in [3, 5] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 2880 (davon frei: 60); min qd-(G+S2) = 39; max S2 = 9; min Schlupf Streifenschritt = 45; min Schlupf Satz 2 = 73/3; Mechanik: 180
+scripts/fernziel/streifen_reparatur_dot/CA45-minus.txt  q=3 N=45 d=18 (q-1)Q=6
+  Streifen: c_a in [4, 7]; groesster Kern: h in [3, 5] (Q=3, 2Q=6); nicht exakt: 0
+  Kerne geprueft: 2880 (davon frei: 60); min qd-(G+S2) = 44; max S2 = 9; min Schlupf Streifenschritt = 45; min Schlupf Satz 2 = 73/3; Mechanik: 180
+scripts/fernziel/nachopt464/out/CA_328_4_6_4_start_c0.txt  q=4 N=328 d=72 (q-1)Q=48
+  Streifen: c_a in [18, 18]; groesster Kern: h in [30, 32] (Q=16, 2Q=32); nicht exakt: 0
+  Kerne geprueft: 2610 (davon frei: 90); min qd-(G+S2) = 258; max S2 = 2; min Schlupf Streifenschritt = 592; min Schlupf Satz 2 = 255/2; Mechanik: 120
+scripts/fernziel/kriterium_b_naben/modelle/CA_380_4_6_4_s1.txt  q=4 N=380 d=124 (q-1)Q=48
+  Streifen: c_a in [27, 34]; groesster Kern: h in [31, 35] (Q=16, 2Q=32); nicht exakt: 0
+  Kerne geprueft: 2610 (davon frei: 90); min qd-(G+S2) = 483; max S2 = 5; min Schlupf Streifenschritt = 834; min Schlupf Satz 2 = 841/4; Mechanik: 120
+Modell perfekter Streifen q=3: 59 Kerne, Streifenschritt gilt; min Schlupf (c=0) = 0
+  ein Loch: h=1 E=0 G=12 S2=3 (Schranke 2)
+  ohne Schicht v=0: h=3 E=0 G=0 S2=9 (Schranke 6)
+  ohne Schichten v=0,1: h=6 E=18 G=0 S2=0 (Schranke -24)
+Modell perfekter Streifen q=4: 59 Kerne, Streifenschritt gilt; min Schlupf (c=0) = 0
+  ein Loch: h=1 E=0 G=180 S2=8 (Schranke 6)
+  ohne Schicht v=0: h=16 E=0 G=0 S2=128 (Schranke 96)
+  ohne Schichten v=0,1: h=32 E=192 G=0 S2=0 (Schranke -192)
+Modell perfekter Streifen q=5: 25 Kerne, Streifenschritt gilt; min Schlupf (c=0) = 3
+  ein Loch: h=1 E=0 G=2480 S2=15 (Schranke 12)
+  ohne Schicht v=0: h=125 E=0 G=0 S2=1875 (Schranke 1500)
+  ohne Schichten v=0,1: h=250 E=2500 G=0 S2=0 (Schranke -2000)
+ALLE PRUEFUNGEN BESTANDEN

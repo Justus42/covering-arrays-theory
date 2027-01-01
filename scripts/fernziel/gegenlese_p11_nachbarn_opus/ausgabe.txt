@@ -1,0 +1,234 @@
+== Eingaenge: Pruefsummen der gegengelesenen Pakete
+rank.cpp: OK
+slice.py: OK
+run_all.sh: OK
+laufzeit.txt: OK
+./README.md: OK
+./ref/allmarks7.err: OK
+./ref/andre7.out: OK
+./ref/canonical_full7.out: OK
+./ref/check-final.txt: OK
+./ref/exceptional-allmarks7.out: OK
+./ref/exceptional-marks7.err: OK
+./ref/exceptional-norm7.err: OK
+./ref/families-oneaxis7.out: OK
+./ref/families7.err: OK
+./ref/familycontrol.out: OK
+./ref/hall-allmarks7.out: OK
+./ref/independent.out: OK
+./ref/markcheck.out: OK
+./ref/nearfield-allmarks7.out: OK
+./ref/normalized7.err: OK
+./ref/normalizers5.out: OK
+./ref/normalizers7.out: OK
+./ref/regular-allmarks7.out: OK
+./ref/regulus_probe.out: OK
+./ref/single-allcanonical7.out: OK
+./ref/source-sha256.txt: OK
+./ref/summary.out: OK
+./run.sh: OK
+./src/allmarks.cpp: OK
+./src/andre.cpp: OK
+./src/base.h: OK
+./src/canonical_full.cpp: OK
+./src/exceptional.cpp: OK
+./src/familycontrol.cpp: OK
+./src/familygen.cpp: OK
+./src/familysearch.cpp: OK
+./src/finish.py: OK
+./src/independent.py: OK
+./src/markcheck.py: OK
+./src/mat.h: OK
+./src/normalize.cpp: OK
+./src/normalizers.cpp: OK
+./src/regulus_probe.py: OK
+./src/single.cpp: OK
+./src/single_norm.cpp: OK
+./src/summarize.py: OK
+== A1 Paarbahnen (astra_bahnen.c)
+normierte Permutationen 362880 (= 9!)
+Isotropie verletzt 0
+Paarbahnen ohne Diagonale 1836: orthogonal 172, nichtorthogonal 1664
+Punkte in orthogonalen Bahnen 33044
+Permutationen X+ty auf nichtorthogonalen Ankergeraden 0
+== A2 Astras rank.cpp neu gerechnet (Reproduktion, zwei Prozesse)
+pair orbits 1836
+orthogonal pairs 75 planes 96247 full 0 joins 5575906 spaces 109800 large 109784 survivors 0
+secant pairs 843 planes 5931168 full 122 joins 538757047 spaces 2016823 large 1883594 survivors 2
+pair orbits 1836
+orthogonal pairs 97 planes 124981 full 0 joins 7260775 spaces 142006 large 141992 survivors 0
+secant pairs 821 planes 5540617 full 63 joins 527352304 spaces 812807 large 702577 survivors 0
+== A3 Rang-4-Stichproben (astra_rang4.py): Ueberlebende und Monomraeume
+Ueberlebende aus rank.cpp: 2
+Ueberlebender 0: Rang 4, |P|=48 (Liste vollstaendig), Anker y=(0, 1, 2, 3, 4, 5, 6, 8, 7, 10, 9), Fingerabdruck 6d087eae3e76f4a4
+  nur D=e1-e0, gewichtete Summen, Paare je Runde: [48, 0]
+   {'n': 48, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 1128, 'diff+mix+S': 0}
+Ueberlebender 1: Rang 4, |P|=48 (Liste vollstaendig), Anker y=(0, 1, 2, 3, 4, 5, 9, 10, 8, 6, 7), Fingerabdruck cd680c2e45d78b9c
+  nur D=e1-e0, gewichtete Summen, Paare je Runde: [0]
+   {'n': 48, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 1128, 'diff+mix+S': 0}
+Monomraum (1, 2, 3, 6) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 106, 'diff+mix+S': 0}
+Monomraum (1, 2, 3, 7) {'n': 17, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (1, 2, 3, 8) {'n': 16, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (1, 2, 3, 9) {'n': 13, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 66, 'diff+mix+S': 0}
+Monomraum (1, 2, 4, 7) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 106, 'diff+mix+S': 0}
+Monomraum (1, 2, 6, 7) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (1, 3, 4, 7) {'n': 13, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 66, 'diff+mix+S': 0}
+Monomraum (1, 3, 4, 8) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 600, 'diff+mix+S': 0}
+Monomraum (1, 3, 5, 7) {'n': 33, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 60, 'diff+mix+S': 0}
+Monomraum (1, 3, 5, 9) {'n': 33, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 60, 'diff+mix+S': 0}
+Monomraum (1, 3, 6, 8) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (1, 3, 6, 9) {'n': 17, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (1, 3, 7, 9) {'n': 24, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 24, 'diff+mix+S': 0}
+Monomraum (1, 4, 6, 7) {'n': 16, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (1, 4, 6, 9) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (1, 4, 7, 9) {'n': 17, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (1, 5, 7, 9) {'n': 33, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 60, 'diff+mix+S': 0}
+Monomraum (1, 6, 7, 8) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 600, 'diff+mix+S': 0}
+Monomraum (1, 7, 8, 9) {'n': 13, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 66, 'diff+mix+S': 0}
+Monomraum (2, 3, 4, 9) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 600, 'diff+mix+S': 0}
+Monomraum (2, 3, 7, 8) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (2, 4, 5, 6) {'n': 10, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 0, 'diff+mix+S': 0}
+Monomraum (2, 4, 5, 8) {'n': 10, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 0, 'diff+mix+S': 0}
+Monomraum (2, 4, 7, 9) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (2, 5, 6, 8) {'n': 10, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 0, 'diff+mix+S': 0}
+Monomraum (2, 6, 7, 9) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 600, 'diff+mix+S': 0}
+Monomraum (2, 7, 8, 9) {'n': 16, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (3, 4, 6, 9) {'n': 16, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (3, 4, 8, 9) {'n': 20, 'breite': 'faellt', 'diff': 20, 'mix': 0, 'S': 140, 'diff+mix+S': 0}
+Monomraum (3, 5, 7, 9) {'n': 33, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 60, 'diff+mix+S': 0}
+Monomraum (3, 6, 7, 9) {'n': 13, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 66, 'diff+mix+S': 0}
+Monomraum (3, 6, 8, 9) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 106, 'diff+mix+S': 0}
+Monomraum (3, 7, 8, 9) {'n': 17, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 76, 'diff+mix+S': 0}
+Monomraum (4, 5, 6, 8) {'n': 10, 'breite': 'faellt', 'diff': 0, 'mix': 0, 'S': 0, 'diff+mix+S': 0}
+Monomraum (4, 7, 8, 9) {'n': 36, 'breite': 'besteht', 'diff': 0, 'mix': 0, 'S': 106, 'diff+mix+S': 0}
+Monomraeume mit >= 10 Permutationsrichtungen und Rang 4: 35 (Rang < 4 uebersprungen: 8 )
+Faelle mit bestandenem Breitentest: 14 ; Faelle mit Restpaaren nach Fixpunkt: 0
+Positivkontrolle (affine Gerade, alles erlaubt): Paare 55 von 55
+== A4 unabhaengige Raumerzeugung fuer Ankerbahnen (astra_anker.c)
+  Breite besteht: 44 Richtungen, Fingerabdruck 30cb667155e55784
+  Breite besteht: 44 Richtungen, Fingerabdruck 92e349471d31a18e
+  Breite besteht: 44 Richtungen, Fingerabdruck d19d75cc03d9cf80
+  Breite besteht: 44 Richtungen, Fingerabdruck 085cd794c2d4fae8
+  Breite besteht: 44 Richtungen, Fingerabdruck b62fed20473fab84
+  Breite besteht: 44 Richtungen, Fingerabdruck 3d36d6bca7eede9c
+  Breite besteht: 44 Richtungen, Fingerabdruck 77194da91262dbd0
+  Breite besteht: 44 Richtungen, Fingerabdruck 33871e7945a8cb28
+  Breite besteht: 44 Richtungen, Fingerabdruck 38b1b2f326e710ca
+  Breite besteht: 44 Richtungen, Fingerabdruck 437f03af72f2e57e
+  Breite besteht: 44 Richtungen, Fingerabdruck 20a36f5bfeb408fa
+Bahn 1 (y = 0 1 2 3 4 5 6 7 8 10 9): Gruppen 176031, maskiert 176031, kleinster Pool 1149, voll 33, Linien 2685743, Kandidaten>=10 594788, Breite besteht 31, Fixpunkt besteht 0
+Bahn 2 (y = 0 1 2 3 4 5 6 7 9 10 8): Gruppen 304503, maskiert 51605, kleinster Pool 2046, voll 2, Linien 4152118, Kandidaten>=10 20678, Breite besteht 0, Fixpunkt besteht 0
+  Breite besteht: 40 Richtungen, Fingerabdruck 1b0a967ece51c09e
+  Breite besteht: 48 Richtungen, Fingerabdruck 31c1e6aadbb011c4
+  Breite besteht: 42 Richtungen, Fingerabdruck 2d87025e9d4cf828
+  Breite besteht: 44 Richtungen, Fingerabdruck 19999180e5b70696
+  Breite besteht: 42 Richtungen, Fingerabdruck 04293eebd6aed388
+  Breite besteht: 44 Richtungen, Fingerabdruck 0bfcf38f1939935c
+  Breite besteht: 48 Richtungen, Fingerabdruck 033232ec43087b70
+  Breite besteht: 42 Richtungen, Fingerabdruck 58e2c520facd4fee
+  Breite besteht: 48 Richtungen, Fingerabdruck 6d087eae3e76f4a4
+  Breite besteht: 48 Richtungen, Fingerabdruck 070908c8e1dfbde0
+  Breite besteht: 42 Richtungen, Fingerabdruck 6cdbec2b7f7bf0f8
+  Breite besteht: 42 Richtungen, Fingerabdruck 1db6f2533f7b02fe
+  Breite besteht: 48 Richtungen, Fingerabdruck 3444ec7931a661d4
+  Breite besteht: 40 Richtungen, Fingerabdruck e5d521972aa5b818
+  Breite besteht: 48 Richtungen, Fingerabdruck 7c12904740ee5800
+  Breite besteht: 40 Richtungen, Fingerabdruck 2c8df5931b579f0e
+  Breite besteht: 40 Richtungen, Fingerabdruck 1f60800c38ea4c40
+  Breite besteht: 40 Richtungen, Fingerabdruck 18d8d5ea7211614e
+  Breite besteht: 42 Richtungen, Fingerabdruck 4503c26b538fbb48
+Bahn 3 (y = 0 1 2 3 4 5 6 8 7 10 9): Gruppen 303184, maskiert 53100, kleinster Pool 2063, voll 9, Linien 4261619, Kandidaten>=10 124705, Breite besteht 78, Fixpunkt besteht 0
+  Breite besteht: 42 Richtungen, Fingerabdruck 73b0f75b5af47260
+  Breite besteht: 40 Richtungen, Fingerabdruck eb1dcac5fb125474
+  Breite besteht: 40 Richtungen, Fingerabdruck 0a5a3cecde5c0fb4
+  Breite besteht: 44 Richtungen, Fingerabdruck cc995e4a51c00a6c
+  Breite besteht: 48 Richtungen, Fingerabdruck cd680c2e45d78b9c
+  Breite besteht: 40 Richtungen, Fingerabdruck 5247027822f491ae
+  Breite besteht: 42 Richtungen, Fingerabdruck d464b7d05e210182
+  Breite besteht: 40 Richtungen, Fingerabdruck c784362f463a39a0
+  Breite besteht: 40 Richtungen, Fingerabdruck c2123ec89541ff6c
+  Breite besteht: 40 Richtungen, Fingerabdruck 28f56196785fb2b8
+  Breite besteht: 44 Richtungen, Fingerabdruck 802cde1c47186a9c
+  Breite besteht: 42 Richtungen, Fingerabdruck b475db4074106810
+  Breite besteht: 48 Richtungen, Fingerabdruck 3c87d1049aa22f04
+  Breite besteht: 48 Richtungen, Fingerabdruck 8d08090a4811b1c0
+  Breite besteht: 42 Richtungen, Fingerabdruck 2bcd1ac5db01c0aa
+  Breite besteht: 42 Richtungen, Fingerabdruck 1d81724d028baee0
+  Breite besteht: 42 Richtungen, Fingerabdruck eaae27d443ef5212
+  Breite besteht: 48 Richtungen, Fingerabdruck f701b8189b4fa2b4
+  Breite besteht: 40 Richtungen, Fingerabdruck a8c73bc4a2aa0b58
+  Breite besteht: 42 Richtungen, Fingerabdruck 09b20bf4078e3200
+Bahn 31 (y = 0 1 2 3 4 5 9 10 8 6 7): Gruppen 303195, maskiert 53143, kleinster Pool 2078, voll 15, Linien 4374587, Kandidaten>=10 135542, Breite besteht 107, Fixpunkt besteht 0
+Bahn 900 (y = 0 1 2 3 8 10 7 9 5 6 4): Gruppen 332867, maskiert 25744, kleinster Pool 2067, voll 0, Linien 5025207, Kandidaten>=10 2267, Breite besteht 0, Fixpunkt besteht 0
+Bahn 1835 (y = 0 1 3 4 2 8 9 5 6 10 7): Gruppen 330816, maskiert 27594, kleinster Pool 2064, voll 1, Linien 4255298, Kandidaten>=10 7643, Breite besteht 0, Fixpunkt besteht 0
+== D1 Dot: Algebra, Kontrollen, Einzelnachbarsuche ohne Symmetriereduktion (dot_nachbar.c)
+Normalisatortraeger p=5: Nebenklassen 10, |N(K)|=48, |D|=20, Maximum verschiedener D = 14
+Normalisatortraeger p=7: Nebenklassen 21, |N(K)|=96, |D|=42, Maximum verschiedener D = 24
+p=7 mu=5 rho=2 |D|=42
+D^2=mu I und paarweise invertierbare Differenzen: Fehler 0
+Andre-Masken mit gueltiger Spreizung: 64/64
+Normformel det(M_a - tau M_b) = +-(N(a)-N(b)): 2401 Faelle, Abweichungen 0
+Gruppe G: Ordnung 48, det!=1: 0, singulaere Differenzen: 0, metazyklisch: nein
+Maske {3,5,6}: Graphmenge (48) multiplikativ abgeschlossen (Fastkoerper): ja
+Maske {1,2,4}: Graphmenge multiplikativ abgeschlossen: nein
+Bad-Zaehlung (Andre {1,2}, 49 Graphen): Groesse 1: 49 Groesse 8: 2352
+DD-A gegen 6x6-Rang: 2000 Dreier, uebereinstimmend 2000 (DD positiv 1681, negativ 319)
+Invarianz von DD: Uebertrag (B,muA,D) 2000/2000, Vorzeichen 2000/2000, Basiswechsel 2000/2000
+regulaer, Marke (inf,0)                            Marke ( 0, 1): Knoten   3633122, max. Tiefe 5, positive 41-Auswahl: nein
+Hall {1}, (inf,0)                                  Marke ( 0, 1): Knoten   3861458, max. Tiefe 5, positive 41-Auswahl: nein
+Hall {1}, beide im Gegenregulus                    Marke (21, 4): Knoten   4875372, max. Tiefe 6, positive 41-Auswahl: nein
+Hall {1}, eine im Gegenregulus                     Marke (42,35): Knoten   3772127, max. Tiefe 5, positive 41-Auswahl: nein
+Hall {1}, keine im Gegenregulus                    Marke (29,11): Knoten   3719494, max. Tiefe 5, positive 41-Auswahl: nein
+Hall {1}, (0, Gegenregulus)                        Marke ( 1,37): Knoten   3624185, max. Tiefe 5, positive 41-Auswahl: nein
+Hall {1}, zufaellig                                Marke ( 5,12): Knoten   3786479, max. Tiefe 5, positive 41-Auswahl: nein
+Dickson {3,5,6}, (inf,0)                           Marke ( 0, 1): Knoten   4103138, max. Tiefe 5, positive 41-Auswahl: nein
+Dickson {3,5,6}, zufaellig                         Marke (33,41): Knoten   3839591, max. Tiefe 5, positive 41-Auswahl: nein
+Dickson {3,5,6}, zufaellig                         Marke ( 7,19): Knoten   3698764, max. Tiefe 5, positive 41-Auswahl: nein
+ausserg. Fastkoerper, (inf,0)                      Marke ( 0, 1): Knoten   6029378, max. Tiefe 5, positive 41-Auswahl: nein
+ausserg. Fastkoerper, (0,inf)                      Marke ( 1, 0): Knoten   6029378, max. Tiefe 5, positive 41-Auswahl: nein
+ausserg. Fastkoerper, zufaellig                    Marke (28,39): Knoten   3867913, max. Tiefe 5, positive 41-Auswahl: nein
+ausserg. Fastkoerper, zufaellig                    Marke (26, 7): Knoten   3695056, max. Tiefe 5, positive 41-Auswahl: nein
+ausserg. Fastkoerper, zufaellig                    Marke (17,24): Knoten   3703658, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,2}, (0, Graph)                            Marke ( 1, 2): Knoten   3706913, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,2}, (Graph, inf)                          Marke (41, 0): Knoten   3737651, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {3,4}, (inf, Graph)                          Marke ( 0, 5): Knoten   3725438, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,3,4}, (Graph, 0)                          Marke ( 3, 1): Knoten   3743779, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,2,3}, (0, inf)                            Marke ( 1, 0): Knoten   4130674, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,3}, (inf, Graph)                          Marke ( 0,43): Knoten   3690719, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,2}, keine Originalachse (ueber Dot hinaus) Marke (46, 9): Knoten   3716368, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {3,4}, keine Originalachse (ueber Dot hinaus) Marke (28, 2): Knoten   3683982, max. Tiefe 5, positive 41-Auswahl: nein
+Andre {1,3,4}, keine Originalachse (ueber Dot hinaus) Marke (48,41): Knoten   3690466, max. Tiefe 5, positive 41-Auswahl: nein
+Summe Einzelnachbarsuche: 24 Markierungen, 96065103 Knoten, positive 0
+Positivkontrolle Hall {1} (inf,0), Ziel 4: gefunden (Knoten 5), Auswahl 6x6-geprueft
+Positivkontrolle Hall {1} (inf,0), Ziel 5: gefunden (Knoten 6), Auswahl 6x6-geprueft
+Positivkontrolle Hall {1} (inf,0), Ziel 6: gefunden (Knoten 7), Auswahl 6x6-geprueft
+Positivkontrolle ausserg. Fastkoerper (inf,0), Ziel 4: gefunden (Knoten 5), Auswahl 6x6-geprueft
+Positivkontrolle ausserg. Fastkoerper (inf,0), Ziel 5: gefunden (Knoten 6), Auswahl 6x6-geprueft
+Positivkontrolle ausserg. Fastkoerper (inf,0), Ziel 6: gefunden (Knoten 7), Auswahl 6x6-geprueft
+Positivkontrolle mit DD Hall {1} (inf,0), Ziel 8: gefunden, 6x6-geprueft (Knoten 9)
+Positivkontrolle mit DD Hall {1} (inf,0), Ziel 10: gefunden, 6x6-geprueft (Knoten 368)
+== D2 Dot: Regulus-Gegenprobe, Normierungsgruppe, Maskenklassen (dot_regulus.py)
+Neunermodell: B=AD, D in Klasse, verschieden: True | A,B paarweise komplementaer: True
+DD per 6x6-Rang: 84 von 84 Dreiern positiv
+Regulus durch A1,A2,A3 (eigene Transversalenrechnung): 8 Linien: [114, 515, 916, 1310, 1711, 1720, 2114, 'inf']
+Andre-Spreizungen mit allen neun A: 4 ; Masken: [2, 3, 10, 11]
+  Maske 2 Normen [2] | Reguluslinien ausserhalb der Spreizung: [515] | Neunermodell: alle A drin True
+  Maske 3 Normen [1, 2] | Reguluslinien ausserhalb der Spreizung: [515] | Neunermodell: alle A drin True
+  Maske 10 Normen [2, 4] | Reguluslinien ausserhalb der Spreizung: [515, 1711, 1720] | Neunermodell: alle A drin True
+  Maske 11 Normen [1, 2, 4] | Reguluslinien ausserhalb der Spreizung: [515, 1711, 1720] | Neunermodell: alle A drin True
+|D| = 42 ; projektive g mit g d0 g^-1 = +-d0: 16
+Maskenklassen (Normrotation, Komplement): 8
+  Klasse () Groesse 2
+  Klasse (1,) Groesse 12
+  Klasse (1, 2) Groesse 12
+  Klasse (1, 2, 3) Groesse 6
+  Klasse (1, 2, 3, 5) Groesse 12
+  Klasse (1, 2, 4) Groesse 2
+  Klasse (1, 2, 5) Groesse 12
+  Klasse (1, 2, 5, 6) Groesse 6
+  Dover {3, 4} -> Klasse (1, 2, 5, 6)
+  Dover {4, 6} -> Klasse (1, 2, 3, 5)
+  Dover {3, 5} -> Klasse (1, 2)
+  Dover {3, 5, 6} -> Klasse (1, 2, 4)
+  Dover {1, 3, 5} -> Klasse (1, 2, 3)
+  Dover {1, 3, 6} -> Klasse (1, 2, 5)
