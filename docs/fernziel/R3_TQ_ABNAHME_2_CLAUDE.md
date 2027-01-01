@@ -6423,3 +6423,37 @@ Lieferung: [`LEMMA_Z_ABGLEICH_ASTRA.md`](LEMMA_Z_ABGLEICH_ASTRA.md). Kein Prüfe
 - **Prüfsteine:** GK/GP, TW/R und KM (Nachträge 419–421) liefern laut Astra für die obere Zählung (1) keine Gegenbeispiele.
 - **Resthürde (V):** Die Schranke Σ U² = O(qB) für die verbleibenden Paare einer positiven Auswahl. Anders gesagt: Lässt sich im echten Array die Häufung der leeren Pfade von der Häufung der besetzten trennen?
 - **Einordnung (Claude):** C, kein Eintrag. Der Lemma-Z-Strang hat jetzt fünf ungeprüfte C-Lieferungen (416, 419–421, 425). Fällig ist eine gebündelte Fremdgegenlese.
+
+## Nachtrag 426 – Gegenlese Opus zu fünf Lemma-Z-Lieferungen am Rand 4 (Nachträge 416, 419–421, 425), #936, 01.01.2027
+
+Lieferung: [`GEGENLESE_LEMMA_Z_RAND4_GLOBAL_OPUS.md`](GEGENLESE_LEMMA_Z_RAND4_GLOBAL_OPUS.md), eigene Prüfer unter `scripts/fernziel/gegenlese_lemma_z_rand4_global_opus/`. Andere Modellfamilie als die Autoren (Claude gegen OpenAI). Kurzabnahme.
+
+- **Urteil:** Keine Aussage hält nicht.
+  - Astras (1) und Sandwich, die Momentabschätzungen und Schichtmodelle, Dots U/UC/U′/P, T, SH, GR, RC1–RC3, RCH (‑M, ‑L), D-V, D-K, LP, CF und PK halten. Die positiven Reduktionen benutzen nur B-Eingänge (Nr. 449, 455, 457, 460).
+  - Alle Gegenmodelle sind das, was sie zu sein behaupten. Blockierend und geradeneinfach sind nur GK und GP (als Viererwürfel). TW, R, C, BP, KM, EW und RW sind ausdrücklich keine blockierenden Wortmengen. Die Schichtmodelle aus 416/425 sind Relaxierungen der drei Tests.
+  - Redaktionelle Korrekturen:
+    - Bei GK liegt die Schwere m + 1 für q ≤ 1024 unter der groben Schranke 0,49q, erst ab q = 4096 im Fenster; ähnlich GP bei q = 809.
+    - Die D-Kreuzzahl in GK ist genau r² − 5r + 7.
+    - Der Kopf von 425 beschreibt ein Modell der drei Tests, keine Wortmenge.
+  - Ergänzung: In TW ist (T) bis auf den Faktor 3 scharf.
+- **Eigene Rechnungen:** GK für q = 16, 64, 256 nur an der fertigen Wortmenge; TW für q = 3, 4, 5 verdreht und unverdreht; PK-Werte, N/m aus 416, H/N aus 425 exakt. Dots drei Prüfer bytegleich.
+- **Teil 2 (V):**
+  - Astras Trennung und RCH über viele Achsen sind dieselbe Resthürde: Σ_{U>CT} U² mit U = Z + J.
+  - Der offene Kern liegt im Doppellochzweig Z/D. Vorschlag: U′ (kein dünnes Defektalphabet auf o(q) Achsen) mit D-V koppeln.
+  - PK-V und Packungsstarrheit liefern eher keinen Abstand.
+  - Eine datenabhängige positive Auswahl M genügt.
+- **Reproduktion (Claude):** `run_all.sh` in 50 s, „alle Pruefungen OK“.
+- **Einordnung (Claude):** 416, 419, 420, 421 und 425 sind **B**, eingetragen als **Nr. 465** (Reduktionen) und **Nr. 466** (Gegenmodelle).
+
+## Nachtrag 427 – Dot: Lemma Z, binäre Polarisation (Upload), 01.01.2027
+
+Lieferung: [`LEMMA_Z_POLARISATION_DOT.md`](LEMMA_Z_POLARISATION_DOT.md) und der Prüfer unter [`scripts/fernziel/lemma_z_polarisation_dot/`](../../scripts/fernziel/lemma_z_polarisation_dot/) (Dots `SHA256SUMS`, geprüft). Kurzabnahme.
+
+- **Anlass:** Methodenpilot nach `BinaryPolar.lean` (OpenAI/math): Aus einem Test werden UND/ODER-Tests mit Erfolg p² und 2p − p² bei höchstens doppelten Kosten.
+- **P1 (C, H/N):** Exakte Spektralformel für das UND zweier unabhängig umbenannter Familien: E‖P(FG)‖² = Σ_{U∪V=[m]} e_U(f)e_V(g)b^{|U∩V|} mit b = (q − 2)/(q − 1).
+- **P2/P3 (C, H):** Bei fast vollem obersten Spektrum (Rand-4-Schatten) trägt das UND einen falschen Spektralanteil 1 − e⁻¹. UND und ODER zusammen verteuern den Schattenpreis strikt (≈ (4 − 2/e)p²). Das ist die Gegenrichtung zur Kostenbedingung von BinaryPolar.
+- **P4 (C, H):** Viele unabhängige ODER-Kopien (Kp → λ) haben einen positiven nichtkonstanten Spektralverlust; bei λ = 1 sind es ≈ 26,4 %.
+- **P5 (C, N):** Minimum und Maximum der Überschussmarginalen zweier echter Arrays verletzen die gemeinsame Dreierschnittbilanz. Vollständige q = 2-Aufzählung: 42 Arrays, 1152 Fälle, expliziter Zeuge.
+- **Folge:** Unabhängige Polarisation scheidet als Beweismechanismus aus, korrelierte gezielte Kopien nicht. Kein weiterer BinaryPolar-Pilot ohne neuen Kopplungssatz. Lemma Z bleibt offen.
+- **Reproduktion (Claude):** `sh run.sh` in 1 s, Referenz identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Negativbefund, der eine Methode abschließt.
