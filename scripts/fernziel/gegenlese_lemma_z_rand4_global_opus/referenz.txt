@@ -1,0 +1,53 @@
+GK q=16 r=4: |S|=304 (q^2+r(q-r)=304), eps=48, geradeneinfach=True, alle 1536 Zweiflaechen getroffen=True
+GK q=16 r=4: m_F-Histogramm=[(1, 1368), (2, 144), (7, 24)], schwer=24 (6r=24), min schwer=7, max leicht=2, schwer=ausgezeichnet=True
+GK q=16 r=4: regulaere Dreierschnitte=16 (4r=16), davon k_U=e_F exakt=16, gewoehnliche Haelften komplementaer=16, max(|Schnitt|, q-|Vereinigung|)=3
+GK q=16 r=4: schwere Flaechen mit beiden Erweiterungen regulaer=24/24, Symbolports injektiv=24/24
+GK q=16 r=4: Geradengrade (schwer) [(1, 672), (2, 48)], max=2
+GK q=16 r=4: D-Kreuze (ab=01)=3, r^2-5r=-4, r^2-5r+7=3, q*D/eps=1.00000, Restwoerter je Basis [(1, 3)], Gegenecke [('Abstand 3', 3)]
+GK q=64 r=8: |S|=4544 (q^2+r(q-r)=4544), eps=448, geradeneinfach=True, alle 24576 Zweiflaechen getroffen=True
+GK q=64 r=8: m_F-Histogramm=[(1, 23184), (2, 1344), (29, 48)], schwer=48 (6r=48), min schwer=29, max leicht=2, schwer=ausgezeichnet=True
+GK q=64 r=8: regulaere Dreierschnitte=32 (4r=32), davon k_U=e_F exakt=32, gewoehnliche Haelften komplementaer=32, max(|Schnitt|, q-|Vereinigung|)=7
+GK q=64 r=8: schwere Flaechen mit beiden Erweiterungen regulaer=48/48, Symbolports injektiv=48/48
+GK q=64 r=8: Geradengrade (schwer) [(1, 5952), (2, 96)], max=2
+GK q=64 r=8: D-Kreuze (ab=01)=31, r^2-5r=24, r^2-5r+7=31, q*D/eps=4.42857, Restwoerter je Basis [(1, 31)], Gegenecke [('Abstand 3', 31)]
+GK q=256 r=16: |S|=69376 (q^2+r(q-r)=69376), eps=3840, geradeneinfach=True, alle 393216 Zweiflaechen getroffen=True
+GK q=256 r=16: m_F-Histogramm=[(1, 381600), (2, 11520), (121, 96)], schwer=96 (6r=96), min schwer=121, max leicht=2, schwer=ausgezeichnet=True
+GK q=256 r=16: regulaere Dreierschnitte=64 (4r=64), davon k_U=e_F exakt=64, gewoehnliche Haelften komplementaer=64, max(|Schnitt|, q-|Vereinigung|)=15
+GK q=256 r=16: schwere Flaechen mit beiden Erweiterungen regulaer=96/96, Symbolports injektiv=96/96
+GK q=256 r=16: Geradengrade (schwer) [(1, 48768), (2, 192)], max=2
+GK q=256 r=16: D-Kreuze (ab=01)=183, r^2-5r=176, r^2-5r+7=183, q*D/eps=12.20000, Restwoerter je Basis [(1, 183)], Gegenecke [('Abstand 3', 183)]
+TW q=3 unverdreht: Flaechen=60 (C(q+2,2)q!=60), regulaer=60, irregulaer=0, Schnitte nach Flaechenzahl [(3, 60)]
+TW q=3 unverdreht: s*=0; erwartet regulaer 60-s*=60, irregulaer 2s*=0; Flaechen nach Zahl regulaerer Erweiterungen [(3, 60)] (3s*=0 mit q-1); Geradengrade [(2, 180)] (4s*=0); Ports injektiv 60/60
+TW q=3 unverdreht: Lochtausch eps_mittel=0 (Formel 0), delta_mittel=0 (2 eps=0), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=0 (Formel 0), Durchmesser Lochtauschgraph=3 (3q=9)
+TW q=3 verdreht: Flaechen=60 (C(q+2,2)q!=60), regulaer=52, irregulaer=16, Schnitte nach Flaechenzahl [(1, 8), (2, 8), (3, 52)]
+TW q=3 verdreht: s*=8; erwartet regulaer 60-s*=52, irregulaer 2s*=16; Flaechen nach Zahl regulaerer Erweiterungen [(2, 24), (3, 36)] (3s*=24 mit q-1); Geradengrade [(1, 32), (2, 164)] (4s*=32); Ports injektiv 60/60
+TW q=3 verdreht: Lochtausch eps_mittel=2/9 (Formel 2/9), delta_mittel=4/9 (2 eps=4/9), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=1/3 (Formel 1/3), Durchmesser Lochtauschgraph=3 (3q=9)
+TW q=4 unverdreht: Flaechen=360 (C(q+2,2)q!=360), regulaer=480, irregulaer=0, Schnitte nach Flaechenzahl [(3, 480)]
+TW q=4 unverdreht: s*=0; erwartet regulaer 480-s*=480, irregulaer 2s*=0; Flaechen nach Zahl regulaerer Erweiterungen [(4, 360)] (3s*=0 mit q-1); Geradengrade [(2, 1440)] (4s*=0); Ports injektiv 360/360
+TW q=4 unverdreht: Lochtausch eps_mittel=0 (Formel 0), delta_mittel=0 (2 eps=0), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=0 (Formel 0), Durchmesser Lochtauschgraph=4 (3q=12)
+TW q=4 verdreht: Flaechen=360 (C(q+2,2)q!=360), regulaer=426, irregulaer=108, Schnitte nach Flaechenzahl [(1, 54), (2, 54), (3, 426)]
+TW q=4 verdreht: s*=54; erwartet regulaer 480-s*=426, irregulaer 2s*=108; Flaechen nach Zahl regulaerer Erweiterungen [(3, 162), (4, 198)] (3s*=162 mit q-1); Geradengrade [(1, 216), (2, 1332)] (4s*=216); Ports injektiv 360/360
+TW q=4 verdreht: Lochtausch eps_mittel=3/20 (Formel 3/20), delta_mittel=3/10 (2 eps=3/10), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=3/10 (Formel 3/10), Durchmesser Lochtauschgraph=4 (3q=12)
+TW q=5 unverdreht: Flaechen=2520 (C(q+2,2)q!=2520), regulaer=4200, irregulaer=0, Schnitte nach Flaechenzahl [(3, 4200)]
+TW q=5 unverdreht: s*=0; erwartet regulaer 4200-s*=4200, irregulaer 2s*=0; Flaechen nach Zahl regulaerer Erweiterungen [(5, 2520)] (3s*=0 mit q-1); Geradengrade [(2, 12600)] (4s*=0); Ports injektiv 2520/2520
+TW q=5 unverdreht: Lochtausch eps_mittel=0 (Formel 0), delta_mittel=0 (2 eps=0), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=0 (Formel 0), Durchmesser Lochtauschgraph=6 (3q=15)
+TW q=5 verdreht: Flaechen=2520 (C(q+2,2)q!=2520), regulaer=3768, irregulaer=864, Schnitte nach Flaechenzahl [(1, 432), (2, 432), (3, 3768)]
+TW q=5 verdreht: s*=432; erwartet regulaer 4200-s*=3768, irregulaer 2s*=864; Flaechen nach Zahl regulaerer Erweiterungen [(4, 1296), (5, 1224)] (3s*=1296 mit q-1); Geradengrade [(1, 1728), (2, 11736)] (4s*=1728); Ports injektiv 2520/2520
+TW q=5 verdreht: Lochtausch eps_mittel=3/25 (Formel 3/25), delta_mittel=6/25 (2 eps=6/25), eps_t<=delta_t<=4eps_t: True, Abstand zur konst. Zuordnung=2/5 (Formel 2/5), Durchmesser Lochtauschgraph=6 (3q=15)
+PK A_q q=4: A_q=0.468750 (Grenzwert 1/2)
+PK A_q q=8: A_q=0.483910 (Grenzwert 1/2)
+PK A_q q=16: A_q=0.492068 (Grenzwert 1/2)
+PK A_q q=32: A_q=0.496063 (Grenzwert 1/2)
+PK A_q q=64: A_q=0.498039 (Grenzwert 1/2)
+PK q=3: min K ueber alle 36 normierten Umbenennungen = 1/3
+PK q=4: min K ueber alle 13824 normierten Umbenennungen = 3/4
+PK q=5 zyklisch pi_i(x)=x+i: K=-29/125, K/((q!)^2/q^q)=-29/576
+PK q=5 zyklisch pi_i(x)=x+(i+1): K=-29/125, K/((q!)^2/q^q)=-29/576
+PK q=7 zyklisch pi_i(x)=x+i: K=-111845/16807, K/((q!)^2/q^q)=-22369/103680
+PK q=7 zyklisch pi_i(x)=x+(i+1): K=-111845/16807, K/((q!)^2/q^q)=-22369/103680
+Astra416 m=2: Knotengeraden 24 (Formel 24), ausgezeichnete Flaechen 12 (N/m=12)
+Astra416 m=3: Knotengeraden 180 (Formel 180), ausgezeichnete Flaechen 60 (N/m=60)
+Astra416 m=4: Knotengeraden 1440 (Formel 1440), ausgezeichnete Flaechen 360 (N/m=360)
+Astra425 H/N = p/(p+1) * 2/((r+1)lambda) exakt an 4 Parametersaetzen: True
+Astra416 Exponenten: q=s^5, p=s^3: p^2 = q^(6/5), erste Momente 2p|M| = q^(3/5) B = o(qB)
+Astra425 Exponenten: q=s^10, p=s^8, t=p/g=s^7, delta=s^-3: t^2 delta = s^11 = q^(11/10); D* >= q*s^11 B = q^(21/10) B; Btp*lambda ~ s^(7+8-12) B = s^3 B = o(qB)
