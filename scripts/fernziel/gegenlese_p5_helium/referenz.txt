@@ -1,0 +1,79 @@
+p=3: general=977, E2=977, E3=977, unary=984, 6-perm-sym=977 -> 0 mismatches
+p=5: general=4516, E2=4516, E3=4516, unary=7824, 6-perm-sym=1000 -> 0 mismatches
+p=3 (q=9): 2 distinct conic lifts verified over all C(9,3) triples
+p=5 (q=25): 2 distinct conic lifts verified over all C(25,3) triples
+Arithmetic identities for PGL(4,p) and Desarguesian |Aut| (p=3,5): OK
+=== Independent Check p=3 (q=9) ===
+Formula vs 6x6 rank checks: 1596 / 1596 OK
+Normalized spread sets: 12
+PGL(2,3)-orbits of normalized spread sets: 5
+PGL(4,3) spread types: 2 (mass formula: sum 720*24/|Aut|)
+idx | des | |Aut|  | norm_cnt | pair_orbits | orbit_sizes
+  0 |  0  |   1920 |        9 |           2 | 5 40
+  1 |  1  |   5760 |        3 |           1 | 45
+Mass sum: 12 (matches 12: YES)
+Pair orbits: 2 non-Desarguesian, 1 Desarguesian, 3 total
+
+=== Lift Search (anchor_shift=0) ===
+type  0 (des=0, aut=  1920, orbits= 2): nodes=        30, max_depth= 1/5, lifts=0
+type  1 (des=1, aut=  5760, orbits= 1): nodes=        34, max_depth= 5/5, lifts=2
+
+SUMMARY p=3:
+  Non-Desarguesian (2 pair orbits): lifts=0, verified=0, max_depth=1/5 (max partial arc=5), nodes=30
+  Desarguesian     (1 pair orbits): lifts=2, verified=2, max_depth=5/5, nodes=34
+=== Independent Check p=5 (q=25) ===
+Formula vs 6x6 rank checks: 20925 / 20925 OK
+Normalized spread sets: 451480
+PGL(2,5)-orbits of normalized spread sets: 4598
+PGL(4,5) spread types: 21 (mass formula: sum 15600*120/|Aut|)
+idx | des | |Aut|  | norm_cnt | pair_orbits | orbit_sizes
+  0 |  0  |     24 |    78000 |          26 | 2 2 3 4 4 6 6 6 8 8 12 12 12 12 12 12 12 12 12 24 24 24 24 24 24 24
+  1 |  0  |     32 |    58500 |          21 | 1 4 8 8 8 8 8 8 8 8 16 16 16 16 16 16 32 32 32 32 32
+  2 |  0  |     36 |    52000 |          18 | 1 6 6 6 9 9 18 18 18 18 18 18 18 18 36 36 36 36
+  3 |  0  |     48 |    39000 |          12 | 1 12 24 24 24 24 24 24 24 48 48 48
+  4 |  0  |     48 |    39000 |          16 | 1 6 6 12 12 12 12 12 12 24 24 24 24 48 48 48
+  5 |  0  |     52 |    36000 |          10 | 13 26 26 26 26 26 26 52 52 52
+  6 |  0  |     52 |    36000 |          10 | 13 26 26 26 26 26 26 52 52 52
+  7 |  0  |     72 |    26000 |          15 | 1 3 6 6 9 12 18 18 18 18 36 36 36 36 72
+  8 |  0  |     96 |    19500 |          15 | 2 3 4 8 12 16 16 16 24 24 24 32 48 48 48
+  9 |  0  |    120 |    15600 |           8 | 3 12 20 20 30 60 60 120
+ 10 |  0  |    144 |    13000 |          12 | 3 4 12 12 12 12 18 24 36 48 72 72
+ 11 |  0  |    144 |    13000 |          15 | 3 4 6 6 12 12 12 18 24 24 24 24 36 48 72
+ 12 |  0  |    288 |     6500 |           9 | 4 9 12 12 18 18 36 72 144
+ 13 |  0  |    288 |     6500 |          11 | 1 12 24 24 24 24 24 24 24 72 72
+ 14 |  0  |    576 |     3250 |           8 | 1 12 24 24 24 48 48 144
+ 15 |  0  |    600 |     3120 |           6 | 25 25 25 50 100 100
+ 16 |  0  |    720 |     2600 |           5 | 10 15 90 90 120
+ 17 |  0  |   1152 |     1625 |           6 | 1 12 48 72 96 96
+ 18 |  0  |   1440 |     1300 |           8 | 3 6 6 10 60 60 60 120
+ 19 |  0  |   1920 |      975 |           5 | 5 40 40 80 160
+ 20 |  1  | 187200 |       10 |           1 | 325
+Mass sum: 451480 (matches 451480: YES)
+Pair orbits: 236 non-Desarguesian, 1 Desarguesian, 237 total
+
+=== Lift Search (anchor_shift=0) ===
+type  0 (des=0, aut=    24, orbits=26): nodes=  20207468, max_depth= 4/21, lifts=0
+type  1 (des=0, aut=    32, orbits=21): nodes=  16318125, max_depth= 4/21, lifts=0
+type  2 (des=0, aut=    36, orbits=18): nodes=  14001453, max_depth= 4/21, lifts=0
+type  3 (des=0, aut=    48, orbits=12): nodes=   9312556, max_depth= 4/21, lifts=0
+type  4 (des=0, aut=    48, orbits=16): nodes=  12451065, max_depth= 4/21, lifts=0
+type  5 (des=0, aut=    52, orbits=10): nodes=   7780254, max_depth= 4/21, lifts=0
+type  6 (des=0, aut=    52, orbits=10): nodes=   7781792, max_depth= 4/21, lifts=0
+type  7 (des=0, aut=    72, orbits=15): nodes=  11645252, max_depth= 4/21, lifts=0
+type  8 (des=0, aut=    96, orbits=15): nodes=  11639427, max_depth= 4/21, lifts=0
+type  9 (des=0, aut=   120, orbits= 8): nodes=   6216824, max_depth= 4/21, lifts=0
+type 10 (des=0, aut=   144, orbits=12): nodes=   9323207, max_depth= 4/21, lifts=0
+type 11 (des=0, aut=   144, orbits=15): nodes=  11672739, max_depth= 4/21, lifts=0
+type 12 (des=0, aut=   288, orbits= 9): nodes=   7006766, max_depth= 4/21, lifts=0
+type 13 (des=0, aut=   288, orbits=11): nodes=   8545680, max_depth= 4/21, lifts=0
+type 14 (des=0, aut=   576, orbits= 8): nodes=   6214513, max_depth= 4/21, lifts=0
+type 15 (des=0, aut=   600, orbits= 6): nodes=   4655737, max_depth= 4/21, lifts=0
+type 16 (des=0, aut=   720, orbits= 5): nodes=   3878733, max_depth= 4/21, lifts=0
+type 17 (des=0, aut=  1152, orbits= 6): nodes=   4671054, max_depth= 4/21, lifts=0
+type 18 (des=0, aut=  1440, orbits= 8): nodes=   6228552, max_depth= 5/21, lifts=0
+type 19 (des=0, aut=  1920, orbits= 5): nodes=   3896311, max_depth= 4/21, lifts=0
+type 20 (des=1, aut=187200, orbits= 1): nodes=   3116335, max_depth=21/21, lifts=2
+
+SUMMARY p=5:
+  Non-Desarguesian (236 pair orbits): lifts=0, verified=0, max_depth=5/21 (max partial arc=9), nodes=183447508
+  Desarguesian     (1 pair orbits): lifts=2, verified=2, max_depth=21/21, nodes=3116335
