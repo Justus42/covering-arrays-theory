@@ -6562,3 +6562,52 @@ Lieferung: [`LEMMA_Z_K4_ASTRA.md`](LEMMA_Z_K4_ASTRA.md). Kein Prüfer (Handbewei
 - **Gegenversuch (C, H):** Astra konstruiert eine gemeinsame geradeneinfache Wortmenge der Länge q + 2 mit regulären Pfadwürfeln, wachsenden Defekten, echten Abstand-4-Paaren und kleinem hohem Kugelmoment; jede positive Teilwahl hat zu viele markierte Paare. Das Modell hat aber keine einzige parallele Ersatzfläche und bricht an einem Faktor q zwischen Pfadgeraden und schweren Flächen; Blockierung und saubere Fortsetzungen fehlen. Kein Gegenbeispiel unter den B-Eingängen.
 - **Resthürde (V):** Ein Preis für die Wiederverwendung zweier hoch belasteter Zwischenflächen (einschließlich der Mehrfachheiten in unsauberen Fasern), der die markierten Kreuzungen mit den vier gleichzeitigen Ersatzbedingungen durch O(qB) beschränkt. (DS) nur in der korrigierten Fassung (Nachtrag 431).
 - **Einordnung (Claude):** C, kein Eintrag; kein Rechenlauf. Gegenlese gebündelt mit Nachtrag 432.
+
+## Nachtrag 435 – Gegenlese Helium zu Satz P5 mit unabhängiger Zweitimplementierung (Nachtrag 433), #948, 01.01.2027
+
+Lieferung: [`GEGENLESE_P5_HELIUM.md`](GEGENLESE_P5_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_p5_helium/` (`classify_and_lift.c`, `check_lift_algebra.py`). Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **Gesamturteil:** Hält. Satz P5, (P4) bei p = 5, „kein additiver (27, 25⁵, 23)-Code“ und die RS-Äquivalenz jedes additiven [26, 4, 23]₂₅-Codes halten; die Pseudo-Kegelschnitt-Folgerung hält ebenfalls. Drei Korrekturen, alle sprachlich bzw. zum Quellenstatus:
+  - Normalform (§4): mathematisch vollständig, nur sprachlich präzisiert.
+  - RS-Äquivalenz: „additiv äquivalent“ statt „äquivalent“.
+  - Pseudo-Kegelschnitt-Folgerung: Angabe des Quellenstatus ergänzt.
+- **Unabhängige Zweitimplementierung** (ohne Opus' Quelltext), alle Kennzahlen stimmen:
+  - Klassifikation der Spreizungen von PG(3, 5): 21 Typen, Massenformel erfüllt.
+  - Paarbahnen: 236 nichtdesarguessche Paarklassen.
+  - Lift-Suche: 0 Lifts, 186 563 843 Knoten gegen Opus' 186 512 486 (+0,028 %, anderes Ankern).
+  - Kontrolle bei p = 3 ebenfalls identisch.
+  - Lift-Algebra separat geprüft. Opus' Prüfer bytegleich.
+- **Reproduktion (Claude):** `run_all.sh` vollständig in 467 s, „OK: output matches referenz.txt“.
+- **Einordnung (Claude):** Nachtrag 433 ist **B**, eingetragen als **Nr. 470**. Zur Neuheit siehe Nachtrag 437.
+
+## Nachtrag 436 – Opus: (P4) bei p = 7, Machbarkeit der Methode aus Satz P5, #949, 01.01.2027
+
+Lieferung: [`STAERKE5_P4_P7_MACHBARKEIT_OPUS.md`](STAERKE5_P4_P7_MACHBARKEIT_OPUS.md), Prüfer unter `scripts/fernziel/staerke5_p4_p7_opus/`. Kurzabnahme.
+
+- **Ergebnis (C, N/H):** Die Methode aus Satz P5 ist bei p = 7 nicht übertragbar, auch nach allen vorhandenen Reduktionen nicht.
+  - 853 048 Paarklassen über alle 1347 Spreizungen. Die Automorphismengruppen sind selbst berechnet, alle 1347 Ordnungen und Bahnen stimmen mit dem Royle-Katalog überein.
+  - Rund 1,46·10¹² Knoten je Paarklasse (Knuth-Schätzer über 36 Klassen aus 18 Typen, bei p = 5 auf ±1 % geeicht), also etwa 1,7·10⁴ CPU-h je Klasse und 1,5·10¹⁰ CPU-h gesamt; selbst nur André ≈ 3,4·10⁶ CPU-h.
+  - Die Hürde ist intrinsisch: rund 10¹² verträgliche 9-Teilbögen je Klasse.
+- **Nebenbefunde (N):**
+  - Der D34-Filter trifft nur die reguläre (50) und die Hall-Spreizung (42), alle übrigen 1345 Typen liegen bei ≤ 34.
+  - Die Positivkontrolle (Pseudo-Kegelschnitt) besteht.
+  - Korollar 26, Satz AA und die Vorfilter senken den Aufwand nicht merklich.
+- **Reproduktion (Claude):** `run_all.sh` vollständig (siehe RUN_LOG).
+- **Einordnung (Claude):** C, kein Eintrag. (P4) bei p = 7 bleibt offen (V). Für q = 49 braucht es einen strukturellen Satz statt einer Aufzählung.
+
+## Nachtrag 437 – Literaturwache (Gemini Deep Research) zu Satz P5 und Folgerungen, 01.01.2027
+
+Lieferung: [`LITERATURWACHE_P5_GDR.pdf`](LITERATURWACHE_P5_GDR.pdf) (19 S., Stand Januar 2027). Angaben Ü; nicht alle Quellen vom Orchestrator im Original geprüft.
+
+- **Begutachtete Literatur und arXiv:** (1) Satz P5 ist dort nicht zu finden. (2) RS-Äquivalenz und Pseudo-Kegelschnitt sowie (3) Nichtexistenz folgen aus (1) mit publizierten Sätzen (Penttila–Van de Voorde 2013, Ball–Gamboa–Lavrauw 2023 Satz 13, Adriaensen–Ball 2023, Casse–Thas–Wild 1985, Segre; für m′₂(2, 25) ≤ 22 Ball–Lavrauw 2018). Ball–Gamboa–Lavrauw lassen PG(3, 5) ausdrücklich offen.
+- **Kritischer Fund:** B. Sanchez, *Certified distance bounds for additive stabilizer codes through length sixty*, Preprint v1.0.0 vom 22.12.2026, unbegutachtet, Zenodo DOI 10.5281/zenodo.25509625.
+  - Lemma 4.3 beansprucht eine stärkere Fassung von (1): Jede liftbare partielle Spreizung mit ≥ 22 Geraden in PG(3, 5) liegt in einer Feldspreizung.
+  - Der Beweis seines Theorems 4.2 schließt damit implizit additive (27, 25^u, 28 − u)-Codes für 4 ≤ u ≤ 7 aus, also auch (3).
+  - (2) formuliert Sanchez nicht explizit.
+  - Laut GDR weist der Autor KI-Unterstützung aus.
+- **Vom Orchestrator geprüft:** Sanchez' Website (brsanch.github.io) nennt ihn als unabhängigen Forscher und kennzeichnet dortige Preprints als „not peer reviewed“ und KI-unterstützt. Den Zenodo-Eintrag selbst konnte der Orchestrator wegen eines Abruflimits nicht öffnen. Der Wortlaut von Lemma 4.3 ist daher noch **nicht selbst geprüft**.
+- **Verbleibender eigener Beitrag laut GDR:**
+  - unabhängige, schlanke Verifikation des Falls mit 24 Geraden über die 21 Czerwinski–Oakden-Spreizungen, ohne Enumeration maximaler partieller Spreizungen der Größe 22 (Heden 2000: keine maximalen partiellen Spreizungen der Größen 23–25);
+  - explizite Klassifikation (2);
+  - als Folge (mit Casse–Thas–Wild): Klassifikation aller Pseudo-Ovale in PG(5, 5) und der verallgemeinerten Translationsvierecke der Ordnung 25 (laut GDR bei Hirschfeld–Thas 2025 als offen geführt – vor einer Einreichung im Original prüfen).
+- **Einordnung (Claude):** Die Neuheit von (1) und (3) ist durch Sanchez' Preprint eingeschränkt. Vor jeder Einreichung: maßgebliche Literaturwache (ChatGPT) mit Prüfung von Sanchez' Lemma 4.3 im Original und der Hirschfeld–Thas-Aussage; in jeder Darstellung Sanchez transparent zitieren.
