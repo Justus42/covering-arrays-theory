@@ -6697,3 +6697,68 @@ Lieferung: [`LEMMA_Z_GEGENFLAECHE_TRANSPORT_DOT.md`](LEMMA_Z_GEGENFLAECHE_TRANSP
 - **Resthürde:** (PT*), Σ V_{G,j;d,d′} = O(qB) nach DK. Selbst (PT*) schließt nur den Z-Teil von (K4), nicht den J-Teil und nicht den festen Abstand.
 - **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS 3/3, Referenz bytegleich, 44 s. Reine Standardbibliothek.
 - **Einordnung (Claude):** C, kein Eintrag. AP ist als Schranke für Modellklassen wertvoll und sollte mit 441 gebündelt gegengelesen werden, von Helium oder Opus, weil Dot und Astra beide OpenAI sind.
+
+## Nachtrag 443 – Helium: Gegenlese Wiederverwendung (441) und Gegenfläche (442), PR #956, 01.01.2027
+
+Lieferung: [`GEGENLESE_WIEDERVERWENDUNG_GEGENFLAECHE_HELIUM.md`](GEGENLESE_WIEDERVERWENDUNG_GEGENFLAECHE_HELIUM.md) und der Prüfer unter [`scripts/fernziel/gegenlese_wiederverwendung_gegenflaeche_helium/`](../../scripts/fernziel/gegenlese_wiederverwendung_gegenflaeche_helium/). Fremdgegenlese (Google) zweier OpenAI-Lieferungen.
+
+- **Astra, 441:** §§2–4 halten. §1 hält mit Korrektur: Z. 81–82 verwechseln e mit der Summe der erklärten r_j. Helium belegt das mit zwei Gegenbeispielen (K = 4, K = 50). Für §2 ist das folgenlos.
+- **Dot, 442:** DK, HM, WT und die Gegenproben halten. Mit Präzisierung halten PT (Faktor 2 zwischen I- und J-Seite in den symmetrischen Darstellungen) und AP (Überfüllungsschranke o(B) bei monotonen Auffüllungen, Notation M = 2|𝓗|).
+- **Unabhängige Rechnung (Helium):** G-Stern (q = 16 mit Paarprüfung aller Wörter, q = 32), GE-Stern, Mehrpfad; Astras §3 vollständig für (p, m) = (2, 2), lokal für (16, 4).
+- **Reproduktion (Claude):** `sh run_all.sh`: Ausgabe gleich Referenz, 6 s.
+- **Einordnung (Claude):** 441 wird B als **Nr. 474**, 442 als **Nr. 475**. (K4) bleibt offen. Resthürde ist (PT*), und sie schließt nur den Z-Teil.
+
+## Nachtrag 444 – Fable: Gegenlese MAX2 und Forschung (P4)/(PE) bei q = 49, PR #957, 01.01.2027
+
+Lieferung: [`GEGENLESE_MAX2_P4_FABLE.md`](GEGENLESE_MAX2_P4_FABLE.md) und der Prüfer unter [`scripts/fernziel/gegenlese_max2_fable/`](../../scripts/fernziel/gegenlese_max2_fable/). Fremdgegenlese (Claude) von Dots MAX2 (OpenAI), dazu eigene Forschung.
+
+- **Teil 1:** Alle Schritte von MAX2 halten. Vier Präzisierungen:
+  - P1: Bruck-Ergänzbarkeit ist bei p ≥ 5 automatisch;
+  - P2: p ≥ 7 wird nur an drei Stellen gebraucht;
+  - P3: eine Ungleichung in §6.4 ist entbehrlich;
+  - P4: Primzahlpotenzen als Grundkörper sind nicht geprüft.
+  MAX2 wird B als **Nr. 473**.
+- **Brückenkorrektur (wichtig):** Casse–Thas–Wild und Penttila–Van de Voorde setzen eine desarguessche Projektion voraus. (PE) gibt (P4) also nur zusammen mit (PO), und (PO) ist offen. Meine Einordnung in Nachtrag 438 war in diesem Punkt falsch. Für das Fernziel genügt aber (PE) nach Satz RA (Nr. 403). Das richtige Ziel hinter MAX2 ist (PE).
+- **Neue Ergebnisse (C):**
+  - Satz DU: Nullstellen-Dualität zwischen Bogen und dualen Tangenten, daraus eine punktweise Mittelwertgleichung;
+  - Satz G: Lückensatz für Zweiräume, κ + 2e = q oder q − κ − 2e ≥ p;
+  - Satz Σ: Für (P4) genügt, dass die 48 sichtbaren Geraden eines Zweierquotienten in einem linearen Komplex liegen. Der Zensus über alle 1 650 075 Lagen des Katalogs findet das nur bei der regulären Spreizung und an genau einem Paar der Zassenhaus-Spreizung (Typ 967).
+- **Vorbehalt:** Ball–Govaerts–Storme ist aus dem Gedächtnis zitiert. Dot hat dieselbe Quelle im Original gelesen (Nachtrag 445, Satz ZK §5.1).
+- **Offen:** (P4) und (PE) bei p = 7. Kleinste nächste Rechnung: die Lift-Suche der einen Zassenhaus-Paarklasse, mit Bahnreduktion geschätzt 10–100 CPU-h.
+- **Reproduktion (Claude):** `sh run_all.sh`: Referenz identisch, 33 s.
+
+## Nachtrag 445 – Dot: MAX2 mit Mehrsternkopplung – Richtungsebenen, Zweiklassen-Satz, Flock-Rest (Upload), 01.01.2027
+
+Lieferung: [`STAERKE5_MAX2_RICHTUNGSEBENEN_DOT.md`](STAERKE5_MAX2_RICHTUNGSEBENEN_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_max2_richtungsebenen_dot/`](../../scripts/fernziel/staerke5_max2_richtungsebenen_dot/) (Dots `SHA256SUMS`, geprüft). Lesestand `main @ 47ea849`. Entstand parallel zu Fables Arbeit und ohne Kenntnis von #957. Kurzabnahme.
+
+- **Satz RK:** Vierfache Direktheit ist äquivalent zu den gekoppelten Kantenlisten mit Dreiecksgleichung (TC) und lokalen Vierer-Rängen (SR). Der ganze Code lässt sich aus zwei Zeilen rekonstruieren.
+- **Satz AG:** Jede der p + 1 Richtungen eines Bruck-Lochs induziert aus den Zell-Dreiecken eine punktierte affine Ebene AG(2, p), mit exaktem Liniengesetz je Kante.
+- **Satz ZK (Kern):** Haben zwei Richtungsebenen zwei gemeinsame Parallelklassen, ist die Spreizung regulär, für alle ungeraden Primzahlen p. Weg: ein Fourier-Tiling-Lemma mit Rédei–Megyesi (Somlai 2024, im Original), dann die Rangsperre über Ball–Govaerts–Storme Thm. 8 (Spreizungen von W₃(p) sind für p prim regulär, im Original gelesen).
+- **Satz FL:** Eine gemeinsame Klasse in allen Richtungen ist eine Translationsrichtung. Bei p = 7 bleibt mit einer gemeinsamen Klasse nur die Flock-Form übrig (294 nichtreguläre normalisierte Tabellen).
+- **Satz MR5 (unter MAX2, jetzt Nr. 473):** Fünf Richtungserfolge mit leerer Farbe über beide Löcher eines Paars erzwingen (PE) an mindestens einem Stern.
+- **Satz SQ:** Die beiden fehlenden Matrizen lassen sich aus Potenzsummen rekonstruieren.
+- **Room-Gegenproben:** Sie zeigen, dass bloße orthogonale Einfärbungen nichts erzwingen.
+- **Offen:** Ob TC und SR an irgendeinem Paar zwei gemeinsame Klassen erzwingen oder an jedem gebrauchten Paar fünf Richtungserfolge. Keines von beiden ist hergeleitet.
+- **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS 9/9, alle Referenzausgaben identisch, 19 s.
+- **Einordnung (Claude):** C, kein Eintrag.
+  - ZK §5.1 und Fables Satz Σ laufen unabhängig auf denselben Mechanismus hinaus: eine lineare bzw. symplektische Relation, dann Ball–Govaerts–Storme, dann Regularität. Das ist ein gutes Zeichen, ersetzt aber keine Gegenlese.
+  - Zwei Fremdgegenlesen stehen aus: für 445 aus Claude oder Google, für Fables DU, G und Σ aus OpenAI oder Google.
+
+## Nachtrag 446 – Gemini Deep Research: Literaturzwischenwache zu fünf Aussagen (Upload), 01.01.2027
+
+Lieferung: [`LITERATURZWISCHENWACHE_2027-01-01_GDR.pdf`](LITERATURZWISCHENWACHE_2027-01-01_GDR.pdf) (20 S.). Vorläufig; Literaturangaben vom Orchestrator **nicht** im Original nachgeprüft.
+
+- **(1) q = 9, nichtlineare MDS:**
+  - t = 5 ist parallel beansprucht: Yu, Qian und Kuang, OpenRSI Commons PC-090486, eingereicht am 21.12.2026 und unbegutachtet. Ihre Arbeit entstand unabhängig und zeitgleich mit Nr. 324 (Nachtrag 134, 21.12.2026). Der Hinweis steht jetzt in Nr. 324.
+  - t = 6 und t = 7 sind nicht gefunden.
+  - Nach GDR decken Standardschranken den Fall t = 8 im nichtlinearen Setting nicht ab. Den Beleg Bespalov 2022 (Nr. 330) vor jeder Einreichung im Original prüfen.
+  - GDR bezweifelt die Dür-Angabe. Sie betrifft bei uns aber nur den Überdeckungsradius von PRS(10, 3), also genau Dürs Thema.
+- **(2) Hall-Satz (Nr. 432):** Sehr wahrscheinlich neu. Die Formulierung muss den Translationspunkt eindeutig an „s²-Bogen und Oval“ binden. Geerbte Ovale in dualen Hall-Ebenen, die den Translationspunkt meiden, gibt es nach Korchmáros 1976.
+  - Abzugrenzen gegen Korchmáros 1974/1976/1986, Barwick–Hui–Jackson (Nov. 2026) und Weaver (Diss. 2026, s = 5).
+  - Folge für Elations-Laguerre-Ebenen über Steinke–Stroppel.
+- **(3) Stärke 4 bei k = q + 2 (Nr. 321, 326–328, 336): nicht gefunden, „Stufe 1“.**
+  - coveringarraytools.org führt dort nur 626, 2 401 und 6 561.
+  - Die Palomar-Einträge PALOMAR-2026-12-19-000041 (jasonjche) und PALOMAR-2026-12-23-000011 (Nelson) greifen erst ab k ≥ q + t − 1 bzw. bei Stärke 2.
+- **(4) Diagonale k = t + 2 (Nr. 313, 315, Ordnung Θ(q^{t−1})): nicht gefunden für q ≥ 4, „Stufe 1“.** Für q = 2 (Johnson–Entringer) und q = 3 (Chateauneuf–Kreher plus Ableitung) ist das bekannt bzw. elementar. q = 6 ist schwach.
+- **(5) q = 49:** Sanchez behandelt PG(3, 7) nicht. Bamberg–Kealley (Juli 2026) klassifizieren Pseudo-Ovale auf Q⁻(5, q). Uneingeschränkte Pseudo-Ovale in PG(5, 7) bleiben offen (Hirschfeld–Thas OP 3). GDR hat unsere Aussage teils als Existenzbehauptung missverstanden; unser Ziel ist der Ausschluss.
+- **Einordnung (Claude):** Für eine Einreichung tragen am stärksten die CA-Überschussschranken (3) und (4). Das Feld ist im Dezember 2026 aber sichtbar aktiv (KI-gestützte Palomar-Einträge zu Nachbarregimen).
