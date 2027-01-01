@@ -1,0 +1,18 @@
+matching_masks=511
+  face_checks=57 allheavy=79 degree2_ports=48/48 min_usable=4
+q=16 Eextended=0 words=432 star=256 Gports=16 marks=8 distinct_w=8 hGhigh=144 high=216 hmax=3 n_hge2=3978
+  face_checks=71 allheavy=99 degree2_ports=60/60 min_usable=6
+q=20 Eextended=0 words=680 star=400 Gports=20 marks=10 distinct_w=10 hGhigh=180 high=270 hmax=3 n_hge2=8032
+  face_checks=85 allheavy=119 degree2_ports=72/72 min_usable=8
+q=24 Eextended=0 words=984 star=576 Gports=24 marks=12 distinct_w=12 hGhigh=216 high=324 hmax=3 n_hge2=14270
+  face_checks=113 allheavy=159 degree2_ports=96/96 min_usable=11
+q=32 Eextended=0 words=1760 star=1024 Gports=32 marks=16 distinct_w=16 hGhigh=288 high=432 hmax=3 n_hge2=34706
+  face_checks=265 allheavy=503 degree2_ports=256/256 min_usable=4
+q=16 Eextended=1 words=2160 star=256 Gports=16 marks=8 distinct_w=8 hGhigh=144 high=3640 hmax=6 n_hge2=29674
+  face_checks=411 allheavy=789 degree2_ports=400/400 min_usable=6
+q=20 Eextended=1 words=4180 star=400 Gports=20 marks=10 distinct_w=10 hGhigh=180 high=6401 hmax=8 n_hge2=73266
+  face_checks=589 allheavy=1139 degree2_ports=576/576 min_usable=8
+q=24 Eextended=1 words=7176 star=576 Gports=24 marks=12 distinct_w=12 hGhigh=216 high=10395 hmax=10 n_hge2=153550
+multi q=16 words=388 Gports=16 rows=3 orientation_keys=2 marks=6 raw_weight=2/3 high=216 hmax=3 allheavy=51 core=0
+multi q=24 words=984 Gports=24 rows=3 orientation_keys=4 marks=12 raw_weight=4/3 high=324 hmax=3 allheavy=85 core=0
+multi q=32 words=1944 Gports=32 rows=4 orientation_keys=5 marks=20 raw_weight=5/4 high=432 hmax=3 allheavy=125 core=0
