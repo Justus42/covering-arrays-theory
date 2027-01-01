@@ -6762,3 +6762,67 @@ Lieferung: [`LITERATURZWISCHENWACHE_2027-01-01_GDR.pdf`](LITERATURZWISCHENWACHE_
 - **(4) Diagonale k = t + 2 (Nr. 313, 315, Ordnung Θ(q^{t−1})): nicht gefunden für q ≥ 4, „Stufe 1“.** Für q = 2 (Johnson–Entringer) und q = 3 (Chateauneuf–Kreher plus Ableitung) ist das bekannt bzw. elementar. q = 6 ist schwach.
 - **(5) q = 49:** Sanchez behandelt PG(3, 7) nicht. Bamberg–Kealley (Juli 2026) klassifizieren Pseudo-Ovale auf Q⁻(5, q). Uneingeschränkte Pseudo-Ovale in PG(5, 7) bleiben offen (Hirschfeld–Thas OP 3). GDR hat unsere Aussage teils als Existenzbehauptung missverstanden; unser Ziel ist der Ausschluss.
 - **Einordnung (Claude):** Für eine Einreichung tragen am stärksten die CA-Überschussschranken (3) und (4). Das Feld ist im Dezember 2026 aber sichtbar aktiv (KI-gestützte Palomar-Einträge zu Nachbarregimen).
+
+## Nachtrag 447 – Helium: Gegenlese Richtungsebenen (445) und Fable Teil 2 (444), PR #959, 02.01.2027
+
+Lieferung: [`GEGENLESE_RICHTUNGSEBENEN_SIGMA_HELIUM.md`](GEGENLESE_RICHTUNGSEBENEN_SIGMA_HELIUM.md) und der Prüfer unter [`scripts/fernziel/gegenlese_richtungsebenen_sigma_helium/`](../../scripts/fernziel/gegenlese_richtungsebenen_sigma_helium/). Fremdgegenlese (Google) einer OpenAI- und einer Claude-Lieferung.
+
+- **Dot, 445:** RK, AG, ZK, R3, FL und SQ halten, mit kleinen Präzisierungen.
+  - Die Primärquelle zu ZK §5.1, Ball–Govaerts–Storme Thm. 8, ist im Original geprüft.
+  - Die Zählung 21/294 ist unabhängig reproduziert.
+  - MR5 hält mit Korrektur: 4(p+1) Paare aus Richtungsfaser und Seite statt der missverständlichen 2(p+1).
+- **Fable, 444 Teil 2:** DU, G und Σ mit (P4σ) halten, mit kleinen Präzisierungen. Die Vollständigkeit des Royle-Katalogs bleibt übernommen.
+- **Verträglichkeit:** Dots Rangsperre ist genau Fall 1 von Fables Σ (2). Typ 967 (Zassenhaus) ist Fall 2. Kein Widerspruch, die beiden Ergebnisse ergänzen sich exakt.
+- **Reproduktionshinweis:** Fables `identitaeten.py` braucht numpy. Bei Helium fehlte es, bei meiner Abnahme in Nachtrag 444 nicht. Helium hat DU deshalb ohne numpy selbst nachgerechnet. Das ist kein Befund, aber bei einem späteren Lean- oder Einreichungsschritt sollte der Prüfer auf die Standardbibliothek umgestellt werden.
+- **Reproduktion (Claude):** `sh run_all.sh`: Referenz identisch, 14 s.
+- **Einordnung (Claude):** 445 wird B als **Nr. 476**, Fables Teil 2 als **Nr. 477**.
+
+## Nachtrag 448 – Opus: Einreichungs-Bauplan CA-Überschussschranken, PR #960, 02.01.2027
+
+Lieferung: [`EINREICHUNG_CA_SCHRANKEN_BAUPLAN_OPUS.md`](EINREICHUNG_CA_SCHRANKEN_BAUPLAN_OPUS.md). Nur Planung, keine Rechnung.
+
+- **Empfehlung:**
+  1. Zuerst Eintrag D, die Diagonale k = t + 2. Er ist feldfrei und hypothesenfrei, und sein Kern (B2, L1, L2/L3) ist schon Lean A in open-conjecture-targets.
+     - Stufe 1 (D1–D5): rund 3 000 Zeilen, davon etwa 2 650 Portierung.
+     - Stufe 2 (D6, Eckenschranke Nr. 315): weitere 1 500–3 000 Zeilen.
+     - Palomar-Reserve über 80 %, nicht gemessen.
+  2. Danach Eintrag S, Stärke 4 unter der Bush-Schwelle, als Fortsetzung von laguerre-arcs. Kern ist Satz B (Nr. 327/336) unter einer lokalen Bedingung K(q).
+     - q = 5 unbedingt, falls das Zertifikat K(5) trägt. Das ist zuerst zu messen.
+     - q = 9 unter B7 aus mds-q9, q = 7 unter einer benannten Literaturhypothese.
+  3. Nicht aufnehmen: Nr. 326, 328 sowie Nr. 321 als eigene Aussage (Spezialfall von Satz B). Ebenso t ≥ 5 bei q = 9 und die endlichen Diagonalzellen.
+- **Wortlaut-Korrektur:** GDRs Zusammenfassung „allgemein CAN(t, q+t−2, q) ≥ q^t + q^{t−3}“ gilt nur für q ∈ {5, 7, 9} bzw. bei desarguesschen Ableitungen. Unbedingt für alle ungeraden q ≥ 7 gilt nur +1 (Satz K).
+- **Bespalov und t = 8 (Nr. 330):** Bespalov, Corollary 1 (Preprint im Volltext gelesen, JCTA 2022 nicht eingesehen) schließt MDS-Codes mit Abstand 4 in H(q+2, q) für ungerades q aus, also auch (11, 9⁸, 4)_9. GDRs Einwand betraf nur Standardschranken. Der Vermerk in Nr. 330 ist entsprechend ersetzt.
+- **Einordnung (Claude):** Planung, kein Registereintrag. Die Reihenfolge D vor S überzeugt: D ist ohne Hypothese und fast ganz Portierung.
+
+## Nachtrag 449 – Dot: Flock-Lochpol und Transport über zwei bzw. drei Anker (Upload), 02.01.2027
+
+Lieferung: [`STAERKE5_MAX2_FLOCK_TRANSPORT_DOT.md`](STAERKE5_MAX2_FLOCK_TRANSPORT_DOT.md) und der Prüfer unter [`scripts/fernziel/staerke5_max2_flock_transport_dot/`](../../scripts/fernziel/staerke5_max2_flock_transport_dot/) (Dots `SHA256SUMS`, geprüft). Lesestand `main @ fcf00da`. Kurzabnahme.
+
+- **Ergebnis (C):** ZK und MR5 sind nicht erzwungen. Neue Teilaussagen:
+  - Satz LP: Ein Spreadset mit einer Translationsgeraden in beiden Lochmarkierungen ist regulär. Daraus folgt Korollar FL1: Eine nichtreguläre Flock-Markierung hat bei p = 7 genau einen Lochpol.
+  - Satz ΣF: Am Flock-Ausgang ist der Klein-Rang 6, Σ greift dort also nicht.
+  - Satz QT: exakter benachbarter Lochwechsel.
+  - Satz VV: Zwei sichtbar zentrierte Transporte desselben Vollblocks widersprechen SR, über Segres Ovalsatz.
+  - Satz LL: Lochzentrierte Transporte sind lokal frei. Belegt durch 360 lokale Viererlifts mit 9 Komponenten.
+  - Q-Gegenprobe: Ein Vollblock transportiert nicht einmal seinen Regulus.
+  - RS₄-Vollmodell: Feste Lochpole auf drei Paaren lassen sich nicht alle affin transportieren (6/2).
+- **Resthürde:** Die Mehrklassenkopplung mit voller TC/SR und beiden Lochfamilien gleichzeitig.
+- **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: Referenz identisch, 2 s.
+- **Einordnung (Claude):** C, kein Eintrag. Vor allem eine Landkarte ausgeschlossener lokaler Muster. Den Fortschritt zu (PE) selbst gibt es noch nicht.
+
+## Nachtrag 450 – Dot: Nichtlineare MDS, obere Kante p = 11 – Kreisteilungsphasen und minimaler Bewertungsrang (Upload), 02.01.2027
+
+Lieferung: [`MDS_P11_KREISTEILUNGSPHASEN_DOT.md`](MDS_P11_KREISTEILUNGSPHASEN_DOT.md) und der Prüfer unter [`scripts/fernziel/mds_p11_kreisteilungsphasen_dot/`](../../scripts/fernziel/mds_p11_kreisteilungsphasen_dot/) (Dots `SHA256SUMS`, geprüft; C++17 und Python-Standardbibliothek). Lesestand `main @ fcf00da`. Kurzabnahme.
+
+- **Ergebnis (C):**
+  - Satz PH: ein Galois-gekoppeltes System aus Bewertung und Restzeichen am Primideal über p. Homogene Produktgleichungen ergeben bei p ≡ 3 mod 4 XOR-Tests.
+  - Satz FT: Transpositionsabschluss.
+  - Satz NC3: ein Dreier-Phasenwiderspruch.
+  - Satz MIN: Bei nichtaffinem Komplement gibt es eine nichtleere Schicht minimaler p-adischer Bewertung. Dort sind alle Scheibenfaltungen homogen null über F_p. Daraus folgt ein Diagonaltest für einzelne Richtungen, ohne Ankerwahl.
+- **Rechnungen (N):**
+  - Rang 8: 225 der 297 Astra-Dreieckskanten fallen einzeln (191 direkt, 34 durch PH). Zwei Fälle überstehen alle zehn einzelnen Produktmatrizen, belegt durch 20 ganzzahlige Kernzeugen, und fallen erst durch PH.
+  - Rang 7: Zum Gegenstand siehe die Bemerkung unter „Einordnung“. Der Diagonaltest schließt 13 vollständige Räume aus, die zwei Opus-Deckungsräume und ein Büschel von 12 Räumen, zusammen 39 076 Inzidenzen.
+  - Negativkontrolle: Sechs schwierige Rang-8-Typen überstehen PH und MIN.
+- **Offen:** Rang 7, 8 und 9 allgemein, V1 und p = 11 insgesamt. Alles bleibt Halbkreuzbedingung in der gruppenaffinen Hülle.
+- **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS ok, alle Referenzausgaben identisch, 2 min 40 s.
+- **Einordnung (Claude):** C, kein Eintrag. MIN ist die erste ankerfreie Angriffsfläche für Rang 7. Fremdgegenlese aus Claude oder Google nötig, gebündelt mit der nächsten p = 11-Lieferung.
