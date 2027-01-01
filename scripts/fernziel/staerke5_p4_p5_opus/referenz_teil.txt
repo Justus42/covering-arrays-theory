@@ -1,0 +1,139 @@
+p = 3: Tripelformel 3917 Proben, Abweichungen 0; E2/E3-Formeln 10000 Proben, Abweichungen 0
+p = 5: Tripelformel 9054 Proben, Abweichungen 0; E2/E3-Formeln 10000 Proben, Abweichungen 0
+p = 3: Kandidatenmatrizen 27; mit den 5 Ankern vertraegliche Graphen (I,A,B,C): 2910
+  vertraegliche Paare (exakt): 11700
+  RS-Normalformen: 30240 * 48 / 11520 = 126.00
+  (q-4) = 5 Graphen je Normalform
+p = 5: Kandidatenmatrizen 365; mit den 5 Ankern vertraegliche Graphen (I,A,B,C): 20523480
+  Paardichte (Stichprobe 2000000 Paare, fester Startwert): 0.04983 -> ca. 1.049e+13 vertraegliche Paare
+  RS-Normalformen: 7893600 * 480 / 748800 = 5060.00
+  (q-4) = 21 Graphen je Normalform
+== p = 3, q = 9 ==
+Kandidaten (M, M-I invertierbar): 27
+Spreizmengen mit 0, I (oo implizit): 12
+Spreizungstypen von PG(3,3): 2
+  Typ  0: |Aut in PGL(4,3)| = 5760, normierte Mengen = 3 (Massenformel 720*24/|Aut| = 3) desarguessch
+  Typ  1: |Aut in PGL(4,3)| = 1920, normierte Mengen = 9 (Massenformel 720*24/|Aut| = 9) 
+Summe normierte Mengen = 12 (aufgezaehlt 12)
+Typ  0: Bahnlaengen auf den 10 Geraden: 10
+Typ  0: 1 Bahnen auf Paaren fehlender Geraden
+  Typ  0 Paar ( 0, 1): Knoten 35, groesster Teillift 5/5 Graphen (2 Mal), Lifts 2 (alle Proj. desarg.: 2, gemischt: 0, keine desarg.: 0)
+Typ  1: Bahnlaengen auf den 10 Geraden: 10
+Typ  1: 2 Bahnen auf Paaren fehlender Geraden
+  Typ  1 Paar ( 0, 1): Knoten 15, groesster Teillift 1/5 Graphen (14 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0, 2): Knoten 15, groesster Teillift 1/5 Graphen (14 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Paarklassen gerechnet: 3, Knoten gesamt: 65, Lifts gesamt: 2
+Groesster Teillift ueber nichtdesarguesschen Paarklassen: 1 von 5 Graphen (Teilbogen aus 5 Komponenten)
+Lifts mit allen Projektionen desarguessch: 2; gemischt: 0; ohne desarguessche Projektion: 0
+== p = 5, q = 25 ==
+Kandidaten (M, M-I invertierbar): 365
+Spreizmengen mit 0, I (oo implizit): 451480
+Spreizungstypen von PG(3,5): 21
+  Typ  0: |Aut in PGL(4,5)| = 48, normierte Mengen = 39000 (Massenformel 15600*120/|Aut| = 39000) 
+  Typ  1: |Aut in PGL(4,5)| = 144, normierte Mengen = 13000 (Massenformel 15600*120/|Aut| = 13000) 
+  Typ  2: |Aut in PGL(4,5)| = 72, normierte Mengen = 26000 (Massenformel 15600*120/|Aut| = 26000) 
+  Typ  3: |Aut in PGL(4,5)| = 1152, normierte Mengen = 1625 (Massenformel 15600*120/|Aut| = 1625) 
+  Typ  4: |Aut in PGL(4,5)| = 1440, normierte Mengen = 1300 (Massenformel 15600*120/|Aut| = 1300) 
+  Typ  5: |Aut in PGL(4,5)| = 576, normierte Mengen = 3250 (Massenformel 15600*120/|Aut| = 3250) 
+  Typ  6: |Aut in PGL(4,5)| = 144, normierte Mengen = 13000 (Massenformel 15600*120/|Aut| = 13000) 
+  Typ  7: |Aut in PGL(4,5)| = 600, normierte Mengen = 3120 (Massenformel 15600*120/|Aut| = 3120) 
+  Typ  8: |Aut in PGL(4,5)| = 24, normierte Mengen = 78000 (Massenformel 15600*120/|Aut| = 78000) 
+  Typ  9: |Aut in PGL(4,5)| = 288, normierte Mengen = 6500 (Massenformel 15600*120/|Aut| = 6500) 
+  Typ 10: |Aut in PGL(4,5)| = 120, normierte Mengen = 15600 (Massenformel 15600*120/|Aut| = 15600) 
+  Typ 11: |Aut in PGL(4,5)| = 288, normierte Mengen = 6500 (Massenformel 15600*120/|Aut| = 6500) 
+  Typ 12: |Aut in PGL(4,5)| = 187200, normierte Mengen = 10 (Massenformel 15600*120/|Aut| = 10) desarguessch
+  Typ 13: |Aut in PGL(4,5)| = 32, normierte Mengen = 58500 (Massenformel 15600*120/|Aut| = 58500) 
+  Typ 14: |Aut in PGL(4,5)| = 52, normierte Mengen = 36000 (Massenformel 15600*120/|Aut| = 36000) 
+  Typ 15: |Aut in PGL(4,5)| = 52, normierte Mengen = 36000 (Massenformel 15600*120/|Aut| = 36000) 
+  Typ 16: |Aut in PGL(4,5)| = 36, normierte Mengen = 52000 (Massenformel 15600*120/|Aut| = 52000) 
+  Typ 17: |Aut in PGL(4,5)| = 48, normierte Mengen = 39000 (Massenformel 15600*120/|Aut| = 39000) 
+  Typ 18: |Aut in PGL(4,5)| = 96, normierte Mengen = 19500 (Massenformel 15600*120/|Aut| = 19500) 
+  Typ 19: |Aut in PGL(4,5)| = 720, normierte Mengen = 2600 (Massenformel 15600*120/|Aut| = 2600) 
+  Typ 20: |Aut in PGL(4,5)| = 1920, normierte Mengen = 975 (Massenformel 15600*120/|Aut| = 975) 
+Summe normierte Mengen = 451480 (aufgezaehlt 451480)
+Typ  0: Bahnlaengen auf den 26 Geraden: 24 1 1
+Typ  0: 12 Bahnen auf Paaren fehlender Geraden
+  Typ  0 Paar ( 0, 1): Knoten 778246, groesster Teillift 4/21 Graphen (308 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 12 Paarbahnen)
+Typ  1: Bahnlaengen auf den 26 Geraden: 8 6 12
+Typ  1: 12 Bahnen auf Paaren fehlender Geraden
+  Typ  1 Paar ( 0, 1): Knoten 776545, groesster Teillift 4/21 Graphen (317 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 12 Paarbahnen)
+Typ  2: Bahnlaengen auf den 26 Geraden: 18 6 2
+Typ  2: 15 Bahnen auf Paaren fehlender Geraden
+  Typ  2 Paar ( 0, 1): Knoten 775732, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 15 Paarbahnen)
+Typ  3: Bahnlaengen auf den 26 Geraden: 24 2
+Typ  3: 6 Bahnen auf Paaren fehlender Geraden
+  Typ  3 Paar ( 0, 1): Knoten 781574, groesster Teillift 4/21 Graphen (422 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 6 Paarbahnen)
+Typ  4: Bahnlaengen auf den 26 Geraden: 20 6
+Typ  4: 8 Bahnen auf Paaren fehlender Geraden
+  Typ  4 Paar ( 0, 1): Knoten 776754, groesster Teillift 4/21 Graphen (928 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 8 Paarbahnen)
+Typ  5: Bahnlaengen auf den 26 Geraden: 24 2
+Typ  5: 8 Bahnen auf Paaren fehlender Geraden
+  Typ  5 Paar ( 0, 1): Knoten 776465, groesster Teillift 4/21 Graphen (332 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 8 Paarbahnen)
+Typ  6: Bahnlaengen auf den 26 Geraden: 6 8 12
+Typ  6: 15 Bahnen auf Paaren fehlender Geraden
+  Typ  6 Paar ( 0, 1): Knoten 777632, groesster Teillift 4/21 Graphen (311 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 15 Paarbahnen)
+Typ  7: Bahnlaengen auf den 26 Geraden: 25 1
+Typ  7: 6 Bahnen auf Paaren fehlender Geraden
+  Typ  7 Paar ( 0, 1): Knoten 776539, groesster Teillift 4/21 Graphen (310 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 6 Paarbahnen)
+Typ  8: Bahnlaengen auf den 26 Geraden: 6 12 4 4
+Typ  8: 26 Bahnen auf Paaren fehlender Geraden
+  Typ  8 Paar ( 0, 1): Knoten 776772, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 26 Paarbahnen)
+Typ  9: Bahnlaengen auf den 26 Geraden: 18 8
+Typ  9: 9 Bahnen auf Paaren fehlender Geraden
+  Typ  9 Paar ( 0, 1): Knoten 777113, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 9 Paarbahnen)
+Typ 10: Bahnlaengen auf den 26 Geraden: 6 20
+Typ 10: 8 Bahnen auf Paaren fehlender Geraden
+  Typ 10 Paar ( 0, 1): Knoten 776536, groesster Teillift 4/21 Graphen (257 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 8 Paarbahnen)
+Typ 11: Bahnlaengen auf den 26 Geraden: 24 2
+Typ 11: 11 Bahnen auf Paaren fehlender Geraden
+  Typ 11 Paar ( 0, 1): Knoten 775958, groesster Teillift 4/21 Graphen (368 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 11 Paarbahnen)
+Typ 12: Bahnlaengen auf den 26 Geraden: 26
+Typ 12: 1 Bahnen auf Paaren fehlender Geraden
+  Typ 12 Paar ( 0, 1): Knoten 3116924, groesster Teillift 21/21 Graphen (2 Mal), Lifts 2 (alle Proj. desarg.: 2, gemischt: 0, keine desarg.: 0)
+Typ 13: Bahnlaengen auf den 26 Geraden: 16 8 2
+Typ 13: 21 Bahnen auf Paaren fehlender Geraden
+  Typ 13 Paar ( 0, 1): Knoten 776241, groesster Teillift 4/21 Graphen (294 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 21 Paarbahnen)
+Typ 14: Bahnlaengen auf den 26 Geraden: 26
+Typ 14: 10 Bahnen auf Paaren fehlender Geraden
+  Typ 14 Paar ( 0, 1): Knoten 776303, groesster Teillift 4/21 Graphen (284 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 10 Paarbahnen)
+Typ 15: Bahnlaengen auf den 26 Geraden: 26
+Typ 15: 10 Bahnen auf Paaren fehlender Geraden
+  Typ 15 Paar ( 0, 1): Knoten 776560, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 10 Paarbahnen)
+Typ 16: Bahnlaengen auf den 26 Geraden: 18 2 6
+Typ 16: 18 Bahnen auf Paaren fehlender Geraden
+  Typ 16 Paar ( 0, 1): Knoten 775793, groesster Teillift 4/21 Graphen (309 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 18 Paarbahnen)
+Typ 17: Bahnlaengen auf den 26 Geraden: 12 2 12
+Typ 17: 16 Bahnen auf Paaren fehlender Geraden
+  Typ 17 Paar ( 0, 1): Knoten 776868, groesster Teillift 4/21 Graphen (265 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 16 Paarbahnen)
+Typ 18: Bahnlaengen auf den 26 Geraden: 16 6 4
+Typ 18: 15 Bahnen auf Paaren fehlender Geraden
+  Typ 18 Paar ( 0, 1): Knoten 776929, groesster Teillift 4/21 Graphen (251 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 15 Paarbahnen)
+Typ 19: Bahnlaengen auf den 26 Geraden: 20 6
+Typ 19: 5 Bahnen auf Paaren fehlender Geraden
+  Typ 19 Paar ( 0, 1): Knoten 777207, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 5 Paarbahnen)
+Typ 20: Bahnlaengen auf den 26 Geraden: 10 16
+Typ 20: 5 Bahnen auf Paaren fehlender Geraden
+  Typ 20 Paar ( 0, 1): Knoten 782933, groesster Teillift 4/21 Graphen (335 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  (Teilpruefung: 1 von 5 Paarbahnen)
+Paarklassen gerechnet: 21, Knoten gesamt: 18661624, Lifts gesamt: 2
+Groesster Teillift ueber nichtdesarguesschen Paarklassen: 4 von 21 Graphen (Teilbogen aus 8 Komponenten)
+Lifts mit allen Projektionen desarguessch: 2; gemischt: 0; ohne desarguessche Projektion: 0
