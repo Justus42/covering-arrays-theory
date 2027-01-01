@@ -1,0 +1,20 @@
+p=3 anchors fixed: |good_m|=27, candidates=2910
+compatible pairs: 11700
+5-cliques (pairwise compatible): 162
+normal forms (full strength 4): 126
+regular two-quotients distribution (count -> #normal_forms): {45: 126}
+affine RS_4 over F_9: max zero blocks of x^4*lam + D for all 8 lam in F_9*: {4}
+p=5 q=25: |subfields(M_2(5))|=10, t_examples=(0,1,10), Sum_J C(b_J,4)=126500
+  K-linear Fastebene (53130 5-frames): t=1: 52500, t=10: 630, Sum_J C(b_J,5)=58800
+  cap b_J<=15: Sum_J C(b_J,5)<=278300.0, ratio=4.73
+p=7 q=49: |subfields(M_2(7))|=21, t_examples=(0,1,21), Sum_J C(b_J,4)=4449396
+  K-linear Fastebene (1906884 5-frames): t=1: 1889244, t=21: 17640, Sum_J C(b_J,5)=2259684
+  cap b_J<=25: Sum_J C(b_J,5)<=18687463.2, ratio=8.27
+GK q=16 r=4: |S|=304, heavy_pts=5380, sum_W=624, sum_Z=78, max_W=4, max_Z=4
+GK q=16 r=4: (W,Z,T)-hist=[((0, 0, 1), 120), ((1, 0, 0), 516), ((1, 1, 0), 30), ((2, 0, 1), 6), ((3, 1, 1), 9), ((3, 3, 0), 9), ((4, 4, 0), 3)]
+GK q=16 r=4: Z=78, both_proj_miss=78, in_A=78, corners=27, real_dh=51, dv_ok=51, distinct_imgs=51
+GK q=16 r=4: y'_s pairwise distinct per y = True; (y',i) determines z globally = True
+GK q=64 r=8: |S|=4544, heavy_pts=190376, sum_W=5568, sum_Z=522, max_W=4, max_Z=4
+GK q=64 r=8: (W,Z,T)-hist=[((0, 0, 1), 552), ((1, 0, 0), 5016), ((1, 1, 0), 378), ((2, 0, 1), 6), ((3, 1, 1), 9), ((3, 3, 0), 25), ((4, 4, 0), 15)]
+GK q=64 r=8: Z=522, both_proj_miss=522, in_A=522, corners=75, real_dh=447, dv_ok=447, distinct_imgs=447
+GK q=64 r=8: y'_s pairwise distinct per y = True; (y',i) determines z globally = True

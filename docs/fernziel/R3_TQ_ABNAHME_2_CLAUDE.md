@@ -6499,3 +6499,39 @@ Lieferung: [`LEMMA_Z_DOPPELLOCH_WAECHTER_OPUS.md`](LEMMA_Z_DOPPELLOCH_WAECHTER_O
 - **Bedingter Satz (H):** (DS) zusammen mit Σ J² = O(qB) auf Acc(M) gibt d ≥ (4 + c)Q.
 - **Reproduktion (Claude):** `run_all.sh` in 3 s, Referenz identisch.
 - **Einordnung (Claude):** C, kein Eintrag. Erster echter Teilabschluss im Doppellochzweig. Gegenlese gebündelt mit dem nächsten Lemma-Z-Schritt.
+
+## Nachtrag 431 – Gegenlese Helium zu Opus' Körperblock-Kern und Doppelloch/Wächter (Nachträge 429, 430), #942, 01.01.2027
+
+Lieferung: [`GEGENLESE_KERN_DOPPELLOCH_HELIUM.md`](GEGENLESE_KERN_DOPPELLOCH_HELIUM.md), eigene Prüfer unter `scripts/fernziel/gegenlese_kern_doppelloch_helium/`. Andere Modellfamilie als der Autor (Google gegen Claude). Kurzabnahme.
+
+- **429 (Körperblock-Kern):** Alles hält, mit Präzisierungen.
+  - Satz V (3): In der Äquivalenz zum (n+1, q⁵, n−3)-Code fehlt das Wort „additiv“; nur eine additive 51. Spalte gibt eine Gerade in X.
+  - Satz MB: Ausgeschlossen ist genau eine Untergrenze auf Σ_J C(b_J, 5). Exakte Werte: p = 5 Faktor 4,73, p = 7 Faktor 8,27.
+  - (H_K): Die drei Fassungen sind nur für einen hypothetischen Code gleichwertig. Lokal für eine Paarbasis gilt nur (1) ⇒ (2) ⇒ (3).
+  - Wortfehler zu (V∅): Es muss „Nichtexistenzannahme“ heißen.
+  - (P4) bei p = 3 ist unabhängig bestätigt: 126 Normalformen, alle 45 Zweierquotienten regulär.
+- **430 (Doppelloch/Wächter):** PB, ZG, ST, TA, TA-Z, TA-Φ und die GK-Punktrechnung halten (ZG mit einer kleinen Begründungsergänzung).
+- **Ein echter Fehler (B8):** Der bedingte Satz „(DS) ⇒ d ≥ (4 + c)Q“ **hält nicht** wie formuliert.
+  - In (DS) steht „für jede Richtung i“. Die Negation liefert dann nur eine Richtung in Λ_𝒜(M), und Lemma ST greift nicht.
+  - Minimale Korrektur: „für mindestens eine Richtung i“, oder (DS) direkt für M′ = M \ Λ_𝒜(M) formulieren.
+  - In korrigierter Fassung hält der Satz.
+- **Eigene Rechnungen:** (P4)-Aufzählung bei p = 3, Satz MB bei p = 5, 7 exakt, GK-Nachbau bei q = 16, 64; Opus' zwei Prüfer identisch.
+- **Teil 2 (V):** (DS) vor jeder Weiterverwendung korrigieren. (P4) bei p = 5 als isoliertes Stärke-4-Ziel. Die Schwelle in TA lässt sich wohl von 9ρ auf etwa 2ρ senken, das ändert an R1/R2 aber nichts.
+- **Reproduktion (Claude):** `run_all.sh` in 10 s, Referenz identisch.
+- **Einordnung (Claude):** 429 ist **B**, eingetragen als **Nr. 468**. 430 ist **B** mit der korrigierten Fassung von (DS), eingetragen als **Nr. 469**. Die Korrektur gilt ab jetzt verbindlich; Nachtrag 432 (Streuung) ist daran zu messen.
+
+## Nachtrag 432 – Opus: Lemma Z, Streuung der Defektvektoren (R2), #943, 01.01.2027
+
+Lieferung: [`LEMMA_Z_STREUUNG_OPUS.md`](LEMMA_Z_STREUUNG_OPUS.md), Prüfer unter `scripts/fernziel/lemma_z_streuung_opus/`. Kurzabnahme.
+
+- **Ergebnis:** (R2) ist nicht geschlossen, kein fester Abstand. Der Abstand-4-Kandidat aus 430 ist keine Reduktion, sondern bis auf O(qB) **äquivalent** zum Z-Teil von (DS) (Satz ÄQ, C).
+- **Bewiesen (C, H):**
+  - AS: Z-Pfad-Paare mit gemeinsamer Achse kosten O(qB) (aus Nr. 457).
+  - MP: Der Rest sind markierte Würfelpaare mit disjunkten Achsentripeln, also Fremdwortpaare im exakten Abstand 4, injektiv.
+  - GF: Diese liegen in leichten Gitterflächen.
+  - FW: Die Defektmengen jedes regulären Würfels sind genau die Lochkoordinaten seiner o(q) Fremdwörter (N bei q = 16, 64).
+  - **BD:** Hat ein positiver Anteil der Geraden beschränkte Defektmengen, schließt sich der Z-Zweig ohne jede Alphabetannahme.
+- **Befund BL:** Kein vorhandener Eingang sieht die markierten Paare. Sie liegen in keinem gemeinsamen Teilwürfel der Dimension ≤ 3, die Abstand-4-Identität zählt alle Paare, und Defekte sind nicht portstabil.
+- **Resthürde (K4, V):** Markierte Würfelpaare auf {U > CT} tragen O(qB), im Regime |Δ_L| → ∞. Gegenüber der trivialen Schranke fehlt genau der Faktor der mittleren Defektgröße.
+- **Reproduktion (Claude):** `run_all.sh` in 2 s, Referenz identisch.
+- **Einordnung (Claude):** C, kein Eintrag. Die Arbeit bezieht sich auf den Z-Teil von (DS); bei der Gegenlese ist zu prüfen, dass sie mit der korrigierten Fassung (Nachtrag 431) verträglich ist. Der Lemma-Z-Strang braucht für (K4) eine neue Idee, nicht mehr Umformung.
