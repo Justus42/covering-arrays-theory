@@ -1,0 +1,335 @@
+p = 3: Tripelformel 3917 Proben, Abweichungen 0; E2/E3-Formeln 10000 Proben, Abweichungen 0
+p = 5: Tripelformel 9054 Proben, Abweichungen 0; E2/E3-Formeln 10000 Proben, Abweichungen 0
+p = 3: Kandidatenmatrizen 27; mit den 5 Ankern vertraegliche Graphen (I,A,B,C): 2910
+  vertraegliche Paare (exakt): 11700
+  RS-Normalformen: 30240 * 48 / 11520 = 126.00
+  (q-4) = 5 Graphen je Normalform
+p = 5: Kandidatenmatrizen 365; mit den 5 Ankern vertraegliche Graphen (I,A,B,C): 20523480
+  Paardichte (Stichprobe 2000000 Paare, fester Startwert): 0.04983 -> ca. 1.049e+13 vertraegliche Paare
+  RS-Normalformen: 7893600 * 480 / 748800 = 5060.00
+  (q-4) = 21 Graphen je Normalform
+== p = 3, q = 9 ==
+Kandidaten (M, M-I invertierbar): 27
+Spreizmengen mit 0, I (oo implizit): 12
+Spreizungstypen von PG(3,3): 2
+  Typ  0: |Aut in PGL(4,3)| = 5760, normierte Mengen = 3 (Massenformel 720*24/|Aut| = 3) desarguessch
+  Typ  1: |Aut in PGL(4,3)| = 1920, normierte Mengen = 9 (Massenformel 720*24/|Aut| = 9) 
+Summe normierte Mengen = 12 (aufgezaehlt 12)
+Typ  0: Bahnlaengen auf den 10 Geraden: 10
+Typ  0: 1 Bahnen auf Paaren fehlender Geraden
+  Typ  0 Paar ( 0, 1): Knoten 35, groesster Teillift 5/5 Graphen (2 Mal), Lifts 2 (alle Proj. desarg.: 2, gemischt: 0, keine desarg.: 0)
+Typ  1: Bahnlaengen auf den 10 Geraden: 10
+Typ  1: 2 Bahnen auf Paaren fehlender Geraden
+  Typ  1 Paar ( 0, 1): Knoten 15, groesster Teillift 1/5 Graphen (14 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0, 2): Knoten 15, groesster Teillift 1/5 Graphen (14 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Paarklassen gerechnet: 3, Knoten gesamt: 65, Lifts gesamt: 2
+Groesster Teillift ueber nichtdesarguesschen Paarklassen: 1 von 5 Graphen (Teilbogen aus 5 Komponenten)
+Lifts mit allen Projektionen desarguessch: 2; gemischt: 0; ohne desarguessche Projektion: 0
+== p = 5, q = 25 ==
+Kandidaten (M, M-I invertierbar): 365
+Spreizmengen mit 0, I (oo implizit): 451480
+Spreizungstypen von PG(3,5): 21
+  Typ  0: |Aut in PGL(4,5)| = 48, normierte Mengen = 39000 (Massenformel 15600*120/|Aut| = 39000) 
+  Typ  1: |Aut in PGL(4,5)| = 144, normierte Mengen = 13000 (Massenformel 15600*120/|Aut| = 13000) 
+  Typ  2: |Aut in PGL(4,5)| = 72, normierte Mengen = 26000 (Massenformel 15600*120/|Aut| = 26000) 
+  Typ  3: |Aut in PGL(4,5)| = 1152, normierte Mengen = 1625 (Massenformel 15600*120/|Aut| = 1625) 
+  Typ  4: |Aut in PGL(4,5)| = 1440, normierte Mengen = 1300 (Massenformel 15600*120/|Aut| = 1300) 
+  Typ  5: |Aut in PGL(4,5)| = 576, normierte Mengen = 3250 (Massenformel 15600*120/|Aut| = 3250) 
+  Typ  6: |Aut in PGL(4,5)| = 144, normierte Mengen = 13000 (Massenformel 15600*120/|Aut| = 13000) 
+  Typ  7: |Aut in PGL(4,5)| = 600, normierte Mengen = 3120 (Massenformel 15600*120/|Aut| = 3120) 
+  Typ  8: |Aut in PGL(4,5)| = 24, normierte Mengen = 78000 (Massenformel 15600*120/|Aut| = 78000) 
+  Typ  9: |Aut in PGL(4,5)| = 288, normierte Mengen = 6500 (Massenformel 15600*120/|Aut| = 6500) 
+  Typ 10: |Aut in PGL(4,5)| = 120, normierte Mengen = 15600 (Massenformel 15600*120/|Aut| = 15600) 
+  Typ 11: |Aut in PGL(4,5)| = 288, normierte Mengen = 6500 (Massenformel 15600*120/|Aut| = 6500) 
+  Typ 12: |Aut in PGL(4,5)| = 187200, normierte Mengen = 10 (Massenformel 15600*120/|Aut| = 10) desarguessch
+  Typ 13: |Aut in PGL(4,5)| = 32, normierte Mengen = 58500 (Massenformel 15600*120/|Aut| = 58500) 
+  Typ 14: |Aut in PGL(4,5)| = 52, normierte Mengen = 36000 (Massenformel 15600*120/|Aut| = 36000) 
+  Typ 15: |Aut in PGL(4,5)| = 52, normierte Mengen = 36000 (Massenformel 15600*120/|Aut| = 36000) 
+  Typ 16: |Aut in PGL(4,5)| = 36, normierte Mengen = 52000 (Massenformel 15600*120/|Aut| = 52000) 
+  Typ 17: |Aut in PGL(4,5)| = 48, normierte Mengen = 39000 (Massenformel 15600*120/|Aut| = 39000) 
+  Typ 18: |Aut in PGL(4,5)| = 96, normierte Mengen = 19500 (Massenformel 15600*120/|Aut| = 19500) 
+  Typ 19: |Aut in PGL(4,5)| = 720, normierte Mengen = 2600 (Massenformel 15600*120/|Aut| = 2600) 
+  Typ 20: |Aut in PGL(4,5)| = 1920, normierte Mengen = 975 (Massenformel 15600*120/|Aut| = 975) 
+Summe normierte Mengen = 451480 (aufgezaehlt 451480)
+Typ  0: Bahnlaengen auf den 26 Geraden: 24 1 1
+Typ  0: 12 Bahnen auf Paaren fehlender Geraden
+  Typ  0 Paar ( 0, 1): Knoten 778246, groesster Teillift 4/21 Graphen (308 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 2): Knoten 777350, groesster Teillift 4/21 Graphen (290 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 3): Knoten 777312, groesster Teillift 4/21 Graphen (281 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 4): Knoten 781475, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 5): Knoten 782094, groesster Teillift 4/21 Graphen (280 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 6): Knoten 781088, groesster Teillift 4/21 Graphen (291 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 7): Knoten 781094, groesster Teillift 4/21 Graphen (309 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0, 9): Knoten 781865, groesster Teillift 4/21 Graphen (308 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0,10): Knoten 781508, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0,11): Knoten 780946, groesster Teillift 4/21 Graphen (269 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar ( 0,17): Knoten 781561, groesster Teillift 4/21 Graphen (292 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  0 Paar (10,17): Knoten 777836, groesster Teillift 4/21 Graphen (297 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  1: Bahnlaengen auf den 26 Geraden: 8 6 12
+Typ  1: 12 Bahnen auf Paaren fehlender Geraden
+  Typ  1 Paar ( 0, 1): Knoten 776545, groesster Teillift 4/21 Graphen (317 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0, 2): Knoten 777905, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0, 3): Knoten 777231, groesster Teillift 4/21 Graphen (294 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0, 4): Knoten 775710, groesster Teillift 4/21 Graphen (344 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0,15): Knoten 775937, groesster Teillift 4/21 Graphen (327 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 0,17): Knoten 776013, groesster Teillift 4/21 Graphen (326 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 2, 3): Knoten 776946, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 2, 7): Knoten 776816, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 2,23): Knoten 776727, groesster Teillift 4/21 Graphen (272 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 3, 4): Knoten 776548, groesster Teillift 4/21 Graphen (386 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 3, 9): Knoten 775916, groesster Teillift 4/21 Graphen (373 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  1 Paar ( 3,12): Knoten 776198, groesster Teillift 4/21 Graphen (387 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  2: Bahnlaengen auf den 26 Geraden: 18 6 2
+Typ  2: 15 Bahnen auf Paaren fehlender Geraden
+  Typ  2 Paar ( 0, 1): Knoten 775732, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 2): Knoten 776075, groesster Teillift 4/21 Graphen (266 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 3): Knoten 776092, groesster Teillift 4/21 Graphen (278 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 4): Knoten 777511, groesster Teillift 4/21 Graphen (249 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 5): Knoten 777487, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 6): Knoten 777829, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0, 7): Knoten 778116, groesster Teillift 4/21 Graphen (246 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0,10): Knoten 777981, groesster Teillift 4/21 Graphen (288 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0,13): Knoten 775294, groesster Teillift 4/21 Graphen (267 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 0,20): Knoten 777361, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 3, 7): Knoten 777241, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 3, 9): Knoten 777129, groesster Teillift 4/21 Graphen (273 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 3,12): Knoten 776847, groesster Teillift 4/21 Graphen (319 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar ( 3,20): Knoten 777072, groesster Teillift 4/21 Graphen (288 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  2 Paar (20,22): Knoten 777412, groesster Teillift 4/21 Graphen (294 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  3: Bahnlaengen auf den 26 Geraden: 24 2
+Typ  3: 6 Bahnen auf Paaren fehlender Geraden
+  Typ  3 Paar ( 0, 1): Knoten 781574, groesster Teillift 4/21 Graphen (422 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  3 Paar ( 0, 2): Knoten 777886, groesster Teillift 4/21 Graphen (362 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  3 Paar ( 0, 3): Knoten 776110, groesster Teillift 4/21 Graphen (370 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  3 Paar ( 0, 6): Knoten 775835, groesster Teillift 4/21 Graphen (295 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  3 Paar ( 0, 7): Knoten 776075, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  3 Paar ( 7,10): Knoten 774886, groesster Teillift 4/21 Graphen (340 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  4: Bahnlaengen auf den 26 Geraden: 20 6
+Typ  4: 8 Bahnen auf Paaren fehlender Geraden
+  Typ  4 Paar ( 0, 1): Knoten 776754, groesster Teillift 4/21 Graphen (928 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 0, 2): Knoten 783498, groesster Teillift 4/21 Graphen (3770 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 0, 4): Knoten 777322, groesster Teillift 4/21 Graphen (409 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 0, 6): Knoten 776928, groesster Teillift 4/21 Graphen (364 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 0,25): Knoten 777096, groesster Teillift 4/21 Graphen (391 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 2, 8): Knoten 780683, groesster Teillift 5/21 Graphen (7 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 2,12): Knoten 780910, groesster Teillift 5/21 Graphen (1 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  4 Paar ( 2,18): Knoten 780608, groesster Teillift 5/21 Graphen (1 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  5: Bahnlaengen auf den 26 Geraden: 24 2
+Typ  5: 8 Bahnen auf Paaren fehlender Geraden
+  Typ  5 Paar ( 0, 1): Knoten 776465, groesster Teillift 4/21 Graphen (332 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0, 2): Knoten 777012, groesster Teillift 4/21 Graphen (564 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0, 3): Knoten 776120, groesster Teillift 4/21 Graphen (335 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0, 6): Knoten 776529, groesster Teillift 4/21 Graphen (304 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0, 7): Knoten 776546, groesster Teillift 4/21 Graphen (291 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0,11): Knoten 776854, groesster Teillift 4/21 Graphen (336 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar ( 0,13): Knoten 777043, groesster Teillift 4/21 Graphen (308 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  5 Paar (13,19): Knoten 775820, groesster Teillift 4/21 Graphen (346 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  6: Bahnlaengen auf den 26 Geraden: 6 8 12
+Typ  6: 15 Bahnen auf Paaren fehlender Geraden
+  Typ  6 Paar ( 0, 1): Knoten 777632, groesster Teillift 4/21 Graphen (311 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0, 2): Knoten 777817, groesster Teillift 4/21 Graphen (296 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0, 3): Knoten 775592, groesster Teillift 4/21 Graphen (318 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0, 4): Knoten 777740, groesster Teillift 4/21 Graphen (324 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0, 5): Knoten 776698, groesster Teillift 4/21 Graphen (303 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0, 6): Knoten 776385, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 0,11): Knoten 776809, groesster Teillift 4/21 Graphen (313 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 2, 3): Knoten 775960, groesster Teillift 4/21 Graphen (345 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 2, 4): Knoten 779465, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 2, 5): Knoten 779365, groesster Teillift 4/21 Graphen (341 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 2, 8): Knoten 779231, groesster Teillift 4/21 Graphen (328 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 2,13): Knoten 779320, groesster Teillift 4/21 Graphen (353 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 3, 4): Knoten 775170, groesster Teillift 4/21 Graphen (318 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 3,12): Knoten 775565, groesster Teillift 4/21 Graphen (337 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  6 Paar ( 3,23): Knoten 775775, groesster Teillift 4/21 Graphen (324 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  7: Bahnlaengen auf den 26 Geraden: 25 1
+Typ  7: 6 Bahnen auf Paaren fehlender Geraden
+  Typ  7 Paar ( 0, 1): Knoten 776539, groesster Teillift 4/21 Graphen (310 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  7 Paar ( 0, 2): Knoten 776926, groesster Teillift 4/21 Graphen (291 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  7 Paar ( 0, 3): Knoten 777148, groesster Teillift 4/21 Graphen (353 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  7 Paar ( 0, 4): Knoten 776853, groesster Teillift 4/21 Graphen (286 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  7 Paar ( 0,11): Knoten 777180, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  7 Paar ( 0,16): Knoten 776956, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  8: Bahnlaengen auf den 26 Geraden: 6 12 4 4
+Typ  8: 26 Bahnen auf Paaren fehlender Geraden
+  Typ  8 Paar ( 0, 1): Knoten 776772, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 2): Knoten 777341, groesster Teillift 4/21 Graphen (288 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 3): Knoten 777049, groesster Teillift 4/21 Graphen (274 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 4): Knoten 776294, groesster Teillift 4/21 Graphen (260 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 5): Knoten 777099, groesster Teillift 4/21 Graphen (259 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 6): Knoten 776659, groesster Teillift 4/21 Graphen (280 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0, 7): Knoten 776644, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0,11): Knoten 776390, groesster Teillift 4/21 Graphen (270 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 0,15): Knoten 777620, groesster Teillift 4/21 Graphen (289 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 3): Knoten 773656, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 4): Knoten 773881, groesster Teillift 4/21 Graphen (335 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 5): Knoten 774210, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 7): Knoten 773578, groesster Teillift 4/21 Graphen (311 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 8): Knoten 774828, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2, 9): Knoten 774931, groesster Teillift 4/21 Graphen (311 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2,10): Knoten 774129, groesster Teillift 4/21 Graphen (319 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2,12): Knoten 774343, groesster Teillift 4/21 Graphen (305 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2,13): Knoten 774917, groesster Teillift 4/21 Graphen (302 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2,14): Knoten 773657, groesster Teillift 4/21 Graphen (314 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 2,18): Knoten 774643, groesster Teillift 4/21 Graphen (330 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 4, 5): Knoten 777496, groesster Teillift 4/21 Graphen (279 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 4, 8): Knoten 777907, groesster Teillift 4/21 Graphen (290 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 4, 9): Knoten 778025, groesster Teillift 4/21 Graphen (274 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 4,17): Knoten 777298, groesster Teillift 4/21 Graphen (268 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 5, 9): Knoten 777702, groesster Teillift 4/21 Graphen (263 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  8 Paar ( 5,15): Knoten 777708, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ  9: Bahnlaengen auf den 26 Geraden: 18 8
+Typ  9: 9 Bahnen auf Paaren fehlender Geraden
+  Typ  9 Paar ( 0, 1): Knoten 777113, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 0, 2): Knoten 776699, groesster Teillift 4/21 Graphen (338 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 0, 3): Knoten 777087, groesster Teillift 4/21 Graphen (325 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 0, 6): Knoten 774471, groesster Teillift 4/21 Graphen (299 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 0, 7): Knoten 774463, groesster Teillift 4/21 Graphen (310 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 0,11): Knoten 774342, groesster Teillift 4/21 Graphen (327 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 2, 5): Knoten 775806, groesster Teillift 4/21 Graphen (368 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 2,12): Knoten 776270, groesster Teillift 4/21 Graphen (375 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ  9 Paar ( 2,18): Knoten 776181, groesster Teillift 4/21 Graphen (370 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 10: Bahnlaengen auf den 26 Geraden: 6 20
+Typ 10: 8 Bahnen auf Paaren fehlender Geraden
+  Typ 10 Paar ( 0, 1): Knoten 776536, groesster Teillift 4/21 Graphen (257 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 0, 2): Knoten 775510, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 0,16): Knoten 775936, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 2, 3): Knoten 776403, groesster Teillift 4/21 Graphen (296 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 2, 4): Knoten 775661, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 2, 5): Knoten 775072, groesster Teillift 4/21 Graphen (307 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 2,10): Knoten 775717, groesster Teillift 4/21 Graphen (299 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 10 Paar ( 2,18): Knoten 775232, groesster Teillift 4/21 Graphen (262 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 11: Bahnlaengen auf den 26 Geraden: 24 2
+Typ 11: 11 Bahnen auf Paaren fehlender Geraden
+  Typ 11 Paar ( 0, 1): Knoten 775958, groesster Teillift 4/21 Graphen (368 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 2): Knoten 777077, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 3): Knoten 776514, groesster Teillift 4/21 Graphen (634 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 4): Knoten 776774, groesster Teillift 4/21 Graphen (293 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 6): Knoten 776721, groesster Teillift 4/21 Graphen (270 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 7): Knoten 777605, groesster Teillift 4/21 Graphen (292 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0, 8): Knoten 775365, groesster Teillift 4/21 Graphen (288 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0,10): Knoten 777188, groesster Teillift 4/21 Graphen (289 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0,16): Knoten 776600, groesster Teillift 4/21 Graphen (277 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 0,18): Knoten 777130, groesster Teillift 4/21 Graphen (290 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 11 Paar ( 7,10): Knoten 778527, groesster Teillift 4/21 Graphen (545 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 12: Bahnlaengen auf den 26 Geraden: 26
+Typ 12: 1 Bahnen auf Paaren fehlender Geraden
+  Typ 12 Paar ( 0, 1): Knoten 3116924, groesster Teillift 21/21 Graphen (2 Mal), Lifts 2 (alle Proj. desarg.: 2, gemischt: 0, keine desarg.: 0)
+Typ 13: Bahnlaengen auf den 26 Geraden: 16 8 2
+Typ 13: 21 Bahnen auf Paaren fehlender Geraden
+  Typ 13 Paar ( 0, 1): Knoten 776241, groesster Teillift 4/21 Graphen (294 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 2): Knoten 775332, groesster Teillift 4/21 Graphen (299 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 3): Knoten 777772, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 4): Knoten 776260, groesster Teillift 4/21 Graphen (278 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 5): Knoten 775587, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 6): Knoten 775989, groesster Teillift 4/21 Graphen (266 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 7): Knoten 776437, groesster Teillift 4/21 Graphen (272 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 8): Knoten 775459, groesster Teillift 4/21 Graphen (293 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0, 9): Knoten 775697, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,10): Knoten 776551, groesster Teillift 4/21 Graphen (295 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,11): Knoten 776101, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,16): Knoten 775510, groesster Teillift 4/21 Graphen (258 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,17): Knoten 776470, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,19): Knoten 775903, groesster Teillift 4/21 Graphen (261 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 0,22): Knoten 775398, groesster Teillift 4/21 Graphen (262 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 2, 5): Knoten 775133, groesster Teillift 4/21 Graphen (248 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 2, 7): Knoten 775540, groesster Teillift 4/21 Graphen (270 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 2,16): Knoten 775202, groesster Teillift 4/21 Graphen (269 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 2,18): Knoten 775739, groesster Teillift 4/21 Graphen (280 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar ( 2,22): Knoten 775926, groesster Teillift 4/21 Graphen (254 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 13 Paar (16,22): Knoten 775933, groesster Teillift 4/21 Graphen (295 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 14: Bahnlaengen auf den 26 Geraden: 26
+Typ 14: 10 Bahnen auf Paaren fehlender Geraden
+  Typ 14 Paar ( 0, 1): Knoten 776303, groesster Teillift 4/21 Graphen (284 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0, 2): Knoten 777369, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0, 4): Knoten 777734, groesster Teillift 4/21 Graphen (290 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0, 5): Knoten 777137, groesster Teillift 4/21 Graphen (293 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0, 7): Knoten 777180, groesster Teillift 4/21 Graphen (280 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0,10): Knoten 777224, groesster Teillift 4/21 Graphen (259 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0,11): Knoten 776652, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0,16): Knoten 777346, groesster Teillift 4/21 Graphen (268 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0,17): Knoten 776858, groesster Teillift 4/21 Graphen (300 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 14 Paar ( 0,23): Knoten 778056, groesster Teillift 4/21 Graphen (281 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 15: Bahnlaengen auf den 26 Geraden: 26
+Typ 15: 10 Bahnen auf Paaren fehlender Geraden
+  Typ 15 Paar ( 0, 1): Knoten 776560, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 2): Knoten 777950, groesster Teillift 4/21 Graphen (272 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 3): Knoten 776630, groesster Teillift 4/21 Graphen (293 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 5): Knoten 778221, groesster Teillift 4/21 Graphen (305 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 6): Knoten 776028, groesster Teillift 4/21 Graphen (294 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 7): Knoten 779016, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0, 8): Knoten 778235, groesster Teillift 4/21 Graphen (286 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0,11): Knoten 778329, groesster Teillift 4/21 Graphen (275 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0,13): Knoten 777880, groesster Teillift 4/21 Graphen (285 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 15 Paar ( 0,18): Knoten 778301, groesster Teillift 4/21 Graphen (271 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 16: Bahnlaengen auf den 26 Geraden: 18 2 6
+Typ 16: 18 Bahnen auf Paaren fehlender Geraden
+  Typ 16 Paar ( 0, 1): Knoten 775793, groesster Teillift 4/21 Graphen (309 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 2): Knoten 775503, groesster Teillift 4/21 Graphen (302 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 3): Knoten 779053, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 4): Knoten 777648, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 5): Knoten 777835, groesster Teillift 4/21 Graphen (307 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 7): Knoten 776607, groesster Teillift 4/21 Graphen (286 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 8): Knoten 776432, groesster Teillift 4/21 Graphen (297 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0, 9): Knoten 776541, groesster Teillift 4/21 Graphen (274 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0,12): Knoten 776670, groesster Teillift 4/21 Graphen (285 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0,14): Knoten 777308, groesster Teillift 4/21 Graphen (313 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0,15): Knoten 776769, groesster Teillift 4/21 Graphen (291 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0,18): Knoten 776767, groesster Teillift 4/21 Graphen (296 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 0,25): Knoten 776359, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 3, 5): Knoten 779765, groesster Teillift 4/21 Graphen (274 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 3, 9): Knoten 779111, groesster Teillift 4/21 Graphen (256 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 3,14): Knoten 779035, groesster Teillift 4/21 Graphen (271 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 5, 7): Knoten 779138, groesster Teillift 4/21 Graphen (288 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 16 Paar ( 5,14): Knoten 779136, groesster Teillift 4/21 Graphen (268 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 17: Bahnlaengen auf den 26 Geraden: 12 2 12
+Typ 17: 16 Bahnen auf Paaren fehlender Geraden
+  Typ 17 Paar ( 0, 1): Knoten 776868, groesster Teillift 4/21 Graphen (265 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 2): Knoten 777451, groesster Teillift 4/21 Graphen (302 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 3): Knoten 780155, groesster Teillift 4/21 Graphen (289 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 4): Knoten 776598, groesster Teillift 4/21 Graphen (285 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 5): Knoten 777006, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 6): Knoten 776957, groesster Teillift 4/21 Graphen (298 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 7): Knoten 776770, groesster Teillift 4/21 Graphen (273 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0, 8): Knoten 776843, groesster Teillift 4/21 Graphen (274 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 0,16): Knoten 776504, groesster Teillift 4/21 Graphen (281 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 1, 2): Knoten 777584, groesster Teillift 4/21 Graphen (285 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 1,11): Knoten 777701, groesster Teillift 4/21 Graphen (261 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 2, 4): Knoten 777158, groesster Teillift 4/21 Graphen (306 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 2, 5): Knoten 777363, groesster Teillift 4/21 Graphen (331 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 2,14): Knoten 777216, groesster Teillift 4/21 Graphen (326 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 2,15): Knoten 777186, groesster Teillift 4/21 Graphen (338 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 17 Paar ( 2,17): Knoten 777229, groesster Teillift 4/21 Graphen (323 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 18: Bahnlaengen auf den 26 Geraden: 16 6 4
+Typ 18: 15 Bahnen auf Paaren fehlender Geraden
+  Typ 18 Paar ( 0, 1): Knoten 776929, groesster Teillift 4/21 Graphen (251 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 2): Knoten 776253, groesster Teillift 4/21 Graphen (296 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 3): Knoten 778699, groesster Teillift 4/21 Graphen (311 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 4): Knoten 776380, groesster Teillift 4/21 Graphen (262 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 5): Knoten 775793, groesster Teillift 4/21 Graphen (284 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 6): Knoten 776607, groesster Teillift 4/21 Graphen (279 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0, 9): Knoten 776884, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0,12): Knoten 776285, groesster Teillift 4/21 Graphen (249 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0,14): Knoten 776675, groesster Teillift 4/21 Graphen (271 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 0,23): Knoten 776408, groesster Teillift 4/21 Graphen (282 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 1, 2): Knoten 782870, groesster Teillift 4/21 Graphen (291 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 1, 5): Knoten 776490, groesster Teillift 4/21 Graphen (286 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 1,11): Knoten 777716, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 5,12): Knoten 775988, groesster Teillift 4/21 Graphen (287 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 18 Paar ( 5,14): Knoten 775913, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 19: Bahnlaengen auf den 26 Geraden: 20 6
+Typ 19: 5 Bahnen auf Paaren fehlender Geraden
+  Typ 19 Paar ( 0, 1): Knoten 777207, groesster Teillift 4/21 Graphen (283 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 19 Paar ( 0, 2): Knoten 777673, groesster Teillift 4/21 Graphen (299 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 19 Paar ( 0, 6): Knoten 782348, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 19 Paar ( 0, 7): Knoten 775907, groesster Teillift 4/21 Graphen (252 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 19 Paar ( 1,11): Knoten 777585, groesster Teillift 4/21 Graphen (312 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Typ 20: Bahnlaengen auf den 26 Geraden: 10 16
+Typ 20: 5 Bahnen auf Paaren fehlender Geraden
+  Typ 20 Paar ( 0, 1): Knoten 782933, groesster Teillift 4/21 Graphen (335 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 20 Paar ( 0, 4): Knoten 783065, groesster Teillift 4/21 Graphen (323 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 20 Paar ( 0,12): Knoten 782890, groesster Teillift 4/21 Graphen (327 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 20 Paar ( 1, 2): Knoten 775070, groesster Teillift 4/21 Graphen (301 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+  Typ 20 Paar ( 1, 7): Knoten 776285, groesster Teillift 4/21 Graphen (344 Mal), Lifts 0 (alle Proj. desarg.: 0, gemischt: 0, keine desarg.: 0)
+Paarklassen gerechnet: 237, Knoten gesamt: 186512486, Lifts gesamt: 2
+Groesster Teillift ueber nichtdesarguesschen Paarklassen: 5 von 21 Graphen (Teilbogen aus 9 Komponenten)
+Lifts mit allen Projektionen desarguessch: 2; gemischt: 0; ohne desarguessche Projektion: 0
