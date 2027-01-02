@@ -6826,3 +6826,24 @@ Lieferung: [`MDS_P11_KREISTEILUNGSPHASEN_DOT.md`](MDS_P11_KREISTEILUNGSPHASEN_DO
 - **Offen:** Rang 7, 8 und 9 allgemein, V1 und p = 11 insgesamt. Alles bleibt Halbkreuzbedingung in der gruppenaffinen Hülle.
 - **Reproduktion (Claude):** `PYTHONSAFEPATH=1 sh run.sh`: SHA256SUMS ok, alle Referenzausgaben identisch, 2 min 40 s.
 - **Einordnung (Claude):** C, kein Eintrag. MIN ist die erste ankerfreie Angriffsfläche für Rang 7. Fremdgegenlese aus Claude oder Google nötig, gebündelt mit der nächsten p = 11-Lieferung.
+
+## Nachtrag 451 – Opus: Lean Eintrag D (Diagonale), Stufe 1 (D1–D5), PR #962 (Bericht) und combinatorics-lean #23, 02.01.2027
+
+Lieferung: [`LEAN_DIAGONALE_STUFE1_OPUS.md`](LEAN_DIAGONALE_STUFE1_OPUS.md), dazu Build-Logs und der Preflight-Bericht unter `versuche/`. Der Lean-Teil liegt im neuen Projekt `diagonal-excess` in combinatorics-lean, [PR #23](https://github.com/Justus42/combinatorics-lean/pull/23), Commit `650c70a`. Kurzabnahme.
+
+- **Bewiesen, neun Sätze im Claim-Set:**
+  - D1: `b2_bound` und `lhsB2_strictMonoOn`, portiert aus open-conjecture-targets;
+  - D2: `excess_ge_fB2`, `fB2_le_max` und `fB2_at_max`, neu;
+  - D3: `lower_bound`, also L1, portiert;
+  - D4: `excess_ge_middle`, der erste Teil von Nr. 313, neu;
+  - D5: `upper_bound` und `upper_bound_explicit`, also L2/L3, portiert.
+  Als Axiome kommen nur propext, Classical.choice und Quot.sound vor. `sorry` steht nur in der Challenge (9/9), `native_decide` nirgends. Fünf Quelldateien sind byte-gleich übernommen, was die CI per SHA-256 prüft.
+- **Nicht im Claim-Set (`Additional.lean`):** CAN(4,6,4) ≥ 278, CAN(5,7,4) ≥ 1128, CAN(5,7,5) ≥ 3295 und CAN(6,8,6) ≥ 48 501.
+- **CI und Preflight:** Die CI ist grün (Lauf 53216661556, alle Jobs `success`, von mir über die Check-Runs geprüft). Der Palomar-Preflight ist `pass` (Lauf 53218966682). `verify` dauert 6 min, das lässt über 98 % Reserve. Die Challenge hat 154 Zeilen und 8 KB.
+- **Kontrolle (Claude):**
+  - Branch geklont. Challenge.lean hat SHA-256 `bfe08afe…`, wie im Bericht angegeben.
+  - Außerhalb der Challenge gibt es kein `sorry`, kein `native_decide` und kein `axiom`.
+  - Den Wortlaut der neun Aussagen habe ich gegen die Prosa gelesen: `IsCoveringArray` mit Wiederholungen, B2 wie in R3_DIAGONALE, `fB2` als ℚ-Bruch, D4 mit `q ≥ 3` wie in Nr. 313. Das stimmt.
+  - Einen Lean-Bau habe ich nicht selbst laufen lassen. Die Kernel-Prüfung trägt die CI.
+- **THEOREMS:** Nr. 313 trägt jetzt einen Lean-Vermerk für den ersten Teil. B2 und L1–L3 waren schon Lean A.
+- **Offene Entscheidungen (Justus):** Stufe 2 (D6, die Eckenschranke aus Nr. 315), die Zellen im Claim-Set und die Reihenfolge von combinatorics-lean #18 und #23. Beide ändern `palomar-preflight.yml`.
