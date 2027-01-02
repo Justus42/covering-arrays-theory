@@ -1,0 +1,699 @@
+== Umgebung
+CPU: Intel(R) Xeon(R) Processor @ 2.10GHz, Threads 4, RAM 15 GiB
+lean: Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+con-ron: sha256 = Palomar tool_digests
+nanoda_bin: sha256 = Palomar tool_digests
+lean: sha256 = Palomar tool_digests
+leanchecker: sha256 = Palomar tool_digests
+leanexport: sha256 = Palomar tool_digests
+
+== Messung 1: Nat-Bitoperationen (m1_natbench.sh)
+NB.t64_1000 lean-kernel: 32.7ms
+NB.t64_10000 lean-kernel: 408ms
+NB.t64_100000 lean-kernel: 5.71s
+NB.t13000_1000 lean-kernel: 29.7ms
+NB.t13000_10000 lean-kernel: 458ms
+NB.t13000_100000 lean-kernel: 5.98s
+NB.t80000_1000 lean-kernel: 41.8ms
+NB.t80000_10000 lean-kernel: 647ms
+NB.t80000_100000 lean-kernel: 7.56s
+NB.t1000000_1000 lean-kernel: 207ms
+NB.t1000000_3000 lean-kernel: 615ms
+NB.t64_1000 con-ron: TIMED exit=0 wall_s=0.297 user_s=0.288 sys_s=0.008 maxrss_MiB=63
+NB.t64_1000 nanoda: TIMED exit=0 wall_s=0.061 user_s=0.060 sys_s=0.000 maxrss_MiB=14
+NB.t64_1000 leanchecker: TIMED exit=0 wall_s=0.165 user_s=0.156 sys_s=0.008 maxrss_MiB=107
+NB.t64_10000 con-ron: TIMED exit=0 wall_s=0.625 user_s=0.574 sys_s=0.048 maxrss_MiB=127
+NB.t64_10000 nanoda: TIMED exit=0 wall_s=0.437 user_s=0.416 sys_s=0.020 maxrss_MiB=80
+NB.t64_10000 leanchecker: TIMED exit=0 wall_s=0.636 user_s=0.595 sys_s=0.040 maxrss_MiB=180
+NB.t64_100000 con-ron: TIMED exit=0 wall_s=4.456 user_s=4.219 sys_s=0.232 maxrss_MiB=757
+NB.t64_100000 nanoda: TIMED exit=-6 wall_s=3.582 user_s=3.376 sys_s=0.200 maxrss_MiB=540
+NB.t64_100000 leanchecker: TIMED exit=0 wall_s=5.400 user_s=5.125 sys_s=0.272 maxrss_MiB=891
+NB.t13000_1000 con-ron: TIMED exit=0 wall_s=0.439 user_s=0.418 sys_s=0.020 maxrss_MiB=67
+NB.t13000_1000 nanoda: TIMED exit=0 wall_s=0.084 user_s=0.071 sys_s=0.012 maxrss_MiB=14
+NB.t13000_1000 leanchecker: TIMED exit=0 wall_s=0.235 user_s=0.207 sys_s=0.028 maxrss_MiB=111
+NB.t13000_10000 con-ron: TIMED exit=0 wall_s=0.666 user_s=0.629 sys_s=0.036 maxrss_MiB=127
+NB.t13000_10000 nanoda: TIMED exit=0 wall_s=0.489 user_s=0.432 sys_s=0.056 maxrss_MiB=80
+NB.t13000_10000 leanchecker: TIMED exit=0 wall_s=1.033 user_s=0.949 sys_s=0.084 maxrss_MiB=226
+NB.t13000_100000 con-ron: TIMED exit=0 wall_s=4.893 user_s=4.709 sys_s=0.180 maxrss_MiB=684
+NB.t13000_100000 nanoda: TIMED exit=-6 wall_s=3.816 user_s=3.609 sys_s=0.204 maxrss_MiB=538
+NB.t13000_100000 leanchecker: TIMED exit=0 wall_s=5.816 user_s=5.380 sys_s=0.424 maxrss_MiB=1354
+NB.t80000_1000 con-ron: TIMED exit=0 wall_s=0.477 user_s=0.448 sys_s=0.024 maxrss_MiB=67
+NB.t80000_1000 nanoda: TIMED exit=0 wall_s=0.106 user_s=0.106 sys_s=0.000 maxrss_MiB=14
+NB.t80000_1000 leanchecker: TIMED exit=0 wall_s=0.327 user_s=0.295 sys_s=0.032 maxrss_MiB=135
+NB.t80000_10000 con-ron: TIMED exit=0 wall_s=0.900 user_s=0.872 sys_s=0.028 maxrss_MiB=127
+NB.t80000_10000 nanoda: TIMED exit=0 wall_s=0.629 user_s=0.596 sys_s=0.032 maxrss_MiB=80
+NB.t80000_10000 leanchecker: TIMED exit=0 wall_s=0.989 user_s=0.814 sys_s=0.173 maxrss_MiB=466
+NB.t80000_100000 con-ron: TIMED exit=0 wall_s=7.329 user_s=7.040 sys_s=0.279 maxrss_MiB=626
+NB.t80000_100000 nanoda: TIMED exit=-6 wall_s=4.406 user_s=4.191 sys_s=0.212 maxrss_MiB=540
+NB.t80000_100000 leanchecker: TIMED exit=0 wall_s=7.579 user_s=5.981 sys_s=1.583 maxrss_MiB=3748
+NB.t1000000_1000 con-ron: TIMED exit=0 wall_s=1.182 user_s=1.153 sys_s=0.024 maxrss_MiB=66
+NB.t1000000_1000 nanoda: TIMED exit=0 wall_s=0.353 user_s=0.344 sys_s=0.008 maxrss_MiB=15
+NB.t1000000_1000 leanchecker: TIMED exit=0 wall_s=22.212 user_s=22.059 sys_s=0.148 maxrss_MiB=466
+NB.t1000000_3000 con-ron: TIMED exit=0 wall_s=1.964 user_s=1.942 sys_s=0.020 maxrss_MiB=83
+NB.t1000000_3000 nanoda: TIMED exit=0 wall_s=0.794 user_s=0.782 sys_s=0.012 maxrss_MiB=27
+NB.t1000000_3000 leanchecker: TIMED exit=0 wall_s=22.484 user_s=22.130 sys_s=0.348 maxrss_MiB=1195
+
+== Messung 2: Checker-Kodierungen (m2_checker.sh)
+Build completed successfully (5 jobs).
+n06k2-21: N=17388 candidates, 4000 records, 4036 children, solutions 0, 1 s
+stack sizes [1, 45, 39, 41, 37] children in segments [1044, 994, 1002, 996]
+written
+n06k2-21: N=17388 candidates, 4000 records, 4036 children, solutions 0, 1 s
+stack sizes [1, 45, 39, 41, 37] children in segments [1044, 994, 1002, 996]
+written
+n06k2-21: N=17388, 4000 records, 4036 children, records sha256[:16]=26c271eba3ddb34c, 1 s
+written
+U21 Kernel (Profiler, Summe type checking des Segmentmoduls): type checking 20.9s
+P21 Kernel (Profiler, Summe type checking des Segmentmoduls): type checking 7.29s
+Z21 Kernel (Profiler, Summe type checking des Segmentmoduls): type checking 6.39s
+U21 con-ron: TIMED exit=0 wall_s=11.050 user_s=10.804 sys_s=0.244 maxrss_MiB=455
+U21 nanoda: TIMED exit=0 wall_s=17.790 user_s=17.347 sys_s=0.432 maxrss_MiB=406
+U21 leanchecker: TIMED exit=0 wall_s=20.525 user_s=20.006 sys_s=0.512 maxrss_MiB=968
+U21base con-ron: TIMED exit=0 wall_s=0.292 user_s=0.280 sys_s=0.012 maxrss_MiB=58
+U21base nanoda: TIMED exit=0 wall_s=0.059 user_s=0.059 sys_s=0.000 maxrss_MiB=14
+U21base leanchecker: TIMED exit=0 wall_s=2.007 user_s=1.997 sys_s=0.008 maxrss_MiB=106
+P21 con-ron: TIMED exit=0 wall_s=5.286 user_s=5.204 sys_s=0.080 maxrss_MiB=274
+P21 nanoda: TIMED exit=0 wall_s=8.102 user_s=7.890 sys_s=0.208 maxrss_MiB=251
+P21 leanchecker: TIMED exit=0 wall_s=13.176 user_s=13.022 sys_s=0.152 maxrss_MiB=414
+P21base con-ron: TIMED exit=0 wall_s=0.360 user_s=0.343 sys_s=0.016 maxrss_MiB=60
+P21base nanoda: TIMED exit=0 wall_s=0.086 user_s=0.082 sys_s=0.004 maxrss_MiB=14
+P21base leanchecker: TIMED exit=0 wall_s=4.806 user_s=4.774 sys_s=0.024 maxrss_MiB=104
+Z21 con-ron: TIMED exit=0 wall_s=5.346 user_s=5.173 sys_s=0.172 maxrss_MiB=447
+Z21 nanoda: TIMED exit=0 wall_s=8.388 user_s=8.034 sys_s=0.352 maxrss_MiB=360
+Z21 leanchecker: TIMED exit=0 wall_s=9.429 user_s=9.234 sys_s=0.192 maxrss_MiB=437
+Z21base con-ron: TIMED exit=0 wall_s=0.307 user_s=0.298 sys_s=0.008 maxrss_MiB=54
+Z21base nanoda: TIMED exit=0 wall_s=0.062 user_s=0.062 sys_s=0.000 maxrss_MiB=14
+Z21base leanchecker: TIMED exit=0 wall_s=1.860 user_s=1.840 sys_s=0.020 maxrss_MiB=101
+
+== Messung 3: Orbital-Fixing, 6 Spezies, D = 0..5 (m3_orbital.sh)
+n06k2-06: N=18144 NP=14580 adm=12960 |Aut|=2592 (nauty 2592)
+n06k2-16: N=20160 NP=14580 adm=12960 |Aut|=288 (nauty 288)
+n06k2-18: N=19440 NP=14580 adm=12960 |Aut|=162 (nauty 162)
+n06k2-34: N=19476 NP=14580 adm=12960 |Aut|=72 (nauty 72)
+n06k2-84: N=19284 NP=14580 adm=12960 |Aut|=12 (nauty 12)
+n06k2-21: N=17388 NP=14580 adm=12960 |Aut|=108 (nauty 108)
+== n06k2-06 sel=today D=0
+[today] N=18144 |Aut|=2592 D=0 nodes=856279 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 12 134 972 4739 14273 27885 38135 41236 49889 81385 132063
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-06 sel=skip D=1
+[skip] N=18144 |Aut|=2592 D=1 nodes=428891 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 68 499 2333 6763 12434 17010 19372 25143 41227 66395
+  zeroed by depth: 15552
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0)
+n06k2-06 w_06_skip_1.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=dyn D=0
+N=18144 |Aut|=2592 D=0 nodes=1847887 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 24 268 1961 9438 28645 55936 79054 89520 110974 175504 280262
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-06 sel=dyn D=1
+N=18144 |Aut|=2592 D=1 nodes=75080 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 26 141 554 1503 2643 3500 3841 4819 7392 11482
+  zeroed by depth: 15552
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0)
+n06k2-06 w_06_dyn_1.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=dyn D=2
+N=18144 |Aut|=2592 D=2 nodes=75080 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 26 141 554 1503 2643 3500 3841 4819 7392 11482
+  zeroed by depth: 15552 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0)
+n06k2-06 w_06_dyn_2.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=dyn D=3
+N=18144 |Aut|=2592 D=3 nodes=75080 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 26 141 554 1503 2643 3500 3841 4819 7392 11482
+  zeroed by depth: 15552 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_dyn_3.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=dyn D=4
+N=18144 |Aut|=2592 D=4 nodes=75080 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 26 141 554 1503 2643 3500 3841 4819 7392 11482
+  zeroed by depth: 15552 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_dyn_4.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=dyn D=5
+N=18144 |Aut|=2592 D=5 nodes=75080 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 26 141 554 1503 2643 3500 3841 4819 7392 11482
+  zeroed by depth: 15552 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_dyn_5.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=stable D=1
+[stable] N=18144 |Aut|=2592 D=1 nodes=74992 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 32 180 674 1575 2464 3183 3494 4569 7462 11790
+  zeroed by depth: 15552
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0)
+n06k2-06 w_06_stable_1.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=stable D=2
+[stable] N=18144 |Aut|=2592 D=2 nodes=74992 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 32 180 674 1575 2464 3183 3494 4569 7462 11790
+  zeroed by depth: 15552 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0)
+n06k2-06 w_06_stable_2.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=stable D=3
+[stable] N=18144 |Aut|=2592 D=3 nodes=74992 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 32 180 674 1575 2464 3183 3494 4569 7462 11790
+  zeroed by depth: 15552 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_stable_3.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=stable D=4
+[stable] N=18144 |Aut|=2592 D=4 nodes=74992 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 32 180 674 1575 2464 3183 3494 4569 7462 11790
+  zeroed by depth: 15552 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_stable_4.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-06 sel=stable D=5
+[stable] N=18144 |Aut|=2592 D=5 nodes=74992 solutions=0 zeroed=15552 skipped=18
+  nodes by depth: 1 6 32 180 674 1575 2464 3183 3494 4569 7462 11790
+  zeroed by depth: 15552 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(2592.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-06 w_06_stable_5.txt: 15552 Zeugen, 2592 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=today D=0
+[today] N=20160 |Aut|=288 D=0 nodes=2380528 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 7 87 718 3817 12830 27878 45216 59970 85450 150814 275477
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-16 sel=skip D=1
+[skip] N=20160 |Aut|=288 D=1 nodes=7429466 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 279 2349 12851 43167 92617 147004 191542 271328 483845 890958
+  zeroed by depth: 6336
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0)
+n06k2-16 w_16_skip_1.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=dyn D=0
+N=20160 |Aut|=288 D=0 nodes=8715374 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 27 343 2862 15655 52072 109869 170755 218677 312033 567972 1057713
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-16 sel=dyn D=1
+N=20160 |Aut|=288 D=1 nodes=1501923 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 130 807 3761 12292 26889 43986 59492 79121 117379 183315
+  zeroed by depth: 6336
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0)
+n06k2-16 w_16_dyn_1.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=dyn D=2
+N=20160 |Aut|=288 D=2 nodes=1501923 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 130 807 3761 12292 26889 43986 59492 79121 117379 183315
+  zeroed by depth: 6336 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0)
+n06k2-16 w_16_dyn_2.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=dyn D=3
+N=20160 |Aut|=288 D=3 nodes=1501923 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 130 807 3761 12292 26889 43986 59492 79121 117379 183315
+  zeroed by depth: 6336 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_dyn_3.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=dyn D=4
+N=20160 |Aut|=288 D=4 nodes=1501923 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 130 807 3761 12292 26889 43986 59492 79121 117379 183315
+  zeroed by depth: 6336 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_dyn_4.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=dyn D=5
+N=20160 |Aut|=288 D=5 nodes=1501923 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 130 807 3761 12292 26889 43986 59492 79121 117379 183315
+  zeroed by depth: 6336 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_dyn_5.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=stable D=1
+[stable] N=20160 |Aut|=288 D=1 nodes=1916746 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 206 1480 7073 20979 39544 56000 67854 93065 158278 268441
+  zeroed by depth: 6336
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0)
+n06k2-16 w_16_stable_1.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=stable D=2
+[stable] N=20160 |Aut|=288 D=2 nodes=1916746 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 206 1480 7073 20979 39544 56000 67854 93065 158278 268441
+  zeroed by depth: 6336 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0)
+n06k2-16 w_16_stable_2.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=stable D=3
+[stable] N=20160 |Aut|=288 D=3 nodes=1916746 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 206 1480 7073 20979 39544 56000 67854 93065 158278 268441
+  zeroed by depth: 6336 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_stable_3.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=stable D=4
+[stable] N=20160 |Aut|=288 D=4 nodes=1916746 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 206 1480 7073 20979 39544 56000 67854 93065 158278 268441
+  zeroed by depth: 6336 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_stable_4.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-16 sel=stable D=5
+[stable] N=20160 |Aut|=288 D=5 nodes=1916746 solutions=0 zeroed=6336 skipped=5
+  nodes by depth: 1 22 206 1480 7073 20979 39544 56000 67854 93065 158278 268441
+  zeroed by depth: 6336 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(288.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-16 w_16_stable_5.txt: 6336 Zeugen, 288 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=today D=0
+[today] N=19440 |Aut|=162 D=0 nodes=2645802 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 10 126 994 5347 18080 39595 63039 81562 108808 179380 316521
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-18 sel=skip D=1
+[skip] N=19440 |Aut|=162 D=1 nodes=8385517 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 295 2399 13643 51468 127968 223870 300745 377474 558715 934608
+  zeroed by depth: 3726
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0)
+n06k2-18 w_18_skip_1.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=dyn D=0
+N=19440 |Aut|=162 D=0 nodes=8385517 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 24 295 2399 13643 51468 127968 223870 300745 377474 558715 934608
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-18 sel=dyn D=1
+N=19440 |Aut|=162 D=1 nodes=3590554 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 150 997 4944 16531 38029 69603 109277 163296 245254 358291
+  zeroed by depth: 3726
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0)
+n06k2-18 w_18_dyn_1.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=dyn D=2
+N=19440 |Aut|=162 D=2 nodes=3590554 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 150 997 4944 16531 38029 69603 109277 163296 245254 358291
+  zeroed by depth: 3726 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0)
+n06k2-18 w_18_dyn_2.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=dyn D=3
+N=19440 |Aut|=162 D=3 nodes=3590554 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 150 997 4944 16531 38029 69603 109277 163296 245254 358291
+  zeroed by depth: 3726 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_dyn_3.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=dyn D=4
+N=19440 |Aut|=162 D=4 nodes=3590554 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 150 997 4944 16531 38029 69603 109277 163296 245254 358291
+  zeroed by depth: 3726 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_dyn_4.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=dyn D=5
+N=19440 |Aut|=162 D=5 nodes=3590554 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 150 997 4944 16531 38029 69603 109277 163296 245254 358291
+  zeroed by depth: 3726 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_dyn_5.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=stable D=1
+[stable] N=19440 |Aut|=162 D=1 nodes=2312773 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 227 1529 7668 25995 58410 94030 117884 138693 191161 291415
+  zeroed by depth: 3726
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0)
+n06k2-18 w_18_stable_1.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=stable D=2
+[stable] N=19440 |Aut|=162 D=2 nodes=2312773 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 227 1529 7668 25995 58410 94030 117884 138693 191161 291415
+  zeroed by depth: 3726 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0)
+n06k2-18 w_18_stable_2.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=stable D=3
+[stable] N=19440 |Aut|=162 D=3 nodes=2312773 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 227 1529 7668 25995 58410 94030 117884 138693 191161 291415
+  zeroed by depth: 3726 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_stable_3.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=stable D=4
+[stable] N=19440 |Aut|=162 D=4 nodes=2312773 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 227 1529 7668 25995 58410 94030 117884 138693 191161 291415
+  zeroed by depth: 3726 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_stable_4.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-18 sel=stable D=5
+[stable] N=19440 |Aut|=162 D=5 nodes=2312773 solutions=0 zeroed=3726 skipped=0
+  nodes by depth: 1 24 227 1529 7668 25995 58410 94030 117884 138693 191161 291415
+  zeroed by depth: 3726 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(162.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-18 w_18_stable_5.txt: 3726 Zeugen, 162 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=today D=0
+[today] N=19476 |Aut|=72 D=0 nodes=2836319 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 12 141 1133 6017 20700 47650 80878 104217 132162 204813 350535
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-34 sel=skip D=1
+[skip] N=19476 |Aut|=72 D=1 nodes=2442973 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 134 1058 5593 18119 38055 57454 71482 99832 176098 313078
+  zeroed by depth: 864
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0)
+n06k2-34 w_34_skip_1.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=dyn D=0
+N=19476 |Aut|=72 D=0 nodes=4862032 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 24 268 2116 11180 36166 75935 114642 142171 197662 349456 623239
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-34 sel=dyn D=1
+N=19476 |Aut|=72 D=1 nodes=5455193 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 85 605 3136 10751 26358 51651 87930 148106 248516 395979
+  zeroed by depth: 864
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0)
+n06k2-34 w_34_dyn_1.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=dyn D=2
+N=19476 |Aut|=72 D=2 nodes=5455193 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 85 605 3136 10751 26358 51651 87930 148106 248516 395979
+  zeroed by depth: 864 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0)
+n06k2-34 w_34_dyn_2.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=dyn D=3
+N=19476 |Aut|=72 D=3 nodes=5455193 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 85 605 3136 10751 26358 51651 87930 148106 248516 395979
+  zeroed by depth: 864 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_dyn_3.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=dyn D=4
+N=19476 |Aut|=72 D=4 nodes=5455193 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 85 605 3136 10751 26358 51651 87930 148106 248516 395979
+  zeroed by depth: 864 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_dyn_4.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=dyn D=5
+N=19476 |Aut|=72 D=5 nodes=5455193 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 85 605 3136 10751 26358 51651 87930 148106 248516 395979
+  zeroed by depth: 864 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_dyn_5.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=stable D=1
+[stable] N=19476 |Aut|=72 D=1 nodes=1472911 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 117 905 4682 14738 29591 41819 48414 65887 118488 208954
+  zeroed by depth: 864
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0)
+n06k2-34 w_34_stable_1.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=stable D=2
+[stable] N=19476 |Aut|=72 D=2 nodes=1472911 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 117 905 4682 14738 29591 41819 48414 65887 118488 208954
+  zeroed by depth: 864 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0)
+n06k2-34 w_34_stable_2.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=stable D=3
+[stable] N=19476 |Aut|=72 D=3 nodes=1472911 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 117 905 4682 14738 29591 41819 48414 65887 118488 208954
+  zeroed by depth: 864 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_stable_3.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=stable D=4
+[stable] N=19476 |Aut|=72 D=4 nodes=1472911 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 117 905 4682 14738 29591 41819 48414 65887 118488 208954
+  zeroed by depth: 864 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_stable_4.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-34 sel=stable D=5
+[stable] N=19476 |Aut|=72 D=5 nodes=1472911 solutions=0 zeroed=864 skipped=12
+  nodes by depth: 1 12 117 905 4682 14738 29591 41819 48414 65887 118488 208954
+  zeroed by depth: 864 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(72.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-34 w_34_stable_5.txt: 864 Zeugen, 72 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=today D=0
+[today] N=19284 |Aut|=12 D=0 nodes=1791158 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 13 156 1214 5946 18139 35514 49128 54339 73238 137724 251918
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-84 sel=skip D=1
+[skip] N=19284 |Aut|=12 D=1 nodes=1783105 solutions=0 zeroed=144 skipped=11
+  nodes by depth: 1 13 148 1137 5508 16489 31008 43362 52499 77751 143626 254311
+  zeroed by depth: 144
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0)
+n06k2-84 w_84_skip_1.txt: 144 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=dyn D=0
+N=19284 |Aut|=12 D=0 nodes=3305671 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 24 273 2116 10234 30428 56639 78460 94697 142112 266437 475473
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-84 sel=dyn D=1
+N=19284 |Aut|=12 D=1 nodes=10755784 solutions=0 zeroed=144 skipped=11
+  nodes by depth: 1 13 103 704 3098 9255 19246 43290 106308 233259 403781 581518
+  zeroed by depth: 144
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0)
+n06k2-84 w_84_dyn_1.txt: 144 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=dyn D=2
+N=19284 |Aut|=12 D=2 nodes=10675151 solutions=0 zeroed=172 skipped=15
+  nodes by depth: 1 13 99 658 2863 8594 18125 41718 104206 229859 397578 570447
+  zeroed by depth: 144 28
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0)
+n06k2-84 w_84_dyn_2.txt: 172 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=dyn D=3
+N=19284 |Aut|=12 D=3 nodes=10658248 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 99 658 2843 8526 17961 41443 103819 229238 396454 568465
+  zeroed by depth: 144 28 20
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0)
+n06k2-84 w_84_dyn_3.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=dyn D=4
+N=19284 |Aut|=12 D=4 nodes=10658248 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 99 658 2843 8526 17961 41443 103819 229238 396454 568465
+  zeroed by depth: 144 28 20 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0) 0(0.0)
+n06k2-84 w_84_dyn_4.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=dyn D=5
+N=19284 |Aut|=12 D=5 nodes=10658248 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 99 658 2843 8526 17961 41443 103819 229238 396454 568465
+  zeroed by depth: 144 28 20 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0) 0(0.0) 0(0.0)
+n06k2-84 w_84_dyn_5.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=stable D=1
+[stable] N=19284 |Aut|=12 D=1 nodes=1557345 solutions=0 zeroed=144 skipped=11
+  nodes by depth: 1 13 145 1095 5240 15411 28361 38989 46679 69144 127879 225621
+  zeroed by depth: 144
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0)
+n06k2-84 w_84_stable_1.txt: 144 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=stable D=2
+[stable] N=19284 |Aut|=12 D=2 nodes=1496971 solutions=0 zeroed=172 skipped=15
+  nodes by depth: 1 13 141 1066 5081 14852 27018 36789 43872 65840 123238 218054
+  zeroed by depth: 144 28
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0)
+n06k2-84 w_84_stable_2.txt: 172 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=stable D=3
+[stable] N=19284 |Aut|=12 D=3 nodes=1480994 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 141 1066 5062 14788 26858 36515 43485 65219 122123 216087
+  zeroed by depth: 144 28 20
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0)
+n06k2-84 w_84_stable_3.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=stable D=4
+[stable] N=19284 |Aut|=12 D=4 nodes=1480994 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 141 1066 5062 14788 26858 36515 43485 65219 122123 216087
+  zeroed by depth: 144 28 20 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0) 0(0.0)
+n06k2-84 w_84_stable_4.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-84 sel=stable D=5
+[stable] N=19284 |Aut|=12 D=5 nodes=1480994 solutions=0 zeroed=192 skipped=15
+  nodes by depth: 1 13 141 1066 5062 14788 26858 36515 43485 65219 122123 216087
+  zeroed by depth: 144 28 20 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(12.0) 2(2.0) 1(2.0) 0(0.0) 0(0.0)
+n06k2-84 w_84_stable_5.txt: 192 Zeugen, 12 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=today D=0
+[today] N=17388 |Aut|=108 D=0 nodes=552857 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 14 150 1029 4499 12497 22651 30938 33809 40241 59465 86441
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-21 sel=skip D=1
+[skip] N=17388 |Aut|=108 D=1 nodes=891452 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 224 1552 6899 19352 35199 47185 51847 63454 96446 141908
+  zeroed by depth: 2160
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0)
+n06k2-21 w_21_skip_1.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=dyn D=0
+N=17388 |Aut|=108 D=0 nodes=924264 solutions=0 zeroed=0 skipped=0
+  nodes by depth: 1 22 235 1626 7219 20240 36803 49020 53550 65480 99914 147278
+  zeroed by depth:
+  nodes with |G_d|>1 by depth (mean |G_d|):
+== n06k2-21 sel=dyn D=1
+N=17388 |Aut|=108 D=1 nodes=587140 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 124 730 2947 8041 15509 25351 36766 51669 69934 86084
+  zeroed by depth: 2160
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0)
+n06k2-21 w_21_dyn_1.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=dyn D=2
+N=17388 |Aut|=108 D=2 nodes=587140 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 124 730 2947 8041 15509 25351 36766 51669 69934 86084
+  zeroed by depth: 2160 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0)
+n06k2-21 w_21_dyn_2.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=dyn D=3
+N=17388 |Aut|=108 D=3 nodes=587140 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 124 730 2947 8041 15509 25351 36766 51669 69934 86084
+  zeroed by depth: 2160 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_dyn_3.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=dyn D=4
+N=17388 |Aut|=108 D=4 nodes=587140 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 124 730 2947 8041 15509 25351 36766 51669 69934 86084
+  zeroed by depth: 2160 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_dyn_4.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=dyn D=5
+N=17388 |Aut|=108 D=5 nodes=587140 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 124 730 2947 8041 15509 25351 36766 51669 69934 86084
+  zeroed by depth: 2160 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_dyn_5.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=stable D=1
+[stable] N=17388 |Aut|=108 D=1 nodes=332046 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 185 1127 4501 11183 18049 21252 21152 25635 39145 55137
+  zeroed by depth: 2160
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0)
+n06k2-21 w_21_stable_1.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=stable D=2
+[stable] N=17388 |Aut|=108 D=2 nodes=332046 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 185 1127 4501 11183 18049 21252 21152 25635 39145 55137
+  zeroed by depth: 2160 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0)
+n06k2-21 w_21_stable_2.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=stable D=3
+[stable] N=17388 |Aut|=108 D=3 nodes=332046 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 185 1127 4501 11183 18049 21252 21152 25635 39145 55137
+  zeroed by depth: 2160 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_stable_3.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=stable D=4
+[stable] N=17388 |Aut|=108 D=4 nodes=332046 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 185 1127 4501 11183 18049 21252 21152 25635 39145 55137
+  zeroed by depth: 2160 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_stable_4.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+== n06k2-21 sel=stable D=5
+[stable] N=17388 |Aut|=108 D=5 nodes=332046 solutions=0 zeroed=2160 skipped=1
+  nodes by depth: 1 21 185 1127 4501 11183 18049 21252 21152 25635 39145 55137
+  zeroed by depth: 2160 0 0 0 0
+  nodes with |G_d|>1 by depth (mean |G_d|): 1(108.0) 0(0.0) 0(0.0) 0(0.0) 0(0.0)
+n06k2-21 w_21_stable_5.txt: 2160 Zeugen, 108 verschiedene Elemente, fehlerhaft 0
+
+== Messung 3b: Orbital-Fixing an der Wurzel, 95 Spezies (m3_sweep.sh)
+(OF_dyn = K71_sym + 1 heißt: abgebrochen bei der heutigen Knotenzahl)
+id	|Aut|	K71_sym(dlx3)	heute(Records)	OF_dyn	OF_stable	Lsg_dyn	Lsg_stable	Nullungen	best	Faktor(heute/best)
+n06k2-06	2592	1000245	856279	75080	74992	0	0	15552	74992	11.42
+n06k2-10	432	223645	196683	52005	68828	0	0	1728	52005	3.78
+n06k2-11	384	1281290	1369886	1191019	751731	0	0	3456	751731	1.82
+n06k2-12	324	259593	253945	99765	177015	0	0	2430	99765	2.55
+n06k2-13	324	1044837	1201099	155936	184135	0	0	4860	155936	7.70
+n06k2-14	324	557872	514024	134054	193250	0	0	3888	134054	3.83
+n06k2-15	288	1350904	1501039	8835490	1192062	0	0	2520	1192062	1.26
+n06k2-16	288	2306414	2380528	1501923	1916746	0	0	6336	1501923	1.58
+n06k2-17	162	554915	601201	244453	277308	0	0	1539	244453	2.46
+n06k2-18	162	2958989	2645802	3590554	2312773	0	0	3726	2312773	1.14
+n06k2-19	144	704511	782562	370410	431972	0	0	3168	370410	2.11
+n06k2-20	144	2790157	3138661	3712897	1371573	0	0	1512	1371573	2.29
+n06k2-21	108	557693	552857	587140	332046	0	0	2160	332046	1.67
+n06k2-22	108	237260	252062	312485	377617	0	0	810	252062	1.00
+n06k2-23	108	255887	257828	278834	292391	0	0	972	257828	1.00
+n06k2-24	108	988911	1098804	465035	595675	0	0	2484	465035	2.36
+n06k2-25	108	599116	663728	1049466	1094342	0	0	2484	663728	1.00
+n06k2-26	108	421940	467787	1328458	797536	0	0	2268	467787	1.00
+n06k2-27	108	322179	240476	26030768	275968	0	0	864	240476	1.00
+n06k2-28	108	223828	242588	336822	402664	0	0	2268	242588	1.00
+n06k2-29	108	1868934	1704237	7552515	1152182	0	0	1242	1152182	1.48
+n06k2-30	108	533195	551919	387308	371373	0	0	972	371373	1.49
+n06k2-31	108	1002451	1001759	1649678	528759	0	0	2484	528759	1.89
+n06k2-32	108	734103	697453	356391	469625	0	0	2160	356391	1.96
+n06k2-33	108	463839	536082	160750	249183	0	0	810	160750	3.33
+n06k2-34	72	2765343	2836319	5455193	1472911	0	0	864	1472911	1.93
+n06k2-35	72	742472	669521	472787	664159	0	0	1584	472787	1.42
+n06k2-36	72	1101191	1062447	1242767	988231	0	0	1584	988231	1.08
+n06k2-37	72	808191	716529	188942	325396	0	0	1116	188942	3.79
+n06k2-38	72	593046	529843	1114041	481011	0	0	1584	481011	1.10
+n06k2-39	72	1032334	756382	2441883	921765	0	0	1584	756382	1.00
+n06k2-40	72	1201816	1190069	704091	823323	0	0	1584	704091	1.69
+n06k2-41	72	991102	976756	526338	675143	0	0	1512	526338	1.86
+n06k2-42	72	601619	678765	717019	515519	0	0	1512	515519	1.32
+n06k2-43	72	622414	595079	214661	372231	0	0	684	214661	2.77
+n06k2-44	72	1209317	1097059	611498	626666	0	0	1656	611498	1.79
+n06k2-45	64	1060257	1202522	2908897	1224158	0	0	1280	1202522	1.00
+n06k2-46	54	139965	271522	650273	390845	0	0	891	271522	1.00
+n06k2-47	54	1536910	1839381	441082	978328	0	0	648	441082	4.17
+n06k2-48	54	1219443	1250420	3772236	1723414	0	0	1242	1250420	1.00
+n06k2-49	54	1421855	1329950	2885265	2732130	0	0	1242	1329950	1.00
+n06k2-50	54	573837	469985	643916	705139	0	0	972	469985	1.00
+n06k2-51	54	380239	415213	347929	676598	0	0	891	347929	1.19
+n06k2-52	54	192468	184544	331859	370397	0	0	1053	184544	1.00
+n06k2-53	54	219742	241258	999087	675357	0	0	1080	241258	1.00
+n06k2-54	54	399535	303492	702804	778842	0	0	1134	303492	1.00
+n06k2-55	48	617954	693126	32512074	853321	0	0	552	693126	1.00
+n06k2-56	48	507811	440764	952676	1207855	0	0	528	440764	1.00
+n06k2-57	48	280543	256087	1614711	253745	0	0	144	253745	1.01
+n06k2-58	36	1442087	1373563	3953789	1605993	0	0	792	1373563	1.00
+n06k2-59	36	557885	501470	2568802	932195	0	0	738	501470	1.00
+n06k2-60	36	1173548	1138156	1113189	638800	0	0	720	638800	1.78
+n06k2-61	36	709559	517792	568628	594649	0	0	720	517792	1.00
+n06k2-62	36	611143	608603	355878	439828	0	0	720	355878	1.71
+n06k2-63	36	623215	516227	6606813	390807	0	0	342	390807	1.32
+n06k2-64	36	1124059	1119308	7220160	2341793	0	0	756	1119308	1.00
+n06k2-65	36	707479	693717	937288	717391	0	0	720	693717	1.00
+n06k2-66	36	1029276	1055440	1190691	1070108	0	0	774	1055440	1.00
+n06k2-67	32	1170244	1235111	1170245	820282	0	0	-1	820282	1.51
+n06k2-68	24	1096106	1074133	5085404	968265	0	0	120	968265	1.11
+n06k2-69	18	1203077	1346750	1203078	1005282	0	0	-1	1005282	1.34
+n06k2-70	18	759388	659627	3937637	521965	0	0	180	521965	1.26
+n06k2-71	18	1300123	1318664	1300124	1139028	0	0	-1	1139028	1.16
+n06k2-72	18	2078283	2153185	2078284	1693871	0	0	-1	1693871	1.27
+n06k2-73	18	727980	765888	727981	668426	0	0	-1	668426	1.15
+n06k2-74	18	1195358	1218587	1195359	874076	0	0	-1	874076	1.39
+n06k2-75	18	570494	624620	570495	768736	0	0	-1	570495	1.09
+n06k2-76	18	736607	569204	736608	609707	0	0	-1	569204	1.00
+n06k2-77	18	869711	915213	838944	624701	0	0	360	624701	1.47
+n06k2-78	12	528406	383190	528407	673215	0	0	-1	383190	1.00
+n06k2-79	12	1049616	977654	1049617	968519	0	0	-1	968519	1.01
+n06k2-80	12	887573	900237	887574	859473	0	0	-1	859473	1.05
+n06k2-81	12	1201464	1175071	974087	1097741	0	0	228	974087	1.21
+n06k2-82	12	652012	644141	652013	634165	0	0	-1	634165	1.02
+n06k2-83	12	1617459	1609868	1617460	1566916	0	0	-1	1566916	1.03
+n06k2-84	12	1982791	1791158	1982792	1557345	0	0	-1	1557345	1.15
+n06k2-85	8	885337	846122	885338	2240128	0	0	-1	846122	1.00
+n06k2-86	8	494597	556227	494598	774430	0	0	-1	494598	1.12
+n06k2-87	8	564773	532678	564774	874702	0	0	-1	532678	1.00
+n06k2-88	8	836414	843400	836415	1876732	0	0	-1	836415	1.01
+n06k2-89	6	953600	1023056	953601	1035236	0	0	-1	953601	1.07
+n06k2-90	6	812125	1041638	812126	1633247	0	0	-1	812126	1.28
+n06k2-91	6	704901	621704	621704	621704	0	0	21	621704	1.00
+n06k2-92	6	716933	655916	716934	1616211	0	0	-1	655916	1.00
+n06k2-93	6	1072198	1213413	1072199	1141023	0	0	-1	1072199	1.13
+n06k2-94	6	928894	1061002	928895	999978	0	0	-1	928895	1.14
+n06k2-95	6	1111368	1203239	1111369	952366	0	0	-1	952366	1.26
+n06k2-96	4	1133140	1112430	1133141	999713	0	0	-1	999713	1.11
+n06k2-02	5832	96643	103450	30515	30944	1	1	14580	30515	3.39
+n06k2-03	5184	862610	857755	50439	55309	4	4	18144	50439	17.01
+n06k2-04	3888	1980361	1720043	258617	308616	1	1	11664	258617	6.65
+n06k2-05	2592	4107925	3320773	882768	974599	1	1	19440	882768	3.76
+n06k2-07	576	2631756	2076950	1279688	1588321	1	1	9504	1279688	1.62
+n06k2-08	432	464268	468139	438477	317246	1	1	4464	317246	1.48
+n06k2-09	432	414465	505462	902323	298665	3	3	4320	298665	1.69
+SUMME 88 Ausschlüsse: K71_sym(dlx3) 81,281,335; heute(Records) 81,313,724; OF dyn 184,093,706; OF stable 76,876,977; min(dyn, stable) 68,095,580; min(heute, dyn, stable) 60,867,790; Faktor heute/best 1.34; Faktor heute/min(dyn, stable) 1.19
+SUMME 7 Überlebende: K71_sym(dlx3) 10,558,028; heute(Records) 9,052,572; OF dyn 3,842,827; OF stable 3,573,700; min(dyn, stable) 3,117,938; min(heute, dyn, stable) 3,117,938; Faktor heute/best 2.90; Faktor heute/min(dyn, stable) 2.90
+|Aut| 1-12: 19 Spezies, heute(Records) 18,192,144 -> best 16,650,028 (Faktor 1.09)
+|Aut| 13-72: 44 Spezies, heute(Records) 39,412,291 -> best 30,465,080 (Faktor 1.29)
+|Aut| 73-300: 19 Spezies, heute(Records) 19,317,373 -> best 12,484,199 (Faktor 1.55)
+|Aut| 301-1000000: 6 Spezies, heute(Records) 4,391,916 -> best 1,268,483 (Faktor 3.46)
+
+== Messung 4: Hochrechnung (hochrechnung.py)
+== (1) Nat.land/Nat.lor-Kette: Kosten je Operation (3 Operationen je Schritt), aus längster minus kürzester Kette
+Bits	Lean-Kernel µs/Op	con-ron µs/Op	NanoDa µs/Op	leanchecker µs/Op
+64	19.1	14.0	13.9 (bis 10000 Schritte)	17.6
+13000	20.0	15.0	15.0 (bis 10000 Schritte)	18.8
+80000	25.3	23.1	19.3 (bis 10000 Schritte)	24.4
+1000000	68.0	130.8	73.7	45.2
+nicht angenommen (Abbruch, siehe Log): nanoda bei 64 Bit, 100000 Schritten
+nicht angenommen (Abbruch, siehe Log): nanoda bei 13000 Bit, 100000 Schritten
+nicht angenommen (Abbruch, siehe Log): nanoda bei 80000 Bit, 100000 Schritten
+
+== (2) K7.1-Segment n06k2-21, 4 000 Records: ms je Knoten (Segment minus Basisexport)
+Kodierung	Lean-Kernel	con-ron	NanoDa	leanchecker
+ungepackt	5.22	2.69	4.43	4.63
+gepackt (heute)	1.82	1.23	2.00	2.09
+ein Nat je Zustand	1.60	1.26	2.08	1.89
+Faktor gepackt/ungepackt (Lean-Kernel): 2.87; ein Nat/gepackt: 1.14 (Lean), 0.98 (con-ron)
+
+== (3) K7.1-Knoten (95 Spezies ohne n06k2-01): heute als dlx3-Zählung 91,839,363, in Checker-Zählweise 90,366,296; mit Orbital-Fixing an der Wurzel (je Spezies Minimum aus heute, dyn, stable) 63,985,728; Faktor 1.41
+
+Richtwert (Argument, kein Beweis): Symmetrie kürzt denselben Baum (Musterwahl wie D = 0) höchstens etwa um |Aut|, also Knoten(D=0)/|Aut|
+Spezies	|Aut|	D=0	heute (dlx3)	heute (Records)	nur Überspringen an der Wurzel	bestes Orbital-Fixing (D, Wahl)	Richtwert D=0/|Aut|
+n06k2-06	2592	1,847,887	1,000,245	856,279	428,891	74,992 (1, stable)	712
+n06k2-16	288	8,715,374	2,306,414	2,380,528	7,429,466	1,501,923 (1, dyn)	30,261
+n06k2-18	162	8,385,517	2,958,989	2,645,802	8,385,517	2,312,773 (1, stable)	51,762
+n06k2-21	108	924,264	557,693	552,857	891,452	332,046 (1, stable)	8,558
+n06k2-34	72	4,862,032	2,765,343	2,836,319	2,442,973	1,472,911 (1, stable)	67,528
+n06k2-84	12	3,305,671	1,982,791	1,791,158	1,783,105	1,480,994 (3, stable)	275,472
+Summe: heute (Records) 11,062,943 (dlx3-Zählung 11,571,475); bestes Orbital-Fixing (heute als Rückfall) 7,175,639 (Faktor 1.54); Richtwert 434,293 (Faktor 25.5)
+
+== (4) Hochrechnung K7.1 (95 Spezies; dazu Satz G 0,1-0,3 h)
+Variante	Knoten	Lean-Kernel h (ohne Mathlib / mit Faktor 1,2-1,35)	con-ron CPU-h	leanchecker h
+heute (dlx3-Zählung, wie K71_SCHLANK): gepackt	91,839,363	46.5 / 55.8-62.8	31.4	53.4
+heute (Records): gepackt, Wurzel-Symmetrie	90,366,296	45.7 / 54.9-61.8	30.9	52.6
+gepackt + Orbital-Fixing	63,985,728	32.4 / 38.9-43.7	21.9	37.2
+ein Nat je Zustand + Orbital-Fixing	63,985,728	28.4 / 34.1-38.3	22.4	33.6
+
+con-ron-Kappe palomar-standard-v1: 3600 s Wand bei --jobs=2, also höchstens 7200 CPU-s; t <= 6 braucht 3211 CPU-s (1621 s Wand). Rest für t = 7: 3989 CPU-s.
+  5b-1 (K7.2, K7.3, Zählschritt; Regel 0,29-0,34 × 11.9 h Modulzeit): 12424-14566 CPU-s
+  K7.1 mit Orbital-Fixing, bester con-ron-Checker (1.23 ms/Knoten): 78782 CPU-s
+  Summe t = 7: 91206-93348 CPU-s gegen 3989 CPU-s: Faktor 22.9-23.4 zu viel
+  K7.1 allein dürfte (bei 5b-1 = 0) höchstens 3,239,797 Knoten haben; gemessen 63,985,728 (Faktor 19.7)
+Comparator (einfädiger Lean-Replay): t <= 6 8071 s; K7.1 mit Orbital-Fixing +133986 s (leanchecker, gepackt) gegen Gesamtbudget 19800 s (t <= 6 alle Phasen 15046 s)
